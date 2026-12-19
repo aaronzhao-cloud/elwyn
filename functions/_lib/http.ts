@@ -1,0 +1,62 @@
+export interface D1PreparedStatement {
+  bind(...values: unknown[]): D1PreparedStatement;
+  first<T = Record<string, unknown>>(): Promise<T | null>;
+  run<T = unknown>(): Promise<{ success?: boolean; results?: T[] }>;
+  all<T = Record<string, unknown>>(): Promise<{ results: T[] }>;
+}
+
+export interface D1Database {
+  prepare(query: string): D1PreparedStatement;
+}
+
+export interface Env {
+  DB: D1Database;
+  SITE_URL?: string;
+  CREEM_API_KEY?: string;
+  CREEM_PRODUCT_ID?: string;
+  /** Defaults to https://api.creem.io. Use https://test-api.creem.io for test mode. */
+  CREEM_API_URL?: string;
+  CREEM_WEBHOOK_SECRET?: string;
+  AI_BASE_URL?: string;
+  AI_API_KEY?: string;
+  AI_MODEL?: string;
+}
+
+export interface PageContext {
+  request: Request;
+  env: Env;
+  params: Record<string, string | string[]>;
+}
+
+export interface SessionRow {
+  id: string;
+  created_at: string;
+  lang: string;
+  answers: string;
+  scores: string;
+  paid: number;
+  paid_at: string | null;
+  email: string | null;
+  creem_checkout_id: string | null;
+  creem_order_id: string | null;
+  report: string | null;
+  report_model: string | null;
+}
+
+export function json(data: unknown, status = 200): Response {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: {
+      'content-type': 'application/json; charset=utf-8',
+      'cache-control': 'no-store',
+    },
+  });
+}
+
+export function randomToken(): string {
+  const bytes = new Uint8Array(18);
+  crypto.getRandomValues(bytes);
+  let bin = '';
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+}

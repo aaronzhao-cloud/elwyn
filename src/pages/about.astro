@@ -1,0 +1,52 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+
+const metadata = {
+  title: 'About Elwyn',
+  description:
+    'Elwyn is a simple career-fit test: 26 questions, a free preview, and an optional one-time report with your top 3 role matches and a 90-day plan.',
+};
+---
+
+<Layout metadata={metadata}>
+  <section class="mx-auto max-w-3xl px-4 py-14 md:py-20">
+    <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">About</p>
+    <h1 class="mb-6 text-3xl font-bold font-heading md:text-4xl">About Elwyn</h1>
+
+    <div class="space-y-5 text-lg text-muted">
+      <p>
+        Elwyn helps you answer one question before a job change: <strong class="text-gray-900 dark:text-white"
+          >where do I actually fit?</strong
+        >
+      </p>
+      <p>
+        You answer 26 quick questions — 20 about how you usually think and act, 6 about the work you enjoy. You see
+        your top career match free. If you want the detail, a one-time $9.90 report shows your top 3 matches, your
+        gaps, and a 90-day plan.
+      </p>
+    </div>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">How the score works</h2>
+    <ul class="list-disc space-y-2 pl-6 text-muted">
+      <li>
+        The personality items are public-domain IPIP Big Five items (Goldberg, 1992), scored on a 5-point agreement
+        scale.
+      </li>
+      <li>
+        The work-preference questions use six interest areas inspired by the RIASEC model (Realistic, Investigative,
+        Artistic, Social, Enterprising, Conventional).
+      </li>
+      <li>
+        Each role has a typical trait profile and interest profile. The match score is a simple weighted comparison
+        (55% interests, 45% traits) — it is a starting point for reflection, not a scientific verdict.
+      </li>
+    </ul>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">Contact</h2>
+    <p class="text-muted">
+      Questions, refunds or data requests: <a class="text-primary underline" href="mailto:hello@elwyn.app"
+        >hello@elwyn.app</a
+      >
+    </p>
+  </section>
+</Layout>

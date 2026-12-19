@@ -1,0 +1,146 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Note from '~/components/widgets/Note.astro';
+import Features from '~/components/widgets/Features.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Elwyn — Find the career that actually fits you',
+  ignoreTitleTemplate: true,
+  description:
+    'Take a free 26-question career fit test. See your top career match free, then unlock a personalised report with your top 3 roles, skill gaps and a 90-day plan for $9.90.',
+};
+---
+
+<Layout metadata={metadata}>
+  <Hero
+    badge="Free preview · No sign-up"
+    tagline="Career fit test"
+    actions={[
+      { variant: 'primary', text: 'Start the free test', href: '/quiz', icon: 'tabler:arrow-right' },
+      { text: 'How it works', href: '#how-it-works' },
+    ]}
+  >
+    <Fragment slot="title">
+      Should you switch jobs?<br />
+      <span class="text-accent dark:text-white">Find where you actually fit.</span>
+    </Fragment>
+    <Fragment slot="subtitle">
+      26 quick questions about how you work and what you enjoy. See your top career match free — unlock the full
+      report for $9.90, one time.
+    </Fragment>
+  </Hero>
+
+  <Note
+    title="Honest by design:"
+    description="No account needed, takes about 4 minutes. It is a self-reflection tool, not a psychological diagnosis."
+  />
+
+  <Features
+    id="what-you-get"
+    tagline="What you get"
+    title="A report you can act on"
+    subtitle="Not a four-letter label. A ranked list of roles, your gaps, and a 90-day plan."
+    columns={2}
+    items={[
+      {
+        title: 'Top 3 role matches',
+        description: 'A 0–100 match score for each role, built from your interests and your Big Five personality answers.',
+        icon: 'tabler:target-arrow',
+      },
+      {
+        title: 'Your profile explained',
+        description: 'What your scores mean for the way you like to work — in plain English, not jargon.',
+        icon: 'tabler:user-search',
+      },
+      {
+        title: 'Your gaps',
+        description: 'The one or two traits each role needs more of, with a practical way to close each gap.',
+        icon: 'tabler:alert-triangle',
+      },
+      {
+        title: 'A 90-day plan',
+        description: 'Three concrete steps: what to try in month 1, month 2 and month 3 before you commit to a move.',
+        icon: 'tabler:route',
+      },
+    ]}
+  />
+
+  <Steps
+    id="how-it-works"
+    tagline="How it works"
+    title="From answers to action plan in about 4 minutes"
+    subtitle="One question per screen. Go back anytime."
+    items={[
+      {
+        title: '1. Take the test',
+        description:
+          '26 questions: 20 about how you usually think and act (public-domain Big Five items), 6 about the work you enjoy. Questions rotate on every visit.',
+      },
+      {
+        title: '2. See your free preview',
+        description: 'Your five personality scores and your top career match, free.',
+      },
+      {
+        title: '3. Unlock the full report',
+        description: 'One payment of $9.90. Top 3 roles in detail, your gaps, and a 90-day plan.',
+      },
+      {
+        title: '4. Keep it as a PDF',
+        description: 'Read it online, or save it as a PDF from your browser with one click.',
+      },
+    ]}
+    callToAction={{ text: 'Start the free test', href: '/quiz', variant: 'primary' }}
+  />
+
+  <FAQs
+    id="faq"
+    tagline="FAQ"
+    title="Questions, answered"
+    columns={2}
+    items={[
+      {
+        title: 'Is this a real psychological test?',
+        description:
+          'It uses the public-domain IPIP Big Five items (Goldberg, 1992) and a simple matching model. It is a self-reflection tool, not a clinical assessment or a job guarantee.',
+      },
+      {
+        title: 'How long does it take?',
+        description: 'About 4 minutes. 26 questions, one per screen.',
+      },
+      {
+        title: 'Are the same questions asked every time?',
+        description:
+          'No. Each visit draws a fresh set of Big Five items and shuffles the order, so the test stays fresh if you retake it.',
+      },
+      {
+        title: 'What is free and what is paid?',
+        description:
+          'Free: your five personality scores and your top career match. Paid ($9.90, one time): top 3 roles in detail, gaps and a 90-day plan.',
+      },
+      {
+        title: 'Do I need an account or email?',
+        description:
+          'No account needed. Your answers are linked to a private report link. Payment is handled by Creem.',
+      },
+      {
+        title: 'Can I get a refund?',
+        description:
+          'If the report does not load or something is broken, contact us and we will make it right. See the Terms page for details.',
+      },
+    ]}
+    schema
+  />
+
+  <CallToAction
+    title="Ready to see where you fit?"
+    subtitle="Free preview. $9.90 only if you want the full report. No subscription."
+    actions={[
+      { variant: 'primary', text: 'Start the free test', href: '/quiz' },
+      { text: 'How it works', href: '#how-it-works' },
+    ]}
+  />
+</Layout>

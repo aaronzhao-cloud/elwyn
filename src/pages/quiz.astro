@@ -1,0 +1,257 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import bank from '~/data/questions.json';
+
+const metadata = {
+  title: 'Career Fit Test',
+  description:
+    'Take the free 26-question career fit test. About 4 minutes. See your top career match free, then unlock the full report.',
+  robots: { index: true, follow: true },
+};
+---
+
+<Layout metadata={metadata}>
+  <section class="mx-auto max-w-3xl px-4 py-10 md:py-16">
+    <div id="quiz-root">
+      <div class="mb-6">
+        <div class="mb-2 flex items-center justify-between text-sm text-muted">
+          <span id="q-progress-text">Question 1</span>
+          <span id="q-progress-pct">0%</span>
+        </div>
+        <div class="h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+          <div id="q-progress-bar" class="h-full w-0 rounded-full bg-primary transition-all duration-300"></div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-10 dark:border-slate-700 dark:bg-slate-900">
+        <p id="q-hint" class="mb-3 text-sm font-semibold uppercase tracking-wide text-secondary"></p>
+        <h1 id="q-text" class="mb-8 text-2xl font-bold font-heading md:text-3xl"></h1>
+        <div id="q-options" class="grid gap-3"></div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <button id="q-back" type="button" class="btn btn-secondary" hidden>Back</button>
+        <button id="q-restart" type="button" class="ml-auto cursor-pointer text-sm text-muted underline hover:text-primary">
+          Start over
+        </button>
+      </div>
+
+      <div id="q-error" class="mt-6 hidden rounded-md bg-red-50 p-4 text-sm text-red-700 dark:bg-red-950/40 dark:text-red-300"></div>
+    </div>
+
+    <div id="quiz-done" class="hidden py-20 text-center">
+      <h1 class="mb-2 text-2xl font-bold">Scoring your answers…</h1>
+      <p class="text-muted">This takes a few seconds.</p>
+    </div>
+  </section>
+
+  <script is:inline id="quiz-bank" type="application/json" set:html={JSON.stringify(bank)}></script>
+
+  <script>
+    type BigQ = { id: string; trait: string; reverse: boolean; text: string };
+    type CareerQ = { id: string; text: string; options: Array<{ text: string; weights: Record<string, number> }> };
+    type Bank = {
+      scale: Array<{ value: number; label: string }>;
+      bigFivePerTrait: number;
+      careerPerSession: number;
+      bigfive: BigQ[];
+      career: CareerQ[];
+    };
+    type Question =
+      | { kind: 'likert'; id: string; text: string }
+      | { kind: 'career'; id: string; text: string; options: Array<{ text: string }> };
+    type Saved = { questions: Question[]; answers: Record<string, number>; index: number; startedAt: number };
+
+    const STORAGE_KEY = 'elwyn_quiz_v1';
+    const MAX_AGE_MS = 30 * 60 * 1000;
+
+    const bankEl = document.getElementById('quiz-bank');
+    if (!bankEl?.textContent) throw new Error('quiz bank missing');
+    const bank = JSON.parse(bankEl.textContent) as Bank;
+
+    const root = document.getElementById('quiz-root')!;
+    const done = document.getElementById('quiz-done')!;
+    const progressText = document.getElementById('q-progress-text')!;
+    const progressPct = document.getElementById('q-progress-pct')!;
+    const progressBar = document.getElementById('q-progress-bar')!;
+    const hintEl = document.getElementById('q-hint')!;
+    const textEl = document.getElementById('q-text')!;
+    const optionsEl = document.getElementById('q-options')!;
+    const backBtn = document.getElementById('q-back') as HTMLButtonElement;
+    const restartBtn = document.getElementById('q-restart') as HTMLButtonElement;
+    const errorEl = document.getElementById('q-error')!;
+
+    function shuffle<T>(arr: T[]): T[] {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    /** Draws a fresh balanced set: N Big Five items per trait + career questions, all shuffled. */
+    function buildSession(): Saved {
+      const byTrait: Record<string, BigQ[]> = {};
+      for (const q of bank.bigfive) (byTrait[q.trait] ||= []).push(q);
+
+      const bigPicked: Question[] = [];
+      for (const list of Object.values(byTrait)) {
+        for (const q of shuffle(list).slice(0, bank.bigFivePerTrait)) {
+          bigPicked.push({ kind: 'likert', id: q.id, text: q.text });
+        }
+      }
+      const careerPicked: Question[] = shuffle(bank.career)
+        .slice(0, bank.careerPerSession)
+        .map((q) => ({ kind: 'career', id: q.id, text: q.text, options: q.options.map((o) => ({ text: o.text })) }));
+
+      // Put all questions in random order, but start with a personality item.
+      const rest = shuffle([...bigPicked.slice(1), ...careerPicked]);
+      return { questions: [bigPicked[0], ...rest], answers: {}, index: 0, startedAt: Date.now() };
+    }
+
+    function load(): Saved {
+      try {
+        const raw = sessionStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const saved = JSON.parse(raw) as Saved;
+          if (saved?.questions?.length && Date.now() - saved.startedAt < MAX_AGE_MS) return saved;
+        }
+      } catch {
+        /* ignore corrupt storage */
+      }
+      return buildSession();
+    }
+
+    function save(state: Saved) {
+      try {
+        sessionStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {
+        /* storage may be unavailable in private mode */
+      }
+    }
+
+    let state: Saved = load();
+    let busy = false;
+
+    function showError(msg: string) {
+      errorEl.textContent = msg;
+      errorEl.classList.remove('hidden');
+    }
+    function clearError() {
+      errorEl.classList.add('hidden');
+    }
+
+    function render() {
+      clearError();
+      const q = state.questions[state.index];
+      const total = state.questions.length;
+      const answeredCount = Object.keys(state.answers).length;
+
+      progressText.textContent = `Question ${state.index + 1} of ${total}`;
+      const pct = Math.round((answeredCount / total) * 100);
+      progressPct.textContent = `${pct}%`;
+      progressBar.style.width = `${pct}%`;
+
+      backBtn.hidden = state.index === 0;
+      hintEl.textContent =
+        q.kind === 'likert'
+          ? 'How accurately does this describe you?'
+          : 'Pick the option that fits you best';
+      textEl.textContent = q.kind === 'likert' ? `"${q.text}"` : q.text;
+
+      optionsEl.innerHTML = '';
+      const current = state.answers[q.id];
+
+      const addOption = (label: string, value: number, sub?: string) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className =
+          'w-full cursor-pointer rounded-xl border px-4 py-3 text-left transition hover:border-primary hover:bg-primary/5 dark:hover:bg-primary/15 ' +
+          (current === value
+            ? 'border-primary bg-primary/10 font-semibold'
+            : 'border-gray-200 bg-white dark:border-slate-700 dark:bg-slate-900');
+        btn.setAttribute('aria-pressed', String(current === value));
+        if (sub) {
+          btn.innerHTML = `<span class="block">${label}</span><span class="mt-0.5 block text-sm font-normal text-muted">${sub}</span>`;
+        } else {
+          btn.textContent = label;
+        }
+        btn.addEventListener('click', () => choose(q.id, value));
+        optionsEl.appendChild(btn);
+      };
+
+      if (q.kind === 'likert') {
+        for (const s of bank.scale) addOption(s.label, s.value);
+      } else {
+        q.options.forEach((opt, i) => addOption(opt.text, i));
+      }
+      save(state);
+    }
+
+    function choose(id: string, value: number) {
+      if (busy) return;
+      state.answers[id] = value;
+      save(state);
+
+      const isLast = state.index === state.questions.length - 1;
+      if (isLast) {
+        void submit();
+        return;
+      }
+      state.index += 1;
+      render();
+    }
+
+    async function submit() {
+      busy = true;
+      const q = state.questions[state.index];
+      if (state.answers[q.id] === undefined) {
+        busy = false;
+        return;
+      }
+      root.classList.add('hidden');
+      done.classList.remove('hidden');
+
+      const answers = state.questions
+        .filter((x) => state.answers[x.id] !== undefined)
+        .map((x) => ({ id: x.id, v: state.answers[x.id] }));
+
+      try {
+        const res = await fetch('/api/quiz', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ answers }),
+        });
+        const data = (await res.json().catch(() => null)) as { token?: string; error?: string } | null;
+        if (!res.ok || !data?.token) {
+          throw new Error(data?.error || `http_${res.status}`);
+        }
+        sessionStorage.removeItem(STORAGE_KEY);
+        window.location.href = `/report/?token=${encodeURIComponent(data.token)}`;
+      } catch (err) {
+        busy = false;
+        done.classList.add('hidden');
+        root.classList.remove('hidden');
+        showError(
+          `Could not save your answers (${err instanceof Error ? err.message : 'network error'}). Please check your connection and pick the last option again.`
+        );
+      }
+    }
+
+    backBtn.addEventListener('click', () => {
+      if (state.index > 0) {
+        state.index -= 1;
+        render();
+      }
+    });
+
+    restartBtn.addEventListener('click', () => {
+      state = buildSession();
+      save(state);
+      render();
+    });
+
+    render();
+  </script>
+</Layout>

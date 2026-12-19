@@ -1,0 +1,72 @@
+import { json, type PageContext } from '../../_lib/http';
+
+async function verifyHmacHex(secret: string, body: string, provided: string): Promise<boolean> {
+  if (!provided) return false;
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, [
+    'sign',
+  ]);
+  const sig = await crypto.subtle.sign('HMAC', key, enc.encode(body));
+  const hex = [...new Uint8Array(sig)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  if (hex.length !== provided.length) return false;
+  let diff = 0;
+  for (let i = 0; i < hex.length; i++) diff |= hex.charCodeAt(i) ^ provided.charCodeAt(i);
+  return diff === 0;
+}
+
+interface CreemEvent {
+  eventType?: string;
+  type?: string;
+  object?: {
+    id?: string;
+    request_id?: string;
+    order?: { id?: string };
+    order_id?: string;
+    customer?: { email?: string };
+    metadata?: { token?: string };
+  };
+}
+
+/**
+ * POST /api/webhook/creem — Creem webhook.
+ * Verifies the `creem-signature` HMAC-SHA256 header, then marks the session paid on `checkout.completed`.
+ */
+export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
+  if (!env.DB || !env.CREEM_WEBHOOK_SECRET) return json({ error: 'not_configured' }, 500);
+
+  const raw = await request.text();
+  const signature = request.headers.get('creem-signature') || '';
+  const valid = await verifyHmacHex(env.CREEM_WEBHOOK_SECRET, raw, signature);
+  if (!valid) return json({ error: 'invalid_signature' }, 401);
+
+  let evt: CreemEvent;
+  try {
+    evt = JSON.parse(raw) as CreemEvent;
+  } catch {
+    return json({ error: 'bad_json' }, 400);
+  }
+
+  const type = evt.eventType || evt.type;
+  if (type === 'checkout.completed') {
+    const obj = evt.object || {};
+    const token = obj.metadata?.token || obj.request_id || '';
+    if (token) {
+      const email = obj.customer?.email ?? null;
+      const checkoutId = obj.id ?? null;
+      const orderId = obj.order?.id ?? obj.order_id ?? null;
+      await env.DB.prepare(
+        `UPDATE quiz_sessions
+            SET paid = 1,
+                paid_at = ?,
+                email = COALESCE(?, email),
+                creem_checkout_id = COALESCE(?, creem_checkout_id),
+                creem_order_id = COALESCE(?, creem_order_id)
+          WHERE id = ?`
+      )
+        .bind(new Date().toISOString(), email, checkoutId, orderId, token)
+        .run();
+    }
+  }
+
+  return json({ received: true });
+}

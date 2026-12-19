@@ -1,0 +1,101 @@
+{
+  "note": "Role profiles for the career-fit score. bigfive targets are 0-100 (O, C, E, A, N). riasec weights are relative interest from 0 to 1 across R (Realistic), I (Investigative), A (Artistic), S (Social), E (Enterprising), C (Conventional). Edit freely; the scoring code reads this file.",
+  "riasecLabels": {
+    "R": "Realistic — hands-on, tools, things",
+    "I": "Investigative — analysis, ideas, problem-solving",
+    "A": "Artistic — creativity, design, expression",
+    "S": "Social — helping, teaching, people",
+    "E": "Enterprising — leading, persuading, selling",
+    "C": "Conventional — order, data, process"
+  },
+  "roles": [
+    {
+      "id": "backend-developer",
+      "title": "Backend Developer",
+      "riasec": { "R": 0.4, "I": 1.0, "A": 0.15, "S": 0.2, "E": 0.25, "C": 0.6 },
+      "bigfive": { "O": 65, "C": 72, "E": 35, "A": 45, "N": 35 },
+      "work": "Builds APIs, services and data models that power products.",
+      "watchOut": "Long solo debugging sessions — steady focus and patience for detail matter."
+    },
+    {
+      "id": "frontend-developer",
+      "title": "Frontend Developer",
+      "riasec": { "R": 0.45, "I": 0.65, "A": 0.85, "S": 0.3, "E": 0.25, "C": 0.45 },
+      "bigfive": { "O": 78, "C": 62, "E": 45, "A": 55, "N": 40 },
+      "work": "Turns designs into fast, accessible interfaces people use every day.",
+      "watchOut": "Frequent context switching between design, code and feedback."
+    },
+    {
+      "id": "data-analyst",
+      "title": "Data Analyst",
+      "riasec": { "R": 0.2, "I": 0.9, "A": 0.15, "S": 0.4, "E": 0.35, "C": 0.8 },
+      "bigfive": { "O": 58, "C": 76, "E": 40, "A": 50, "N": 35 },
+      "work": "Turns raw numbers into clear answers and dashboards for decisions.",
+      "watchOut": "Lots of data cleanup and stakeholder questions — precision matters."
+    },
+    {
+      "id": "data-scientist",
+      "title": "Data Scientist / ML Engineer",
+      "riasec": { "R": 0.3, "I": 1.0, "A": 0.35, "S": 0.2, "E": 0.3, "C": 0.55 },
+      "bigfive": { "O": 80, "C": 68, "E": 35, "A": 45, "N": 35 },
+      "work": "Builds models and experiments to predict, classify and explain.",
+      "watchOut": "Uncertain results and plenty of maths — comfort with ambiguity is required."
+    },
+    {
+      "id": "devops-engineer",
+      "title": "DevOps / SRE Engineer",
+      "riasec": { "R": 0.75, "I": 0.8, "A": 0.15, "S": 0.25, "E": 0.3, "C": 0.75 },
+      "bigfive": { "O": 55, "C": 80, "E": 38, "A": 45, "N": 28 },
+      "work": "Keeps systems reliable with automation, monitoring and incident fixes.",
+      "watchOut": "On-call pressure and fast incident response."
+    },
+    {
+      "id": "qa-engineer",
+      "title": "QA / Test Engineer",
+      "riasec": { "R": 0.55, "I": 0.6, "A": 0.15, "S": 0.35, "E": 0.2, "C": 0.85 },
+      "bigfive": { "O": 48, "C": 80, "E": 40, "A": 55, "N": 38 },
+      "work": "Finds what breaks before users do and keeps quality predictable.",
+      "watchOut": "Repetitive checks — patience and systematic habits matter."
+    },
+    {
+      "id": "product-manager",
+      "title": "Product Manager",
+      "riasec": { "R": 0.1, "I": 0.6, "A": 0.35, "S": 0.65, "E": 0.95, "C": 0.55 },
+      "bigfive": { "O": 68, "C": 65, "E": 72, "A": 62, "N": 30 },
+      "work": "Decides what to build next and aligns design, tech and business.",
+      "watchOut": "Constant meetings and competing priorities — you need a thick skin."
+    },
+    {
+      "id": "ux-designer",
+      "title": "UX / UI Designer",
+      "riasec": { "R": 0.2, "I": 0.5, "A": 1.0, "S": 0.55, "E": 0.45, "C": 0.3 },
+      "bigfive": { "O": 85, "C": 52, "E": 52, "A": 62, "N": 45 },
+      "work": "Researches user needs and designs flows and interfaces that feel easy.",
+      "watchOut": "Subjective feedback rounds — you need to defend and revise ideas."
+    },
+    {
+      "id": "tech-support",
+      "title": "Technical Support / Customer Success Engineer",
+      "riasec": { "R": 0.55, "I": 0.5, "A": 0.15, "S": 0.95, "E": 0.45, "C": 0.55 },
+      "bigfive": { "O": 45, "C": 62, "E": 62, "A": 76, "N": 30 },
+      "work": "Helps customers solve technical problems and get value from the product.",
+      "watchOut": "Repetitive tickets and emotional conversations — patience is key."
+    },
+    {
+      "id": "security-engineer",
+      "title": "Security Engineer",
+      "riasec": { "R": 0.65, "I": 0.9, "A": 0.15, "S": 0.2, "E": 0.3, "C": 0.75 },
+      "bigfive": { "O": 65, "C": 82, "E": 35, "A": 38, "N": 30 },
+      "work": "Finds and closes weaknesses before attackers do.",
+      "watchOut": "Must stay current — attention to detail is non-negotiable."
+    },
+    {
+      "id": "engineering-manager",
+      "title": "Engineering Manager",
+      "riasec": { "R": 0.15, "I": 0.4, "A": 0.25, "S": 0.8, "E": 0.9, "C": 0.6 },
+      "bigfive": { "O": 55, "C": 70, "E": 72, "A": 72, "N": 25 },
+      "work": "Grows a team of engineers and keeps delivery healthy.",
+      "watchOut": "Less time writing code — plenty of people problems."
+    }
+  ]
+}

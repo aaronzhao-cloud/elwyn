@@ -1,0 +1,192 @@
+import questions from '../../src/data/questions.json';
+import jobs from '../../src/data/jobs.json';
+
+export type Trait = 'O' | 'C' | 'E' | 'A' | 'N';
+export type RiasecCode = 'R' | 'I' | 'A' | 'S' | 'E' | 'C';
+
+export const TRAITS: Trait[] = ['O', 'C', 'E', 'A', 'N'];
+export const RIASEC_CODES: RiasecCode[] = ['R', 'I', 'A', 'S', 'E', 'C'];
+
+export const TRAIT_INFO: Record<Trait, { name: string; high: string; low: string; tip: string }> = {
+  O: {
+    name: 'Openness',
+    high: 'curious, imaginative and open to new ideas',
+    low: 'practical, grounded and prefers proven ways',
+    tip: 'pick one small side project in a new area and finish it.',
+  },
+  C: {
+    name: 'Conscientiousness',
+    high: 'organised, dependable and follows through',
+    low: 'flexible and spontaneous, less bound by routine',
+    tip: 'use a simple weekly plan and track deadlines until follow-through becomes automatic.',
+  },
+  E: {
+    name: 'Extraversion',
+    high: 'energised by people and conversation',
+    low: 'comfortable working quietly and independently',
+    tip: 'speak up once in every meeting and give a short update to your team each week.',
+  },
+  A: {
+    name: 'Agreeableness',
+    high: 'cooperative, empathetic and team-oriented',
+    low: 'direct, tough-minded and willing to challenge others',
+    tip: 'practise active listening and ask a teammate for feedback on how you handle disagreement.',
+  },
+  N: {
+    name: 'Emotional reactivity',
+    high: 'quick to feel pressure and alert to risks',
+    low: 'calm and steady under pressure',
+    tip: 'protect sleep and exercise, and break big tasks into small steps to keep stress manageable.',
+  },
+};
+
+export interface QuizAnswer {
+  id: string;
+  v: number;
+}
+
+export interface Scores {
+  bigfive: Record<Trait, number>;
+  riasec: Record<RiasecCode, number>;
+  answered: { bigfive: number; career: number };
+}
+
+export interface RankedRole {
+  id: string;
+  title: string;
+  fit: number;
+  riasecFit: number;
+  traitFit: number;
+  work: string;
+  watchOut: string;
+  bigfive: Record<Trait, number>;
+  riasec: Record<RiasecCode, number>;
+}
+
+const bigfiveBank = questions.bigfive as Array<{ id: string; trait: Trait; reverse: boolean; text: string }>;
+const careerBank = questions.career as Array<{
+  id: string;
+  text: string;
+  options: Array<{ text: string; weights: Partial<Record<RiasecCode, number>> }>;
+}>;
+const roles = jobs.roles as Array<{
+  id: string;
+  title: string;
+  riasec: Record<RiasecCode, number>;
+  bigfive: Record<Trait, number>;
+  work: string;
+  watchOut: string;
+}>;
+
+/** Keeps only answers whose id exists in the question bank and whose value is in range. */
+export function cleanAnswers(input: unknown): QuizAnswer[] {
+  if (!Array.isArray(input)) return [];
+  const out: QuizAnswer[] = [];
+  const seen = new Set<string>();
+  for (const raw of input) {
+    if (!raw || typeof raw !== 'object') continue;
+    const id = String((raw as { id?: unknown }).id ?? '');
+    const v = Number((raw as { v?: unknown }).v);
+    if (!id || seen.has(id) || !Number.isFinite(v)) continue;
+    const bq = bigfiveBank.find((q) => q.id === id);
+    if (bq) {
+      if (Number.isInteger(v) && v >= 1 && v <= 5) {
+        seen.add(id);
+        out.push({ id, v });
+      }
+      continue;
+    }
+    const cq = careerBank.find((q) => q.id === id);
+    if (cq) {
+      if (Number.isInteger(v) && v >= 0 && v < cq.options.length) {
+        seen.add(id);
+        out.push({ id, v });
+      }
+    }
+  }
+  return out;
+}
+
+export function scoreAnswers(answers: QuizAnswer[]): Scores {
+  const buckets: Record<Trait, number[]> = { O: [], C: [], E: [], A: [], N: [] };
+  const ri: Record<RiasecCode, number> = { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 };
+  let bigCount = 0;
+  let careerCount = 0;
+
+  for (const ans of answers) {
+    const bq = bigfiveBank.find((q) => q.id === ans.id);
+    if (bq) {
+      const adjusted = bq.reverse ? 6 - ans.v : ans.v;
+      buckets[bq.trait].push(adjusted);
+      bigCount++;
+      continue;
+    }
+    const cq = careerBank.find((q) => q.id === ans.id);
+    if (cq) {
+      const opt = cq.options[ans.v];
+      if (opt?.weights) {
+        for (const [code, w] of Object.entries(opt.weights)) {
+          ri[code as RiasecCode] += Number(w) || 0;
+        }
+      }
+      careerCount++;
+    }
+  }
+
+  const bigfive = {} as Record<Trait, number>;
+  for (const t of TRAITS) {
+    const vals = buckets[t];
+    // Traits with no answers fall back to the neutral mid-point (50).
+    if (!vals.length) {
+      bigfive[t] = 50;
+      continue;
+    }
+    const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+    bigfive[t] = Math.round(((mean - 1) / 4) * 100);
+  }
+
+  const maxPerCode = Math.max(1, careerCount * 2);
+  const riasec = {} as Record<RiasecCode, number>;
+  for (const c of RIASEC_CODES) {
+    riasec[c] = Math.round(Math.min(100, (ri[c] / maxPerCode) * 100));
+  }
+
+  return { bigfive, riasec, answered: { bigfive: bigCount, career: careerCount } };
+}
+
+function cosine(a: Record<string, number>, b: Record<string, number>, keys: string[]): number {
+  let dot = 0;
+  let na = 0;
+  let nb = 0;
+  for (const k of keys) {
+    const x = a[k] || 0;
+    const y = b[k] || 0;
+    dot += x * y;
+    na += x * x;
+    nb += y * y;
+  }
+  if (!na || !nb) return 0;
+  return dot / (Math.sqrt(na) * Math.sqrt(nb));
+}
+
+const TRAIT_WEIGHT: Record<Trait, number> = { O: 0.15, C: 0.25, E: 0.15, A: 0.15, N: 0.3 };
+
+/** Ranks every role from 0-100: 55% interest (RIASEC) similarity + 45% trait closeness. */
+export function rankRoles(scores: Scores): RankedRole[] {
+  const ranked = roles.map((role) => {
+    const riasecFit = cosine(scores.riasec, role.riasec, RIASEC_CODES);
+    let traitFit = 0;
+    for (const t of TRAITS) {
+      const closeness = 1 - Math.abs(scores.bigfive[t] - role.bigfive[t]) / 100;
+      traitFit += TRAIT_WEIGHT[t] * Math.max(0, closeness);
+    }
+    const fit = Math.round(100 * (0.55 * riasecFit + 0.45 * traitFit));
+    return {
+      ...role,
+      fit,
+      riasecFit: Math.round(riasecFit * 100),
+      traitFit: Math.round(traitFit * 100),
+    };
+  });
+  return ranked.sort((a, b) => b.fit - a.fit);
+}

@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "note": "Edit this file to change the quiz. bigfive items are public-domain IPIP items (Goldberg, 1992): https://ipip.ori.org/New_IPIP-50-item-scale.htm . trait = E (Extraversion), A (Agreeableness), C (Conscientiousness), N (Neuroticism), O (Openness). reverse=true means the answer is flipped (6 - value) before scoring. Each quiz session randomly picks bigFivePerTrait items per trait and shuffles the order.",
+  "scale": [
+    {
+      "value": 1,
+      "label": "Strongly disagree"
+    },
+    {
+      "value": 2,
+      "label": "Disagree"
+    },
+    {
+      "value": 3,
+      "label": "Neutral"
+    },
+    {
+      "value": 4,
+      "label": "Agree"
+    },
+    {
+      "value": 5,
+      "label": "Strongly agree"
+    }
+  ],
+  "bigFivePerTrait": 4,
+  "careerPerSession": 6,
+  "bigfive": [
+    {
+      "id": "e1",
+      "trait": "E",
+      "reverse": false,
+      "text": "I am the life of the party."
+    },
+    {
+      "id": "a1",
+      "trait": "A",
+      "reverse": true,
+      "text": "I feel little concern for others."
+    },
+    {
+      "id": "c1",
+      "trait": "C",
+      "reverse": false,
+      "text": "I am always prepared."
+    },
+    {
+      "id": "n1",
+      "trait": "N",
+      "reverse": false,
+      "text": "I get stressed out easily."
+    },
+    {
+      "id": "o1",
+      "trait": "O",
+      "reverse": false,
+      "text": "I have a rich vocabulary."
+    },
+    {
+      "id": "e2",
+      "trait": "E",
+      "reverse": true,
+      "text": "I don't talk a lot."
+    },
+    {
+      "id": "a2",
+      "trait": "A",
+      "reverse": false,
+      "text": "I am interested in people."
+    },
+    {
+      "id": "c2",
+      "trait": "C",
+      "reverse": true,
+      "text": "I leave my belongings around."
+    },
+    {
+      "id": "n2",
+      "trait": "N",
+      "reverse": true,
+      "text": "I am relaxed most of the time."
+    },
+    {
+      "id": "o2",
+      "trait": "O",
+      "reverse": true,
+      "text": "I have difficulty understanding abstract ideas."
+    },
+    {
+      "id": "e3",
+      "trait": "E",
+      "reverse": false,
+      "text": "I feel comfortable around people."
+    },
+    {
+      "id": "a3",
+      "trait": "A",
+      "reverse": true,
+      "text": "I insult people."
+    },
+    {
+      "id": "c3",
+      "trait": "C",
+      "reverse": false,
+      "text": "I pay attention to details."
+    },
+    {
+      "id": "n3",
+      "trait": "N",
+      "reverse": false,
+      "text": "I worry about things."
+    },
+    {
+      "id": "o3",
+      "trait": "O",
+      "reverse": false,
+      "text": "I have a vivid imagination."
+    },
+    {
+      "id": "e4",
+      "trait": "E",
+      "reverse": true,
+      "text": "I keep in the background."
+    },
+    {
+      "id": "a4",
+      "trait": "A",
+      "reverse": false,
+      "text": "I sympathize with others' feelings."
+    },
+    {
+      "id": "c4",
+      "trait": "C",
+      "reverse": true,
+      "text": "I make a mess of things."
+    },
+    {
+      "id": "n4",
+      "trait": "N",
+      "reverse": true,
+      "text": "I seldom feel blue."
+    },
+    {
+      "id": "o4",
+      "trait": "O",
+      "reverse": true,
+      "text": "I am not interested in abstract ideas."
+    },
+    {
+      "id": "e5",
+      "trait": "E",
+      "reverse": false,
+      "text": "I start conversations."
+    },
+    {
+      "id": "a5",
+      "trait": "A",
+      "reverse": true,
+      "text": "I am not interested in other people's problems."
+    },
+    {
+      "id": "c5",
+      "trait": "C",
+      "reverse": false,
+      "text": "I get chores done right away."
+    },
+    {
+      "id": "n5",
+      "trait": "N",
+      "reverse": false,
+      "text": "I am easily disturbed."
+    },
+    {
+      "id": "o5",
+      "trait": "O",
+      "reverse": false,
+      "text": "I have excellent ideas."
+    },
+    {
+      "id": "e6",
+      "trait": "E",
+      "reverse": true,
+      "text": "I have little to say."
+    },
+    {
+      "id": "a6",
+      "trait": "A",
+      "reverse": false,
+      "text": "I have a soft heart."
+    },
+    {
+      "id": "c6",
+      "trait": "C",
+      "reverse": true,
+      "text": "I often forget to put things back in their proper place."
+    },
+    {
+      "id": "n6",
+      "trait": "N",
+      "reverse": false,
+      "text": "I get upset easily."
+    },
+    {
+      "id": "o6",
+      "trait": "O",
+      "reverse": true,
+      "text": "I do not have a good imagination."
+    },
+    {
+      "id": "e7",
+      "trait": "E",
+      "reverse": false,
+      "text": "I talk to a lot of different people at parties."
+    },
+    {
+      "id": "a7",
+      "trait": "A",
+      "reverse": true,
+      "text": "I am not really interested in others."
+    },
+    {
+      "id": "c7",
+      "trait": "C",
+      "reverse": false,
+      "text": "I like order."
+    },
+    {
+      "id": "n7",
+      "trait": "N",
+      "reverse": false,
+      "text": "I change my mood a lot."
+    },
+    {
+      "id": "o7",
+      "trait": "O",
+      "reverse": false,
+      "text": "I am quick to understand things."
+    },
+    {
+      "id": "e8",
+      "trait": "E",
+      "reverse": true,
+      "text": "I don't like to draw attention to myself."
+    },
+    {
+      "id": "a8",
+      "trait": "A",
+      "reverse": false,
+      "text": "I take time out for others."
+    },
+    {
+      "id": "c8",
+      "trait": "C",
+      "reverse": true,
+      "text": "I shirk my duties."
+    },
+    {
+      "id": "n8",
+      "trait": "N",
+      "reverse": false,
+      "text": "I have frequent mood swings."
+    },
+    {
+      "id": "o8",
+      "trait": "O",
+      "reverse": false,
+      "text": "I use difficult words."
+    },
+    {
+      "id": "e9",
+      "trait": "E",
+      "reverse": false,
+      "text": "I don't mind being the center of attention."
+    },
+    {
+      "id": "a9",
+      "trait": "A",
+      "reverse": false,
+      "text": "I feel others' emotions."
+    },
+    {
+      "id": "c9",
+      "trait": "C",
+      "reverse": false,
+      "text": "I follow a schedule."
+    },
+    {
+      "id": "n9",
+      "trait": "N",
+      "reverse": false,
+      "text": "I get irritated easily."
+    },
+    {
+      "id": "o9",
+      "trait": "O",
+      "reverse": false,
+      "text": "I spend time reflecting on things."
+    },
+    {
+      "id": "e10",
+      "trait": "E",
+      "reverse": true,
+      "text": "I am quiet around strangers."
+    },
+    {
+      "id": "a10",
+      "trait": "A",
+      "reverse": false,
+      "text": "I make people feel at ease."
+    },
+    {
+      "id": "c10",
+      "trait": "C",
+      "reverse": false,
+      "text": "I am exacting in my work."
+    },
+    {
+      "id": "n10",
+      "trait": "N",
+      "reverse": false,
+      "text": "I often feel blue."
+    },
+    {
+      "id": "o10",
+      "trait": "O",
+      "reverse": false,
+      "text": "I am full of ideas."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Which task would you enjoy most on a typical workday?",
+      "options": [
+        {
+          "text": "Fixing a broken system or building something that works",
+          "weights": {
+            "R": 2,
+            "I": 1
+          }
+        },
+        {
+          "text": "Digging into data to find a pattern",
+          "weights": {
+            "I": 2
+          }
+        },
+        {
+          "text": "Designing something original, like an interface or a visual",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "text": "Helping someone understand and solve a problem",
+          "weights": {
+            "S": 2
+          }
+        },
+        {
+          "text": "Pitching an idea or leading a project",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "text": "Organising information into clear steps and checklists",
+          "weights": {
+            "C": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Which result makes you feel most proud at work?",
+      "options": [
+        {
+          "text": "A hard problem solved",
+          "weights": {
+            "I": 2,
+            "R": 1
+          }
+        },
+        {
+          "text": "Something people find beautiful or delightful",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "text": "Someone I helped grow or succeed",
+          "weights": {
+            "S": 2
+          }
+        },
+        {
+          "text": "A deal closed or a decision won",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "text": "A project delivered on time with no loose ends",
+          "weights": {
+            "C": 2
+          }
+        },
+        {
+          "text": "Something that works smoothly, built with my own hands",
+          "weights": {
+            "R": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "In a team, which role do you naturally take?",
+      "options": [
+        {
+          "text": "The specialist who goes deep on the hard part",
+          "weights": {
+            "I": 2
+          }
+        },
+        {
+          "text": "The planner who keeps everything on track",
+          "weights": {
+            "C": 2
+          }
+        },
+        {
+          "text": "The persuader who pushes decisions forward",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "text": "The listener who keeps people connected",
+          "weights": {
+            "S": 2
+          }
+        },
+        {
+          "text": "The idea person who brings a fresh angle",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "text": "The doer who gets the practical work done",
+          "weights": {
+            "R": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Which environment would you rather work in?",
+      "options": [
+        {
+          "text": "A quiet space where I can focus for long stretches",
+          "weights": {
+            "I": 1.5,
+            "C": 0.5
+          }
+        },
+        {
+          "text": "A hands-on setting with tools and systems",
+          "weights": {
+            "R": 2
+          }
+        },
+        {
+          "text": "A studio where ideas are shaped visually",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "text": "A team where I talk to people all day",
+          "weights": {
+            "S": 1.5,
+            "E": 0.5
+          }
+        },
+        {
+          "text": "A fast-paced place with targets and competition",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "text": "A structured place with clear rules and schedules",
+          "weights": {
+            "C": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Which kind of learning do you enjoy most?",
+      "options": [
+        {
+          "text": "Diving deep into a technical topic",
+          "weights": {
+            "I": 2
+          }
+        },
+        {
+          "text": "Practising a practical skill until I master it",
+          "weights": {
+            "R": 2
+          }
+        },
+        {
+          "text": "Exploring creative ideas and design",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "text": "Understanding people and what makes them tick",
+          "weights": {
+            "S": 2
+          }
+        },
+        {
+          "text": "Leading discussions and persuading others",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "text": "Mastering clear, reliable processes",
+          "weights": {
+            "C": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Which work outcome would you trade a higher salary for?",
+      "options": [
+        {
+          "text": "Solving difficult problems",
+          "weights": {
+            "I": 2
+          }
+        },
+        {
+          "text": "Building something tangible",
+          "weights": {
+            "R": 2
+          }
+        },
+        {
+          "text": "Creative freedom",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "text": "Helping people",
+          "weights": {
+            "S": 2
+          }
+        },
+        {
+          "text": "Influence and recognition",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "text": "Stability and order",
+          "weights": {
+            "C": 2
+          }
+        }
+      ]
+    }
+  ]
+}
