@@ -25,7 +25,7 @@ Because the report is a digital product delivered immediately, all sales are fin
 - a technical fault prevents you from reading your report, or
 - you were charged twice.
 
-In those cases, email **hello@elwyn.app** within 14 days of purchase with your report link or Creem order ID and we will fix it or refund you.
+In those cases, email **support@elwyn.app** within 14 days of purchase with your report link or Creem order ID and we will fix it or refund you.
 
 ## Your report link
 

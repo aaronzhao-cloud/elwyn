@@ -133,6 +133,16 @@ const metadata = {
 
     let state: Saved = load();
     let busy = false;
+    let startedTracked = false;
+
+    function track(name: string, params?: Record<string, unknown>) {
+      try {
+        const g = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
+        if (typeof g === 'function') g('event', name, params || {});
+      } catch {
+        /* ignore */
+      }
+    }
 
     function showError(msg: string) {
       errorEl.textContent = msg;
@@ -191,6 +201,10 @@ const metadata = {
 
     function choose(id: string, value: number) {
       if (busy) return;
+      if (!startedTracked) {
+        startedTracked = true;
+        track('quiz_start');
+      }
       state.answers[id] = value;
       save(state);
 
@@ -227,6 +241,7 @@ const metadata = {
         if (!res.ok || !data?.token) {
           throw new Error(data?.error || `http_${res.status}`);
         }
+        track('quiz_complete', { questions: state.questions.length });
         sessionStorage.removeItem(STORAGE_KEY);
         window.location.href = `/report/?token=${encodeURIComponent(data.token)}`;
       } catch (err) {

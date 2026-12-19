@@ -23,11 +23,11 @@ We do not run advertising trackers and do not sell your data.
 
 ## How long we keep it
 
-Your answers and report are kept so your report link keeps working. You can ask us to delete your session and report at any time by emailing **hello@elwyn.app** with your report link.
+Your answers and report are kept so your report link keeps working. You can ask us to delete your session and report at any time by emailing **support@elwyn.app** with your report link.
 
 ## Your choices
 
-You can request a copy or deletion of the data linked to your report link by emailing **hello@elwyn.app**. We reply within a reasonable time, normally within 7 days.
+You can request a copy or deletion of the data linked to your report link by emailing **support@elwyn.app**. We reply within a reasonable time, normally within 7 days.
 
 ## Third parties
 

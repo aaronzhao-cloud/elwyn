@@ -44,6 +44,16 @@ const metadata = {
     const params = new URLSearchParams(window.location.search);
     const token = params.get('token') || '';
     const justPaid = params.get('paid') === '1';
+    let reportViewTracked = false;
+
+    function track(name: string, params?: Record<string, unknown>) {
+      try {
+        const g = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
+        if (typeof g === 'function') g('event', name, params || {});
+      } catch {
+        /* ignore */
+      }
+    }
 
     function showError(msg: string) {
       loadingEl.classList.add('hidden');
@@ -141,6 +151,10 @@ const metadata = {
       errorEl.classList.add('hidden');
       bodyEl.classList.remove('hidden');
 
+      if (!reportViewTracked) {
+        reportViewTracked = true;
+        track(paid ? 'report_paid_view' : 'report_preview_view');
+      }
       const btn = document.getElementById('unlock-btn') as HTMLButtonElement | null;
       if (btn) btn.addEventListener('click', () => void startCheckout(btn));
     }
@@ -247,6 +261,7 @@ const metadata = {
     }
 
     async function startCheckout(btn: HTMLButtonElement) {
+      track('begin_checkout', { value: 9.9, currency: 'USD' });
       const msg = document.getElementById('checkout-msg');
       btn.disabled = true;
       const label = btn.textContent;

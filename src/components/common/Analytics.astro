@@ -1,7 +1,8 @@
 ---
 import { ANALYTICS } from 'astrowind:config';
 
-const id = ANALYTICS?.vendors?.googleAnalytics?.id ? String(ANALYTICS.vendors.googleAnalytics.id) : '';
+const configId = ANALYTICS?.vendors?.googleAnalytics?.id ? String(ANALYTICS.vendors.googleAnalytics.id) : '';
+const id = ((import.meta.env.PUBLIC_GA_ID as string | undefined) || configId || '').trim();
 const partytown = !!ANALYTICS?.vendors?.googleAnalytics?.partytown;
 const scriptType = partytown ? 'text/partytown' : undefined;
 ---
