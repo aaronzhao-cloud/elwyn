@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Test di idoneità alla carriera",
+  "navTitle": "Adatta alla carriera",
+  "tagline": "Trova la carriera che fa davvero al caso tuo",
+  "metaDescription": "Test di idoneità professionale gratuito di 56 domande utilizzando la personalità dei Big Five e gli interessi RIASEC. Guarda gratuitamente la tua partita migliore in carriera; sblocca il rapporto completo per $ 9,90.",
+  "resultLabel": "La tua partita migliore",
+  "resultMeta": "Codice Olanda (interessi)",
+  "barsTitle": "I tuoi punteggi",
+  "disclaimer": "Questo rapporto è uno strumento di auto-riflessione costruito a partire dalle tue risposte. Non è una diagnosi psicologica e il punteggio di una partita non è una promessa di successo lavorativo.",
+  "locked": [
+    "Le prime 3 corrispondenze di ruolo in tutti i dettagli",
+    "I tuoi punti di forza e le tue lacune per ogni ruolo",
+    "Un piano d'azione di 90 giorni",
+    "Un PDF pulito che puoi conservare"
+  ],
+  "intro": [
+    "Dovresti cambiare lavoro o restare? Il Career Fit Test combina un profilo della personalità Big Five con una valutazione degli interessi RIASEC per mostrare quali tipi di lavoro si adattano al modo in cui ti piace pensare e lavorare.",
+    "Rispondi a 56 domande rapide, vedi gratuitamente i tuoi migliori abbinamenti in carriera e puoi sbloccare il rapporto completo con i tuoi 3 ruoli principali, le lacune da colmare e un piano d'azione di 90 giorni per $ 9,90 - una volta, senza abbonamento."
+  ],
+  "highlights": [
+    "Personalità: apertura, coscienziosità, estroversione, gradevolezza e reattività emotiva, da elementi IPIP Big Five di pubblico dominio",
+    "Interessi: sei aree RIASEC: realistico, investigativo, artistico, sociale, intraprendente e convenzionale",
+    "Punteggi corrispondenti per 26 ruoli tra tecnologia, sanità, istruzione, affari, diritto e lavoro creativo",
+    "Un codice Olanda (tre lettere) e il tuo ruolo principale gratis"
+  ],
+  "faq": [
+    {
+      "q": "Si tratta di un vero test psicologico?",
+      "a": "Utilizza elementi IPIP Big Five di dominio pubblico e un semplice modello di corrispondenza ispirato al framework RIASEC. È uno strumento di auto-riflessione, non una valutazione clinica o una garanzia di lavoro."
+    },
+    {
+      "q": "Quanto tempo ci vuole?",
+      "a": "Circa 8 minuti. 56 domande, una per schermata, e puoi tornare indietro in qualsiasi momento."
+    },
+    {
+      "q": "Ogni volta vengono poste le stesse domande?",
+      "a": "No. Ogni visita disegna una nuova serie di elementi di personalità e interesse e mescola l'ordine, quindi il test rimane aggiornato se lo ripeti."
+    },
+    {
+      "q": "Cosa è gratuito e cosa è a pagamento?",
+      "a": "Gratuito: le tue barre del punteggio, il tuo codice Olanda e la tua partita migliore in carriera. A pagamento ($ 9,90, una volta): primi 3 ruoli in dettaglio, lacune e un piano di 90 giorni."
+    },
+    {
+      "q": "Ho bisogno di un account o di un'e-mail?",
+      "a": "Nessun account necessario. Le tue risposte sono collegate a un collegamento al rapporto privato. Il pagamento è gestito da Creem."
+    },
+    {
+      "q": "Posso ottenere un rimborso?",
+      "a": "Se il rapporto non viene caricato o qualcosa non funziona, contatta support@elwyn.app e sistemeremo la situazione. Consulta la pagina Termini per i dettagli."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Inlärningsstilstest",
+  "navTitle": "Inlärningsstil",
+  "tagline": "Se hur du enklast tar in ny information",
+  "metaDescription": "Gratis 20-frågor inlärningsstilstest för elever och föräldrar. Hitta ditt föredragna sätt att studera, lås sedan upp tips och studiestrategier för $7,90.",
+  "resultLabel": "Din inlärningspreferens",
+  "resultMeta": "En av fyra studiepreferenser",
+  "barsTitle": "Dina fyra preferenser",
+  "disclaimer": "Denna rapport beskriver studiepreferenser, inte förmågor. Forskning bevisar inte att matchning av undervisning till en stil höjer betyg – använd det som ett sätt att variera hur du studerar, inte som en gräns.",
+  "locked": [
+    "Din huvudsakliga inlärningspreferens och hur den visar sig i klassen",
+    "Studera tekniker som passar hur du lär dig",
+    "Hur man reviderar utan att förlora tid på metoder som inte passar dig",
+    "Vad du ska prova om ditt vanliga tillvägagångssätt slutar fungera",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Vissa människor kommer ihåg ett diagram, andra en podcast, andra en sida med anteckningar eller att göra saken själva. Detta test med 20 frågor visar vilka sätt att ta in information som känns mest naturliga för dig - visuellt, lyssnande, läsning eller praktiskt.",
+    "Den är skriven för elever och föräldrar som vill ha effektivare studievanor. Se din huvudsakliga preferens gratis; lås upp hela guiden med studietekniker för $7,90."
+  ],
+  "highlights": [
+    "Visuellt — diagram, diagram, färg och visuella detaljer",
+    "Lyssna — föreläsningar, diskussion och att förklara högt",
+    "Läsa & skriva — anteckningar, sammanfattningar och skriftliga guider",
+    "Hands-on — gör det, övar och lär genom att försöka"
+  ],
+  "faq": [
+    {
+      "q": "Är detta vetenskapligt bevisat för att förbättra betyg?",
+      "a": "Nej. Forskning visar inte att att lära människor i deras föredragna stil ger resultat. Det som hjälper är att aktivt träna och matcha varje uppgift till rätt metod – det här testet är en startpunkt för att utforska vad som känns lättare för dig."
+    },
+    {
+      "q": "Är det för barn eller vuxna?",
+      "a": "Utlåtandena är skrivna på vanlig engelska och passar äldre elever och vuxna bäst. Yngre elever kan svara på dem med hjälp av en förälder."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din huvudsakliga inlärningspreferens och dina fyra poängstaplar. Betalt ($7,90, en gång): studera tekniker för dina önskemål, hur man kombinerar stilar och vad man ska prova när en metod slutar fungera."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visuellt"
+    },
+    {
+      "key": "listening",
+      "name": "Lyssnar"
+    },
+    {
+      "key": "reading",
+      "name": "Läsa & skriva"
+    },
+    {
+      "key": "handson",
+      "name": "Hands-on"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Jag minns saker bättre när jag ser dem i ett diagram eller diagram."
+    },
+    {
+      "id": "v2",
+      "text": "Jag föreställer mig saker i mitt huvud när någon förklarar dem."
+    },
+    {
+      "id": "v3",
+      "text": "Jag föredrar instruktioner med bilder eller skärmdumpar."
+    },
+    {
+      "id": "v4",
+      "text": "En färgglad tankekarta hjälper mig att organisera idéer."
+    },
+    {
+      "id": "v5",
+      "text": "Jag märker snabbt layout och visuella detaljer."
+    },
+    {
+      "id": "l1",
+      "text": "Jag minns det jag hörde på en föreläsning eller podcast bättre än vad jag läste."
+    },
+    {
+      "id": "l2",
+      "text": "Jag förstår nya idéer bättre när någon förklarar dem högt."
+    },
+    {
+      "id": "l3",
+      "text": "Jag gillar att prata igenom ett problem för att reda ut det."
+    },
+    {
+      "id": "l4",
+      "text": "Jag minns sångtexter eller klirrar lätt."
+    },
+    {
+      "id": "l5",
+      "text": "Att läsa högt hjälper mig att komma ihåg vad jag studerar."
+    },
+    {
+      "id": "r1",
+      "text": "Jag lär mig bäst genom att läsa tydliga anteckningar eller en välskriven guide."
+    },
+    {
+      "id": "r2",
+      "text": "Jag gillar att skriva sammanfattningar med mina egna ord när jag pluggar."
+    },
+    {
+      "id": "r3",
+      "text": "Jag minns information bättre efter att ha skrivit ner den."
+    },
+    {
+      "id": "r4",
+      "text": "Jag föredrar skriftliga instruktioner framför en video."
+    },
+    {
+      "id": "r5",
+      "text": "Jag antecknar i hela meningar snarare än teckningar."
+    },
+    {
+      "id": "k1",
+      "text": "Jag lär mig bäst genom att prova saker själv."
+    },
+    {
+      "id": "k2",
+      "text": "Jag förstår något när jag har byggt eller gjort det en gång."
+    },
+    {
+      "id": "k3",
+      "text": "Jag föredrar en praktisk demo framför en lång förklaring."
+    },
+    {
+      "id": "k4",
+      "text": "Jag gillar att röra på mig eller pilla med något medan jag tänker."
+    },
+    {
+      "id": "k5",
+      "text": "Jag minns steg bättre efter att ha övat dem än efter att ha läst om dem."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visuellt",
+      "tagline": "Man lär sig genom att se hur saker hänger ihop.",
+      "summary": "Diagram, diagram, färg och layout håller sig i ditt minne. Du förstår ofta ett ämne snabbare när du kan föreställa dig det.",
+      "strengths": [
+        "Upptäcker mönster och struktur snabbt",
+        "Bra på att visualisera processer",
+        "Lär sig bra av demos och videor"
+      ],
+      "growth": [
+        "Rent verbala lektioner kan vara svårare att följa",
+        "Du kan lägga för lång tid på att göra anteckningar snygga",
+        "Försök att blanda in återkallningsövningar, inte bara att läsa om diagram"
+      ],
+      "work": "Förvandla dina anteckningar till diagram på en sida och lär ut diagrammet för någon annan. Skissa helheten innan du dyker in i detaljer.",
+      "tips": [
+        "Rita om ett kapitel som en ensidig tankekarta från minnet",
+        "Använd färg endast för nyckeltermer",
+        "När du har sett en video, stäng den och skissa vad du kommer ihåg"
+      ]
+    },
+    "listening": {
+      "name": "Lyssnar",
+      "tagline": "Man lär sig genom att höra det, säga det och diskutera det.",
+      "summary": "Föreläsningar, poddar och konversationer håller dig med. Att förklara en idé högt hjälper dig att förstå den och komma ihåg den.",
+      "strengths": [
+        "Bra på att lyssna och plocka upp nyckelpunkter",
+        "Lär sig bra i diskussions- och studiegrupper",
+        "Starkt verbalt minne"
+      ],
+      "growth": [
+        "Tysta lässtunder kan kännas långsamma",
+        "Du kanske tror att du vet något innan du faktiskt testar det",
+        "Bullriga miljöer gör fokus svårare"
+      ],
+      "work": "Studera genom att förklara begrepp högt som om du lärde dem, och använd ljud där du kan. Para ihop det med snabba skrivna anteckningar så att du kan granska.",
+      "tips": [
+        "Förklara dagens ämne högt i två minuter utan anteckningar",
+        "Spela in en kort röstsammanfattning och lyssna på den senare",
+        "Studera med en partner och turas om att undervisa varje avsnitt"
+      ]
+    },
+    "reading": {
+      "name": "Läsa & skriva",
+      "tagline": "Du lär dig genom att läsa, skriva och sätta det med egna ord.",
+      "summary": "Tydliga skriftliga förklaringar, sammanfattningar och anteckningar hjälper idéer att hålla fast. Att skriva ner saker är hur man tänker.",
+      "strengths": [
+        "Bra på att organisera information skriftligt",
+        "Lär sig bra av läroböcker och guider",
+        "Starka anteckningsvanor"
+      ],
+      "growth": [
+        "Lång läsning kan glida in i passiv skumning",
+        "Du kan förlita dig för mycket på att läsa om istället för självtestning",
+        "Se upp för att kopiera anteckningar utan att förstå"
+      ],
+      "work": "Läs aktivt: ställ frågor innan du läser, sammanfatta sedan varje avsnitt med dina egna ord och testa dig själv.",
+      "tips": [
+        "Stäng boken efter varje sida och skriv tre huvudpunkter",
+        "Förvandla rubriker till frågor och besvara dem",
+        "Skriv om anteckningar som en kort guide för någon annan"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "Du lär dig genom att göra det själv.",
+      "summary": "Att prova saker, öva och bygga gör idéer verkliga för dig. Lång teori utan praktisk uppgift blir snabbt tråkig.",
+      "strengths": [
+        "Lär sig snabbt genom att öva",
+        "Bra på att applicera idéer på verkliga problem",
+        "Kommer ihåg steg efter att ha gjort dem en gång"
+      ],
+      "growth": [
+        "Du kan hoppa över grunderna och missa varför något fungerar",
+        "Att sitta still under långa lektioner är svårt",
+        "Vissa ämnen behöver mer teori än praktik"
+      ],
+      "work": "Förvandla det du studerar till en liten uppgift, bygg, frågesport eller experiment. Pausa för att förklara stegen så att kunskapen fastnar.",
+      "tips": [
+        "Efter att ha läst en teori, prova en liten övning direkt",
+        "Använd flashcards eller övningsfrågor istället för att läsa om",
+        "Lär någon hur man gör det steg för steg"
+      ]
+    }
+  }
+}

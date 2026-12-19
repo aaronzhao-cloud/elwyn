@@ -45,8 +45,8 @@ const { bank } = Astro.props;
 </div>
 
 <div id="quiz-done" class="hidden py-20 text-center">
-  <h2 class="mb-2 text-2xl font-bold">Scoring your answers…</h2>
-  <p class="text-muted">This takes a few seconds.</p>
+  <h2 id="q-done-title" class="mb-2 text-2xl font-bold">Scoring your answers…</h2>
+  <p id="q-done-text" class="text-muted">This takes a few seconds.</p>
 </div>
 
 <script is:inline id="quiz-bank" type="application/json" set:html={JSON.stringify(bank)} />
@@ -72,7 +72,20 @@ const { bank } = Astro.props;
     perDim: Record<string, number>;
     questions: Array<BankQuestion & { dim: string }>;
   };
-  type Bank = CareerBank | GenericBank;
+  type BankLabels = {
+    questionOf: string;
+    likertHint: string;
+    choiceHint: string;
+    back: string;
+    startOver: string;
+    scoringTitle: string;
+    scoringDesc: string;
+    saveError: string;
+    networkError: string;
+  };
+  type Bank =
+    | (CareerBank & { lang: string; reportPath: string; labels: BankLabels })
+    | (GenericBank & { lang: string; reportPath: string; labels: BankLabels });
   type Question =
     { kind: 'likert'; id: string; text: string } | { kind: 'choice'; id: string; text: string; options: string[] };
   type Saved = { questions: Question[]; answers: Record<string, number>; index: number; startedAt: number };
@@ -82,7 +95,10 @@ const { bank } = Astro.props;
   const bankEl = document.getElementById('quiz-bank');
   if (!bankEl?.textContent) throw new Error('quiz bank missing');
   const bank = JSON.parse(bankEl.textContent) as Bank;
-  const STORAGE_KEY = `elwyn_quiz_v2_${bank.slug}`;
+  const STORAGE_KEY = `elwyn_quiz_v3_${bank.lang || 'en'}_${bank.slug}`;
+  const labels = bank.labels;
+  const format = (tpl: string, vars: Record<string, string | number>) =>
+    tpl.replace(/\{(\w+)\}/g, (_, key: string) => (key in vars ? String(vars[key]) : `{${key}}`));
 
   const root = document.getElementById('quiz-root')!;
   const done = document.getElementById('quiz-done')!;
@@ -95,6 +111,14 @@ const { bank } = Astro.props;
   const backBtn = document.getElementById('q-back') as HTMLButtonElement;
   const restartBtn = document.getElementById('q-restart') as HTMLButtonElement;
   const errorEl = document.getElementById('q-error')!;
+  const doneTitle = document.getElementById('q-done-title');
+  const doneText = document.getElementById('q-done-text');
+  if (labels) {
+    backBtn.textContent = labels.back;
+    restartBtn.textContent = labels.startOver;
+    if (doneTitle) doneTitle.textContent = labels.scoringTitle;
+    if (doneText) doneText.textContent = labels.scoringDesc;
+  }
 
   function allIds(): Set<string> {
     const ids = new Set<string>();
@@ -213,14 +237,13 @@ const { bank } = Astro.props;
     const total = state.questions.length;
     const answeredCount = Object.keys(state.answers).length;
 
-    progressText.textContent = `Question ${state.index + 1} of ${total}`;
+    progressText.textContent = format(labels.questionOf, { n: state.index + 1, total });
     const pct = Math.round((answeredCount / total) * 100);
     progressPct.textContent = `${pct}%`;
     progressBar.style.width = `${pct}%`;
 
     backBtn.hidden = state.index === 0;
-    hintEl.textContent =
-      q.kind === 'likert' ? 'How accurately does this describe you?' : 'Pick the option that fits you best';
+    hintEl.textContent = q.kind === 'likert' ? labels.likertHint : labels.choiceHint;
     textEl.textContent = q.kind === 'likert' ? `"${q.text}"` : q.text;
 
     optionsEl.innerHTML = '';
@@ -284,7 +307,7 @@ const { bank } = Astro.props;
       const res = await fetch('/api/quiz', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ test: bank.slug, answers }),
+        body: JSON.stringify({ test: bank.slug, answers, lang: bank.lang || 'en' }),
       });
       const data = (await res.json().catch(() => null)) as { token?: string; error?: string } | null;
       if (!res.ok || !data?.token) {
@@ -292,14 +315,12 @@ const { bank } = Astro.props;
       }
       track('quiz_complete', { test: bank.slug, questions: state.questions.length });
       sessionStorage.removeItem(STORAGE_KEY);
-      window.location.href = `/report/?token=${encodeURIComponent(data.token)}`;
+      window.location.href = `${bank.reportPath || '/report/'}?token=${encodeURIComponent(data.token)}`;
     } catch (err) {
       busy = false;
       done.classList.add('hidden');
       root.classList.remove('hidden');
-      showError(
-        `Could not save your answers (${err instanceof Error ? err.message : 'network error'}). Please check your connection and pick the last option again.`
-      );
+      showError(format(labels.saveError, { err: err instanceof Error ? err.message : labels.networkError }));
     }
   }
 

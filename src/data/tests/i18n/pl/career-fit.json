@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Test dopasowania kariery",
+  "navTitle": "Dopasowanie do kariery",
+  "tagline": "Znajdź karierę, która naprawdę Ci odpowiada",
+  "metaDescription": "Bezpłatny test dopasowania kariery składający się z 56 pytań, wykorzystujący osobowość Wielkiej Piątki i zainteresowania RIASEC. Zobacz swój najlepszy mecz w karierze za darmo; odblokuj pełny raport za 9,90 USD.",
+  "resultLabel": "Twój najlepszy mecz",
+  "resultMeta": "Kod holenderski (zainteresowania)",
+  "barsTitle": "Twoje wyniki",
+  "disclaimer": "Ten raport jest narzędziem do autorefleksji zbudowanym na podstawie Twoich własnych odpowiedzi. To nie jest diagnoza psychologiczna, a wynik dopasowania nie jest obietnicą sukcesu zawodowego.",
+  "locked": [
+    "3 najlepsze dopasowania ról w pełnych szczegółach",
+    "Twoje mocne strony i luki w każdej roli",
+    "90-dniowy plan działania",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Czy powinieneś zmienić pracę – czy zostać? Test dopasowania kariery łączy profil osobowości Wielkiej Piątki z oceną zainteresowań RIASEC, aby pokazać, jakie rodzaje pracy odpowiadają Twojemu sposobowi myślenia i pracy.",
+    "Odpowiadasz na 56 krótkich pytań, bezpłatnie widzisz swój najlepszy mecz w karierze i możesz odblokować pełny raport zawierający 3 najważniejsze role, luki do uzupełnienia i 90-dniowy plan działania za 9,90 USD — jednorazowo, bez subskrypcji."
+  ],
+  "highlights": [
+    "Osobowość: otwartość, sumienność, ekstrawersja, ugodowość i reaktywność emocjonalna, z pozycji Wielkiej Piątki IPIP należących do domeny publicznej",
+    "Zainteresowania: sześć obszarów RIASEC – realistyczny, badawczy, artystyczny, społeczny, przedsiębiorczy i konwencjonalny",
+    "Dopasuj wyniki dla 26 ról w obszarze technologii, opieki zdrowotnej, edukacji, biznesu, prawa i pracy twórczej",
+    "Kod holenderski (trzy litery) i Twoja najwyższa rola jest wolna"
+  ],
+  "faq": [
+    {
+      "q": "Czy to prawdziwy test psychologiczny?",
+      "a": "Wykorzystuje elementy Wielkiej Piątki IPIP należące do domeny publicznej i prosty model dopasowywania inspirowany strukturą RIASEC. Jest to narzędzie do autorefleksji, a nie ocena kliniczna czy gwarancja pracy."
+    },
+    {
+      "q": "Ile czasu to zajmie?",
+      "a": "Około 8 minut. 56 pytań, po jednym na ekran, do których możesz wrócić w dowolnym momencie."
+    },
+    {
+      "q": "Czy za każdym razem zadawane są te same pytania?",
+      "a": "Nie. Podczas każdej wizyty losowany jest nowy zestaw elementów dotyczących osobowości i zainteresowań oraz tasowana jest kolejność, dzięki czemu test pozostaje świeży, jeśli przystąpisz do niego ponownie."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: paski wyników, kod Holandii i najlepszy mecz w karierze. Płatne (9,90 USD, jednorazowo): szczegółowe informacje na temat 3 najważniejszych ról, luk i planu na 90 dni."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu. Płatność jest obsługiwana przez Creem."
+    },
+    {
+      "q": "Czy mogę otrzymać zwrot pieniędzy?",
+      "a": "Jeśli raport się nie ładuje lub coś jest uszkodzone, napisz na adres support@elwyn.app, a my to naprawimy. Aby uzyskać szczegółowe informacje, zobacz stronę Warunki."
+    }
+  ]
+}

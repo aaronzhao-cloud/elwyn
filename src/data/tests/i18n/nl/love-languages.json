@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Liefdestaaltest",
+  "navTitle": "Liefdestalen",
+  "tagline": "Ontdek hoe jij je het meest geliefd en verzorgd voelt",
+  "metaDescription": "Gratis liefdestaaltest met 30 vragen voor koppels en dating. Vind jouw beste manier om je geliefd te voelen en ontgrendel vervolgens de volledige relatiegids voor $ 9,90.",
+  "resultLabel": "De beste manier om je geliefd te voelen",
+  "resultMeta": "Een van de zes liefdesvoorkeuren",
+  "barsTitle": "Uw zes voorkeuren",
+  "disclaimer": "Dit rapport is een gids voor zelfreflectie om uw voorkeuren in hechte relaties te begrijpen. Het is geen diagnose of een relatieoordeel.",
+  "locked": [
+    "Je primaire en secundaire liefdesvoorkeuren",
+    "Waardoor jij je geliefd voelt – en wat je stilletjes leegzuigt",
+    "Hoe je kunt vragen wat je nodig hebt zonder veeleisend te klinken",
+    "Wat geef je een partner met een andere stijl?",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Mensen voelen zich op verschillende manieren geliefd: sommigen hebben woorden nodig, sommigen hebben tijd nodig, sommigen hebben hulp nodig bij de afwas. Deze test met 30 vragen meet zes voorkeuren: van bemoedigende woorden en gerichte tijd tot attente geschenken, praktische hulp, warme nabijheid en gedeelde groei.",
+    "Bekijk uw primaire liefdesstijl gratis. Ontgrendel de volledige gids voor $ 9,90 om inzicht te krijgen in uw secundaire stijl, waar u last van heeft en hoe u kunt vragen wat u nodig heeft - of u nu aan het daten bent of getrouwd bent."
+  ],
+  "highlights": [
+    "Bemoedigende woorden – complimenten, waardering en eerlijke lof",
+    "Gefocuste tijd – onverdeelde aandacht zonder telefoon in de hand",
+    "Doordachte tokens – kleine cadeautjes die laten zien dat iemand het zich herinnert",
+    "Praktische hulp: iemand die uw dag gemakkelijker maakt",
+    "Warme nabijheid – een knuffel, een hand vastgehouden, fysiek comfort",
+    "Gedeelde groei – een partner die uw doelen en groei ondersteunt"
+  ],
+  "faq": [
+    {
+      "q": "Is dit 'De 5 liefdestalen'?",
+      "a": "Nee. Dit is een onafhankelijke test met zes voorkeursgebieden en onze eigen vragen. Het is niet gelieerd aan een boek of beoordeling met een handelsmerk."
+    },
+    {
+      "q": "Kunnen koppels het samen doen?",
+      "a": "Ja, dat is een van de beste manieren om het te gebruiken. Neem het afzonderlijk, vergelijk vervolgens uw topstijlen en bespreek waar ieder van u meer van nodig heeft."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: je beste liefdesstijl en je zes scorebalken. Betaald ($ 9,90, eenmalig): de volledige gids met uw secundaire stijl, wat u leegmaakt, hoe u naar uw behoeften kunt vragen en compatibiliteitstips."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Bemoedigende woorden"
+    },
+    {
+      "key": "time",
+      "name": "Geconcentreerde tijd"
+    },
+    {
+      "key": "tokens",
+      "name": "Doordachte tokens"
+    },
+    {
+      "key": "help",
+      "name": "Hands-on hulp"
+    },
+    {
+      "key": "closeness",
+      "name": "Warme nabijheid"
+    },
+    {
+      "key": "growth",
+      "name": "Gedeelde groei"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Ik voel me het meest verzorgd als iemand tegen me zegt dat hij of zij trots op me is."
+    },
+    {
+      "id": "w2",
+      "text": "Een oprecht compliment kan mijn hele dag goed maken."
+    },
+    {
+      "id": "w3",
+      "text": "Ik moet 'Ik hou van je' of 'Ik waardeer je' horen, en dat niet zomaar aannemen."
+    },
+    {
+      "id": "w4",
+      "text": "Kwetsende woorden blijven mij lang bij."
+    },
+    {
+      "id": "w5",
+      "text": "Als iemand mij bedankt voor iets kleins, voel ik mij oprecht gezien."
+    },
+    {
+      "id": "t1",
+      "text": "Een langzaam, telefoonvrij diner betekent meer voor mij dan een duur cadeau."
+    },
+    {
+      "id": "t2",
+      "text": "Ik voel mij geliefd als iemand mij de volledige aandacht geeft."
+    },
+    {
+      "id": "t3",
+      "text": "Ik haal het meeste uit de tijd samen als we alleen met zijn tweeën zijn."
+    },
+    {
+      "id": "t4",
+      "text": "Geannuleerde plannen doen mij meer pijn dan mensen zich misschien realiseren."
+    },
+    {
+      "id": "t5",
+      "text": "Een wandeling en een echt gesprek is mijn idee van een perfecte avond."
+    },
+    {
+      "id": "g1",
+      "text": "Een kleine verrassing waaruit blijkt dat iemand zich iets over mij herinnert, betekent veel."
+    },
+    {
+      "id": "g2",
+      "text": "Ik bewaar betekenisvolle geschenken, briefjes of souvenirs jarenlang."
+    },
+    {
+      "id": "g3",
+      "text": "Als iemand mij iets van een reis terugbrengt, voel ik mij verzorgd."
+    },
+    {
+      "id": "g4",
+      "text": "Een attent cadeau zegt meer 'Ik ken jou' dan een duur cadeau."
+    },
+    {
+      "id": "g5",
+      "text": "Het vergeten van een belangrijke date doet meer pijn dan ik gewoonlijk laat merken."
+    },
+    {
+      "id": "h1",
+      "text": "Ik voel mij geliefd als iemand mij helpt met een taak als ik moe of druk ben."
+    },
+    {
+      "id": "h2",
+      "text": "Acties betekenen meer voor mij dan woorden."
+    },
+    {
+      "id": "h3",
+      "text": "Als mijn partner een klusje doet waar ik een hekel aan heb, voel ik me verzorgd."
+    },
+    {
+      "id": "h4",
+      "text": "Het betekent veel als iemand merkt dat ik hulp nodig heb en het gewoon doet."
+    },
+    {
+      "id": "h5",
+      "text": "Ik voel mij gesteund als iemand mijn dag makkelijker maakt, zonder dat mij dat gevraagd wordt."
+    },
+    {
+      "id": "c1",
+      "text": "Ik voel me veilig en geliefd als iemand mijn hand vasthoudt of mij knuffelt."
+    },
+    {
+      "id": "c2",
+      "text": "Fysiek comfort kalmeert mij sneller dan woorden."
+    },
+    {
+      "id": "c3",
+      "text": "Ik hou ervan om dicht bij de persoon van wie ik hou te zijn terwijl ik ontspan of naar iets kijk."
+    },
+    {
+      "id": "c4",
+      "text": "Een warme knuffel aan het einde van een zware dag maakt voor mij echt een verschil."
+    },
+    {
+      "id": "c5",
+      "text": "Door dicht bij elkaar te zitten, voel ik me verbonden, zelfs zonder te praten."
+    },
+    {
+      "id": "d1",
+      "text": "Ik voel me het meest geliefd als iemand mij aanmoedigt om te groeien."
+    },
+    {
+      "id": "d2",
+      "text": "Ik wil een partner die mijn doelen ondersteunt en mijn vooruitgang viert."
+    },
+    {
+      "id": "d3",
+      "text": "Iemand die naar mijn ideeën luistert en mij uitdaagt om nieuwe dingen te proberen, zorgt ervoor dat ik mij gewaardeerd voel."
+    },
+    {
+      "id": "d4",
+      "text": "Ik voel mij verzorgd als iemand de tijd neemt om te leren wat voor mij belangrijk is."
+    },
+    {
+      "id": "d5",
+      "text": "De beste relaties helpen mij een betere versie van mezelf te worden."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Bemoedigende woorden",
+      "tagline": "Je voelt je geliefd als je het hoort.",
+      "summary": "Complimenten, waardering en eerlijke aanmoediging komen diep in je terecht. Je herhaalt jarenlang vriendelijke woorden – en ook kwetsende woorden.",
+      "strengths": [
+        "Je merkt inspanning en zegt dankjewel",
+        "Je bent goed in het aanmoedigen van mensen",
+        "Je communiceert hartelijk en open"
+      ],
+      "growth": [
+        "Woorden kunnen langer bij je blijven dan bedoeld",
+        "Stilte kan voor jou aanvoelen als afkeuring",
+        "Probeer liefde niet alleen te meten aan de hand van wat hardop wordt gezegd"
+      ],
+      "relationships": "Zeg duidelijk tegen uw partner: 'Ik wil horen dat u mij waardeert.' Vraag hen om specifiek te zijn: wat ze hebben opgemerkt, en niet alleen 'goed gedaan'.",
+      "tips": [
+        "Vraag één specifiek compliment per week",
+        "Merk op wanneer daden liefde tonen, zelfs als de woorden stil zijn",
+        "Begin een gesprek met een oprecht bedankje"
+      ]
+    },
+    "time": {
+      "name": "Gefocuste tijd",
+      "tagline": "Je voelt je geliefd als iemand je de volledige aandacht geeft.",
+      "summary": "Een telefoonvrij diner, een lange wandeling, een echt gesprek: dat is waar jij je het meest gewaardeerd voelt. Afgelaste plannen en half luisteren doen meer pijn dan mensen beseffen.",
+      "strengths": [
+        "Je bent volledig aanwezig bij mensen",
+        "Je creëert betekenisvolle gedeelde rituelen",
+        "Je luistert diep"
+      ],
+      "growth": [
+        "Je kunt je onbemind voelen, zelfs als iemand het op andere manieren probeert",
+        "Door drukke weken kun je het gevoel krijgen genegeerd te worden",
+        "Het kan zijn dat u een te grote planning maakt om te compenseren"
+      ],
+      "relationships": "Vraag om beschermde tijd (een wekelijkse date, een telefoonvrij uur) en bescherm deze in beide richtingen.",
+      "tips": [
+        "Stel een terugkerend telefoonvrij uur in met iemand van wie u houdt",
+        "Zeg 'Ik mis je, kunnen we binnenkort real-time hebben?' in plaats van te wachten",
+        "Probeer eens per week samen een wandeling van 20 minuten te maken"
+      ]
+    },
+    "tokens": {
+      "name": "Doordachte tokens",
+      "tagline": "Je voelt je geliefd als iemand je op kleine manieren herinnert.",
+      "summary": "Een kleine verrassing, een briefje, een souvenir van een reis – het gaat niet om geld. Het is het bewijs dat iemand aan je dacht toen je er niet was.",
+      "strengths": [
+        "Je bent goed in het onthouden van wat mensen leuk vinden",
+        "Je bent attent met kleine gebaren",
+        "Je merkt details op over de mensen van wie je houdt"
+      ],
+      "growth": [
+        "Het kan zijn dat u te veel in een vergeten datum leest",
+        "Je zou uitgaven kunnen gelijkstellen met zorgen",
+        "Het is prima om te zeggen wat je leuk vindt, in plaats van hints te geven"
+      ],
+      "relationships": "Vertel je partner wat het gebaar voor jou betekent: 'Het is niet de prijs, het is dat je aan mij hebt gedacht.'",
+      "tips": [
+        "Houd een korte lijst bij van kleine dingen die je gelukkig maken",
+        "Vraag om aantekeningen of kleine verrassingen in plaats van hints te geven",
+        "Maak een lijst van de gratis geschenken die mensen je ook geven"
+      ]
+    },
+    "help": {
+      "name": "Praktische hulp",
+      "tagline": "Je voelt je geliefd als iemand je dag gemakkelijker maakt.",
+      "summary": "Je merkt inspanning. Iemand een klusje uit handen nemen, helpen als je moe bent of ongevraagd iets repareren betekent meer dan bloemen.",
+      "strengths": [
+        "Je bent betrouwbaar en praktisch",
+        "Liefde toon je door te doen",
+        "Je waardeert inspanning en opvolging"
+      ],
+      "growth": [
+        "Het kan zijn dat je lieve woorden niet opmerkt terwijl je wacht op actie",
+        "U kunt het gevoel krijgen dat u als vanzelfsprekend wordt beschouwd als de hulp eenzijdig is",
+        "Vraag om hulp voordat je een burn-out krijgt"
+      ],
+      "relationships": "Maak verzoeken specifiek en vriendelijk: 'Kunt u op dinsdag het diner overnemen?' werkt beter dan 'Jij helpt nooit'.",
+      "tips": [
+        "Vraag deze week om één concrete taak",
+        "Bedank mensen voor de moeite die je ziet",
+        "Zeg hardop dat je ondersteuning nodig hebt voordat je uitgeput bent"
+      ]
+    },
+    "closeness": {
+      "name": "Warme nabijheid",
+      "tagline": "Je voelt je geliefd door aanraking en fysieke aanwezigheid.",
+      "summary": "Een knuffel, een hand vasthouden, dicht op de bank zitten – fysieke nabijheid kalmeert je en geeft je een veilig gevoel. Afstand kan, zelfs in kleine doses, aanvoelen als afwijzing.",
+      "strengths": [
+        "Je geeft op natuurlijke wijze troost",
+        "Je bent aanhankelijk en aanwezig",
+        "Je kalmeert de mensen om je heen"
+      ],
+      "growth": [
+        "Je kunt je afgewezen voelen als iemand niet in een lichtgeraakte bui is",
+        "Fysieke afstand kan groter aanvoelen dan hij is",
+        "Praat openlijk over aanraakvoorkeuren"
+      ],
+      "relationships": "Deel wat je leuk vindt: een knuffel als je thuiskomt, hand in hand tijdens een wandeling. Vraag ook hoe uw partner graag aangeraakt wordt.",
+      "tips": [
+        "Begin de dag met een echte knuffel",
+        "Vraag om troost wanneer je die nodig hebt, in plaats van je somber te voelen",
+        "Controleer de voorkeuren van uw partner; aanraking moet voor beiden goed voelen"
+      ]
+    },
+    "growth": {
+      "name": "Gedeelde groei",
+      "tagline": "Je voelt je geliefd als iemand wil dat je je beste zelf wordt.",
+      "summary": "Steun voor jouw doelen, nieuwsgierigheid naar jouw ideeën en een partner die met je meegroeit: dat is waardoor jij je gewaardeerd voelt.",
+      "strengths": [
+        "Je bent nieuwsgierig en staat open voor nieuwe ideeën",
+        "Je ondersteunt de doelen van mensen",
+        "Je brengt momentum in relaties"
+      ],
+      "growth": [
+        "Het kan zijn dat u het gevoel heeft vast te zitten als een partner niet ambitieus is",
+        "Probeer van liefde geen project te maken",
+        "Gun uzelf en anderen rustdagen"
+      ],
+      "relationships": "Praat regelmatig over doelen en dromen – en maak ruimte om zowel kleine vooruitgang als grote overwinningen te vieren.",
+      "tips": [
+        "Deel één doel waar je deze week enthousiast over bent",
+        "Vraag een partner waar hij of zij naartoe werkt",
+        "Vier een kleine overwinning hardop"
+      ]
+    }
+  }
+}

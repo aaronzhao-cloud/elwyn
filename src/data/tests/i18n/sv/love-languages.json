@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kärleksspråktest",
+  "navTitle": "Älskar språk",
+  "tagline": "Upptäck hur du känner dig mest älskad och omhändertagen",
+  "metaDescription": "Gratis 30-frågor kärleksspråktest för par och dejting. Hitta ditt bästa sätt att känna dig älskad och lås sedan upp hela relationsguiden för 9,90 USD.",
+  "resultLabel": "Ditt bästa sätt att känna sig älskad",
+  "resultMeta": "En av sex kärlekspreferenser",
+  "barsTitle": "Dina sex preferenser",
+  "disclaimer": "Den här rapporten är en självreflektionsguide för att förstå dina preferenser i nära relationer. Det är inte en diagnos eller en relationsdom.",
+  "locked": [
+    "Dina primära och sekundära kärlekspreferenser",
+    "Vad får dig att känna dig älskad - och vad som tyst dränerar dig",
+    "Hur man frågar efter det man behöver utan att låta krävande",
+    "Vad man ska ge en partner med en annan stil",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Människor känner sig älskade på olika sätt: vissa behöver ord, vissa behöver tid, vissa behöver hjälp med disken. Detta test med 30 frågor mäter sex preferenser – från uppmuntrande ord och fokuserad tid till omtänksamma gåvor, praktisk hjälp, varm närhet och delad tillväxt.",
+    "Se din primära kärleksstil gratis. Lås upp hela guiden för $9,90 för att förstå din sekundära stil, vad som dränerar dig och hur du kan fråga efter det du behöver – oavsett om du dejtar eller är gift."
+  ],
+  "highlights": [
+    "Uppmuntrande ord — komplimanger, uppskattning och ärligt beröm",
+    "Fokuserad tid — odelad uppmärksamhet utan en telefon i handen",
+    "Tankeväckande polletter — små presenter som visar att någon minns",
+    "Praktisk hjälp – någon som gör din dag enklare",
+    "Varm närhet - en kram, en handhållen, fysisk tröst",
+    "Delad tillväxt — en partner som stödjer dina mål och tillväxt"
+  ],
+  "faq": [
+    {
+      "q": "Är det här \"De 5 kärleksspråken\"?",
+      "a": "Nej. Detta är ett oberoende test med sex preferensområden och våra egna frågor. Den är inte kopplad till någon bok- eller varumärkesbedömning."
+    },
+    {
+      "q": "Kan par ta det tillsammans?",
+      "a": "Ja - det är ett av de bästa sätten att använda det. Ta det separat, jämför sedan dina bästa stilar och prata om vad var och en av er behöver mer av."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din bästa kärleksstil och dina sex poängstaplar. Betald ($9,90, en gång): den fullständiga guiden med din sekundära stil, vad som dränerar dig, hur du ber om dina behov och kompatibilitetstips."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Uppmuntrande ord"
+    },
+    {
+      "key": "time",
+      "name": "Fokuserad tid"
+    },
+    {
+      "key": "tokens",
+      "name": "Genomtänkta tokens"
+    },
+    {
+      "key": "help",
+      "name": "Praktisk hjälp"
+    },
+    {
+      "key": "closeness",
+      "name": "Varm närhet"
+    },
+    {
+      "key": "growth",
+      "name": "Delad tillväxt"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Jag känner mig mest omtänksam när någon säger till mig att de är stolta över mig."
+    },
+    {
+      "id": "w2",
+      "text": "En uppriktig komplimang kan göra hela min dag."
+    },
+    {
+      "id": "w3",
+      "text": "Jag behöver höra \"jag älskar dig\" eller \"jag uppskattar dig\", inte bara anta det."
+    },
+    {
+      "id": "w4",
+      "text": "Sårande ord stannar hos mig länge."
+    },
+    {
+      "id": "w5",
+      "text": "När någon tackar mig för något litet känner jag mig genuint sedd."
+    },
+    {
+      "id": "t1",
+      "text": "En långsam, telefonfri middag betyder mer för mig än en dyr present."
+    },
+    {
+      "id": "t2",
+      "text": "Jag känner mig älskad när någon ger mig sin fulla uppmärksamhet."
+    },
+    {
+      "id": "t3",
+      "text": "Jag får ut mest av tiden tillsammans när det bara är vi två."
+    },
+    {
+      "id": "t4",
+      "text": "Avbrutna planer skadar mig mer än folk kanske inser."
+    },
+    {
+      "id": "t5",
+      "text": "En promenad och ett riktigt samtal är min idé om en perfekt kväll."
+    },
+    {
+      "id": "g1",
+      "text": "En liten överraskning som visar att någon kom ihåg något om mig betyder mycket."
+    },
+    {
+      "id": "g2",
+      "text": "Jag förvarar meningsfulla presenter, anteckningar eller souvenirer i flera år."
+    },
+    {
+      "id": "g3",
+      "text": "När någon tar med mig något från en resa känner jag mig omhändertagen."
+    },
+    {
+      "id": "g4",
+      "text": "En omtänksam present säger \"Jag känner dig\" mer än en dyr."
+    },
+    {
+      "id": "g5",
+      "text": "Att glömma en viktig dejt svider mer än jag brukar låta."
+    },
+    {
+      "id": "h1",
+      "text": "Jag känner mig älskad när någon hjälper mig med en uppgift när jag är trött eller upptagen."
+    },
+    {
+      "id": "h2",
+      "text": "Handlingar betyder mer för mig än ord."
+    },
+    {
+      "id": "h3",
+      "text": "När min partner sköter en syssla som jag ogillar känner jag mig omhändertagen."
+    },
+    {
+      "id": "h4",
+      "text": "Det betyder mycket när någon märker att jag behöver hjälp och bara gör det."
+    },
+    {
+      "id": "h5",
+      "text": "Jag känner mig stöttad när någon gör min dag lättare utan att bli tillfrågad."
+    },
+    {
+      "id": "c1",
+      "text": "Jag känner mig trygg och älskad när någon håller min hand eller kramar mig."
+    },
+    {
+      "id": "c2",
+      "text": "Fysisk komfort lugnar mig snabbare än ord."
+    },
+    {
+      "id": "c3",
+      "text": "Jag gillar att vara nära personen jag älskar medan jag kopplar av eller tittar på något."
+    },
+    {
+      "id": "c4",
+      "text": "En varm kram i slutet av en hård dag gör verklig skillnad för mig."
+    },
+    {
+      "id": "c5",
+      "text": "Att sitta nära varandra gör att jag känner mig ansluten även utan att prata."
+    },
+    {
+      "id": "d1",
+      "text": "Jag känner mig mest älskad när någon uppmuntrar mig att växa."
+    },
+    {
+      "id": "d2",
+      "text": "Jag vill ha en partner som stödjer mina mål och firar mina framsteg."
+    },
+    {
+      "id": "d3",
+      "text": "Någon som lyssnar på mina idéer och utmanar mig att prova nya saker får mig att känna mig uppskattad."
+    },
+    {
+      "id": "d4",
+      "text": "Jag känner mig omhändertagen när någon tar sig tid att lära sig om vad som är viktigt för mig."
+    },
+    {
+      "id": "d5",
+      "text": "De bästa relationerna hjälper mig att bli en bättre version av mig själv."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Uppmuntrande ord",
+      "tagline": "Man känner sig älskad när man hör det.",
+      "summary": "Komplimanger, uppskattning och ärlig uppmuntran landar djupt för dig. Du spelar om vänliga ord i flera år - och sårande också.",
+      "strengths": [
+        "Du märker ansträngning och säger tack",
+        "Du är bra på att heja fram folk",
+        "Du kommunicerar varmt och öppet"
+      ],
+      "growth": [
+        "Ord kan stanna hos dig längre än tänkt",
+        "Tystnad kan kännas som ogillande för dig",
+        "Försök att inte mäta kärlek enbart efter vad som sägs högt"
+      ],
+      "relationships": "Säg tydligt till din partner: \"Jag måste höra att du uppskattar mig.\" Be dem att vara specifika - vad de märkte, inte bara \"bra jobb\".",
+      "tips": [
+        "Be om en specifik komplimang i veckan",
+        "Lägg märke till när handlingar visar kärlek även om orden är tysta",
+        "Börja en konversation med ett uppriktigt tack"
+      ]
+    },
+    "time": {
+      "name": "Fokuserad tid",
+      "tagline": "Du känner dig älskad när någon ger dig sin fulla uppmärksamhet.",
+      "summary": "En telefonfri middag, en lång promenad, ett riktigt samtal — det är där du känner dig mest uppskattad. Inställda planer och halvlyssnande gör mer ont än vad folk inser.",
+      "strengths": [
+        "Du är fullt närvarande med människor",
+        "Du skapar meningsfulla delade ritualer",
+        "Du lyssnar djupt"
+      ],
+      "growth": [
+        "Du kan känna dig oälskad även när någon försöker på andra sätt",
+        "Upptagna veckor kan göra att du känner dig ignorerad",
+        "Du kan överschemalägga för att kompensera"
+      ],
+      "relationships": "Be om skyddad tid – ett veckodatum, en telefonfri timme – och skydda den åt båda hållen.",
+      "tips": [
+        "Ställ in en återkommande telefonfri timme med någon du älskar",
+        "Säg \"Jag saknar dig, kan vi ha realtid snart?\" istället för att vänta",
+        "Testa en 20 minuters promenad tillsammans en gång i veckan"
+      ]
+    },
+    "tokens": {
+      "name": "Genomtänkta tokens",
+      "tagline": "Du känner dig älskad när någon minns dig på små sätt.",
+      "summary": "En liten överraskning, en lapp, en souvenir från en resa — det handlar inte om pengar. Det är ett bevis på att någon tänkte på dig när du inte var där.",
+      "strengths": [
+        "Du är bra på att komma ihåg vad folk gillar",
+        "Du är eftertänksam med små gester",
+        "Du märker detaljer om de människor du älskar"
+      ],
+      "growth": [
+        "Du kanske läser för mycket på ett glömt datum",
+        "Du kan likställa utgifter med omtanke",
+        "Det är okej att säga vad du gillar istället för att antyda"
+      ],
+      "relationships": "Berätta för din partner vad gesten betyder för dig: 'Det är inte priset, det är att du tänkte på mig.'",
+      "tips": [
+        "Håll en kort lista över små saker som gör dig lycklig",
+        "Be om anteckningar eller små överraskningar istället för att släppa tips",
+        "Gör en lista över de gratisgåvor som folk ger dig också"
+      ]
+    },
+    "help": {
+      "name": "Praktisk hjälp",
+      "tagline": "Du känner dig älskad när någon gör din dag enklare.",
+      "summary": "Du märker ansträngning. Någon som tar en syssla från din tallrik, hjälper till när du är trött eller fixar något utan att bli tillfrågad betyder mer än blommor.",
+      "strengths": [
+        "Du är pålitlig och praktisk",
+        "Du visar kärlek genom att göra",
+        "Du uppskattar ansträngning och uppföljning"
+      ],
+      "growth": [
+        "Du kanske inte märker söta ord medan du väntar på handling",
+        "Man kan känna sig tagen för given om hjälpen är ensidig",
+        "Be om hjälp innan du brinner ut"
+      ],
+      "relationships": "Gör specifika och vänliga önskemål: \"Kan du ta över middagen på tisdagar?\" fungerar bättre än \"Du hjälper aldrig\".",
+      "tips": [
+        "Be om en konkret uppgift den här veckan",
+        "Tack folk för ansträngningen du ser",
+        "Säg högt att du vill ha stöd innan du är utmattad"
+      ]
+    },
+    "closeness": {
+      "name": "Varm närhet",
+      "tagline": "Du känner dig älskad genom beröring och fysisk närvaro.",
+      "summary": "En kram, en handhållen, sittande nära i soffan — fysisk närhet lugnar dig och får dig att känna dig trygg. Avstånd, även i små doser, kan kännas som avstötning.",
+      "strengths": [
+        "Du ger tröst naturligt",
+        "Du är tillgiven och närvarande",
+        "Du lugnar människorna omkring dig"
+      ],
+      "growth": [
+        "Du kan känna dig avvisad när någon inte är på ett känsligt humör",
+        "Fysiskt avstånd kan kännas större än vad det är",
+        "Prata öppet om beröringspreferenser"
+      ],
+      "relationships": "Dela med dig av det du gillar: en kram när du kommer hem, hålla handen på en promenad. Fråga också hur din partner tycker om att bli berörd.",
+      "tips": [
+        "Börja dagen med en riktig kram",
+        "Be om tröst när du behöver det istället för att känna dig låg",
+        "Kontrollera din partners preferenser – beröring ska kännas bra för båda"
+      ]
+    },
+    "growth": {
+      "name": "Delad tillväxt",
+      "tagline": "Du känner dig älskad när någon vill att du ska bli ditt bästa jag.",
+      "summary": "Stöd för dina mål, nyfikenhet på dina idéer och en partner som växer bredvid dig – det är det som får dig att känna dig värdefull.",
+      "strengths": [
+        "Du är nyfiken och öppen för nya idéer",
+        "Du stödjer människors mål",
+        "Du tar fart i relationer"
+      ],
+      "growth": [
+        "Du kan känna dig fast när en partner inte är ambitiös",
+        "Försök att inte förvandla kärlek till ett projekt",
+        "Tillåt vilodagar för dig själv och andra"
+      ],
+      "relationships": "Prata om mål och drömmar regelbundet – och gör plats för att fira såväl små framsteg som stora vinster.",
+      "tips": [
+        "Dela ett mål som du är exalterad över den här veckan",
+        "Fråga en partner vad de arbetar mot",
+        "Fira en liten vinst högt"
+      ]
+    }
+  }
+}

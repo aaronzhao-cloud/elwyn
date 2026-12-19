@@ -2,3 +2,7 @@ dist
 node_modules
 .github
 .changeset
+# Generated translations (scripts/translate_i18n.py)
+src/data/tests/i18n
+src/i18n/messages
+public/google*.html

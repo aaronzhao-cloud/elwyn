@@ -21,9 +21,20 @@ export interface Props {
   socialLinks: Array<Link>;
   footNote?: string;
   theme?: string;
+  homeHref?: string;
+  languageLinks?: Array<{ code: string; short: string; label: string; href: string; current: boolean }>;
 }
 
-const { socialLinks = [], secondaryLinks = [], links = [], footNote = '', theme = 'light' } = Astro.props;
+const {
+  socialLinks = [],
+  secondaryLinks = [],
+  links = [],
+  footNote = '',
+  theme = 'light',
+  homeHref,
+  languageLinks = [],
+} = Astro.props;
+const logoHref = homeHref || getHomePermalink();
 ---
 
 <footer class:list={[{ dark: theme === 'dark' }, 'relative border-t border-gray-200 dark:border-slate-800 not-prose']}>
@@ -34,8 +45,27 @@ const { socialLinks = [], secondaryLinks = [], links = [], footNote = '', theme 
     <div class="grid grid-cols-12 gap-4 gap-y-8 sm:gap-8 py-8 md:py-12">
       <div class="col-span-12 lg:col-span-4">
         <div class="mb-2">
-          <a class="inline-block font-bold text-xl" href={getHomePermalink()}>{SITE?.name}</a>
+          <a class="inline-block font-bold text-xl" href={logoHref}>{SITE?.name}</a>
         </div>
+        {
+          languageLinks.length > 0 && (
+            <div class="mb-3 flex flex-wrap gap-x-2 gap-y-1 text-sm">
+              {languageLinks.map((l) => (
+                <a
+                  class:list={[
+                    'text-muted hover:underline dark:text-gray-400',
+                    { 'font-bold text-gray-900 dark:text-white': l.current },
+                  ]}
+                  href={l.href}
+                  hreflang={l.code}
+                  lang={l.code}
+                >
+                  {l.label}
+                </a>
+              ))}
+            </div>
+          )
+        }
         <div class="text-sm text-muted flex gap-1">
           {
             secondaryLinks.map(({ text, href }, index) => (

@@ -1,38 +1,16 @@
 ---
-import Layout from '~/layouts/PageLayout.astro';
-import QuizRunner from '~/components/QuizRunner.astro';
+import QuizView from '~/components/pages/QuizView.astro';
 import { TESTS } from '~/data/tests/index';
-import type { TestDef } from '~/data/tests/types';
-import { buildQuizBank, questionsPerSession } from '~/utils/quizBank';
 
 export function getStaticPaths() {
-  return TESTS.map((test) => ({ params: { slug: test.slug }, props: { test } }));
+  return TESTS.map((test) => ({ params: { slug: test.slug }, props: { slug: test.slug } }));
 }
 
 interface Props {
-  test: TestDef;
+  slug: string;
 }
 
-const { test } = Astro.props;
-const bank = buildQuizBank(test);
-const perSession = questionsPerSession(test);
-
-const metadata = {
-  title: `${test.title} — Free Test`,
-  description: test.metaDescription,
-  robots: { index: true, follow: true },
-};
+const { slug } = Astro.props;
 ---
 
-<Layout metadata={metadata}>
-  <section class="mx-auto max-w-3xl px-4 py-10 md:py-16">
-    <div class="mb-6">
-      <a href={`/tests/${test.slug}/`} class="text-sm text-muted underline hover:text-primary">← About this test</a>
-      <h1 class="mt-2 text-2xl font-bold font-heading md:text-3xl">{test.title}</h1>
-      <p class="mt-1 text-sm text-muted">
-        {test.tagline} · {perSession} questions · about {test.minutes} min · free preview
-      </p>
-    </div>
-    <QuizRunner bank={bank} />
-  </section>
-</Layout>
+<QuizView slug={slug} lang="en" />

@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Burnout & Stress-Selbstcheck",
+  "navTitle": "Burnout-Check",
+  "tagline": "Sehen Sie, ob der Arbeitsstress anfängt, Sie zu zermürben",
+  "metaDescription": "Kostenloser 24-Fragen-Burnout- und Stress-Selbstcheck. Sehen Sie sich kostenlos Ihr Risikoniveau an und schalten Sie dann für 6,90 $ praktische Wiederherstellungsschritte und Ratschläge zu Grenzen frei.",
+  "resultLabel": "Ihr Burnout-Risikoniveau",
+  "resultMeta": "Basierend auf Erschöpfung, Losgelöstheit und Erfolgserlebnis",
+  "barsTitle": "Ihre drei Partituren",
+  "disclaimer": "Dabei handelt es sich um einen Selbsttest, nicht um eine medizinische oder psychologische Diagnose. Wenn Sie sich dauerhaft hoffnungslos fühlen, überfordert sind oder an Selbstverletzung denken, wenden Sie sich sofort an einen Arzt, eine qualifizierte psychiatrische Fachkraft oder an den örtlichen Notdienst.",
+  "locked": [
+    "Welcher Bereich zermürbt Sie: Müdigkeit, Distanziertheit oder verlorenes Selbstvertrauen",
+    "Was Ihre Ergebnisse im Klartext bedeuten",
+    "Mit kleinen Wiederherstellungsschritten können Sie diese Woche beginnen",
+    "Wie man Grenzen setzt, ohne Brücken einzureißen",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Müdigkeit ist normal. Wenn Sie sich wochenlang müde und ausgeschaltet fühlen und das Gefühl haben, dass nichts, was Sie tun, etwas bedeutet, ist ein Zeichen dafür, dass Ihr Stress nicht abgebaut wird. Dieser 24-Fragen-Selbstcheck untersucht drei Anzeichen: Erschöpfung, Distanziertheit und ein geringeres Erfolgserlebnis.",
+    "Ihr Risikoniveau ist frei. Schalten Sie den vollständigen Leitfaden für 6,90 $ frei, um ein klares Bild davon zu erhalten, welcher Bereich zuerst behandelt werden muss, und um praktische Schritte zur Wiederherstellung zu erhalten."
+  ],
+  "highlights": [
+    "Erschöpfung – das Gefühl, ausgelaugt zu sein und leer auszugehen",
+    "Distanziertheit – zynisch werden, unzusammenhängend sein oder einfach nur den Bewegungen nachgehen",
+    "Geringe Erfolgserlebnisse – Zweifel an Ihrer Arbeit und Ihrem Fortschritt",
+    "Ein Risikoniveau im Klartext: niedrig, mäßig oder hoch"
+  ],
+  "faq": [
+    {
+      "q": "Handelt es sich um eine medizinische oder psychologische Diagnose?",
+      "a": "Nein. Es handelt sich lediglich um einen Selbsttest zur Reflexion. Wenn Sie Probleme haben, wenden Sie sich an einen Arzt oder eine psychiatrische Fachkraft."
+    },
+    {
+      "q": "Basiert dies auf einer urheberrechtlich geschützten Burnout-Skala?",
+      "a": "Nein. Alle Angaben sind unsere eigenen und wurden für diesen Selbstcheck verfasst. Die drei Bereiche – Erschöpfung, Distanziertheit und Leistung – sind häufig diskutierte Dimensionen von Burnout."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr Gesamtrisikoniveau und drei Score-Balken. Kostenpflichtig (6,90 $, einmalig): der vollständige Leitfaden mit der Bedeutung Ihrer Ergebnisse und praktischen Wiederherstellungsschritten."
+    },
+    {
+      "q": "Ist ein hoher Score ein Grund zur Panik?",
+      "a": "Nein. Es ist eine Aufforderung, Ihren Stress ernst zu nehmen und Veränderungen vorzunehmen – oft mit Unterstützung von Menschen in Ihrem Umfeld oder einem Fachmann."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Erschöpfung"
+    },
+    {
+      "key": "detachment",
+      "name": "Ablösung"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Verlorenes Vertrauen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Wenn ich mit der Arbeit fertig bin, fühle ich mich emotional ausgelaugt."
+    },
+    {
+      "id": "x2",
+      "text": "Auch nach einer durchgeschlafenen Nacht wache ich müde auf."
+    },
+    {
+      "id": "x3",
+      "text": "Es fällt mir schwer, in der Freizeit meine Energie zurückzugewinnen."
+    },
+    {
+      "id": "x4",
+      "text": "Ich fühle mich erschöpft, bevor der Arbeitstag überhaupt beginnt."
+    },
+    {
+      "id": "x5",
+      "text": "Kleine Aufgaben fühlen sich viel schwerer an als früher."
+    },
+    {
+      "id": "x6",
+      "text": "Am Ende der Woche fühle ich mich oft körperlich erschöpft."
+    },
+    {
+      "id": "x7",
+      "text": "Ich habe weniger Geduld mit Menschen als früher."
+    },
+    {
+      "id": "x8",
+      "text": "Ich habe an den meisten Tagen das Gefühl, dass ich leer bin."
+    },
+    {
+      "id": "d1",
+      "text": "Ich bin gegenüber meiner Arbeit zynischer geworden."
+    },
+    {
+      "id": "d2",
+      "text": "Das Ergebnis meiner Arbeit ist mir weniger wichtig als früher."
+    },
+    {
+      "id": "d3",
+      "text": "Ich ertappe mich dabei, wie ich die Bewegungen durchführe."
+    },
+    {
+      "id": "d4",
+      "text": "Ich bezweifle, dass meine Arbeit einen Unterschied macht."
+    },
+    {
+      "id": "d5",
+      "text": "Ich vermeide es so weit wie möglich, an die Arbeit zu denken."
+    },
+    {
+      "id": "d6",
+      "text": "Ich fühle mich von den Menschen, mit denen ich arbeite, getrennt."
+    },
+    {
+      "id": "d7",
+      "text": "Es fällt mir schwer, mich für meine Aufgaben zu interessieren."
+    },
+    {
+      "id": "d8",
+      "text": "Ich mache das Minimum und schalte ab, sobald ich kann."
+    },
+    {
+      "id": "i1",
+      "text": "Ich habe das Gefühl, dass ich nichts Sinnvolles erledige."
+    },
+    {
+      "id": "i2",
+      "text": "Es fällt mir schwer, meine eigenen Fortschritte oder Erfolge zu erkennen."
+    },
+    {
+      "id": "i3",
+      "text": "Ich habe das Gefühl, die Probleme, mit denen ich bei der Arbeit konfrontiert bin, nicht effektiv lösen zu können."
+    },
+    {
+      "id": "i4",
+      "text": "Ich bezweifle, dass ich meinen Job gut machen kann."
+    },
+    {
+      "id": "i5",
+      "text": "Ich habe das Gefühl, dass ich das Vertrauen in die Fähigkeiten verloren habe, die ich einmal hatte."
+    },
+    {
+      "id": "i6",
+      "text": "Ich habe das Gefühl, dass nichts, was ich tue, einen Unterschied machen wird."
+    },
+    {
+      "id": "i7",
+      "text": "Es fällt mir schwerer als früher, mit Problemen bei der Arbeit umzugehen."
+    },
+    {
+      "id": "i8",
+      "text": "Ich bin enttäuscht über das, was ich erreicht habe."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Ausgewogen",
+      "tagline": "Ihr Stresslevel scheint im Moment beherrschbar zu sein.",
+      "summary": "Sie haben wie jeder andere müde Tage, aber Sie erholen sich und fühlen sich immer noch mit dem verbunden, was Sie tun. Ihr Burnout-Risiko erscheint derzeit gering.",
+      "strengths": [
+        "In der Freizeit erholt man sich gut",
+        "Sie finden immer noch einen Sinn in Ihrer Arbeit",
+        "Sie haben Energie für Dinge außerhalb der Arbeit"
+      ],
+      "growth": [
+        "Schützen Sie die Gewohnheiten, die Sie stabil halten",
+        "Achten Sie während der Hochsaison auf frühe Anzeichen",
+        "Melden Sie sich bei Kollegen, die angespannter zu sein scheinen als Sie"
+      ],
+      "work": "Behalten Sie Ihre Zeitgrenzen bei und machen Sie weiter, was auch immer funktioniert – Schlafen, Sport treiben, Pausen und echte Freizeit.",
+      "tips": [
+        "Schützen Sie einen arbeitsfreien Abend pro Woche",
+        "Buchen Sie jetzt Ihre nächste echte Auszeit",
+        "Fragen Sie einen Kollegen, wie es ihm wirklich geht"
+      ]
+    },
+    "moderate": {
+      "name": "Angespannt",
+      "tagline": "Stress beginnt sich zu zeigen – handeln Sie, bevor er normal wird.",
+      "summary": "Sie sind häufiger müde und die Arbeit fühlt sich möglicherweise schwerer oder weniger sinnvoll an als zuvor. Dies ist der Punkt, an dem kleine Änderungen die größte Wirkung haben.",
+      "strengths": [
+        "Sie bemerken immer noch, dass etwas nicht stimmt",
+        "Es gibt Bereiche in Ihrem Leben, die Ihnen noch Kraft geben",
+        "Sie können dies mit ein paar gezielten Änderungen ändern"
+      ],
+      "growth": [
+        "Warten Sie nicht auf einen Feiertag, um das Problem zu beheben",
+        "Suchen Sie den größten Abfluss und legen Sie eine Grenze um ihn herum fest",
+        "Sprechen Sie mit jemandem, dem Sie vertrauen, darüber, wie Sie sich fühlen"
+      ],
+      "work": "Schauen Sie sich Ihre Woche an: Welche Aufgaben, Personen oder Stunden belasten Sie am meisten? Schneiden Sie eine davon ab, delegieren Sie sie oder verhandeln Sie sie neu und sorgen Sie für eine echte Mittagspause.",
+      "tips": [
+        "Wählen Sie eine Arbeitsgrenze und bewahren Sie sie zwei Wochen lang auf",
+        "Bewegen oder gehen Sie 20 Minuten am Tag",
+        "Sagen Sie einem Freund oder Vorgesetzten einen ehrlichen Satz darüber, wie Sie sich fühlen"
+      ]
+    },
+    "high": {
+      "name": "Läuft im leeren Zustand",
+      "tagline": "Sie zeigen starke Burnout-Anzeichen – bitte nehmen Sie dies ernst.",
+      "summary": "Erschöpfung, Distanziertheit oder verlorenes Selbstvertrauen machen sich bei Ihnen deutlich bemerkbar. Dabei handelt es sich nicht um einen Charakterfehler oder um ein Anzeichen dafür, dass Sie schwach sind – es passiert, wenn der Stress zu lange andauert und es nicht zu einer ausreichenden Erholung kommt.",
+      "strengths": [
+        "Sie haben ehrlich geantwortet – das erfordert Mut",
+        "Sie haben bereits erkannt, was falsch ist",
+        "Dies kann durch Unterstützung und echte Veränderungen verbessert werden"
+      ],
+      "growth": [
+        "Versuchen Sie nicht, das Problem alleine oder durch stärkeres Drücken zu beheben",
+        "Sprechen Sie diese Woche mit einem Arzt, einem Psychologen oder einer Vertrauensperson",
+        "Reduzieren Sie die Anforderungen, wo Sie können: Freizeit, weniger Verpflichtungen, um Hilfe bitten"
+      ],
+      "work": "Burnout lässt sich nicht durch Willenskraft beheben. Nehmen Sie sich nach Möglichkeit eine Auszeit, sprechen Sie mit Ihrem Vorgesetzten oder der Personalabteilung über die Arbeitsbelastung und holen Sie sich professionelle Unterstützung.",
+      "tips": [
+        "Vereinbaren Sie diese Woche einen Arzt- oder Beratungstermin",
+        "Sagen Sie einer Person, der Sie vertrauen, wie es Ihnen wirklich geht",
+        "Streichen Sie eine Verpflichtung aus Ihrer Woche – und zwar noch heute"
+      ]
+    }
+  }
+}

@@ -15,7 +15,7 @@ import {
   type GenericScores,
 } from '../functions/_lib/engine.ts';
 import { cleanAnswers, rankRoles, riasecCode, scoreAnswers, RIASEC_CODES } from '../functions/_lib/scoring.ts';
-import { productIdFor } from '../functions/_lib/products.ts';
+import { checkoutProductFor, productIdFor } from '../functions/_lib/products.ts';
 import type { TestDef } from '../src/data/tests/types.ts';
 import type { Env } from '../functions/_lib/http.ts';
 import questions from '../src/data/questions.json' with { type: 'json' };
@@ -327,18 +327,34 @@ test('career bank has interests, 26 roles, and interest items drive RIASEC score
   assert.ok(ranked[0].fit >= 0 && ranked[0].fit <= 100);
 });
 
-test('productIdFor: slug map first, legacy CREEM_PRODUCT_ID only for career-fit', () => {
+test('checkoutProductFor: shared product + custom_price by default, slug map optional', () => {
   const env = (vars: Record<string, string>) => vars as unknown as Env;
-  assert.equal(
-    productIdFor(env({ CREEM_PRODUCT_IDS: '{"type-16":"prod_16","career-fit":"prod_2"}' }), 'type-16'),
-    'prod_16'
+  // Zero-config default: every test reuses CREEM_PRODUCT_ID and passes its own price in cents.
+  assert.deepEqual(checkoutProductFor(env({ CREEM_PRODUCT_ID: 'prod_main' }), 'type-16', 9.9), {
+    productId: 'prod_main',
+    customPrice: 990,
+  });
+  assert.deepEqual(checkoutProductFor(env({ CREEM_PRODUCT_ID: 'prod_main' }), 'money-personality', 5.9), {
+    productId: 'prod_main',
+    customPrice: 590,
+  });
+  assert.deepEqual(checkoutProductFor(env({ CREEM_PRODUCT_ID: 'prod_main' }), 'attachment-style', 6.99), {
+    productId: 'prod_main',
+    customPrice: 699,
+  });
+  // Optional override: a slug mapped in CREEM_PRODUCT_IDS uses its own product price.
+  assert.deepEqual(
+    checkoutProductFor(
+      env({ CREEM_PRODUCT_IDS: '{"type-16":"prod_16"}', CREEM_PRODUCT_ID: 'prod_main' }),
+      'type-16',
+      9.9
+    ),
+    { productId: 'prod_16' }
   );
-  assert.equal(
-    productIdFor(env({ CREEM_PRODUCT_IDS: '{"career-fit":"prod_2"}', CREEM_PRODUCT_ID: 'prod_legacy' }), 'career-fit'),
-    'prod_2'
-  );
-  assert.equal(productIdFor(env({ CREEM_PRODUCT_ID: 'prod_legacy' }), 'career-fit'), 'prod_legacy');
-  assert.equal(productIdFor(env({ CREEM_PRODUCT_ID: 'prod_legacy' }), 'type-16'), '');
+  // Nothing configured → null.
+  assert.equal(checkoutProductFor(env({}), 'type-16', 9.9), null);
+  assert.equal(productIdFor(env({ CREEM_PRODUCT_ID: 'prod_main' }), 'type-16'), 'prod_main');
   assert.equal(productIdFor(env({ CREEM_PRODUCT_IDS: 'not json' }), 'money-personality'), '');
   assert.equal(productIdFor(env({ CREEM_PRODUCT_IDS: '{"money-personality": 12}' }), 'money-personality'), '');
+  assert.equal(productIdFor(env({}), 'type-16'), '');
 });

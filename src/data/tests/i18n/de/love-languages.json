@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Liebessprachtest",
+  "navTitle": "Liebessprachen",
+  "tagline": "Entdecken Sie, wie Sie sich am meisten geliebt und umsorgt fühlen",
+  "metaDescription": "Kostenloser Liebessprachtest mit 30 Fragen für Paare und Dating. Finden Sie die beste Art, sich geliebt zu fühlen, und schalten Sie dann den vollständigen Beziehungsratgeber für 9,90 $ frei.",
+  "resultLabel": "Ihre beste Art, sich geliebt zu fühlen",
+  "resultMeta": "Eine von sechs Liebesvorlieben",
+  "barsTitle": "Ihre sechs Vorlieben",
+  "disclaimer": "Dieser Bericht ist ein Leitfaden zur Selbstreflexion, um Ihre Vorlieben in engen Beziehungen zu verstehen. Es handelt sich nicht um eine Diagnose oder ein Beziehungsurteil.",
+  "locked": [
+    "Ihre primären und sekundären Liebespräferenzen",
+    "Was gibt Ihnen das Gefühl, geliebt zu werden – und was erschöpft Sie im Stillen?",
+    "Wie Sie um das bitten, was Sie brauchen, ohne anspruchsvoll zu klingen",
+    "Was kann man einem Partner mit einem anderen Stil schenken?",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Menschen fühlen sich auf unterschiedliche Weise geliebt: Manche brauchen Worte, manche brauchen Zeit, manche brauchen Hilfe beim Abwasch. Dieser 30-Fragen-Test misst sechs Präferenzen – von ermutigenden Worten und konzentrierter Zeit bis hin zu aufmerksamen Geschenken, praktischer Hilfe, herzlicher Nähe und gemeinsamem Wachstum.",
+    "Sehen Sie sich Ihren primären Liebesstil kostenlos an. Schalten Sie den vollständigen Leitfaden für 9,90 $ frei, um Ihren sekundären Stil zu verstehen, was Sie erschöpft und wie Sie um das bitten können, was Sie brauchen – egal, ob Sie sich verabreden oder verheiratet sind."
+  ],
+  "highlights": [
+    "Ermutigende Worte – Komplimente, Wertschätzung und ehrliches Lob",
+    "Konzentrierte Zeit – ungeteilte Aufmerksamkeit ohne Telefon in der Hand",
+    "Nachdenkliche Aufmerksamkeiten – kleine Geschenke, die jemandem zeigen, dass er sich erinnert",
+    "Praktische Hilfe – jemand, der Ihnen den Tag erleichtert",
+    "Herzliche Nähe – eine Umarmung, eine Hand, körperlicher Trost",
+    "Gemeinsames Wachstum – ein Partner, der Ihre Ziele und Ihr Wachstum unterstützt"
+  ],
+  "faq": [
+    {
+      "q": "Ist das „Die 5 Sprachen der Liebe“?",
+      "a": "Nein. Dies ist ein unabhängiger Test mit sechs Präferenzbereichen und unseren eigenen Fragen. Es ist nicht mit einem Buch oder einer markenrechtlich geschützten Bewertung verbunden."
+    },
+    {
+      "q": "Können Paare es gemeinsam einnehmen?",
+      "a": "Ja – das ist eine der besten Möglichkeiten, es zu nutzen. Nehmen Sie es einzeln, vergleichen Sie dann Ihre Top-Styles und sprechen Sie darüber, wovon jeder von Ihnen mehr braucht."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Gratis: Ihr Top-Liebesstil und Ihre sechs Score-Balken. Kostenpflichtig (9,90 $, einmalig): der vollständige Leitfaden mit Ihrem sekundären Stil, was Sie erschöpft, wie Sie nach Ihren Bedürfnissen fragen können und Tipps zur Kompatibilität."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Ermutigende Worte"
+    },
+    {
+      "key": "time",
+      "name": "Konzentrierte Zeit"
+    },
+    {
+      "key": "tokens",
+      "name": "Nachdenkliche Token"
+    },
+    {
+      "key": "help",
+      "name": "Praktische Hilfe"
+    },
+    {
+      "key": "closeness",
+      "name": "Herzliche Nähe"
+    },
+    {
+      "key": "growth",
+      "name": "Gemeinsames Wachstum"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Ich fühle mich am meisten umsorgt, wenn mir jemand sagt, dass er stolz auf mich ist."
+    },
+    {
+      "id": "w2",
+      "text": "Ein aufrichtiges Kompliment kann mir den ganzen Tag verschönern."
+    },
+    {
+      "id": "w3",
+      "text": "Ich muss „Ich liebe dich“ oder „Ich schätze dich“ hören und darf es nicht einfach nur annehmen."
+    },
+    {
+      "id": "w4",
+      "text": "Verletzende Worte bleiben mir lange im Gedächtnis."
+    },
+    {
+      "id": "w5",
+      "text": "Wenn mir jemand für etwas Kleines dankt, fühle ich mich wirklich gesehen."
+    },
+    {
+      "id": "t1",
+      "text": "Ein langsames Abendessen ohne Telefon bedeutet mir mehr als ein teures Geschenk."
+    },
+    {
+      "id": "t2",
+      "text": "Ich fühle mich geliebt, wenn mir jemand seine volle Aufmerksamkeit schenkt."
+    },
+    {
+      "id": "t3",
+      "text": "Ich genieße die gemeinsame Zeit am meisten, wenn wir nur zu zweit sind."
+    },
+    {
+      "id": "t4",
+      "text": "Abgesagte Pläne haben mir mehr wehgetan, als den Leuten vielleicht bewusst ist."
+    },
+    {
+      "id": "t5",
+      "text": "Ein Spaziergang und ein echtes Gespräch sind meine Vorstellung von einem perfekten Abend."
+    },
+    {
+      "id": "g1",
+      "text": "Eine kleine Überraschung, die zeigt, dass sich jemand an etwas über mich erinnert, bedeutet viel."
+    },
+    {
+      "id": "g2",
+      "text": "Ich bewahre über Jahre hinweg bedeutungsvolle Geschenke, Notizen oder Souvenirs auf."
+    },
+    {
+      "id": "g3",
+      "text": "Wenn mir jemand von einer Reise eine Kleinigkeit mitbringt, fühle ich mich umsorgt."
+    },
+    {
+      "id": "g4",
+      "text": "Ein aufmerksames Geschenk sagt mehr „Ich kenne dich“ als ein teures."
+    },
+    {
+      "id": "g5",
+      "text": "Ein wichtiges Datum zu vergessen schmerzt mehr, als ich normalerweise zugebe."
+    },
+    {
+      "id": "h1",
+      "text": "Ich fühle mich geliebt, wenn mir jemand bei einer Aufgabe hilft, wenn ich müde oder beschäftigt bin."
+    },
+    {
+      "id": "h2",
+      "text": "Taten bedeuten mir mehr als Worte."
+    },
+    {
+      "id": "h3",
+      "text": "Wenn mein Partner eine Aufgabe erledigt, die mir nicht gefällt, fühle ich mich umsorgt."
+    },
+    {
+      "id": "h4",
+      "text": "Es bedeutet mir sehr viel, wenn jemand merkt, dass ich Hilfe brauche und es einfach tut."
+    },
+    {
+      "id": "h5",
+      "text": "Ich fühle mich unterstützt, wenn mir jemand unaufgefordert den Tag erleichtert."
+    },
+    {
+      "id": "c1",
+      "text": "Ich fühle mich sicher und geliebt, wenn jemand meine Hand hält oder mich umarmt."
+    },
+    {
+      "id": "c2",
+      "text": "Körperlicher Trost beruhigt mich schneller als Worte."
+    },
+    {
+      "id": "c3",
+      "text": "Ich mag es, in der Nähe der Person zu sein, die ich liebe, während ich mich entspanne oder etwas ansehe."
+    },
+    {
+      "id": "c4",
+      "text": "Eine herzliche Umarmung am Ende eines anstrengenden Tages macht für mich einen echten Unterschied."
+    },
+    {
+      "id": "c5",
+      "text": "Wenn ich eng beieinander sitze, fühle ich mich verbunden, auch ohne zu reden."
+    },
+    {
+      "id": "d1",
+      "text": "Ich fühle mich am meisten geliebt, wenn mich jemand zum Wachsen ermutigt."
+    },
+    {
+      "id": "d2",
+      "text": "Ich möchte einen Partner, der meine Ziele unterstützt und meine Fortschritte feiert."
+    },
+    {
+      "id": "d3",
+      "text": "Jemand, der auf meine Ideen hört und mich herausfordert, neue Dinge auszuprobieren, gibt mir das Gefühl, geschätzt zu werden."
+    },
+    {
+      "id": "d4",
+      "text": "Ich fühle mich umsorgt, wenn sich jemand die Zeit nimmt, herauszufinden, was mir wichtig ist."
+    },
+    {
+      "id": "d5",
+      "text": "Die besten Beziehungen helfen mir, eine bessere Version meiner selbst zu werden."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Ermutigende Worte",
+      "tagline": "Man fühlt sich geliebt, wenn man es hört.",
+      "summary": "Komplimente, Wertschätzung und ehrliche Ermutigung treffen Sie tief. Sie wiederholen jahrelang freundliche Worte – und auch verletzende.",
+      "strengths": [
+        "Du merkst Anstrengung und bedankst dich",
+        "Du bist gut darin, Menschen anzufeuern",
+        "Sie kommunizieren herzlich und offen"
+      ],
+      "growth": [
+        "Worte können länger im Gedächtnis bleiben als beabsichtigt",
+        "Schweigen kann sich für Sie wie Missbilligung anfühlen",
+        "Versuchen Sie, Liebe nicht nur daran zu messen, was laut gesagt wird"
+      ],
+      "relationships": "Sagen Sie Ihrem Partner deutlich: „Ich muss hören, dass Sie mich schätzen.“ Bitten Sie sie, konkret zu sein – was ihnen aufgefallen ist, und nicht nur „gute Arbeit“.",
+      "tips": [
+        "Bitten Sie jede Woche um ein bestimmtes Kompliment",
+        "Beachten Sie, wenn Taten Liebe zeigen, auch wenn die Worte leise sind",
+        "Beginnen Sie ein Gespräch mit einem aufrichtigen Dankeschön"
+      ]
+    },
+    "time": {
+      "name": "Konzentrierte Zeit",
+      "tagline": "Du fühlst dich geliebt, wenn dir jemand seine volle Aufmerksamkeit schenkt.",
+      "summary": "Ein Abendessen ohne Telefon, ein langer Spaziergang, ein echtes Gespräch – dort fühlen Sie sich am meisten wertgeschätzt. Aufgegebene Pläne und halbes Zuhören tun mehr weh, als den Leuten bewusst ist.",
+      "strengths": [
+        "Du bist den Menschen gegenüber völlig präsent",
+        "Sie schaffen sinnvolle gemeinsame Rituale",
+        "Du hörst aufmerksam zu"
+      ],
+      "growth": [
+        "Sie können sich ungeliebt fühlen, selbst wenn jemand es auf andere Weise versucht",
+        "Arbeitsreiche Wochen können dazu führen, dass Sie sich ignoriert fühlen",
+        "Um dies zu kompensieren, kann es sein, dass Sie zu viel Zeit einplanen"
+      ],
+      "relationships": "Bitten Sie um geschützte Zeit – ein wöchentliches Date, eine telefonfreie Stunde – und schützen Sie diese in beide Richtungen.",
+      "tips": [
+        "Vereinbaren Sie eine wiederkehrende telefonfreie Stunde mit jemandem, den Sie lieben",
+        "Sagen Sie: „Du fehlst mir, können wir bald Zeit haben?“ statt zu warten",
+        "Versuchen Sie einmal pro Woche einen gemeinsamen 20-minütigen Spaziergang"
+      ]
+    },
+    "tokens": {
+      "name": "Nachdenkliche Token",
+      "tagline": "Du fühlst dich geliebt, wenn sich jemand im Kleinen an dich erinnert.",
+      "summary": "Eine kleine Überraschung, eine Notiz, ein Souvenir von einer Reise – es geht nicht um Geld. Es ist ein Beweis dafür, dass jemand an Sie gedacht hat, als Sie nicht da waren.",
+      "strengths": [
+        "Du bist großartig darin, dir zu merken, was anderen gefällt",
+        "Sie gehen mit kleinen Gesten rücksichtsvoll um",
+        "Sie bemerken Details über die Menschen, die Sie lieben"
+      ],
+      "growth": [
+        "Möglicherweise lesen Sie zu viel in ein vergessenes Datum hinein",
+        "Man könnte Ausgaben mit Fürsorge gleichsetzen",
+        "Es ist in Ordnung, zu sagen, was Ihnen gefällt, anstatt Andeutungen zu machen"
+      ],
+      "relationships": "Sagen Sie Ihrem Partner, was die Geste für Sie bedeutet: „Es ist nicht der Preis, sondern dass Sie an mich gedacht haben.“",
+      "tips": [
+        "Führen Sie eine kurze Liste mit kleinen Dingen, die Sie glücklich machen",
+        "Bitten Sie um Notizen oder kleine Überraschungen, anstatt Hinweise zu hinterlassen",
+        "Erstellen Sie auch eine Liste der kostenlosen Geschenke, die Ihnen andere Menschen machen"
+      ]
+    },
+    "help": {
+      "name": "Praktische Hilfe",
+      "tagline": "Du fühlst dich geliebt, wenn dir jemand den Tag erleichtert.",
+      "summary": "Du merkst Anstrengung. Jemand, der einem die Arbeit abnimmt, einem hilft, wenn man müde ist, oder etwas unaufgefordert repariert, bedeutet mehr als Blumen.",
+      "strengths": [
+        "Du bist zuverlässig und praktisch veranlagt",
+        "Du zeigst Liebe, indem du tust",
+        "Sie schätzen Einsatz und Durchhaltevermögen"
+      ],
+      "growth": [
+        "Möglicherweise fallen Ihnen süße Worte nicht auf, während Sie auf Taten warten",
+        "Wenn die Hilfe einseitig erfolgt, kann man das Gefühl haben, selbstverständlich zu sein",
+        "Bitten Sie um Hilfe, bevor Sie ausbrennen"
+      ],
+      "relationships": "Stellen Sie Anfragen konkret und freundlich: „Könnten Sie dienstags das Abendessen übernehmen?“ Funktioniert besser als „Du hilfst nie“.",
+      "tips": [
+        "Bitten Sie diese Woche um eine konkrete Aufgabe",
+        "Vielen Dank für die Mühe, die Sie sehen",
+        "Sagen Sie laut, dass Sie Unterstützung wollen, bevor Sie erschöpft sind"
+      ]
+    },
+    "closeness": {
+      "name": "Herzliche Nähe",
+      "tagline": "Durch Berührung und körperliche Präsenz fühlt man sich geliebt.",
+      "summary": "Eine Umarmung, eine Hand gehalten, eng auf dem Sofa sitzen – körperliche Nähe beruhigt und gibt einem ein sicheres Gefühl. Distanz kann sich, selbst in kleinen Dosen, wie Zurückweisung anfühlen.",
+      "strengths": [
+        "Sie spenden auf natürliche Weise Trost",
+        "Du bist liebevoll und präsent",
+        "Du beruhigst die Menschen um dich herum"
+      ],
+      "growth": [
+        "Sie können sich abgelehnt fühlen, wenn jemand nicht in einer hitzigen Stimmung ist",
+        "Die physische Distanz kann sich größer anfühlen, als sie ist",
+        "Sprechen Sie offen über Touch-Vorlieben"
+      ],
+      "relationships": "Teilen Sie mit, was Ihnen gefällt: eine Umarmung, wenn Sie nach Hause kommen, Händchenhalten beim Spaziergang. Fragen Sie auch, wie gerne Ihr Partner berührt wird.",
+      "tips": [
+        "Beginnen Sie den Tag mit einer echten Umarmung",
+        "Bitten Sie um Trost, wenn Sie ihn brauchen, anstatt sich deprimiert zu fühlen",
+        "Überprüfen Sie die Vorlieben Ihres Partners – Berührungen sollten sich für beide gut anfühlen"
+      ]
+    },
+    "growth": {
+      "name": "Gemeinsames Wachstum",
+      "tagline": "Du fühlst dich geliebt, wenn jemand möchte, dass du dein bestes Selbst wirst.",
+      "summary": "Unterstützung für Ihre Ziele, Neugier auf Ihre Ideen und ein Partner, der mit Ihnen wächst – das gibt Ihnen das Gefühl, wertgeschätzt zu werden.",
+      "strengths": [
+        "Du bist neugierig und offen für neue Ideen",
+        "Sie unterstützen die Ziele der Menschen",
+        "Du bringst Schwung in Beziehungen"
+      ],
+      "growth": [
+        "Sie fühlen sich möglicherweise festgefahren, wenn ein Partner nicht ehrgeizig ist",
+        "Versuchen Sie, die Liebe nicht in ein Projekt zu verwandeln",
+        "Gönnen Sie sich und anderen Ruhetage"
+      ],
+      "relationships": "Sprechen Sie regelmäßig über Ziele und Träume – und schaffen Sie Raum, um sowohl kleine Fortschritte als auch große Erfolge zu feiern.",
+      "tips": [
+        "Teilen Sie ein Ziel mit, auf das Sie sich diese Woche freuen",
+        "Fragen Sie einen Partner, worauf er hinarbeitet",
+        "Feiern Sie einen kleinen Sieg laut"
+      ]
+    }
+  }
+}

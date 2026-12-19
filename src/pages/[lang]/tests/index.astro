@@ -1,0 +1,16 @@
+---
+import TestsIndexView from '~/components/pages/TestsIndexView.astro';
+import { LOCALES, type Locale } from '~/i18n/config';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+---
+
+<TestsIndexView lang={lang} />

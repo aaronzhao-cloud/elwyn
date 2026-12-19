@@ -1,4 +1,6 @@
-import type { ProfileDef, TestDef } from '../../src/data/tests/types';
+import type { ProfileDef, TestDef } from '../../src/data/tests/types.ts';
+import type { SiteLang } from '../../src/i18n/config.ts';
+import { getMessages } from '../../src/i18n/messages/index.ts';
 
 export interface Answer {
   id: string;
@@ -163,32 +165,33 @@ export interface GenericReport {
   disclaimer: string;
 }
 
-/** Deterministic report used when AI is not configured or fails. */
-export function buildGenericReport(test: TestDef, scores: GenericScores): GenericReport {
+/** Deterministic report used when AI is not configured or fails. `test` should already be localised. */
+export function buildGenericReport(test: TestDef, scores: GenericScores, lang: SiteLang = 'en'): GenericReport {
+  const srv = getMessages(lang).server;
   const resolved = resolveResult(test, scores);
   const p = resolved.profile;
   const blocks: ReportBlock[] = [];
-  if (p.strengths?.length) blocks.push({ title: 'Your strengths', bullets: p.strengths });
-  if (p.growth?.length) blocks.push({ title: 'Where you can grow', bullets: p.growth });
-  if (p.work) blocks.push({ title: 'At work', paragraphs: [p.work] });
-  if (p.relationships) blocks.push({ title: 'In close relationships', paragraphs: [p.relationships] });
-  if (p.tips?.length) blocks.push({ title: 'Practical next steps', bullets: p.tips });
+  if (p.strengths?.length) blocks.push({ title: srv.blockStrengths, bullets: p.strengths });
+  if (p.growth?.length) blocks.push({ title: srv.blockGrowth, bullets: p.growth });
+  if (p.work) blocks.push({ title: srv.blockWork, paragraphs: [p.work] });
+  if (p.relationships) blocks.push({ title: srv.blockRelationships, paragraphs: [p.relationships] });
+  if (p.tips?.length) blocks.push({ title: srv.blockTips, bullets: p.tips });
 
   const sorted = [...(test.dimensions ?? [])].sort((a, b) => (scores.dims[b.key] ?? 0) - (scores.dims[a.key] ?? 0));
   const top = sorted[0];
   let summary = p.summary ?? '';
   if (test.engine === 'top' && top) {
-    summary += ` Your highest score is ${top.name} (${scores.dims[top.key]}%).`;
+    summary += srv.highestScore.replace('{name}', top.name).replace('{score}', String(scores.dims[top.key]));
   }
   if (test.engine === 'bands' && sorted.length) {
     const lowest = sorted[sorted.length - 1];
-    summary += ` Your lowest score is ${lowest.name} (${scores.dims[lowest.key]}%).`;
+    summary += srv.lowestScore.replace('{name}', lowest.name).replace('{score}', String(scores.dims[lowest.key]));
   }
   const headline = resolved.code ? `${p.name} (${resolved.code})` : p.name;
   return {
     headline,
     summary,
     blocks,
-    disclaimer: test.disclaimer || DEFAULT_DISCLAIMER,
+    disclaimer: test.disclaimer || srv.defaultDisclaimer || DEFAULT_DISCLAIMER,
   };
 }

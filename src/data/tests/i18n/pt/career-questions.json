@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Eu sou a vida da festa."
+    },
+    {
+      "id": "a1",
+      "text": "Sinto pouca preocupação pelos outros."
+    },
+    {
+      "id": "c1",
+      "text": "Estou sempre preparado."
+    },
+    {
+      "id": "n1",
+      "text": "Fico estressado facilmente."
+    },
+    {
+      "id": "o1",
+      "text": "Tenho um vocabulário rico."
+    },
+    {
+      "id": "e2",
+      "text": "Eu não falo muito."
+    },
+    {
+      "id": "a2",
+      "text": "Estou interessado em pessoas."
+    },
+    {
+      "id": "c2",
+      "text": "Deixo meus pertences por aí."
+    },
+    {
+      "id": "n2",
+      "text": "Estou relaxado na maior parte do tempo."
+    },
+    {
+      "id": "o2",
+      "text": "Tenho dificuldade em compreender ideias abstratas."
+    },
+    {
+      "id": "e3",
+      "text": "Sinto-me confortável perto das pessoas."
+    },
+    {
+      "id": "a3",
+      "text": "Eu insulto as pessoas."
+    },
+    {
+      "id": "c3",
+      "text": "Presto atenção aos detalhes."
+    },
+    {
+      "id": "n3",
+      "text": "Eu me preocupo com as coisas."
+    },
+    {
+      "id": "o3",
+      "text": "Eu tenho uma imaginação fértil."
+    },
+    {
+      "id": "e4",
+      "text": "Eu fico em segundo plano."
+    },
+    {
+      "id": "a4",
+      "text": "Simpatizo com os sentimentos dos outros."
+    },
+    {
+      "id": "c4",
+      "text": "Eu faço uma bagunça nas coisas."
+    },
+    {
+      "id": "n4",
+      "text": "Raramente me sinto triste."
+    },
+    {
+      "id": "o4",
+      "text": "Não estou interessado em ideias abstratas."
+    },
+    {
+      "id": "e5",
+      "text": "Eu inicio conversas."
+    },
+    {
+      "id": "a5",
+      "text": "Não estou interessado nos problemas dos outros."
+    },
+    {
+      "id": "c5",
+      "text": "Eu faço as tarefas imediatamente."
+    },
+    {
+      "id": "n5",
+      "text": "Fico facilmente perturbado."
+    },
+    {
+      "id": "o5",
+      "text": "Tenho excelentes ideias."
+    },
+    {
+      "id": "e6",
+      "text": "Tenho pouco a dizer."
+    },
+    {
+      "id": "a6",
+      "text": "Eu tenho um coração mole."
+    },
+    {
+      "id": "c6",
+      "text": "Muitas vezes esqueço de colocar as coisas de volta em seus devidos lugares."
+    },
+    {
+      "id": "n6",
+      "text": "Eu fico chateado facilmente."
+    },
+    {
+      "id": "o6",
+      "text": "Eu não tenho uma boa imaginação."
+    },
+    {
+      "id": "e7",
+      "text": "Converso com muitas pessoas diferentes nas festas."
+    },
+    {
+      "id": "a7",
+      "text": "Não estou realmente interessado nos outros."
+    },
+    {
+      "id": "c7",
+      "text": "Eu gosto de ordem."
+    },
+    {
+      "id": "n7",
+      "text": "Mudo muito meu humor."
+    },
+    {
+      "id": "o7",
+      "text": "Sou rápido para entender as coisas."
+    },
+    {
+      "id": "e8",
+      "text": "Não gosto de chamar atenção para mim."
+    },
+    {
+      "id": "a8",
+      "text": "Eu reservo um tempo para os outros."
+    },
+    {
+      "id": "c8",
+      "text": "Eu fujo dos meus deveres."
+    },
+    {
+      "id": "n8",
+      "text": "Tenho mudanças de humor frequentes."
+    },
+    {
+      "id": "o8",
+      "text": "Eu uso palavras difíceis."
+    },
+    {
+      "id": "e9",
+      "text": "Não me importo de ser o centro das atenções."
+    },
+    {
+      "id": "a9",
+      "text": "Sinto as emoções dos outros."
+    },
+    {
+      "id": "c9",
+      "text": "Eu sigo um cronograma."
+    },
+    {
+      "id": "n9",
+      "text": "Eu fico irritado facilmente."
+    },
+    {
+      "id": "o9",
+      "text": "Passo tempo refletindo sobre as coisas."
+    },
+    {
+      "id": "e10",
+      "text": "Fico quieto perto de estranhos."
+    },
+    {
+      "id": "a10",
+      "text": "Faço as pessoas se sentirem à vontade."
+    },
+    {
+      "id": "c10",
+      "text": "Sou exigente em meu trabalho."
+    },
+    {
+      "id": "n10",
+      "text": "Muitas vezes me sinto triste."
+    },
+    {
+      "id": "o10",
+      "text": "Estou cheio de ideias."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Gosto de trabalhar com as mãos para construir ou consertar coisas."
+    },
+    {
+      "id": "ir2",
+      "text": "Gosto de estar ao ar livre ou de me movimentar, em vez de ficar sentado em uma mesa."
+    },
+    {
+      "id": "ir3",
+      "text": "Eu gostaria de operar máquinas, ferramentas ou equipamentos."
+    },
+    {
+      "id": "ir4",
+      "text": "Gosto de tarefas onde consigo ver um resultado concreto no final."
+    },
+    {
+      "id": "ir5",
+      "text": "Gosto de aprender como funcionam as coisas mecânicas ou técnicas."
+    },
+    {
+      "id": "ir6",
+      "text": "Prefiro sentar-me à secretária do que trabalhar com ferramentas ou materiais."
+    },
+    {
+      "id": "ii1",
+      "text": "Gosto de investigar um problema até entender a causa raiz."
+    },
+    {
+      "id": "ii2",
+      "text": "Gosto de analisar dados ou evidências para encontrar padrões."
+    },
+    {
+      "id": "ii3",
+      "text": "Gosto de ler ou pesquisar assuntos profundamente."
+    },
+    {
+      "id": "ii4",
+      "text": "Gosto de perguntar por que e testar explicações."
+    },
+    {
+      "id": "ii5",
+      "text": "Eu adoraria projetar experimentos ou estudos."
+    },
+    {
+      "id": "ii6",
+      "text": "Prefiro não perder tempo analisando por que algo aconteceu, desde que funcione."
+    },
+    {
+      "id": "ia1",
+      "text": "Gosto de desenhar, escrever, projetar ou fazer coisas."
+    },
+    {
+      "id": "ia2",
+      "text": "Gosto de ter ideias originais e formas de expressá-las."
+    },
+    {
+      "id": "ia3",
+      "text": "Eu adoraria criar recursos visuais, histórias ou música."
+    },
+    {
+      "id": "ia4",
+      "text": "Prefiro tarefas abertas onde posso improvisar."
+    },
+    {
+      "id": "ia5",
+      "text": "Percebo beleza e design nas coisas do dia a dia."
+    },
+    {
+      "id": "ia6",
+      "text": "Prefiro rotinas claras a tarefas criativas abertas."
+    },
+    {
+      "id": "is1",
+      "text": "Gosto de ajudar as pessoas a aprender ou resolver problemas."
+    },
+    {
+      "id": "is2",
+      "text": "Gosto de ouvir as pessoas e apoiá-las."
+    },
+    {
+      "id": "is3",
+      "text": "Eu gostaria de ensinar, treinar ou orientar outras pessoas."
+    },
+    {
+      "id": "is4",
+      "text": "Me sinto bem quando consigo melhorar o dia de alguém."
+    },
+    {
+      "id": "is5",
+      "text": "Prefiro um trabalho onde interajo com as pessoas a maior parte do dia."
+    },
+    {
+      "id": "is6",
+      "text": "Prefiro trabalhar sozinho nas tarefas do que ajudar as pessoas o dia todo."
+    },
+    {
+      "id": "ie1",
+      "text": "Gosto de persuadir as pessoas e apresentar ideias."
+    },
+    {
+      "id": "ie2",
+      "text": "Gosto de liderar uma equipe em direção a um objetivo."
+    },
+    {
+      "id": "ie3",
+      "text": "Eu adoraria começar um negócio ou um novo empreendimento."
+    },
+    {
+      "id": "ie4",
+      "text": "Sinto-me confortável em assumir o comando de um grupo."
+    },
+    {
+      "id": "ie5",
+      "text": "Gosto de negociar e fechar negócios."
+    },
+    {
+      "id": "ie6",
+      "text": "Prefiro seguir um plano do que liderar ou persuadir os outros."
+    },
+    {
+      "id": "ic1",
+      "text": "Gosto de organizar informações, arquivos e agendas."
+    },
+    {
+      "id": "ic2",
+      "text": "Gosto de seguir processos e listas de verificação claros."
+    },
+    {
+      "id": "ic3",
+      "text": "Sou bom em manter registros ou planilhas precisas."
+    },
+    {
+      "id": "ic4",
+      "text": "Prefiro trabalhar com regras claras e etapas previsíveis."
+    },
+    {
+      "id": "ic5",
+      "text": "Gosto de verificar os detalhes para ter certeza de que nada está faltando."
+    },
+    {
+      "id": "ic6",
+      "text": "Não gosto de organizar arquivos, agendas ou registros."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Qual tarefa você mais gostaria em um dia normal de trabalho?",
+      "options": [
+        {
+          "text": "Consertar um sistema quebrado ou construir algo que funcione"
+        },
+        {
+          "text": "Explorando os dados para encontrar um padrão"
+        },
+        {
+          "text": "Projetar algo original, como uma interface ou visual"
+        },
+        {
+          "text": "Ajudar alguém a entender e resolver um problema"
+        },
+        {
+          "text": "Apresentar uma ideia ou liderar um projeto"
+        },
+        {
+          "text": "Organizar informações em etapas e listas de verificação claras"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Qual resultado faz você se sentir mais orgulhoso no trabalho?",
+      "options": [
+        {
+          "text": "Um problema difícil resolvido"
+        },
+        {
+          "text": "Algo que as pessoas acham bonito ou encantador"
+        },
+        {
+          "text": "Alguém que ajudei a crescer ou ter sucesso"
+        },
+        {
+          "text": "Um negócio fechado ou uma decisão vencida"
+        },
+        {
+          "text": "Um projeto entregue no prazo e sem pontas soltas"
+        },
+        {
+          "text": "Algo que funcione perfeitamente, construído com minhas próprias mãos"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Em uma equipe, qual papel você assume naturalmente?",
+      "options": [
+        {
+          "text": "O especialista que vai fundo na parte difícil"
+        },
+        {
+          "text": "O planejador que mantém tudo sob controle"
+        },
+        {
+          "text": "O persuasor que impulsiona as decisões"
+        },
+        {
+          "text": "O ouvinte que mantém as pessoas conectadas"
+        },
+        {
+          "text": "A pessoa ideal que traz um novo ângulo"
+        },
+        {
+          "text": "O realizador que realiza o trabalho prático"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Em qual ambiente você prefere trabalhar?",
+      "options": [
+        {
+          "text": "Um espaço tranquilo onde posso me concentrar por longos períodos"
+        },
+        {
+          "text": "Um ambiente prático com ferramentas e sistemas"
+        },
+        {
+          "text": "Um estúdio onde as ideias são moldadas visualmente"
+        },
+        {
+          "text": "Uma equipe onde converso com as pessoas o dia todo"
+        },
+        {
+          "text": "Um lugar de ritmo acelerado com metas e competição"
+        },
+        {
+          "text": "Um local estruturado com regras e horários claros"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Qual tipo de aprendizado você mais gosta?",
+      "options": [
+        {
+          "text": "Mergulhando profundamente em um tópico técnico"
+        },
+        {
+          "text": "Praticar uma habilidade prática até dominá-la"
+        },
+        {
+          "text": "Explorando ideias criativas e design"
+        },
+        {
+          "text": "Compreender as pessoas e o que as motiva"
+        },
+        {
+          "text": "Liderar discussões e persuadir outras pessoas"
+        },
+        {
+          "text": "Dominar processos claros e confiáveis"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Por qual resultado de trabalho você trocaria um salário mais alto?",
+      "options": [
+        {
+          "text": "Resolvendo problemas difíceis"
+        },
+        {
+          "text": "Construindo algo tangível"
+        },
+        {
+          "text": "Liberdade criativa"
+        },
+        {
+          "text": "Ajudando pessoas"
+        },
+        {
+          "text": "Influência e reconhecimento"
+        },
+        {
+          "text": "Estabilidade e ordem"
+        }
+      ]
+    }
+  ]
+}

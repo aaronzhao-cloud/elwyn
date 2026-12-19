@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Übersee-Anpassungstest",
+  "navTitle": "Anpassung im Ausland",
+  "tagline": "Sehen Sie, wie gut Sie sich im Leben im Ausland einleben",
+  "metaDescription": "Kostenloser 30-Fragen-Test zur Anpassung an das Ausland für Studenten, Expats und Neueinwanderer. Prüfen Sie Ihre soziale, praktische und emotionale Eignung und schalten Sie dann Ratschläge für 7,90 $ frei.",
+  "resultLabel": "Ihr Anpassungsniveau",
+  "resultMeta": "Basierend auf Zugehörigkeit, alltäglichem Selbstvertrauen und emotionaler Ausgeglichenheit",
+  "barsTitle": "Ihre drei Partituren",
+  "disclaimer": "Dieser Bericht ist ein Leitfaden zur Selbstreflexion für Menschen, die im Ausland leben, studieren oder arbeiten. Es handelt sich nicht um eine Diagnose der psychischen Gesundheit. Wenn Sie sich anhaltend niedergeschlagen, ängstlich oder unsicher fühlen, wenden Sie sich bitte an einen qualifizierten Fachmann oder einen lokalen Support-Service.",
+  "locked": [
+    "Wo Sie sich einleben – und wo die Reibung herrscht",
+    "Was Ihre drei Punkte für Ihren Alltag im Ausland bedeuten",
+    "Praktische Schritte für Freunde, Sprache und Alltagssicherheit",
+    "Wie man mit Heimweh und einsamen Wochen umgeht",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Das Leben im Ausland ist aufregend und anstrengend zugleich. Dieser 30-Fragen-Test untersucht drei Aspekte der Eingewöhnung: wie verbunden Sie sich mit den Menschen hier fühlen, wie sicher Sie im Alltag sind und wie ausgeglichen Ihre Gefühle sind.",
+    "Sie erhalten Ihr Gesamtanpassungsniveau kostenlos. Schalten Sie den vollständigen Leitfaden für 7,90 $ frei, um zu sehen, wo die Spannungen liegen und was Sie dagegen tun können – egal, ob Sie ein internationaler Student, ein Expat oder ein neuer Einwanderer sind."
+  ],
+  "highlights": [
+    "Soziale Zugehörigkeit – Freunde, Gemeinschaft und das Gefühl, bei Menschen zu Hause zu sein",
+    "Selbstvertrauen im Alltag – Sprache, Besorgungen, Systeme und tägliche Routinen",
+    "Emotionales Gleichgewicht – Stimmung, Heimweh, Bewältigung und Hoffnung",
+    "Ein allgemeines Anpassungsniveau von „immer noch auf den Beinen“ bis „sesshaft“"
+  ],
+  "faq": [
+    {
+      "q": "Für wen ist dieser Test?",
+      "a": "Internationale Studierende, Menschen im Arbeitseinsatz, Neueinwanderer und alle, die in den letzten Jahren in ein neues Land gezogen sind."
+    },
+    {
+      "q": "Ist es normal, sich im Ausland einsam zu fühlen?",
+      "a": "Sehr. Die meisten Menschen erleben einsame oder frustrierende Wochen, wenn sie ins Ausland ziehen. Ein niedriger Wert ist kein Misserfolg – ​​er zeigt, wo Unterstützung oder ein neuer Ansatz am meisten helfen würden."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr Gesamtanpassungsniveau und Ihre drei Punktebalken. Kostenpflichtig (7,90 $, einmalig): der vollständige Leitfaden mit der Bedeutung Ihrer Ergebnisse, praktischen Schritten und Tipps zur Bewältigung."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Soziale Zugehörigkeit"
+    },
+    {
+      "key": "practical",
+      "name": "Selbstvertrauen im Alltag"
+    },
+    {
+      "key": "emotional",
+      "name": "Emotionales Gleichgewicht"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Ich habe hier mindestens eine Person, die ich anrufen kann, wenn ich Hilfe brauche."
+    },
+    {
+      "id": "b2",
+      "text": "Ich weiß, wie man hier an geselligen Zusammenkünften teilnimmt, ohne sich fehl am Platz zu fühlen."
+    },
+    {
+      "id": "b3",
+      "text": "Ich fühle mich als Teil einer Gemeinschaft in meiner jetzigen Stadt."
+    },
+    {
+      "id": "b4",
+      "text": "Es fällt mir leicht, mit Einheimischen ins Gespräch zu kommen."
+    },
+    {
+      "id": "b5",
+      "text": "Ich fühle mich wohl, wenn ich jemanden auf einen Kaffee oder eine Mahlzeit einlade."
+    },
+    {
+      "id": "b6",
+      "text": "Ich habe Menschen, mit denen ich gute Nachrichten feiern kann."
+    },
+    {
+      "id": "b7",
+      "text": "Ich fühle mich hier in sozialen Situationen fehl am Platz."
+    },
+    {
+      "id": "b8",
+      "text": "Ich fühle mich oft wie ein Außenseiter, der hineinschaut."
+    },
+    {
+      "id": "b9",
+      "text": "Ich weiß, wo ich hier Leute treffen kann, die meine Interessen teilen."
+    },
+    {
+      "id": "b10",
+      "text": "Ich kann in der Gegenwart der Menschen hier ich selbst sein."
+    },
+    {
+      "id": "p1",
+      "text": "Ich kann hier alltägliche Besorgungen erledigen, ohne mich verloren zu fühlen."
+    },
+    {
+      "id": "p2",
+      "text": "Ich verstehe, wie lokale Systeme funktionieren – Verkehr, Bankwesen, Gesundheitsversorgung, Wohnen."
+    },
+    {
+      "id": "p3",
+      "text": "Ich fühle mich sicher im Umgang mit der Landessprache in alltäglichen Situationen."
+    },
+    {
+      "id": "p4",
+      "text": "Wenn etwas schief geht – eine Rechnung, ein Termin, ein Formular – weiß ich, wen ich fragen oder wohin ich gehen muss."
+    },
+    {
+      "id": "p5",
+      "text": "Ich habe hier meine Grundroutine geregelt: Lebensmittel, Transport und Zuhause."
+    },
+    {
+      "id": "p6",
+      "text": "Ich kann die Informationen, die ich benötige, ohne großen Stress in der Landessprache finden."
+    },
+    {
+      "id": "p7",
+      "text": "Der alltägliche Papierkram hier macht mich hilflos."
+    },
+    {
+      "id": "p8",
+      "text": "Ich vermeide Situationen, in denen ich die Landessprache sprechen muss."
+    },
+    {
+      "id": "p9",
+      "text": "Ich weiß, welche Shops, Dienste und Apps für den Alltag hier am besten geeignet sind."
+    },
+    {
+      "id": "p10",
+      "text": "Ich habe hier das Gefühl, die Kontrolle über meinen Alltag zu haben."
+    },
+    {
+      "id": "e1",
+      "text": "Ich fühle mich in meinem neuen Leben hier wohl."
+    },
+    {
+      "id": "e2",
+      "text": "Ich kann mein Leben hier genießen, auch wenn ich mein Zuhause vermisse."
+    },
+    {
+      "id": "e3",
+      "text": "Meine Stimmung ist von Woche zu Woche größtenteils stabil."
+    },
+    {
+      "id": "e4",
+      "text": "Ich habe gesunde Möglichkeiten, mit Heimweh umzugehen."
+    },
+    {
+      "id": "e5",
+      "text": "Ich fühle mich hier die meiste Zeit einsam."
+    },
+    {
+      "id": "e6",
+      "text": "Das Vermissen meiner alten Freunde und Familie hält mich davon ab, hier ein Leben aufzubauen."
+    },
+    {
+      "id": "e7",
+      "text": "Ich habe oft Angst, dass ich hier nie wirklich reinpassen werde."
+    },
+    {
+      "id": "e8",
+      "text": "Ich kann mit jemandem reden, wenn es mir schwerfällt."
+    },
+    {
+      "id": "e9",
+      "text": "In den meisten Wochen schlafe und ruhe ich gut."
+    },
+    {
+      "id": "e10",
+      "text": "Ich habe Hoffnung auf mein Leben hier."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Erledigt",
+      "tagline": "Sie haben sich hier ein Leben aufgebaut, das größtenteils funktioniert.",
+      "summary": "Du fühlst dich in deinem Alltag zu Hause, hast Menschen, auf die du zählen kannst und überstehst auch die schwierigeren Wochen, ohne den Halt zu verlieren.",
+      "strengths": [
+        "Starke Alltagsroutinen und lokales Know-how",
+        "Ein Support-Netzwerk, auf das Sie sich verlassen können",
+        "Gesunde Möglichkeiten, mit Heimweh umzugehen"
+      ],
+      "growth": [
+        "Investieren Sie weiterhin in Freundschaften – sie müssen weiterhin gepflegt werden",
+        "Achten Sie auf den „zweiten Einbruch“, wenn die Neuheit nachlässt",
+        "Machen Sie Platz für Leute, die neuer sind als Sie"
+      ],
+      "relationships": "Sie sind an einem guten Ort, um tiefere lokale Freundschaften aufzubauen. Sagen Sie immer wieder „Ja“ zu Einladungen und machen Sie auch den ersten Schritt.",
+      "tips": [
+        "Planen Sie einen Sozialplan pro Woche",
+        "Behalten Sie eine lokale Tradition und eine von zu Hause bei",
+        "Informieren Sie sich über jemanden, der vor kurzem hierher gezogen ist als Sie"
+      ]
+    },
+    "moderate": {
+      "name": "Eingewöhnen",
+      "tagline": "Sie finden sich zurecht – einige Teile fühlen sich einfach an, andere erfordern immer noch Anstrengung.",
+      "summary": "Es gibt gute und schwere Tage. Teile des Lebens fühlen sich hier bereits normal an, während andere Bereiche – Freunde, Sprache oder Papierkram – immer noch wie Arbeit wirken.",
+      "strengths": [
+        "Sie passen sich an und tauchen immer wieder auf",
+        "Sie wissen bereits, was schwierig ist und was funktioniert",
+        "Seit Ihrer Ankunft haben Sie Fortschritte gemacht"
+      ],
+      "growth": [
+        "Einsame oder frustrierende Wochen sind normal – sie sind kein Beweis dafür, dass Sie versagen",
+        "Konzentrieren Sie sich auf den Bereich, der Sie am meisten belastet",
+        "Warten Sie nicht, bis Sie sich bereit fühlen, Kontakt aufzunehmen"
+      ],
+      "relationships": "Möglicherweise haben Sie bereits einen kleinen Kreis. Versuchen Sie diesen Monat eine Aktivität mit geringem Druck (ein Kurs, eine Hobbygruppe, eine Freiwilligenschicht), um Menschen mit gemeinsamen Interessen kennenzulernen.",
+      "tips": [
+        "Wählen Sie die niedrigste Ihrer drei Punktzahlen aus und unternehmen Sie diese Woche eine kleine Aktion",
+        "Buchen Sie eine Sache, auf die Sie sich freuen, im Kalender",
+        "Erzählen Sie einer Person zu Hause, wie es Ihnen wirklich geht"
+      ]
+    },
+    "low": {
+      "name": "Finde immer noch deine Füße",
+      "tagline": "Das Leben hier fühlt sich im Moment hart an – und das kommt häufiger vor, als die Leute zugeben.",
+      "summary": "Alltägliche Aufgaben, Freundschaften schließen oder Ihre Stimmung können sich im Moment wie ein Kampf anfühlen. Viele Menschen erreichen dieses Stadium, nachdem sie ins Ausland gezogen sind – das bedeutet nicht, dass Sie den falschen Schritt gemacht haben.",
+      "strengths": [
+        "Sie sagen ehrlich, wie die Dinge laufen",
+        "Du trägst viel auf einmal und gehst trotzdem",
+        "Kleine Veränderungen können einen größeren Unterschied machen, als Sie denken"
+      ],
+      "growth": [
+        "Isolation macht alles noch schlimmer – Verbindung steht an erster Stelle",
+        "Teilen Sie große Probleme in jeweils einen kleinen Schritt auf",
+        "Ziehen Sie frühzeitig professionelle oder gesellschaftliche Unterstützung in Betracht, nicht erst, wenn sich die Lage verschlimmert"
+      ],
+      "relationships": "Beginnen Sie mit einer Person: einem Klassenkameraden, einem Kollegen, einem Nachbarn oder einer Online-Community aus Ihrem Heimatland. Ein Gespräch pro Woche reicht für den Anfang.",
+      "tips": [
+        "Wählen Sie den kleinstmöglichen Schritt: eine Nachricht, ein Spaziergang, ein Termin",
+        "Bitten Sie einen Studentenservice, ein Gemeindezentrum oder eine örtliche Hotline um Hilfe",
+        "Wenn Sie sich dauerhaft niedergeschlagen oder unsicher fühlen, wenden Sie sich an einen Arzt oder eine psychiatrische Fachkraft"
+      ]
+    }
+  }
+}

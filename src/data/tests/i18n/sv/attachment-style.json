@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Test av fäststil",
+  "navTitle": "Bifogad stil",
+  "tagline": "Förstå hur du binder dig i nära relationer",
+  "metaDescription": "Gratis 30-frågors bifogad stiltest för par, dejting och vänskap. Se ditt säkra, oroliga, undvikande eller rädda mönster och lås sedan upp hela guiden för $6,99.",
+  "resultLabel": "Din anknytningsstil",
+  "resultMeta": "Utgår från närhetsångest och undvikande",
+  "barsTitle": "Dina två poäng",
+  "disclaimer": "Denna rapport är en vägledning för självreflektion, inte en diagnos eller en ersättning för terapi. Om ett förhållande känns osäkert eller du känner dig överväldigad, kontakta en kvalificerad professionell.",
+  "locked": [
+    "Hur din fäststil ser ut i vardagliga stunder",
+    "Vad man gör när närhet eller avstånd känns jobbigt",
+    "Hur du dyker upp i dejting, par och nära vänskap",
+    "Praktiska steg för att känna dig säkrare",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Hur du får kontakt med människor nära dig formar mycket: hur du reagerar på ett sent svar, hur snabbt du litar på och vad du gör när ett förhållande blir svårt. Detta test med 30 frågor mäter två saker: hur mycket du oroar dig för närhet och hur mycket du undviker att luta dig mot andra.",
+    "Tillsammans placerar de två poängen dig i ett av fyra anknytningsmönster - trygg, orolig, undvikande eller rädd. Se ditt mönster gratis och lås sedan upp hela guiden för $6,99."
+  ],
+  "highlights": [
+    "Anknytningsångest: hur mycket du oroar dig för att förlora närhet och godkännande",
+    "Undvikande av anknytning: hur mycket du har svårt att vara beroende av andra",
+    "Din stil: Säker, ängslig, undvikande eller rädd-undvikande",
+    "Hur dina två poäng kombineras för att forma vardagliga nära relationer"
+  ],
+  "faq": [
+    {
+      "q": "Är detta lämpligt för par?",
+      "a": "Ja. Den är skriven för nära relationer i allmänhet — dejting, långvariga par och nära vänskap. Du kan ta det ensam; att jämföra resultat med en partner är valfritt."
+    },
+    {
+      "q": "Är detta ett kliniskt test eller diagnos?",
+      "a": "Nej. Den är inspirerad av anknytningsforskning och skriven för vardaglig självreflektion. Den ställer ingen diagnos och är inte en ersättning för en terapeut."
+    },
+    {
+      "q": "Kan min anknytningsstil ändras?",
+      "a": "Ja. Anknytningsmönster lärs in och kan förändras med nya erfarenheter, relationer och ansträngning - ditt resultat är en ögonblicksbild av nuet, inte ett livstidsstraff."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din anknytningsstil och dina två poängstaplar. Betald ($6,99, en gång): den fullständiga guiden med mönster, relationspåverkan och praktiska steg."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Närhetsångest"
+    },
+    {
+      "key": "avoidance",
+      "name": "Undvikande av närhet"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Jag oroar mig för att människor jag bryr mig om inte bryr sig om mig lika mycket som jag bryr mig om dem."
+    },
+    {
+      "id": "a2",
+      "text": "Jag behöver ofta försäkran om att min partner eller nära vänner fortfarande vill ha mig i närheten."
+    },
+    {
+      "id": "a3",
+      "text": "Jag blir orolig när någon jag älskar tar lång tid på sig att svara."
+    },
+    {
+      "id": "a4",
+      "text": "Jag är ibland rädd att människorna i min närhet ska lämna."
+    },
+    {
+      "id": "a5",
+      "text": "Jag märker små förändringar i någons tonläge och oroar mig för att något är fel."
+    },
+    {
+      "id": "a6",
+      "text": "När planerna ändras med kort varsel oroar jag mig för att den andra personen undviker mig."
+    },
+    {
+      "id": "a7",
+      "text": "Jag har svårt att lugna mig efter en oenighet med någon nära."
+    },
+    {
+      "id": "a8",
+      "text": "Jag funderar på sätt att hindra folk från att tappa intresset för mig."
+    },
+    {
+      "id": "a9",
+      "text": "Jag kan känna mig särskilt behövande när jag är stressad."
+    },
+    {
+      "id": "a10",
+      "text": "Jag oroar mig för att jag är för mycket för folk att hantera."
+    },
+    {
+      "id": "a11",
+      "text": "Jag oroar mig sällan för om människor i min närhet verkligen bryr sig."
+    },
+    {
+      "id": "a12",
+      "text": "När någon är tyst, brukar jag anta att de bara är upptagna."
+    },
+    {
+      "id": "a13",
+      "text": "Jag håller mig lugn när jag måste vänta ett tag på att en vän eller partner ska svara."
+    },
+    {
+      "id": "a14",
+      "text": "Jag behöver ofta tecken på tillgivenhet för att känna mig trygg."
+    },
+    {
+      "id": "a15",
+      "text": "Jag testar ibland om någon fortfarande bryr sig genom att dra tillbaka eller be om bevis."
+    },
+    {
+      "id": "v1",
+      "text": "Jag föredrar att inte vara beroende av någon, inte ens människor jag älskar."
+    },
+    {
+      "id": "v2",
+      "text": "När saker och ting kommer för nära känner jag ett behov av att dra mig tillbaka."
+    },
+    {
+      "id": "v3",
+      "text": "Det är svårt för mig att prata om mina känslor med människor nära mig."
+    },
+    {
+      "id": "v4",
+      "text": "Jag gillar att hålla mina personliga angelägenheter för mig själv."
+    },
+    {
+      "id": "v5",
+      "text": "Om någon ber om mer närhet än jag vill känner jag mig obekväm."
+    },
+    {
+      "id": "v6",
+      "text": "Jag skulle hellre ta itu med problem ensam än att luta mig mot någon annan."
+    },
+    {
+      "id": "v7",
+      "text": "Jag undviker att vara den första som säger \"jag saknar dig\" eller \"jag behöver dig\"."
+    },
+    {
+      "id": "v8",
+      "text": "Jag känner mig orolig när ett förhållande blir för seriöst för snabbt."
+    },
+    {
+      "id": "v9",
+      "text": "När jag blir sårad drar jag mig istället för att prata igenom det."
+    },
+    {
+      "id": "v10",
+      "text": "Jag håller folk på armlängds avstånd så att jag inte blir skadad."
+    },
+    {
+      "id": "v11",
+      "text": "Jag har lätt för att lita på människor nära mig."
+    },
+    {
+      "id": "v12",
+      "text": "Jag är bekväm med att dela mina bekymmer med en partner eller nära vän."
+    },
+    {
+      "id": "v13",
+      "text": "När jag behöver stöd når jag ut utan större tvekan."
+    },
+    {
+      "id": "v14",
+      "text": "Jag har tagit ett steg tillbaka från relationer som behövde mer känslomässig närhet."
+    },
+    {
+      "id": "v15",
+      "text": "Jag känner mig trygg med att vara öppen om hur jag känner med de människor jag älskar."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Säker",
+      "tagline": "Bekvämt med närhet och med rymd.",
+      "summary": "Du har ganska lätt att lita på människor och att be om det du behöver. Du kan vara nära utan att tappa bort dig själv och spendera tid ifrån varandra utan att oroa dig för att förhållandet bleknar.",
+      "strengths": [
+        "Du kommunicerar behov direkt istället för att antyda",
+        "Du kan hantera oenighet utan att få panik eller stänga av",
+        "Du ger och accepterar stöd utan att hålla poäng"
+      ],
+      "growth": [
+        "Anta inte att alla tycker att närhet är lika lätt som du",
+        "Se upp för övergivande till partners som inte är redo att möta dig halvvägs",
+        "Fortsätt att checka in – säkert betyder inte att ingenting någonsin behöver arbeta"
+      ],
+      "relationships": "Du bygger förtroende genom konsekvens och reparerar snabbt efter konflikt. Du är ofta det lugna ankaret i ett förhållande.",
+      "tips": [
+        "Fråga din partner vad som får dem att känna sig trygga istället för att gissa",
+        "Nämn ett litet behov den här veckan innan det blir ett större klagomål",
+        "Håll dina egna vänskaper och intressen vid liv vid sidan av ditt förhållande"
+      ]
+    },
+    "anxious": {
+      "name": "Orolig",
+      "tagline": "Du bryr dig djupt och oroar dig för att förlora närhet.",
+      "summary": "Du känner saker starkt i nära relationer och märker små förskjutningar snabbt. När någon drar sig undan eller tystnar fyller ditt sinne tomrummet med oro – och du kan nå ut mer, be om trygghet eller känna dig svår att lugna ner dig.",
+      "strengths": [
+        "Djupt investerad och uppmärksam på relationen",
+        "Snabbt att märka när något är avstängt",
+        "Generös med tillgivenhet och ansträngning"
+      ],
+      "growth": [
+        "Små tystnader är inte alltid ett varningstecken",
+        "Att söka trygghet kan stöta bort människor om det blir ett test",
+        "Ditt värde avgörs inte av någon annans humör"
+      ],
+      "relationships": "Du vill känna dig utvald, och du ställer upp fullt ut när du gör det. Tydlig, regelbunden kommunikation om behov hjälper dig att lösa mycket mer än tips eller tester.",
+      "tips": [
+        "Innan du reagerar på ett långsamt svar, vänta 20 minuter och gör något som tar din uppmärksamhet",
+        "Fråga direkt efter vad du behöver ('En snabb text hjälper mig att lösa') istället för att testa",
+        "När du känner ett behov av att dra dig tillbaka eller jaga, skriv ner känslan först"
+      ]
+    },
+    "avoidant": {
+      "name": "Undvikande",
+      "tagline": "Du värdesätter självständighet och håller känslorna nära bröstet.",
+      "summary": "Du är van vid att hantera saker ensam och känner dig mest bekväm när du har utrymme att andas. När ett förhållande ber om mer närhet eller känslor, är din instinkt att ta ett steg tillbaka istället för att luta sig in.",
+      "strengths": [
+        "Lugn och kapabel under press",
+        "Respekt för andra människors oberoende",
+        "Löser problem utan att skapa dramatik"
+      ],
+      "growth": [
+        "Att dra iväg kan se ut som att du inte bryr dig",
+        "Att uttrycka känslor är en färdighet - det blir lättare med träning",
+        "Oberoende är inte detsamma som att aldrig behöva någon"
+      ],
+      "relationships": "Du visar omsorg genom pålitlighet och praktisk hjälp. Att släppa in folk lite – börjar med små känslor – bygger upp den närhet du kanske tyst vill ha.",
+      "tips": [
+        "Dela en ärlig känsla en dag med någon du litar på",
+        "När du vill ha utrymme, säg \"Jag behöver en timme, jag är inte upprörd\" istället för att bara vara tyst",
+        "Lägg märke till lusten att dra sig tillbaka och stanna i rummet i en extra minut"
+      ]
+    },
+    "fearful": {
+      "name": "Rädsla-undvikande",
+      "tagline": "Du vill ha närhet och känner lust att skydda dig själv samtidigt.",
+      "summary": "Du längtar efter djup anslutning, men när det kommer nära känner du en stark dragning för att skydda dig själv. Det kan se ut som att komma in hett och sedan ta ett steg tillbaka - att vilja ha trygghet och sedan ha svårt att lita på den.",
+      "strengths": [
+        "Djupt omtänksam och lyhörd för andra",
+        "Stark medvetenhet om att något känns fel",
+        "Kapabel till verklig tillväxt när du känner dig säker"
+      ],
+      "growth": [
+        "Push-pull kan vara förvirrande för dig och människorna nära dig",
+        "Snabbt förtroende följt av plötsligt avstånd är värt att sakta ner",
+        "Gammal skada kan tala högre än nuet"
+      ],
+      "relationships": "Du trivs bäst med tålmodiga, förutsägbara människor och tydliga avtal. Att prata om ditt push-pull-mönster högt tar kraften ner ett snäpp.",
+      "tips": [
+        "Säg till någon du litar på: \"Ibland drar jag mig undan när jag faktiskt vill vara nära\"",
+        "När du känner dig sugen på att dra dig ur, säg det och kom överens om en incheckningstid",
+        "Få stöd från en terapeut eller kurator om gamla erfarenheter fortsätter att upprepas"
+      ]
+    }
+  }
+}

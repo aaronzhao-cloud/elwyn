@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 persoonlijkheidstypentest",
+  "navTitle": "16 soorten",
+  "tagline": "Vind uw persoonlijkheidsprofiel met 16 typen",
+  "metaDescription": "Gratis test van 16 persoonlijkheidstypes: 32 snelle uitspraken geven u een vierlettertype. Ontgrendel sterke punten, carrière- en relatie-inzichten voor $ 9,90.",
+  "resultLabel": "Jouw type",
+  "resultMeta": "16-typecode",
+  "barsTitle": "Jouw voorkeur scoort",
+  "disclaimer": "Dit rapport is een hulpmiddel voor zelfreflectie. Persoonlijkheidstypen zijn een momentopname van uw voorkeuren, geen diagnose of een beperking van wat u kunt doen.",
+  "locked": [
+    "Jouw volledige profiel: sterke punten en blinde vlekken",
+    "Werkstijl en loopbaanrichtingen die daarbij passen",
+    "Hoe je verschijnt in relaties",
+    "Praktische groeitips",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "De 16 persoonlijkheidstypentest kijkt naar vier alledaagse voorkeursparen: hoe u oplaadt, informatie opneemt, beslissingen neemt en uw leven organiseert. Beantwoord 32 korte uitspraken en ontvang een vierlettertype dat u kunt gebruiken om uw gewoonten en werkstijl te begrijpen.",
+    "Jouw type is gratis. Ontgrendel het volledige rapport voor $ 9,90 en ontdek uw sterke punten, blinde vlekken, werkstijl, relaties en praktische vervolgstappen."
+  ],
+  "highlights": [
+    "Extraversie versus introversie – waar u uw energie vandaan haalt",
+    "Sensing versus intuïtie: hoe u informatie opneemt",
+    "Denken versus voelen: hoe u beslissingen neemt",
+    "Oordelen versus waarnemen – hoe u uw dag plant"
+  ],
+  "faq": [
+    {
+      "q": "Is dit de officiële MBTI-test?",
+      "a": "Nee. Dit is een onafhankelijke test van 16 typen, geïnspireerd op dezelfde vier voorkeursparen. De vragen zijn van onszelf en deze site is niet aangesloten bij een beoordeling met handelsmerken."
+    },
+    {
+      "q": "Hoe wordt mijn type berekend?",
+      "a": "Elke stelling wordt gescoord op een vijfpuntsschaal voor overeenstemming. Voor elk van de vier paren geeft de zijde met de hoogste score één letter aan – bijvoorbeeld E of I – en de vier letters vormen jouw type."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw vierlettertype en de naam ervan. Betaald ($9,90, eenmalig): het volledige profiel met sterke punten, blinde vlekken, werkstijl, relaties en tips."
+    },
+    {
+      "q": "Kan mijn type veranderen?",
+      "a": "Voorkeurscores variëren vaak een beetje afhankelijk van stemming, leeftijd en situatie. Beschouw uw type als een nuttige momentopname, niet als een vaststaand kader."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Extraversie"
+    },
+    {
+      "key": "I",
+      "name": "Introversie"
+    },
+    {
+      "key": "S",
+      "name": "Sensing"
+    },
+    {
+      "key": "N",
+      "name": "Intuïtie"
+    },
+    {
+      "key": "T",
+      "name": "Denken"
+    },
+    {
+      "key": "F",
+      "name": "Gevoel"
+    },
+    {
+      "key": "J",
+      "name": "Oordelen"
+    },
+    {
+      "key": "P",
+      "name": "Waarnemen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Ik voel me energiek als ik tijd met een groep mensen heb doorgebracht."
+    },
+    {
+      "id": "e2",
+      "text": "Zonder veel aarzeling begin ik gesprekken met vreemden."
+    },
+    {
+      "id": "e3",
+      "text": "Tijdens vergaderingen ben ik meestal een van de eersten die iets zegt."
+    },
+    {
+      "id": "e4",
+      "text": "Ik vind het leuk om in het middelpunt van de belangstelling te staan ​​op een feest of evenement."
+    },
+    {
+      "id": "e5",
+      "text": "Lange periodes van socialiseren putten mij meer uit dan dat ze mij energie geven."
+    },
+    {
+      "id": "i1",
+      "text": "Ik denk liever rustig na voordat ik ze deel."
+    },
+    {
+      "id": "i2",
+      "text": "Ik geef de voorkeur aan één-op-één gesprekken boven grote groepsbijeenkomsten."
+    },
+    {
+      "id": "i3",
+      "text": "Ik heb voldoende tijd alleen nodig om op te laden na een drukke dag."
+    },
+    {
+      "id": "i4",
+      "text": "Ik herhaal gesprekken vaak in mijn hoofd nadat ze hebben plaatsgevonden."
+    },
+    {
+      "id": "i5",
+      "text": "Ik verveel me snel als ik niet in de buurt van andere mensen ben."
+    },
+    {
+      "id": "s1",
+      "text": "Ik vertrouw meer op feiten en praktijkervaring dan op theorieën."
+    },
+    {
+      "id": "s2",
+      "text": "Ik merk kleine details in mijn omgeving op die anderen missen."
+    },
+    {
+      "id": "s3",
+      "text": "Ik geef de voorkeur aan bewezen, praktische methoden boven experimenten."
+    },
+    {
+      "id": "s4",
+      "text": "Ik hou van duidelijke, stap-voor-stap instructies."
+    },
+    {
+      "id": "s5",
+      "text": "Ik verdwaal vaak in abstracte ideeën die nog geen duidelijk nut hebben."
+    },
+    {
+      "id": "n1",
+      "text": "Ik denk er vaak over na hoe het in de toekomst anders zou kunnen zijn."
+    },
+    {
+      "id": "n2",
+      "text": "Ik bespreek graag abstracte ideeën en mogelijkheden."
+    },
+    {
+      "id": "n3",
+      "text": "Ik zie snel patronen en verbanden tussen dingen die niets met elkaar te maken hebben."
+    },
+    {
+      "id": "n4",
+      "text": "Ik verveel me door routine en zoek naar nieuwe manieren om dingen te doen."
+    },
+    {
+      "id": "n5",
+      "text": "Ik concentreer me liever op wat er nu gebeurt dan op wat er zou kunnen gebeuren."
+    },
+    {
+      "id": "t1",
+      "text": "Ik neem beslissingen meer op basis van logica dan op basis van gevoelens."
+    },
+    {
+      "id": "t2",
+      "text": "Als iemand het niet met mij eens is, concentreer ik mij op de feiten, niet op het aangenaam houden van de stemming."
+    },
+    {
+      "id": "t3",
+      "text": "Ik kan zonder veel ongemak kritische feedback geven."
+    },
+    {
+      "id": "t4",
+      "text": "Ik hecht meer waarde aan eerlijkheid dan aan harmonie als ik moet kiezen."
+    },
+    {
+      "id": "t5",
+      "text": "Ik plaats mezelf vaak in de schoenen van anderen voordat ik een beslissing oordeel."
+    },
+    {
+      "id": "f1",
+      "text": "Ik merk snel wanneer iemand in de kamer zich ongemakkelijk voelt."
+    },
+    {
+      "id": "f2",
+      "text": "Voordat ik de cijfers weeg, weeg ik af hoe een beslissing mensen zal beïnvloeden."
+    },
+    {
+      "id": "f3",
+      "text": "Het stoort me als mensen ruzie maken, zelfs als ik er niet bij betrokken ben."
+    },
+    {
+      "id": "f4",
+      "text": "Ik prijs vaak anderen en probeer de stemming warm te houden."
+    },
+    {
+      "id": "f5",
+      "text": "Ik kan een besluit doorzetten, zelfs als het de mensen om wie ik geef van streek maakt."
+    },
+    {
+      "id": "j1",
+      "text": "Ik houd ervan om een ​​plan te hebben voordat ik aan een taak begin."
+    },
+    {
+      "id": "j2",
+      "text": "Ik voel me ongemakkelijk als dingen tot het laatste moment open blijven."
+    },
+    {
+      "id": "j3",
+      "text": "Ik maak to-do lijstjes en volg deze meestal."
+    },
+    {
+      "id": "j4",
+      "text": "Ik rond taken af ​​vóór de deadline, zodat niets mij boven het hoofd hangt."
+    },
+    {
+      "id": "j5",
+      "text": "Ik houd liever mijn opties open en beslis later."
+    },
+    {
+      "id": "p1",
+      "text": "Ik geef er de voorkeur aan om me gaandeweg aan te passen in plaats van een vast plan te volgen."
+    },
+    {
+      "id": "p2",
+      "text": "Ik doe mijn beste werk vlak voor de deadline."
+    },
+    {
+      "id": "p3",
+      "text": "Ik geniet ervan om op het laatste moment plannen te wijzigen."
+    },
+    {
+      "id": "p4",
+      "text": "Ik voel mij gestrest als alles ruim van tevoren is gepland."
+    },
+    {
+      "id": "p5",
+      "text": "Ik houd mijn werkruimte flexibel in plaats van netjes georganiseerd."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "De stabiele organisator",
+      "tagline": "Betrouwbaar, methodisch en stilletjes betrouwbaar.",
+      "summary": "Je krijgt de dingen gedaan zoals je zei dat je dat zou doen. Je vertrouwt op feiten, duidelijke regels en gestage inzet, en mensen leren snel dat ze op je kunnen rekenen.",
+      "strengths": [
+        "Betrouwbaar: u maakt af waar u aan begint",
+        "Georganiseerd en gedetailleerd",
+        "Rust onder druk als plannen in duigen vallen"
+      ],
+      "growth": [
+        "Kan nieuwe methoden weerstaan, zelfs als ze zouden helpen",
+        "Kan te veel schouders nemen in plaats van te delegeren",
+        "Zou uw redenering openlijker met anderen kunnen delen"
+      ],
+      "work": "Je presteert het beste als de verwachtingen duidelijk zijn, kwaliteit belangrijk is en opvolging wordt gewaardeerd.",
+      "relationships": "Je toont zorg door daden en loyaliteit, meer dan door woorden. Betrouwbaar zijn is de manier waarop je zegt: 'Het kan me schelen'.",
+      "tips": [
+        "Kies één proces dat u kunt vereenvoudigen in plaats van het te herhalen",
+        "Delegeer deze week één taak en concentreer u op het resultaat",
+        "Zeg één keer per week hardop wat u in mensen waardeert"
+      ]
+    },
+    "ISFJ": {
+      "name": "De stille bewaker",
+      "tagline": "Warm, zorgvuldig en loyaal.",
+      "summary": "Je merkt wat mensen nodig hebben en zorgt er in alle stilte voor dat dit gedaan wordt. Je waardeert stabiliteit, duidelijke verwachtingen en een kleine kring waarin je diep vertrouwt.",
+      "strengths": [
+        "Attent en attent op de behoeften van anderen",
+        "Zorgvuldig met details en afspraken",
+        "Geduldig en standvastig als er iets misgaat"
+      ],
+      "growth": [
+        "Vind het moeilijk om nee te zeggen of om hulp te vragen",
+        "Kan kritiek persoonlijk opvatten",
+        "Kan verandering vermijden, zelfs als dit zou helpen"
+      ],
+      "work": "Je gedijt goed waar je mensen kunt ondersteunen of belangrijke systemen betrouwbaar kunt laten draaien.",
+      "relationships": "Je toont liefde door kleine, consistente daden van zorg en onthoudt details die anderen vergeten.",
+      "tips": [
+        "Noem één ding dat je nodig hebt, in plaats van te hopen dat anderen het merken",
+        "Probeer deze maand een kleine nieuwe aanpak zonder er vroeg over te oordelen",
+        "Vraag om hulp bij een taak die u normaal gesproken alleen zou uitvoeren"
+      ]
+    },
+    "INFJ": {
+      "name": "De particuliere idealist",
+      "tagline": "Inzichtelijk, principieel en rustig vastberaden.",
+      "summary": "Je leest mensen en situaties snel en geeft om betekenis, eerlijkheid en de dingen goed doen. Je diepste gedachten deel je met slechts enkelen.",
+      "strengths": [
+        "Diep inzicht in mensen en drijfveren",
+        "Gericht op betekenis en waarden op de lange termijn",
+        "Creatief, origineel denken"
+      ],
+      "growth": [
+        "Kan een perfectionist zijn en stilletjes opbranden",
+        "Kan kritiek achterhouden totdat u zich terugtrekt",
+        "Kan het moeilijk vinden om te delegeren"
+      ],
+      "work": "Je werkt het beste aan problemen die er toe doen, met autonomie en tijd om diep na te denken.",
+      "relationships": "Je wilt hechte, eerlijke verbindingen en veel geven als je iemand eenmaal vertrouwt.",
+      "tips": [
+        "Deel een halfgevormd idee voordat het perfect aanvoelt",
+        "Stel deze week één duidelijke grens",
+        "Test een zorg met iemand die u vertrouwt, in plaats van deze alleen op te lossen"
+      ]
+    },
+    "INTJ": {
+      "name": "De onafhankelijke architect",
+      "tagline": "Strategisch, nieuwsgierig en zelfsturend.",
+      "summary": "Je denkt in systemen en plannen, en je houdt ervan om lastige problemen op je eigen manier op te lossen. Je waardeert competentie en resultaten boven koetjes en kalfjes.",
+      "strengths": [
+        "Ziet het grote geheel en de weg ernaartoe",
+        "Onafhankelijk en besluitvaardig onder druk",
+        "Leert snel complexe onderwerpen"
+      ],
+      "growth": [
+        "Kan bot of ongeduldig overkomen",
+        "Kan gevoelens afdoen als lawaai",
+        "Kan overplannen in plaats van handelen"
+      ],
+      "work": "Je komt het beste tot je recht met complexe problemen, autonomie en hoge normen.",
+      "relationships": "Je toont zorg door problemen op te lossen en betrouwbaar te zijn; je hebt ruimte en respect nodig.",
+      "tips": [
+        "Vraag hoe een beslissing voor mensen zal landen voordat u deze bekendmaakt",
+        "Verzend een ruwe versie eerder dan prettig voelt",
+        "Zeg elke dag iets dankbaars hardop"
+      ]
+    },
+    "ISTP": {
+      "name": "De praktische probleemoplosser",
+      "tagline": "Praktisch, rustig en snel ter been.",
+      "summary": "Je begrijpt graag hoe dingen werken door ze uit elkaar te halen, en je blijft kalm als er iets kapot gaat. Je doet liever dan dat je discussieert.",
+      "strengths": [
+        "Praktisch probleemoplossend vermogen",
+        "Kalm en vindingrijk in een crisis",
+        "Leert snel door te doen"
+      ],
+      "growth": [
+        "Kan zijn interesse verliezen zodra de uitdaging voorbij is",
+        "Kan langetermijnplannen en verplichtingen vermijden",
+        "Kan afstandelijk lijken voor mensen die willen praten"
+      ],
+      "work": "Je floreert met hands-on, gevarieerd werk waarbij je kunt repareren, bouwen of problemen kunt oplossen.",
+      "relationships": "Je geeft om dingen door acties en gedeelde activiteiten, in plaats van door lange emotionele gesprekken.",
+      "tips": [
+        "Schrijf een eenvoudig doel voor drie maanden, zodat u niet afdwaalt",
+        "Vertel iemand die belangrijk is wat u waardeert in gewone woorden",
+        "Voltooi één taak voordat je aan iets nieuws begint"
+      ]
+    },
+    "ISFP": {
+      "name": "De zachte maker",
+      "tagline": "Warm, opmerkzaam en rustig creatief.",
+      "summary": "Je merkt schoonheid in mensen en momenten, en je leeft meer volgens je eigen waarden dan de regels van iemand anders. Je geeft er de voorkeur aan om zorg te tonen door middel van acties.",
+      "strengths": [
+        "Gevoelig voor de stemmingen en de omgeving van mensen",
+        "Creatief met een sterke persoonlijke smaak",
+        "Aanpasbaar en gemakkelijk in de omgang"
+      ],
+      "growth": [
+        "Kan conflicten vermijden totdat deze zich opstapelen",
+        "Kan moeite hebben met langetermijnplanning",
+        "Kan kritiek op uw werk te persoonlijk opvatten"
+      ],
+      "work": "Je doet je beste werk in een ondersteunende omgeving waar je de impact op mensen kunt creëren en zien.",
+      "relationships": "Je bent loyaal en zachtaardig, en je merkt de kleine gebaren die anderen missen.",
+      "tips": [
+        "Breng een klein probleem vroeg ter sprake in plaats van het te laten passeren",
+        "Plan deze maand één ding dat u belangrijk vindt en reserveer daar tijd voor",
+        "Vraag om feedback op een concept in plaats van op het voltooide stuk"
+      ]
+    },
+    "INFP": {
+      "name": "De dromer van de innerlijke wereld",
+      "tagline": "Fantasierijk, idealistisch en diep zorgzaam.",
+      "summary": "Je hebt een rijke innerlijke wereld en sterke waarden, en je wilt dat je werk iets betekent. Je bent zachtaardig voor anderen, maar vaak hard voor jezelf.",
+      "strengths": [
+        "Creatief en open-minded",
+        "Diep empathisch en accepterend",
+        "Gedreven door sterke persoonlijke waarden"
+      ],
+      "growth": [
+        "Kan moeite hebben om een imperfect idee af te ronden",
+        "Kan kritiek te persoonlijk opvatten",
+        "Kan kleine beslissingen overdenken"
+      ],
+      "work": "Je gedijt op betekenisvol, creatief werk met ruimte voor focus en een ondersteunend team.",
+      "relationships": "Je wilt authenticiteit en diepe verbinding, en geeft veel aan de mensen die je vertrouwt.",
+      "tips": [
+        "Kies één idee en verzend deze week een kleine versie",
+        "Schrijf op wat u in uw situatie aan een vriend(in) zou vertellen",
+        "Zeg nee tegen één verzoek dat niet bij uw prioriteiten past"
+      ]
+    },
+    "INTP": {
+      "name": "De nieuwsgierige analist",
+      "tagline": "Logisch, inventief en eindeloos nieuwsgierig.",
+      "summary": "Je houdt ervan om te begrijpen waarom dingen werken en om ideeën diepgaand te onderzoeken. Je bent op je best bij open problemen en verveelt je door routine.",
+      "strengths": [
+        "Scherp analytisch denken",
+        "Originele ideeën en gezond scepticisme",
+        "Onafhankelijke leerling"
+      ],
+      "growth": [
+        "Kan overdenken en actie blijven uitstellen",
+        "Kan afstandelijk overkomen",
+        "Kan deadlines en administratie uit het oog verliezen"
+      ],
+      "work": "Je gedijt het beste bij complexe problemen met een open einde en de vrijheid om deze te onderzoeken.",
+      "relationships": "Je toont zorg door ideeën te delen en de onafhankelijkheid te respecteren; Vergeet niet om ook gevoelens te uiten.",
+      "tips": [
+        "Stel een deadline en een ruwe eerste versie voor je volgende idee vast",
+        "Vraag iemand hoe zijn dag is geweest en luister gewoon",
+        "Automatiseer of plan de beheerder die u altijd vergeet"
+      ]
+    },
+    "ESTP": {
+      "name": "De snel bewegende doener",
+      "tagline": "Energiek, direct en actiegericht.",
+      "summary": "Je handelt als eerste en past je gaandeweg aan, en je bent goed in het lezen van een kamer en het grijpen van kansen. Je raakt verveeld door lange vergaderingen en theorie.",
+      "strengths": [
+        "Besluitvaardig en snel handelend",
+        "Rust in snel veranderende situaties",
+        "Overtuigend en makkelijk om mee te praten"
+      ],
+      "growth": [
+        "Kan details en gevolgen op de lange termijn overhaasten",
+        "Kan rusteloos worden door routines",
+        "Kan ongeduldig zijn met langzamere mensen"
+      ],
+      "work": "Je gedijt goed als er actie, afwisseling en directe feedback is.",
+      "relationships": "Je bent leuk, genereus en overal voor in; vertraag ook voor de diepere gesprekken.",
+      "tips": [
+        "Pauzeer een dag voordat u grote impulsieve beslissingen neemt",
+        "Maak het ene af waar je aan begonnen bent, voordat je naar het volgende springt",
+        "Vraag een rustiger persoon wat hij of zij denkt voordat hij een beslissing neemt"
+      ]
+    },
+    "ESFP": {
+      "name": "De heldere vonk",
+      "tagline": "Spontaan, warm en leeft in het moment.",
+      "summary": "Je brengt energie en warmte in de ruimte en zorgt ervoor dat mensen zich op hun gemak voelen. Je leert het beste door dingen te proberen en geeft de voorkeur aan ervaringen boven theorieën.",
+      "strengths": [
+        "Enthousiast en bemoedigend",
+        "Praktisch nuttig voor mensen om je heen",
+        "Past zich snel aan veranderingen aan"
+      ],
+      "growth": [
+        "Kan conflicten vermijden om de vrede te bewaren",
+        "Kan moeite hebben met langetermijnplanning",
+        "U kunt teveel van uw tijd aan anderen besteden"
+      ],
+      "work": "U komt het beste tot zijn recht in mensgericht, actief werk waarbij u meteen resultaat ziet.",
+      "relationships": "Je bent aanhankelijk en aanwezig; je zorgt ervoor dat gewone dagen een goed gevoel geven.",
+      "tips": [
+        "Spaar of plan voor één ding dat je eigenlijk wilt",
+        "Breng een klein probleem ter sprake nu het nog klein is",
+        "Houd een uur per week alleen voor jezelf"
+      ]
+    },
+    "ENFP": {
+      "name": "De ideeënstarter",
+      "tagline": "Nieuwsgierig, warm en vol mogelijkheden.",
+      "summary": "Je ziet overal patronen en potentieel en brengt een vonk in mensen en projecten. Je houdt ervan om aan dingen te beginnen en hebt hulp nodig om ze af te maken.",
+      "strengths": [
+        "Creatief en voortdurend nieuwsgierig",
+        "Warm en snel in contact met mensen",
+        "Ziet mogelijkheden die anderen missen"
+      ],
+      "growth": [
+        "Je kunt meer beginnen dan je afmaakt",
+        "Kan tegenslagen persoonlijk opvatten",
+        "Kan zijn interesse verliezen zodra de nieuwigheid vervaagt"
+      ],
+      "work": "Je floreert met afwisseling, mensen en creatieve probleemoplossing; routine put je snel uit.",
+      "relationships": "Je wilt een diepe, oprechte verbinding en bent aanhankelijk en attent – ​​laat ook ruimte voor je eigen behoeften.",
+      "tips": [
+        "Houd maximaal twee actieve projecten tegelijk aan",
+        "Maak het ene kleine ding af voordat je aan het volgende begint",
+        "Blokkeer 20 minuten per week om te bekijken wat belangrijk is"
+      ]
+    },
+    "ENTP": {
+      "name": "De scherpe debater",
+      "tagline": "Inventief, snel van begrip en houdt van een uitdaging.",
+      "summary": "Je vindt het leuk om ideeën uit te testen, beide kanten te bepleiten en slimmere manieren te vinden om dingen te doen. Je signaleert problemen snel en geniet van het denkspel.",
+      "strengths": [
+        "Snelle, originele denker",
+        "Zelfverzekerd in debatten en brainstormen",
+        "Goed in het signaleren van fouten in plannen"
+      ],
+      "growth": [
+        "Kan ruzie maken om te winnen",
+        "Kan projecten laten vallen zodra ze routine worden",
+        "Kan ongevoelig overkomen"
+      ],
+      "work": "Je floreert waar er uitdaging, verandering en ruimte is om te experimenteren.",
+      "relationships": "Je toont betrokkenheid door middel van discussie; je hebt mensen nodig die kunnen terugdringen en erom kunnen lachen.",
+      "tips": [
+        "Vraag 'is dit nu nuttig?' alvorens kritiek te leveren",
+        "Neem één idee helemaal door tot aan de finish",
+        "Controleer hoe uw toon terechtkomt bij stillere mensen"
+      ]
+    },
+    "ESTJ": {
+      "name": "De Take Charge Manager",
+      "tagline": "Georganiseerd, direct en krijgt dingen voor elkaar.",
+      "summary": "Je houdt van duidelijke doelen, duidelijke rollen en beslissingen die zaken vooruit helpen. Je bent betrouwbaar en niet bang om leiding te geven als anderen aarzelen.",
+      "strengths": [
+        "Georganiseerd en besluitvaardig",
+        "Sterk verantwoordelijkheidsgevoel",
+        "Goed in het stellen van normen en het naleven daarvan"
+      ],
+      "growth": [
+        "Kan inflexibel zijn over ‘de juiste weg’",
+        "Vergeet misschien te vragen hoe mensen over veranderingen denken",
+        "Kan te veel controle overnemen"
+      ],
+      "work": "Je presteert het beste als er duidelijke doelen, autoriteit en meetbare resultaten zijn.",
+      "relationships": "Je toont zorg door te komen opdagen en zaken uit te zoeken; soms willen mensen luisteren, geen oplossingen.",
+      "tips": [
+        "Vraag om één alternatief voordat u een beslissing neemt",
+        "Luister zowel naar gevoelens als naar feiten bij een meningsverschil",
+        "Delegeer één taak volledig en vermijd het controleren van elk detail"
+      ]
+    },
+    "ESFJ": {
+      "name": "De warme gastheer",
+      "tagline": "Zorgzaam, sociaal en betrouwbaar.",
+      "summary": "Je bent afgestemd op andere mensen, je vindt het leuk om nuttig te zijn en je houdt van plannen waar iedereen blij van wordt. Je waardeert verbondenheid en harmonie.",
+      "strengths": [
+        "Warm, gastvrij en gemakkelijk te vertrouwen",
+        "Georganiseerd en betrouwbaar",
+        "Goed in het bij elkaar brengen van mensen"
+      ],
+      "growth": [
+        "Kan het te veel schelen wat anderen denken",
+        "Kan conflicten vermijden totdat het pijn doet",
+        "Kan zich te veel inzetten om anderen te helpen"
+      ],
+      "work": "U doet het goed in mensgerichte, georganiseerde omgevingen waar uw zorg wordt gewaardeerd.",
+      "relationships": "Je bent genereus en attent, en vaak degene die iedereen in contact houdt.",
+      "tips": [
+        "Zeg nee tegen één verzoek per week om uw tijd te beschermen",
+        "Vraag wat je wilt voordat je vraagt wat anderen ervan zullen denken",
+        "Laat iemand je voor de verandering helpen"
+      ]
+    },
+    "ENFJ": {
+      "name": "De bemoedigende gids",
+      "tagline": "Warm, gedreven en mensgericht.",
+      "summary": "Je merkt het potentieel van mensen en treedt als vanzelf op om hen te begeleiden en aan te moedigen. Je geeft om harmonie en om samen iets zinvols te doen.",
+      "strengths": [
+        "Empathisch en inspirerend",
+        "Natuurlijke organisator van mensen en plannen",
+        "Goed in het geven van feedback die helpt"
+      ],
+      "growth": [
+        "Kan de problemen van anderen overnemen als die van u",
+        "Kan gekwetst worden door kritiek of conflicten",
+        "Kan beslissingen vermijden die mensen teleurstellen"
+      ],
+      "work": "Je gedijt waar je mensen laat groeien en een team richting iets betekenisvols beweegt.",
+      "relationships": "Je geeft genereus en wilt diepe loyaliteit; laat anderen ook voor jou verschijnen.",
+      "tips": [
+        "Controleer uw eigen energie voordat u die van iemand anders repareert",
+        "Zeg het moeilijke ding vriendelijk in plaats van het uit te stellen",
+        "Accepteer hulp zonder het gevoel te hebben dat je iets terug verschuldigd bent"
+      ]
+    },
+    "ENTJ": {
+      "name": "De beslissende leider",
+      "tagline": "Gedurfd, strategisch en doelgericht.",
+      "summary": "Je ziet wat er moet gebeuren en brengt anderen graag met je in beweging. Je hebt vertrouwen in beslissingen en bent ongeduldig als je tijd verspilt.",
+      "strengths": [
+        "Strategisch en besluitvaardig",
+        "Zelfverzekerd onder druk",
+        "Goed in het omzetten van plannen in resultaten"
+      ],
+      "growth": [
+        "Kan dominant overkomen",
+        "Kan gevoelens en burn-out over het hoofd zien – die van jou en die van anderen",
+        "Kan ongeduldig zijn bij langzamere processen"
+      ],
+      "work": "U komt het beste tot zijn recht als u leiding kunt geven, ambitieuze doelen kunt stellen en op resultaten kunt worden beoordeeld.",
+      "relationships": "Je toont zorg door de leiding te nemen en zaken op te lossen; laat ruimte voor gesprekken die niet over de uitkomsten gaan.",
+      "tips": [
+        "Vraag 'wat mis ik?' voordat u uw plan doorvoert",
+        "Plan downtime die u niet annuleert",
+        "Geef feedback gericht op de groei van de persoon, niet op zijn of haar fout"
+      ]
+    }
+  }
+}

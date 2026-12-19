@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "現実的 — 実践、ツール、物",
+    "I": "Investigative — analysis, ideas, problem-solving",
+    "A": "芸術的 — 創造性、デザイン、表現",
+    "S": "社会 — 助け、教え、人々",
+    "E": "進取的 — 主導し、説得し、販売する",
+    "C": "従来型 — 順序、データ、プロセス"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "バックエンド開発者",
+      "work": "Builds APIs, services and data models that power products.",
+      "watchOut": "Long solo debugging sessions — steady focus and patience for detail matter."
+    },
+    "frontend-developer": {
+      "title": "フロントエンド開発者",
+      "work": "Turns designs into fast, accessible interfaces people use every day.",
+      "watchOut": "Frequent context switching between design, code and feedback."
+    },
+    "data-analyst": {
+      "title": "データアナリスト",
+      "work": "Turns raw numbers into clear answers and dashboards for decisions.",
+      "watchOut": "Lots of data cleanup and stakeholder questions — precision matters."
+    },
+    "data-scientist": {
+      "title": "データサイエンティスト / ML エンジニア",
+      "work": "Builds models and experiments to predict, classify and explain.",
+      "watchOut": "Uncertain results and plenty of maths — comfort with ambiguity is required."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE エンジニア",
+      "work": "自動化、監視、インシデント修正によりシステムの信頼性を維持します。",
+      "watchOut": "オンコールのプレッシャーと迅速なインシデント対応。"
+    },
+    "qa-engineer": {
+      "title": "QA / テストエンジニア",
+      "work": "ユーザーが問題を起こす前に問題を発見し、品質を予測可能な状態に保ちます。",
+      "watchOut": "繰り返しのチェック — 忍耐力と体系的な習慣が重要です。"
+    },
+    "product-manager": {
+      "title": "プロダクトマネージャー",
+      "work": "次に何を構築するかを決定し、デザイン、テクノロジー、ビジネスを調整します。",
+      "watchOut": "定期的な会議と競合する優先事項 — 厚い皮が必要です。"
+    },
+    "ux-designer": {
+      "title": "UX/UIデザイナー",
+      "work": "ユーザーのニーズをリサーチし、使いやすいフローやインターフェースを設計します。",
+      "watchOut": "主観的なフィードバックラウンド - アイデアを擁護し、修正する必要があります。"
+    },
+    "tech-support": {
+      "title": "テクニカル サポート / カスタマー サクセス エンジニア",
+      "work": "顧客が技術的な問題を解決し、製品から価値を得るのを支援します。",
+      "watchOut": "繰り返されるチケットと感情的な会話 - 鍵となるのは忍耐力です。"
+    },
+    "security-engineer": {
+      "title": "セキュリティエンジニア",
+      "work": "攻撃者が発見する前に弱点を見つけて塞ぎます。",
+      "watchOut": "最新の状態を維持する必要があります。細部へのこだわりは交渉の余地がありません。"
+    },
+    "engineering-manager": {
+      "title": "エンジニアリングマネージャー",
+      "work": "エンジニアのチームを成長させ、配信を健全に保ちます。",
+      "watchOut": "コードを書く時間が短縮され、多くの人の問題が発生します。"
+    },
+    "marketing-manager": {
+      "title": "マーケティングマネージャー",
+      "work": "適切な視聴者に届け、説得するキャンペーンやメッセージを計画します。",
+      "watchOut": "数字を達成するという絶え間ないプレッシャー — 曖昧さに対する回復力と寛容さが重要です。"
+    },
+    "sales-manager": {
+      "title": "アカウントエグゼクティブ / セールスマネージャー",
+      "work": "クライアントとの関係を構築し、収益目標を達成する取引を成立させます。",
+      "watchOut": "拒否されることは毎週の一部です。厚い皮膚と着実なフォロースルーが必要です。"
+    },
+    "accountant": {
+      "title": "会計士",
+      "work": "財務記録を正確に保ち、報告書や納税申告書を作成します。",
+      "watchOut": "繰り返しの細かい作業と厳しい締め切り — 伝票の修正には時間がかかります。"
+    },
+    "financial-analyst": {
+      "title": "財務アナリスト",
+      "work": "予算と投資の決定をガイドするためのモデルと分析を構築します。",
+      "watchOut": "すべての数字に一か八かの賭けが必要です。間違いは目に見え、期限は厳しいものです。"
+    },
+    "teacher": {
+      "title": "先生",
+      "work": "レッスンを計画し、生徒の理解、実践、成長を支援します。",
+      "watchOut": "感情労働は絶え間なく続きます。忍耐と明確な境界線があなたを前進させます。"
+    },
+    "nurse": {
+      "title": "正看護師",
+      "work": "患者の世話をし、状態を監視し、医師と調整します。",
+      "watchOut": "長時間勤務と高いストレス - 体力と精神的な平穏が重要です。"
+    },
+    "doctor": {
+      "title": "医師",
+      "work": "症状を診断し、患者や同僚とともに治療法を決定します。",
+      "watchOut": "長年の研究と生死の決断 - 継続的な集中力と責任。"
+    },
+    "lawyer": {
+      "title": "弁護士",
+      "work": "ルールを調査し、議論を構築し、紛争においてクライアントを代理します。",
+      "watchOut": "長時間労働と敵対的な作業 - 正確さと回復力が不可欠です。"
+    },
+    "graphic-designer": {
+      "title": "グラフィックデザイナー",
+      "work": "メッセージを伝えるビジュアル、レイアウト、ブランドを作成します。",
+      "watchOut": "クライアントからのフィードバックは多くの修正を意味する可能性があります。厚いスキンと透明なブリーフが必要です。"
+    },
+    "mechanical-engineer": {
+      "title": "機械エンジニア",
+      "work": "機械、製品、製造プロセスを設計、テスト、改善します。",
+      "watchOut": "設計は現実世界のテストに耐える必要があり、反復と詳細に対する忍耐力が必要です。"
+    },
+    "civil-engineer": {
+      "title": "土木技師",
+      "work": "道路、橋、建物の建設を計画し、監督します。",
+      "watchOut": "安全性と予算は両方ともチェックにかかっており、厳密さと現場の存在が重要です。"
+    },
+    "social-worker": {
+      "title": "ソーシャルワーカー",
+      "work": "困難に直面している人々をサポートし、サービスにつなげます。",
+      "watchOut": "重度の感情的なケース — 境界線やセルフケアはオプションではありません。"
+    },
+    "operations-manager": {
+      "title": "運用マネージャー",
+      "work": "日常のプロセスをスムーズに実行し、チームを調整し続けます。",
+      "watchOut": "多くの細部にわたる絶え間ない消火活動 - 冷静さと優先順位が必要です。"
+    },
+    "research-scientist": {
+      "title": "研究員",
+      "work": "研究を計画し、実験を実行し、証拠が示すものを発表します。",
+      "watchOut": "資金調達と長いスケジュール - 失敗しても粘り強く続けることも仕事の一部です。"
+    },
+    "hr-specialist": {
+      "title": "HR/人事スペシャリスト",
+      "work": "人材の採用、サポート、育成を行い、職場の方針を扱います。",
+      "watchOut": "従業員のニーズと会社のルールのバランスを取る - 公平性と機密性が重要です。"
+    }
+  }
+}

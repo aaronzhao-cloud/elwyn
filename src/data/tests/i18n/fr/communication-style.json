@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de style de communication",
+  "navTitle": "Style de communication",
+  "tagline": "Découvrez comment vous vous présentez au travail et à la maison",
+  "metaDescription": "Test gratuit de style de communication de 24 questions. Découvrez si vous êtes direct, énergique, solidaire ou analytique, puis débloquez le guide complet pour 9,90 $.",
+  "resultLabel": "Votre style de communication",
+  "resultMeta": "Un des quatre styles",
+  "barsTitle": "Vos quatre styles",
+  "disclaimer": "Ce rapport est un guide d’autoréflexion sur les préférences de communication. Les gens s’adaptent au contexte, alors considérez votre style comme une valeur par défaut et non comme une étiquette.",
+  "locked": [
+    "Votre profil de style complet : points forts et angles morts",
+    "Comment les autres styles vous perçoivent au travail",
+    "Comment gérer les conflits avec chaque style",
+    "Ce dont vous avez besoin chez un partenaire ou un coéquipier avec un style différent",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Tout le monde a une façon par défaut de parler, d’écouter et de gérer les désaccords. Ce test de 24 questions montre si vous êtes direct, énergique, solidaire ou analytique – et ce que cela signifie en réunion, à la maison et en cas de conflit.",
+    "Vous obtenez votre style principal gratuitement. Débloquez le guide complet pour 9,90 $ pour voir comment les autres vous perçoivent, comment parler à différents styles et des scripts pratiques pour des conversations difficiles."
+  ],
+  "highlights": [
+    "Direct : les résultats d'abord, des décisions rapides, des phrases courtes",
+    "Énergique – enthousiasme, histoires, idées et énergie des gens",
+    "Solidaire – écoute, harmonie, patience et attention",
+    "Analytique : faits, détails, preuves et réflexion approfondie"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce le test DISC ?",
+      "a": "Non. Il s’agit d’un test de communication indépendant comportant quatre styles et comportant nos propres questions. Il n’est affilié à aucune évaluation de marque."
+    },
+    {
+      "q": "Ce test est-il uniquement destiné au travail ?",
+      "a": "Non. C’est utile pour les équipes et les managers, mais le même style apparaît dans les amitiés et les relations. Le rapport couvre les deux."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre style de communication principal et vos quatre barres de score. Payant (9,90 $, une fois) : le guide complet avec les angles morts, les scripts de conflit et les conseils de correspondance de style."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Direct"
+    },
+    {
+      "key": "energetic",
+      "name": "Énergique"
+    },
+    {
+      "key": "supportive",
+      "name": "Soutien"
+    },
+    {
+      "key": "analytical",
+      "name": "Analytique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "J'arrive droit au but dans les conversations."
+    },
+    {
+      "id": "d2",
+      "text": "Je me soucie plus de la décision que du sentiment de confort de chacun."
+    },
+    {
+      "id": "d3",
+      "text": "Lors des réunions, je fais pression pour obtenir un résultat clair et les prochaines étapes."
+    },
+    {
+      "id": "d4",
+      "text": "Je peux paraître direct même si je n’en ai pas l’intention."
+    },
+    {
+      "id": "d5",
+      "text": "Je préfère prendre une décision rapide plutôt que d'attendre plus d'informations."
+    },
+    {
+      "id": "d6",
+      "text": "J’aime être celui qui donne la direction."
+    },
+    {
+      "id": "e1",
+      "text": "J'apporte de l'énergie et de l'enthousiasme dans les conversations."
+    },
+    {
+      "id": "e2",
+      "text": "Je pense à voix haute et je suis excité lorsque les idées fusent."
+    },
+    {
+      "id": "e3",
+      "text": "J'aime raconter des histoires et faire rire les gens."
+    },
+    {
+      "id": "e4",
+      "text": "Je préfère les conversations rapides et globales aux conversations détaillées."
+    },
+    {
+      "id": "e5",
+      "text": "Je convainc souvent les gens avec enthousiasme."
+    },
+    {
+      "id": "e6",
+      "text": "Je m'ennuie dans les conversations qui restent longtemps trop sérieuses."
+    },
+    {
+      "id": "s1",
+      "text": "J'écoute plus que je ne parle dans une conversation."
+    },
+    {
+      "id": "s2",
+      "text": "Je remarque quand un membre de l’équipe est contrarié avant les autres."
+    },
+    {
+      "id": "s3",
+      "text": "J'essaie d'éviter les conflits et de chercher un compromis."
+    },
+    {
+      "id": "s4",
+      "text": "Je demande ce que ressentent les gens avant de passer au sujet suivant."
+    },
+    {
+      "id": "s5",
+      "text": "Les gens viennent me voir quand ils ont besoin de se défouler."
+    },
+    {
+      "id": "s6",
+      "text": "Je préfère un rythme régulier et calme dans les conversations."
+    },
+    {
+      "id": "a1",
+      "text": "Je demande des faits et des données avant de me faire une opinion."
+    },
+    {
+      "id": "a2",
+      "text": "J'aime réfléchir avant de répondre."
+    },
+    {
+      "id": "a3",
+      "text": "Je remarque des erreurs et des incohérences dans ce que disent les gens."
+    },
+    {
+      "id": "a4",
+      "text": "Je préfère la communication écrite et détaillée aux discussions rapides."
+    },
+    {
+      "id": "a5",
+      "text": "Je veux voir les preuves avant d’être convaincu."
+    },
+    {
+      "id": "a6",
+      "text": "Je garde les émotions en dehors des décisions quand je le peux."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Direct",
+      "tagline": "Les résultats d’abord. Dites ce que vous pensez, pensez ce que vous dites.",
+      "summary": "Vous appréciez la clarté et l’élan. Vous allez droit au but, vous poussez à prendre des décisions et préférez une réponse directe à une longue histoire.",
+      "strengths": [
+        "Clair et décisif sous pression",
+        "Bon pour couper court aux propos vagues",
+        "Les gens savent où ils en sont avec toi"
+      ],
+      "growth": [
+        "Votre vitesse peut ressembler à une pression pour des styles plus lents",
+        "Vous pouvez ignorer le « pourquoi » et perdre votre adhésion",
+        "La franchise peut être plus difficile que prévu"
+      ],
+      "work": "Vous êtes à votre meilleur lorsque des décisions doivent être prises et que quelqu’un doit faire avancer les choses. Donnez d'abord aux gens le titre, puis les détails.",
+      "relationships": "Vous faites preuve d’attention en réparant les choses et en prenant les choses en main. Faites une pause pour demander ce que ressent l'autre personne avant de proposer une solution.",
+      "tips": [
+        "Commencez par le titre, puis demandez « qu'en pensez-vous ? »",
+        "Ajoutez un « pourquoi » d'une seule ligne à vos demandes",
+        "Dans un discours tendu, dites d'abord ce que vous comprenez, puis votre point de vue"
+      ]
+    },
+    "energetic": {
+      "name": "Énergique",
+      "tagline": "Des idées, des histoires et des personnes. Vous soulevez la pièce.",
+      "summary": "Vous réfléchissez à voix haute, infectez les gens avec votre enthousiasme et vous connectez rapidement. Une vue d’ensemble et une variété vous maintiennent engagé ; les détails secs vous épuisent.",
+      "strengths": [
+        "Persuasif et facile à parler",
+        "Apporte énergie et optimisme aux équipes",
+        "Excellent en brainstorming et en réseautage"
+      ],
+      "growth": [
+        "Vous pouvez avancer avant de vérifier les détails",
+        "Les longs messages écrits peuvent rester sans réponse",
+        "Vous pouvez surpromettre sur le moment"
+      ],
+      "work": "Vous brillez sur les terrains, les coups d'envoi et vous faites bouger les gens. Suivez les grandes conversations avec un court résumé écrit pour que rien ne soit perdu.",
+      "relationships": "Vous apportez du plaisir et de l’affection. Faites également de la place pour des conversations plus calmes : tout n’a pas besoin d’une punchline.",
+      "tips": [
+        "Terminez chaque argumentaire avec une étape suivante d'une seule ligne",
+        "Notez les promesses que vous faites sur le moment",
+        "Demandez à une personne soucieuse du détail de vérifier votre plan"
+      ]
+    },
+    "supportive": {
+      "name": "Soutien",
+      "tagline": "Vous écoutez d’abord et gardez l’équipe unie.",
+      "summary": "Vous remarquez ce que ressentent les gens, vous écoutez attentivement et vous préférez les conversations régulières et respectueuses. L'harmonie compte pour vous, tout comme être là quand ça compte.",
+      "strengths": [
+        "Écouteur empathique auquel les gens font confiance",
+        "Patient avec des points de vue différents",
+        "Présence calme dans une pièce tendue"
+      ],
+      "growth": [
+        "Vous pouvez retenir votre propre opinion pour maintenir la paix",
+        "Les grands changements peuvent sembler accablants",
+        "L’évitement des conflits laisse les problèmes s’aggraver"
+      ],
+      "work": "Vous êtes le ciment d'une équipe : intégration, service client, écoute et aplanissement des conflits. Exprimez votre point de vue dès le début des réunions au lieu d'attendre qu'on vous le demande.",
+      "relationships": "Vous êtes chaleureux et fidèle. N'oubliez pas que vos besoins comptent aussi : dire non fait partie de l'entretien de la relation.",
+      "tips": [
+        "Exprimez votre opinion dans les cinq premières minutes d’une réunion",
+        "Demandez une courte pause avant de grandes décisions",
+        "Essayez un « non » direct et gentil cette semaine"
+      ]
+    },
+    "analytical": {
+      "name": "Analytique",
+      "tagline": "Faits, logique et réflexion approfondie.",
+      "summary": "Vous voulez des preuves avant de vous engager. Vous repérez les défauts que les autres oublient, posez de bonnes questions et préférez prendre le temps de réfléchir avant de répondre.",
+      "strengths": [
+        "Soigneux et précis",
+        "Des questions qui améliorent les décisions",
+        "Calme et objectif lorsque les autres réagissent"
+      ],
+      "growth": [
+        "Vous pouvez paraître sceptique ou distant",
+        "L’analyse peut retarder l’action",
+        "Les gens peuvent partager moins d’idées s’ils s’attendent à une critique"
+      ],
+      "work": "Vous faites de votre mieux là où la qualité et la précision comptent. Partagez dès le début votre réflexion sous forme approximative afin que les autres ne confondent pas le silence avec un désaccord.",
+      "relationships": "Vous faites preuve d’attention en étant fiable et attentionné. Offrez également de la chaleur – parfois les gens ont besoin de « je t'entends » avant de trouver une solution.",
+      "tips": [
+        "Partagez votre projet de raisonnement, pas seulement le verdict final",
+        "Demandez : « En avons-nous assez pour décider maintenant ? »",
+        "Commencez le feedback avec ce qui est bon avant ce qui manque"
+      ]
+    }
+  }
+}

@@ -1,6 +1,9 @@
-import type { TestDef } from '../../src/data/tests/types';
-import type { PreviewBar, TestPreview } from './engine';
-import { RIASEC_CODES, TRAITS, TRAIT_INFO, riasecCode, type RankedRole, type Scores } from './scoring';
+import type { TestDef } from '../../src/data/tests/types.ts';
+import type { PreviewBar, TestPreview } from './engine.ts';
+import { RIASEC_CODES, TRAITS, riasecCode, type RankedRole, type Scores } from './scoring.ts';
+import { getLocalizedJobs } from '../../src/data/tests/localized.ts';
+import type { SiteLang } from '../../src/i18n/config.ts';
+import { getMessages } from '../../src/i18n/messages/index.ts';
 
 export interface TestInfo {
   slug: string;
@@ -27,39 +30,42 @@ export function testInfo(test: TestDef): TestInfo {
   };
 }
 
-const RIASEC_NAMES: Record<string, string> = {
-  R: 'Realistic',
-  I: 'Investigative',
-  A: 'Artistic',
-  S: 'Social',
-  E: 'Enterprising',
-  C: 'Conventional',
-};
+/** Replaces English role titles/work/watchOut with the session language (scores and order untouched). */
+export function localizeRankedRoles(ranked: RankedRole[], lang: SiteLang = 'en'): RankedRole[] {
+  if (lang === 'en') return ranked;
+  const local = getLocalizedJobs(lang);
+  const byId = new Map(local.roles.map((r) => [r.id, r]));
+  return ranked.map((r) => {
+    const l = byId.get(r.id);
+    return l ? { ...r, title: l.title, work: l.work, watchOut: l.watchOut } : r;
+  });
+}
 
 /** Free preview for the career-fit test: top role, Holland code, Big Five bars and interest bars. */
-export function buildCareerPreview(scores: Scores, ranked: RankedRole[]): TestPreview {
+export function buildCareerPreview(scores: Scores, ranked: RankedRole[], lang: SiteLang = 'en'): TestPreview {
+  const srv = getMessages(lang).server;
   const top = ranked[0];
   const traitBars: PreviewBar[] = TRAITS.map((t) => ({
     key: t,
-    label: TRAIT_INFO[t].name,
+    label: srv.traits[t] ?? t,
     value: scores.bigfive[t],
   }));
   const interestBars: PreviewBar[] = RIASEC_CODES.map((c) => ({
     key: c,
-    label: RIASEC_NAMES[c],
+    label: srv.riasec[c] ?? c,
     value: scores.riasec[c],
   }));
   return {
-    resultLabel: 'Your top career match',
+    resultLabel: srv.careerResultLabel,
     resultCode: riasecCode(scores.riasec),
-    resultMeta: 'Holland code (interests)',
+    resultMeta: srv.careerResultMeta,
     resultName: top?.title ?? '',
-    resultTagline: 'Match score 0–100, based on your interest and personality answers.',
+    resultTagline: srv.careerResultTagline,
     resultScore: top?.fit ?? 0,
     showBars: true,
-    barsTitle: 'Your personality profile',
+    barsTitle: srv.careerBarsTitle,
     bars: traitBars,
-    extraBarsTitle: 'Your interest profile (RIASEC)',
+    extraBarsTitle: srv.careerExtraBarsTitle,
     extraBars: interestBars,
   };
 }

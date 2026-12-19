@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Carrièrefittest",
+  "navTitle": "Carrière fit",
+  "tagline": "Vind de carrière die echt bij je past",
+  "metaDescription": "Gratis carrièrefittest met 56 vragen, waarbij gebruik wordt gemaakt van de Big Five-persoonlijkheid en RIASEC-interesses. Bekijk gratis uw beste carrièrematch; ontgrendel het volledige rapport voor $ 9,90.",
+  "resultLabel": "Jouw topwedstrijd",
+  "resultMeta": "Holland code (belangen)",
+  "barsTitle": "Jouw scores",
+  "disclaimer": "Dit rapport is een hulpmiddel voor zelfreflectie, opgebouwd op basis van uw eigen antwoorden. Het is geen psychologische diagnose, en een matchscore is geen belofte van succes op de baan.",
+  "locked": [
+    "Top 3 rolmatches in volledig detail",
+    "Jouw sterke punten en hiaten voor elke rol",
+    "Een actieplan van 90 dagen",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Moet je van baan wisselen – of blijven? De Career Fit Test combineert een Big Five-persoonlijkheidsprofiel met een RIASEC-interessepeiling om te laten zien welk soort werk past bij de manier waarop jij eigenlijk graag denkt en werkt.",
+    "Je beantwoordt 56 snelle vragen, bekijkt gratis je topcarrièrematch en kunt het volledige rapport ontgrendelen met je top 3-rollen, hiaten die je moet dichten en een actieplan van 90 dagen voor $ 9,90 – eenmalig, geen abonnement."
+  ],
+  "highlights": [
+    "Persoonlijkheid: openheid, consciëntieusheid, extraversie, vriendelijkheid en emotionele reactiviteit, uit IPIP Big Five-items uit het publieke domein",
+    "Interesses: zes RIASEC-gebieden: realistisch, onderzoekend, artistiek, sociaal, ondernemend en conventioneel",
+    "Match scores voor 26 functies in de technologie, gezondheidszorg, onderwijs, zakenwereld, recht en creatief werk",
+    "Een Holland-code (drie letters) en je toprol gratis"
+  ],
+  "faq": [
+    {
+      "q": "Is dit een echte psychologische test?",
+      "a": "Het maakt gebruik van IPIP Big Five-items uit het publieke domein en een eenvoudig matchingmodel geïnspireerd op het RIASEC-framework. Het is een hulpmiddel voor zelfreflectie, geen klinische beoordeling of baangarantie."
+    },
+    {
+      "q": "Hoe lang gaat het duren?",
+      "a": "Ongeveer 8 minuten. 56 vragen, één per scherm, en je kunt op elk moment teruggaan."
+    },
+    {
+      "q": "Worden elke keer dezelfde vragen gesteld?",
+      "a": "Nee. Bij elk bezoek wordt een nieuwe reeks persoonlijkheids- en interesse-items opgehaald en de volgorde wordt geschud, zodat de test actueel blijft als u deze opnieuw aflegt."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: je scorebalken, je Holland-code en je topcarrièrematch. Betaald ($9,90, eenmalig): top 3 rollen in detail, hiaten en een 90-dagenplan."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink. De betaling wordt afgehandeld door Creem."
+    },
+    {
+      "q": "Kan ik een terugbetaling krijgen?",
+      "a": "Als het rapport niet wordt geladen of als er iets kapot is, neem dan contact op met support@elwyn.app en wij zullen het in orde maken. Zie de pagina Voorwaarden voor meer informatie."
+    }
+  ]
+}

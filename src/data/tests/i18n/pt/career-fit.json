@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Teste de adequação à carreira",
+  "navTitle": "Ajuste de carreira",
+  "tagline": "Encontre a carreira que realmente combina com você",
+  "metaDescription": "Teste de adequação profissional gratuito com 56 perguntas usando a personalidade dos Big Five e os interesses da RIASEC. Veja sua melhor partida na carreira gratuitamente; desbloqueie o relatório completo por US$ 9,90.",
+  "resultLabel": "Sua melhor combinação",
+  "resultMeta": "Código da Holanda (interesses)",
+  "barsTitle": "Suas pontuações",
+  "disclaimer": "Este relatório é uma ferramenta de autorreflexão construída a partir de suas próprias respostas. Não é um diagnóstico psicológico e uma pontuação correspondente não é uma promessa de sucesso no trabalho.",
+  "locked": [
+    "As 3 principais correspondências de funções em detalhes",
+    "Seus pontos fortes e lacunas para cada função",
+    "Um plano de ação de 90 dias",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "Você deveria mudar de emprego – ou ficar? O Career Fit Test combina um perfil de personalidade Big Five com uma avaliação de interesse RIASEC para mostrar quais tipos de trabalho se adaptam à maneira como você realmente gosta de pensar e trabalhar.",
+    "Você responde a 56 perguntas rápidas, vê gratuitamente sua melhor correspondência na carreira e pode desbloquear o relatório completo com suas 3 principais funções, lacunas a serem fechadas e um plano de ação de 90 dias por US$ 9,90 – uma vez, sem assinatura."
+  ],
+  "highlights": [
+    "Personalidade: abertura, consciência, extroversão, agradabilidade e reatividade emocional, a partir de itens IPIP Big Five de domínio público",
+    "Interesses: seis áreas RIASEC — Realista, Investigativa, Artística, Social, Empreendedora e Convencional",
+    "Pontuações correspondentes para 26 funções em tecnologia, saúde, educação, negócios, direito e trabalho criativo",
+    "Um código da Holanda (três letras) e sua função principal gratuitamente"
+  ],
+  "faq": [
+    {
+      "q": "Este é um verdadeiro teste psicológico?",
+      "a": "Ele usa itens IPIP Big Five de domínio público e um modelo de correspondência simples inspirado na estrutura RIASEC. É uma ferramenta de autorreflexão, não uma avaliação clínica ou uma garantia de emprego."
+    },
+    {
+      "q": "Quanto tempo leva?",
+      "a": "Cerca de 8 minutos. 56 perguntas, uma por tela, e você pode voltar a qualquer momento."
+    },
+    {
+      "q": "As mesmas perguntas são feitas sempre?",
+      "a": "Não. Cada visita atrai um novo conjunto de itens de personalidade e interesse e embaralha a ordem, para que o teste permaneça atualizado se você refazê-lo."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Grátis: suas barras de pontuação, seu código da Holanda e sua melhor partida na carreira. Pago ($ 9,90, uma vez): 3 funções principais em detalhes, lacunas e um plano de 90 dias."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado. O pagamento é feito pela Creem."
+    },
+    {
+      "q": "Posso obter um reembolso?",
+      "a": "Se o relatório não carregar ou algo estiver quebrado, entre em contato com support@elwyn.app e nós consertaremos. Consulte a página Termos para obter detalhes."
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test stylu komunikacji",
+  "navTitle": "Styl komunikacji",
+  "tagline": "Zobacz jak spotykasz się w pracy i w domu",
+  "metaDescription": "Bezpłatny test stylu komunikacji składający się z 24 pytań. Dowiedz się, czy jesteś bezpośredni, energiczny, wspierający czy analityczny, a następnie odblokuj pełny przewodnik za 9,90 USD.",
+  "resultLabel": "Twój styl komunikacji",
+  "resultMeta": "Jeden z czterech stylów",
+  "barsTitle": "Twoje cztery style",
+  "disclaimer": "Niniejszy raport jest przewodnikiem do autorefleksji na temat preferencji komunikacyjnych. Ludzie dostosowują się do kontekstu, więc traktuj swój styl jako domyślny, a nie etykietę.",
+  "locked": [
+    "Twój pełny profil stylu: mocne strony i słabe punkty",
+    "Jak inne style postrzegają Cię w pracy",
+    "Jak radzić sobie z konfliktem z każdym stylem",
+    "Czego potrzebujesz od partnera lub kolegi z drużyny o innym stylu",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Każdy ma domyślny sposób mówienia, słuchania i radzenia sobie z nieporozumieniami. Ten test składający się z 24 pytań pokazuje, czy opierasz się na podejściu bezpośrednim, energicznym, wspierającym czy analitycznym – i co to oznacza podczas spotkań, w domu i podczas konfliktu.",
+    "Otrzymujesz swój podstawowy styl za darmo. Odblokuj pełny przewodnik za 9,90 USD, aby zobaczyć, jak inni Cię postrzegają, jak rozmawiać w różnych stylach i praktyczne scenariusze trudnych rozmów."
+  ],
+  "highlights": [
+    "Bezpośrednie – na pierwszym miejscu wyniki, szybkie decyzje, krótkie zdania",
+    "Energiczny — entuzjazm, historie, pomysły i energia ludzi",
+    "Wspierające — słuchanie, harmonia, cierpliwość i troska",
+    "Analityczny — fakty, szczegóły, dowody i uważne przemyślenie"
+  ],
+  "faq": [
+    {
+      "q": "Czy to jest test DISC?",
+      "a": "Nie. To niezależny test komunikacji w czterech stylach, zawierający nasze własne pytania. Nie jest powiązany z żadną oceną znaku towarowego."
+    },
+    {
+      "q": "Czy ten test służy tylko do pracy?",
+      "a": "Nie. Jest przydatny dla zespołów i menedżerów, ale ten sam styl pojawia się w przyjaźniach i związkach. Raport obejmuje jedno i drugie."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twój podstawowy styl komunikacji i cztery słupki wyniku. Płatne (9,90 USD, jednorazowo): pełny przewodnik z martwymi punktami, skryptami konfliktów i wskazówkami dotyczącymi dopasowywania stylu."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Bezpośrednie"
+    },
+    {
+      "key": "energetic",
+      "name": "Energiczny"
+    },
+    {
+      "key": "supportive",
+      "name": "Wspierający"
+    },
+    {
+      "key": "analytical",
+      "name": "Analityczny"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "W rozmowach od razu przechodzę do sedna."
+    },
+    {
+      "id": "d2",
+      "text": "Bardziej zależy mi na tej decyzji, niż na tym, żeby wszyscy czuli się komfortowo."
+    },
+    {
+      "id": "d3",
+      "text": "Na spotkaniach nalegam na jasny wynik i dalsze kroki."
+    },
+    {
+      "id": "d4",
+      "text": "Potrafię zabrzmieć dosadnie, nawet jeśli nie mam takiego zamiaru."
+    },
+    {
+      "id": "d5",
+      "text": "Wolę podjąć szybką decyzję niż czekać na więcej informacji."
+    },
+    {
+      "id": "d6",
+      "text": "Lubię być tym, który wyznacza kierunek."
+    },
+    {
+      "id": "e1",
+      "text": "Do rozmów wnoszę energię i entuzjazm."
+    },
+    {
+      "id": "e2",
+      "text": "Myślę na głos i ekscytuję się, gdy pomysły rodzą się w powietrzu."
+    },
+    {
+      "id": "e3",
+      "text": "Lubię opowiadać historie i rozśmieszać ludzi."
+    },
+    {
+      "id": "e4",
+      "text": "Wolę ogólne i szybkie rozmowy niż szczegółowe."
+    },
+    {
+      "id": "e5",
+      "text": "Często zachwycam ludzi swoim entuzjazmem."
+    },
+    {
+      "id": "e6",
+      "text": "Nudzą mnie rozmowy, które przez długi czas pozostają zbyt poważne."
+    },
+    {
+      "id": "s1",
+      "text": "Podczas rozmowy częściej słucham, niż mówię."
+    },
+    {
+      "id": "s2",
+      "text": "Zauważam, kiedy ktoś w zespole jest zdenerwowany, zanim zrobią to inni."
+    },
+    {
+      "id": "s3",
+      "text": "Staram się unikać konfliktów i szukać kompromisu."
+    },
+    {
+      "id": "s4",
+      "text": "Zanim przejdę do następnego tematu, pytam, jak się czują."
+    },
+    {
+      "id": "s5",
+      "text": "Ludzie przychodzą do mnie, kiedy chcą się wyładować."
+    },
+    {
+      "id": "s6",
+      "text": "Preferuję stałe, spokojne tempo rozmów."
+    },
+    {
+      "id": "a1",
+      "text": "Zanim wyrobię sobie opinię, proszę o fakty i dane."
+    },
+    {
+      "id": "a2",
+      "text": "Lubię przemyśleć sprawę, zanim odpowiem."
+    },
+    {
+      "id": "a3",
+      "text": "Zauważam błędy i niespójności w tym, co ludzie mówią."
+    },
+    {
+      "id": "a4",
+      "text": "Wolę pisemną, szczegółową komunikację niż szybkie czaty."
+    },
+    {
+      "id": "a5",
+      "text": "Chcę zobaczyć dowody, zanim będę przekonany."
+    },
+    {
+      "id": "a6",
+      "text": "Kiedy tylko mogę, powstrzymuję emocje od podejmowania decyzji."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Bezpośrednie",
+      "tagline": "Najpierw wyniki. Mów, co masz na myśli, masz na myśli to, co mówisz.",
+      "summary": "Cenisz przejrzystość i dynamikę. Przechodzisz do sedna, naciskasz na decyzje i wolisz prostą odpowiedź niż długą historię.",
+      "strengths": [
+        "Jasne i zdecydowane pod presją",
+        "Dobrze przecina niejasne rozmowy",
+        "Ludzie wiedzą, na czym stoją z tobą"
+      ],
+      "growth": [
+        "Twoja prędkość może wywoływać presję na wolniejsze style",
+        "Możesz pominąć pytanie „dlaczego” i stracić wpisowe",
+        "Bezczelność może zaatakować mocniej, niż zamierzasz"
+      ],
+      "work": "Jesteś najlepszy, gdy trzeba podjąć decyzje i ktoś musi popchnąć sprawy do przodu. Najpierw daj ludziom nagłówek, a potem szczegóły.",
+      "relationships": "Okazujesz troskę, naprawiając sprawy i przejmując kontrolę. Zatrzymaj się, aby zapytać, jak się czuje druga osoba, zanim zaproponujesz rozwiązanie.",
+      "tips": [
+        "Zacznij od nagłówka, a następnie zapytaj „Co o tym myślisz?”",
+        "Dodaj jednowierszowe „dlaczego” do swoich próśb",
+        "Podczas napiętej rozmowy mów najpierw to, co rozumiesz, a potem swój punkt widzenia"
+      ]
+    },
+    "energetic": {
+      "name": "Energiczny",
+      "tagline": "Idee, historie i ludzie. Podnosisz pokój.",
+      "summary": "Myślisz głośno, zarażasz ludzi swoim entuzjazmem i szybko nawiązujesz kontakty. Duży obraz i różnorodność zapewniają zaangażowanie; suche szczegóły cię wyczerpują.",
+      "strengths": [
+        "Przekonujący i łatwy w rozmowie",
+        "Wnosi energię i optymizm do zespołów",
+        "Świetnie radzi sobie z burzą mózgów i tworzeniem sieci kontaktów"
+      ],
+      "growth": [
+        "Możesz przejść dalej, zanim sprawdzisz szczegóły",
+        "Długie wiadomości pisemne mogą pozostać bez odpowiedzi",
+        "W tej chwili możesz obiecywać za dużo"
+      ],
+      "work": "Świecisz na boisku, kickoffach i poruszaniu ludzi. Kontynuuj ważne rozmowy krótkim pisemnym podsumowaniem, aby nic nie zginęło.",
+      "relationships": "Przynosisz radość i uczucie. Zrób też miejsce na cichsze rozmowy – nie wszystko wymaga puenty.",
+      "tips": [
+        "Zakończ każdy skok następnym krokiem w jednej linii",
+        "Zapisz obietnice, które składasz w danej chwili",
+        "Poproś osobę dbającą o szczegóły, aby sprawdziła Twój plan"
+      ]
+    },
+    "supportive": {
+      "name": "Wspierający",
+      "tagline": "Najpierw słuchaj i trzymaj zespół razem.",
+      "summary": "Zauważasz, jak ludzie się czują, uważnie słuchasz i wolisz spokojne, pełne szacunku rozmowy. Harmonia jest dla Ciebie ważna, podobnie jak bycie tam, kiedy się liczy.",
+      "strengths": [
+        "Empatyczny słuchacz, któremu ludzie ufają",
+        "Pacjent o różnych poglądach",
+        "Spokojna obecność w napiętym pomieszczeniu"
+      ],
+      "growth": [
+        "Możesz powstrzymać się od własnej opinii, aby zachować spokój",
+        "Duże zmiany mogą wydawać się przytłaczające",
+        "Unikanie konfliktów powoduje narastanie problemów"
+      ],
+      "work": "Jesteś spoiwem zespołu: wdrażaniem, obsługą klienta, słuchaniem i łagodzeniem konfliktów. Wyrażaj swoją opinię na początku spotkań, zamiast czekać, aż zostaniesz o to poproszony.",
+      "relationships": "Jesteś ciepły i lojalny. Pamiętaj, że Twoje potrzeby też się liczą — mówienie „nie” jest częścią dbania o związek.",
+      "tips": [
+        "Wyraź swoją opinię w ciągu pierwszych pięciu minut spotkania",
+        "Poproś o krótką przerwę przed ważnymi decyzjami",
+        "Wypróbuj w tym tygodniu jedno bezpośrednie powiedzenie „nie”."
+      ]
+    },
+    "analytical": {
+      "name": "Analityczny",
+      "tagline": "Fakty, logika i uważne myślenie.",
+      "summary": "Chcesz dowodów, zanim coś zrobisz. Dostrzegasz wady, które inni przeoczają, zadajesz dobre pytania i wolisz mieć czas na zastanowienie się, zanim odpowiesz.",
+      "strengths": [
+        "Ostrożny i dokładny",
+        "Pytania, które usprawniają podejmowanie decyzji",
+        "Spokojny i obiektywny, gdy reagują inni"
+      ],
+      "growth": [
+        "Możesz wydawać się sceptyczny lub zdystansowany",
+        "Analiza może opóźnić działanie",
+        "Ludzie mogą rzadziej dzielić się pomysłami, jeśli oczekują krytyki"
+      ],
+      "work": "Najlepiej radzisz sobie tam, gdzie liczy się jakość i dokładność. Podziel się swoimi przemyśleniami już na początku, w ogólnej formie, aby inni nie pomylili milczenia z brakiem porozumienia.",
+      "relationships": "Okazujesz troskę, będąc niezawodnym i troskliwym. Ofiaruj także ciepło — czasami ludzie potrzebują „słyszę cię”, zanim znajdą rozwiązanie.",
+      "tips": [
+        "Podziel się szkicem uzasadnienia, a nie tylko ostatecznym werdyktem",
+        "Zapytaj: „Czy mamy już wystarczająco dużo, aby podjąć decyzję?”",
+        "Zacznij od tego, co jest dobre, zanim zaczniesz od tego, czego brakuje"
+      ]
+    }
+  }
+}

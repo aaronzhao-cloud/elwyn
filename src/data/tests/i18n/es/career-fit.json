@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Prueba de aptitud profesional",
+  "navTitle": "Ajuste profesional",
+  "tagline": "Encuentra la carrera que realmente se adapta a ti",
+  "metaDescription": "Prueba gratuita de idoneidad profesional de 56 preguntas utilizando la personalidad de los Cinco Grandes y los intereses de RIASEC. Vea su mejor carrera profesional gratis; Desbloquee el informe completo por $9,90.",
+  "resultLabel": "Tu mejor partido",
+  "resultMeta": "Código de Holanda (intereses)",
+  "barsTitle": "Tus puntuaciones",
+  "disclaimer": "Este informe es una herramienta de autorreflexión construida a partir de sus propias respuestas. No es un diagnóstico psicológico y una puntuación coincidente no es una promesa de éxito laboral.",
+  "locked": [
+    "Las 3 mejores coincidencias de roles con todo detalle",
+    "Tus fortalezas y deficiencias para cada rol",
+    "Un plan de acción de 90 días",
+    "Un PDF limpio que puedes conservar"
+  ],
+  "intro": [
+    "¿Debería cambiar de trabajo o quedarse? La prueba de ajuste profesional combina un perfil de personalidad de los Cinco Grandes con una evaluación de intereses de RIASEC para mostrar qué tipos de trabajo se ajustan a la forma en que realmente le gusta pensar y trabajar.",
+    "Usted responde 56 preguntas rápidas, ve su mejor carrera profesional de forma gratuita y puede desbloquear el informe completo con sus 3 funciones principales, las brechas que debe cerrar y un plan de acción de 90 días por $9,90, una sola vez, sin suscripción."
+  ],
+  "highlights": [
+    "Personalidad: apertura, escrupulosidad, extraversión, amabilidad y reactividad emocional, de los cinco grandes elementos del IPIP de dominio público.",
+    "Intereses: seis áreas de RIASEC: Realista, Investigativa, Artística, Social, Emprendedora y Convencional",
+    "Iguale puntuaciones para 26 roles en tecnología, atención médica, educación, negocios, derecho y trabajo creativo.",
+    "Un código de Holanda (tres letras) y tu rol principal gratis"
+  ],
+  "faq": [
+    {
+      "q": "¿Es esta una verdadera prueba psicológica?",
+      "a": "Utiliza elementos IPIP Big Five de dominio público y un modelo de comparación simple inspirado en el marco RIASEC. Es una herramienta de autorreflexión, no una evaluación clínica ni una garantía de empleo."
+    },
+    {
+      "q": "¿Cuánto tiempo se tarda?",
+      "a": "Unos 8 minutos. 56 preguntas, una por pantalla, y puedes volver atrás en cualquier momento."
+    },
+    {
+      "q": "¿Se hacen siempre las mismas preguntas?",
+      "a": "No. Cada visita extrae un nuevo conjunto de elementos de personalidad e intereses y baraja el orden, por lo que el examen se mantiene actualizado si lo vuelves a realizar."
+    },
+    {
+      "q": "¿Qué es gratis y qué es de pago?",
+      "a": "Gratis: tus barras de puntuación, tu código de Holanda y tu mejor coincidencia profesional. Pagado ($9,90, una vez): los 3 roles principales en detalle, brechas y un plan de 90 días."
+    },
+    {
+      "q": "¿Necesito una cuenta o un correo electrónico?",
+      "a": "No se necesita cuenta. Sus respuestas están vinculadas a un enlace de informe privado. El pago es manejado por Creem."
+    },
+    {
+      "q": "¿Puedo obtener un reembolso?",
+      "a": "Si el informe no se carga o algo no funciona, comuníquese con support@elwyn.app y lo arreglaremos. Consulte la página de Términos para obtener más detalles."
+    }
+  ]
+}

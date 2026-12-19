@@ -1,0 +1,42 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import QuizRunner from '~/components/QuizRunner.astro';
+import { getLocalizedTest } from '~/data/tests/localized';
+import type { TestDef } from '~/data/tests/types';
+import { localePath, type SiteLang } from '~/i18n/config';
+import { getMessages } from '~/i18n/messages/index';
+import { buildQuizBank, questionsPerSession, fmt } from '~/utils/quizBank';
+
+export interface Props {
+  slug: string;
+  lang?: SiteLang;
+}
+
+const { slug, lang = 'en' } = Astro.props;
+const m = getMessages(lang);
+const p = (path: string) => localePath(lang, path);
+const test = getLocalizedTest(slug, lang) as TestDef;
+const bank = buildQuizBank(test, lang);
+const perSession = questionsPerSession(test);
+
+const metadata = {
+  title: fmt(m.meta.quizTitle, { title: test.title }),
+  description: test.metaDescription,
+  robots: { index: true, follow: true },
+};
+---
+
+<PageLayout metadata={metadata} language={lang} path={`/quiz/${slug}/`} alternates>
+  <section class="mx-auto max-w-3xl px-4 py-10 md:py-16">
+    <div class="mb-6">
+      <a href={p(`/tests/${test.slug}/`)} class="text-sm text-muted underline hover:text-primary">
+        {m.common.aboutTest}
+      </a>
+      <h1 class="mt-2 text-2xl font-bold font-heading md:text-3xl">{test.title}</h1>
+      <p class="mt-1 text-sm text-muted">
+        {test.tagline} · {fmt(m.testDetail.questionsLine, { n: perSession, min: test.minutes })}
+      </p>
+    </div>
+    <QuizRunner bank={bank} />
+  </section>
+</PageLayout>

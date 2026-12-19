@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Eerlijke zelftests met gratis resultaten",
+    "siteDescription": "Gratis zelfbeoordelingen: loopbaanfit, 16 persoonlijkheidstypes, hechtingsstijl, liefdestalen, communicatiestijl, leerstijl, burn-outcheck, buitenlandse aanpassing en geldpersoonlijkheid. Bekijk gratis uw resultaat; volledige rapporten zijn eenmalige betalingen.",
+    "testsIndexTitle": "Alle tests — Gratis zelfbeoordelingen",
+    "testsIndexDescription": "Gratis zelfbeoordelingen met eerlijke resultaten: loopbaanfit, 16 persoonlijkheidstypes, hechtingsstijl, liefdestalen, communicatiestijl, leerstijl, burn-outcheck, buitenlandse aanpassing en geldpersoonlijkheid.",
+    "testTitle": "{title} — Gratis, eerlijk, geen aanmelding",
+    "quizTitle": "{title} — Gratis test",
+    "reportTitle": "Uw rapport",
+    "reportDescription": "Uw gepersonaliseerde Elwyn-rapport."
+  },
+  "nav": {
+    "home": "Thuis",
+    "tests": "Testen",
+    "howItWorks": "Hoe het werkt",
+    "faq": "Veelgestelde vragen",
+    "cta": "Doe een gratis test",
+    "language": "Taal"
+  },
+  "footer": {
+    "tests": "Testen",
+    "elwyn": "Elwyn",
+    "company": "Bedrijf",
+    "allTests": "Alle testen",
+    "careerFit": "Carrière fittest",
+    "type16": "16 persoonlijkheidstypes",
+    "attachment": "Stijl van bijlage",
+    "money": "Geld persoonlijkheid",
+    "howItWorks": "Hoe het werkt",
+    "faq": "Veelgestelde vragen",
+    "guides": "Gidsen",
+    "shouldIChangeJobs": "Moet ik van baan veranderen?",
+    "whatCareerFitsMe": "Welk beroep past bij mij?",
+    "about": "Over",
+    "privacy": "Privacybeleid",
+    "terms": "Servicevoorwaarden",
+    "rights": "© {year} Elwyn. All rights reserved."
+  },
+  "common": {
+    "startFree": "Begin gratis",
+    "details": "Details",
+    "allTests": "Alle testen",
+    "retake": "Doe de test opnieuw",
+    "downloadPdf": "PDF downloaden",
+    "aboutTest": "← Over deze test",
+    "questionsLine": "{n} vragen · {min} min · {price} volledig rapport",
+    "testsIndexQuestionsLine": "{n} vragen · {min} min · gratis resultaat · {price} volledig rapport",
+    "questionCount": "{n} vragen",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Gratis resultaten · Geen aanmelding",
+    "heroTagline": "Zelfbeoordelingen",
+    "heroTitleA": "Ken jezelf een beetje beter.",
+    "heroTitleB": "Bekijk gratis uw resultaat.",
+    "heroSubtitle": "Negen snelle zelfbeoordelingen – van carrièrefit en persoonlijkheidstype tot hechtingsstijl, communicatie, geldgewoonten en burn-out. Antwoord eerlijk, bekijk uw resultaat gratis en ontgrendel het volledige rapport alleen als u de details wilt.",
+    "browseAll": "Blader door alle testen",
+    "careerFit": "Carrière fittest",
+    "noteTitle": "Eerlijk door ontwerp:",
+    "noteDesc": "Geen account nodig. Elke test duurt 3 tot 8 minuten. Dit zijn hulpmiddelen voor zelfreflectie, geen medisch, psychologisch of financieel advies.",
+    "testsEyebrow": "Testen",
+    "testsHeading": "Kies een toets",
+    "testsIntro": "Elke test geeft u een gratis resultaat. Het volledige rapport is een eenmalige betaling – geen abonnement.",
+    "whyTagline": "Waarom Elwyn",
+    "whyTitle": "Resultaten die u daadwerkelijk kunt gebruiken",
+    "whySubtitle": "Geen vierletterige horoscooppraat. Duidelijke antwoorden, eerlijke grenzen en iets om deze week te proberen.",
+    "features": [
+      {
+        "title": "Eerst gratis resultaat",
+        "description": "U ziet uw type, niveau of hoofdwedstrijd voordat u iets betaalt. Geen e-mailpoort om het gratis gedeelte te zien."
+      },
+      {
+        "title": "Duidelijke taal, geen jargon",
+        "description": "Scores worden uitgelegd in alledaagse woorden, met praktische vervolgstappen – geen muren van psychologische termen."
+      },
+      {
+        "title": "Eenmalige prijs, geen abonnement",
+        "description": "Volledige rapporten kosten eenmalig € 5,90 – € 9,90. Geen account, geen terugkerende kosten, bewaar het als PDF."
+      },
+      {
+        "title": "Eerlijk over grenzen",
+        "description": "Wij zeggen duidelijk wat elk resultaat wel en niet is. Geen klinische diagnoses, geen beleggingsadvies, geen overclaims."
+      }
+    ],
+    "stepsTagline": "Hoe het werkt",
+    "stepsTitle": "Van vragen naar nuttig inzicht in een paar minuten",
+    "stepsSubtitle": "Eén vraag per scherm. Ga op elk gewenst moment terug.",
+    "steps": [
+      {
+        "title": "1. Kies een test",
+        "description": "Negen tests over werk, persoonlijkheid, relaties, leren, geld en stress."
+      },
+      {
+        "title": "2. Antwoord eerlijk",
+        "description": "3–8 minuten. Bij elk bezoek rouleren de vragen, zodat een herkansing fris aanvoelt."
+      },
+      {
+        "title": "3. Bekijk gratis je resultaat",
+        "description": "Uw type, code of niveau – plus scorebalken waar ze helpen."
+      },
+      {
+        "title": "4. Ontgrendel het volledige rapport als u dat wilt",
+        "description": "Eenmalige betaling. Sterktes, blinde vlekken, praktische tips en een pdf die je kunt printen."
+      }
+    ],
+    "stepsCta": "Blader door alle testen",
+    "faqTagline": "Veelgestelde vragen",
+    "faqTitle": "Vragen, beantwoord",
+    "faq": [
+      {
+        "q": "Welke testen kan ik doen?",
+        "a": "Carrière-fit, 16 persoonlijkheidstypes, hechtingsstijl, liefdestalen, communicatiestijl, leerstijl, zelfcontrole bij burn-out, aanpassing in het buitenland en geldpersoonlijkheid."
+      },
+      {
+        "q": "Is dit een psychologische diagnose?",
+        "a": "Nee. Elke toets is een hulpmiddel voor zelfreflectie, opgebouwd uit je eigen antwoorden. Er wordt geen diagnose gesteld van welke aandoening dan ook. Als u het moeilijk heeft, neem dan contact op met een gekwalificeerde professional."
+      },
+      {
+        "q": "Wat is gratis en wat is betaald?",
+        "a": "Gratis: uw hoofdresultaat en scorebalken waar relevant. Betaald: het volledige rapport met uitgebreide paragrafen en praktische tips. Bij elke test wordt de prijs vermeld voordat u betaalt."
+      },
+      {
+        "q": "Heb ik een account of e-mailadres nodig?",
+        "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink. De betaling wordt afgehandeld door Creem."
+      },
+      {
+        "q": "Worden elke keer dezelfde vragen gesteld?",
+        "a": "Nee. Bij elk bezoek wordt een nieuwe, evenwichtige reeks vragen gesteld en de volgorde wordt geschud, zodat het opnieuw afleggen van een test fris aanvoelt."
+      },
+      {
+        "q": "Kan ik een terugbetaling krijgen?",
+        "a": "Als het rapport niet wordt geladen of als er iets kapot is, neem dan contact op met support@elwyn.app en wij zullen het in orde maken. Zie de pagina Voorwaarden voor meer informatie."
+      }
+    ],
+    "ctaTitle": "Klaar om jezelf een beetje beter te begrijpen?",
+    "ctaSubtitle": "Gratis resultaten bij elke test. Volledige rapporten zijn eenmalige betalingen – geen abonnement.",
+    "ctaBrowse": "Blader door alle testen",
+    "ctaHow": "Hoe het werkt"
+  },
+  "tests": {
+    "eyebrow": "Testen",
+    "h1": "Gratis zelfevaluaties",
+    "intro": "Kies een test, antwoord eerlijk en bekijk gratis uw resultaat. Elke test is een hulpmiddel voor zelfreflectie: geen account, geen abonnement, en het volledige rapport is een eenmalige betaling als u meer details wilt.",
+    "disclaimer": "Alle tests zijn alleen ter reflectie. Het is geen medisch, psychologisch, financieel of juridisch advies. Een teamassessment voor kleine teams staat later gepland."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Testen",
+    "startTest": "Start de gratis test",
+    "questionsLine": "{n} vragen · over {min} min · geen account nodig",
+    "looksAt": "Waar deze test naar kijkt",
+    "freeVsPaid": "Gratis voorbeeld versus volledig rapport",
+    "free": "Gratis",
+    "fullReport": "Volledig rapport — {price} één keer",
+    "oneTimeNote": "Eenmalige betaling. Geen abonnement. Het afrekenen wordt veilig afgehandeld door Creem. U kunt het rapport vanuit uw browser opslaan als PDF.",
+    "pleaseNote": "Let op:",
+    "faq": "Veelgestelde vragen",
+    "tryFree": "Probeer het gratis",
+    "tryFreeText": "{n} vragen, ongeveer {min} minuten. Bekijk uw resultaat voordat u beslist over het volledige rapport.",
+    "otherTests": "Overige testen:",
+    "seeAll": "Bekijk alle testen",
+    "barsFreeItem": "Uw scorebalken voor elk gebied"
+  },
+  "quiz": {
+    "questionOf": "Question {n} of {total}",
+    "likertHint": "Hoe nauwkeurig beschrijft dit jou?",
+    "choiceHint": "Kies de optie die het beste bij u past",
+    "back": "Terug",
+    "startOver": "Begin opnieuw",
+    "scoringTitle": "Uw antwoorden scoren...",
+    "scoringDesc": "Dit duurt een paar seconden.",
+    "saveError": "Kan uw antwoorden niet opslaan ({err}). Controleer uw verbinding en kies opnieuw de laatste optie.",
+    "scale": [
+      "Sterk oneens",
+      "Niet mee eens",
+      "Neutraal",
+      "Mee eens",
+      "Helemaal mee eens"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Uw rapport laden...",
+    "loadingDesc": "Als u zojuist heeft betaald, kan deze pagina enkele seconden worden vernieuwd.",
+    "errorTitle": "Rapport niet gevonden",
+    "errorCta": "Doe een gratis test",
+    "notFound": "Deze rapportlink bestaat niet. Controleer de link of doe een test om een ​​nieuwe te maken.",
+    "buildFail": "Er is iets misgegaan bij het samenstellen van uw rapport. Vernieuw de pagina.",
+    "loadFail": "Kan uw rapport niet laden ({err}). Vernieuw de pagina.",
+    "missingLink": "Ontbrekende rapportlink. Doe een test om uw eigen rapport te krijgen.",
+    "confirming": "Bevestiging van uw betaling…",
+    "confirmingDesc": "Wacht even – dit duurt meestal een paar seconden.",
+    "freePreview": "Gratis voorproefje",
+    "previewIntro": "Dit is wat uw antwoorden laten zien. Ontgrendel het volledige rapport om de details te bekijken.",
+    "unlockTitle": "Ontgrendel het volledige rapport",
+    "unlockBtn": "Ontgrendel het volledige rapport — {price}",
+    "unlockSub": "Eenmalige betaling. Geen abonnement. Afrekenen via Creem.",
+    "lockedFallback": [
+      "Volledige rapportdetails",
+      "Praktische vervolgstappen",
+      "Een schone PDF die u kunt behouden"
+    ],
+    "yourResult": "Jouw resultaat",
+    "yourScores": "Jouw scores",
+    "moreScores": "Meer scores",
+    "codeLabel": "Codeer",
+    "paidEyebrow": "Uw volledige rapport",
+    "match": "{fit}% overeenkomst",
+    "strengths": "Sterke punten",
+    "gaps": "Gaten om te dichten",
+    "plan": "90-dagenplan",
+    "month": "Maand {n}",
+    "top3": "Je top 3 wedstrijden",
+    "otherRoles": "Andere nauwe rollen",
+    "openingCheckout": "Beveiligde kassa openen…",
+    "paymentsNotOpen": "Betalingen voor dit rapport zijn nog niet geopend. Kom binnenkort nog eens terug.",
+    "checkoutUnavailable": "Afrekenen is tijdelijk niet mogelijk. Probeer het over een minuut opnieuw.",
+    "networkError": "netwerkfout",
+    "downloadPdf": "PDF downloaden",
+    "retake": "Test opnieuw afleggen",
+    "allTests": "Alle testen"
+  },
+  "server": {
+    "blockStrengths": "Jouw sterke punten",
+    "blockGrowth": "Waar je kunt groeien",
+    "blockWork": "Op het werk",
+    "blockRelationships": "In hechte relaties",
+    "blockTips": "Praktische vervolgstappen",
+    "highestScore": " Your highest score is {name} ({score}%).",
+    "lowestScore": " Your lowest score is {name} ({score}%).",
+    "defaultDisclaimer": "Dit rapport is een hulpmiddel voor zelfreflectie, opgebouwd op basis van uw eigen antwoorden. Het is geen psychologische of medische diagnose.",
+    "careerResultLabel": "Jouw beste carrièrematch",
+    "careerResultMeta": "Holland code (belangen)",
+    "careerResultTagline": "Matchscore 0–100, gebaseerd op uw interesses en persoonlijkheidsantwoorden.",
+    "careerBarsTitle": "Jouw persoonlijkheidsprofiel",
+    "careerExtraBarsTitle": "Uw interesseprofiel (RIASEC)",
+    "traits": {
+      "O": "Openheid",
+      "C": "Consciëntieusheid",
+      "E": "Extraversie",
+      "A": "Aangenaamheid",
+      "N": "Emotionele reactiviteit"
+    },
+    "riasec": {
+      "R": "Realistisch",
+      "I": "Onderzoekend",
+      "A": "Artistiek",
+      "S": "Sociaal",
+      "E": "Ondernemend",
+      "C": "Conventioneel"
+    },
+    "careerFallback": {
+      "disclaimer": "Dit rapport is een hulpmiddel voor zelfreflectie, opgebouwd op basis van uw eigen antwoorden. Het is geen psychologische diagnose, en een matchscore is geen belofte van succes op de baan.",
+      "headline": "Je sterkste match: {name}",
+      "summary": "Uw antwoorden wijzen het sterkst naar {first} ({firstFit}% match), gevolgd door {second} ({secondFit}%) en {third} ({thirdFit}%). Andere nauwe rollen: {others}. Je duidelijkste eigenschap is {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthAbove": "– boven wat deze rol gewoonlijk nodig heeft.",
+      "strengthClose": "– dicht bij wat deze rol gewoonlijk nodig heeft.",
+      "gapLine": "{name}: de rol heeft meestal ongeveer {need} nodig, uw antwoorden suggereren {you}. Om het gat te dichten: {tip}",
+      "noGaps": "Geen grote blinde vlekken op de eigenschappen waar deze rol om geeft; blijf dit bewijzen in echte projecten.",
+      "why": "{work} Je interesseprofiel komt voor {riasecFit}% overeen met wat mensen in deze rol graag doen, en je persoonlijkheidsantwoorden liggen voor {traitFit}% dicht bij het typische profiel van de rol.",
+      "plan1": "Begin met een kleine, echte taak op dit gebied (3-4 uur per week) en maak iets af wat je kunt laten zien. {watchOut}",
+      "plan2": "Werk eerst aan het grootste gat. {gap} Vraag iemand die al in de rol zit, om 20 minuten feedback op je werk.",
+      "plan3": "Verpak uw werk in een korte casestudy en plaats deze op uw CV of portfolio. Solliciteer op 5 functies, of neem een ​​gerelateerd project aan in je huidige baan."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "nieuwsgierig, fantasierijk en open voor nieuwe ideeën",
+        "low": "praktisch, gegrond en geeft de voorkeur aan beproefde manieren",
+        "tip": "kies een klein bijproject in een nieuw gebied en maak het af."
+      },
+      "C": {
+        "high": "georganiseerd, betrouwbaar en volgt de afspraken op",
+        "low": "flexibel en spontaan, minder gebonden aan routine",
+        "tip": "gebruik een eenvoudig weekplan en houd deadlines bij totdat de opvolging automatisch wordt."
+      },
+      "E": {
+        "high": "energiek van mensen en gesprekken",
+        "low": "comfortabel rustig en zelfstandig werken",
+        "tip": "spreek één keer in elke vergadering en geef elke week een korte update aan uw team."
+      },
+      "A": {
+        "high": "coöperatief, empathisch en teamgericht",
+        "low": "direct, vasthoudend en bereid anderen uit te dagen",
+        "tip": "oefen actief luisteren en vraag een teamgenoot om feedback over hoe u met meningsverschillen omgaat."
+      },
+      "N": {
+        "high": "voelt snel druk en is alert op risico's",
+        "low": "kalm en standvastig onder druk",
+        "tip": "bescherm slaap en lichaamsbeweging, en verdeel grote taken in kleine stappen om stress beheersbaar te houden."
+      }
+    }
+  }
+}

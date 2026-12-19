@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Autocontrollo su burnout e stress",
+  "navTitle": "Controllo del burnout",
+  "tagline": "Scopri se lo stress lavorativo sta iniziando a logorarti",
+  "metaDescription": "Autocontrollo gratuito sul burnout e sullo stress di 24 domande. Visualizza gratuitamente il tuo livello di rischio, quindi sblocca passaggi pratici di recupero e consigli sui limiti per $ 6,90.",
+  "resultLabel": "Il tuo livello di rischio di burnout",
+  "resultMeta": "Basato sulla stanchezza, sul distacco e sul senso di realizzazione",
+  "barsTitle": "I tuoi tre punteggi",
+  "disclaimer": "Si tratta di un autocontrollo, non di una diagnosi medica o psicologica. Se ti senti persistentemente senza speranza, incapace di farcela o hai pensieri di autolesionismo, contatta immediatamente un medico, un professionista della salute mentale qualificato o il servizio di emergenza locale.",
+  "locked": [
+    "Quale area ti logora: stanchezza, distacco o perdita di fiducia",
+    "Cosa significano i tuoi punteggi in un inglese semplice",
+    "Piccoli passaggi di recupero che puoi iniziare questa settimana",
+    "Come stabilire confini senza bruciare ponti",
+    "Un PDF pulito che puoi conservare"
+  ],
+  "intro": [
+    "Sentirsi stanchi è normale. Sentirti stanco, spento e come se niente di ciò che fai avesse importanza - per settimane - è un segno che il tuo stress non viene alleviato. Questo autocontrollo di 24 domande esamina tre segnali: esaurimento, distacco e un minore senso di realizzazione.",
+    "Il tuo livello di rischio è gratuito. Sblocca la guida completa per $ 6,90 per avere un quadro chiaro di quale area necessita di attenzione per prima e i passaggi pratici per il ripristino."
+  ],
+  "highlights": [
+    "Esaurimento: sentirsi esausti e correre a vuoto",
+    "Distacco: diventare cinico, disconnesso o fare finta di niente",
+    "Scarso senso di realizzazione: dubitare del proprio lavoro e dei propri progressi",
+    "Un livello di rischio espresso in termini semplici: basso, moderato o alto"
+  ],
+  "faq": [
+    {
+      "q": "Si tratta di una diagnosi medica o psicologica?",
+      "a": "No. È solo un autocontrollo per riflettere. Se hai difficoltà, contatta un medico o un professionista della salute mentale."
+    },
+    {
+      "q": "Si basa su una scala di burnout protetta da copyright?",
+      "a": "No. Tutte le dichiarazioni sono nostre e scritte per questo autocontrollo. Le tre aree – esaurimento, distacco e realizzazione – sono comunemente discusse dimensioni del burnout."
+    },
+    {
+      "q": "Cosa è gratuito e cosa è a pagamento?",
+      "a": "Gratuito: il tuo livello di rischio complessivo e tre barre di punteggio. A pagamento ($ 6,90, una volta): la guida completa con il significato dei tuoi punteggi e i passaggi pratici di recupero."
+    },
+    {
+      "q": "Un punteggio elevato è motivo di panico?",
+      "a": "No. È un invito a prendere sul serio lo stress e ad apportare modifiche, spesso con il supporto delle persone intorno a te o di un professionista."
+    },
+    {
+      "q": "Ho bisogno di un account o di un'e-mail?",
+      "a": "Nessun account necessario. Le tue risposte sono collegate a un collegamento di segnalazione privato e il pagamento è gestito da Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Esaurimento"
+    },
+    {
+      "key": "detachment",
+      "name": "Distacco"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Perdita di fiducia"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Mi sento emotivamente svuotato quando finisco di lavorare."
+    },
+    {
+      "id": "x2",
+      "text": "Mi sveglio stanco anche dopo una notte intera di sonno."
+    },
+    {
+      "id": "x3",
+      "text": "Trovo difficile recuperare le energie durante il tempo libero."
+    },
+    {
+      "id": "x4",
+      "text": "Mi sento esausto prima ancora che inizi la giornata lavorativa."
+    },
+    {
+      "id": "x5",
+      "text": "I piccoli compiti sembrano molto più pesanti di prima."
+    },
+    {
+      "id": "x6",
+      "text": "Spesso mi sento fisicamente esausto entro la fine della settimana."
+    },
+    {
+      "id": "x7",
+      "text": "Ho meno pazienza con le persone rispetto a prima."
+    },
+    {
+      "id": "x8",
+      "text": "Mi sento come se stessi correndo a vuoto quasi tutti i giorni."
+    },
+    {
+      "id": "d1",
+      "text": "Sono diventato più cinico riguardo al mio lavoro."
+    },
+    {
+      "id": "d2",
+      "text": "Mi preoccupo meno del risultato del mio lavoro rispetto al passato."
+    },
+    {
+      "id": "d3",
+      "text": "Mi ritrovo a seguire i movimenti."
+    },
+    {
+      "id": "d4",
+      "text": "Dubito che il mio lavoro faccia la differenza."
+    },
+    {
+      "id": "d5",
+      "text": "Evito il più possibile di pensare al lavoro."
+    },
+    {
+      "id": "d6",
+      "text": "Mi sento disconnesso dalle persone con cui lavoro."
+    },
+    {
+      "id": "d7",
+      "text": "Trovo difficile interessarmi ai miei compiti."
+    },
+    {
+      "id": "d8",
+      "text": "Faccio il minimo e spengo appena posso."
+    },
+    {
+      "id": "i1",
+      "text": "Mi sento come se non stessi realizzando nulla di significativo."
+    },
+    {
+      "id": "i2",
+      "text": "Faccio fatica a vedere i miei progressi o i miei risultati."
+    },
+    {
+      "id": "i3",
+      "text": "Mi sento inefficace nel risolvere i problemi che devo affrontare sul lavoro."
+    },
+    {
+      "id": "i4",
+      "text": "Dubito della mia capacità di svolgere bene il mio lavoro."
+    },
+    {
+      "id": "i5",
+      "text": "Sento di aver perso la fiducia nelle capacità che avevo una volta."
+    },
+    {
+      "id": "i6",
+      "text": "Sento che niente di ciò che faccio farà la differenza."
+    },
+    {
+      "id": "i7",
+      "text": "Trovo più difficile gestire i problemi sul lavoro rispetto al passato."
+    },
+    {
+      "id": "i8",
+      "text": "Mi sento deluso da ciò che ottengo."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Equilibrato",
+      "tagline": "I tuoi livelli di stress sembrano gestibili in questo momento.",
+      "summary": "Hai giornate stanche come tutti, ma ti riprendi e ti senti ancora connesso a quello che fai. Il rischio di burnout sembra basso al momento.",
+      "strengths": [
+        "Ti riprendi bene durante il tempo libero",
+        "Trovi ancora un significato nel tuo lavoro",
+        "Hai energia per le cose al di fuori del lavoro"
+      ],
+      "growth": [
+        "Proteggi le abitudini che ti mantengono stabile",
+        "Fai attenzione ai primi segnali durante le stagioni di punta",
+        "Consulta i colleghi che sembrano più tesi di te"
+      ],
+      "work": "Mantieni i limiti del tuo tempo e continua a fare tutto ciò che funziona: dormire, fare esercizio, fare pause e tempo libero.",
+      "tips": [
+        "Proteggi una serata NO-lavoro a settimana",
+        "Prenota adesso la tua prossima vera vacanza",
+        "Chiedi a un collega come sta realmente"
+      ]
+    },
+    "moderate": {
+      "name": "Teso",
+      "tagline": "Lo stress sta iniziando a manifestarsi: agisci prima che diventi normale.",
+      "summary": "Sei stanco il più delle volte e il lavoro può sembrare più pesante o meno significativo di prima. Questo è il punto in cui i piccoli cambiamenti hanno l’effetto maggiore.",
+      "strengths": [
+        "Noti ancora che qualcosa non va",
+        "Ci sono aree della tua vita che ti ricaricano ancora",
+        "Puoi cambiare la situazione con alcune modifiche mirate"
+      ],
+      "growth": [
+        "Non aspettare una vacanza per risolvere questo problema",
+        "Trova lo scarico più grande e stabilisci un confine attorno ad esso",
+        "Parla con qualcuno di cui ti fidi di come ti senti"
+      ],
+      "work": "Osserva la tua settimana: quali attività, persone o ore ti impegnano di più? Taglia, delega o rinegozia uno di essi e proteggi una vera pausa pranzo.",
+      "tips": [
+        "Scegli un confine di lavoro e mantienilo per due settimane",
+        "Muoviti o cammina 20 minuti al giorno",
+        "Racconta a un amico o al manager una frase onesta su come ti senti"
+      ]
+    },
+    "high": {
+      "name": "Funzionando a vuoto",
+      "tagline": "Stai mostrando forti segni di esaurimento: per favore prendilo sul serio.",
+      "summary": "La stanchezza, il distacco o la perdita di fiducia si manifestano con forza in te. Questo non è un difetto di carattere o un segno di debolezza: è ciò che accade quando lo stress dura troppo a lungo senza un recupero sufficiente.",
+      "strengths": [
+        "Hai risposto onestamente: ci vuole coraggio",
+        "Hai già individuato cosa c'è che non va",
+        "Ciò può migliorare con il supporto e cambiamenti reali"
+      ],
+      "growth": [
+        "Non cercare di risolvere questo problema da solo o spingendo più forte",
+        "Parla con un medico, un professionista della salute mentale o una persona di fiducia questa settimana",
+        "Riduci le richieste dove puoi: tempo libero, meno impegni, richiesta di aiuto"
+      ],
+      "work": "Il burnout non si risolve con la forza di volontà. Se puoi, prenditi del tempo libero, parla con il tuo manager o con le risorse umane del carico di lavoro e cerca un supporto professionale.",
+      "tips": [
+        "Prenota un appuntamento dal medico o da una consulenza questa settimana",
+        "Dì a una persona di cui ti fidi come stai veramente",
+        "Riduci un impegno dalla tua settimana: oggi"
+      ]
+    }
+  }
+}

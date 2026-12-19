@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Autocontrôle sur l'épuisement professionnel et le stress",
+  "navTitle": "Contrôle d'épuisement professionnel",
+  "tagline": "Voyez si le stress au travail commence à vous épuiser",
+  "metaDescription": "Auto-évaluation gratuite de l'épuisement professionnel et du stress en 24 questions. Consultez gratuitement votre niveau de risque, puis débloquez des étapes pratiques de récupération et des conseils sur les limites pour 6,90 $.",
+  "resultLabel": "Votre niveau de risque d’épuisement professionnel",
+  "resultMeta": "Basé sur l'épuisement, le détachement et le sentiment d'accomplissement",
+  "barsTitle": "Vos trois scores",
+  "disclaimer": "Il s’agit d’un autocontrôle et non d’un diagnostic médical ou psychologique. Si vous vous sentez constamment désespéré, incapable de faire face ou si vous avez des pensées d'automutilation, contactez immédiatement un médecin, un professionnel de la santé mentale qualifié ou votre service d'urgence local.",
+  "locked": [
+    "Quel domaine vous épuise : fatigue, détachement ou perte de confiance",
+    "Ce que signifient vos scores en anglais simple",
+    "Des petites étapes de récupération que vous pouvez commencer cette semaine",
+    "Comment fixer des limites sans brûler les ponts",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Se sentir fatigué est normal. Se sentir fatigué, déconnecté et avoir l’impression que rien de ce que vous faites n’a d’importance – pendant des semaines – est un signe que votre stress n’est pas soulagé. Cet auto-contrôle de 24 questions s'intéresse à trois signes : l'épuisement, le détachement et un moindre sentiment d'accomplissement.",
+    "Votre niveau de risque est gratuit. Débloquez le guide complet pour 6,90 $ pour une image claire de la zone qui nécessite une attention prioritaire et des étapes pratiques pour récupérer."
+  ],
+  "highlights": [
+    "Épuisement – se sentir épuisé et courir à vide",
+    "Détachement – devenir cynique, déconnecté ou faire semblant",
+    "Faible sentiment d'accomplissement – douter de votre travail et de vos progrès",
+    "Un niveau de risque en langage clair : faible, modéré ou élevé"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce un diagnostic médical ou psychologique ?",
+      "a": "Non, il s’agit d’une auto-vérification à des fins de réflexion uniquement. Si vous éprouvez des difficultés, contactez un médecin ou un professionnel de la santé mentale."
+    },
+    {
+      "q": "Est-ce basé sur une échelle d’épuisement professionnel protégée par le droit d’auteur ?",
+      "a": "Non. Toutes les déclarations sont les nôtres et écrites pour cet auto-contrôle. Les trois domaines – l’épuisement, le détachement et l’accomplissement – ​​sont des dimensions couramment évoquées de l’épuisement professionnel."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre niveau de risque global et trois barres de score. Payant (6,90 $, une fois) : le guide complet avec la signification de vos scores et les étapes pratiques de récupération."
+    },
+    {
+      "q": "Un score élevé est-il une raison de paniquer ?",
+      "a": "Non. C’est une invitation à prendre votre stress au sérieux et à apporter des changements – souvent avec le soutien de votre entourage ou d’un professionnel."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Épuisement"
+    },
+    {
+      "key": "detachment",
+      "name": "Détachement"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Confiance perdue"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Je me sens émotionnellement épuisé lorsque j'ai fini de travailler."
+    },
+    {
+      "id": "x2",
+      "text": "Je me réveille fatigué même après une nuit complète de sommeil."
+    },
+    {
+      "id": "x3",
+      "text": "J'ai du mal à retrouver mon énergie pendant mes congés."
+    },
+    {
+      "id": "x4",
+      "text": "Je me sens épuisé avant même le début de la journée de travail."
+    },
+    {
+      "id": "x5",
+      "text": "Les petites tâches semblent beaucoup plus lourdes qu’avant."
+    },
+    {
+      "id": "x6",
+      "text": "Je me sens souvent épuisé physiquement en fin de semaine."
+    },
+    {
+      "id": "x7",
+      "text": "J'ai moins de patience avec les gens qu'avant."
+    },
+    {
+      "id": "x8",
+      "text": "J'ai l'impression de courir à vide la plupart du temps."
+    },
+    {
+      "id": "d1",
+      "text": "Je suis devenu plus cynique à propos de mon travail."
+    },
+    {
+      "id": "d2",
+      "text": "Je me soucie moins du résultat de mon travail qu’avant."
+    },
+    {
+      "id": "d3",
+      "text": "Je me retrouve à faire les mouvements."
+    },
+    {
+      "id": "d4",
+      "text": "Je doute que mon travail fasse une différence."
+    },
+    {
+      "id": "d5",
+      "text": "J'évite autant que possible de penser au travail."
+    },
+    {
+      "id": "d6",
+      "text": "Je me sens déconnecté des gens avec qui je travaille."
+    },
+    {
+      "id": "d7",
+      "text": "J'ai du mal à m'intéresser à mes tâches."
+    },
+    {
+      "id": "d8",
+      "text": "Je fais le minimum et je m'éteins dès que je peux."
+    },
+    {
+      "id": "i1",
+      "text": "J’ai l’impression de ne rien faire de significatif."
+    },
+    {
+      "id": "i2",
+      "text": "J'ai du mal à voir mes propres progrès ou réalisations."
+    },
+    {
+      "id": "i3",
+      "text": "Je me sens inefficace pour résoudre les problèmes auxquels je suis confronté au travail."
+    },
+    {
+      "id": "i4",
+      "text": "Je doute de ma capacité à bien faire mon travail."
+    },
+    {
+      "id": "i5",
+      "text": "J'ai l'impression d'avoir perdu confiance dans les compétences que j'avais autrefois."
+    },
+    {
+      "id": "i6",
+      "text": "Je sens que rien de ce que je fais ne fera une différence."
+    },
+    {
+      "id": "i7",
+      "text": "J’ai plus de mal à gérer les problèmes au travail qu’avant."
+    },
+    {
+      "id": "i8",
+      "text": "Je suis déçu de ce que je réalise."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Équilibré",
+      "tagline": "Votre niveau de stress semble gérable en ce moment.",
+      "summary": "Vous avez des journées fatiguées comme tout le monde, mais vous récupérez et vous vous sentez toujours connecté à ce que vous faites. Votre risque d’épuisement professionnel semble faible pour le moment.",
+      "strengths": [
+        "Vous récupérez bien pendant vos congés",
+        "Tu trouves encore du sens à ton travail",
+        "Vous avez de l'énergie pour des choses en dehors du travail"
+      ],
+      "growth": [
+        "Protégez les habitudes qui vous maintiennent stable",
+        "Surveillez les premiers signes pendant les saisons chargées",
+        "Renseignez-vous auprès de collègues qui semblent plus tendus que vous"
+      ],
+      "work": "Gardez des limites concernant votre temps et continuez à faire tout ce qui fonctionne : dormir, faire de l'exercice, des pauses et des congés réels.",
+      "tips": [
+        "Protéger une soirée SANS travail par semaine",
+        "Réservez votre prochaine vraie pause maintenant",
+        "Demandez à un collègue comment il va réellement"
+      ]
+    },
+    "moderate": {
+      "name": "Tendu",
+      "tagline": "Le stress commence à se manifester – agissez avant qu’il ne devienne normal.",
+      "summary": "Vous êtes fatigué le plus souvent et le travail peut vous sembler plus lourd ou moins significatif qu’auparavant. C’est le point où les petits changements ont le plus grand effet.",
+      "strengths": [
+        "Tu remarques toujours que quelque chose ne va pas",
+        "Vous avez des domaines de votre vie qui vous rechargent encore",
+        "Vous pouvez inverser la tendance avec quelques changements ciblés"
+      ],
+      "growth": [
+        "N'attendez pas les vacances pour régler ce problème",
+        "Trouvez le plus grand drain et définissez une limite autour de lui",
+        "Parlez à quelqu'un en qui vous avez confiance de ce que vous ressentez"
+      ],
+      "work": "Regardez votre semaine : quelles tâches, personnes ou heures vous épuisent le plus ? Supprimez, déléguez ou renégociez l'un d'entre eux, et protégez-vous d'une véritable pause déjeuner.",
+      "tips": [
+        "Choisissez une limite de travail et conservez-la pendant deux semaines",
+        "Bougez ou marchez 20 minutes par jour",
+        "Dites à un ami ou à un manager une phrase honnête sur ce que vous ressentez"
+      ]
+    },
+    "high": {
+      "name": "Fonctionner à vide",
+      "tagline": "Vous présentez de forts signes d’épuisement professionnel – veuillez prendre cela au sérieux.",
+      "summary": "L’épuisement, le détachement ou la perte de confiance se manifestent fortement pour vous. Ce n’est pas un défaut de caractère ou un signe de faiblesse – c’est ce qui se produit lorsque le stress dure trop longtemps sans suffisamment de récupération.",
+      "strengths": [
+        "Vous avez répondu honnêtement, cela demande du courage",
+        "Vous avez déjà repéré ce qui ne va pas",
+        "Cela peut s’améliorer avec du soutien et de réels changements"
+      ],
+      "growth": [
+        "N'essayez pas de résoudre ce problème seul ou en poussant plus fort",
+        "Parlez à un médecin, un professionnel de la santé mentale ou une personne de confiance cette semaine",
+        "Réduisez les demandes là où vous le pouvez : congés, moins d'engagements, demander de l'aide"
+      ],
+      "work": "Le burn-out ne se résout pas avec la volonté. Prenez du temps libre si vous le pouvez, parlez à votre responsable ou aux RH de la charge de travail et demandez l'aide d'un professionnel.",
+      "tips": [
+        "Prenez un rendez-vous avec un médecin ou un conseiller cette semaine",
+        "Dites à une personne en qui vous avez confiance comment vous allez réellement",
+        "Supprimez un engagement de votre semaine - aujourd'hui"
+      ]
+    }
+  }
+}

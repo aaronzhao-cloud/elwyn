@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Samokontrola wypalenia i stresu",
+  "navTitle": "Kontrola wypalenia",
+  "tagline": "Sprawdź, czy stres w pracy zaczyna Cię męczyć",
+  "metaDescription": "Bezpłatne 24 pytania dotyczące wypalenia zawodowego i samokontroli stresu. Bezpłatnie sprawdź swój poziom ryzyka, a następnie odblokuj praktyczne kroki odzyskiwania i porady dotyczące granic za 6,90 USD.",
+  "resultLabel": "Twój poziom ryzyka wypalenia zawodowego",
+  "resultMeta": "Oparte na wyczerpaniu, oderwaniu i poczuciu spełnienia",
+  "barsTitle": "Twoje trzy wyniki",
+  "disclaimer": "To jest samokontrola, a nie diagnoza medyczna czy psychologiczna. Jeśli stale czujesz się beznadziejnie, nie możesz sobie poradzić lub masz myśli o samookaleczeniu, natychmiast skontaktuj się z lekarzem, wykwalifikowanym specjalistą zdrowia psychicznego lub lokalnym pogotowiem ratunkowym.",
+  "locked": [
+    "Który obszar Cię męczy: zmęczenie, oderwanie czy utrata pewności siebie",
+    "Co oznaczają Twoje wyniki w prostym języku angielskim",
+    "Małe kroki rekonwalescencji możesz rozpocząć w tym tygodniu",
+    "Jak wyznaczać granice bez palenia mostów",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Uczucie zmęczenia jest normalne. Uczucie zmęczenia, wyłączenia i poczucie, że nic, co robisz, nie ma znaczenia – przez tygodnie – jest oznaką, że Twój stres nie ulega złagodzeniu. Ta samokontrola składająca się z 24 pytań uwzględnia trzy oznaki: wyczerpanie, brak przywiązania i obniżone poczucie spełnienia.",
+    "Twój poziom ryzyka jest bezpłatny. Odblokuj pełny przewodnik za 6,90 USD, aby uzyskać jasny obraz tego, który obszar wymaga uwagi w pierwszej kolejności i praktyczne kroki, aby odzyskać siły."
+  ],
+  "highlights": [
+    "Wyczerpanie — uczucie wyczerpania i pustki",
+    "Oderwanie się — narastanie cynizmu, odłączenie się lub wykonywanie czynności",
+    "Niskie poczucie spełnienia – wątpienie w swoją pracę i postępy",
+    "Prosty poziom ryzyka: niski, umiarkowany lub wysoki"
+  ],
+  "faq": [
+    {
+      "q": "Czy jest to diagnoza medyczna czy psychologiczna?",
+      "a": "Nie. Jest to wyłącznie samokontrola w celach refleksyjnych. Jeśli masz trudności, skontaktuj się z lekarzem lub specjalistą zdrowia psychicznego."
+    },
+    {
+      "q": "Czy opiera się to na chronionej prawem autorskim skali wypalenia zawodowego?",
+      "a": "Nie. Wszystkie oświadczenia są naszymi własnymi i zostały napisane w celu przeprowadzenia samokontroli. Trzy obszary – wyczerpanie, oderwanie i osiągnięcie – to powszechnie omawiane wymiary wypalenia zawodowego."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: ogólny poziom ryzyka i trzy słupki wyniku. Płatne (6,90 USD, jednorazowo): pełny przewodnik zawierający znaczenie Twoich wyników i praktyczne kroki odzyskiwania."
+    },
+    {
+      "q": "Czy wysoki wynik jest powodem do paniki?",
+      "a": "Nie. Jest to zachęta do poważnego potraktowania stresu i wprowadzenia zmian – często przy wsparciu otaczających Cię osób lub specjalisty."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Wyczerpanie"
+    },
+    {
+      "key": "detachment",
+      "name": "Oderwanie"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Stracona pewność siebie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Kiedy kończę pracę, czuję się wyczerpany emocjonalnie."
+    },
+    {
+      "id": "x2",
+      "text": "Budzę się zmęczony nawet po przespanej nocy."
+    },
+    {
+      "id": "x3",
+      "text": "Trudno mi odzyskać energię w czasie wolnym."
+    },
+    {
+      "id": "x4",
+      "text": "Czuję się wyczerpany jeszcze zanim dzień pracy się zacznie."
+    },
+    {
+      "id": "x5",
+      "text": "Małe zadania wydają się znacznie cięższe niż kiedyś."
+    },
+    {
+      "id": "x6",
+      "text": "Pod koniec tygodnia często czuję się wyczerpany fizycznie."
+    },
+    {
+      "id": "x7",
+      "text": "Mam mniej cierpliwości do ludzi niż kiedyś."
+    },
+    {
+      "id": "x8",
+      "text": "Przez większość dni czuję się, jakbym biegał pusty."
+    },
+    {
+      "id": "d1",
+      "text": "Stałem się bardziej cyniczny w stosunku do swojej pracy."
+    },
+    {
+      "id": "d2",
+      "text": "Mniej niż kiedyś przejmuję się wynikami mojej pracy."
+    },
+    {
+      "id": "d3",
+      "text": "Wydaje mi się, że poddaję się zabiegom."
+    },
+    {
+      "id": "d4",
+      "text": "Wątpię, czy moja praca coś zmienia."
+    },
+    {
+      "id": "d5",
+      "text": "Jak tylko mogę, unikam myślenia o pracy."
+    },
+    {
+      "id": "d6",
+      "text": "Czuję się oddzielony od ludzi, z którymi pracuję."
+    },
+    {
+      "id": "d7",
+      "text": "Trudno mi zainteresować się swoimi zadaniami."
+    },
+    {
+      "id": "d8",
+      "text": "Robię minimum i wyłączam się tak szybko, jak to możliwe."
+    },
+    {
+      "id": "i1",
+      "text": "Mam wrażenie, że nie robię nic sensownego."
+    },
+    {
+      "id": "i2",
+      "text": "Mam trudności z dostrzeganiem własnych postępów i osiągnięć."
+    },
+    {
+      "id": "i3",
+      "text": "Czuję się nieskuteczna w rozwiązywaniu problemów, z którymi spotykam się w pracy."
+    },
+    {
+      "id": "i4",
+      "text": "Wątpię, czy jestem w stanie dobrze wykonywać swoją pracę."
+    },
+    {
+      "id": "i5",
+      "text": "Czuję, że straciłem wiarę w umiejętności, które kiedyś posiadałem."
+    },
+    {
+      "id": "i6",
+      "text": "Czuję, że nic, co zrobię, nie zmieni sytuacji."
+    },
+    {
+      "id": "i7",
+      "text": "Trudniej mi jest radzić sobie z problemami w pracy niż kiedyś."
+    },
+    {
+      "id": "i8",
+      "text": "Czuję się zawiedziony tym, co osiągnąłem."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Zrównoważony",
+      "tagline": "Twój poziom stresu wygląda teraz na możliwy do opanowania.",
+      "summary": "Jak każdy, miewasz męczące dni, ale regenerujesz się i nadal czujesz więź z tym, co robisz. Twoje ryzyko wypalenia zawodowego wydaje się obecnie niskie.",
+      "strengths": [
+        "W czasie wolnym dobrze się regenerujesz",
+        "Wciąż odnajdujesz sens w swojej pracy",
+        "Masz energię na rzeczy poza pracą"
+      ],
+      "growth": [
+        "Chroń nawyki, które utrzymują Cię na stałym poziomie",
+        "Uważaj na wczesne znaki w ruchliwych porach roku",
+        "Skontaktuj się ze współpracownikami, którzy wydają się bardziej zestresowani od Ciebie"
+      ],
+      "work": "Utrzymuj granice w swoim czasie i rób to, co działa – śpij, ćwicz, przerwy i prawdziwy czas wolny.",
+      "tips": [
+        "Chroń jeden wieczór w tygodniu bez pracy",
+        "Zarezerwuj już teraz swój kolejny prawdziwy wypoczynek",
+        "Zapytaj jednego z kolegów, jak się naprawdę miewa"
+      ]
+    },
+    "moderate": {
+      "name": "Napięty",
+      "tagline": "Stres zaczyna być widoczny – działaj, zanim stanie się normalny.",
+      "summary": "Częściej jesteś zmęczony, a praca może wydawać się cięższa lub mniej znacząca niż wcześniej. To jest moment, w którym małe zmiany przynoszą największy efekt.",
+      "strengths": [
+        "Nadal zauważasz, że coś jest nie tak",
+        "Masz obszary swojego życia, które wciąż Cię ładują",
+        "Możesz to odwrócić, wprowadzając kilka ukierunkowanych zmian"
+      ],
+      "growth": [
+        "Nie czekaj na wakacje, aby to naprawić",
+        "Znajdź największy odpływ i wyznacz wokół niego jedną granicę",
+        "Porozmawiaj z zaufaną osobą o tym, jak się czujesz"
+      ],
+      "work": "Przyjrzyj się swojemu tygodniowi: które zadania, ludzie lub godziny wyczerpują Cię najbardziej? Wytnij, deleguj lub renegocjuj jedno z nich i zabezpiecz prawdziwą przerwę na lunch.",
+      "tips": [
+        "Wybierz jedną granicę roboczą i trzymaj ją przez dwa tygodnie",
+        "Poruszaj się lub spaceruj 20 minut dziennie",
+        "Powiedz znajomemu lub menadżerowi jedno szczere zdanie o tym, jak się czujesz"
+      ]
+    },
+    "high": {
+      "name": "Działa na pustym",
+      "tagline": "Wykazujesz silne oznaki wypalenia zawodowego – potraktuj to poważnie.",
+      "summary": "Wyczerpanie, oderwanie lub utrata pewności siebie dają o sobie znać wyraźnie. Nie jest to wada charakteru ani oznaka słabości – tak się dzieje, gdy stres trwa zbyt długo i nie zapewnia wystarczającej regeneracji.",
+      "strengths": [
+        "Odpowiedziałeś szczerze – to wymaga odwagi",
+        "Już zauważyłeś, co jest nie tak",
+        "Można to poprawić dzięki wsparciu i prawdziwym zmianom"
+      ],
+      "growth": [
+        "Nie próbuj naprawiać tego samodzielnie lub mocniej naciskając",
+        "Porozmawiaj w tym tygodniu z lekarzem, specjalistą ds. zdrowia psychicznego lub zaufaną osobą",
+        "Ogranicz wymagania tam, gdzie to możliwe: czas wolny, mniej zobowiązań, prośba o pomoc"
+      ],
+      "work": "Wypalenie zawodowe nie rozwiąże się siłą woli. Jeśli możesz, weź prawdziwy urlop, porozmawiaj ze swoim menedżerem lub działem HR o obciążeniu pracą i poszukaj profesjonalnego wsparcia.",
+      "tips": [
+        "Zarezerwuj wizytę u lekarza lub poradnię w tym tygodniu",
+        "Powiedz zaufanej osobie, jak się naprawdę masz",
+        "Wytnij jedno zobowiązanie ze swojego tygodnia – dzisiaj"
+      ]
+    }
+  }
+}

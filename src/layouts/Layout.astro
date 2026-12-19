@@ -3,8 +3,6 @@ import '~/assets/styles/tailwind.css';
 
 import { Font } from 'astro:assets';
 
-import { I18N } from 'astrowind:config';
-
 import CommonMeta from '~/components/common/CommonMeta.astro';
 import Favicons from '~/components/Favicons.astro';
 import CustomStyles from '~/components/CustomStyles.astro';
@@ -13,6 +11,7 @@ import Metadata from '~/components/common/Metadata.astro';
 import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import Intersect from '~/components/common/Intersect.astro';
+import { HTML_LANG, OG_LOCALE, type SiteLang } from '~/i18n/config';
 
 // Comment the line below to disable View Transitions
 import { ClientRouter } from 'astro:transitions';
@@ -21,21 +20,25 @@ import type { MetaData as MetaDataType } from '~/types';
 
 export interface Props {
   metadata?: MetaDataType;
+  /** Page language; sets <html lang> and og:locale. Defaults to English. */
+  language?: SiteLang;
+  /** hreflang alternates (including x-default) for this page. */
+  alternates?: Array<{ hreflang: string; href: string }>;
 }
 
-const { metadata = {} } = Astro.props;
-const { language, textDirection } = I18N;
+const { metadata = {}, language = 'en', alternates = [] } = Astro.props;
 ---
 
 <!doctype html>
-<html lang={language} dir={textDirection} class="2xl:text-[20px]">
+<html lang={HTML_LANG[language] ?? language} dir="ltr" class="2xl:text-[20px]">
   <head>
     <CommonMeta />
     <Favicons />
     <Font cssVariable="--font-inter" preload />
     <CustomStyles />
     <ApplyColorMode />
-    <Metadata {...metadata} />
+    <Metadata {...metadata} ogLocale={OG_LOCALE[language] ?? 'en_US'} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     <SiteVerification />
     <Analytics />
 

@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn – Ehrliche Selbsttests mit kostenlosen Ergebnissen",
+    "siteDescription": "Kostenlose Selbsteinschätzungen: Karrieretauglichkeit, 16 Persönlichkeitstypen, Bindungsstil, Liebessprachen, Kommunikationsstil, Lernstil, Burnout-Check, Auslandsanpassung und Geldpersönlichkeit. Sehen Sie sich Ihr Ergebnis kostenlos an; Vollständige Berichte sind einmalige Zahlungen.",
+    "testsIndexTitle": "Alle Tests – kostenlose Selbstbewertungen",
+    "testsIndexDescription": "Kostenlose Selbsteinschätzungen mit ehrlichen Ergebnissen: Karrieretauglichkeit, 16 Persönlichkeitstypen, Bindungsstil, Liebessprachen, Kommunikationsstil, Lernstil, Burnout-Check, Auslandsanpassung und Geldpersönlichkeit.",
+    "testTitle": "{title} – Kostenlos, ehrlich, keine Anmeldung",
+    "quizTitle": "{title} – Kostenloser Test",
+    "reportTitle": "Ihr Bericht",
+    "reportDescription": "Ihr persönlicher Elwyn-Bericht."
+  },
+  "nav": {
+    "home": "Zuhause",
+    "tests": "Tests",
+    "howItWorks": "Wie es funktioniert",
+    "faq": "FAQ",
+    "cta": "Machen Sie einen kostenlosen Test",
+    "language": "Sprache"
+  },
+  "footer": {
+    "tests": "Tests",
+    "elwyn": "Elwyn",
+    "company": "Unternehmen",
+    "allTests": "Alle Tests",
+    "careerFit": "Eignungstest für die Karriere",
+    "type16": "16 Persönlichkeitstypen",
+    "attachment": "Bindungsstil",
+    "money": "Geldpersönlichkeit",
+    "howItWorks": "Wie es funktioniert",
+    "faq": "FAQ",
+    "guides": "Führer",
+    "shouldIChangeJobs": "Soll ich den Job wechseln?",
+    "whatCareerFitsMe": "Welcher Beruf passt zu mir?",
+    "about": "Über",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "rights": "© {year} Elwyn. All rights reserved."
+  },
+  "common": {
+    "startFree": "Kostenlos starten",
+    "details": "Details",
+    "allTests": "Alle Tests",
+    "retake": "Wiederholen Sie den Test",
+    "downloadPdf": "PDF herunterladen",
+    "aboutTest": "← Über diesen Test",
+    "questionsLine": "{n} Fragen · {min} min · {price} vollständiger Bericht",
+    "testsIndexQuestionsLine": "{n} Fragen · {min} min · kostenloses Ergebnis · {price} vollständiger Bericht",
+    "questionCount": "{n} Fragen",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Kostenlose Ergebnisse · Keine Anmeldung",
+    "heroTagline": "Selbsteinschätzungen",
+    "heroTitleA": "Erkenne dich selbst ein wenig besser.",
+    "heroTitleB": "Sehen Sie sich Ihr Ergebnis kostenlos an.",
+    "heroSubtitle": "Neun schnelle Selbsteinschätzungen – von beruflicher Eignung und Persönlichkeitstyp bis hin zu Bindungsstil, Kommunikation, Geldgewohnheiten und Burnout. Antworten Sie ehrlich, sehen Sie Ihr Ergebnis kostenlos und schalten Sie den vollständigen Bericht nur frei, wenn Sie die Details wissen möchten.",
+    "browseAll": "Durchsuchen Sie alle Tests",
+    "careerFit": "Eignungstest für die Karriere",
+    "noteTitle": "Ehrlich durch Design:",
+    "noteDesc": "Kein Konto erforderlich. Jeder Test dauert 3–8 Minuten. Dabei handelt es sich um Instrumente zur Selbstreflexion, nicht um medizinische, psychologische oder finanzielle Beratung.",
+    "testsEyebrow": "Tests",
+    "testsHeading": "Wählen Sie einen Test",
+    "testsIntro": "Bei jedem Test erhalten Sie ein kostenloses Ergebnis. Der vollständige Bericht ist eine einmalige Zahlung – kein Abonnement.",
+    "whyTagline": "Warum Elwyn",
+    "whyTitle": "Ergebnisse, die Sie tatsächlich nutzen können",
+    "whySubtitle": "Kein Horoskopgespräch mit vier Buchstaben. Einfache Antworten, ehrliche Grenzen und etwas, das Sie diese Woche ausprobieren können.",
+    "features": [
+      {
+        "title": "Kostenloses Ergebnis zuerst",
+        "description": "Sie sehen Ihren Typ, Ihr Level oder Ihr Hauptspiel, bevor Sie etwas bezahlen. Kein E-Mail-Gateway, um den kostenlosen Teil zu sehen."
+      },
+      {
+        "title": "Klare Sprache, kein Fachjargon",
+        "description": "Ergebnisse werden in alltäglichen Worten erklärt, mit praktischen nächsten Schritten – nicht mit psychologischen Fachbegriffen."
+      },
+      {
+        "title": "Einmaliger Preis, kein Abonnement",
+        "description": "Vollständige Berichte kosten einmalig 5,90 bis 9,90 US-Dollar. Kein Konto, keine wiederkehrenden Kosten, behalten Sie es als PDF."
+      },
+      {
+        "title": "Ehrlich über Grenzen",
+        "description": "Wir sagen klar, was jedes Ergebnis ist und was nicht. Keine klinischen Diagnosen, keine Anlageberatung, keine Überforderung."
+      }
+    ],
+    "stepsTagline": "Wie es funktioniert",
+    "stepsTitle": "Von Fragen zu nützlichen Erkenntnissen in wenigen Minuten",
+    "stepsSubtitle": "Eine Frage pro Bildschirm. Gehen Sie jederzeit wieder zurück.",
+    "steps": [
+      {
+        "title": "1. Wählen Sie einen Test aus",
+        "description": "Neun Tests zu den Themen Arbeit, Persönlichkeit, Beziehungen, Lernen, Geld und Stress."
+      },
+      {
+        "title": "2. Antworten Sie ehrlich",
+        "description": "3–8 Minuten. Die Fragen wechseln sich bei jedem Besuch ab, sodass sich eine Wiederholung frisch anfühlt."
+      },
+      {
+        "title": "3. Sehen Sie sich Ihr Ergebnis kostenlos an",
+        "description": "Ihr Typ, Code oder Level – plus Bewertungsbalken, wo sie hilfreich sind."
+      },
+      {
+        "title": "4. Schalten Sie den vollständigen Bericht frei, wenn Sie ihn möchten",
+        "description": "Einmalige Zahlung. Stärken, blinde Flecken, praktische Tipps und ein PDF zum Ausdrucken."
+      }
+    ],
+    "stepsCta": "Durchsuchen Sie alle Tests",
+    "faqTagline": "FAQ",
+    "faqTitle": "Fragen, beantwortet",
+    "faq": [
+      {
+        "q": "Welche Tests kann ich machen?",
+        "a": "Karrierefit, 16 Persönlichkeitstypen, Bindungsstil, Liebessprachen, Kommunikationsstil, Lernstil, Burnout-Selbstcheck, Auslandsanpassung und Geldpersönlichkeit."
+      },
+      {
+        "q": "Ist das eine psychologische Diagnose?",
+        "a": "Nein. Jeder Test ist ein Selbstreflexionstool, das auf Ihren eigenen Antworten basiert. Es wird kein Zustand diagnostiziert – wenn Sie Probleme haben, wenden Sie sich an einen qualifizierten Fachmann."
+      },
+      {
+        "q": "Was ist kostenlos und was wird bezahlt?",
+        "a": "Kostenlos: Ihr Hauptergebnis und ggf. Punktebalken. Kostenpflichtig: der vollständige Bericht mit ausführlichen Abschnitten und praktischen Tipps. Bei jedem Test wird der Preis aufgeführt, bevor Sie bezahlen."
+      },
+      {
+        "q": "Benötige ich ein Konto oder eine E-Mail?",
+        "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft. Die Bezahlung erfolgt über Creem."
+      },
+      {
+        "q": "Werden jedes Mal die gleichen Fragen gestellt?",
+        "a": "Nein. Bei jedem Besuch werden neue, ausgewogene Fragen ausgewählt und die Reihenfolge geändert, sodass sich die Wiederholung eines Tests frisch anfühlt."
+      },
+      {
+        "q": "Kann ich eine Rückerstattung erhalten?",
+        "a": "Wenn der Bericht nicht geladen wird oder etwas kaputt ist, wenden Sie sich an support@elwyn.app und wir werden das Problem beheben. Einzelheiten finden Sie auf der Seite „Bedingungen“."
+      }
+    ],
+    "ctaTitle": "Sind Sie bereit, sich selbst ein wenig besser zu verstehen?",
+    "ctaSubtitle": "Kostenlose Ergebnisse zu jedem Test. Vollständige Berichte sind einmalige Zahlungen – kein Abonnement.",
+    "ctaBrowse": "Durchsuchen Sie alle Tests",
+    "ctaHow": "Wie es funktioniert"
+  },
+  "tests": {
+    "eyebrow": "Tests",
+    "h1": "Kostenlose Selbsteinschätzungen",
+    "intro": "Wählen Sie einen Test aus, antworten Sie ehrlich und sehen Sie Ihr Ergebnis kostenlos. Jeder Test ist ein Werkzeug zur Selbstreflexion – kein Konto, kein Abonnement und der vollständige Bericht ist eine einmalige Zahlung, nur wenn Sie mehr Details wünschen.",
+    "disclaimer": "Alle Tests dienen nur der Reflexion. Es handelt sich nicht um medizinische, psychologische, finanzielle oder rechtliche Beratung. Eine Teambewertung für kleine Teams ist für später geplant."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Tests",
+    "startTest": "Starten Sie den kostenlosen Test",
+    "questionsLine": "{n} Fragen · ca. {min} min · kein Konto erforderlich",
+    "looksAt": "Was dieser Test untersucht",
+    "freeVsPaid": "Kostenlose Vorschau vs. vollständiger Bericht",
+    "free": "Kostenlos",
+    "fullReport": "Vollständiger Bericht – {price} einmalig",
+    "oneTimeNote": "Einmalige Zahlung. Kein Abonnement. Der Checkout wird von Creem sicher abgewickelt. Sie können den Bericht als PDF in Ihrem Browser speichern.",
+    "pleaseNote": "Bitte beachten Sie:",
+    "faq": "FAQ",
+    "tryFree": "Probieren Sie es kostenlos aus",
+    "tryFreeText": "{n} Fragen, etwa {min} Minuten. Sehen Sie sich Ihr Ergebnis an, bevor Sie sich für den vollständigen Bericht entscheiden.",
+    "otherTests": "Weitere Tests:",
+    "seeAll": "Alle Tests ansehen",
+    "barsFreeItem": "Ihre Punktebalken für jeden Bereich"
+  },
+  "quiz": {
+    "questionOf": "Frage {n} von {total}",
+    "likertHint": "Wie genau beschreibt das Sie?",
+    "choiceHint": "Wählen Sie die Option, die am besten zu Ihnen passt",
+    "back": "Zurück",
+    "startOver": "Fangen Sie von vorne an",
+    "scoringTitle": "Bewerten Sie Ihre Antworten…",
+    "scoringDesc": "Dies dauert einige Sekunden.",
+    "saveError": "Ihre Antworten konnten nicht gespeichert werden ({err}). Bitte überprüfen Sie Ihre Verbindung und wählen Sie die letzte Option erneut aus.",
+    "scale": [
+      "Stimme überhaupt nicht zu",
+      "Nicht einverstanden",
+      "Neutral",
+      "Stimme zu",
+      "Stimme voll und ganz zu"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Ihr Bericht wird geladen…",
+    "loadingDesc": "Wenn Sie gerade bezahlt haben, wird diese Seite möglicherweise einige Sekunden lang aktualisiert.",
+    "errorTitle": "Bericht nicht gefunden",
+    "errorCta": "Machen Sie einen kostenlosen Test",
+    "notFound": "Dieser Berichtslink existiert nicht. Überprüfen Sie den Link oder machen Sie einen Test, um einen neuen zu erstellen.",
+    "buildFail": "Beim Erstellen Ihres Berichts ist ein Fehler aufgetreten. Bitte aktualisieren Sie die Seite.",
+    "loadFail": "Ihr Bericht konnte nicht geladen werden ({err}). Bitte aktualisieren Sie die Seite.",
+    "missingLink": "Fehlender Berichtslink. Machen Sie einen Test, um Ihren eigenen Bericht zu erhalten.",
+    "confirming": "Bestätigen Sie Ihre Zahlung…",
+    "confirmingDesc": "Bleib dran – das dauert normalerweise ein paar Sekunden.",
+    "freePreview": "Kostenlose Vorschau",
+    "previewIntro": "Das zeigen Ihre Antworten. Schalten Sie den vollständigen Bericht frei, um die Details anzuzeigen.",
+    "unlockTitle": "Schalten Sie den vollständigen Bericht frei",
+    "unlockBtn": "Vollständigen Bericht freischalten – {price}",
+    "unlockSub": "Einmalige Zahlung. Kein Abonnement. Kasse durch Creem.",
+    "lockedFallback": [
+      "Vollständige Berichtsdetails",
+      "Praktische nächste Schritte",
+      "Ein sauberes PDF, das Sie behalten können"
+    ],
+    "yourResult": "Ihr Ergebnis",
+    "yourScores": "Ihre Noten",
+    "moreScores": "Weitere Partituren",
+    "codeLabel": "Code",
+    "paidEyebrow": "Ihr vollständiger Bericht",
+    "match": "{fit}% Übereinstimmung",
+    "strengths": "Stärken",
+    "gaps": "Lücken, die es zu schließen gilt",
+    "plan": "90-Tage-Plan",
+    "month": "Monat {n}",
+    "top3": "Deine Top 3 Spiele",
+    "otherRoles": "Andere enge Rollen",
+    "openingCheckout": "Sicherer Checkout wird geöffnet…",
+    "paymentsNotOpen": "Zahlungen für diesen Bericht sind noch nicht möglich. Bitte schauen Sie bald wieder vorbei.",
+    "checkoutUnavailable": "Der Checkout ist vorübergehend nicht möglich. Bitte versuchen Sie es in einer Minute noch einmal.",
+    "networkError": "Netzwerkfehler",
+    "downloadPdf": "PDF herunterladen",
+    "retake": "Prüfung wiederholen",
+    "allTests": "Alle Tests"
+  },
+  "server": {
+    "blockStrengths": "Ihre Stärken",
+    "blockGrowth": "Wo Sie wachsen können",
+    "blockWork": "Bei der Arbeit",
+    "blockRelationships": "In engen Beziehungen",
+    "blockTips": "Praktische nächste Schritte",
+    "highestScore": "Ihre höchste Punktzahl ist {name} ({score} %).",
+    "lowestScore": "Ihr niedrigster Wert ist {name} ({score} %).",
+    "defaultDisclaimer": "Dieser Bericht ist ein Selbstreflexionstool, das auf Ihren eigenen Antworten basiert. Es handelt sich nicht um eine psychologische oder medizinische Diagnose.",
+    "careerResultLabel": "Ihr Top-Karriere-Match",
+    "careerResultMeta": "Holland-Code (Interessen)",
+    "careerResultTagline": "Übereinstimmungspunktzahl 0–100, basierend auf den Antworten zu Ihrem Interesse und Ihrer Persönlichkeit.",
+    "careerBarsTitle": "Ihr Persönlichkeitsprofil",
+    "careerExtraBarsTitle": "Ihr Interessenprofil (RIASEC)",
+    "traits": {
+      "O": "Offenheit",
+      "C": "Gewissenhaftigkeit",
+      "E": "Extraversion",
+      "A": "Verträglichkeit",
+      "N": "Emotionale Reaktivität"
+    },
+    "riasec": {
+      "R": "Realistisch",
+      "I": "Investigativ",
+      "A": "Künstlerisch",
+      "S": "Sozial",
+      "E": "Unternehmungslustig",
+      "C": "Konventionell"
+    },
+    "careerFallback": {
+      "disclaimer": "Dieser Bericht ist ein Selbstreflexionstool, das auf Ihren eigenen Antworten basiert. Es handelt sich nicht um eine psychologische Diagnose und ein Match-Score ist kein Versprechen auf beruflichen Erfolg.",
+      "headline": "Ihr stärkster Treffer: {name}",
+      "summary": "Ihre Antworten deuten am deutlichsten auf {first} ({firstFit}% Übereinstimmung), gefolgt von {second} ({secondFit}%) und {third} ({thirdFit}%). Andere enge Rollen: {others}. Ihr deutlichstes Merkmal ist {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): Sie sind {phrase}{suffix}",
+      "strengthAbove": "– über dem, was diese Rolle normalerweise benötigt.",
+      "strengthClose": "– in der Nähe dessen, was diese Rolle normalerweise benötigt.",
+      "gapLine": "{name}: Die Rolle benötigt normalerweise etwa {need}, Ihre Antworten deuten auf {you} hin. Um die Lücke zu schließen: {tip}",
+      "noGaps": "Keine großen blinden Flecken in Bezug auf die Eigenschaften, die dieser Rolle wichtig sind – beweisen Sie es weiterhin bei realen Projekten.",
+      "why": "{work} Ihr Interessenprofil stimmt um {riasecFit} % mit dem überein, was Menschen in dieser Rolle gerne tun, und Ihre Persönlichkeitsantworten liegen um {traitFit} % nahe am typischen Profil der Rolle.",
+      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan2": "Arbeiten Sie zuerst an der größten Lücke. {gap} Bitten Sie jemanden, der die Rolle bereits innehat, um 20 Minuten Feedback zu Ihrer Arbeit.",
+      "plan3": "Packen Sie Ihre Arbeit in eine kurze Fallstudie und fügen Sie sie in Ihren Lebenslauf oder Ihr Portfolio ein. Bewerben Sie sich auf 5 Stellen oder übernehmen Sie ein verwandtes Projekt in Ihrem aktuellen Job."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "neugierig, fantasievoll und offen für neue Ideen",
+        "low": "praktisch, bodenständig und bevorzugt bewährte Wege",
+        "tip": "Wählen Sie ein kleines Nebenprojekt in einem neuen Bereich aus und beenden Sie es."
+      },
+      "C": {
+        "high": "organisiert, zuverlässig und konsequent",
+        "low": "flexibel und spontan, weniger an Routine gebunden",
+        "tip": "Verwenden Sie einen einfachen Wochenplan und verfolgen Sie Fristen, bis die Einhaltung automatisch erfolgt."
+      },
+      "E": {
+        "high": "voller Energie durch Menschen und Gespräche",
+        "low": "angenehmes, ruhiges und selbstständiges Arbeiten",
+        "tip": "Melden Sie sich in jeder Besprechung einmal zu Wort und geben Sie Ihrem Team jede Woche ein kurzes Update."
+      },
+      "A": {
+        "high": "kooperativ, einfühlsam und teamorientiert",
+        "low": "direkt, hartnäckig und bereit, andere herauszufordern",
+        "tip": "Üben Sie aktives Zuhören und bitten Sie einen Teamkollegen um Feedback dazu, wie Sie mit Meinungsverschiedenheiten umgehen."
+      },
+      "N": {
+        "high": "Sie spüren schnell Druck und sind auf Risiken aufmerksam",
+        "low": "ruhig und stabil unter Druck",
+        "tip": "Achten Sie auf Schlaf und Bewegung und teilen Sie große Aufgaben in kleine Schritte auf, um den Stress beherrschbar zu halten."
+      }
+    }
+  }
+}

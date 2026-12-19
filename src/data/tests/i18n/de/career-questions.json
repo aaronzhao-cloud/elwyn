@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Ich bin das Leben der Party."
+    },
+    {
+      "id": "a1",
+      "text": "Ich mache mir wenig Sorgen um andere."
+    },
+    {
+      "id": "c1",
+      "text": "Ich bin immer vorbereitet."
+    },
+    {
+      "id": "n1",
+      "text": "Ich gerate schnell in Stress."
+    },
+    {
+      "id": "o1",
+      "text": "Ich habe einen reichen Wortschatz."
+    },
+    {
+      "id": "e2",
+      "text": "Ich rede nicht viel."
+    },
+    {
+      "id": "a2",
+      "text": "Ich interessiere mich für Menschen."
+    },
+    {
+      "id": "c2",
+      "text": "Ich lasse meine Sachen herumliegen."
+    },
+    {
+      "id": "n2",
+      "text": "Ich bin die meiste Zeit entspannt."
+    },
+    {
+      "id": "o2",
+      "text": "Ich habe Schwierigkeiten, abstrakte Ideen zu verstehen."
+    },
+    {
+      "id": "e3",
+      "text": "Ich fühle mich im Umgang mit Menschen wohl."
+    },
+    {
+      "id": "a3",
+      "text": "Ich beleidige Menschen."
+    },
+    {
+      "id": "c3",
+      "text": "Ich achte auf Details."
+    },
+    {
+      "id": "n3",
+      "text": "Ich mache mir über Dinge Sorgen."
+    },
+    {
+      "id": "o3",
+      "text": "Ich habe eine lebhafte Fantasie."
+    },
+    {
+      "id": "e4",
+      "text": "Ich bleibe im Hintergrund."
+    },
+    {
+      "id": "a4",
+      "text": "Ich habe Verständnis für die Gefühle anderer."
+    },
+    {
+      "id": "c4",
+      "text": "Ich mache ein Durcheinander."
+    },
+    {
+      "id": "n4",
+      "text": "Ich fühle mich selten blau."
+    },
+    {
+      "id": "o4",
+      "text": "Ich interessiere mich nicht für abstrakte Ideen."
+    },
+    {
+      "id": "e5",
+      "text": "Ich beginne Gespräche."
+    },
+    {
+      "id": "a5",
+      "text": "Ich interessiere mich nicht für die Probleme anderer Menschen."
+    },
+    {
+      "id": "c5",
+      "text": "Ich erledige Aufgaben sofort."
+    },
+    {
+      "id": "n5",
+      "text": "Ich bin leicht aus der Fassung gebracht."
+    },
+    {
+      "id": "o5",
+      "text": "Ich habe hervorragende Ideen."
+    },
+    {
+      "id": "e6",
+      "text": "Ich habe wenig zu sagen."
+    },
+    {
+      "id": "a6",
+      "text": "Ich habe ein weiches Herz."
+    },
+    {
+      "id": "c6",
+      "text": "Ich vergesse oft, die Dinge wieder an ihren richtigen Platz zu bringen."
+    },
+    {
+      "id": "n6",
+      "text": "Ich rege mich schnell auf."
+    },
+    {
+      "id": "o6",
+      "text": "Ich habe keine gute Vorstellungskraft."
+    },
+    {
+      "id": "e7",
+      "text": "Auf Partys spreche ich mit vielen unterschiedlichen Menschen."
+    },
+    {
+      "id": "a7",
+      "text": "Ich interessiere mich nicht wirklich für andere."
+    },
+    {
+      "id": "c7",
+      "text": "Ich mag Ordnung."
+    },
+    {
+      "id": "n7",
+      "text": "Ich ändere meine Stimmung sehr."
+    },
+    {
+      "id": "o7",
+      "text": "Ich verstehe Dinge schnell."
+    },
+    {
+      "id": "e8",
+      "text": "Ich mag es nicht, Aufmerksamkeit auf mich zu lenken."
+    },
+    {
+      "id": "a8",
+      "text": "Ich nehme mir Zeit für andere."
+    },
+    {
+      "id": "c8",
+      "text": "Ich drücke mich meinen Pflichten aus."
+    },
+    {
+      "id": "n8",
+      "text": "Ich habe häufig Stimmungsschwankungen."
+    },
+    {
+      "id": "o8",
+      "text": "Ich verwende schwierige Wörter."
+    },
+    {
+      "id": "e9",
+      "text": "Es macht mir nichts aus, im Mittelpunkt der Aufmerksamkeit zu stehen."
+    },
+    {
+      "id": "a9",
+      "text": "Ich spüre die Gefühle anderer."
+    },
+    {
+      "id": "c9",
+      "text": "Ich folge einem Zeitplan."
+    },
+    {
+      "id": "n9",
+      "text": "Ich werde schnell gereizt."
+    },
+    {
+      "id": "o9",
+      "text": "Ich verbringe Zeit damit, über Dinge nachzudenken."
+    },
+    {
+      "id": "e10",
+      "text": "Gegenüber Fremden bin ich ruhig."
+    },
+    {
+      "id": "a10",
+      "text": "Ich sorge dafür, dass sich die Menschen wohl fühlen."
+    },
+    {
+      "id": "c10",
+      "text": "Ich bin anspruchsvoll in meiner Arbeit."
+    },
+    {
+      "id": "n10",
+      "text": "Ich fühle mich oft blau."
+    },
+    {
+      "id": "o10",
+      "text": "Ich bin voller Ideen."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Es macht mir Spaß, mit meinen Händen Dinge zu bauen oder zu reparieren."
+    },
+    {
+      "id": "ir2",
+      "text": "Ich bin lieber draußen oder bewege mich lieber als am Schreibtisch zu sitzen."
+    },
+    {
+      "id": "ir3",
+      "text": "Es macht mir Spaß, Maschinen, Werkzeuge oder Geräte zu bedienen."
+    },
+    {
+      "id": "ir4",
+      "text": "Ich mag Aufgaben, bei denen ich am Ende ein konkretes Ergebnis sehen kann."
+    },
+    {
+      "id": "ir5",
+      "text": "Es macht mir Spaß zu lernen, wie mechanische oder technische Dinge funktionieren."
+    },
+    {
+      "id": "ir6",
+      "text": "Ich sitze lieber am Schreibtisch, als mit Werkzeugen oder Materialien zu arbeiten."
+    },
+    {
+      "id": "ii1",
+      "text": "Es macht mir Spaß, einem Problem auf den Grund zu gehen, bis ich die Grundursache verstehe."
+    },
+    {
+      "id": "ii2",
+      "text": "Ich analysiere gerne Daten oder Beweise, um Muster zu finden."
+    },
+    {
+      "id": "ii3",
+      "text": "Es macht mir Spaß, Themen intensiv zu lesen oder zu recherchieren."
+    },
+    {
+      "id": "ii4",
+      "text": "Ich frage gerne nach dem Warum und teste gerne Erklärungen."
+    },
+    {
+      "id": "ii5",
+      "text": "Es würde mir Spaß machen, Experimente oder Studien zu entwerfen."
+    },
+    {
+      "id": "ii6",
+      "text": "Ich bevorzuge es, keine Zeit damit zu verbringen, zu analysieren, warum etwas passiert ist, solange es funktioniert."
+    },
+    {
+      "id": "ia1",
+      "text": "Ich genieße es, zu zeichnen, zu schreiben, zu entwerfen oder Dinge herzustellen."
+    },
+    {
+      "id": "ia2",
+      "text": "Ich mag es, originelle Ideen zu entwickeln und diese auszudrücken."
+    },
+    {
+      "id": "ia3",
+      "text": "Es würde mir Spaß machen, Bilder, Geschichten oder Musik zu erstellen."
+    },
+    {
+      "id": "ia4",
+      "text": "Ich bevorzuge offene Aufgaben, bei denen ich improvisieren kann."
+    },
+    {
+      "id": "ia5",
+      "text": "Ich bemerke Schönheit und Design in alltäglichen Dingen."
+    },
+    {
+      "id": "ia6",
+      "text": "Ich bevorzuge klare Routinen gegenüber offenen kreativen Aufgaben."
+    },
+    {
+      "id": "is1",
+      "text": "Es macht mir Spaß, Menschen beim Lernen oder beim Lösen von Problemen zu helfen."
+    },
+    {
+      "id": "is2",
+      "text": "Ich mag es, Menschen zuzuhören und sie zu unterstützen."
+    },
+    {
+      "id": "is3",
+      "text": "Es macht mir Spaß, andere zu unterrichten, zu coachen oder zu betreuen."
+    },
+    {
+      "id": "is4",
+      "text": "Ich fühle mich gut, wenn ich jemandem den Tag verbessern kann."
+    },
+    {
+      "id": "is5",
+      "text": "Ich bevorzuge eine Arbeit, bei der ich den größten Teil des Tages mit Menschen interagiere."
+    },
+    {
+      "id": "is6",
+      "text": "Ich arbeite lieber allein an Aufgaben, als den ganzen Tag Menschen zu helfen."
+    },
+    {
+      "id": "ie1",
+      "text": "Es macht mir Spaß, Menschen zu überzeugen und Ideen vorzustellen."
+    },
+    {
+      "id": "ie2",
+      "text": "Es macht mir Spaß, ein Team zum Ziel zu führen."
+    },
+    {
+      "id": "ie3",
+      "text": "Es würde mir Spaß machen, ein Unternehmen oder ein neues Unternehmen zu gründen."
+    },
+    {
+      "id": "ie4",
+      "text": "Ich fühle mich wohl, wenn ich in einer Gruppe die Verantwortung übernehme."
+    },
+    {
+      "id": "ie5",
+      "text": "Es macht mir Spaß, Geschäfte zu verhandeln und abzuschließen."
+    },
+    {
+      "id": "ie6",
+      "text": "Ich würde lieber einem Plan folgen, als andere zu führen oder zu überzeugen."
+    },
+    {
+      "id": "ic1",
+      "text": "Es macht mir Spaß, Informationen, Dateien und Zeitpläne zu organisieren."
+    },
+    {
+      "id": "ic2",
+      "text": "Ich folge gerne klaren Prozessen und Checklisten."
+    },
+    {
+      "id": "ic3",
+      "text": "Ich bin gut darin, genaue Aufzeichnungen oder Tabellen zu führen."
+    },
+    {
+      "id": "ic4",
+      "text": "Ich arbeite lieber mit klaren Regeln und vorhersehbaren Schritten."
+    },
+    {
+      "id": "ic5",
+      "text": "Es macht mir Spaß, Details zu überprüfen, um sicherzustellen, dass nichts übersehen wird."
+    },
+    {
+      "id": "ic6",
+      "text": "Ich mag es nicht, Dateien, Zeitpläne oder Aufzeichnungen zu organisieren."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Welche Aufgabe würde Ihnen an einem typischen Arbeitstag am meisten Spaß machen?",
+      "options": [
+        {
+          "text": "Ein kaputtes System reparieren oder etwas bauen, das funktioniert"
+        },
+        {
+          "text": "In Daten stöbern, um ein Muster zu finden"
+        },
+        {
+          "text": "Etwas Originelles entwerfen, etwa eine Benutzeroberfläche oder ein visuelles Element"
+        },
+        {
+          "text": "Jemandem helfen, ein Problem zu verstehen und zu lösen"
+        },
+        {
+          "text": "Eine Idee vorstellen oder ein Projekt leiten"
+        },
+        {
+          "text": "Organisieren Sie Informationen in klare Schritte und Checklisten"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Auf welches Ergebnis sind Sie bei der Arbeit am stolzesten?",
+      "options": [
+        {
+          "text": "Ein schwieriges Problem gelöst"
+        },
+        {
+          "text": "Etwas, das die Leute schön oder entzückend finden"
+        },
+        {
+          "text": "Jemand, dem ich geholfen habe, zu wachsen oder erfolgreich zu sein"
+        },
+        {
+          "text": "Ein abgeschlossener Deal oder eine gewonnene Entscheidung"
+        },
+        {
+          "text": "Ein Projekt, das pünktlich geliefert wurde und keine losen Enden hatte"
+        },
+        {
+          "text": "Etwas, das reibungslos funktioniert und mit meinen eigenen Händen gebaut wurde"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Welche Rolle nehmen Sie in einem Team natürlich ein?",
+      "options": [
+        {
+          "text": "Der Spezialist, der sich intensiv mit dem schwierigen Teil befasst"
+        },
+        {
+          "text": "Der Planer, der alles im Blick behält"
+        },
+        {
+          "text": "Der Überzeuger, der Entscheidungen vorantreibt"
+        },
+        {
+          "text": "Der Zuhörer, der Menschen verbindet"
+        },
+        {
+          "text": "Der Ideengeber, der einen neuen Blickwinkel einbringt"
+        },
+        {
+          "text": "Der Macher, der die praktische Arbeit erledigt"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "In welcher Umgebung würden Sie lieber arbeiten?",
+      "options": [
+        {
+          "text": "Ein ruhiger Ort, an dem ich mich über weite Strecken konzentrieren kann"
+        },
+        {
+          "text": "Ein praktischer Rahmen mit Werkzeugen und Systemen"
+        },
+        {
+          "text": "Ein Studio, in dem Ideen visuell geformt werden"
+        },
+        {
+          "text": "Ein Team, in dem ich den ganzen Tag mit Menschen rede"
+        },
+        {
+          "text": "Ein rasanter Ort mit Zielen und Wettbewerb"
+        },
+        {
+          "text": "Ein strukturierter Ort mit klaren Regeln und Zeitplänen"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Welche Art des Lernens macht Ihnen am meisten Spaß?",
+      "options": [
+        {
+          "text": "Tief in ein technisches Thema eintauchen"
+        },
+        {
+          "text": "Eine praktische Fähigkeit üben, bis ich sie beherrsche"
+        },
+        {
+          "text": "Entdecken Sie kreative Ideen und Design"
+        },
+        {
+          "text": "Menschen verstehen und wissen, was sie antreibt"
+        },
+        {
+          "text": "Diskussionen leiten und andere überzeugen"
+        },
+        {
+          "text": "Klare und verlässliche Prozesse beherrschen"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Für welches Arbeitsergebnis würden Sie ein höheres Gehalt eintauschen?",
+      "options": [
+        {
+          "text": "Schwierige Probleme lösen"
+        },
+        {
+          "text": "Etwas Greifbares aufbauen"
+        },
+        {
+          "text": "Kreative Freiheit"
+        },
+        {
+          "text": "Menschen helfen"
+        },
+        {
+          "text": "Einfluss und Anerkennung"
+        },
+        {
+          "text": "Stabilität und Ordnung"
+        }
+      ]
+    }
+  ]
+}

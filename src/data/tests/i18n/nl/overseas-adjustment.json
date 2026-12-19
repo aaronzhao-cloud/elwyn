@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Overzeese aanpassingstest",
+  "navTitle": "Aanpassing in het buitenland",
+  "tagline": "Kijk hoe goed u zich aan het leven in het buitenland gewend bent",
+  "metaDescription": "Gratis buitenlandse aanpassingstest met 30 vragen voor studenten, expats en nieuwe immigranten. Controleer uw sociale, praktische en emotionele fit en ontgrendel vervolgens advies voor $ 7,90.",
+  "resultLabel": "Uw aanpassingsniveau",
+  "resultMeta": "Gebaseerd op erbij horen, alledaags vertrouwen en emotioneel evenwicht",
+  "barsTitle": "Jouw drie scores",
+  "disclaimer": "Dit rapport is een zelfreflectiegids voor mensen die in het buitenland wonen, studeren of werken. Het is geen diagnose van de geestelijke gezondheidszorg. Als u zich aanhoudend neerslachtig, angstig of onveilig voelt, neem dan contact op met een gekwalificeerde professional of plaatselijke ondersteuningsdienst.",
+  "locked": [
+    "Waar u zich vestigt - en waar de wrijving is",
+    "Wat uw drie scores betekenen voor uw dagelijks leven in het buitenland",
+    "Praktische stappen voor vrienden, taal en dagelijks vertrouwen",
+    "Hoe om te gaan met heimwee en eenzame weken",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Wonen in het buitenland is spannend en vermoeiend tegelijk. Deze test met 30 vragen onderzoekt drie onderdelen van het wennen: hoe verbonden u zich voelt met de mensen hier, hoe zeker u bent van het dagelijks leven en hoe evenwichtig uw emoties zijn.",
+    "U krijgt uw algehele aanpassingsniveau gratis. Ontgrendel de volledige gids voor $ 7,90 om te zien waar de wrijving zit en wat je eraan kunt doen – of je nu een internationale student, een expat of een nieuwe immigrant bent."
+  ],
+  "highlights": [
+    "Sociale verbondenheid – vrienden, gemeenschap en zich thuis voelen bij mensen",
+    "Alledaags vertrouwen – taal, boodschappen, systemen en dagelijkse routines",
+    "Emotioneel evenwicht – stemming, heimwee, coping en hoop",
+    "Een algemeen aanpassingsniveau van 'nog steeds je draai vinden' tot 'gesetteld'"
+  ],
+  "faq": [
+    {
+      "q": "Voor wie is deze test bedoeld?",
+      "a": "Internationale studenten, mensen met een werkopdracht, nieuwe immigranten en iedereen die de afgelopen jaren naar een nieuw land is verhuisd."
+    },
+    {
+      "q": "Is eenzaamheid in het buitenland normaal?",
+      "a": "Erg. De meeste mensen hebben eenzame of frustrerende weken als ze naar het buitenland verhuizen. Een lage score is geen mislukking; het laat zien waar ondersteuning of een nieuwe aanpak het meeste zou helpen."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw algehele aanpassingsniveau en uw drie scorebalken. Betaald ($7,90, eenmalig): de volledige gids met wat uw scores betekenen, praktische stappen en tips om ermee om te gaan."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Sociale verbondenheid"
+    },
+    {
+      "key": "practical",
+      "name": "Alledaags vertrouwen"
+    },
+    {
+      "key": "emotional",
+      "name": "Emotioneel evenwicht"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Ik heb hier tenminste één persoon die ik kan bellen als ik hulp nodig heb."
+    },
+    {
+      "id": "b2",
+      "text": "Ik weet hoe ik hier aan sociale bijeenkomsten kan deelnemen zonder dat ik me misplaatst voel."
+    },
+    {
+      "id": "b3",
+      "text": "Ik voel me onderdeel van een gemeenschap in mijn huidige stad."
+    },
+    {
+      "id": "b4",
+      "text": "Ik vind het gemakkelijk om gesprekken te beginnen met lokale mensen."
+    },
+    {
+      "id": "b5",
+      "text": "Ik voel me op mijn gemak als ik iemand uitnodig voor een kop koffie of een maaltijd."
+    },
+    {
+      "id": "b6",
+      "text": "Ik heb mensen met wie ik goed nieuws kan vieren."
+    },
+    {
+      "id": "b7",
+      "text": "Ik voel me hier niet op mijn plaats in sociale situaties."
+    },
+    {
+      "id": "b8",
+      "text": "Ik voel me vaak een buitenstaander die naar binnen kijkt."
+    },
+    {
+      "id": "b9",
+      "text": "Ik weet waar ik mensen kan ontmoeten die mijn interesses delen."
+    },
+    {
+      "id": "b10",
+      "text": "Ik kan mezelf zijn bij de mensen hier."
+    },
+    {
+      "id": "p1",
+      "text": "Ik kan hier de dagelijkse boodschappen doen zonder me verloren te voelen."
+    },
+    {
+      "id": "p2",
+      "text": "Ik begrijp hoe lokale systemen werken: transport, bankwezen, gezondheidszorg, huisvesting."
+    },
+    {
+      "id": "p3",
+      "text": "Ik heb er vertrouwen in dat ik de lokale taal gebruik in dagelijkse situaties."
+    },
+    {
+      "id": "p4",
+      "text": "Als er iets misgaat – een rekening, een afspraak, een formulier – weet ik aan wie ik het moet vragen of waar ik heen moet."
+    },
+    {
+      "id": "p5",
+      "text": "Ik heb hier mijn basisroutine op orde: boodschappen, vervoer en thuis."
+    },
+    {
+      "id": "p6",
+      "text": "Ik kan zonder veel stress de informatie vinden die ik nodig heb in de lokale taal."
+    },
+    {
+      "id": "p7",
+      "text": "Het dagelijkse papierwerk hier zorgt ervoor dat ik me hulpeloos voel."
+    },
+    {
+      "id": "p8",
+      "text": "Ik vermijd situaties waarin ik de lokale taal moet spreken."
+    },
+    {
+      "id": "p9",
+      "text": "Ik weet welke winkels, diensten en apps hier het beste werken voor het dagelijks leven."
+    },
+    {
+      "id": "p10",
+      "text": "Ik heb het gevoel dat ik hier de controle heb over mijn dagelijkse leven."
+    },
+    {
+      "id": "e1",
+      "text": "Ik voel me gesetteld in mijn nieuwe leven hier."
+    },
+    {
+      "id": "e2",
+      "text": "Ik kan hier genieten van mijn leven, zelfs als ik thuis mis."
+    },
+    {
+      "id": "e3",
+      "text": "Mijn humeur is van week tot week grotendeels stabiel."
+    },
+    {
+      "id": "e4",
+      "text": "Ik heb gezonde manieren om ermee om te gaan als ik heimwee heb."
+    },
+    {
+      "id": "e5",
+      "text": "Ik voel me hier meestal eenzaam."
+    },
+    {
+      "id": "e6",
+      "text": "Het missen van mijn oude vrienden en familie weerhoudt mij ervan hier een leven op te bouwen."
+    },
+    {
+      "id": "e7",
+      "text": "Ik ben vaak bang dat ik hier nooit echt zal passen."
+    },
+    {
+      "id": "e8",
+      "text": "Ik kan met iemand praten als het moeilijk is."
+    },
+    {
+      "id": "e9",
+      "text": "Ik slaap en rust de meeste weken goed."
+    },
+    {
+      "id": "e10",
+      "text": "Ik heb hoop over mijn leven hier."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Gevestigd",
+      "tagline": "Je hebt hier een leven opgebouwd dat grotendeels werkt.",
+      "summary": "Je voelt je thuis in je dagelijkse routine, je hebt mensen waar je op kunt rekenen en je kunt de zwaardere weken aan zonder je evenwicht te verliezen.",
+      "strengths": [
+        "Sterke dagelijkse routines en lokale knowhow",
+        "Een ondersteunend netwerk waar u op kunt leunen",
+        "Gezonde manieren om met heimwee om te gaan"
+      ],
+      "growth": [
+        "Blijf investeren in vriendschappen; ze hebben nog steeds onderhoud nodig",
+        "Let op de 'tweede dip' wanneer het nieuwe eraf is",
+        "Maak ruimte voor mensen die nieuwer zijn dan jij"
+      ],
+      "relationships": "Je bent op een goede plek om diepere lokale vriendschappen op te bouwen. Blijf ja zeggen tegen uitnodigingen en zet ook de eerste stap.",
+      "tips": [
+        "Plan één sociaal plan per week",
+        "Houd één lokale traditie en één van thuis",
+        "Neem contact op met iemand die recenter hierheen is verhuisd dan jij"
+      ]
+    },
+    "moderate": {
+      "name": "Zich vestigen",
+      "tagline": "Je bent je draai aan het vinden – sommige delen voelen gemakkelijk aan, andere kosten nog steeds moeite.",
+      "summary": "Je hebt goede en moeilijke dagen. Delen van het leven hier voelen al normaal aan, terwijl andere gebieden – vrienden, taal of papierwerk – nog steeds aanvoelen als werk.",
+      "strengths": [
+        "Je past je aan en blijft verschijnen",
+        "Je weet al wat moeilijk is en wat werkt",
+        "Sinds je aankomst heb je vooruitgang geboekt"
+      ],
+      "growth": [
+        "Eenzame of frustrerende weken zijn normaal; ze zijn geen bewijs dat je faalt",
+        "Richt je op het gebied dat je het meest leegzuigt",
+        "Wacht niet tot u zich klaar voelt om contact op te nemen"
+      ],
+      "relationships": "Misschien heb je al een kleine cirkel. Probeer deze maand een activiteit met lage druk (een les, een hobbygroep, een vrijwilligerswerk) om mensen met gedeelde interesses te ontmoeten.",
+      "tips": [
+        "Kies de laagste van je drie scores en onderneem deze week een kleine actie",
+        "Boek één ding waar je naar uitkijkt op de kalender",
+        "Vertel één persoon thuis hoe het echt met je gaat"
+      ]
+    },
+    "low": {
+      "name": "Vind nog steeds je voeten",
+      "tagline": "Het leven hier voelt momenteel zwaar – en dat komt vaker voor dan mensen toegeven.",
+      "summary": "Alledaagse taken, het maken van vrienden of je humeur kunnen op dit moment een worsteling zijn. Veel mensen komen in deze fase nadat ze naar het buitenland zijn verhuisd – het betekent niet dat je de verkeerde stap hebt gezet.",
+      "strengths": [
+        "Je bent eerlijk over hoe het gaat",
+        "Je draagt veel tegelijk en gaat toch door",
+        "Kleine veranderingen kunnen een groter verschil maken dan je denkt"
+      ],
+      "growth": [
+        "Isolatie zorgt ervoor dat alles slechter aanvoelt – verbinding is de eerste prioriteit",
+        "Breek grote problemen op in kleine stapjes tegelijk",
+        "Overweeg vroegtijdig professionele ondersteuning of steun uit de gemeenschap, en niet alleen als de zaken erger worden"
+      ],
+      "relationships": "Begin met één persoon: een klasgenoot, een collega, een buurman of een online community uit je thuisland. Eén gesprek per week is voldoende om te beginnen.",
+      "tips": [
+        "Kies de kleinst mogelijke stap: één bericht, één wandeling, één afspraak",
+        "Vraag hulp aan een studentenservice, buurthuis of plaatselijke hulplijn",
+        "Als u zich aanhoudend neerslachtig of onveilig voelt, neem dan contact op met een arts of professional in de geestelijke gezondheidszorg"
+      ]
+    }
+  }
+}

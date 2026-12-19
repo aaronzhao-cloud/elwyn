@@ -1,8 +1,21 @@
-import { TRAITS, TRAIT_INFO, type RankedRole, type Scores, type Trait } from './scoring';
-import type { Env } from './http';
-import jobs from '../../src/data/jobs.json' with { type: 'json' };
-import type { TestDef } from '../../src/data/tests/types';
-import { buildGenericReport, resolveResult, type GenericReport, type GenericScores, type ReportBlock } from './engine';
+import { TRAITS, type RankedRole, type Scores, type Trait } from './scoring.ts';
+import type { Env } from './http.ts';
+import { getLocalizedJobs } from '../../src/data/tests/localized.ts';
+import type { TestDef } from '../../src/data/tests/types.ts';
+import {
+  buildGenericReport,
+  resolveResult,
+  type GenericReport,
+  type GenericScores,
+  type ReportBlock,
+} from './engine.ts';
+import { ENGLISH_NAME, type SiteLang } from '../../src/i18n/config.ts';
+import { getMessages } from '../../src/i18n/messages/index.ts';
+
+/** Tiny {placeholder} filler (same syntax as the UI dictionary). */
+function fill(tpl: string, vars: Record<string, string | number>): string {
+  return tpl.replace(/\{(\w+)\}/g, (_, key: string) => (key in vars ? String(vars[key]) : `{${key}}`));
+}
 
 export interface ReportRole {
   title: string;
@@ -23,69 +36,78 @@ export interface Report {
 const DISCLAIMER =
   'This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.';
 
-function traitPhrase(t: Trait, score: number): string {
-  return score >= 50 ? TRAIT_INFO[t].high : TRAIT_INFO[t].low;
+function traitPhrase(t: Trait, score: number, lang: SiteLang): string {
+  const info = getMessages(lang).server.traitInfo[t];
+  return score >= 50 ? info.high : info.low;
 }
 
-export function buildFallbackReport(scores: Scores, ranked: RankedRole[]): Report {
+export function buildFallbackReport(scores: Scores, ranked: RankedRole[], lang: SiteLang = 'en'): Report {
+  const srv = getMessages(lang).server;
+  const cf = srv.careerFallback;
+  const traitName = (t: Trait) => srv.traits[t] ?? t;
+  const traitTip = (t: Trait) => srv.traitInfo[t].tip;
   const top = ranked.slice(0, 3);
   const topTrait = [...TRAITS].sort((a, b) => scores.bigfive[b] - scores.bigfive[a])[0];
 
   const roles: ReportRole[] = top.map((role) => {
     const diffs = TRAITS.map((t) => ({ t, diff: scores.bigfive[t] - role.bigfive[t] })).sort((a, b) => b.diff - a.diff);
-    const strengths = diffs
-      .slice(0, 2)
-      .map(
-        ({ t, diff }) =>
-          `${TRAIT_INFO[t].name} (${scores.bigfive[t]}/100): you are ${traitPhrase(t, scores.bigfive[t])}${
-            diff >= 0 ? ' — above what this role usually needs.' : ' — close to what this role usually needs.'
-          }`
-      );
+    const strengths = diffs.slice(0, 2).map(({ t, diff }) =>
+      fill(cf.strengthLine, {
+        name: traitName(t),
+        score: scores.bigfive[t],
+        phrase: traitPhrase(t, scores.bigfive[t], lang),
+        suffix: diff >= 0 ? cf.strengthAbove : cf.strengthClose,
+      })
+    );
     const gaps = diffs
       .filter((d) => d.diff < -8)
       .slice(-2)
-      .map(
-        ({ t }) =>
-          `${TRAIT_INFO[t].name}: the role usually needs around ${role.bigfive[t]}, your answers suggest ${scores.bigfive[t]}. To close the gap: ${TRAIT_INFO[t].tip}`
+      .map(({ t }) =>
+        fill(cf.gapLine, {
+          name: traitName(t),
+          need: role.bigfive[t],
+          you: scores.bigfive[t],
+          tip: traitTip(t),
+        })
       );
     if (!gaps.length) {
-      gaps.push('No major blind spots on the traits this role cares about — keep proving it on real projects.');
+      gaps.push(cf.noGaps);
     }
 
     return {
       title: role.title,
       fit: role.fit,
-      why: `${role.work} Your interest profile lines up ${role.riasecFit}% with what people in this role enjoy doing, and your personality answers are ${role.traitFit}% close to the role's typical profile.`,
+      why: fill(cf.why, { work: role.work, riasecFit: role.riasecFit, traitFit: role.traitFit }),
       strengths,
       gaps,
       plan: [
-        {
-          month: 1,
-          focus: `Start with one small, real task in this field (3–4 hours a week) and finish something you can show. ${role.watchOut}`,
-        },
-        {
-          month: 2,
-          focus: `Work on the biggest gap first. ${gaps[0]} Ask someone already in the role for 20 minutes of feedback on your work.`,
-        },
-        {
-          month: 3,
-          focus:
-            'Package your work into a short case study and put it on your CV or portfolio. Apply to 5 roles, or take on a related project in your current job.',
-        },
+        { month: 1, focus: fill(cf.plan1, { watchOut: role.watchOut }) },
+        { month: 2, focus: fill(cf.plan2, { gap: gaps[0] }) },
+        { month: 3, focus: cf.plan3 },
       ],
     };
   });
 
   const others = ranked
     .slice(3, 5)
-    .map((r) => `${r.title} (${r.fit}%)`)
-    .join(', ');
+    .map((r) => fill(cf.othersItem, { name: r.title, fit: r.fit }))
+    .join(cf.othersJoin);
 
   return {
-    headline: `Your strongest match: ${top[0].title}`,
-    summary: `Your answers point most strongly to ${top[0].title} (${top[0].fit}% match), followed by ${top[1].title} (${top[1].fit}%) and ${top[2].title} (${top[2].fit}%). Other close roles: ${others || '—'}. Your clearest trait is ${TRAIT_INFO[topTrait].name.toLowerCase()}: ${traitPhrase(topTrait, scores.bigfive[topTrait])}.`,
+    headline: fill(cf.headline, { name: top[0].title }),
+    summary: fill(cf.summary, {
+      first: top[0].title,
+      firstFit: top[0].fit,
+      second: top[1].title,
+      secondFit: top[1].fit,
+      third: top[2].title,
+      thirdFit: top[2].fit,
+      others: others || '—',
+      trait: traitName(topTrait),
+      phrase: traitPhrase(topTrait, scores.bigfive[topTrait], lang),
+    }),
     roles,
-    disclaimer: DISCLAIMER,
+    disclaimer: cf.disclaimer || DISCLAIMER,
   };
 }
 
@@ -146,9 +168,10 @@ function normalizeReport(input: unknown, fallback: Report): Report {
 export async function generateReport(
   env: Env,
   scores: Scores,
-  ranked: RankedRole[]
+  ranked: RankedRole[],
+  lang: SiteLang = 'en'
 ): Promise<{ report: Report; model: string }> {
-  const fallback = buildFallbackReport(scores, ranked);
+  const fallback = buildFallbackReport(scores, ranked, lang);
   if (!env.AI_BASE_URL || !env.AI_API_KEY || !env.AI_MODEL) {
     return { report: fallback, model: 'rules-v1' };
   }
@@ -157,7 +180,7 @@ export async function generateReport(
     const payload = {
       bigFive: scores.bigfive,
       interests: scores.riasec,
-      interestLabels: jobs.riasecLabels,
+      interestLabels: getLocalizedJobs(lang).riasecLabels,
       topRoles: ranked.slice(0, 3).map((r) => ({
         title: r.title,
         fit: r.fit,
@@ -169,8 +192,12 @@ export async function generateReport(
       })),
     };
 
+    const languageRule =
+      lang === 'en'
+        ? 'Write in plain English, second person ("you").'
+        : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, plain everyday language. Keep JSON keys in English. Keep role titles as given.`;
     const system = [
-      'You write a concise, honest career-fit report in plain English, second person ("you").',
+      `You write a concise, honest career-fit report. ${languageRule}`,
       'Use ONLY the data supplied. Never invent scores, statistics or test results.',
       'Do not give medical or psychological diagnoses. Be practical and specific.',
       'Return ONLY valid JSON with this exact shape:',
@@ -239,9 +266,10 @@ function normalizeGenericReport(input: unknown, fallback: GenericReport): Generi
 export async function generateGenericReport(
   env: Env,
   test: TestDef,
-  scores: GenericScores
+  scores: GenericScores,
+  lang: SiteLang = 'en'
 ): Promise<{ report: GenericReport; model: string }> {
-  const fallback = buildGenericReport(test, scores);
+  const fallback = buildGenericReport(test, scores, lang);
   if (!env.AI_BASE_URL || !env.AI_API_KEY || !env.AI_MODEL) {
     return { report: fallback, model: 'rules-v1' };
   }
@@ -265,8 +293,12 @@ export async function generateGenericReport(
       disclaimerRequired: test.disclaimer ?? '',
     };
 
+    const languageRule =
+      lang === 'en'
+        ? 'Write in plain English, second person ("you").'
+        : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, warm but direct everyday language. Keep JSON keys in English and keep disclaimerRequired as given.`;
     const system = [
-      'You write a concise, honest, warm but direct self-reflection report in plain English, second person ("you").',
+      `You write a concise, honest, warm but direct self-reflection report. ${languageRule}`,
       'Use ONLY the data supplied. Never invent scores, statistics or test results.',
       'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',
       'Return ONLY valid JSON with this exact shape:',

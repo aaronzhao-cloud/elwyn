@@ -1,0 +1,20 @@
+---
+import TestDetailView from '~/components/pages/TestDetailView.astro';
+import { TESTS } from '~/data/tests/index';
+import { LOCALES, type Locale } from '~/i18n/config';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((lang) =>
+    TESTS.map((test) => ({ params: { lang, slug: test.slug }, props: { lang, slug: test.slug } }))
+  );
+}
+
+interface Props {
+  lang: Locale;
+  slug: string;
+}
+
+const { lang, slug } = Astro.props;
+---
+
+<TestDetailView slug={slug} lang={lang} />

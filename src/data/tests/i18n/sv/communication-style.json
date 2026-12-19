@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kommunikationsstilstest",
+  "navTitle": "Kommunikationsstil",
+  "tagline": "Se hur du upplever det på jobbet och hemma",
+  "metaDescription": "Gratis kommunikationsstil med 24 frågor. Ta reda på om du är direkt, energisk, stödjande eller analytisk, lås sedan upp hela guiden för $9,90.",
+  "resultLabel": "Din kommunikationsstil",
+  "resultMeta": "En av fyra stilar",
+  "barsTitle": "Dina fyra stilar",
+  "disclaimer": "Denna rapport är en självreflektionsguide om kommunikationspreferenser. Människor anpassar sig till sammanhanget, så behandla din stil som en standard, inte en etikett.",
+  "locked": [
+    "Din fullständiga stilprofil: styrkor och blinda fläckar",
+    "Hur andra stilar upplever dig på jobbet",
+    "Hur man hanterar konflikter med varje stil",
+    "Vad du behöver hos en partner eller lagkamrat med en annan stil",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Alla har ett standardsätt att prata, lyssna och hantera oenighet. Detta test med 24 frågor visar om du lutar dig direkt, energisk, stödjande eller analytisk – och vad det betyder i möten, hemma och i konflikter.",
+    "Du får din primära stil gratis. Lås upp hela guiden för $9,90 för att se hur andra upplever dig, hur man pratar med olika stilar och praktiska manus för tuffa konversationer."
+  ],
+  "highlights": [
+    "Direkt — resultat först, snabba beslut, korta meningar",
+    "Energisk — entusiasm, berättelser, idéer och människors energi",
+    "Stödjande — lyssnande, harmoni, tålamod och omsorg",
+    "Analytisk — fakta, detaljer, bevis och noggrann eftertanke"
+  ],
+  "faq": [
+    {
+      "q": "Är detta DISC-testet?",
+      "a": "Nej. Detta är ett oberoende kommunikationstest i fyra stilar med våra egna frågor. Det är inte kopplat till någon varumärkesskyddad bedömning."
+    },
+    {
+      "q": "Är detta test bara för arbete?",
+      "a": "Nej. Det är användbart för team och chefer, men samma stil dyker upp i vänskap och relationer. Rapporten omfattar båda."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din primära kommunikationsstil och dina fyra poängstaplar. Betalt ($9,90, en gång): hela guiden med blinda fläckar, konfliktmanus och stilmatchningstips."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Direkt"
+    },
+    {
+      "key": "energetic",
+      "name": "Energisk"
+    },
+    {
+      "key": "supportive",
+      "name": "Stödjande"
+    },
+    {
+      "key": "analytical",
+      "name": "Analytisk"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Jag kommer rakt på sak i konversationer."
+    },
+    {
+      "id": "d2",
+      "text": "Jag bryr mig mer om beslutet än om att alla ska känna sig bekväma."
+    },
+    {
+      "id": "d3",
+      "text": "I möten driver jag på för ett tydligt resultat och nästa steg."
+    },
+    {
+      "id": "d4",
+      "text": "Jag kan låta trubbig även när jag inte menar det."
+    },
+    {
+      "id": "d5",
+      "text": "Jag skulle hellre fatta ett snabbt beslut än att vänta på mer information."
+    },
+    {
+      "id": "d6",
+      "text": "Jag gillar att vara den som sätter riktningen."
+    },
+    {
+      "id": "e1",
+      "text": "Jag tar med energi och entusiasm i samtal."
+    },
+    {
+      "id": "e2",
+      "text": "Jag tänker högt och blir upphetsad när idéerna flyger."
+    },
+    {
+      "id": "e3",
+      "text": "Jag tycker om att berätta historier och få folk att skratta."
+    },
+    {
+      "id": "e4",
+      "text": "Jag föredrar stora, snabba konversationer framför detaljerade."
+    },
+    {
+      "id": "e5",
+      "text": "Jag vinner ofta över folk med entusiasm."
+    },
+    {
+      "id": "e6",
+      "text": "Jag blir uttråkad i konversationer som är för allvarliga länge."
+    },
+    {
+      "id": "s1",
+      "text": "Jag lyssnar mer än jag pratar i en konversation."
+    },
+    {
+      "id": "s2",
+      "text": "Jag märker när någon i laget är upprörd innan andra gör det."
+    },
+    {
+      "id": "s3",
+      "text": "Jag försöker undvika konflikter och letar efter en kompromiss."
+    },
+    {
+      "id": "s4",
+      "text": "Jag frågar hur folk känner innan jag går vidare till nästa ämne."
+    },
+    {
+      "id": "s5",
+      "text": "Folk kommer till mig när de behöver ventilera."
+    },
+    {
+      "id": "s6",
+      "text": "Jag föredrar en jämn, lugn takt i konversationer."
+    },
+    {
+      "id": "a1",
+      "text": "Jag ber om fakta och data innan jag bildar en uppfattning."
+    },
+    {
+      "id": "a2",
+      "text": "Jag tycker om att tänka igenom saker innan jag svarar."
+    },
+    {
+      "id": "a3",
+      "text": "Jag märker misstag och inkonsekvenser i vad folk säger."
+    },
+    {
+      "id": "a4",
+      "text": "Jag föredrar skriftlig, detaljerad kommunikation framför snabba chattar."
+    },
+    {
+      "id": "a5",
+      "text": "Jag vill se bevisen innan jag blir övertygad."
+    },
+    {
+      "id": "a6",
+      "text": "Jag håller känslor borta från beslut när jag kan."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Direkt",
+      "tagline": "Resultat först. Säg vad du menar, mena vad du säger.",
+      "summary": "Du värdesätter tydlighet och fart. Du kommer till saken, trycker på för beslut och föredrar ett rakt svar framför en lång historia.",
+      "strengths": [
+        "Tydlig och beslutsam under press",
+        "Bra på att skära igenom vagt prat",
+        "Folk vet var de står med dig"
+      ],
+      "growth": [
+        "Din hastighet kan kännas som en press mot långsammare stilar",
+        "Du kan hoppa över \"varför\" och förlora inköp",
+        "Trubbighet kan landa hårdare än du tänkt dig"
+      ],
+      "work": "Du är som bäst när beslut måste fattas och någon måste föra saker framåt. Ge folk rubriken först, sedan detaljen.",
+      "relationships": "Du visar omsorg genom att fixa saker och ta ansvar. Pausa för att fråga hur den andra personen känner innan du erbjuder en lösning.",
+      "tips": [
+        "Led med rubriken och fråga sedan \"vad tycker du?\"",
+        "Lägg till en rad \"varför\" till dina förfrågningar",
+        "I ett spänt samtal, säg först vad du förstår, sedan din poäng"
+      ]
+    },
+    "energetic": {
+      "name": "Energisk",
+      "tagline": "Idéer, berättelser och människor. Du lyfter rummet.",
+      "summary": "Du tänker högt, smittar människor med din entusiasm och ansluter snabbt. Stor bild och variation håller dig engagerad; torra detaljer dränerar dig.",
+      "strengths": [
+        "Övertygande och lätt att prata med",
+        "Ger energi och optimism till teamen",
+        "Bra på brainstorming och nätverkande"
+      ],
+      "growth": [
+        "Du kan hoppa framåt innan du kontrollerar detaljer",
+        "Långa skrivna meddelanden kan förbli obesvarade",
+        "Du kan överlova i stunden"
+      ],
+      "work": "Du lyser på plan, kickoff och får folk att röra på sig. Följ upp stora samtal med en kort skriftlig sammanfattning så att inget går vilse.",
+      "relationships": "Du ger glädje och tillgivenhet. Skapa utrymme för tystare konversationer också – allt behöver inte en punchline.",
+      "tips": [
+        "Avsluta varje tonhöjd med nästa steg på en rad",
+        "Skriv ner löften du gör i stunden",
+        "Be en detaljsinnad person att kontrollera din plan"
+      ]
+    },
+    "supportive": {
+      "name": "Stödjande",
+      "tagline": "Du lyssnar först och håller ihop laget.",
+      "summary": "Du märker hur människor känner, du lyssnar djupt och du föredrar stadiga, respektfulla samtal. Harmoni är viktigt för dig, och det gör att vara där när det gäller.",
+      "strengths": [
+        "Empatisk lyssnare som folk litar på",
+        "Patient med olika synpunkter",
+        "Lugn närvaro i ett spänt rum"
+      ],
+      "growth": [
+        "Du kan hålla tillbaka din egen åsikt för att hålla freden",
+        "Stora förändringar kan kännas överväldigande",
+        "Att undvika konflikter låter problemen växa"
+      ],
+      "work": "Du är limmet i ett team: onboarding, kundvård, lyssnande och utjämna konflikter. Säg din åsikt tidigt under möten istället för att vänta på att bli tillfrågad.",
+      "relationships": "Du är varm och lojal. Kom ihåg att dina behov också räknas - att säga nej är en del av att ta hand om relationen.",
+      "tips": [
+        "Ange din åsikt under de första fem minuterna av ett möte",
+        "Be om en kort paus innan stora beslut",
+        "Prova ett direkt, snällt \"nej\" den här veckan"
+      ]
+    },
+    "analytical": {
+      "name": "Analytisk",
+      "tagline": "Fakta, logik och noggrant tänkande.",
+      "summary": "Du vill ha bevisen innan du begår. Du upptäcker brister som andra missar, ställer bra frågor och föredrar att tänka efter innan du svarar.",
+      "strengths": [
+        "Noggrann och noggrann",
+        "Frågor som förbättrar beslut",
+        "Lugn och saklig när andra reagerar"
+      ],
+      "growth": [
+        "Du kan framstå som skeptisk eller avlägsen",
+        "Analys kan fördröja åtgärder",
+        "Människor kanske delar idéer mindre om de förväntar sig en kritik"
+      ],
+      "work": "Du gör det bäst där kvalitet och noggrannhet spelar roll. Dela dina tankar tidigt i grov form så att andra inte förväxlar tystnad med oenighet.",
+      "relationships": "Du visar omsorg genom att vara pålitlig och omtänksam. Erbjud värme också - ibland behöver människor \"jag hör dig\" innan en lösning.",
+      "tips": [
+        "Dela ditt förslag till resonemang, inte bara den slutliga domen",
+        "Fråga \"har vi tillräckligt att bestämma nu?\"",
+        "Börja feedback med vad som är bra före det som saknas"
+      ]
+    }
+  }
+}

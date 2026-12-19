@@ -12,6 +12,8 @@ import { adaptOpenGraphImages } from '~/utils/images';
 
 export interface Props extends MetaData {
   dontUseTitleTemplate?: boolean;
+  /** Open Graph locale, e.g. de_DE. Defaults to the config language. */
+  ogLocale?: string;
 }
 
 const {
@@ -22,6 +24,7 @@ const {
   description,
   openGraph = {},
   twitter = {},
+  ogLocale,
 } = Astro.props;
 
 const mergedOg: MetaDataOpenGraph = merge(
@@ -29,7 +32,7 @@ const mergedOg: MetaDataOpenGraph = merge(
     url: canonical,
     siteName: SITE?.name,
     images: [],
-    locale: I18N?.language || 'en',
+    locale: ogLocale || I18N?.language || 'en',
     type: 'website',
   },
   METADATA?.openGraph,

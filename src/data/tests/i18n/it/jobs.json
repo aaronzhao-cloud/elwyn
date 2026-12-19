@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistico: pratico, strumenti, cose",
+    "I": "Investigativo: analisi, idee, risoluzione dei problemi",
+    "A": "Artistico: creatività, design, espressione",
+    "S": "Sociale: aiutare, insegnare, persone",
+    "E": "Intraprendente: guidare, persuadere, vendere",
+    "C": "Convenzionale: ordine, dati, processo"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Sviluppatore back-end",
+      "work": "Costruisce API, servizi e modelli di dati che alimentano i prodotti.",
+      "watchOut": "Lunghe sessioni di debug in solitario: concentrazione costante e pazienza per i dettagli."
+    },
+    "frontend-developer": {
+      "title": "Sviluppatore frontend",
+      "work": "Trasforma i progetti in interfacce veloci e accessibili che le persone utilizzano ogni giorno.",
+      "watchOut": "Frequente cambio di contesto tra progettazione, codice e feedback."
+    },
+    "data-analyst": {
+      "title": "Analista di dati",
+      "work": "Trasforma i numeri grezzi in risposte chiare e dashboard per le decisioni.",
+      "watchOut": "Molta pulizia dei dati e domande delle parti interessate: la precisione è importante."
+    },
+    "data-scientist": {
+      "title": "Data Scientist/Ingegnere ML",
+      "work": "Costruisce modelli ed esperimenti per prevedere, classificare e spiegare.",
+      "watchOut": "Risultati incerti e molti calcoli: è necessario conforto con l’ambiguità."
+    },
+    "devops-engineer": {
+      "title": "Ingegnere DevOps/SRE",
+      "work": "Mantiene i sistemi affidabili con l'automazione, il monitoraggio e la risoluzione degli incidenti.",
+      "watchOut": "Pressione di guardia e risposta rapida agli incidenti."
+    },
+    "qa-engineer": {
+      "title": "Ingegnere di controllo qualità/test",
+      "work": "Trova cosa si rompe prima che lo facciano gli utenti e mantiene la qualità prevedibile.",
+      "watchOut": "Controlli ripetitivi: la pazienza e le abitudini sistematiche contano."
+    },
+    "product-manager": {
+      "title": "Responsabile del prodotto",
+      "work": "Decide cosa costruire dopo e allinea design, tecnologia e business.",
+      "watchOut": "Riunioni costanti e priorità in competizione: hai bisogno di una pelle dura."
+    },
+    "ux-designer": {
+      "title": "Progettista UX/UI",
+      "work": "Ricerca le esigenze degli utenti e progetta flussi e interfacce che risultino semplici.",
+      "watchOut": "Giro di feedback soggettivo: è necessario difendere e rivedere le idee."
+    },
+    "tech-support": {
+      "title": "Supporto tecnico/Ingegnere per il successo dei clienti",
+      "work": "Aiuta i clienti a risolvere problemi tecnici e ottenere valore dal prodotto.",
+      "watchOut": "Biglietti ripetitivi e conversazioni emotive: la pazienza è la chiave."
+    },
+    "security-engineer": {
+      "title": "Ingegnere della sicurezza",
+      "work": "Trova ed elimina i punti deboli prima che lo facciano gli aggressori.",
+      "watchOut": "Deve rimanere aggiornato: l'attenzione ai dettagli non è negoziabile."
+    },
+    "engineering-manager": {
+      "title": "Direttore tecnico",
+      "work": "Fa crescere un team di ingegneri e mantiene sana la consegna.",
+      "watchOut": "Meno tempo per scrivere codice: molti problemi con le persone."
+    },
+    "marketing-manager": {
+      "title": "Direttore Marketing",
+      "work": "Pianifica campagne e messaggi che raggiungano e convincano il pubblico giusto.",
+      "watchOut": "Pressione costante per raggiungere i numeri: la resilienza e la tolleranza per l’ambiguità sono importanti."
+    },
+    "sales-manager": {
+      "title": "Account Executive/Responsabile vendite",
+      "work": "Costruisce relazioni con i clienti e chiude accordi che soddisfano gli obiettivi di fatturato.",
+      "watchOut": "Il rifiuto fa parte di ogni settimana: hai bisogno di una pelle dura e di un follow-up costante."
+    },
+    "accountant": {
+      "title": "Ragioniere",
+      "work": "Mantiene accurati i registri finanziari e prepara rapporti e dichiarazioni fiscali.",
+      "watchOut": "Lavoro di dettaglio ripetitivo e scadenze rigorose: risolvere un errore costa tempo."
+    },
+    "financial-analyst": {
+      "title": "Analista finanziario",
+      "work": "Costruisce modelli e analisi per guidare i budget e le decisioni di investimento.",
+      "watchOut": "La posta in gioco è alta su ogni numero: gli errori sono visibili e le scadenze sono strette."
+    },
+    "teacher": {
+      "title": "Insegnante",
+      "work": "Pianifica le lezioni e aiuta gli studenti a comprendere, esercitarsi e crescere.",
+      "watchOut": "Il lavoro emotivo è costante: la pazienza e i confini chiari ti fanno andare avanti."
+    },
+    "nurse": {
+      "title": "Infermiera registrata",
+      "work": "Si prende cura dei pazienti, monitora le loro condizioni e si coordina con i medici.",
+      "watchOut": "Turni lunghi e stress elevato: la resistenza fisica e la calma emotiva sono importanti."
+    },
+    "doctor": {
+      "title": "Medico",
+      "work": "Diagnostica le condizioni e decide il trattamento con pazienti e colleghi.",
+      "watchOut": "Anni di studio e decisioni di vita o di morte: concentrazione e responsabilità costanti."
+    },
+    "lawyer": {
+      "title": "Avvocato",
+      "work": "Ricerca regole, costruisce argomentazioni e rappresenta i clienti nelle controversie.",
+      "watchOut": "Lunghe ore e lavoro contraddittorio: precisione e resilienza sono essenziali."
+    },
+    "graphic-designer": {
+      "title": "Grafico",
+      "work": "Crea elementi visivi, layout e marchi che comunicano un messaggio.",
+      "watchOut": "Il feedback del cliente può significare molte revisioni: hai bisogno di una pelle dura e di brief chiari."
+    },
+    "mechanical-engineer": {
+      "title": "Ingegnere Meccanico",
+      "work": "Progetta, testa e migliora macchine, prodotti e processi produttivi.",
+      "watchOut": "I progetti devono sopravvivere ai test nel mondo reale: pazienza per l'iterazione e i dettagli."
+    },
+    "civil-engineer": {
+      "title": "Ingegnere Civile",
+      "work": "Pianifica e supervisiona la costruzione di strade, ponti ed edifici.",
+      "watchOut": "Sia la sicurezza che i budget dipendono dai tuoi controlli: il rigore e la presenza sul sito sono importanti."
+    },
+    "social-worker": {
+      "title": "Assistente sociale",
+      "work": "Supporta le persone in difficoltà e le mette in contatto con i servizi.",
+      "watchOut": "Casi emotivi pesanti: i confini e la cura di sé non sono opzionali."
+    },
+    "operations-manager": {
+      "title": "Responsabile delle operazioni",
+      "work": "Mantiene i processi quotidiani senza intoppi e i team coordinati.",
+      "watchOut": "Lotta antincendio costante su molti dettagli: servono calma e definizione delle priorità."
+    },
+    "research-scientist": {
+      "title": "Scienziato ricercatore",
+      "work": "Progetta studi, esegue esperimenti e pubblica ciò che mostra le prove.",
+      "watchOut": "Finanziamenti e tempi lunghi: la perseveranza nonostante il fallimento fa parte del lavoro."
+    },
+    "hr-specialist": {
+      "title": "Specialista in risorse umane/persone",
+      "work": "Recluta, supporta e sviluppa le persone e gestisce le politiche sul posto di lavoro.",
+      "watchOut": "Trovare un equilibrio tra le esigenze dei dipendenti e le regole aziendali: l’equità e la riservatezza sono importanti."
+    }
+  }
+}

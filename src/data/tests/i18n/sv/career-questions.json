@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Jag är partiets liv."
+    },
+    {
+      "id": "a1",
+      "text": "Jag känner lite oro för andra."
+    },
+    {
+      "id": "c1",
+      "text": "Jag är alltid beredd."
+    },
+    {
+      "id": "n1",
+      "text": "Jag blir lätt stressad."
+    },
+    {
+      "id": "o1",
+      "text": "Jag har ett rikt ordförråd."
+    },
+    {
+      "id": "e2",
+      "text": "Jag pratar inte mycket."
+    },
+    {
+      "id": "a2",
+      "text": "Jag är intresserad av människor."
+    },
+    {
+      "id": "c2",
+      "text": "Jag lämnar kvar mina ägodelar."
+    },
+    {
+      "id": "n2",
+      "text": "Jag är avslappnad för det mesta."
+    },
+    {
+      "id": "o2",
+      "text": "Jag har svårt att förstå abstrakta idéer."
+    },
+    {
+      "id": "e3",
+      "text": "Jag känner mig bekväm med människor."
+    },
+    {
+      "id": "a3",
+      "text": "Jag förolämpar människor."
+    },
+    {
+      "id": "c3",
+      "text": "Jag uppmärksammar detaljer."
+    },
+    {
+      "id": "n3",
+      "text": "Jag oroar mig för saker."
+    },
+    {
+      "id": "o3",
+      "text": "Jag har en livlig fantasi."
+    },
+    {
+      "id": "e4",
+      "text": "Jag håller mig i bakgrunden."
+    },
+    {
+      "id": "a4",
+      "text": "Jag sympatiserar med andras känslor."
+    },
+    {
+      "id": "c4",
+      "text": "Jag gör en röra av saker."
+    },
+    {
+      "id": "n4",
+      "text": "Jag känner mig sällan blå."
+    },
+    {
+      "id": "o4",
+      "text": "Jag är inte intresserad av abstrakta idéer."
+    },
+    {
+      "id": "e5",
+      "text": "Jag börjar konversationer."
+    },
+    {
+      "id": "a5",
+      "text": "Jag är inte intresserad av andras problem."
+    },
+    {
+      "id": "c5",
+      "text": "Jag får sysslor gjorda direkt."
+    },
+    {
+      "id": "n5",
+      "text": "Jag blir lätt störd."
+    },
+    {
+      "id": "o5",
+      "text": "Jag har utmärkta idéer."
+    },
+    {
+      "id": "e6",
+      "text": "Jag har lite att säga."
+    },
+    {
+      "id": "a6",
+      "text": "Jag har ett mjukt hjärta."
+    },
+    {
+      "id": "c6",
+      "text": "Jag glömmer ofta att sätta tillbaka saker på rätt plats."
+    },
+    {
+      "id": "n6",
+      "text": "Jag blir lätt upprörd."
+    },
+    {
+      "id": "o6",
+      "text": "Jag har ingen bra fantasi."
+    },
+    {
+      "id": "e7",
+      "text": "Jag pratar med många olika människor på fester."
+    },
+    {
+      "id": "a7",
+      "text": "Jag är inte riktigt intresserad av andra."
+    },
+    {
+      "id": "c7",
+      "text": "Jag gillar ordning och reda."
+    },
+    {
+      "id": "n7",
+      "text": "Jag ändrar mitt humör mycket."
+    },
+    {
+      "id": "o7",
+      "text": "Jag är snabb på att förstå saker."
+    },
+    {
+      "id": "e8",
+      "text": "Jag gillar inte att dra uppmärksamhet till mig själv."
+    },
+    {
+      "id": "a8",
+      "text": "Jag tar time out för andra."
+    },
+    {
+      "id": "c8",
+      "text": "Jag undviker mina plikter."
+    },
+    {
+      "id": "n8",
+      "text": "Jag har ofta humörsvängningar."
+    },
+    {
+      "id": "o8",
+      "text": "Jag använder svåra ord."
+    },
+    {
+      "id": "e9",
+      "text": "Jag har inget emot att vara i centrum för uppmärksamheten."
+    },
+    {
+      "id": "a9",
+      "text": "Jag känner andras känslor."
+    },
+    {
+      "id": "c9",
+      "text": "Jag följer ett schema."
+    },
+    {
+      "id": "n9",
+      "text": "Jag blir lätt irriterad."
+    },
+    {
+      "id": "o9",
+      "text": "Jag ägnar tid åt att reflektera över saker."
+    },
+    {
+      "id": "e10",
+      "text": "Jag är tyst runt främlingar."
+    },
+    {
+      "id": "a10",
+      "text": "Jag får folk att känna sig bekväma."
+    },
+    {
+      "id": "c10",
+      "text": "Jag är krävande i mitt arbete."
+    },
+    {
+      "id": "n10",
+      "text": "Jag känner mig ofta blå."
+    },
+    {
+      "id": "o10",
+      "text": "Jag är full av idéer."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Jag tycker om att arbeta med händerna för att bygga eller reparera saker."
+    },
+    {
+      "id": "ir2",
+      "text": "Jag gillar att vara utomhus eller röra på mig istället för att sitta vid ett skrivbord."
+    },
+    {
+      "id": "ir3",
+      "text": "Jag skulle gärna använda maskiner, verktyg eller utrustning."
+    },
+    {
+      "id": "ir4",
+      "text": "Jag gillar uppgifter där jag kan se ett konkret resultat i slutet."
+    },
+    {
+      "id": "ir5",
+      "text": "Jag tycker om att lära mig hur mekaniska eller tekniska saker fungerar."
+    },
+    {
+      "id": "ir6",
+      "text": "Jag sitter hellre vid ett skrivbord än att arbeta med verktyg eller material."
+    },
+    {
+      "id": "ii1",
+      "text": "Jag tycker om att gräva i ett problem tills jag förstår grundorsaken."
+    },
+    {
+      "id": "ii2",
+      "text": "Jag gillar att analysera data eller bevis för att hitta mönster."
+    },
+    {
+      "id": "ii3",
+      "text": "Jag tycker om att läsa eller undersöka ämnen djupt."
+    },
+    {
+      "id": "ii4",
+      "text": "Jag gillar att fråga varför och testa förklaringar."
+    },
+    {
+      "id": "ii5",
+      "text": "Jag skulle gilla att designa experiment eller studier."
+    },
+    {
+      "id": "ii6",
+      "text": "Jag föredrar att inte lägga tid på att analysera varför något hände, så länge det fungerar."
+    },
+    {
+      "id": "ia1",
+      "text": "Jag tycker om att rita, skriva, designa eller göra saker."
+    },
+    {
+      "id": "ia2",
+      "text": "Jag gillar att komma med originella idéer och sätt att uttrycka dem."
+    },
+    {
+      "id": "ia3",
+      "text": "Jag skulle älska att skapa bilder, berättelser eller musik."
+    },
+    {
+      "id": "ia4",
+      "text": "Jag föredrar öppna uppgifter där jag kan improvisera."
+    },
+    {
+      "id": "ia5",
+      "text": "Jag märker skönhet och design i vardagliga saker."
+    },
+    {
+      "id": "ia6",
+      "text": "Jag föredrar tydliga rutiner framför öppna kreativa uppgifter."
+    },
+    {
+      "id": "is1",
+      "text": "Jag tycker om att hjälpa människor att lära sig eller lösa problem."
+    },
+    {
+      "id": "is2",
+      "text": "Jag gillar att lyssna på människor och stötta dem."
+    },
+    {
+      "id": "is3",
+      "text": "Jag skulle tycka om att undervisa, coacha eller handleda andra."
+    },
+    {
+      "id": "is4",
+      "text": "Jag mår bra när jag kan göra någons dag bättre."
+    },
+    {
+      "id": "is5",
+      "text": "Jag föredrar arbete där jag interagerar med människor större delen av dagen."
+    },
+    {
+      "id": "is6",
+      "text": "Jag föredrar att arbeta ensam med uppgifter snarare än att hjälpa människor hela dagen."
+    },
+    {
+      "id": "ie1",
+      "text": "Jag tycker om att övertala människor och pitcha idéer."
+    },
+    {
+      "id": "ie2",
+      "text": "Jag gillar att leda ett lag mot ett mål."
+    },
+    {
+      "id": "ie3",
+      "text": "Jag skulle uppskatta att starta ett företag eller ett nytt företag."
+    },
+    {
+      "id": "ie4",
+      "text": "Jag är bekväm med att ta ansvar i en grupp."
+    },
+    {
+      "id": "ie5",
+      "text": "Jag tycker om att förhandla och avsluta affärer."
+    },
+    {
+      "id": "ie6",
+      "text": "Jag följer hellre en plan än att leda eller övertala andra."
+    },
+    {
+      "id": "ic1",
+      "text": "Jag tycker om att organisera information, filer och scheman."
+    },
+    {
+      "id": "ic2",
+      "text": "Jag gillar att följa tydliga processer och checklistor."
+    },
+    {
+      "id": "ic3",
+      "text": "Jag är bra på att föra korrekta register eller kalkylblad."
+    },
+    {
+      "id": "ic4",
+      "text": "Jag föredrar arbete med tydliga regler och förutsägbara steg."
+    },
+    {
+      "id": "ic5",
+      "text": "Jag tycker om att kontrollera detaljer för att se till att inget missas."
+    },
+    {
+      "id": "ic6",
+      "text": "Jag ogillar att organisera filer, scheman eller poster."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Vilken uppgift skulle du uppskatta mest på en vanlig arbetsdag?",
+      "options": [
+        {
+          "text": "Att laga ett trasigt system eller bygga något som fungerar"
+        },
+        {
+          "text": "Gräver i data för att hitta ett mönster"
+        },
+        {
+          "text": "Designa något original, som ett gränssnitt eller en visuell"
+        },
+        {
+          "text": "Att hjälpa någon att förstå och lösa ett problem"
+        },
+        {
+          "text": "Pitcha en idé eller leda ett projekt"
+        },
+        {
+          "text": "Organisera information i tydliga steg och checklistor"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Vilket resultat får dig att känna dig mest stolt på jobbet?",
+      "options": [
+        {
+          "text": "Ett svårt problem löst"
+        },
+        {
+          "text": "Något som folk tycker är vackert eller förtjusande"
+        },
+        {
+          "text": "Någon jag hjälpt växa eller lyckas"
+        },
+        {
+          "text": "En affär stängd eller ett beslut vunnit"
+        },
+        {
+          "text": "Ett projekt levererat i tid utan lösa trådar"
+        },
+        {
+          "text": "Något som fungerar smidigt, byggt med mina egna händer"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Vilken roll tar du naturligt i ett team?",
+      "options": [
+        {
+          "text": "Specialisten som går djupt på det svåra"
+        },
+        {
+          "text": "Planeraren som håller allt på rätt spår"
+        },
+        {
+          "text": "Övertalaren som driver beslut framåt"
+        },
+        {
+          "text": "Lyssnaren som håller människor uppkopplade"
+        },
+        {
+          "text": "Idépersonen som tillför en fräsch vinkel"
+        },
+        {
+          "text": "Göraren som får det praktiska arbetet gjort"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Vilken miljö skulle du helst arbeta i?",
+      "options": [
+        {
+          "text": "Ett lugnt utrymme där jag kan fokusera på långa sträckor"
+        },
+        {
+          "text": "En praktisk miljö med verktyg och system"
+        },
+        {
+          "text": "En studio där idéer formas visuellt"
+        },
+        {
+          "text": "Ett team där jag pratar med folk hela dagen"
+        },
+        {
+          "text": "En fartfylld plats med mål och tävling"
+        },
+        {
+          "text": "En strukturerad plats med tydliga regler och scheman"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Vilken typ av lärande gillar du mest?",
+      "options": [
+        {
+          "text": "Dyk djupt in i ett tekniskt ämne"
+        },
+        {
+          "text": "Öva en praktisk färdighet tills jag behärskar den"
+        },
+        {
+          "text": "Utforska kreativa idéer och design"
+        },
+        {
+          "text": "Att förstå människor och vad som får dem att ticka"
+        },
+        {
+          "text": "Leda diskussioner och övertala andra"
+        },
+        {
+          "text": "Bemästra tydliga, pålitliga processer"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Vilket arbetsresultat skulle du byta högre lön mot?",
+      "options": [
+        {
+          "text": "Att lösa svåra problem"
+        },
+        {
+          "text": "Att bygga något påtagligt"
+        },
+        {
+          "text": "Kreativ frihet"
+        },
+        {
+          "text": "Att hjälpa människor"
+        },
+        {
+          "text": "Inflytande och erkännande"
+        },
+        {
+          "text": "Stabilitet och ordning"
+        }
+      ]
+    }
+  ]
+}

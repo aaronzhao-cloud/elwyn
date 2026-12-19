@@ -16,6 +16,10 @@ Elwyn is a self-reflection tool, not a clinical psychological assessment, medica
 - [Overseas Adjustment Test](https://elwyn.app/tests/overseas-adjustment/): 30 questions on belonging, practical adjustment and emotional adjustment. Free: your overall score and level. Full report $7.90: where you are struggling and tips for students, expats and new movers.
 - [Money Personality Test](https://elwyn.app/tests/money-personality/): 20 questions across four money habits. Free: your main money personality. Full report $5.90: triggers, habits that fit your style and relationship tips. Not investment advice.
 
+## Languages
+
+English lives at /; 10 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /ja/, /ko/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
+
 ## Pages
 
 - [Home](https://elwyn.app/): overview and all tests

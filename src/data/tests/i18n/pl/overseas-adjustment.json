@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Test dostosowania zagranicznego",
+  "navTitle": "Korekta zagraniczna",
+  "tagline": "Sprawdź, jak dobrze odnajdujesz się w życiu za granicą",
+  "metaDescription": "Bezpłatny test adaptacyjny za granicą składający się z 30 pytań dla studentów, emigrantów i nowych imigrantów. Sprawdź swoje dopasowanie społeczne, praktyczne i emocjonalne, a następnie odblokuj porady za 7,90 USD.",
+  "resultLabel": "Twój poziom dostosowania",
+  "resultMeta": "Oparte na przynależności, codziennej pewności siebie i równowadze emocjonalnej",
+  "barsTitle": "Twoje trzy wyniki",
+  "disclaimer": "Niniejszy raport jest przewodnikiem do autorefleksji dla osób mieszkających, studiujących lub pracujących za granicą. To nie jest diagnoza zdrowia psychicznego. Jeśli czujesz się stale przygnębiony, niespokojny lub niebezpieczny, skontaktuj się z wykwalifikowanym specjalistą lub lokalnym działem wsparcia.",
+  "locked": [
+    "Gdzie się osiedlasz – i gdzie jest tarcie",
+    "Co Twoje trzy wyniki oznaczają dla Twojego codziennego życia za granicą?",
+    "Praktyczne kroki dla przyjaciół, języka i pewności siebie na co dzień",
+    "Jak radzić sobie z tęsknotą za domem i samotnymi tygodniami",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Życie za granicą jest jednocześnie ekscytujące i wyczerpujące. Ten test składający się z 30 pytań sprawdza trzy etapy aklimatyzacji: stopień poczucia więzi z ludźmi tutaj, pewność siebie w codziennym życiu oraz stopień równowagi w Twoich emocjach.",
+    "Otrzymujesz bezpłatny ogólny poziom dostosowania. Odblokuj pełny przewodnik za 7,90 USD, aby zobaczyć, gdzie są tarcia i co z nimi zrobić – niezależnie od tego, czy jesteś studentem międzynarodowym, emigrantem czy nowym imigrantem."
+  ],
+  "highlights": [
+    "Przynależność społeczna — przyjaciele, wspólnota i poczucie bycia wśród ludzi jak w domu",
+    "Pewność siebie na co dzień — język, sprawy, systemy i codzienne czynności",
+    "Równowaga emocjonalna — nastrój, tęsknota za domem, radzenie sobie i nadzieja",
+    "Ogólny poziom dostosowania od „wciąż się znajduje” do „ustabilizowany”"
+  ],
+  "faq": [
+    {
+      "q": "Dla kogo jest to badanie?",
+      "a": "Studenci zagraniczni, osoby pracujące na zlecenie, nowi imigranci i wszyscy, którzy przeprowadzili się do nowego kraju w ciągu ostatnich kilku lat."
+    },
+    {
+      "q": "Czy poczucie samotności za granicą jest normalne?",
+      "a": "Bardzo. Większość ludzi, kiedy przeprowadzają się za granicę, przeżywa samotne lub frustrujące tygodnie. Niski wynik nie jest porażką — pokazuje, gdzie wsparcie lub nowe podejście przydałoby się najbardziej."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: ogólny poziom dostosowania i trzy paski wyników. Płatne (7,90 USD, jednorazowo): pełny przewodnik zawierający znaczenie Twoich wyników, praktyczne kroki i wskazówki dotyczące radzenia sobie."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Przynależność społeczna"
+    },
+    {
+      "key": "practical",
+      "name": "Codzienna pewność siebie"
+    },
+    {
+      "key": "emotional",
+      "name": "Równowaga emocjonalna"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Mam tu przynajmniej jedną osobę, do której mogę zadzwonić, gdybym potrzebowała pomocy."
+    },
+    {
+      "id": "b2",
+      "text": "Wiem, jak tu włączyć się w spotkania towarzyskie, nie czując się nie na miejscu."
+    },
+    {
+      "id": "b3",
+      "text": "Czuję się częścią społeczności w moim obecnym mieście."
+    },
+    {
+      "id": "b4",
+      "text": "Łatwo jest mi nawiązywać rozmowy z miejscową ludnością."
+    },
+    {
+      "id": "b5",
+      "text": "Czuję się komfortowo zapraszając kogoś na kawę lub posiłek."
+    },
+    {
+      "id": "b6",
+      "text": "Mam ludzi, z którymi mogę świętować dobre wieści."
+    },
+    {
+      "id": "b7",
+      "text": "Czuję się tu nie na miejscu w sytuacjach towarzyskich."
+    },
+    {
+      "id": "b8",
+      "text": "Często czuję się jak ktoś z zewnątrz, zaglądając do środka."
+    },
+    {
+      "id": "b9",
+      "text": "Wiem, gdzie tu spotkać ludzi, którzy podzielają moje zainteresowania."
+    },
+    {
+      "id": "b10",
+      "text": "Mogę być sobą wśród ludzi tutaj."
+    },
+    {
+      "id": "p1",
+      "text": "Mogę tu załatwić codzienne sprawy, nie czując się zagubiona."
+    },
+    {
+      "id": "p2",
+      "text": "Rozumiem, jak działają systemy lokalne – transport, bankowość, opieka zdrowotna, mieszkalnictwo."
+    },
+    {
+      "id": "p3",
+      "text": "Czuję się pewnie, posługując się lokalnym językiem w codziennych sytuacjach."
+    },
+    {
+      "id": "p4",
+      "text": "Kiedy coś pójdzie nie tak – rachunek, spotkanie, formularz – wiem, kogo zapytać i gdzie się udać."
+    },
+    {
+      "id": "p5",
+      "text": "Mam tutaj uporządkowane podstawowe czynności: zakupy spożywcze, transport i dom."
+    },
+    {
+      "id": "p6",
+      "text": "Bez większego stresu mogę znaleźć potrzebne informacje w lokalnym języku."
+    },
+    {
+      "id": "p7",
+      "text": "Codzienna papierkowa robota sprawia, że ​​czuję się bezsilna."
+    },
+    {
+      "id": "p8",
+      "text": "Unikam sytuacji, w których muszę mówić w lokalnym języku."
+    },
+    {
+      "id": "p9",
+      "text": "Wiem, które sklepy, usługi i aplikacje sprawdzają się tutaj najlepiej w życiu codziennym."
+    },
+    {
+      "id": "p10",
+      "text": "Czuję, że mam kontrolę nad swoim codziennym życiem tutaj."
+    },
+    {
+      "id": "e1",
+      "text": "Czuję się tu zadomowiony w swoim nowym życiu."
+    },
+    {
+      "id": "e2",
+      "text": "Mogę cieszyć się życiem tutaj, nawet jeśli tęsknię za domem."
+    },
+    {
+      "id": "e3",
+      "text": "Mój nastrój jest przeważnie stabilny z tygodnia na tydzień."
+    },
+    {
+      "id": "e4",
+      "text": "Mam zdrowe sposoby na radzenie sobie, gdy tęsknię za domem."
+    },
+    {
+      "id": "e5",
+      "text": "Przez większość czasu czuję się tu samotny."
+    },
+    {
+      "id": "e6",
+      "text": "Tęsknota za starymi przyjaciółmi i rodziną powstrzymuje mnie od budowania tutaj życia."
+    },
+    {
+      "id": "e7",
+      "text": "Często martwię się, że nigdy tak naprawdę nie będę tu pasować."
+    },
+    {
+      "id": "e8",
+      "text": "Mogę z kimś porozmawiać, gdy jest mi ciężko."
+    },
+    {
+      "id": "e9",
+      "text": "Przez większość tygodni śpię i odpoczywam dobrze."
+    },
+    {
+      "id": "e10",
+      "text": "Mam nadzieję, że moje życie tutaj będzie możliwe."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Ustalone",
+      "tagline": "Zbudowałeś tutaj życie, które w większości działa.",
+      "summary": "W codziennej rutynie czujesz się jak w domu, masz ludzi, na których możesz polegać i potrafisz przetrwać trudniejsze tygodnie, nie tracąc równowagi.",
+      "strengths": [
+        "Silne codzienne procedury i lokalny know-how",
+        "Sieć wsparcia, na której możesz polegać",
+        "Zdrowe sposoby na radzenie sobie z tęsknotą za domem"
+      ],
+      "growth": [
+        "Inwestuj w przyjaźnie – nadal wymagają konserwacji",
+        "Uważaj na „drugi spadek”, gdy nowość przeminie",
+        "Zrób miejsce dla osób młodszych od Ciebie"
+      ],
+      "relationships": "Jesteś w dobrym miejscu do budowania głębszych lokalnych przyjaźni. Powtarzaj zaproszeniom „tak” i także wykonaj pierwszy krok.",
+      "tips": [
+        "Zaplanuj jeden plan społeczny na tydzień",
+        "Zachowaj jedną lokalną tradycję i jedną z domu",
+        "Sprawdź osobę, która przeprowadziła się tu niedawno od Ciebie"
+      ]
+    },
+    "moderate": {
+      "name": "Osiedlenie się",
+      "tagline": "Odnajdujesz swoje stopy — niektóre części wydają się łatwe, inne wciąż wymagają wysiłku.",
+      "summary": "Masz dobre i trudne dni. Części życia tutaj wydają się już normalne, podczas gdy inne obszary – przyjaciele, język czy papierkowa robota – nadal wydają się być pracą.",
+      "strengths": [
+        "Dostosowujesz się i ciągle się pojawiasz",
+        "Wiesz już, co jest trudne, a co działa",
+        "Od czasu przybycia poczyniłeś postępy"
+      ],
+      "growth": [
+        "Samotne lub frustrujące tygodnie są normalne – nie są dowodem na porażkę",
+        "Skup się na jednym obszarze, który najbardziej Cię wyczerpuje",
+        "Nie czekaj, aż poczujesz się gotowy na kontakt"
+      ],
+      "relationships": "Być może masz już małe kółko. Wypróbuj w tym miesiącu jedno niskociśnieniowe działanie (zajęcia, grupa hobbystyczna, wolontariat), aby poznać ludzi o wspólnych zainteresowaniach.",
+      "tips": [
+        "Wybierz najniższy ze swoich trzech wyników i wykonaj w tym tygodniu jedną małą akcję",
+        "Zarezerwuj w kalendarzu jedną rzecz, na którą czekasz z niecierpliwością",
+        "Powiedz jednej osobie w domu, jak się naprawdę masz"
+      ]
+    },
+    "low": {
+      "name": "Wciąż odnajduję swoje stopy",
+      "tagline": "Życie tutaj jest teraz trudne – a to zdarza się częściej, niż ludzie przyznają.",
+      "summary": "Codzienne zadania, zawieranie przyjaźni lub nastrój mogą w tej chwili wydawać się walką. Wiele osób wchodzi na ten etap po przeprowadzce za granicę — nie oznacza to, że wykonałeś zły ruch.",
+      "strengths": [
+        "Mówisz szczerze, jak się sprawy mają",
+        "Nosisz dużo na raz i wciąż jedziesz",
+        "Małe zmiany mogą mieć większe znaczenie, niż myślisz"
+      ],
+      "growth": [
+        "Izolacja sprawia, że wszystko wydaje się gorsze – połączenie jest najważniejszym priorytetem",
+        "Podziel duże problemy na jeden mały krok na raz",
+        "Należy wcześnie rozważyć wsparcie zawodowe lub społeczne, nie tylko wtedy, gdy sytuacja się pogorszy"
+      ],
+      "relationships": "Zacznij od jednej osoby: kolegi z klasy, kolegi, sąsiada lub społeczności internetowej z Twojego kraju. Na początek wystarczy jedna rozmowa w tygodniu.",
+      "tips": [
+        "Wybierz najmniejszy możliwy krok: jedna wiadomość, jeden spacer, jedno spotkanie",
+        "Poproś o pomoc obsługę studencką, dom kultury lub lokalną infolinię",
+        "Jeśli stale czujesz się przygnębiony lub niebezpieczny, skontaktuj się z lekarzem lub specjalistą ds. zdrowia psychicznego"
+      ]
+    }
+  }
+}

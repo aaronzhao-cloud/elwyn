@@ -30,6 +30,11 @@ export interface Props {
   showToggleTheme?: boolean;
   showRssFeed?: boolean;
   position?: string;
+  /** Logo link (localised home). Defaults to getHomePermalink(). */
+  homeHref?: string;
+  /** Language switcher entries; hidden when empty. */
+  languageLinks?: Array<{ code: string; short: string; label: string; href: string; current: boolean }>;
+  languageLabel?: string;
 }
 
 const {
@@ -42,7 +47,12 @@ const {
   showToggleTheme = false,
   showRssFeed = false,
   position = 'center',
+  homeHref,
+  languageLinks = [],
+  languageLabel = 'Language',
 } = Astro.props;
+const logoHref = homeHref || getHomePermalink();
+const currentLanguage = languageLinks.find((l) => l.current)?.short || '';
 
 const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
 
@@ -57,7 +67,18 @@ const isActive = (href?: string) => typeof href === 'string' && `/${trimSlash(hr
 // with its own menu (the demo homes, the landing pages) would keep showing the
 // header of the page the visitor came from. Hash the props that shape the markup.
 const persistKey = `header-${Array.from(
-  JSON.stringify({ links, actions, isSticky, isDark, isFullWidth, showToggleTheme, showRssFeed, position })
+  JSON.stringify({
+    links,
+    actions,
+    isSticky,
+    isDark,
+    isFullWidth,
+    showToggleTheme,
+    showRssFeed,
+    position,
+    logoHref,
+    languageLinks,
+  })
 )
   .reduce((hash, char) => (hash * 31 + char.charCodeAt(0)) >>> 0, 7)
   .toString(36)}`;
@@ -88,7 +109,7 @@ const persistKey = `header-${Array.from(
       ]}
     >
       <div class:list={[{ 'mr-auto rtl:mr-0 rtl:ml-auto': position === 'right' }, 'flex justify-between']}>
-        <a class="flex items-center" href={getHomePermalink()}>
+        <a class="flex items-center" href={logoHref}>
           <Logo />
         </a>
         <div class="flex items-center lg:hidden">
@@ -156,7 +177,37 @@ const persistKey = `header-${Array.from(
         ]}
       >
         <div class="items-center flex justify-between w-full lg:w-auto">
-          <div class="flex">
+          <div class="flex items-center">
+            {
+              languageLinks.length > 0 && (
+                <details class="relative mr-1" data-language-switcher>
+                  <summary
+                    class="flex cursor-pointer list-none items-center gap-0.5 rounded-lg px-2 py-2 text-sm font-semibold text-muted hover:bg-gray-100 dark:hover:bg-gray-700"
+                    aria-label={languageLabel}
+                  >
+                    <Icon name="tabler:language" class="h-5 w-5 lg:h-4 lg:w-4" />
+                    <span>{currentLanguage}</span>
+                  </summary>
+                  <ul class="absolute right-0 z-50 mt-1 max-h-80 min-w-[150px] overflow-y-auto rounded-lg border border-gray-200 bg-white py-1 shadow-lg dark:border-slate-700 dark:bg-slate-900">
+                    {languageLinks.map((l) => (
+                      <li>
+                        <a
+                          class:list={[
+                            'block whitespace-nowrap px-4 py-1.5 text-sm hover:bg-gray-100 dark:hover:bg-gray-700',
+                            { 'font-bold text-primary': l.current },
+                          ]}
+                          href={l.href}
+                          hreflang={l.code}
+                          lang={l.code}
+                        >
+                          {l.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )
+            }
             {showToggleTheme && <ToggleTheme iconClass="w-6 h-6 lg:w-5 lg:h-5 lg:inline-block" />}
             {
               showRssFeed && (

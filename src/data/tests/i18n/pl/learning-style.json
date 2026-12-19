@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test stylu uczenia się",
+  "navTitle": "Styl uczenia się",
+  "tagline": "Zobacz, jak najłatwiej przyswajasz nowe informacje",
+  "metaDescription": "Bezpłatny test stylu uczenia się składający się z 20 pytań dla uczniów i rodziców. Znajdź preferowany sposób nauki, a następnie odblokuj wskazówki i strategie nauki za 7,90 USD.",
+  "resultLabel": "Twoje preferencje dotyczące nauki",
+  "resultMeta": "Jedna z czterech preferencji dotyczących nauki",
+  "barsTitle": "Twoje cztery preferencje",
+  "disclaimer": "W raporcie tym opisano preferencje dotyczące nauki, a nie umiejętności. Badania nie dowodzą, że dopasowanie nauczania do stylu nauki poprawia oceny — wykorzystaj to jako jeden ze sposobów na urozmaicenie sposobu uczenia się, a nie jako ograniczenie.",
+  "locked": [
+    "Twoje główne preferencje dotyczące nauki i sposób, w jaki pojawiają się one na zajęciach",
+    "Ucz się technik dostosowanych do sposobu, w jaki się uczysz",
+    "Jak dokonać przeglądu, nie tracąc czasu na metody, które Ci nie odpowiadają",
+    "Czego spróbować, jeśli zwykłe podejście przestaje działać",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Niektórzy pamiętają diagram, inni podcast, jeszcze inni stronę z notatkami lub samodzielne wykonanie danej czynności. Ten test składający się z 20 pytań pokazuje, który sposób przyswajania informacji wydaje Ci się najbardziej naturalny — wzrokowy, słuchający, czytający czy praktyczny.",
+    "Jest napisany z myślą o uczniach i rodzicach, którzy chcą bardziej efektywnych nawyków związanych z nauką. Zobacz swoje główne preferencje za darmo; odblokuj pełny przewodnik z technikami nauki za 7,90 USD."
+  ],
+  "highlights": [
+    "Wizualny — diagramy, wykresy, kolor i szczegóły wizualne",
+    "Słuchanie — wykłady, dyskusja i głośne wyjaśnianie",
+    "Czytanie i pisanie — notatki, streszczenia i pisemne przewodniki",
+    "Praktyczne — rób to, ćwicz i ucz się, próbując"
+  ],
+  "faq": [
+    {
+      "q": "Czy naukowo udowodniono, że poprawia to oceny?",
+      "a": "Nie. Badania nie pokazują, że nauczanie ludzi w preferowanym przez nich stylu przynosi rezultaty. Pomocna jest aktywna praktyka i dopasowanie każdego zadania do właściwej metody — ten test jest punktem wyjścia do sprawdzenia, co jest dla Ciebie łatwiejsze."
+    },
+    {
+      "q": "Czy to jest dla dzieci czy dorosłych?",
+      "a": "Stwierdzenia są napisane prostym językiem angielskim i najlepiej odpowiadają starszym uczniom i dorosłym. Młodsi uczniowie mogą odpowiedzieć na nie z pomocą rodzica."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twoje główne preferencje dotyczące nauki i cztery paski wyników. Płatne (7,90 USD, jednorazowo): przestudiuj techniki według własnych upodobań, jak łączyć style i czego spróbować, gdy dana metoda przestanie działać."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Wizualny"
+    },
+    {
+      "key": "listening",
+      "name": "Słuchanie"
+    },
+    {
+      "key": "reading",
+      "name": "Czytanie i pisanie"
+    },
+    {
+      "key": "handson",
+      "name": "Praktyczne"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Lepiej zapamiętuję rzeczy, gdy widzę je na diagramie lub wykresie."
+    },
+    {
+      "id": "v2",
+      "text": "Wyobrażam sobie różne rzeczy w głowie, gdy ktoś je wyjaśnia."
+    },
+    {
+      "id": "v3",
+      "text": "Wolę instrukcje ze zdjęciami lub zrzutami ekranu."
+    },
+    {
+      "id": "v4",
+      "text": "Kolorowa mapa myśli pomaga mi porządkować pomysły."
+    },
+    {
+      "id": "v5",
+      "text": "Szybko zauważam układ i szczegóły wizualne."
+    },
+    {
+      "id": "l1",
+      "text": "Lepiej pamiętam to, co usłyszałem na wykładzie lub podcaście, niż to, co przeczytałem."
+    },
+    {
+      "id": "l2",
+      "text": "Lepiej rozumiem nowe pomysły, gdy ktoś je wyjaśnia na głos."
+    },
+    {
+      "id": "l3",
+      "text": "Lubię rozmawiać o problemie, aby go rozwiązać."
+    },
+    {
+      "id": "l4",
+      "text": "Z łatwością zapamiętuję teksty piosenek lub melodie."
+    },
+    {
+      "id": "l5",
+      "text": "Głośne czytanie pomaga mi zapamiętać to, czego się uczę."
+    },
+    {
+      "id": "r1",
+      "text": "Najlepiej uczę się, czytając jasne notatki lub dobrze napisany przewodnik."
+    },
+    {
+      "id": "r2",
+      "text": "Podczas nauki lubię pisać streszczenia własnymi słowami."
+    },
+    {
+      "id": "r3",
+      "text": "Lepiej zapamiętuję informacje po ich zapisaniu."
+    },
+    {
+      "id": "r4",
+      "text": "Wolę pisemne instrukcje niż wideo."
+    },
+    {
+      "id": "r5",
+      "text": "Robię notatki pełnymi zdaniami, a nie rysunkami."
+    },
+    {
+      "id": "k1",
+      "text": "Najlepiej uczę się, próbując czegoś samodzielnie."
+    },
+    {
+      "id": "k2",
+      "text": "Rozumiem coś, gdy raz to zbuduję lub zrobię."
+    },
+    {
+      "id": "k3",
+      "text": "Wolę praktyczne demo niż długie wyjaśnienia."
+    },
+    {
+      "id": "k4",
+      "text": "Lubię się poruszać lub bawić się czymś, kiedy myślę."
+    },
+    {
+      "id": "k5",
+      "text": "Lepiej pamiętam kroki po ich ćwiczeniu, niż po przeczytaniu o nich."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Wizualny",
+      "tagline": "Uczysz się, obserwując, jak rzeczy do siebie pasują.",
+      "summary": "Diagramy, wykresy, kolor i układ zapadają w pamięć. Często szybciej zrozumiesz dany temat, gdy potrafisz go sobie wyobrazić.",
+      "strengths": [
+        "Szybko dostrzega wzory i struktury",
+        "Dobrze radzi sobie z wizualizacją procesów",
+        "Dobrze uczy się z demonstracji i filmów"
+      ],
+      "growth": [
+        "Lekcje czysto werbalne mogą być trudniejsze do naśladowania",
+        "Możesz spędzać zbyt dużo czasu na tworzeniu ładnych notatek",
+        "Spróbuj mieszać w praktyce przypominania, a nie tylko ponowne czytanie diagramów"
+      ],
+      "work": "Zamień swoje notatki w jednostronicowe diagramy i naucz diagramu kogoś innego. Zanim zagłębisz się w szczegóły, naszkicuj ogólny obraz.",
+      "tips": [
+        "Narysuj ponownie rozdział jako jednostronicową mapę myśli z pamięci",
+        "Używaj koloru tylko w przypadku kluczowych terminów",
+        "Po obejrzeniu filmu zamknij go i naszkicuj to, co zapamiętałeś"
+      ]
+    },
+    "listening": {
+      "name": "Słuchanie",
+      "tagline": "Uczysz się, słuchając, mówiąc i dyskutując.",
+      "summary": "Wykłady, podcasty i rozmowy zapadają w pamięć. Głośne wyjaśnienie pomysłu pomoże Ci go zrozumieć i zapamiętać.",
+      "strengths": [
+        "Dobry w słuchaniu i wychwytywaniu kluczowych punktów",
+        "Dobrze uczy się w grupach dyskusyjnych i studyjnych",
+        "Silna pamięć werbalna"
+      ],
+      "growth": [
+        "Ciche sesje czytania mogą wydawać się powolne",
+        "Możesz myśleć, że coś wiesz, zanim faktycznie to sprawdzisz",
+        "Hałaśliwe otoczenie utrudnia skupienie"
+      ],
+      "work": "Ucz się, wyjaśniając pojęcia na głos, tak jakbyś ich uczył, i korzystaj z dźwięku, gdzie tylko możesz. Połącz go z krótkimi pisemnymi notatkami, aby móc je przeglądać.",
+      "tips": [
+        "Wyjaśnij na głos dzisiejszy temat przez dwie minuty, bez notatek",
+        "Nagraj krótkie podsumowanie głosowe i odsłuchaj je później",
+        "Ucz się z partnerem i na zmianę nauczaj każdej sekcji"
+      ]
+    },
+    "reading": {
+      "name": "Czytanie i pisanie",
+      "tagline": "Uczysz się czytając, pisząc i ubierając to własnymi słowami.",
+      "summary": "Jasne pisemne wyjaśnienia, podsumowania i notatki pomagają utrwalić pomysły. Zapisywanie rzeczy jest takie, jak myślisz.",
+      "strengths": [
+        "Dobrze radzi sobie z porządkowaniem informacji na piśmie",
+        "Dobrze uczy się z podręczników i poradników",
+        "Silne nawyki robienia notatek"
+      ],
+      "growth": [
+        "Długie czytanie może przejść w bierne przeglądanie",
+        "Możesz nadmiernie polegać na ponownym czytaniu zamiast samodzielnego sprawdzania",
+        "Uważaj na kopiowanie notatek bez zrozumienia"
+      ],
+      "work": "Czytaj aktywnie: zadawaj pytania przed przeczytaniem, a następnie podsumuj każdą sekcję własnymi słowami i sprawdź się.",
+      "tips": [
+        "Po każdej stronie zamknij książkę i zapisz trzy kluczowe punkty",
+        "Zamień nagłówki w pytania i odpowiedz na nie",
+        "Przepisz notatki jako krótki przewodnik dla kogoś innego"
+      ]
+    },
+    "handson": {
+      "name": "Praktyczne",
+      "tagline": "Uczysz się robiąc to sam.",
+      "summary": "Próbowanie różnych rzeczy, ćwiczenia i budowanie sprawiają, że pomysły stają się dla Ciebie rzeczywistością. Długa teoria bez praktycznego zadania szybko się nudzi.",
+      "strengths": [
+        "Szybko się uczy poprzez praktykę",
+        "Dobrze radzi sobie z zastosowaniem pomysłów do rzeczywistych problemów",
+        "Zapamiętuje kroki po ich jednorazowym wykonaniu"
+      ],
+      "growth": [
+        "Możesz pominąć podstawy i przegapić, dlaczego coś działa",
+        "Siedzenie bez ruchu podczas długich lekcji jest trudne",
+        "Niektóre przedmioty wymagają więcej teorii niż praktyki"
+      ],
+      "work": "Zmień to, czego się uczysz, w małe zadanie, buduj, testuj lub eksperymentuj. Zatrzymaj się, aby wyjaśnić kroki, aby wiedza się utrwaliła.",
+      "tips": [
+        "Po przeczytaniu teorii od razu wykonaj jedno małe ćwiczenie",
+        "Zamiast czytać ponownie, używaj fiszek lub ćwicz pytania",
+        "Naucz kogoś, jak to zrobić krok po kroku"
+      ]
+    }
+  }
+}

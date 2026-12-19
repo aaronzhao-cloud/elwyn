@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Geld-Persönlichkeitstest",
+  "navTitle": "Geldpersönlichkeit",
+  "tagline": "Verstehen Sie, wie Sie wirklich Ausgabenentscheidungen treffen",
+  "metaDescription": "Kostenloser Geld-Persönlichkeitstest mit 20 Fragen. Finden Sie heraus, ob Sie ein Sparer, Geldgeber, Planer oder Schenker sind, und schalten Sie dann für 5,90 $ Ihren vollständigen Ratgeber zu Geldgewohnheiten frei.",
+  "resultLabel": "Ihre Geldpersönlichkeit",
+  "resultMeta": "Eine von vier Geldgewohnheiten",
+  "barsTitle": "Ihre vier Geldgewohnheiten",
+  "disclaimer": "Dieser Bericht ist ein Leitfaden zur Selbstreflexion über Geldgewohnheiten und Persönlichkeit. Es handelt sich nicht um eine Finanz-, Steuer- oder Anlageberatung. Sprechen Sie bei wichtigen finanziellen Entscheidungen mit einem qualifizierten Fachmann.",
+  "locked": [
+    "Ihre wichtigste Geldpersönlichkeit und was sie antreibt",
+    "Die Ausgabenauslöser, auf die Sie am wahrscheinlichsten hereinfallen",
+    "Eine einfache Angewohnheit, die zu Ihrem Stil passt (keine Budgetvorlesung)",
+    "Wie sich Ihr Stil bei einem Partner oder einer Familie zeigt",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Warum fühlen sich manche Menschen unwohl, wenn das Sparkonto nicht voll ist, während andere gerne Geld für die Menschen in ihrer Umgebung ausgeben? Dieser 20-Fragen-Test untersucht vier Geldgewohnheiten: vorsichtiges Sparen, spontanes Ausgeben, Planen und Geben.",
+    "Sehen Sie sich kostenlos Ihre primäre Geldpersönlichkeit an. Schalten Sie Ihren vollständigen Leitfaden für 5,90 $ frei, um Ihre Auslöser, eine Gewohnheit, die zu Ihrem Stil passt, und wie sich Ihre Gewohnheiten in Beziehungen zeigen, zu verstehen."
+  ],
+  "highlights": [
+    "Vorsichtiger Sparer – Sicherheit, Abfederung und Beobachtung jedes Abflusses",
+    "Spontanspender – jetzt genießen und spontan kaufen",
+    "Planer – Budgets, Ziele und wissen, wohin das Geld fließt",
+    "Großzügiger Geber – behandle Freunde und hilf Menschen, die du liebst"
+  ],
+  "faq": [
+    {
+      "q": "Ist dies eine Anlageberatung?",
+      "a": "Nein. Es beschreibt nur Geldgewohnheiten und Persönlichkeit. Es handelt sich nicht um eine Finanz-, Steuer- oder Anlageberatung."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihre Hauptgeldpersönlichkeit und vier Punktebalken. Kostenpflichtig (5,90 $, einmalig): der vollständige Leitfaden mit Ihren Auslösern, einer Gewohnheit, die zu Ihrem Stil passt, und Beziehungstipps."
+    },
+    {
+      "q": "Können Paare es gemeinsam einnehmen?",
+      "a": "Ja – der Vergleich von Geldpersönlichkeiten ist eine der nützlichsten Möglichkeiten, diesen Test zu verwenden. Nehmen Sie es separat und vergleichen Sie die Notizen."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Vorsichtiger Sparer"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontanspender"
+    },
+    {
+      "key": "planner",
+      "name": "Planer"
+    },
+    {
+      "key": "giver",
+      "name": "Großzügiger Geber"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Ich mache mir Sorgen, wenn mein Sparkonto niedriger ist als gewöhnlich."
+    },
+    {
+      "id": "s2",
+      "text": "Ich habe gerne ein Geldpolster für Notfälle."
+    },
+    {
+      "id": "s3",
+      "text": "Ich vergleiche die Preise sorgfältig, bevor ich etwas kaufe."
+    },
+    {
+      "id": "s4",
+      "text": "Ich würde lieber für die Zukunft sparen, als jetzt Geld auszugeben."
+    },
+    {
+      "id": "s5",
+      "text": "Ich beobachte genau, was jeden Monat von meinem Bankkonto abgebucht wird."
+    },
+    {
+      "id": "p1",
+      "text": "Ich kaufe oft spontan etwas, nur weil es sich gut anfühlt."
+    },
+    {
+      "id": "p2",
+      "text": "Ich genieße es, mich selbst zu verwöhnen, ohne vorher zu planen."
+    },
+    {
+      "id": "p3",
+      "text": "Ich gebe lieber jetzt Geld für Erlebnisse aus, als für später aufzusparen."
+    },
+    {
+      "id": "p4",
+      "text": "Ausverkäufen und begrenzten Angeboten kann ich nur schwer widerstehen."
+    },
+    {
+      "id": "p5",
+      "text": "Manchmal gebe ich für einen Abend oder eine Reise mehr aus, als ich eigentlich wollte."
+    },
+    {
+      "id": "l1",
+      "text": "Ich weiß ungefähr, wohin mein Geld jeden Monat fließt."
+    },
+    {
+      "id": "l2",
+      "text": "Ich setze mir Sparziele und verfolge meine Fortschritte."
+    },
+    {
+      "id": "l3",
+      "text": "Große Einkäufe plane ich im Voraus."
+    },
+    {
+      "id": "l4",
+      "text": "Ich mag es, wenn ein Budget aufgeschrieben wird."
+    },
+    {
+      "id": "l5",
+      "text": "Ich überprüfe meine Ausgaben mindestens einmal im Monat."
+    },
+    {
+      "id": "g1",
+      "text": "Ich genieße es, für Freunde oder Familie zu bezahlen, wenn ich kann."
+    },
+    {
+      "id": "g2",
+      "text": "Ich verschenke oft Geschenke, die für diesen Anlass etwas teuer sind."
+    },
+    {
+      "id": "g3",
+      "text": "Es fällt mir schwer, nicht zu helfen, wenn jemand, der mir am Herzen liegt, Geld braucht."
+    },
+    {
+      "id": "g4",
+      "text": "Ich fühle mich gut, wenn ich die Menschen um mich herum behandeln kann."
+    },
+    {
+      "id": "g5",
+      "text": "Manchmal leihe ich Leuten, die ich kenne, Geld."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Vorsichtiger Sparer",
+      "tagline": "Sie schlafen besser, wenn das Sicherheitsnetz voll ist.",
+      "summary": "Man fühlt sich unwohl, wenn der Puffer dünn ist, und erleichtert, wenn die Ersparnisse wachsen. Sie überprüfen die Preise, wägen Einkäufe ab und möchten wissen, ob der Morgen abgedeckt ist.",
+      "strengths": [
+        "Diszipliniert bei alltäglichen Ausgaben",
+        "Gut darin, sich auf Überraschungen vorzubereiten",
+        "Selten von Impulskäufen beeinflusst"
+      ],
+      "growth": [
+        "Selbst für kleine Leckereien kann es sein, dass Sie ein schlechtes Gewissen haben",
+        "Angst kann dazu führen, dass man sich zu sehr festhält",
+        "Sparen ohne die Erlaubnis zum Genießen kann sich freudlos anfühlen"
+      ],
+      "relationships": "Sie zeigen Sorgfalt, indem Sie Verantwortung übernehmen. Sprechen Sie offen über Ihre Sorgen, damit ein Partner sie nicht als kontrollierend empfindet.",
+      "tips": [
+        "Legen Sie jeden Monat einen kleinen, „schuldfreien“ Ausgabenbetrag beiseite",
+        "Schreiben Sie auf, wofür Sie sparen und warum",
+        "Überprüfen Sie Ihren Puffer monatlich, damit Sie nicht mehr täglich prüfen müssen"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontanspender",
+      "tagline": "Sie glauben, dass das Leben zum Leben da ist – und zwar jetzt.",
+      "summary": "Sie geben Ihr Geld gerne für Erlebnisse, Leckereien und die Menschen aus, die Sie lieben. Angebote und Impulse erwischen einen schnell, und mit dem Kontoauszug stellt sich manchmal Reue ein.",
+      "strengths": [
+        "Großzügig mit Erlebnissen und guten Zeiten",
+        "Schnelles „Ja“ zu Chancen",
+        "Du genießt das Leben im Moment"
+      ],
+      "growth": [
+        "Impulskäufe summieren sich schneller als erwartet",
+        "Zukunft – auch Sie hätten gerne eine Stimme",
+        "Emotionen können mehr Entscheidungen beeinflussen, als Sie bemerken"
+      ],
+      "relationships": "Du bringst Spaß und Spontaneität mit. Vereinbaren Sie einen kleinen Betrag, bei dem keine Fragen gestellt werden, damit Sie sich beide respektiert fühlen.",
+      "tips": [
+        "Warten Sie 48 Stunden, bevor Sie unwesentliche Einkäufe über einen festgelegten Betrag tätigen",
+        "Überweisen Sie am Zahltag automatisch einen kleinen Betrag in die Ersparnis",
+        "Notieren Sie, was Sie vor Ihrem letzten Impulskauf gefühlt haben"
+      ]
+    },
+    "planner": {
+      "name": "Der Planer",
+      "tagline": "Sie möchten wissen, wohin jeder Dollar fließt.",
+      "summary": "Sie setzen sich Ziele, verfolgen die Ausgaben und planen große Einkäufe im Voraus. Sie fühlen sich ruhig, wenn die Zahlen klar sind – und unruhig, wenn die Dinge vage sind.",
+      "strengths": [
+        "Organisiert und zielorientiert",
+        "Gut im langfristigen Denken",
+        "Ruhe bei finanziellen Entscheidungen"
+      ],
+      "growth": [
+        "Möglicherweise überoptimieren Sie kleine Dinge",
+        "Überraschungen können Angst machen",
+        "Ein zu enger Plan lässt sich nur schwer einhalten"
+      ],
+      "relationships": "Sie sind ein fester Partner. Schaffen Sie Raum für gemeinsame Ziele und nicht nur für Ihren eigenen Plan.",
+      "tips": [
+        "Lassen Sie in Ihrem Budget eine kleine „flexible“ Linie für Überraschungen",
+        "Überprüfen Sie Ihren Plan monatlich statt täglich",
+        "Teilen Sie ein finanzielles Ziel mit einer Ihnen nahestehenden Person"
+      ]
+    },
+    "giver": {
+      "name": "Großzügiger Geber",
+      "tagline": "Am besten fühlt man sich, wenn die Menschen um einen herum betreut werden.",
+      "summary": "Es macht Ihnen Spaß, für andere zu zahlen, liebevolle Geschenke zu machen und Freunden in Not zu helfen. Manchmal geht Ihre Großzügigkeit über das hinaus, was Ihr Geldbeutel vorsieht.",
+      "strengths": [
+        "Großzügig und nachdenklich",
+        "Die Menschen um Sie herum fühlen sich umsorgt",
+        "Du schätzt Beziehungen wichtiger als Dinge"
+      ],
+      "growth": [
+        "Ja zu allen zu sagen, kostet mehr als Geld",
+        "Sie können von dem Geld spenden, das Sie selbst benötigt haben",
+        "Sie verdienen die gleiche Freundlichkeit, die Sie geben"
+      ],
+      "relationships": "Du bist ein herzlicher Partner. Sprechen Sie darüber, Budgets frühzeitig bereitzustellen, damit Großzügigkeit nie in Groll umschlägt.",
+      "tips": [
+        "Legen Sie einen monatlichen Spendenbetrag fest und bleiben Sie dabei",
+        "Geben Sie Zeit statt Geld, wenn das Budget knapp ist",
+        "Lassen Sie sich ab und zu von jemandem verwöhnen"
+      ]
+    }
+  }
+}

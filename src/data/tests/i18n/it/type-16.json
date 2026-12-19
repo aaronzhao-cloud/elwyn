@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 Test sui tipi di personalità",
+  "navTitle": "16 tipi",
+  "tagline": "Trova il tuo profilo della personalità di 16 tipi",
+  "metaDescription": "Test gratuito di 16 tipi di personalità: 32 brevi affermazioni ti danno un tipo di quattro lettere. Sblocca punti di forza, carriere e approfondimenti sulle relazioni per $ 9,90.",
+  "resultLabel": "Il tuo tipo",
+  "resultMeta": "Codice di 16 tipi",
+  "barsTitle": "I tuoi punteggi di preferenza",
+  "disclaimer": "Questo rapporto è uno strumento di auto-riflessione. I tipi di personalità sono un'istantanea delle tue preferenze, non una diagnosi o un limite a ciò che puoi fare.",
+  "locked": [
+    "Il tuo profilo completo: punti di forza e punti ciechi",
+    "Stile di lavoro e direzioni di carriera adatti",
+    "Come ti presenti nelle relazioni",
+    "Consigli pratici per la crescita",
+    "Un PDF pulito che puoi conservare"
+  ],
+  "intro": [
+    "Il test dei 16 tipi di personalità esamina quattro coppie di preferenze quotidiane: come ti ricarichi, assumi informazioni, prendi decisioni e organizzi la tua vita. Rispondi a 32 brevi affermazioni e ottieni un tipo di quattro lettere che puoi utilizzare per comprendere le tue abitudini e il tuo stile di lavoro.",
+    "Il tuo tipo è gratuito. Sblocca il rapporto completo per $ 9,90 per conoscere i tuoi punti di forza, i punti ciechi, lo stile di lavoro, le relazioni e i prossimi passi pratici."
+  ],
+  "highlights": [
+    "Estroversione vs Introversione: dove ottieni la tua energia",
+    "Sensibilità vs Intuizione: come raccogli le informazioni",
+    "Pensiero vs sentimento: come prendi le decisioni",
+    "Giudicare vs Percepire: come pianifichi la tua giornata"
+  ],
+  "faq": [
+    {
+      "q": "È questo il test MBTI ufficiale?",
+      "a": "No. Questo è un test indipendente di 16 tipi ispirato alle stesse quattro coppie di preferenze. Le domande sono nostre e questo sito non è affiliato ad alcuna valutazione con marchio registrato."
+    },
+    {
+      "q": "Come viene calcolata la mia tipologia?",
+      "a": "Ad ogni affermazione viene assegnato un punteggio su una scala di accordo a cinque punti. Per ciascuna delle quattro coppie, la parte con il punteggio più alto assegna una lettera, ad esempio E o I, e le quattro lettere compongono il tuo carattere."
+    },
+    {
+      "q": "Cosa è gratuito e cosa è a pagamento?",
+      "a": "Gratuito: il tuo tipo di quattro lettere e il suo nome. A pagamento ($ 9,90, una volta): il profilo completo con punti di forza, punti ciechi, stile di lavoro, relazioni e suggerimenti."
+    },
+    {
+      "q": "La mia tipologia può cambiare?",
+      "a": "I punteggi delle preferenze spesso variano leggermente in base all’umore, all’età e alla situazione. Tratta il tuo testo come un'istantanea utile, non come una scatola fissa."
+    },
+    {
+      "q": "Ho bisogno di un account o di un'e-mail?",
+      "a": "Nessun account necessario. Le tue risposte sono collegate a un collegamento di segnalazione privato e il pagamento è gestito da Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Estroversione"
+    },
+    {
+      "key": "I",
+      "name": "Introversione"
+    },
+    {
+      "key": "S",
+      "name": "Rilevamento"
+    },
+    {
+      "key": "N",
+      "name": "Intuizione"
+    },
+    {
+      "key": "T",
+      "name": "Pensare"
+    },
+    {
+      "key": "F",
+      "name": "Sentimento"
+    },
+    {
+      "key": "J",
+      "name": "Giudicare"
+    },
+    {
+      "key": "P",
+      "name": "Percepire"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Mi sento pieno di energia dopo aver trascorso del tempo con un gruppo di persone."
+    },
+    {
+      "id": "e2",
+      "text": "Inizio conversazioni con estranei senza troppe esitazioni."
+    },
+    {
+      "id": "e3",
+      "text": "Nelle riunioni, di solito sono uno dei primi a parlare."
+    },
+    {
+      "id": "e4",
+      "text": "Mi piace essere al centro dell'attenzione durante una festa o un evento."
+    },
+    {
+      "id": "e5",
+      "text": "Lunghi periodi di socializzazione mi prosciugano più di quanto mi energizzino."
+    },
+    {
+      "id": "i1",
+      "text": "Preferisco riflettere sulle cose in silenzio prima di condividerle."
+    },
+    {
+      "id": "i2",
+      "text": "Preferisco le conversazioni individuali alle riunioni di grandi gruppi."
+    },
+    {
+      "id": "i3",
+      "text": "Ho bisogno di molto tempo da solo per ricaricarmi dopo una giornata impegnativa."
+    },
+    {
+      "id": "i4",
+      "text": "Spesso rivedo le conversazioni nella mia testa dopo che sono accadute."
+    },
+    {
+      "id": "i5",
+      "text": "Mi annoio rapidamente quando non sono in mezzo ad altre persone."
+    },
+    {
+      "id": "s1",
+      "text": "Mi fido dei fatti e dell’esperienza pratica più delle teorie."
+    },
+    {
+      "id": "s2",
+      "text": "Noto piccoli dettagli nel mio ambiente che gli altri sfuggono."
+    },
+    {
+      "id": "s3",
+      "text": "Preferisco metodi pratici e comprovati rispetto agli esperimenti."
+    },
+    {
+      "id": "s4",
+      "text": "Mi piacciono le istruzioni chiare e passo dopo passo."
+    },
+    {
+      "id": "s5",
+      "text": "Spesso mi perdo in idee astratte che non hanno ancora un'utilità evidente."
+    },
+    {
+      "id": "n1",
+      "text": "Penso spesso a come le cose potrebbero essere diverse in futuro."
+    },
+    {
+      "id": "n2",
+      "text": "Mi piace discutere idee e possibilità astratte."
+    },
+    {
+      "id": "n3",
+      "text": "Vedo rapidamente schemi e connessioni tra cose non correlate."
+    },
+    {
+      "id": "n4",
+      "text": "La routine mi annoia e cerco nuovi modi di fare le cose."
+    },
+    {
+      "id": "n5",
+      "text": "Preferisco concentrarmi su ciò che sta accadendo ora piuttosto che su ciò che potrebbe accadere."
+    },
+    {
+      "id": "t1",
+      "text": "Prendo decisioni basate sulla logica più che sui sentimenti."
+    },
+    {
+      "id": "t2",
+      "text": "Quando qualcuno non è d’accordo con me, mi concentro sui fatti, non sul mantenere l’atmosfera piacevole."
+    },
+    {
+      "id": "t3",
+      "text": "Posso dare un feedback critico senza molto disagio."
+    },
+    {
+      "id": "t4",
+      "text": "Apprezzo l'equità più dell'armonia quando devo scegliere."
+    },
+    {
+      "id": "t5",
+      "text": "Spesso mi metto nei panni degli altri prima di giudicare una decisione."
+    },
+    {
+      "id": "f1",
+      "text": "Noto subito quando qualcuno nella stanza si sente a disagio."
+    },
+    {
+      "id": "f2",
+      "text": "Valuto il modo in cui una decisione influenzerà le persone prima di valutare i numeri."
+    },
+    {
+      "id": "f3",
+      "text": "Mi dà fastidio quando le persone discutono, anche se non sono coinvolto."
+    },
+    {
+      "id": "f4",
+      "text": "Spesso lodo gli altri e cerco di mantenere l'atmosfera calda."
+    },
+    {
+      "id": "f5",
+      "text": "Posso portare avanti una decisione anche se ciò turba le persone a cui tengo."
+    },
+    {
+      "id": "j1",
+      "text": "Mi piace avere un piano prima di iniziare un'attività."
+    },
+    {
+      "id": "j2",
+      "text": "Mi sento a disagio quando le cose vengono lasciate aperte fino all’ultimo minuto."
+    },
+    {
+      "id": "j3",
+      "text": "Faccio liste di cose da fare e per lo più le seguo."
+    },
+    {
+      "id": "j4",
+      "text": "Finisco i compiti prima della scadenza, quindi non mi pesa nulla."
+    },
+    {
+      "id": "j5",
+      "text": "Preferisco mantenere aperte le mie opzioni e decidere più tardi."
+    },
+    {
+      "id": "p1",
+      "text": "Preferisco adattarmi man mano che procedo piuttosto che seguire un piano fisso."
+    },
+    {
+      "id": "p2",
+      "text": "Faccio alcuni dei miei lavori migliori vicino alla scadenza."
+    },
+    {
+      "id": "p3",
+      "text": "Mi piace cambiare programma all'ultimo minuto."
+    },
+    {
+      "id": "p4",
+      "text": "Mi sento stressato quando tutto viene pianificato con largo anticipo."
+    },
+    {
+      "id": "p5",
+      "text": "Mantengo il mio spazio di lavoro flessibile anziché ben organizzato."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "L'organizzatore costante",
+      "tagline": "Affidabile, metodico e silenziosamente affidabile.",
+      "summary": "Fai le cose nel modo in cui hai detto che avresti fatto. Ti fidi dei fatti, delle regole chiare e dell'impegno costante, e le persone imparano rapidamente che possono contare su di te.",
+      "strengths": [
+        "Affidabile: finisci ciò che inizi",
+        "Organizzato e attento ai dettagli",
+        "Calma sotto pressione quando i piani falliscono"
+      ],
+      "growth": [
+        "Può resistere ai nuovi metodi anche quando sarebbero utili",
+        "Potrebbe assumersi troppe responsabilità invece di delegare",
+        "Potresti condividere il tuo ragionamento più apertamente con gli altri"
+      ],
+      "work": "Fai meglio quando le aspettative sono chiare, la qualità conta e il follow-through è apprezzato.",
+      "relationships": "Mostri attenzione attraverso le azioni e la lealtà più che con le parole: essere affidabile è il modo in cui dici \"mi importa\".",
+      "tips": [
+        "Scegli un processo che potresti semplificare invece di ripeterlo",
+        "Delega un compito questa settimana e concentrati sul risultato",
+        "Dì ad alta voce ciò che apprezzi nelle persone una volta alla settimana"
+      ]
+    },
+    "ISFJ": {
+      "name": "Il guardiano silenzioso",
+      "tagline": "Cordiale, attento e leale.",
+      "summary": "Noti ciò di cui le persone hanno bisogno e ti assicuri in silenzio che venga fatto. Apprezzi la stabilità, le aspettative chiare e una piccola cerchia di cui ti fidi profondamente.",
+      "strengths": [
+        "Premuroso e attento ai bisogni degli altri",
+        "Attento ai dettagli e agli impegni",
+        "Paziente e costante quando le cose vanno male"
+      ],
+      "growth": [
+        "Trovi difficile dire di no o chiedere aiuto",
+        "Può prendere le critiche sul personale",
+        "Può evitare il cambiamento anche quando sarebbe utile"
+      ],
+      "work": "Puoi prosperare dove puoi supportare le persone o mantenere sistemi importanti funzionanti in modo affidabile.",
+      "relationships": "Mostri amore attraverso atti di cura piccoli e coerenti e ricordi i dettagli che gli altri dimenticano.",
+      "tips": [
+        "Nomina una cosa di cui hai bisogno invece di sperare che gli altri se ne accorgano",
+        "Prova un piccolo nuovo approccio questo mese senza giudicarlo presto",
+        "Chiedi aiuto per un compito che normalmente gestiresti da solo"
+      ]
+    },
+    "INFJ": {
+      "name": "L'idealista privato",
+      "tagline": "Perspicace, di principio e silenziosamente determinato.",
+      "summary": "Leggi rapidamente le persone e le situazioni e ti preoccupi del significato, dell'equità e del fare le cose bene. Condividi i tuoi pensieri più profondi solo con pochi.",
+      "strengths": [
+        "Conoscenza profonda delle persone e delle motivazioni",
+        "Concentrato sul significato e sui valori a lungo termine",
+        "Pensiero creativo e originale"
+      ],
+      "growth": [
+        "Può essere un perfezionista e bruciarsi silenziosamente",
+        "Può trattenere le critiche finché non ti ritiri",
+        "Può avere difficoltà a delegare"
+      ],
+      "work": "Lavori meglio sui problemi che contano, con autonomia e tempo per pensare profondamente.",
+      "relationships": "Desideri connessioni strette e oneste e dai molto quando ti fidi di qualcuno.",
+      "tips": [
+        "Condividi un'idea nata a metà prima che sembri perfetta",
+        "Stabilisci un confine chiaro questa settimana",
+        "Metti alla prova una preoccupazione con qualcuno di cui ti fidi invece di risolverla da solo"
+      ]
+    },
+    "INTJ": {
+      "name": "L'architetto indipendente",
+      "tagline": "Strategico, curioso e autodiretto.",
+      "summary": "Pensi per sistemi e piani e ti piace risolvere i problemi difficili a modo tuo. Dai valore alla competenza e ai risultati piuttosto che alle chiacchiere.",
+      "strengths": [
+        "Vede il quadro generale e il percorso verso di esso",
+        "Indipendente e deciso sotto pressione",
+        "Apprendimento veloce di argomenti complessi"
+      ],
+      "growth": [
+        "Può sembrare schietto o impaziente",
+        "Può respingere i sentimenti come rumore",
+        "Può pianificare eccessivamente invece di agire"
+      ],
+      "work": "Te la cavi meglio con problemi complessi, autonomia e standard elevati.",
+      "relationships": "Dimostri cura risolvendo problemi e essendo affidabile; hai bisogno di spazio e rispetto.",
+      "tips": [
+        "Chiedi come verrà presa una decisione dalle persone prima di annunciarla",
+        "Spedisci una versione approssimativa prima di quanto ti senti a tuo agio",
+        "Dì una cosa di apprezzamento ad alta voce ogni giorno"
+      ]
+    },
+    "ISTP": {
+      "name": "Il risolutore pratico dei problemi",
+      "tagline": "Pratico, calmo e veloce in piedi.",
+      "summary": "Ti piace capire come funzionano le cose smontandole e rimani calmo quando qualcosa si rompe. Preferisci fare piuttosto che discutere.",
+      "strengths": [
+        "Risoluzione pratica dei problemi",
+        "Calmo e intraprendente in una crisi",
+        "Impara velocemente facendo"
+      ],
+      "growth": [
+        "Può perdere interesse una volta che la sfida è finita",
+        "Può evitare piani e impegni a lungo termine",
+        "Può sembrare distante alle persone che vogliono parlare"
+      ],
+      "work": "Puoi prosperare con un lavoro pratico e vario in cui puoi riparare, costruire o risolvere problemi.",
+      "relationships": "Ti preoccupi attraverso azioni e attività condivise piuttosto che lunghi discorsi emotivi.",
+      "tips": [
+        "Scrivi un semplice obiettivo di tre mesi in modo da non andare alla deriva",
+        "Dì a qualcuno di importante ciò che apprezzi in parole semplici",
+        "Completa un'attività prima di iniziare qualcosa di nuovo"
+      ]
+    },
+    "ISFP": {
+      "name": "Il creatore gentile",
+      "tagline": "Caldo, attento e silenziosamente creativo.",
+      "summary": "Noti la bellezza nelle persone e nei momenti e vivi secondo i tuoi valori più che secondo le regole di chiunque altro. Preferisci mostrare attenzione attraverso le azioni.",
+      "strengths": [
+        "Sensibile agli stati d'animo e all'ambiente circostante",
+        "Creativo con un forte gusto personale",
+        "Adattabile e facile da avere in giro"
+      ],
+      "growth": [
+        "Può evitare il conflitto finché non si accumula",
+        "Potrebbe avere difficoltà con la pianificazione a lungo termine",
+        "Può prendere le critiche al tuo lavoro in modo troppo personale"
+      ],
+      "work": "Fai del tuo meglio in un ambiente favorevole in cui puoi creare e vedere l'impatto sulle persone.",
+      "relationships": "Sei leale e gentile e noti i piccoli gesti che mancano agli altri.",
+      "tips": [
+        "Solleva una piccola preoccupazione in anticipo invece di lasciarla scivolare via",
+        "Pianifica una cosa che ti sta a cuore questo mese e ritagliati del tempo per essa",
+        "Chiedi feedback su una bozza piuttosto che sul pezzo finito"
+      ]
+    },
+    "INFP": {
+      "name": "Il sognatore del mondo interiore",
+      "tagline": "Fantasioso, idealista e profondamente premuroso.",
+      "summary": "Hai un mondo interiore ricco e valori forti e vuoi che il tuo lavoro significhi qualcosa. Sei gentile con gli altri ma spesso duro con te stesso.",
+      "strengths": [
+        "Creativo e di mentalità aperta",
+        "Profondamente empatico e accettante",
+        "Spinto da forti valori personali"
+      ],
+      "growth": [
+        "Può avere difficoltà a portare a termine un'idea imperfetta",
+        "Potrebbe prendere le critiche in modo troppo personale",
+        "Può pensare troppo alle piccole decisioni"
+      ],
+      "work": "Cresci grazie a un lavoro significativo e creativo con spazio per concentrarti e un team di supporto.",
+      "relationships": "Desideri autenticità e connessione profonda e dai molto alle persone di cui ti fidi.",
+      "tips": [
+        "Scegli un'idea e spedisci una versione ridotta questa settimana",
+        "Scrivi cosa diresti a un amico nella tua situazione",
+        "Di' no a una richiesta che non si adatta alle tue priorità"
+      ]
+    },
+    "INTP": {
+      "name": "L'analista curioso",
+      "tagline": "Logico, creativo e infinitamente curioso.",
+      "summary": "Ami capire perché le cose funzionano ed esplorare le idee in profondità. Dai il meglio di te con i problemi aperti e sei annoiato dalla routine.",
+      "strengths": [
+        "Pensiero analitico acuto",
+        "Idee originali e sano scetticismo",
+        "Studente indipendente"
+      ],
+      "growth": [
+        "Può pensare troppo e continuare a rimandare l'azione",
+        "Può sembrare distaccato",
+        "Può perdere traccia delle scadenze e dell'amministratore"
+      ],
+      "work": "Fai meglio con problemi complessi e aperti e con la libertà di esplorarli.",
+      "relationships": "Mostri attenzione condividendo idee e rispettando l'indipendenza; ricordati di esprimere anche i sentimenti.",
+      "tips": [
+        "Stabilisci una scadenza e una prima versione approssimativa per la tua prossima idea",
+        "Chiedi a qualcuno come è andata la giornata e ascolta",
+        "Automatizza o pianifica l'amministratore che dimentichi sempre"
+      ]
+    },
+    "ESTP": {
+      "name": "L'agente in rapido movimento",
+      "tagline": "Energico, diretto e attento all'azione.",
+      "summary": "Agisci per primo e ti adegui man mano che procedi, e sei bravo a leggere una stanza e a cogliere le occasioni. Ti annoi le lunghe riunioni e la teoria.",
+      "strengths": [
+        "Decisivo e rapido nell'agire",
+        "Calma nelle situazioni in rapido cambiamento",
+        "Persuasivo e facile con cui parlare"
+      ],
+      "growth": [
+        "Può affrettare i dettagli e le conseguenze a lungo termine",
+        "Può diventare irrequieto con la routine",
+        "Può essere impaziente con le persone più lente"
+      ],
+      "work": "Cresci dove c'è azione, varietà e feedback immediato.",
+      "relationships": "Sei divertente, generoso e pronto a tutto; rallenta anche per le conversazioni più profonde.",
+      "tips": [
+        "Fai una pausa per un giorno prima di prendere grandi decisioni impulsive",
+        "Finisci una cosa che hai iniziato prima di passare a quella successiva",
+        "Chiedi a una persona più tranquilla cosa pensa prima di decidere"
+      ]
+    },
+    "ESFP": {
+      "name": "La scintilla luminosa",
+      "tagline": "Spontaneo, caloroso e vive il momento.",
+      "summary": "Porti energia e calore nella stanza e aiuti le persone a sentirsi a proprio agio. Impari meglio provando le cose e preferisci le esperienze alle teorie.",
+      "strengths": [
+        "Entusiasta e incoraggiante",
+        "Praticamente utile per le persone intorno a te",
+        "Si adatta rapidamente al cambiamento"
+      ],
+      "growth": [
+        "Può evitare il conflitto per mantenere la pace",
+        "Può avere difficoltà con la pianificazione a lungo termine",
+        "Puoi dedicare troppo tempo agli altri"
+      ],
+      "work": "I tuoi risultati migliori si svolgono in un lavoro attivo e a contatto con le persone, in cui vedi subito i risultati.",
+      "relationships": "Sei affettuoso e presente: fai sentire bene i giorni ordinari.",
+      "tips": [
+        "Risparmia o pianifica una cosa che desideri veramente",
+        "Sollevare un piccolo problema mentre è ancora piccolo",
+        "Tieni un'ora alla settimana solo per te"
+      ]
+    },
+    "ENFP": {
+      "name": "L'idea iniziale",
+      "tagline": "Curioso, caloroso e pieno di possibilità.",
+      "summary": "Vedi schemi e potenziale ovunque e porti una scintilla a persone e progetti. Ami iniziare le cose e hai bisogno di aiuto per finirle.",
+      "strengths": [
+        "Creativo e costantemente curioso",
+        "Cordiale e veloce nel connettersi con le persone",
+        "Vede le possibilità che gli altri perdono"
+      ],
+      "growth": [
+        "Puoi iniziare più di quanto finisci",
+        "Può subire battute d'arresto sul personale",
+        "Può perdere interesse una volta che la novità svanisce"
+      ],
+      "work": "Fiorisci con varietà, persone e risoluzione creativa dei problemi; la routine ti prosciuga velocemente.",
+      "relationships": "Desideri una connessione profonda e genuina e sei affettuoso e attento: lascia spazio anche ai tuoi bisogni.",
+      "tips": [
+        "Mantieni al massimo due progetti attivi alla volta",
+        "Finisci una piccola cosa prima di iniziare quella successiva",
+        "Blocca 20 minuti a settimana per rivedere ciò che conta"
+      ]
+    },
+    "ENTP": {
+      "name": "Il dibattitore acuto",
+      "tagline": "Inventivo, arguto e ama le sfide.",
+      "summary": "Ti piace testare idee, discutere entrambe le parti e trovare modi più intelligenti per fare le cose. Individui rapidamente i problemi e ti godi il gioco del pensiero.",
+      "strengths": [
+        "Pensatore veloce e originale",
+        "Fiducioso nei dibattiti e nel brainstorming",
+        "Bravo a individuare i difetti nei piani"
+      ],
+      "growth": [
+        "Può discutere per il bene di vincere",
+        "Potrebbe abbandonare i progetti una volta diventati routine",
+        "Può sembrare insensibile"
+      ],
+      "work": "Cresci dove c'è sfida, cambiamento e spazio per sperimentare.",
+      "relationships": "Mostri coinvolgimento attraverso la discussione; hai bisogno di persone che possano respingere e riderci sopra.",
+      "tips": [
+        "Chiedi \"è utile adesso?\" prima di offrire una critica",
+        "Porta un'idea fino alla fine",
+        "Controlla come il tuo tono arriva alle persone più tranquille"
+      ]
+    },
+    "ESTJ": {
+      "name": "Il responsabile della presa in carico",
+      "tagline": "Organizzato, diretto e porta a termine le cose.",
+      "summary": "Ti piacciono gli obiettivi chiari, i ruoli chiari e le decisioni che fanno avanzare le cose. Sei affidabile e non hai paura di guidare quando gli altri esitano.",
+      "strengths": [
+        "Organizzato e deciso",
+        "Forte senso di responsabilità",
+        "Bravo a stabilire standard e a rispettarli"
+      ],
+      "growth": [
+        "Può essere inflessibile riguardo al \"modo giusto\"",
+        "Potrebbe dimenticare di chiedere alle persone cosa pensano dei cambiamenti",
+        "Può assumere troppo controllo"
+      ],
+      "work": "Fai meglio dove ci sono obiettivi chiari, autorità e risultati misurabili.",
+      "relationships": "Mostri attenzione presentandoti e sistemando le cose; a volte le persone vogliono ascolto, non soluzioni.",
+      "tips": [
+        "Chiedi un'alternativa prima di decidere",
+        "Ascolta i sentimenti e i fatti in un disaccordo",
+        "Delega completamente un compito e resisti al controllo di ogni dettaglio"
+      ]
+    },
+    "ESFJ": {
+      "name": "L'ospite caloroso",
+      "tagline": "Premuroso, socievole e affidabile.",
+      "summary": "Sei sintonizzato con le altre persone, ti piace essere utile e ti piacciono i piani che rendono tutti felici. Apprezzi l'appartenenza e l'armonia.",
+      "strengths": [
+        "Caldo, accogliente e facile da fidarsi",
+        "Organizzato e affidabile",
+        "Bravo a riunire le persone"
+      ],
+      "growth": [
+        "Potrebbe interessarsi troppo di ciò che pensano gli altri",
+        "Può evitare il conflitto finché non fa male",
+        "Può impegnarsi eccessivamente per aiutare gli altri"
+      ],
+      "work": "Ti comporti bene in ambienti organizzati e rivolti alle persone, dove la tua cura è apprezzata.",
+      "relationships": "Sei generoso e attento, e spesso sei quello che tiene tutti in contatto.",
+      "tips": [
+        "Di' no a una richiesta a settimana per proteggere il tuo tempo",
+        "Chiedi quello che vuoi prima di chiedere cosa penseranno gli altri",
+        "Lascia che qualcuno ti aiuti, tanto per cambiare"
+      ]
+    },
+    "ENFJ": {
+      "name": "La guida incoraggiante",
+      "tagline": "Cordiale, motivato e incentrato sulle persone.",
+      "summary": "Noti il ​​potenziale delle persone e naturalmente ti fai avanti per guidarle e incoraggiarle. Ti interessa l'armonia e fare qualcosa di significativo insieme.",
+      "strengths": [
+        "Empatico e stimolante",
+        "Organizzatore naturale di persone e di progetti",
+        "Bravo a dare feedback che aiutano"
+      ],
+      "growth": [
+        "Può farsi carico dei problemi degli altri come se fossero propri",
+        "Può essere ferito dalle critiche o dai conflitti",
+        "Può evitare decisioni che deludono le persone"
+      ],
+      "work": "Cresci dove fai crescere le persone e muovi una squadra verso qualcosa di significativo.",
+      "relationships": "Dai generosamente e desideri una profonda lealtà; lascia che anche gli altri si presentino per te.",
+      "tips": [
+        "Controlla la tua energia prima di aggiustare quella di qualcun altro",
+        "Di' la cosa difficile con gentilezza invece di rimandarla",
+        "Accetta aiuto senza sentire di dover qualcosa in cambio"
+      ]
+    },
+    "ENTJ": {
+      "name": "Il leader decisivo",
+      "tagline": "Audace, strategico e orientato agli obiettivi.",
+      "summary": "Vedi cosa deve accadere e ti piace convincere gli altri a muoversi con te. Sei fiducioso nelle decisioni e impaziente per il tempo sprecato.",
+      "strengths": [
+        "Strategico e decisivo",
+        "Fiducioso sotto pressione",
+        "Bravo a trasformare i piani in risultati"
+      ],
+      "growth": [
+        "Può sembrare dominante",
+        "Può trascurare i sentimenti e il burnout, i tuoi e quelli degli altri",
+        "Può essere impaziente con i processi più lenti"
+      ],
+      "work": "Fai meglio dove puoi guidare, fissare obiettivi ambiziosi ed essere misurato in base ai risultati.",
+      "relationships": "Mostri attenzione assumendoti la responsabilità e risolvendo le cose; lasciare spazio a conversazioni che non riguardano i risultati.",
+      "tips": [
+        "Chiedi \"cosa mi sto perdendo?\" prima di promuovere il tuo piano",
+        "Pianifica i tempi di inattività che non annullerai",
+        "Fornisci un feedback focalizzato sulla crescita della persona, non sul suo errore"
+      ]
+    }
+  }
+}

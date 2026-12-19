@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Karriere-Fit-Test",
+  "navTitle": "Karrierefit",
+  "tagline": "Finden Sie den Beruf, der tatsächlich zu Ihnen passt",
+  "metaDescription": "Kostenloser Karriere-Eignungstest mit 56 Fragen unter Verwendung der Big-Five-Persönlichkeit und RIASEC-Interessen. Sehen Sie sich Ihr Top-Karriere-Match kostenlos an; Schalten Sie den vollständigen Bericht für 9,90 $ frei.",
+  "resultLabel": "Dein Top-Match",
+  "resultMeta": "Holland-Code (Interessen)",
+  "barsTitle": "Ihre Noten",
+  "disclaimer": "Dieser Bericht ist ein Selbstreflexionstool, das auf Ihren eigenen Antworten basiert. Es handelt sich nicht um eine psychologische Diagnose und ein Match-Score ist kein Versprechen auf beruflichen Erfolg.",
+  "locked": [
+    "Die 3 besten Rollenspiele im Detail",
+    "Ihre Stärken und Lücken für jede Rolle",
+    "Ein 90-Tage-Aktionsplan",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Sollten Sie den Job wechseln – oder bleiben? Der Career Fit Test kombiniert ein Big-Five-Persönlichkeitsprofil mit einer RIASEC-Interessenanalyse, um zu zeigen, welche Arten von Arbeit zu Ihrer tatsächlichen Denk- und Arbeitsweise passen.",
+    "Sie beantworten 56 kurze Fragen, sehen Ihr Top-Karriere-Match kostenlos und können den vollständigen Bericht mit Ihren Top-3-Rollen, zu schließenden Lücken und einem 90-Tage-Aktionsplan für 9,90 $ freischalten – einmalig, kein Abonnement."
+  ],
+  "highlights": [
+    "Persönlichkeit: Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und emotionale Reaktivität, aus gemeinfreien IPIP Big Five-Elementen",
+    "Interessen: sechs RIASEC-Bereiche – realistisch, investigativ, künstlerisch, sozial, unternehmungslustig und konventionell",
+    "Match-Scores für 26 Rollen in den Bereichen Technik, Gesundheitswesen, Bildung, Wirtschaft, Recht und kreative Arbeit",
+    "Ein Holland-Code (drei Buchstaben) und Ihre Top-Rolle ist frei"
+  ],
+  "faq": [
+    {
+      "q": "Ist das ein echter psychologischer Test?",
+      "a": "Es verwendet gemeinfreie IPIP Big Five-Elemente und ein einfaches Matching-Modell, das vom RIASEC-Framework inspiriert ist. Es handelt sich um ein Instrument zur Selbstreflexion, nicht um eine klinische Beurteilung oder eine Arbeitsplatzgarantie."
+    },
+    {
+      "q": "Wie lange dauert es?",
+      "a": "Ungefähr 8 Minuten. 56 Fragen, eine pro Bildschirm, und Sie können jederzeit zurückgehen."
+    },
+    {
+      "q": "Werden jedes Mal die gleichen Fragen gestellt?",
+      "a": "Nein. Bei jedem Besuch wird ein neuer Satz an Persönlichkeits- und Interessengegenständen gezogen und die Reihenfolge neu gemischt, sodass der Test aktuell bleibt, wenn Sie ihn wiederholen."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihre Punktebalken, Ihr Holland-Code und Ihr Top-Karriere-Match. Bezahlt (9,90 $, einmalig): Top-3-Rollen im Detail, Lücken und ein 90-Tage-Plan."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft. Die Bezahlung erfolgt über Creem."
+    },
+    {
+      "q": "Kann ich eine Rückerstattung erhalten?",
+      "a": "Wenn der Bericht nicht geladen wird oder etwas kaputt ist, wenden Sie sich an support@elwyn.app und wir werden das Problem beheben. Einzelheiten finden Sie auf der Seite „Bedingungen“."
+    }
+  ]
+}

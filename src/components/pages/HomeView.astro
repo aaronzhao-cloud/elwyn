@@ -1,0 +1,159 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Note from '~/components/widgets/Note.astro';
+import Features from '~/components/widgets/Features.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import { TESTS } from '~/data/tests/index';
+import { getLocalizedTest } from '~/data/tests/localized';
+import { localePath, type SiteLang } from '~/i18n/config';
+import { getMessages } from '~/i18n/messages/index';
+import { formatPrice, questionsPerSession, fmt } from '~/utils/quizBank';
+
+export interface Props {
+  lang?: SiteLang;
+}
+
+const { lang = 'en' } = Astro.props;
+const m = getMessages(lang);
+const p = (path: string) => localePath(lang, path);
+const tests = TESTS.map((t) => getLocalizedTest(t.slug, lang) ?? t);
+
+const metadata = {
+  title: m.meta.siteTitle,
+  ignoreTitleTemplate: true,
+  description: m.meta.siteDescription,
+};
+
+const featureIcons = ['tabler:eye', 'tabler:message-circle', 'tabler:receipt', 'tabler:shield-check'];
+
+const homeSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Elwyn',
+    url: `https://elwyn.app${p('/')}`,
+    inLanguage: lang,
+    description: m.meta.siteDescription,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Elwyn',
+    url: 'https://elwyn.app',
+    email: 'support@elwyn.app',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: m.home.testsHeading,
+    itemListElement: tests.map((t, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: t.title,
+      url: `https://elwyn.app${p(`/tests/${t.slug}/`)}`,
+    })),
+  },
+];
+---
+
+<PageLayout metadata={metadata} language={lang} path="/" alternates>
+  <StructuredData slot="head" schema={homeSchema} />
+
+  <Hero
+    badge={m.home.heroBadge}
+    tagline={m.home.heroTagline}
+    actions={[
+      { variant: 'primary', text: m.home.browseAll, href: p('/tests/'), icon: 'tabler:arrow-right' },
+      { text: m.home.careerFit, href: p('/quiz/career-fit/') },
+    ]}
+  >
+    <Fragment slot="title">
+      {m.home.heroTitleA}<br />
+      <span class="text-accent dark:text-white">{m.home.heroTitleB}</span>
+    </Fragment>
+    <Fragment slot="subtitle">{m.home.heroSubtitle}</Fragment>
+  </Hero>
+
+  <Note title={m.home.noteTitle} description={m.home.noteDesc} />
+
+  <section id="tests" class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+    <div class="mb-8 max-w-2xl">
+      <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">{m.home.testsEyebrow}</p>
+      <h2 class="mb-3 text-3xl font-bold font-heading md:text-4xl">{m.home.testsHeading}</h2>
+      <p class="text-lg text-muted">{m.home.testsIntro}</p>
+    </div>
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {
+        tests.map((t) => (
+          <article class="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-900">
+            <h3 class="text-lg font-bold font-heading">
+              <a class="hover:text-primary" href={p(`/tests/${t.slug}/`)}>
+                {t.title}
+              </a>
+            </h3>
+            <p class="mt-2 flex-1 text-sm text-muted">{t.tagline}</p>
+            <p class="mt-4 text-xs text-muted">
+              {fmt(m.common.questionsLine, {
+                n: questionsPerSession(t),
+                min: t.minutes,
+                price: formatPrice(t.priceUsd),
+              })}
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <a class="btn btn-primary text-sm" href={p(`/quiz/${t.slug}/`)}>
+                {m.common.startFree}
+              </a>
+              <a class="btn btn-secondary text-sm" href={p(`/tests/${t.slug}/`)}>
+                {m.common.details}
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <Features
+    id="what-you-get"
+    tagline={m.home.whyTagline}
+    title={m.home.whyTitle}
+    subtitle={m.home.whySubtitle}
+    columns={2}
+    items={m.home.features.map((f, i) => ({
+      title: f.title,
+      description: f.description,
+      icon: featureIcons[i] ?? 'tabler:check',
+    }))}
+  />
+
+  <Steps
+    id="how-it-works"
+    tagline={m.home.stepsTagline}
+    title={m.home.stepsTitle}
+    subtitle={m.home.stepsSubtitle}
+    items={m.home.steps.map((s) => ({ title: s.title, description: s.description }))}
+    callToAction={{ text: m.home.stepsCta, href: p('/tests/'), variant: 'primary' }}
+  />
+
+  <FAQs
+    id="faq"
+    tagline={m.home.faqTagline}
+    title={m.home.faqTitle}
+    columns={2}
+    items={m.home.faq.map((f) => ({ title: f.q, description: f.a }))}
+    schema
+  />
+
+  <CallToAction
+    title={m.home.ctaTitle}
+    subtitle={m.home.ctaSubtitle}
+    actions={[
+      { variant: 'primary', text: m.home.ctaBrowse, href: p('/tests/') },
+      { text: m.home.ctaHow, href: '#how-it-works' },
+    ]}
+  />
+</PageLayout>

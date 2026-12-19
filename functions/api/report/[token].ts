@@ -2,8 +2,9 @@ import { json, type PageContext, type SessionRow } from '../../_lib/http';
 import { rankRoles, type Scores } from '../../_lib/scoring';
 import { generateGenericReport, generateReport, type Report } from '../../_lib/report';
 import { buildPreview, type GenericReport, type GenericScores } from '../../_lib/engine';
-import { buildCareerPreview, testInfo } from '../../_lib/preview';
-import { getTest } from '../../../src/data/tests/index';
+import { buildCareerPreview, localizeRankedRoles, testInfo } from '../../_lib/preview';
+import { getLocalizedTest } from '../../../src/data/tests/localized';
+import { isSiteLang } from '../../../src/i18n/config';
 
 /** GET /api/report/:token — free preview when unpaid, full report when paid (generated on first view). */
 export async function onRequestGet({ params, env }: PageContext): Promise<Response> {
@@ -15,7 +16,9 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
   const row = await env.DB.prepare('SELECT * FROM quiz_sessions WHERE id = ?').bind(token).first<SessionRow>();
   if (!row) return json({ error: 'not_found' }, 404);
 
-  const test = getTest(row.test || 'career-fit');
+  const lang = isSiteLang(row.lang) ? row.lang : 'en';
+  // Localised definition for display; scoring still uses the English ids/dimensions.
+  const test = getLocalizedTest(row.test || 'career-fit', lang);
   if (!test) return json({ error: 'not_found' }, 404);
   const info = testInfo(test);
 
@@ -26,11 +29,11 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
     } catch {
       return json({ error: 'not_found' }, 404);
     }
-    const ranked = rankRoles(scores);
-    const preview = buildCareerPreview(scores, ranked);
+    const ranked = localizeRankedRoles(rankRoles(scores), lang);
+    const preview = buildCareerPreview(scores, ranked, lang);
 
     if (!row.paid) {
-      return json({ token, paid: false, test: info, preview });
+      return json({ token, paid: false, lang, test: info, preview });
     }
 
     let report: Report | null = null;
@@ -42,7 +45,7 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
       }
     }
     if (!report) {
-      const gen = await generateReport(env, scores, ranked);
+      const gen = await generateReport(env, scores, ranked, lang);
       report = gen.report;
       await env.DB.prepare('UPDATE quiz_sessions SET report = ?, report_model = ? WHERE id = ?')
         .bind(JSON.stringify(report), gen.model, token)
@@ -52,6 +55,7 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
     return json({
       token,
       paid: true,
+      lang,
       test: info,
       preview,
       scores,
@@ -73,7 +77,7 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
   const preview = buildPreview(test, scores);
 
   if (!row.paid) {
-    return json({ token, paid: false, test: info, preview });
+    return json({ token, paid: false, lang, test: info, preview });
   }
 
   let report: GenericReport | null = null;
@@ -85,12 +89,12 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
     }
   }
   if (!report) {
-    const gen = await generateGenericReport(env, test, scores);
+    const gen = await generateGenericReport(env, test, scores, lang);
     report = gen.report;
     await env.DB.prepare('UPDATE quiz_sessions SET report = ?, report_model = ? WHERE id = ?')
       .bind(JSON.stringify(report), gen.model, token)
       .run();
   }
 
-  return json({ token, paid: true, test: info, preview, scores, report });
+  return json({ token, paid: true, lang, test: info, preview, scores, report });
 }

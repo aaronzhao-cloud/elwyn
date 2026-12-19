@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Prueba de lenguaje de amor",
+  "navTitle": "Lenguajes del amor",
+  "tagline": "Descubre cómo te sientes más amado y cuidado",
+  "metaDescription": "Test gratuito de lenguaje del amor de 30 preguntas para parejas y citas. Encuentre su mejor manera de sentirse amado y luego desbloquee la guía de relaciones completa por $9,90.",
+  "resultLabel": "Tu mejor manera de sentirte amado",
+  "resultMeta": "Una de las seis preferencias amorosas.",
+  "barsTitle": "Tus seis preferencias",
+  "disclaimer": "Este informe es una guía de autorreflexión para comprender sus preferencias en las relaciones cercanas. No es un diagnóstico ni un veredicto de relación.",
+  "locked": [
+    "Tus preferencias amorosas primarias y secundarias",
+    "Qué te hace sentir amado y qué te agota silenciosamente",
+    "Cómo pedir lo que necesitas sin parecer exigente",
+    "Qué regalar a una pareja con un estilo diferente",
+    "Un PDF limpio que puedes conservar"
+  ],
+  "intro": [
+    "Las personas se sienten amadas de diferentes maneras: algunas necesitan palabras, otras necesitan tiempo, otras necesitan ayuda con los platos. Esta prueba de 30 preguntas mide seis preferencias: desde palabras alentadoras y tiempo concentrado hasta obsequios reflexivos, ayuda práctica, cercanía cálida y crecimiento compartido.",
+    "Vea su estilo de amor principal gratis. Desbloquea la guía completa por $9.90 para comprender tu estilo secundario, lo que te agota y cómo pedir lo que necesitas, ya sea que estés saliendo o casado."
+  ],
+  "highlights": [
+    "Palabras alentadoras: elogios, aprecio y elogios honestos.",
+    "Tiempo concentrado: atención total sin un teléfono en la mano",
+    "Fichas pensadas: pequeños obsequios que muestran que alguien recuerda",
+    "Ayuda práctica: alguien que le hará el día más fácil",
+    "Cálida cercanía: un abrazo, una mano, consuelo físico",
+    "Crecimiento compartido: un socio que respalda sus objetivos y su crecimiento"
+  ],
+  "faq": [
+    {
+      "q": "¿Se trata de 'Los 5 lenguajes del amor'?",
+      "a": "No. Esta es una prueba independiente con seis áreas de preferencia y nuestras propias preguntas. No está afiliado a ningún libro ni evaluación de marca registrada."
+    },
+    {
+      "q": "¿Pueden las parejas tomarlo juntas?",
+      "a": "Sí, esa es una de las mejores formas de utilizarlo. Tómelo por separado, luego compare sus estilos principales y hable sobre lo que cada uno de ustedes necesita más."
+    },
+    {
+      "q": "¿Qué es gratis y qué es de pago?",
+      "a": "Gratis: tu mejor estilo de amor y tus seis barras de puntuación. Pagado ($9,90, una vez): la guía completa con tu estilo secundario, lo que te agota, cómo preguntar según tus necesidades y consejos de compatibilidad."
+    },
+    {
+      "q": "¿Necesito una cuenta o un correo electrónico?",
+      "a": "No se necesita cuenta. Sus respuestas están vinculadas a un enlace de informe privado y Creem se encarga del pago."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Palabras de aliento"
+    },
+    {
+      "key": "time",
+      "name": "tiempo enfocado"
+    },
+    {
+      "key": "tokens",
+      "name": "Fichas reflexivas"
+    },
+    {
+      "key": "help",
+      "name": "Ayuda práctica"
+    },
+    {
+      "key": "closeness",
+      "name": "Cálida cercanía"
+    },
+    {
+      "key": "growth",
+      "name": "Crecimiento compartido"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Me siento más atendido cuando alguien me dice que está orgulloso de mí."
+    },
+    {
+      "id": "w2",
+      "text": "Un cumplido sincero puede alegrarme el día entero."
+    },
+    {
+      "id": "w3",
+      "text": "Necesito escuchar \"te amo\" o \"te aprecio\", no simplemente asumirlo."
+    },
+    {
+      "id": "w4",
+      "text": "Las palabras hirientes permanecen conmigo por mucho tiempo."
+    },
+    {
+      "id": "w5",
+      "text": "Cuando alguien me agradece por algo pequeño, me siento realmente visto."
+    },
+    {
+      "id": "t1",
+      "text": "Una cena tranquila y sin teléfono significa más para mí que un regalo caro."
+    },
+    {
+      "id": "t2",
+      "text": "Me siento amado cuando alguien me brinda toda su atención."
+    },
+    {
+      "id": "t3",
+      "text": "Aprovecho al máximo el tiempo que pasamos juntos cuando estamos solo nosotros dos."
+    },
+    {
+      "id": "t4",
+      "text": "Los planes cancelados me duelen más de lo que la gente cree."
+    },
+    {
+      "id": "t5",
+      "text": "Un paseo y una conversación real es mi idea de una velada perfecta."
+    },
+    {
+      "id": "g1",
+      "text": "Una pequeña sorpresa que demuestra que alguien recordó algo sobre mí significa mucho."
+    },
+    {
+      "id": "g2",
+      "text": "Guardo regalos, notas o recuerdos significativos durante años."
+    },
+    {
+      "id": "g3",
+      "text": "Cuando alguien me trae algo de un viaje, me siento atendido."
+    },
+    {
+      "id": "g4",
+      "text": "Un regalo bien pensado dice \"Te conozco\" más que uno caro."
+    },
+    {
+      "id": "g5",
+      "text": "Olvidar una fecha importante duele más de lo que normalmente dejo ver."
+    },
+    {
+      "id": "h1",
+      "text": "Me siento amado cuando alguien me ayuda con una tarea cuando estoy cansado u ocupado."
+    },
+    {
+      "id": "h2",
+      "text": "Las acciones significan más para mí que las palabras."
+    },
+    {
+      "id": "h3",
+      "text": "Cuando mi pareja realiza una tarea que no me gusta, me siento cuidada."
+    },
+    {
+      "id": "h4",
+      "text": "Significa mucho cuando alguien se da cuenta de que necesito ayuda y simplemente lo hace."
+    },
+    {
+      "id": "h5",
+      "text": "Me siento apoyado cuando alguien me hace el día más fácil sin que me lo pidan."
+    },
+    {
+      "id": "c1",
+      "text": "Me siento seguro y amado cuando alguien me toma de la mano o me abraza."
+    },
+    {
+      "id": "c2",
+      "text": "La comodidad física me calma más rápido que las palabras."
+    },
+    {
+      "id": "c3",
+      "text": "Me gusta estar cerca de la persona que amo mientras me relajo o veo algo."
+    },
+    {
+      "id": "c4",
+      "text": "Un cálido abrazo al final de un día duro marca una gran diferencia para mí."
+    },
+    {
+      "id": "c5",
+      "text": "Sentarme juntos me hace sentir conectado incluso sin hablar."
+    },
+    {
+      "id": "d1",
+      "text": "Me siento más amado cuando alguien me anima a crecer."
+    },
+    {
+      "id": "d2",
+      "text": "Quiero un socio que apoye mis objetivos y celebre mi progreso."
+    },
+    {
+      "id": "d3",
+      "text": "Alguien que escucha mis ideas y me reta a probar cosas nuevas me hace sentir valorada."
+    },
+    {
+      "id": "d4",
+      "text": "Me siento atendido cuando alguien se toma el tiempo para aprender sobre lo que me importa."
+    },
+    {
+      "id": "d5",
+      "text": "Las mejores relaciones me ayudan a convertirme en una mejor versión de mí mismo."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Palabras de aliento",
+      "tagline": "Te sientes amado cuando lo escuchas.",
+      "summary": "Los elogios, el aprecio y el aliento honesto aterrizarán profundamente en usted. Repetis palabras amables durante años, y también palabras hirientes.",
+      "strengths": [
+        "Notas el esfuerzo y dices gracias.",
+        "Eres bueno animando a la gente.",
+        "Te comunicas cálida y abiertamente."
+      ],
+      "growth": [
+        "Las palabras pueden permanecer contigo más tiempo del previsto",
+        "El silencio puede parecerte desaprobación.",
+        "Intenta no medir el amor sólo por lo que se dice en voz alta"
+      ],
+      "relationships": "Dile claramente a tu pareja: \"Necesito saber que me aprecias\". Pídales que sean específicos: lo que notaron, no sólo \"buen trabajo\".",
+      "tips": [
+        "Pide un cumplido específico a la semana.",
+        "Observe cuando las acciones muestran amor incluso si las palabras son silenciosas.",
+        "Inicie una conversación con un sincero agradecimiento."
+      ]
+    },
+    "time": {
+      "name": "Tiempo enfocado",
+      "tagline": "Te sientes amado cuando alguien te brinda toda su atención.",
+      "summary": "Una cena sin teléfono, una larga caminata, una conversación real: ahí es donde te sientes más valorado. Los planes cancelados y la escucha a medias duelen más de lo que la gente cree.",
+      "strengths": [
+        "Estás completamente presente con la gente.",
+        "Creas rituales compartidos significativos",
+        "escuchas profundamente"
+      ],
+      "growth": [
+        "Puedes sentirte no amado incluso cuando alguien lo intenta de otras maneras.",
+        "Las semanas ocupadas pueden hacerte sentir ignorado",
+        "Es posible que programe demasiado para compensar"
+      ],
+      "relationships": "Solicite un tiempo protegido (una cita semanal, una hora sin teléfono) y protéjalo en ambos sentidos.",
+      "tips": [
+        "Establece una hora recurrente sin teléfono con alguien que amas",
+        "Di \"Te extraño, ¿podemos tener tiempo real pronto?\" en lugar de esperar",
+        "Prueben a caminar juntos 20 minutos una vez a la semana."
+      ]
+    },
+    "tokens": {
+      "name": "Fichas reflexivas",
+      "tagline": "Te sientes amado cuando alguien te recuerda en pequeños detalles.",
+      "summary": "Una pequeña sorpresa, una nota, un recuerdo de un viaje: no se trata de dinero. Es una prueba de que alguien estaba pensando en ti cuando no estabas.",
+      "strengths": [
+        "Eres genial recordando lo que le gusta a la gente.",
+        "Eres pensativo con pequeños gestos.",
+        "Notas detalles sobre las personas que amas."
+      ],
+      "growth": [
+        "Puede que leas demasiado en una fecha olvidada",
+        "Podrías equiparar el gasto con el cuidado",
+        "Está bien decir lo que quieras en lugar de insinuar"
+      ],
+      "relationships": "Dile a tu pareja qué significa para ti el gesto: 'No es el precio, es que pensaste en mí'.",
+      "tips": [
+        "Mantén una breve lista de pequeñas cosas que te hacen feliz.",
+        "Pide notas o pequeñas sorpresas en lugar de dejar pistas",
+        "Haz una lista de los obsequios que la gente te da a ti también"
+      ]
+    },
+    "help": {
+      "name": "Ayuda práctica",
+      "tagline": "Te sientes amado cuando alguien te hace el día más fácil.",
+      "summary": "Se nota el esfuerzo. Que alguien te quite una tarea de encima, te ayude cuando estás cansado o te arregle algo sin que te lo pidan significa más que flores.",
+      "strengths": [
+        "Eres confiable y práctico.",
+        "Muestras amor haciendo",
+        "Aprecias el esfuerzo y el seguimiento."
+      ],
+      "growth": [
+        "Es posible que no notes palabras dulces mientras esperas acción.",
+        "Puede sentirse dado por sentado si la ayuda es unilateral",
+        "Pide ayuda antes de quemarte"
+      ],
+      "relationships": "Haga solicitudes específicas y amables: '¿Podrías encargarte de cenar los martes?' funciona mejor que \"Nunca ayudas\".",
+      "tips": [
+        "Solicite una tarea concreta esta semana",
+        "Gracias a la gente por el esfuerzo que se ve.",
+        "Di en voz alta que quieres apoyo antes de agotarte."
+      ]
+    },
+    "closeness": {
+      "name": "Cálida cercanía",
+      "tagline": "Te sientes amado a través del tacto y la presencia física.",
+      "summary": "Un abrazo, una mano, sentarse cerca en el sofá: la cercanía física te calma y te hace sentir seguro. La distancia, incluso en pequeñas dosis, puede parecer rechazo.",
+      "strengths": [
+        "Das consuelo de forma natural",
+        "Eres cariñoso y presente.",
+        "Calmas a la gente que te rodea"
+      ],
+      "growth": [
+        "Puedes sentirte rechazado cuando alguien no está de humor susceptible.",
+        "La distancia física puede parecer mayor de lo que es",
+        "Hablar abiertamente sobre las preferencias táctiles"
+      ],
+      "relationships": "Comparte lo que te gusta: un abrazo al llegar a casa, cogerte de la mano en un paseo. Pregúntale también si a tu pareja le gusta que la toquen.",
+      "tips": [
+        "Empieza el día con un abrazo de verdad.",
+        "Pide consuelo cuando lo necesites en lugar de sentirte deprimido",
+        "Comprueba las preferencias de tu pareja: el tacto debería ser bueno para ambos"
+      ]
+    },
+    "growth": {
+      "name": "Crecimiento compartido",
+      "tagline": "Te sientes amado cuando alguien quiere que te conviertas en tu mejor yo.",
+      "summary": "Apoyo para tus objetivos, curiosidad por tus ideas y un socio que crece junto a ti: eso es lo que te hace sentir valorado.",
+      "strengths": [
+        "Eres curioso y estás abierto a nuevas ideas.",
+        "Apoyas los objetivos de las personas.",
+        "Aportas impulso a las relaciones"
+      ],
+      "growth": [
+        "Puede sentirse estancado cuando una pareja no es ambiciosa",
+        "Intenta no convertir el amor en un proyecto.",
+        "Permita días de descanso para usted y los demás."
+      ],
+      "relationships": "Hable sobre metas y sueños con regularidad y haga espacio para celebrar los pequeños avances y las grandes victorias.",
+      "tips": [
+        "Comparte un objetivo que te entusiasme esta semana",
+        "Pregúntale a un compañero en qué están trabajando",
+        "Celebre en voz alta una pequeña victoria"
+      ]
+    }
+  }
+}

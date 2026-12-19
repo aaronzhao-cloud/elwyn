@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Test de style de pièce jointe",
+  "navTitle": "Style de pièce jointe",
+  "tagline": "Comprendre comment vous créez des liens dans des relations étroites",
+  "metaDescription": "Test gratuit de style d'attachement de 30 questions pour les couples, les rencontres et les amitiés. Découvrez votre schéma de sécurité, d'anxiété, d'évitement ou de peur, puis débloquez le guide complet pour 6,99 $.",
+  "resultLabel": "Votre style d'attachement",
+  "resultMeta": "Basé sur l’anxiété de proximité et l’évitement",
+  "barsTitle": "Vos deux scores",
+  "disclaimer": "Ce rapport est un guide d’autoréflexion et non un diagnostic ou un substitut à une thérapie. Si une relation ne vous semble pas sûre ou si vous vous sentez dépassé, contactez un professionnel qualifié.",
+  "locked": [
+    "À quoi ressemble votre style d’attachement dans les moments de tous les jours",
+    "Que faites-vous lorsque la proximité ou la distance vous semble difficile",
+    "Comment vous vous présentez dans les rencontres, les couples et les amitiés proches",
+    "Des gestes pratiques pour se sentir plus en sécurité",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "La façon dont vous vous connectez avec vos proches détermine beaucoup de choses : comment vous réagissez à une réponse tardive, la rapidité avec laquelle vous faites confiance et ce que vous faites lorsqu'une relation devient difficile. Ce test de 30 questions mesure deux choses : à quel point vous vous souciez de la proximité et à quel point vous évitez de vous appuyer sur les autres.",
+    "Ensemble, les deux scores vous placent dans l’un des quatre modèles d’attachement : sécurisant, anxieux, évitant ou craintif. Consultez votre modèle gratuitement, puis débloquez le guide complet pour 6,99 $."
+  ],
+  "highlights": [
+    "Anxiété de l'attachement : à quel point vous craignez de perdre votre intimité et votre approbation",
+    "Évitement de l’attachement : à quel point vous avez du mal à dépendre des autres",
+    "Votre style : Sécurisant, Anxieux, Évitant ou Craintif-évitant",
+    "Comment vos deux scores se combinent pour façonner les relations étroites au quotidien"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce adapté aux couples ?",
+      "a": "Oui. Il est écrit pour les relations étroites en général – les rencontres, les couples à long terme et les amitiés proches. Vous pouvez le prendre seul ; la comparaison des résultats avec un partenaire est facultative."
+    },
+    {
+      "q": "S'agit-il d'un test clinique ou d'un diagnostic ?",
+      "a": "Non. Il est inspiré de la recherche sur l’attachement et écrit pour l’autoréflexion quotidienne. Il ne diagnostique rien et ne remplace pas un thérapeute."
+    },
+    {
+      "q": "Mon style d’attachement peut-il changer ?",
+      "a": "Oui. Les modèles d’attachement s’apprennent et peuvent évoluer avec de nouvelles expériences, relations et efforts – votre résultat est un instantané du présent, pas une condamnation à perpétuité."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre style de pièce jointe et vos deux barres de score. Payant (6,99 $, une fois) : le guide complet avec les modèles, l'impact des relations et les étapes pratiques."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Anxiété de proximité"
+    },
+    {
+      "key": "avoidance",
+      "name": "Évitement de la proximité"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Je crains que les gens qui me sont chers ne se soucient pas de moi autant que je me soucie d'eux."
+    },
+    {
+      "id": "a2",
+      "text": "J'ai souvent besoin d'être rassuré sur le fait que mon partenaire ou mes amis proches veulent toujours de moi."
+    },
+    {
+      "id": "a3",
+      "text": "Je deviens anxieux quand quelqu'un que j'aime met beaucoup de temps à répondre."
+    },
+    {
+      "id": "a4",
+      "text": "J'ai parfois peur que mes proches partent."
+    },
+    {
+      "id": "a5",
+      "text": "Je remarque de petits changements dans le ton de quelqu'un et je crains que quelque chose ne va pas."
+    },
+    {
+      "id": "a6",
+      "text": "Lorsque les plans changent à court terme, j’ai peur que l’autre personne m’évite."
+    },
+    {
+      "id": "a7",
+      "text": "J'ai du mal à me calmer après un désaccord avec un proche."
+    },
+    {
+      "id": "a8",
+      "text": "Je réfléchis aux moyens d’empêcher les gens de se désintéresser de moi."
+    },
+    {
+      "id": "a9",
+      "text": "Je peux me sentir particulièrement dans le besoin lorsque je suis stressé."
+    },
+    {
+      "id": "a10",
+      "text": "Je crains d'être trop difficile à gérer pour les gens."
+    },
+    {
+      "id": "a11",
+      "text": "Je m’inquiète rarement de savoir si mes proches s’en soucient vraiment."
+    },
+    {
+      "id": "a12",
+      "text": "Quand quelqu’un est silencieux, je suppose généralement qu’il est simplement occupé."
+    },
+    {
+      "id": "a13",
+      "text": "Je reste calme lorsque je dois attendre un moment qu'un ami ou un partenaire réponde."
+    },
+    {
+      "id": "a14",
+      "text": "J'ai besoin de signes d'affection fréquents pour me sentir en sécurité."
+    },
+    {
+      "id": "a15",
+      "text": "Je teste parfois si quelqu'un s'en soucie toujours en se retirant ou en demandant des preuves."
+    },
+    {
+      "id": "v1",
+      "text": "Je préfère ne dépendre de personne, même des gens que j’aime."
+    },
+    {
+      "id": "v2",
+      "text": "Quand les choses se rapprochent trop, je ressens le besoin de reculer."
+    },
+    {
+      "id": "v3",
+      "text": "Il m'est difficile de parler de mes sentiments avec mes proches."
+    },
+    {
+      "id": "v4",
+      "text": "J'aime garder mes affaires personnelles pour moi."
+    },
+    {
+      "id": "v5",
+      "text": "Si quelqu’un demande plus de proximité que je ne le souhaite, je me sens mal à l’aise."
+    },
+    {
+      "id": "v6",
+      "text": "Je préfère régler les problèmes seul plutôt que de m'appuyer sur quelqu'un d'autre."
+    },
+    {
+      "id": "v7",
+      "text": "J'évite d'être le premier à dire « tu me manques » ou « j'ai besoin de toi »."
+    },
+    {
+      "id": "v8",
+      "text": "Je me sens mal à l’aise lorsqu’une relation devient trop sérieuse et trop rapide."
+    },
+    {
+      "id": "v9",
+      "text": "Quand je suis blessé, je m'éloigne plutôt que d'en parler."
+    },
+    {
+      "id": "v10",
+      "text": "Je garde les gens à distance pour ne pas me blesser."
+    },
+    {
+      "id": "v11",
+      "text": "Je trouve facile de compter sur mes proches."
+    },
+    {
+      "id": "v12",
+      "text": "Je suis à l'aise de partager mes inquiétudes avec un partenaire ou un ami proche."
+    },
+    {
+      "id": "v13",
+      "text": "Lorsque j’ai besoin de soutien, je le contacte sans trop d’hésitation."
+    },
+    {
+      "id": "v14",
+      "text": "J'ai pris du recul par rapport aux relations qui nécessitaient plus de proximité émotionnelle."
+    },
+    {
+      "id": "v15",
+      "text": "Je me sens en sécurité en étant ouvert sur ce que je ressens avec les gens que j'aime."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Sécurisé",
+      "tagline": "Confortable avec proximité et espace.",
+      "summary": "Il vous est assez facile de faire confiance aux gens et de leur demander ce dont vous avez besoin. Vous pouvez être proches sans vous perdre et passer du temps séparément sans craindre que la relation ne s'estompe.",
+      "strengths": [
+        "Vous communiquez directement vos besoins au lieu de faire allusion",
+        "Vous pouvez gérer les désaccords sans paniquer ni vous arrêter",
+        "Vous donnez et acceptez du soutien sans compter les points"
+      ],
+      "growth": [
+        "Ne présumez pas que tout le monde trouve la proximité aussi facile que vous.",
+        "Faites attention aux excès envers les partenaires qui ne sont pas prêts à vous rencontrer à mi-chemin",
+        "Continuez à vous enregistrer : la sécurité ne signifie pas que rien n'a jamais besoin d'être réparé."
+      ],
+      "relationships": "Vous construisez la confiance grâce à la cohérence et réparez rapidement après un conflit. Vous êtes souvent le point d’ancrage calme d’une relation.",
+      "tips": [
+        "Demandez à votre partenaire ce qui le fait se sentir en sécurité au lieu de deviner",
+        "Nommez un petit besoin cette semaine avant qu’il ne se transforme en une plainte plus importante",
+        "Gardez vos propres amitiés et intérêts vivants parallèlement à votre relation"
+      ]
+    },
+    "anxious": {
+      "name": "Anxieux",
+      "tagline": "Vous vous souciez profondément et craignez de perdre votre intimité.",
+      "summary": "Vous ressentez fortement les choses dans les relations étroites et remarquez rapidement de petits changements. Lorsque quelqu’un s’éloigne ou se tait, votre esprit comble le vide d’inquiétude – et vous pouvez tendre la main davantage, demander du réconfort ou avoir du mal à vous calmer.",
+      "strengths": [
+        "Profondément investi et attentif à la relation",
+        "Remarquable rapidement quand quelque chose ne va pas",
+        "Généreux d'affection et d'effort"
+      ],
+      "growth": [
+        "Les petits silences ne sont pas toujours un signe d’avertissement",
+        "La recherche de réconfort peut éloigner les gens si cela devient un test",
+        "Votre valeur n'est pas déterminée par l'humeur de quelqu'un d'autre"
+      ],
+      "relationships": "Vous voulez vous sentir choisi et vous vous présentez pleinement lorsque vous le faites. Une communication claire et régulière sur vos besoins vous aide à régler bien plus que des conseils ou des tests.",
+      "tips": [
+        "Avant de réagir à une réponse lente, attendez 20 minutes et faites quelque chose qui retient votre attention",
+        "Demandez directement ce dont vous avez besoin (« Un SMS rapide m'aide à m'installer ») au lieu de tester",
+        "Lorsque vous ressentez le besoin de vous retirer ou de poursuivre, notez d'abord ce sentiment."
+      ]
+    },
+    "avoidant": {
+      "name": "Évitant",
+      "tagline": "Vous valorisez l’indépendance et gardez vos sentiments près de votre poitrine.",
+      "summary": "Vous avez l’habitude de gérer les choses seul et vous vous sentez plus à l’aise lorsque vous avez de l’espace pour respirer. Lorsqu’une relation demande plus de proximité ou d’émotion, votre instinct est de prendre du recul plutôt que de vous pencher.",
+      "strengths": [
+        "Calme et capable sous pression",
+        "Respectueux de l'indépendance des autres",
+        "Résout les problèmes sans créer de drame"
+      ],
+      "growth": [
+        "S'éloigner peut donner l'impression que vous ne vous en souciez pas",
+        "Exprimer ses sentiments est une compétence – cela devient plus facile avec la pratique",
+        "L'indépendance n'est pas la même chose que ne jamais avoir besoin de personne"
+      ],
+      "relationships": "Vous faites preuve d’attention par votre fiabilité et votre aide pratique. Laisser entrer un peu les gens – en commençant par de petits sentiments – crée la proximité que vous souhaitez peut-être tranquillement.",
+      "tips": [
+        "Partagez un sentiment honnête par jour avec quelqu'un en qui vous avez confiance",
+        "Lorsque vous avez besoin d'espace, dites \"J'ai besoin d'une heure, je ne suis pas contrarié\" au lieu de simplement me taire.",
+        "Remarquez l’envie de vous retirer et de rester dans la pièce pendant une minute supplémentaire"
+      ]
+    },
+    "fearful": {
+      "name": "Peur-évitant",
+      "tagline": "Vous avez envie de proximité et ressentez en même temps le besoin de vous protéger.",
+      "summary": "Vous avez soif d’une connexion profonde, mais lorsqu’elle se rapproche, vous ressentez une forte envie de vous protéger. Cela peut ressembler à une arrivée chaude puis à un retrait – vouloir être rassuré et avoir ensuite du mal à lui faire confiance.",
+      "strengths": [
+        "Profondément attentionné et sensible aux autres",
+        "Forte conscience que quelque chose ne va pas",
+        "Capable d’une réelle croissance une fois que vous vous sentez en sécurité"
+      ],
+      "growth": [
+        "Le push-pull peut être déroutant pour vous et vos proches",
+        "Une confiance rapide suivie d'une distance soudaine vaut la peine de ralentir",
+        "Une vieille blessure peut parler plus fort que le moment présent"
+      ],
+      "relationships": "Vous réussissez mieux avec des personnes patientes et prévisibles et des accords clairs. Parler à haute voix de votre modèle push-pull réduit sa puissance d’un cran.",
+      "tips": [
+        "Dites à quelqu'un en qui vous avez confiance : « Parfois, je m'éloigne alors que je veux vraiment être proche »",
+        "Lorsque vous ressentez le besoin de vous retirer, dites-le et convenez d'une heure d'enregistrement.",
+        "Obtenez le soutien d'un thérapeute ou d'un conseiller si d'anciennes expériences continuent de se répéter"
+      ]
+    }
+  }
+}

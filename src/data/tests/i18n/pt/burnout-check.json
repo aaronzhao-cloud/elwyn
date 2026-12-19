@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Autoavaliação de esgotamento e estresse",
+  "navTitle": "Verificação de esgotamento",
+  "tagline": "Veja se o estresse no trabalho está começando a desgastar você",
+  "metaDescription": "Autoavaliação gratuita de esgotamento e estresse de 24 perguntas. Veja seu nível de risco gratuitamente e, em seguida, desbloqueie etapas práticas de recuperação e conselhos sobre limites por US$ 6,90.",
+  "resultLabel": "Seu nível de risco de esgotamento",
+  "resultMeta": "Baseado na exaustão, desapego e sentimento de realização",
+  "barsTitle": "Suas três pontuações",
+  "disclaimer": "Esta é uma autoverificação, não um diagnóstico médico ou psicológico. Se você se sentir persistentemente desesperado, incapaz de lidar com a situação ou tiver pensamentos de automutilação, entre em contato imediatamente com um médico, um profissional de saúde mental qualificado ou com o serviço de emergência local.",
+  "locked": [
+    "Qual área está desgastando você: cansaço, desapego ou perda de confiança",
+    "O que suas pontuações significam em inglês simples",
+    "Pequenas etapas de recuperação que você pode iniciar esta semana",
+    "Como estabelecer limites sem queimar pontes",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "Sentir-se cansado é normal. Sentir-se cansado, desligado e como se nada do que você fizesse importasse – por semanas – é um sinal de que seu estresse não está sendo aliviado. Esta autoavaliação de 24 perguntas analisa três sinais: exaustão, desapego e menor sensação de realização.",
+    "Seu nível de risco é gratuito. Desbloqueie o guia completo por US$ 6,90 para ter uma ideia clara de qual área precisa de atenção primeiro e etapas práticas para recuperação."
+  ],
+  "highlights": [
+    "Exaustão – sentir-se esgotado e vazio",
+    "Desapego - tornando-se cínico, desconectado ou seguindo em frente",
+    "Baixo senso de realização – duvidando do seu trabalho e progresso",
+    "Um nível de risco em linguagem simples: baixo, moderado ou alto"
+  ],
+  "faq": [
+    {
+      "q": "Este é um diagnóstico médico ou psicológico?",
+      "a": "Não. É uma autoverificação apenas para reflexão. Se você estiver com dificuldades, entre em contato com um médico ou profissional de saúde mental."
+    },
+    {
+      "q": "Isso é baseado em uma escala de esgotamento protegida por direitos autorais?",
+      "a": "Não. Todas as declarações são nossas e foram escritas para esta autoverificação. As três áreas – exaustão, desapego e realização – são dimensões comumente discutidas do esgotamento."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Gratuito: seu nível de risco geral e três barras de pontuação. Pago ($ 6,90, uma vez): o guia completo com o significado de sua pontuação e etapas práticas de recuperação."
+    },
+    {
+      "q": "Uma pontuação alta é motivo para pânico?",
+      "a": "Não. É um estímulo para levar seu estresse a sério e fazer mudanças – muitas vezes com o apoio de pessoas ao seu redor ou de um profissional."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Exaustão"
+    },
+    {
+      "key": "detachment",
+      "name": "Desapego"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Confiança perdida"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Sinto-me emocionalmente esgotado quando termino o trabalho."
+    },
+    {
+      "id": "x2",
+      "text": "Acordo cansado mesmo depois de uma noite inteira de sono."
+    },
+    {
+      "id": "x3",
+      "text": "Acho difícil recuperar minha energia durante o tempo livre."
+    },
+    {
+      "id": "x4",
+      "text": "Sinto-me exausto antes mesmo de começar o dia de trabalho."
+    },
+    {
+      "id": "x5",
+      "text": "Pequenas tarefas parecem muito mais pesadas do que costumavam ser."
+    },
+    {
+      "id": "x6",
+      "text": "Muitas vezes me sinto fisicamente desgastado no final da semana."
+    },
+    {
+      "id": "x7",
+      "text": "Tenho menos paciência com as pessoas do que antes."
+    },
+    {
+      "id": "x8",
+      "text": "Sinto que estou vazio na maioria dos dias."
+    },
+    {
+      "id": "d1",
+      "text": "Tornei-me mais cínico em relação ao meu trabalho."
+    },
+    {
+      "id": "d2",
+      "text": "Eu me importo menos com o resultado do meu trabalho do que antes."
+    },
+    {
+      "id": "d3",
+      "text": "Eu me pego seguindo os movimentos."
+    },
+    {
+      "id": "d4",
+      "text": "Duvido que meu trabalho faça diferença."
+    },
+    {
+      "id": "d5",
+      "text": "Evito ao máximo pensar no trabalho."
+    },
+    {
+      "id": "d6",
+      "text": "Sinto-me desconectado das pessoas com quem trabalho."
+    },
+    {
+      "id": "d7",
+      "text": "Tenho dificuldade em me interessar pelas minhas tarefas."
+    },
+    {
+      "id": "d8",
+      "text": "Faço o mínimo e desligo assim que posso."
+    },
+    {
+      "id": "i1",
+      "text": "Sinto que não estou realizando nada significativo."
+    },
+    {
+      "id": "i2",
+      "text": "Eu luto para ver meu próprio progresso ou conquistas."
+    },
+    {
+      "id": "i3",
+      "text": "Sinto-me ineficaz na resolução dos problemas que enfrento no trabalho."
+    },
+    {
+      "id": "i4",
+      "text": "Duvido da minha capacidade de fazer bem o meu trabalho."
+    },
+    {
+      "id": "i5",
+      "text": "Sinto que perdi a confiança nas habilidades que já tive."
+    },
+    {
+      "id": "i6",
+      "text": "Sinto que nada que eu faça fará diferença."
+    },
+    {
+      "id": "i7",
+      "text": "Acho mais difícil lidar com problemas no trabalho do que antes."
+    },
+    {
+      "id": "i8",
+      "text": "Sinto-me decepcionado com o que conquistei."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Equilibrado",
+      "tagline": "Seus níveis de estresse parecem controláveis agora.",
+      "summary": "Você tem dias cansados ​​como todo mundo, mas se recupera e ainda se sente conectado ao que faz. Seu risco de esgotamento parece baixo no momento.",
+      "strengths": [
+        "Você se recupera bem durante o tempo livre",
+        "Você ainda encontra significado em seu trabalho",
+        "Você tem energia para coisas fora do trabalho"
+      ],
+      "growth": [
+        "Proteja os hábitos que o mantêm estável",
+        "Fique atento aos primeiros sinais durante as temporadas movimentadas",
+        "Verifique com colegas que parecem mais sobrecarregados do que você"
+      ],
+      "work": "Mantenha limites em relação ao seu tempo e continue fazendo tudo o que está funcionando - dormir, fazer exercícios, pausas e folgas reais.",
+      "tips": [
+        "Proteja uma noite sem trabalho por semana",
+        "Reserve já a sua próxima pausa real",
+        "Pergunte a um colega como ele realmente está"
+      ]
+    },
+    "moderate": {
+      "name": "Tenso",
+      "tagline": "O estresse está começando a aparecer – aja antes que se torne normal.",
+      "summary": "Você fica cansado com mais frequência e o trabalho pode parecer mais pesado ou menos significativo do que antes. Este é o ponto onde pequenas mudanças têm o maior efeito.",
+      "strengths": [
+        "Você ainda percebe que algo está errado",
+        "Você tem áreas da sua vida que ainda o recarregam",
+        "Você pode reverter isso com algumas mudanças específicas"
+      ],
+      "growth": [
+        "Não espere um feriado para consertar isso",
+        "Encontre o maior ralo e estabeleça um limite em torno dele",
+        "Converse com alguém em quem você confia sobre como você se sente"
+      ],
+      "work": "Olhe para a sua semana: quais tarefas, pessoas ou horas mais te esgotam? Corte, delegue ou renegocie um deles e proteja um verdadeiro intervalo para o almoço.",
+      "tips": [
+        "Escolha um limite de trabalho e mantenha-o por duas semanas",
+        "Mova-se ou caminhe 20 minutos por dia",
+        "Diga a um amigo ou gerente uma frase honesta sobre como você se sente"
+      ]
+    },
+    "high": {
+      "name": "Correndo no vazio",
+      "tagline": "Você está mostrando fortes sinais de esgotamento – leve isso a sério.",
+      "summary": "A exaustão, o desapego ou a perda de confiança estão se manifestando fortemente para você. Isso não é uma falha de caráter ou um sinal de que você é fraco – é o que acontece quando o estresse dura muito tempo sem recuperação suficiente.",
+      "strengths": [
+        "Você respondeu honestamente - isso exige coragem",
+        "Você já percebeu o que está errado",
+        "Isso pode melhorar com suporte e mudanças reais"
+      ],
+      "growth": [
+        "Não tente consertar isso sozinho ou pressionando com mais força",
+        "Fale com um médico, profissional de saúde mental ou pessoa de confiança esta semana",
+        "Reduza as demandas onde puder: folga, menos compromissos, pedir ajuda"
+      ],
+      "work": "O esgotamento não se resolve com força de vontade. Tire uma folga se puder, converse com seu gerente ou RH sobre a carga de trabalho e busque suporte profissional.",
+      "tips": [
+        "Marque uma consulta médica ou de aconselhamento esta semana",
+        "Diga a uma pessoa em quem você confia como você realmente está",
+        "Corte um compromisso da sua semana – hoje"
+      ]
+    }
+  }
+}

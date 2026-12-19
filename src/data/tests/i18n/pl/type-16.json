@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 Test typów osobowości",
+  "navTitle": "16 typów",
+  "tagline": "Znajdź swój profil osobowości 16 typów",
+  "metaDescription": "Bezpłatny test na 16 typów osobowości: 32 krótkie stwierdzenia dają czteroliterowy typ. Odblokuj mocne strony, kariery i spostrzeżenia dotyczące relacji za 9,90 USD.",
+  "resultLabel": "Twój typ",
+  "resultMeta": "Kod typu 16",
+  "barsTitle": "Twoje preferencje są punktowane",
+  "disclaimer": "Niniejszy raport jest narzędziem autorefleksji. Typy osobowości są migawką twoich preferencji, a nie diagnozą lub ograniczeniem tego, co możesz zrobić.",
+  "locked": [
+    "Twój pełny profil: mocne strony i słabe punkty",
+    "Styl pracy i kierunki kariery pasujące",
+    "Jak przejawiasz się w związkach",
+    "Praktyczne wskazówki dotyczące wzrostu",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Test 16 typów osobowości sprawdza cztery pary preferencji codziennych — sposób, w jaki ładujesz baterie, przyswajasz informacje, podejmujesz decyzje i organizujesz swoje życie. Odpowiedz na 32 krótkie stwierdzenia i uzyskaj czteroliterowy typ, którego możesz użyć, aby zrozumieć swoje nawyki i styl pracy.",
+    "Twój typ jest bezpłatny. Odblokuj pełny raport za 9,90 USD, aby poznać swoje mocne strony, słabe punkty, styl pracy, relacje i praktyczne kolejne kroki."
+  ],
+  "highlights": [
+    "Ekstrawersja kontra introwersja – skąd czerpiesz energię",
+    "Wyczuwanie a intuicja – jak przyswajasz informacje",
+    "Myślenie a odczuwanie – jak podejmujesz decyzje",
+    "Ocenianie a postrzeganie – jak planujesz swój dzień"
+  ],
+  "faq": [
+    {
+      "q": "Czy to oficjalny test MBTI?",
+      "a": "Nie. To niezależny test 16 typów inspirowany tymi samymi czterema parami preferencji. Pytania są naszymi własnymi i ta witryna nie jest powiązana z żadną oceną znaków towarowych."
+    },
+    {
+      "q": "Jak obliczany jest mój typ?",
+      "a": "Każde stwierdzenie oceniane jest w pięciostopniowej skali zgodności. Dla każdej z czterech par strona z wyższym wynikiem podaje jedną literę – na przykład E lub I – i te cztery litery tworzą Twój typ."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twój czteroliterowy typ i jego nazwa. Płatne (9,90 USD, jednorazowo): pełny profil z mocnymi stronami, słabymi punktami, stylem pracy, relacjami i wskazówkami."
+    },
+    {
+      "q": "Czy mój typ może się zmienić?",
+      "a": "Wyniki preferencji często różnią się nieco w zależności od nastroju, wieku i sytuacji. Traktuj swój typ jako użyteczną migawkę, a nie stałe pudełko."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Ekstrawersja"
+    },
+    {
+      "key": "I",
+      "name": "Introwersja"
+    },
+    {
+      "key": "S",
+      "name": "Wyczuwanie"
+    },
+    {
+      "key": "N",
+      "name": "Intuicja"
+    },
+    {
+      "key": "T",
+      "name": "Myślenie"
+    },
+    {
+      "key": "F",
+      "name": "Uczucie"
+    },
+    {
+      "key": "J",
+      "name": "Ocenianie"
+    },
+    {
+      "key": "P",
+      "name": "Postrzeganie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Po spędzeniu czasu z grupą ludzi czuję się pełen energii."
+    },
+    {
+      "id": "e2",
+      "text": "Rozmowy z nieznajomymi rozpoczynam bez większego wahania."
+    },
+    {
+      "id": "e3",
+      "text": "Na spotkaniach zazwyczaj zabieram głos jako jedna z pierwszych."
+    },
+    {
+      "id": "e4",
+      "text": "Lubię być w centrum uwagi na imprezie lub wydarzeniu."
+    },
+    {
+      "id": "e5",
+      "text": "Długie okresy spotkań towarzyskich bardziej mnie wyczerpują, niż dodają energii."
+    },
+    {
+      "id": "i1",
+      "text": "Wolę wszystko spokojnie przemyśleć, zanim się nimi podzielę."
+    },
+    {
+      "id": "i2",
+      "text": "Wolę rozmowy indywidualne niż spotkania w dużej grupie."
+    },
+    {
+      "id": "i3",
+      "text": "Potrzebuję dużo czasu dla siebie, aby nabrać sił po pracowitym dniu."
+    },
+    {
+      "id": "i4",
+      "text": "Często odtwarzam w głowie rozmowy po ich zakończeniu."
+    },
+    {
+      "id": "i5",
+      "text": "Szybko się nudzę, gdy nie ma mnie w pobliżu innych ludzi."
+    },
+    {
+      "id": "s1",
+      "text": "Bardziej ufam faktom i praktycznemu doświadczeniu niż teoriom."
+    },
+    {
+      "id": "s2",
+      "text": "Zauważam drobne szczegóły w swoim otoczeniu, które inni przeoczają."
+    },
+    {
+      "id": "s3",
+      "text": "Wolę sprawdzone, praktyczne metody od eksperymentów."
+    },
+    {
+      "id": "s4",
+      "text": "Lubię jasne instrukcje krok po kroku."
+    },
+    {
+      "id": "s5",
+      "text": "Często gubię się w abstrakcyjnych pomysłach, które nie mają jeszcze oczywistego zastosowania."
+    },
+    {
+      "id": "n1",
+      "text": "Często myślę o tym, jak wszystko mogłoby wyglądać inaczej w przyszłości."
+    },
+    {
+      "id": "n2",
+      "text": "Lubię dyskutować o abstrakcyjnych pomysłach i możliwościach."
+    },
+    {
+      "id": "n3",
+      "text": "Szybko dostrzegam wzorce i powiązania pomiędzy niepowiązanymi ze sobą rzeczami."
+    },
+    {
+      "id": "n4",
+      "text": "Nudzi mnie rutyna i szukam nowych sposobów działania."
+    },
+    {
+      "id": "n5",
+      "text": "Wolę skupiać się na tym, co dzieje się teraz, niż na tym, co może się wydarzyć."
+    },
+    {
+      "id": "t1",
+      "text": "Podejmuję decyzje w oparciu o logikę, a nie uczucia."
+    },
+    {
+      "id": "t2",
+      "text": "Kiedy ktoś się ze mną nie zgadza, skupiam się na faktach, a nie na utrzymywaniu przyjemnego nastroju."
+    },
+    {
+      "id": "t3",
+      "text": "Potrafię udzielić krytycznej informacji zwrotnej bez większego dyskomfortu."
+    },
+    {
+      "id": "t4",
+      "text": "Kiedy muszę wybierać, cenię sprawiedliwość bardziej niż harmonię."
+    },
+    {
+      "id": "t5",
+      "text": "Często stawiam się w sytuacji innych, zanim osądzę decyzję."
+    },
+    {
+      "id": "f1",
+      "text": "Szybko zauważam, kiedy ktoś w pomieszczeniu czuje się niekomfortowo."
+    },
+    {
+      "id": "f2",
+      "text": "Zanim zważę liczby, rozważam, jak decyzja wpłynie na ludzi."
+    },
+    {
+      "id": "f3",
+      "text": "Denerwuje mnie, gdy ludzie się kłócą, nawet jeśli nie jestem w to zaangażowany."
+    },
+    {
+      "id": "f4",
+      "text": "Często chwalę innych i staram się podtrzymać ciepły nastrój."
+    },
+    {
+      "id": "f5",
+      "text": "Potrafię kontynuować decyzję, nawet jeśli denerwuje to osoby, na których mi zależy."
+    },
+    {
+      "id": "j1",
+      "text": "Lubię mieć plan przed rozpoczęciem zadania."
+    },
+    {
+      "id": "j2",
+      "text": "Czuję się nieswojo, gdy sprawy zostawia się otwarte na ostatnią chwilę."
+    },
+    {
+      "id": "j3",
+      "text": "Robię listy rzeczy do zrobienia i przeważnie się ich trzymam."
+    },
+    {
+      "id": "j4",
+      "text": "Zadania kończę przed terminem, więc nic nade mną nie wisi."
+    },
+    {
+      "id": "j5",
+      "text": "Wolę zachować otwarte opcje i podjąć decyzję później."
+    },
+    {
+      "id": "p1",
+      "text": "Wolę dostosowywać się na bieżąco, niż trzymać się ustalonego planu."
+    },
+    {
+      "id": "p2",
+      "text": "Niektóre z moich najlepszych prac wykonuję blisko terminu."
+    },
+    {
+      "id": "p3",
+      "text": "Lubię zmieniać plany w ostatniej chwili."
+    },
+    {
+      "id": "p4",
+      "text": "Stresuję się, gdy wszystko jest zaplanowane z dużym wyprzedzeniem."
+    },
+    {
+      "id": "p5",
+      "text": "Staram się, aby moje miejsce pracy było elastyczne, a nie starannie zorganizowane."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Stały Organizator",
+      "tagline": "Niezawodny, metodyczny i po cichu niezawodny.",
+      "summary": "Zrobisz wszystko tak, jak obiecałeś. Ufasz faktom, jasnym zasadom i ciągłemu wysiłkowi, a ludzie szybko uczą się, że mogą na Ciebie liczyć.",
+      "strengths": [
+        "Niezawodny — kończysz to, co zacząłeś",
+        "Zorganizowany i skoncentrowany na szczegółach",
+        "Uspokój się pod presją, gdy plany się rozpadają"
+      ],
+      "growth": [
+        "Potrafi oprzeć się nowym metodom, nawet jeśli mogą pomóc",
+        "Zamiast delegować, możesz wziąć na siebie za dużo",
+        "Mógłbyś bardziej otwarcie podzielić się swoim rozumowaniem z innymi"
+      ],
+      "work": "Najlepiej radzisz sobie tam, gdzie oczekiwania są jasne, jakość ma znaczenie i ceniona jest konsekwencja.",
+      "relationships": "Okazujesz troskę poprzez działania i lojalność bardziej niż słowa — bycie niezawodnym to sposób, w jaki mówisz „ zależy mi”.",
+      "tips": [
+        "Wybierz jeden proces, który możesz uprościć, zamiast go powtarzać",
+        "Oddeleguj jedno zadanie na ten tydzień i skup się na rezultacie",
+        "Raz w tygodniu powiedz głośno, co cenisz w ludziach"
+      ]
+    },
+    "ISFJ": {
+      "name": "Cichy Strażnik",
+      "tagline": "Ciepły, ostrożny i lojalny.",
+      "summary": "Zauważasz, czego ludzie potrzebują i po cichu upewniasz się, że to zostanie zrobione. Cenisz stabilność, jasne oczekiwania i małe kółko, któremu głęboko ufasz.",
+      "strengths": [
+        "Rozważny i uważny na potrzeby innych",
+        "Ostrożnie podchodź do szczegółów i zobowiązań",
+        "Cierpliwy i stały, gdy coś pójdzie nie tak"
+      ],
+      "growth": [
+        "Trudno Ci powiedzieć „nie” lub poprosić o pomoc",
+        "Potrafi przyjąć krytykę osobiście",
+        "Może unikać zmian, nawet jeśli miałyby pomóc"
+      ],
+      "work": "Rozkwitasz tam, gdzie możesz wspierać ludzi lub zapewniać niezawodne działanie ważnych systemów.",
+      "relationships": "Okazujesz miłość poprzez małe, konsekwentne akty troski i pamiętasz szczegóły, o których inni zapominają.",
+      "tips": [
+        "Wymień jedną rzecz, której potrzebujesz, zamiast mieć nadzieję, że inni to zauważą",
+        "Wypróbuj w tym miesiącu jedno małe nowe podejście, nie oceniając go wcześniej",
+        "Poproś o pomoc w jednym zadaniu, z którym zwykle poradziłbyś sobie sam"
+      ]
+    },
+    "INFJ": {
+      "name": "Prywatny idealista",
+      "tagline": "Wnikliwy, pryncypialny i cicho zdeterminowany.",
+      "summary": "Szybko odczytujesz ludzi i sytuacje, zależy Ci na znaczeniu, uczciwości i właściwym postępowaniu. Dzielisz się swoimi najgłębszymi myślami tylko z kilkoma osobami.",
+      "strengths": [
+        "Głęboki wgląd w ludzi i motywacje",
+        "Koncentruje się na długoterminowym znaczeniu i wartościach",
+        "Kreatywne, oryginalne myślenie"
+      ],
+      "growth": [
+        "Można być perfekcjonistą i po cichu się wypalić",
+        "Może powstrzymać się od krytyki, dopóki się nie wycofasz",
+        "Może być trudno delegować zadania"
+      ],
+      "work": "Najlepiej pracujesz nad istotnymi problemami, mając autonomię i czas na głębokie przemyślenia.",
+      "relationships": "Chcesz bliskich, szczerych kontaktów i dajesz dużo, gdy już komuś zaufasz.",
+      "tips": [
+        "Podziel się na wpół uformowanym pomysłem, zanim będzie idealny",
+        "W tym tygodniu postaw jedną wyraźną granicę",
+        "Przetestuj zmartwienie z kimś, komu ufasz, zamiast rozwiązywać je sam"
+      ]
+    },
+    "INTJ": {
+      "name": "Niezależny Architekt",
+      "tagline": "Strategiczny, ciekawy i samodzielny.",
+      "summary": "Myślisz systemowo i planowo i lubisz rozwiązywać trudne problemy na swój własny sposób. Cenisz kompetencje i wyniki ponad pogawędkę.",
+      "strengths": [
+        "Widzi szerszy obraz i drogę do niego",
+        "Niezależny i zdecydowany pod presją",
+        "Szybko uczy się skomplikowanych tematów"
+      ],
+      "growth": [
+        "Może wydawać się tępy lub niecierpliwy",
+        "Może odrzucić uczucia jako hałas",
+        "Potrafi za dużo planować zamiast działać"
+      ],
+      "work": "Najlepiej radzisz sobie ze złożonymi problemami, autonomią i wysokimi standardami.",
+      "relationships": "Okazujesz troskę, rozwiązując problemy i będąc niezawodnym; potrzebujesz przestrzeni i szacunku.",
+      "tips": [
+        "Zapytaj, jak decyzja wpłynie na ludzi, zanim ją ogłosisz",
+        "Wyślij szorstką wersję wcześniej, niż będzie to wygodne",
+        "Codziennie mów na głos jedną pozytywną rzecz"
+      ]
+    },
+    "ISTP": {
+      "name": "Praktyczne rozwiązanie problemów",
+      "tagline": "Praktyczny, spokojny i szybki na nogach.",
+      "summary": "Lubisz rozumieć, jak działają rzeczy, rozbierając je na części, i zachowujesz spokój, gdy coś się psuje. Wolisz robić niż dyskutować.",
+      "strengths": [
+        "Praktyczne rozwiązywanie problemów",
+        "Spokojny i zaradny w sytuacjach kryzysowych",
+        "Szybko się uczy poprzez działanie"
+      ],
+      "growth": [
+        "Może stracić zainteresowanie, gdy wyzwanie zniknie",
+        "Może unikać długoterminowych planów i zobowiązań",
+        "Może wydawać się odległy osobom, które chcą porozmawiać"
+      ],
+      "work": "Rozwijasz się dzięki praktycznej, zróżnicowanej pracy, podczas której możesz naprawiać, budować lub rozwiązywać problemy.",
+      "relationships": "Dbasz o siebie poprzez działania i wspólne działania, a nie długie emocjonalne rozmowy.",
+      "tips": [
+        "Napisz prosty trzymiesięczny cel, aby nie dryfować",
+        "Powiedz komuś ważnemu, co cenisz, prostymi słowami",
+        "Zakończ jedno zadanie, zanim zaczniesz coś nowego"
+      ]
+    },
+    "ISFP": {
+      "name": "Delikatny Twórca",
+      "tagline": "Ciepły, spostrzegawczy i cicho kreatywny.",
+      "summary": "Dostrzegasz piękno w ludziach i chwilach i żyjesz bardziej według własnych wartości niż zasad kogokolwiek innego. Wolisz okazywać troskę poprzez działania.",
+      "strengths": [
+        "Wrażliwy na nastroje ludzi i otoczenie",
+        "Kreatywny z silnym osobistym gustem",
+        "Możliwość dostosowania i łatwe przebywanie w pobliżu"
+      ],
+      "growth": [
+        "Potrafi unikać konfliktów, dopóki nie narosną",
+        "Może mieć problemy z planowaniem długoterminowym",
+        "Potrafi przyjąć krytykę swojej pracy zbyt osobiście"
+      ],
+      "work": "Wykonujesz swoją najlepszą pracę we wspierającym otoczeniu, w którym możesz tworzyć i widzieć wpływ na ludzi.",
+      "relationships": "Jesteś lojalny i delikatny, zauważasz drobne gesty, które inni przeoczają.",
+      "tips": [
+        "Zgłoś małą obawę wcześniej, zamiast pozwolić jej odejść",
+        "Zaplanuj w tym miesiącu jedną rzecz, na której Ci zależy i zablokuj na nią czas",
+        "Poproś o opinię na temat wersji roboczej, a nie gotowego dzieła"
+      ]
+    },
+    "INFP": {
+      "name": "Marzyciel Świata Wewnętrznego",
+      "tagline": "Pomysłowy, idealistyczny i głęboko opiekuńczy.",
+      "summary": "Masz bogaty świat wewnętrzny i silne wartości i chcesz, aby Twoja praca coś znaczyła. Jesteś łagodny dla innych, ale często surowy dla siebie.",
+      "strengths": [
+        "Kreatywni i otwarci",
+        "Głęboko empatyczny i akceptujący",
+        "Kierując się silnymi wartościami osobistymi"
+      ],
+      "growth": [
+        "Może mieć trudności z dokończeniem niedoskonałego pomysłu",
+        "Może traktować krytykę zbyt osobiście",
+        "Potrafi przemyśleć drobne decyzje"
+      ],
+      "work": "Rozkwitasz dzięki znaczącej, kreatywnej pracy z miejscem do skupienia i wspierającym zespołem.",
+      "relationships": "Chcesz autentyczności i głębokiej więzi, i dajesz wiele osobom, którym ufasz.",
+      "tips": [
+        "Wybierz jeden pomysł i wyślij jego małą wersję w tym tygodniu",
+        "Zapisz, co powiedziałbyś przyjacielowi na Twoim miejscu",
+        "Powiedz „nie” jednej prośbie, która nie pasuje do Twoich priorytetów"
+      ]
+    },
+    "INTP": {
+      "name": "Ciekawy analityk",
+      "tagline": "Logiczny, pomysłowy i nieskończenie ciekawy.",
+      "summary": "Uwielbiasz rozumieć, dlaczego wszystko działa i dogłębnie badać pomysły. Najlepiej radzisz sobie z otwartymi problemami i nudzi Cię rutyna.",
+      "strengths": [
+        "Ostre, analityczne myślenie",
+        "Oryginalne pomysły i zdrowy sceptycyzm",
+        "Niezależny uczeń"
+      ],
+      "growth": [
+        "Potrafi za dużo myśleć i odkładać działania na później",
+        "Może sprawiać wrażenie oddzielnego",
+        "Może stracić kontrolę nad terminami i administratorem"
+      ],
+      "work": "Najlepiej radzisz sobie ze złożonymi, otwartymi problemami i swobodą ich eksplorowania.",
+      "relationships": "Okazujesz troskę, dzieląc się pomysłami i szanując niezależność; pamiętaj też o wyrażaniu uczuć.",
+      "tips": [
+        "Ustal termin i przybliżoną pierwszą wersję swojego następnego pomysłu",
+        "Zapytaj kogoś, jak minął mu dzień i po prostu posłuchaj",
+        "Zautomatyzuj lub zaplanuj administratora, o którym zawsze zapominasz"
+      ]
+    },
+    "ESTP": {
+      "name": "Szybko poruszający się wykonawca",
+      "tagline": "Energiczny, bezpośredni i nastawiony na działanie.",
+      "summary": "Działasz jako pierwszy i dostosowujesz się w miarę upływu czasu, a także potrafisz dobrze czytać pokój i wykorzystywać szanse. Nudzą Cię długie spotkania i teoria.",
+      "strengths": [
+        "Zdecydowany i szybki w działaniu",
+        "Spokój w szybko zmieniających się sytuacjach",
+        "Przekonujący i łatwy w rozmowie"
+      ],
+      "growth": [
+        "Może spieszyć się z szczegółami i długoterminowymi konsekwencjami",
+        "Może stać się niespokojny w związku z rutyną",
+        "Może być niecierpliwy w stosunku do wolniejszych osób"
+      ],
+      "work": "Rozkwitasz tam, gdzie jest akcja, różnorodność i natychmiastowa informacja zwrotna.",
+      "relationships": "Jesteś zabawny, hojny i gotowy na wszystko; zwolnij także w przypadku głębszych rozmów.",
+      "tips": [
+        "Zatrzymaj się na jeden dzień przed podjęciem ważnych, impulsywnych decyzji",
+        "Zakończ jedną rzecz, którą zacząłeś, zanim przejdziesz do następnej",
+        "Zanim podejmiesz decyzję, zapytaj cichszą osobę, co o tym myśli"
+      ]
+    },
+    "ESFP": {
+      "name": "Jasna Iskra",
+      "tagline": "Spontaniczna, ciepła i żyjąca chwilą.",
+      "summary": "Wnosisz energię i ciepło do pomieszczenia i pomagasz ludziom czuć się swobodnie. Najlepiej uczysz się, próbując różnych rzeczy i wolisz doświadczenia od teorii.",
+      "strengths": [
+        "Entuzjastycznie i zachęcająco",
+        "Praktycznie pomocne dla ludzi wokół ciebie",
+        "Szybko dostosowuje się do zmian"
+      ],
+      "growth": [
+        "Może unikać konfliktów, aby zachować pokój",
+        "Może mieć problemy z planowaniem długoterminowym",
+        "Potrafi poświęcić zbyt wiele swojego czasu innym"
+      ],
+      "work": "Najlepiej radzisz sobie w aktywnej pracy z ludźmi, w której natychmiast widzisz rezultaty.",
+      "relationships": "Jesteś czuły i obecny – sprawiasz, że zwykłe dni stają się przyjemne.",
+      "tips": [
+        "Zapisz lub zaplanuj jedną rzecz, której naprawdę chcesz",
+        "Podnieś mały problem, póki jest jeszcze mały",
+        "Zachowaj jedną godzinę w tygodniu tylko dla siebie"
+      ]
+    },
+    "ENFP": {
+      "name": "Pomysłodawca",
+      "tagline": "Ciekawa, ciepła i pełna możliwości.",
+      "summary": "Wszędzie widzisz wzorce i potencjał, a także wnosisz iskrę do ludzi i projektów. Uwielbiasz zaczynać różne rzeczy i potrzebujesz pomocy w ich ukończeniu.",
+      "strengths": [
+        "Kreatywny i stale ciekawy",
+        "Ciepły i szybki w kontaktach z ludźmi",
+        "Widzi możliwości, które inni przegapiają"
+      ],
+      "growth": [
+        "Możesz zacząć więcej niż skończyć",
+        "Może brać niepowodzenia osobiście",
+        "Może stracić zainteresowanie, gdy nowość zniknie"
+      ],
+      "work": "Rozwijasz się dzięki różnorodności, ludziom i kreatywnemu rozwiązywaniu problemów; Rutyna szybko Cię wyczerpuje.",
+      "relationships": "Chcesz głębokiej, prawdziwej więzi, jesteś czuły i uważny – zostaw też miejsce na własne potrzeby.",
+      "tips": [
+        "Trzymaj maksymalnie dwa aktywne projekty na raz",
+        "Zakończ jedną małą rzecz, zanim zaczniesz następną",
+        "Zablokuj 20 minut tygodniowo, aby przejrzeć to, co ważne"
+      ]
+    },
+    "ENTP": {
+      "name": "Ostry dyskutant",
+      "tagline": "Pomysłowy, bystry i uwielbiający wyzwania.",
+      "summary": "Lubisz testować pomysły, kłócić się z obiema stronami i znajdować mądrzejsze sposoby działania. Szybko dostrzegasz problemy i cieszysz się grą myślenia.",
+      "strengths": [
+        "Szybki, oryginalny myśliciel",
+        "Pewny siebie podczas debat i burzy mózgów",
+        "Dobry w dostrzeganiu błędów w planach"
+      ],
+      "growth": [
+        "Potrafi kłócić się w imię zwycięstwa",
+        "Może porzucić projekty, gdy staną się rutynowe",
+        "Może sprawiać wrażenie niewrażliwego"
+      ],
+      "work": "Rozkwitasz tam, gdzie są wyzwania, zmiany i przestrzeń do eksperymentowania.",
+      "relationships": "Okazujesz zaangażowanie poprzez dyskusję; potrzebujesz ludzi, którzy potrafią się odsunąć i śmiać z tego.",
+      "tips": [
+        "Zapytaj: „Czy to jest teraz przydatne?” zanim wystawisz krytykę",
+        "Doprowadź do końca jeden pomysł",
+        "Sprawdź, jak Twój ton brzmi w przypadku cichszych osób"
+      ]
+    },
+    "ESTJ": {
+      "name": "Menedżer przejmujący obowiązki",
+      "tagline": "Organizuje, kieruje i załatwia sprawy.",
+      "summary": "Lubisz jasne cele, jasne role i decyzje, które popychają sprawy do przodu. Jesteś niezawodny i nie boisz się przewodzić, gdy inni się wahają.",
+      "strengths": [
+        "Zorganizowany i zdecydowany",
+        "Silne poczucie odpowiedzialności",
+        "Potrafi wyznaczać standardy i je spełniać"
+      ],
+      "growth": [
+        "Może być nieelastyczny w kwestii „właściwego sposobu”",
+        "Możesz zapomnieć zapytać, co ludzie myślą o zmianach",
+        "Może przejąć zbyt dużą kontrolę"
+      ],
+      "work": "Najlepiej radzisz sobie tam, gdzie są jasne cele, autorytet i mierzalne rezultaty.",
+      "relationships": "Okazujesz troskę, pojawiając się i porządkując sprawy; czasami ludzie chcą słuchać, a nie rozwiązań.",
+      "tips": [
+        "Zanim podejmiesz decyzję, zapytaj o jedną alternatywę",
+        "W przypadku sporu słuchaj uczuć i faktów",
+        "Deleguj jedno zadanie całkowicie i unikaj sprawdzania każdego szczegółu"
+      ]
+    },
+    "ESFJ": {
+      "name": "Ciepły gospodarz",
+      "tagline": "Opiekuńczy, towarzyski i godny zaufania.",
+      "summary": "Jesteś dostrojony do innych ludzi, lubisz być przydatny i lubisz plany, które uszczęśliwiają wszystkich. Cenisz przynależność i harmonię.",
+      "strengths": [
+        "Ciepły, gościnny i łatwy do zaufania",
+        "Zorganizowany i niezawodny",
+        "Dobrze łączy ludzi"
+      ],
+      "growth": [
+        "Może za bardzo przejmować się tym, co myślą inni",
+        "Potrafi unikać konfliktów, dopóki nie zaczną boleć",
+        "Może nadmiernie angażować się w pomaganie innym"
+      ],
+      "work": "Dobrze sobie radzisz w zorganizowanym środowisku, w którym Twoja opieka jest ceniona.",
+      "relationships": "Jesteś hojny i uważny, a często to ten, który utrzymuje wszystkich w kontakcie.",
+      "tips": [
+        "Odmówisz jednej prośbie tygodniowo, aby chronić swój czas",
+        "Zapytaj, czego chcesz, zanim zapytasz, co pomyślą inni",
+        "Pozwól komuś pomóc dla odmiany"
+      ]
+    },
+    "ENFJ": {
+      "name": "Zachęcający przewodnik",
+      "tagline": "Ciepły, zaangażowany i skupiony na ludziach.",
+      "summary": "Dostrzegasz potencjał ludzi i w naturalny sposób starasz się ich wspierać i zachęcać. Zależy Ci na harmonii i wspólnym robieniu czegoś sensownego.",
+      "strengths": [
+        "Empatyczny i inspirujący",
+        "Naturalny organizator ludzi i planów",
+        "Dobrze przekazujesz informację zwrotną, która pomaga"
+      ],
+      "growth": [
+        "Możesz przyjmować problemy innych ludzi jako swoje własne",
+        "Może zostać zraniony przez krytykę lub konflikt",
+        "Może unikać decyzji, które rozczarowują ludzi"
+      ],
+      "work": "Rozkwitasz tam, gdzie rozwijasz ludzi i kierujesz zespół w stronę czegoś znaczącego.",
+      "relationships": "Dajesz hojnie i pragniesz głębokiej lojalności; niech inni też się u Ciebie pojawią.",
+      "tips": [
+        "Sprawdź swoją energię, zanim naprawisz energię kogoś innego",
+        "Powiedz trudną rzecz uprzejmie, zamiast ją odkładać na później",
+        "Przyjmij pomoc bez poczucia, że jesteś coś winien w zamian"
+      ]
+    },
+    "ENTJ": {
+      "name": "Zdecydowany Lider",
+      "tagline": "Odważny, strategiczny i nastawiony na cel.",
+      "summary": "Widzisz, co musi się wydarzyć, i lubisz, gdy inni poruszają się razem z tobą. Jesteś pewny swoich decyzji i niecierpliwi Cię strata czasu.",
+      "strengths": [
+        "Strategiczny i zdecydowany",
+        "Pewny siebie pod presją",
+        "Dobrze potrafisz zamieniać plany w rezultaty"
+      ],
+      "growth": [
+        "Może sprawiać wrażenie dominującej",
+        "Może przeoczyć uczucia i wypalenie — Twoje i innych",
+        "Może być niecierpliwy w przypadku wolniejszych procesów"
+      ],
+      "work": "Najlepiej radzisz sobie tam, gdzie możesz przewodzić, wyznaczać ambitne cele i być mierzonym wynikami.",
+      "relationships": "Okazujesz troskę, przejmując kontrolę i rozwiązując problemy; zostaw miejsce na rozmowy, które nie dotyczą wyników.",
+      "tips": [
+        "Zapytaj: „Czego mi brakuje?” zanim popchniesz swój plan",
+        "Zaplanuj przestoje, których nie odwołasz",
+        "Przekazuj informacje zwrotne skupiające się na rozwoju danej osoby, a nie na jej błędach"
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Teste de Personalidade Financeira",
+  "navTitle": "Personalidade financeira",
+  "tagline": "Entenda como você realmente toma decisões sobre gastos",
+  "metaDescription": "Teste gratuito de personalidade financeira com 20 perguntas. Descubra se você é um poupador, gastador, planejador ou doador e, em seguida, desbloqueie seu guia completo de hábitos financeiros por US$ 5,90.",
+  "resultLabel": "Sua personalidade financeira",
+  "resultMeta": "Um dos quatro hábitos financeiros",
+  "barsTitle": "Seus quatro hábitos financeiros",
+  "disclaimer": "Este relatório é um guia de autorreflexão sobre hábitos financeiros e personalidade. Não se trata de aconselhamento financeiro, fiscal ou de investimento. Para decisões financeiras importantes, converse com um profissional qualificado.",
+  "locked": [
+    "Sua principal personalidade financeira e o que a impulsiona",
+    "Os gatilhos de gastos pelos quais você provavelmente se apaixonará",
+    "Um hábito simples que se adapta ao seu estilo (não uma palestra sobre orçamento)",
+    "Como seu estilo aparece com um parceiro ou família",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "Por que algumas pessoas se sentem desconfortáveis a menos que a conta poupança esteja cheia, enquanto outras gastam alegremente com as pessoas ao seu redor? Este teste de 20 perguntas analisa quatro hábitos financeiros: poupança cautelosa, gastos espontâneos, planejamento e doações.",
+    "Veja sua personalidade financeira principal gratuitamente. Desbloqueie seu guia completo por US$ 5,90 para entender seus gatilhos, um hábito que se adapta ao seu estilo e como seus hábitos aparecem nos relacionamentos."
+  ],
+  "highlights": [
+    "Cauteloso Saver - segurança, amortecimento e observação de cada fluxo",
+    "Gastador Espontâneo – aproveitando agora e comprando por impulso",
+    "Planejador – orçamentos, metas e saber para onde vai o dinheiro",
+    "Doador Generoso – tratando amigos e ajudando pessoas que você ama"
+  ],
+  "faq": [
+    {
+      "q": "Isso dá conselhos de investimento?",
+      "a": "Não. Descreve apenas hábitos financeiros e personalidade. Não se trata de aconselhamento financeiro, fiscal ou de investimento."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Grátis: sua principal personalidade monetária e quatro barras de pontuação. Pago ($ 5,90, única): o guia completo com seus gatilhos, um hábito que se adapta ao seu estilo e dicas de relacionamento."
+    },
+    {
+      "q": "Os casais podem fazer isso juntos?",
+      "a": "Sim – comparar personalidades financeiras é uma das maneiras mais úteis de usar este teste. Pegue-o separadamente e compare as notas."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Protetor Cauteloso"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Gastador Espontâneo"
+    },
+    {
+      "key": "planner",
+      "name": "Planejador"
+    },
+    {
+      "key": "giver",
+      "name": "Doador Generoso"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Fico ansioso quando minha conta poupança está abaixo do normal."
+    },
+    {
+      "id": "s2",
+      "text": "Gosto de ter uma reserva de dinheiro para emergências."
+    },
+    {
+      "id": "s3",
+      "text": "Comparo os preços cuidadosamente antes de comprar algo."
+    },
+    {
+      "id": "s4",
+      "text": "Prefiro economizar para o futuro do que gastar agora."
+    },
+    {
+      "id": "s5",
+      "text": "Fico de olho no que sai da minha conta bancária todos os meses."
+    },
+    {
+      "id": "p1",
+      "text": "Muitas vezes compro algo por impulso só porque me sinto bem."
+    },
+    {
+      "id": "p2",
+      "text": "Gosto de me tratar sem planejar com antecedência."
+    },
+    {
+      "id": "p3",
+      "text": "Prefiro gastar em experiências agora do que economizar para depois."
+    },
+    {
+      "id": "p4",
+      "text": "É difícil resistir a vendas e ofertas limitadas."
+    },
+    {
+      "id": "p5",
+      "text": "Às vezes gasto mais do que pretendia em uma noitada ou em uma viagem."
+    },
+    {
+      "id": "l1",
+      "text": "Eu sei aproximadamente para onde vai meu dinheiro a cada mês."
+    },
+    {
+      "id": "l2",
+      "text": "Eu defino metas de economia e acompanho meu progresso."
+    },
+    {
+      "id": "l3",
+      "text": "Planejo grandes compras com antecedência."
+    },
+    {
+      "id": "l4",
+      "text": "Gosto de ter um orçamento anotado."
+    },
+    {
+      "id": "l5",
+      "text": "Eu reviso meus gastos pelo menos uma vez por mês."
+    },
+    {
+      "id": "g1",
+      "text": "Gosto de pagar para amigos ou familiares quando posso."
+    },
+    {
+      "id": "g2",
+      "text": "Costumo dar presentes um pouco caros para a ocasião."
+    },
+    {
+      "id": "g3",
+      "text": "Acho difícil não ajudar quando alguém de quem gosto precisa de dinheiro."
+    },
+    {
+      "id": "g4",
+      "text": "Sinto-me bem quando posso tratar as pessoas ao meu redor."
+    },
+    {
+      "id": "g5",
+      "text": "Às vezes empresto dinheiro a pessoas que conheço."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Protetor Cauteloso",
+      "tagline": "Você dorme melhor quando a rede de segurança está cheia.",
+      "summary": "Você se sente desconfortável quando o buffer é escasso e aliviado quando as economias aumentam. Você verifica preços, pesa as compras e gosta de saber que amanhã está coberto.",
+      "strengths": [
+        "Disciplinado com os gastos diários",
+        "Bom em se preparar para surpresas",
+        "Raramente influenciado por compras por impulso"
+      ],
+      "growth": [
+        "Você pode se sentir culpado mesmo por pequenas guloseimas",
+        "A ansiedade pode fazer você segurar com muita força",
+        "Economizar sem permissão para aproveitar pode ser triste"
+      ],
+      "relationships": "Você mostra cuidado sendo responsável. Fale abertamente sobre sua preocupação para que o parceiro não a interprete como controladora.",
+      "tips": [
+        "Reserve uma pequena quantia para gastar “sem culpa” todos os meses",
+        "Escreva algo para o qual você está economizando e por quê",
+        "Verifique seu buffer mensalmente para poder parar de verificar diariamente"
+      ]
+    },
+    "spontaneous": {
+      "name": "Gastador Espontâneo",
+      "tagline": "Você acredita que a vida é para ser vivida - agora mesmo.",
+      "summary": "Você gosta de gastar em experiências, guloseimas e nas pessoas que ama. Ofertas e impulsos pegam você facilmente, e às vezes o arrependimento chega junto com o extrato bancário.",
+      "strengths": [
+        "Generoso com experiências e bons momentos",
+        "Rápido para dizer sim às oportunidades",
+        "Você aproveita a vida no momento"
+      ],
+      "growth": [
+        "As compras por impulso aumentam mais rápido do que você espera",
+        "Futuro - você também gostaria de votar",
+        "As emoções podem conduzir mais decisões do que você imagina"
+      ],
+      "relationships": "Você traz diversão e espontaneidade. Combine uma pequena quantia 'sem perguntas' para que ambos se sintam respeitados.",
+      "tips": [
+        "Aguarde 48 horas antes de qualquer compra não essencial acima de um valor definido",
+        "Mova uma pequena quantia automática para economizar no dia de pagamento",
+        "Observe o que você estava sentindo antes de sua última compra por impulso"
+      ]
+    },
+    "planner": {
+      "name": "O planejador",
+      "tagline": "Você gosta de saber para onde vai cada dólar.",
+      "summary": "Você define metas, monitora gastos e planeja grandes compras com antecedência. Você se sente calmo quando os números são claros – e desconfortável quando as coisas são vagas.",
+      "strengths": [
+        "Organizado e orientado para objetivos",
+        "Bom em pensar a longo prazo",
+        "Calma nas decisões financeiras"
+      ],
+      "growth": [
+        "Você pode otimizar demais pequenas coisas",
+        "Surpresas podem deixar você ansioso",
+        "Um plano muito rígido é difícil de cumprir"
+      ],
+      "relationships": "Você é um parceiro estável. Abra espaço para objetivos compartilhados, em vez de apenas para o seu próprio plano.",
+      "tips": [
+        "Deixe uma pequena linha ‘flexível’ em seu orçamento para surpresas",
+        "Revise seu plano mensalmente em vez de diariamente",
+        "Compartilhe uma meta financeira com alguém próximo a você"
+      ]
+    },
+    "giver": {
+      "name": "Doador Generoso",
+      "tagline": "Você se sente melhor quando as pessoas ao seu redor são cuidadas.",
+      "summary": "Você gosta de pagar pelos outros, dar presentes atenciosos e ajudar amigos necessitados. Às vezes, sua generosidade vai além do que sua carteira pretendia.",
+      "strengths": [
+        "Generoso e atencioso",
+        "As pessoas se sentem cuidadas ao seu redor",
+        "Você valoriza relacionamentos acima de coisas"
+      ],
+      "growth": [
+        "Dizer sim para todos custa mais que dinheiro",
+        "Você pode doar com o dinheiro que você mesmo precisava",
+        "Você merece a mesma gentileza que você dá"
+      ],
+      "relationships": "Você é um parceiro caloroso. Fale sobre dar orçamentos antecipadamente para que a generosidade nunca se transforme em ressentimento.",
+      "tips": [
+        "Defina um valor de doação mensal e fique por dentro dele",
+        "Dê tempo em vez de dinheiro quando o orçamento estiver apertado",
+        "Deixe alguém tratar você de vez em quando"
+      ]
+    }
+  }
+}

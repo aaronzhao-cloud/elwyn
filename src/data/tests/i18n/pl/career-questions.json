@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Jestem duszą towarzystwa."
+    },
+    {
+      "id": "a1",
+      "text": "Niezbyt troszczę się o innych."
+    },
+    {
+      "id": "c1",
+      "text": "Zawsze jestem przygotowany."
+    },
+    {
+      "id": "n1",
+      "text": "Łatwo się stresuję."
+    },
+    {
+      "id": "o1",
+      "text": "Mam bogate słownictwo."
+    },
+    {
+      "id": "e2",
+      "text": "Nie mówię dużo."
+    },
+    {
+      "id": "a2",
+      "text": "Interesują mnie ludzie."
+    },
+    {
+      "id": "c2",
+      "text": "Zostawiam swoje rzeczy."
+    },
+    {
+      "id": "n2",
+      "text": "Przez większość czasu jestem zrelaksowany."
+    },
+    {
+      "id": "o2",
+      "text": "Mam trudności ze zrozumieniem abstrakcyjnych idei."
+    },
+    {
+      "id": "e3",
+      "text": "Dobrze się czuję wśród ludzi."
+    },
+    {
+      "id": "a3",
+      "text": "Obrażam ludzi."
+    },
+    {
+      "id": "c3",
+      "text": "Zwracam uwagę na szczegóły."
+    },
+    {
+      "id": "n3",
+      "text": "Martwię się o rzeczy."
+    },
+    {
+      "id": "o3",
+      "text": "Mam bujną wyobraźnię."
+    },
+    {
+      "id": "e4",
+      "text": "Trzymam się w tle."
+    },
+    {
+      "id": "a4",
+      "text": "Współczuję uczuć innych."
+    },
+    {
+      "id": "c4",
+      "text": "Robię bałagan."
+    },
+    {
+      "id": "n4",
+      "text": "Rzadko czuję się przygnębiony."
+    },
+    {
+      "id": "o4",
+      "text": "Nie interesują mnie abstrakcyjne pomysły."
+    },
+    {
+      "id": "e5",
+      "text": "Zaczynam rozmowy."
+    },
+    {
+      "id": "a5",
+      "text": "Nie interesują mnie problemy innych ludzi."
+    },
+    {
+      "id": "c5",
+      "text": "Od razu biorę się za robotę."
+    },
+    {
+      "id": "n5",
+      "text": "Łatwo się denerwuję."
+    },
+    {
+      "id": "o5",
+      "text": "Mam doskonałe pomysły."
+    },
+    {
+      "id": "e6",
+      "text": "Mam niewiele do powiedzenia."
+    },
+    {
+      "id": "a6",
+      "text": "Mam miękkie serce."
+    },
+    {
+      "id": "c6",
+      "text": "Często zapominam odłożyć rzeczy na właściwe miejsce."
+    },
+    {
+      "id": "n6",
+      "text": "Łatwo się denerwuję."
+    },
+    {
+      "id": "o6",
+      "text": "Nie mam dobrej wyobraźni."
+    },
+    {
+      "id": "e7",
+      "text": "Na imprezach rozmawiam z wieloma różnymi ludźmi."
+    },
+    {
+      "id": "a7",
+      "text": "Nie bardzo interesują mnie inni."
+    },
+    {
+      "id": "c7",
+      "text": "Lubię porządek."
+    },
+    {
+      "id": "n7",
+      "text": "Bardzo zmieniam swój nastrój."
+    },
+    {
+      "id": "o7",
+      "text": "Szybko rozumiem różne rzeczy."
+    },
+    {
+      "id": "e8",
+      "text": "Nie lubię zwracać na siebie uwagi."
+    },
+    {
+      "id": "a8",
+      "text": "Poświęcam czas innym."
+    },
+    {
+      "id": "c8",
+      "text": "Unikam swoich obowiązków."
+    },
+    {
+      "id": "n8",
+      "text": "Mam częste wahania nastroju."
+    },
+    {
+      "id": "o8",
+      "text": "Używam trudnych słów."
+    },
+    {
+      "id": "e9",
+      "text": "Nie przeszkadza mi bycie w centrum uwagi."
+    },
+    {
+      "id": "a9",
+      "text": "Czuję emocje innych."
+    },
+    {
+      "id": "c9",
+      "text": "Postępuję zgodnie z harmonogramem."
+    },
+    {
+      "id": "n9",
+      "text": "Łatwo się denerwuję."
+    },
+    {
+      "id": "o9",
+      "text": "Spędzam czas rozmyślając o różnych rzeczach."
+    },
+    {
+      "id": "e10",
+      "text": "Jestem cicha w obecności obcych osób."
+    },
+    {
+      "id": "a10",
+      "text": "Sprawiam, że ludzie czują się swobodnie."
+    },
+    {
+      "id": "c10",
+      "text": "Jestem wymagający w swojej pracy."
+    },
+    {
+      "id": "n10",
+      "text": "Często czuję się przygnębiony."
+    },
+    {
+      "id": "o10",
+      "text": "Jestem pełen pomysłów."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Lubię pracować rękami, budując lub naprawiając różne rzeczy."
+    },
+    {
+      "id": "ir2",
+      "text": "Wolę przebywać na świeżym powietrzu lub poruszać się, niż siedzieć przy biurku."
+    },
+    {
+      "id": "ir3",
+      "text": "Chętnie obsługiwałbym maszyny, narzędzia lub sprzęt."
+    },
+    {
+      "id": "ir4",
+      "text": "Lubię zadania, w których na końcu widzę konkretny rezultat."
+    },
+    {
+      "id": "ir5",
+      "text": "Lubię uczyć się, jak działają rzeczy mechaniczne i techniczne."
+    },
+    {
+      "id": "ir6",
+      "text": "Wolę siedzieć przy biurku niż pracować z narzędziami i materiałami."
+    },
+    {
+      "id": "ii1",
+      "text": "Lubię zagłębiać się w problem, dopóki nie zrozumiem jego pierwotnej przyczyny."
+    },
+    {
+      "id": "ii2",
+      "text": "Lubię analizować dane lub dowody w celu znalezienia wzorców."
+    },
+    {
+      "id": "ii3",
+      "text": "Lubię czytać lub dogłębnie badać tematy."
+    },
+    {
+      "id": "ii4",
+      "text": "Lubię pytać dlaczego i testować wyjaśnienia."
+    },
+    {
+      "id": "ii5",
+      "text": "Chętnie zajmę się projektowaniem eksperymentów lub badań."
+    },
+    {
+      "id": "ii6",
+      "text": "Wolę nie tracić czasu na analizowanie, dlaczego coś się stało, o ile działa."
+    },
+    {
+      "id": "ia1",
+      "text": "Lubię rysować, pisać, projektować i tworzyć różne rzeczy."
+    },
+    {
+      "id": "ia2",
+      "text": "Lubię wymyślać oryginalne pomysły i sposoby ich wyrażania."
+    },
+    {
+      "id": "ia3",
+      "text": "Chętnie tworzę wizualizacje, historie lub muzykę."
+    },
+    {
+      "id": "ia4",
+      "text": "Preferuję zadania otwarte, w których mogę improwizować."
+    },
+    {
+      "id": "ia5",
+      "text": "Dostrzegam piękno i design w codziennych rzeczach."
+    },
+    {
+      "id": "ia6",
+      "text": "Wolę jasne procedury od otwartych, kreatywnych zadań."
+    },
+    {
+      "id": "is1",
+      "text": "Lubię pomagać ludziom w nauce i rozwiązywaniu problemów."
+    },
+    {
+      "id": "is2",
+      "text": "Lubię słuchać ludzi i ich wspierać."
+    },
+    {
+      "id": "is3",
+      "text": "Chętnie nauczam, coachingiem lub mentoringiem innych."
+    },
+    {
+      "id": "is4",
+      "text": "Czuję się dobrze, gdy mogę sprawić, że czyjś dzień stanie się lepszy."
+    },
+    {
+      "id": "is5",
+      "text": "Preferuję pracę, w której przez większość dnia mam kontakt z ludźmi."
+    },
+    {
+      "id": "is6",
+      "text": "Wolę pracować sam nad zadaniami, niż pomagać ludziom przez cały dzień."
+    },
+    {
+      "id": "ie1",
+      "text": "Lubię przekonywać ludzi i podrzucać pomysły."
+    },
+    {
+      "id": "ie2",
+      "text": "Lubię prowadzić drużynę do celu."
+    },
+    {
+      "id": "ie3",
+      "text": "Chętnie rozpocznę działalność gospodarczą lub nowe przedsięwzięcie."
+    },
+    {
+      "id": "ie4",
+      "text": "Dobrze czuję się w grupie."
+    },
+    {
+      "id": "ie5",
+      "text": "Lubię negocjować i zawierać transakcje."
+    },
+    {
+      "id": "ie6",
+      "text": "Wolałbym postępować zgodnie z planem, niż przewodzić lub przekonywać innych."
+    },
+    {
+      "id": "ic1",
+      "text": "Lubię organizować informacje, pliki i harmonogramy."
+    },
+    {
+      "id": "ic2",
+      "text": "Lubię przestrzegać jasnych procesów i list kontrolnych."
+    },
+    {
+      "id": "ic3",
+      "text": "Potrafię prowadzić dokładne zapisy i arkusze kalkulacyjne."
+    },
+    {
+      "id": "ic4",
+      "text": "Preferuję pracę z jasnymi zasadami i przewidywalnymi krokami."
+    },
+    {
+      "id": "ic5",
+      "text": "Lubię sprawdzać szczegóły, aby mieć pewność, że niczego nie przeoczyłem."
+    },
+    {
+      "id": "ic6",
+      "text": "Nie lubię organizować plików, harmonogramów i zapisów."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Które zadanie sprawiałoby Ci największą przyjemność w typowy dzień pracy?",
+      "options": [
+        {
+          "text": "Naprawianie zepsutego systemu lub budowanie czegoś, co działa"
+        },
+        {
+          "text": "Kopanie w danych w celu znalezienia wzorca"
+        },
+        {
+          "text": "Projektowanie czegoś oryginalnego, na przykład interfejsu lub grafiki"
+        },
+        {
+          "text": "Pomaganie komuś w zrozumieniu i rozwiązaniu problemu"
+        },
+        {
+          "text": "Zgłaszanie pomysłu lub prowadzenie projektu"
+        },
+        {
+          "text": "Organizowanie informacji w przejrzyste kroki i listy kontrolne"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Który wynik napawa Cię największą dumą w pracy?",
+      "options": [
+        {
+          "text": "Trudny problem rozwiązany"
+        },
+        {
+          "text": "Coś, co ludzie uważają za piękne lub zachwycające"
+        },
+        {
+          "text": "Ktoś, komu pomogłem się rozwijać lub odnieść sukces"
+        },
+        {
+          "text": "Transakcja zamknięta lub decyzja wygrana"
+        },
+        {
+          "text": "Projekt dostarczony w terminie, bez luźnych końcówek"
+        },
+        {
+          "text": "Coś, co działa sprawnie, zbudowane własnymi rękami"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Jaką rolę naturalnie przyjmujesz w zespole?",
+      "options": [
+        {
+          "text": "Specjalista, który zagłębia się w najtrudniejsze kwestie"
+        },
+        {
+          "text": "Planista, który utrzymuje wszystko na właściwej drodze"
+        },
+        {
+          "text": "Przekonujący, który popycha decyzje do przodu"
+        },
+        {
+          "text": "Słuchacz, który utrzymuje ludzi w kontakcie"
+        },
+        {
+          "text": "Pomysłodawca, który wnosi świeże spojrzenie"
+        },
+        {
+          "text": "Osoba wykonująca, która wykonuje praktyczną pracę"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "W jakim środowisku wolałbyś pracować?",
+      "options": [
+        {
+          "text": "Cicha przestrzeń, w której mogę się skupić przez długi czas"
+        },
+        {
+          "text": "Praktyczne ustawienie z narzędziami i systemami"
+        },
+        {
+          "text": "Studio, w którym pomysły kształtowane są wizualnie"
+        },
+        {
+          "text": "Zespół, w którym cały dzień rozmawiam z ludźmi"
+        },
+        {
+          "text": "Miejsce, w którym panuje szybkie tempo, z celami i konkurencją"
+        },
+        {
+          "text": "Zorganizowane miejsce z jasnymi zasadami i harmonogramami"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Który rodzaj nauki sprawia Ci największą przyjemność?",
+      "options": [
+        {
+          "text": "Zanurzanie się głęboko w temat techniczny"
+        },
+        {
+          "text": "Ćwiczę umiejętność praktyczną, dopóki jej nie opanuję"
+        },
+        {
+          "text": "Odkrywanie kreatywnych pomysłów i projektów"
+        },
+        {
+          "text": "Zrozumienie ludzi i tego, co ich motywuje"
+        },
+        {
+          "text": "Prowadzenie dyskusji i przekonywanie innych"
+        },
+        {
+          "text": "Opanowanie przejrzystych i niezawodnych procesów"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Na jaki wynik w pracy oddałbyś wyższą pensję?",
+      "options": [
+        {
+          "text": "Rozwiązywanie trudnych problemów"
+        },
+        {
+          "text": "Budowanie czegoś namacalnego"
+        },
+        {
+          "text": "Twórcza wolność"
+        },
+        {
+          "text": "Pomaganie ludziom"
+        },
+        {
+          "text": "Wpływ i uznanie"
+        },
+        {
+          "text": "Stabilność i porządek"
+        }
+      ]
+    }
+  ]
+}

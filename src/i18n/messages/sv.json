@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Ärliga självtester med gratis resultat",
+    "siteDescription": "Gratis självbedömning: karriärpassform, 16 personlighetstyper, anknytningsstil, kärleksspråk, kommunikationsstil, inlärningsstil, utmattningskontroll, utlandsanpassning och pengapersonlighet. Se ditt resultat gratis; fullständiga rapporter är engångsbetalningar.",
+    "testsIndexTitle": "Alla tester – gratis självbedömningar",
+    "testsIndexDescription": "Gratis självbedömningar med ärliga resultat: karriärpassform, 16 personlighetstyper, anknytningsstil, kärleksspråk, kommunikationsstil, inlärningsstil, utmattningskontroll, utlandsanpassning och pengapersonlighet.",
+    "testTitle": "{title} — Gratis, ärlig, ingen registrering",
+    "quizTitle": "{title} – Gratis test",
+    "reportTitle": "Din rapport",
+    "reportDescription": "Din personliga Elwyn-rapport."
+  },
+  "nav": {
+    "home": "Hem",
+    "tests": "Tester",
+    "howItWorks": "Hur det fungerar",
+    "faq": "FAQ",
+    "cta": "Gör ett gratis test",
+    "language": "Språk"
+  },
+  "footer": {
+    "tests": "Tester",
+    "elwyn": "Elwyn",
+    "company": "Företag",
+    "allTests": "Alla tester",
+    "careerFit": "Karriärpassformstest",
+    "type16": "16 personlighetstyper",
+    "attachment": "Fastsättningsstil",
+    "money": "Pengar personlighet",
+    "howItWorks": "Hur det fungerar",
+    "faq": "FAQ",
+    "guides": "Guider",
+    "shouldIChangeJobs": "Ska jag byta jobb?",
+    "whatCareerFitsMe": "Vilken karriär passar mig?",
+    "about": "Om",
+    "privacy": "Sekretesspolicy",
+    "terms": "Användarvillkor",
+    "rights": "© {year} Elwyn. All rights reserved."
+  },
+  "common": {
+    "startFree": "Börja gratis",
+    "details": "Detaljer",
+    "allTests": "Alla tester",
+    "retake": "Gör om testet",
+    "downloadPdf": "Ladda ner PDF",
+    "aboutTest": "← Om detta test",
+    "questionsLine": "{n} frågor · {min} min · {price} fullständig rapport",
+    "testsIndexQuestionsLine": "{n} frågor · {min} min · gratis resultat · {price} fullständig rapport",
+    "questionCount": "{n} frågor",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Gratis resultat · Ingen registrering",
+    "heroTagline": "Självbedömningar",
+    "heroTitleA": "Känn dig själv lite bättre.",
+    "heroTitleB": "Se ditt resultat gratis.",
+    "heroSubtitle": "Nio snabba självbedömningar — från karriärpassform och personlighetstyp till anknytningsstil, kommunikation, pengavanor och utbrändhet. Svara ärligt, se ditt resultat gratis och lås upp hela rapporten bara om du vill ha detaljerna.",
+    "browseAll": "Bläddra bland alla tester",
+    "careerFit": "Karriärpassformstest",
+    "noteTitle": "Ärlig design:",
+    "noteDesc": "Inget konto behövs. Varje test tar 3–8 minuter. Dessa är verktyg för självreflektion, inte medicinska, psykologiska eller ekonomiska råd.",
+    "testsEyebrow": "Tester",
+    "testsHeading": "Välj ett test",
+    "testsIntro": "Varje test ger dig ett gratis resultat. Hela rapporten är en engångsbetalning – ingen prenumeration.",
+    "whyTagline": "Varför Elwyn",
+    "whyTitle": "Resultat du faktiskt kan använda",
+    "whySubtitle": "Inget horoskopsamtal på fyra bokstäver. Enkla svar, ärliga gränser och något att testa den här veckan.",
+    "features": [
+      {
+        "title": "Gratis resultat först",
+        "description": "Du ser din typ, nivå eller huvudmatch innan du betalar något. Ingen e-postport för att se gratisdelen."
+      },
+      {
+        "title": "Klart språk, ingen jargong",
+        "description": "Poäng förklaras i vardagliga ord, med praktiska nästa steg - inte väggar av psykologiska termer."
+      },
+      {
+        "title": "Engångspris, inget abonnemang",
+        "description": "Fullständiga rapporter kostar $5,90–$9,90 en gång. Inget konto, ingen återkommande avgift, behåll det som en PDF."
+      },
+      {
+        "title": "Ärlig om gränser",
+        "description": "Vi säger tydligt vad varje resultat är och inte är. Inga kliniska diagnoser, inga investeringsråd, inga överkrav."
+      }
+    ],
+    "stepsTagline": "Hur det fungerar",
+    "stepsTitle": "Från frågor till användbar insikt på några minuter",
+    "stepsSubtitle": "En fråga per skärm. Gå tillbaka när som helst.",
+    "steps": [
+      {
+        "title": "1. Välj ett test",
+        "description": "Nio tester som täcker arbete, personlighet, relationer, lärande, pengar och stress."
+      },
+      {
+        "title": "2. Svara ärligt",
+        "description": "3–8 minuter. Frågor roterar vid varje besök så ett omtagning känns fräscht."
+      },
+      {
+        "title": "3. Se ditt resultat gratis",
+        "description": "Din typ, kod eller nivå – plus poängstaplar där de hjälper."
+      },
+      {
+        "title": "4. Lås upp hela rapporten om du vill ha den",
+        "description": "Engångsbetalning. Styrkor, blinda fläckar, praktiska tips och en PDF du kan skriva ut."
+      }
+    ],
+    "stepsCta": "Bläddra bland alla tester",
+    "faqTagline": "FAQ",
+    "faqTitle": "Frågor, besvarade",
+    "faq": [
+      {
+        "q": "Vilka tester kan jag ta?",
+        "a": "Karriärpassform, 16 personlighetstyper, anknytningsstil, kärleksspråk, kommunikationsstil, inlärningsstil, självkontroll av utbrändhet, utlandsanpassning och pengapersonlighet."
+      },
+      {
+        "q": "Är detta en psykologisk diagnos?",
+        "a": "Nej. Varje test är ett självreflektionsverktyg byggt från dina egna svar. Det diagnostiserar inte något tillstånd - om du kämpar, prata med en kvalificerad professionell."
+      },
+      {
+        "q": "Vad är gratis och vad betalas?",
+        "a": "Gratis: ditt huvudresultat och poängstaplar där det är relevant. Betald: hela rapporten med detaljerade avsnitt och praktiska tips. Varje test visar priset innan du betalar."
+      },
+      {
+        "q": "Behöver jag ett konto eller e-post?",
+        "a": "Inget konto behövs. Dina svar är länkade till en privat rapportlänk. Betalning sköts av Creem."
+      },
+      {
+        "q": "Ställs samma frågor varje gång?",
+        "a": "Nej. Varje besök drar en ny balanserad uppsättning frågor och blandar ordningen, så att göra om ett test känns fräscht."
+      },
+      {
+        "q": "Kan jag få en återbetalning?",
+        "a": "Om rapporten inte laddas eller något är trasigt, kontakta support@elwyn.app så fixar vi det. Se sidan med villkor för mer information."
+      }
+    ],
+    "ctaTitle": "Är du redo att förstå dig själv lite bättre?",
+    "ctaSubtitle": "Gratis resultat på varje test. Fullständiga rapporter är engångsbetalningar – ingen prenumeration.",
+    "ctaBrowse": "Bläddra bland alla tester",
+    "ctaHow": "Hur det fungerar"
+  },
+  "tests": {
+    "eyebrow": "Tester",
+    "h1": "Gratis självutvärdering",
+    "intro": "Välj ett test, svara ärligt och se ditt resultat gratis. Varje test är ett verktyg för självreflektion - inget konto, ingen prenumeration, och hela rapporten är en engångsbetalning endast om du vill ha mer information.",
+    "disclaimer": "Alla tester är endast för reflektion. De är inte medicinska, psykologiska, ekonomiska eller juridiska råd. En lagbedömning för små team planeras till senare."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Tester",
+    "startTest": "Starta det kostnadsfria testet",
+    "questionsLine": "{n} frågor · om {min} min · inget konto behövs",
+    "looksAt": "Vad det här testet ser på",
+    "freeVsPaid": "Gratis förhandsvisning kontra fullständig rapport",
+    "free": "Gratis",
+    "fullReport": "Hela rapporten – {price} en gång",
+    "oneTimeNote": "Engångsbetalning. Inget abonnemang. Kassan hanteras säkert av Creem. Du kan spara rapporten som en PDF från din webbläsare.",
+    "pleaseNote": "Observera:",
+    "faq": "FAQ",
+    "tryFree": "Prova gratis",
+    "tryFreeText": "{n} frågor, ungefär {min} minuter. Se ditt resultat innan du bestämmer dig för hela rapporten.",
+    "otherTests": "Andra tester:",
+    "seeAll": "Se alla tester",
+    "barsFreeItem": "Dina poängstaplar för varje område"
+  },
+  "quiz": {
+    "questionOf": "Fråga {n} av {total}",
+    "likertHint": "Hur exakt beskriver detta dig?",
+    "choiceHint": "Välj det alternativ som passar dig bäst",
+    "back": "Tillbaka",
+    "startOver": "Börja om",
+    "scoringTitle": "Poäng dina svar...",
+    "scoringDesc": "Detta tar några sekunder.",
+    "saveError": "Det gick inte att spara dina svar ({err}). Kontrollera din anslutning och välj det sista alternativet igen.",
+    "scale": [
+      "Håller inte med starkt",
+      "Håller inte med",
+      "Neutral",
+      "Håller med",
+      "Håller starkt med"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Laddar din rapport...",
+    "loadingDesc": "Om du precis har betalat kan den här sidan uppdateras i några sekunder.",
+    "errorTitle": "Rapporten hittades inte",
+    "errorCta": "Gör ett gratis test",
+    "notFound": "Denna rapportlänk finns inte. Kontrollera länken eller gör ett test för att skapa en ny.",
+    "buildFail": "Något gick fel när din rapport skapades. Uppdatera sidan.",
+    "loadFail": "Det gick inte att läsa in din rapport ({err}). Uppdatera sidan.",
+    "missingLink": "Rapportlänk saknas. Gör ett test för att få din egen rapport.",
+    "confirming": "Bekräftar din betalning...",
+    "confirmingDesc": "Håll ut - detta tar vanligtvis några sekunder.",
+    "freePreview": "Gratis förhandsvisning",
+    "previewIntro": "Här är vad dina svar visar. Lås upp hela rapporten för att se detaljerna.",
+    "unlockTitle": "Lås upp hela rapporten",
+    "unlockBtn": "Lås upp hela rapporten – {price}",
+    "unlockSub": "Engångsbetalning. Inget abonnemang. Utcheckning av Creem.",
+    "lockedFallback": [
+      "Fullständig rapportinformation",
+      "Praktiska nästa steg",
+      "En ren PDF som du kan behålla"
+    ],
+    "yourResult": "Ditt resultat",
+    "yourScores": "Dina poäng",
+    "moreScores": "Fler poäng",
+    "codeLabel": "Kod",
+    "paidEyebrow": "Din fullständiga rapport",
+    "match": "{fit} % matchning",
+    "strengths": "Styrkor",
+    "gaps": "Luckor att stänga",
+    "plan": "90-dagars plan",
+    "month": "Månad {n}",
+    "top3": "Dina topp 3 matcher",
+    "otherRoles": "Andra nära roller",
+    "openingCheckout": "Öppnar säker kassa...",
+    "paymentsNotOpen": "Betalningar för denna rapport är inte öppna ännu. Kom tillbaka snart.",
+    "checkoutUnavailable": "Utcheckning är tillfälligt otillgänglig. Försök igen om en minut.",
+    "networkError": "nätverksfel",
+    "downloadPdf": "Ladda ner PDF",
+    "retake": "Gör om testet",
+    "allTests": "Alla tester"
+  },
+  "server": {
+    "blockStrengths": "Dina styrkor",
+    "blockGrowth": "Där du kan växa",
+    "blockWork": "På jobbet",
+    "blockRelationships": "I nära relationer",
+    "blockTips": "Praktiska nästa steg",
+    "highestScore": "Ditt högsta betyg är {name} ({score}%).",
+    "lowestScore": "Din lägsta poäng är {name} ({score}%).",
+    "defaultDisclaimer": "Denna rapport är ett verktyg för självreflektion byggt utifrån dina egna svar. Det är inte en psykologisk eller medicinsk diagnos.",
+    "careerResultLabel": "Din bästa karriärmatch",
+    "careerResultMeta": "Holland-kod (intressen)",
+    "careerResultTagline": "Matchpoäng 0–100, baserat på ditt intresse och personlighetssvar.",
+    "careerBarsTitle": "Din personlighetsprofil",
+    "careerExtraBarsTitle": "Din intresseprofil (RIASEC)",
+    "traits": {
+      "O": "Öppenhet",
+      "C": "Samvetsgrannhet",
+      "E": "Extraversion",
+      "A": "Behaglighet",
+      "N": "Emotionell reaktivitet"
+    },
+    "riasec": {
+      "R": "Realistiskt",
+      "I": "Undersökande",
+      "A": "Konstnärlig",
+      "S": "Social",
+      "E": "Företagsam",
+      "C": "Konventionell"
+    },
+    "careerFallback": {
+      "disclaimer": "Denna rapport är ett verktyg för självreflektion byggt utifrån dina egna svar. Det är inte en psykologisk diagnos, och en matchpoäng är inte ett löfte om framgång på jobbet.",
+      "headline": "Din starkaste matchning: {name}",
+      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): du är {phrase}{suffix}",
+      "strengthAbove": "— över vad denna roll vanligtvis behöver.",
+      "strengthClose": "— nära vad denna roll vanligtvis behöver.",
+      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "noGaps": "Inga större blinda fläckar på egenskaperna som denna roll bryr sig om – fortsätt att bevisa det i riktiga projekt.",
+      "why": "{work} Din intresseprofil överensstämmer med {riasecFit} % med vad personer i den här rollen tycker om att göra, och dina personlighetssvar är {traitFit} % nära rollens typiska profil.",
+      "plan1": "Börja med en liten, verklig uppgift inom detta område (3–4 timmar i veckan) och avsluta något du kan visa. {watchOut}",
+      "plan2": "Arbeta med den största luckan först. {gap} Be någon som redan är i rollen om 20 minuters feedback om ditt arbete.",
+      "plan3": "Paketera ditt arbete i en kort fallstudie och lägg den på ditt CV eller portfolio. Ansök till 5 roller, eller ta ett relaterat projekt i ditt nuvarande jobb."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "nyfiken, fantasifull och öppen för nya idéer",
+        "low": "praktisk, grundad och föredrar beprövade sätt",
+        "tip": "välj ett litet sidoprojekt i ett nytt område och avsluta det."
+      },
+      "C": {
+        "high": "organiserad, pålitlig och följer upp",
+        "low": "flexibel och spontan, mindre bunden av rutin",
+        "tip": "använd en enkel veckoplan och spåra deadlines tills uppföljningen blir automatisk."
+      },
+      "E": {
+        "high": "energiserad av människor och samtal",
+        "low": "bekväm med att arbeta tyst och självständigt",
+        "tip": "prata en gång i varje möte och ge en kort uppdatering till ditt team varje vecka."
+      },
+      "A": {
+        "high": "samarbetsvillig, empatisk och lagorienterad",
+        "low": "direkt, tuff och villig att utmana andra",
+        "tip": "träna aktivt lyssnande och be en lagkamrat om feedback på hur du hanterar oenighet."
+      },
+      "N": {
+        "high": "snabbt att känna press och uppmärksam på risker",
+        "low": "lugn och stadig under press",
+        "tip": "skydda sömn och träning och dela upp stora uppgifter i små steg för att hålla stressen hanterbar."
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistisch: praktisch, gereedschap, dingen",
+    "I": "Onderzoekend - analyse, ideeën, probleemoplossing",
+    "A": "Artistiek — creativiteit, design, expressie",
+    "S": "Sociaal – helpen, onderwijzen, mensen",
+    "E": "Ondernemend – leiden, overtuigen, verkopen",
+    "C": "Conventioneel – volgorde, data, proces"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Backend-ontwikkelaar",
+      "work": "Bouwt API's, services en datamodellen die producten aandrijven.",
+      "watchOut": "Lange solo-foutopsporingssessies: constante focus en geduld voor details."
+    },
+    "frontend-developer": {
+      "title": "Frontend-ontwikkelaar",
+      "work": "Zet ontwerpen om in snelle, toegankelijke interfaces die mensen dagelijks gebruiken.",
+      "watchOut": "Frequente contextwisseling tussen ontwerp, code en feedback."
+    },
+    "data-analyst": {
+      "title": "Data-analist",
+      "work": "Zet ruwe cijfers om in duidelijke antwoorden en dashboards voor beslissingen.",
+      "watchOut": "Veel gegevensopschoning en vragen van belanghebbenden: precisie is belangrijk."
+    },
+    "data-scientist": {
+      "title": "Datawetenschapper / ML-ingenieur",
+      "work": "Bouwt modellen en experimenten om te voorspellen, classificeren en verklaren.",
+      "watchOut": "Onzekere resultaten en veel wiskunde: comfort met dubbelzinnigheid is vereist."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE-ingenieur",
+      "work": "Houdt systemen betrouwbaar met automatisering, monitoring en incidentoplossingen.",
+      "watchOut": "Druk op afroep en snelle reactie op incidenten."
+    },
+    "qa-engineer": {
+      "title": "QA / Testingenieur",
+      "work": "Vindt wat kapot gaat voordat gebruikers dat doen en houdt de kwaliteit voorspelbaar.",
+      "watchOut": "Herhaalde controles: geduld en systematische gewoonten zijn belangrijk."
+    },
+    "product-manager": {
+      "title": "Productmanager",
+      "work": "Bepaalt wat er vervolgens gaat worden gebouwd en stemt ontwerp, technologie en business op elkaar af.",
+      "watchOut": "Voortdurende vergaderingen en concurrerende prioriteiten: je hebt een dikke huid nodig."
+    },
+    "ux-designer": {
+      "title": "UX / UI-ontwerper",
+      "work": "Onderzoekt gebruikersbehoeften en ontwerpt stromen en interfaces die gemakkelijk aanvoelen.",
+      "watchOut": "Subjectieve feedbackrondes: je moet ideeën verdedigen en herzien."
+    },
+    "tech-support": {
+      "title": "Technische ondersteuning / Customer Succes Engineer",
+      "work": "Helpt klanten technische problemen op te lossen en waarde uit het product te halen.",
+      "watchOut": "Herhaalde tickets en emotionele gesprekken: geduld is de sleutel."
+    },
+    "security-engineer": {
+      "title": "Beveiligingsingenieur",
+      "work": "Vindt en sluit zwakke punten voordat aanvallers dat doen.",
+      "watchOut": "Moet actueel blijven – over aandacht voor detail valt niet te onderhandelen."
+    },
+    "engineering-manager": {
+      "title": "Engineering Manager",
+      "work": "Laat een team van ingenieurs groeien en houdt de levering gezond.",
+      "watchOut": "Minder tijd voor het schrijven van code – veel problemen met mensen."
+    },
+    "marketing-manager": {
+      "title": "Marketingmanager",
+      "work": "Plan campagnes en boodschappen die de juiste doelgroep bereiken en overtuigen.",
+      "watchOut": "Voortdurende druk om cijfers te halen – veerkracht en tolerantie voor dubbelzinnigheid zijn belangrijk."
+    },
+    "sales-manager": {
+      "title": "Accountmanager / Salesmanager",
+      "work": "Bouwt relaties op met klanten en sluit deals die voldoen aan de omzetdoelstellingen.",
+      "watchOut": "Afwijzing hoort bij elke week: je hebt een dikke huid en een stabiele opvolging nodig."
+    },
+    "accountant": {
+      "title": "Boekhouder",
+      "work": "Houdt financiële gegevens nauwkeurig bij en bereidt rapporten en belastingaangiften voor.",
+      "watchOut": "Herhaaldelijk detailwerk en harde deadlines: een foutje kost tijd om te repareren."
+    },
+    "financial-analyst": {
+      "title": "Financieel Analist",
+      "work": "Bouwt modellen en analyses om budgetten en investeringsbeslissingen te begeleiden.",
+      "watchOut": "Hoge inzetten op elk nummer – fouten zijn zichtbaar en deadlines zijn krap."
+    },
+    "teacher": {
+      "title": "Leraar",
+      "work": "Plant lessen en helpt studenten begrijpen, oefenen en groeien.",
+      "watchOut": "Emotionele arbeid is constant – geduld en duidelijke grenzen houden je op de been."
+    },
+    "nurse": {
+      "title": "Geregistreerde verpleegster",
+      "work": "Zorgt voor patiënten, bewaakt hun toestand en coördineert met artsen.",
+      "watchOut": "Lange diensten en hoge stress: fysiek uithoudingsvermogen en emotionele rust zijn belangrijk."
+    },
+    "doctor": {
+      "title": "Arts",
+      "work": "Stelt aandoeningen vast en beslist samen met patiënten en collega's over de behandeling.",
+      "watchOut": "Jarenlange studie en beslissingen over leven of dood – aanhoudende focus en verantwoordelijkheid."
+    },
+    "lawyer": {
+      "title": "Advocaat",
+      "work": "Onderzoekt regels, bouwt argumenten op en vertegenwoordigt cliënten bij geschillen.",
+      "watchOut": "Lange werkdagen en vijandig werk: precisie en veerkracht zijn essentieel."
+    },
+    "graphic-designer": {
+      "title": "Grafisch ontwerper",
+      "work": "Creëert visuals, lay-outs en merken die een boodschap communiceren.",
+      "watchOut": "Feedback van klanten kan veel herzieningen met zich meebrengen; je hebt een dikke huid en duidelijke slips nodig."
+    },
+    "mechanical-engineer": {
+      "title": "Mechanische ingenieur",
+      "work": "Ontwerpt, test en verbetert machines, producten en productieprocessen.",
+      "watchOut": "Ontwerpen moeten tests in de echte wereld overleven – geduld voor iteratie en detail."
+    },
+    "civil-engineer": {
+      "title": "Civiel ingenieur",
+      "work": "Plannen en begeleiden van de aanleg van wegen, bruggen en gebouwen.",
+      "watchOut": "Veiligheid en budget zijn beide afhankelijk van uw controles; nauwkeurigheid en aanwezigheid op de locatie zijn van belang."
+    },
+    "social-worker": {
+      "title": "Maatschappelijk werker",
+      "work": "Ondersteunt mensen die in moeilijkheden verkeren en verbindt hen met diensten.",
+      "watchOut": "Zware emotionele gevallen – grenzen en zelfzorg zijn niet optioneel."
+    },
+    "operations-manager": {
+      "title": "Operationeel manager",
+      "work": "Zorgt ervoor dat de dagelijkse processen soepel verlopen en de teams op elkaar worden afgestemd.",
+      "watchOut": "Voortdurende brandbestrijding op vele details: je hebt kalmte en prioriteiten nodig."
+    },
+    "research-scientist": {
+      "title": "Onderzoeker",
+      "work": "Ontwerpt onderzoeken, voert experimenten uit en publiceert wat het bewijsmateriaal laat zien.",
+      "watchOut": "Financiering en lange tijdlijnen: volharding tot en met mislukking is onderdeel van het werk."
+    },
+    "hr-specialist": {
+      "title": "HR / People-specialist",
+      "work": "Rekruteert, ondersteunt en ontwikkelt mensen, en verzorgt het werkplekbeleid.",
+      "watchOut": "Een evenwicht vinden tussen de behoeften van werknemers en bedrijfsregels: eerlijkheid en vertrouwelijkheid zijn belangrijk."
+    }
+  }
+}

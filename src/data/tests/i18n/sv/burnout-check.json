@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Självkontroll av utbrändhet och stress",
+  "navTitle": "Utbrändhetskontroll",
+  "tagline": "Se om arbetsstressen börjar slita på dig",
+  "metaDescription": "Gratis 24-frågors självkontroll av utbrändhet och stress. Se din risknivå fri, lås sedan upp praktiska återhämtningssteg och gränsråd för $6,90.",
+  "resultLabel": "Din risknivå för utbrändhet",
+  "resultMeta": "Baserat på utmattning, avskildhet och känsla av prestation",
+  "barsTitle": "Dina tre poäng",
+  "disclaimer": "Detta är en självkontroll, inte en medicinsk eller psykologisk diagnos. Om du känner dig ihållande hopplös, oförmögen att hantera eller har tankar på att skada dig själv, kontakta omedelbart en läkare, en kvalificerad psykiatrisk specialist eller din lokala räddningstjänst.",
+  "locked": [
+    "Vilket område sliter på dig: trötthet, avskildhet eller förlorat självförtroende",
+    "Vad dina poäng betyder på vanlig engelska",
+    "Små återhämtningssteg du kan påbörja den här veckan",
+    "Hur man sätter gränser utan att bränna broar",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Att känna sig trött är normalt. Att känna sig trött, avstängd och som ingenting spelar någon roll - i veckor - är ett tecken på att din stress inte lindras. Denna självkontroll med 24 frågor tittar på tre tecken: utmattning, avskildhet och en lägre känsla av prestation.",
+    "Din risknivå är gratis. Lås upp hela guiden för 6,90 USD för en tydlig bild av vilket område som behöver uppmärksammas först och praktiska steg för att återhämta dig."
+  ],
+  "highlights": [
+    "Utmattning — känner mig uttömd och går tom",
+    "Avskildhet — blir cynisk, frånkopplad eller går igenom rörelserna",
+    "Låg känsla av prestation - tvivlar på ditt arbete och framsteg",
+    "Risknivå i klarspråk: låg, måttlig eller hög"
+  ],
+  "faq": [
+    {
+      "q": "Är detta en medicinsk eller psykologisk diagnos?",
+      "a": "Nej. Det är en självkontroll endast för reflektion. Om du har det svårt, kontakta en läkare eller psykiatriker."
+    },
+    {
+      "q": "Är detta baserat på en upphovsrättsskyddad burnout-skala?",
+      "a": "Nej. Alla uttalanden är våra egna och skrivna för denna självkontroll. De tre områdena - utmattning, avskildhet och prestation - är ofta diskuterade dimensioner av utbrändhet."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din totala risknivå och tre poängstaplar. Betald ($6,90, en gång): den fullständiga guiden med vad dina poäng betyder och praktiska återställningssteg."
+    },
+    {
+      "q": "Är ett högt betyg en anledning till panik?",
+      "a": "Nej. Det är en uppmaning att ta din stress på allvar och göra förändringar - ofta med stöd från människor runt omkring dig eller en professionell."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Utmattning"
+    },
+    {
+      "key": "detachment",
+      "name": "Avskildhet"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Tappade självförtroendet"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Jag känner mig känslomässigt utmattad när jag är klar med jobbet."
+    },
+    {
+      "id": "x2",
+      "text": "Jag vaknar trött även efter en hel natts sömn."
+    },
+    {
+      "id": "x3",
+      "text": "Jag har svårt att få tillbaka energin när jag är ledig."
+    },
+    {
+      "id": "x4",
+      "text": "Jag känner mig utmattad innan arbetsdagen ens har börjat."
+    },
+    {
+      "id": "x5",
+      "text": "Små uppgifter känns mycket tyngre än de brukade göra."
+    },
+    {
+      "id": "x6",
+      "text": "Jag känner mig ofta fysiskt sliten i slutet av veckan."
+    },
+    {
+      "id": "x7",
+      "text": "Jag har mindre tålamod med människor än jag brukade."
+    },
+    {
+      "id": "x8",
+      "text": "Jag känner att jag går på tom de flesta dagar."
+    },
+    {
+      "id": "d1",
+      "text": "Jag har blivit mer cynisk inför mitt arbete."
+    },
+    {
+      "id": "d2",
+      "text": "Jag bryr mig mindre om resultatet av mitt arbete än vad jag brukade göra."
+    },
+    {
+      "id": "d3",
+      "text": "Jag finner mig själv gå igenom rörelserna."
+    },
+    {
+      "id": "d4",
+      "text": "Jag tvivlar på om mitt arbete gör någon skillnad."
+    },
+    {
+      "id": "d5",
+      "text": "Jag undviker att tänka på jobbet så mycket som möjligt."
+    },
+    {
+      "id": "d6",
+      "text": "Jag känner mig frånkopplad från människorna jag jobbar med."
+    },
+    {
+      "id": "d7",
+      "text": "Jag har svårt att intressera mig för mina arbetsuppgifter."
+    },
+    {
+      "id": "d8",
+      "text": "Jag gör det minsta och stänger av så fort jag kan."
+    },
+    {
+      "id": "i1",
+      "text": "Jag känner att jag inte får något vettigt gjort."
+    },
+    {
+      "id": "i2",
+      "text": "Jag kämpar för att se mina egna framsteg eller prestationer."
+    },
+    {
+      "id": "i3",
+      "text": "Jag känner mig ineffektiv på att lösa de problem jag möter på jobbet."
+    },
+    {
+      "id": "i4",
+      "text": "Jag tvivlar på min förmåga att göra mitt jobb bra."
+    },
+    {
+      "id": "i5",
+      "text": "Jag känner att jag har tappat förtroendet för de färdigheter jag en gång hade."
+    },
+    {
+      "id": "i6",
+      "text": "Jag känner att inget jag gör kommer att göra skillnad."
+    },
+    {
+      "id": "i7",
+      "text": "Jag tycker att det är svårare att hantera problem på jobbet än förr."
+    },
+    {
+      "id": "i8",
+      "text": "Jag känner mig besviken över vad jag uppnår."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Balanserad",
+      "tagline": "Dina stressnivåer ser hanterbara ut just nu.",
+      "summary": "Du har trötta dagar som alla andra, men du återhämtar dig och du känner dig fortfarande kopplad till det du gör. Din risk för utbrändhet ser låg ut just nu.",
+      "strengths": [
+        "Du återhämtar dig bra under ledigheten",
+        "Du finner fortfarande mening i ditt arbete",
+        "Du har energi till saker utanför jobbet"
+      ],
+      "growth": [
+        "Skydda de vanor som håller dig stabil",
+        "Håll utkik efter tidiga tecken under hektiska säsonger",
+        "Kolla in med kollegor som verkar mer ansträngda än du"
+      ],
+      "work": "Håll gränser kring din tid och fortsätt göra vad som helst som fungerar - sömn, träning, raster och ledig tid.",
+      "tips": [
+        "Skydda en NO-work-kväll i veckan",
+        "Boka din nästa riktiga semester nu",
+        "Fråga en kollega hur de egentligen mår"
+      ]
+    },
+    "moderate": {
+      "name": "Ansträngd",
+      "tagline": "Stress börjar visa sig - agera innan det blir normalt.",
+      "summary": "Du är oftare trött än inte och arbetet kan kännas tyngre eller mindre meningsfullt än tidigare. Det är den punkt där små förändringar har störst effekt.",
+      "strengths": [
+        "Du märker fortfarande att något är avstängt",
+        "Du har områden i ditt liv som fortfarande laddar upp dig",
+        "Du kan vända detta med några fokuserade förändringar"
+      ],
+      "growth": [
+        "Vänta inte på semester för att fixa detta",
+        "Hitta det största avloppet och sätt en gräns runt det",
+        "Prata med någon du litar på om hur du känner"
+      ],
+      "work": "Titta på din vecka: vilka uppgifter, personer eller timmar dränerar dig mest? Klipp, delegera eller omförhandla en av dem, och skydda en riktig lunchrast.",
+      "tips": [
+        "Välj en arbetsgräns och behåll den i två veckor",
+        "Rör dig eller gå 20 minuter om dagen",
+        "Berätta för en vän eller chef en ärlig mening om hur du känner"
+      ]
+    },
+    "high": {
+      "name": "Körs på Tom",
+      "tagline": "Du visar starka tecken på utbrändhet – ta detta på allvar.",
+      "summary": "Utmattning, avskildhet eller förlorat självförtroende visar sig starkt för dig. Detta är inte ett karaktärsfel eller ett tecken på att du är svag – det är vad som händer när stressen pågår för länge utan tillräckligt med återhämtning.",
+      "strengths": [
+        "Du svarade ärligt - det kräver mod",
+        "Du har redan upptäckt vad som är fel",
+        "Detta kan förbättras med stöd och verkliga förändringar"
+      ],
+      "growth": [
+        "Försök inte fixa detta ensam eller genom att trycka hårdare",
+        "Prata med en läkare, en psykiatrisk specialist eller en betrodd person den här veckan",
+        "Minska kraven där du kan: ledighet, färre åtaganden, be om hjälp"
+      ],
+      "work": "Utbrändhet fixar sig inte med viljestyrka. Ta ledigt i realtid om du kan, prata med din chef eller HR om arbetsbelastning och sök professionellt stöd.",
+      "tips": [
+        "Boka ett läkar- eller rådgivningstillfälle denna vecka",
+        "Berätta för en person som du litar på hur du verkligen mår",
+        "Klipp ett åtagande från din vecka – idag"
+      ]
+    }
+  }
+}

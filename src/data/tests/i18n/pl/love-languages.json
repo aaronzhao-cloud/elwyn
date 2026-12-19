@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test z języka miłości",
+  "navTitle": "Języki miłości",
+  "tagline": "Odkryj, jak najbardziej czujesz się kochany i otoczony opieką",
+  "metaDescription": "Bezpłatny test języka miłosnego składający się z 30 pytań dla par i randek. Znajdź swój najlepszy sposób na poczucie bycia kochanym, a następnie odblokuj pełny przewodnik po związkach za 9,90 USD.",
+  "resultLabel": "Twój najlepszy sposób, aby poczuć się kochanym",
+  "resultMeta": "Jedna z sześciu preferencji miłosnych",
+  "barsTitle": "Twoje sześć preferencji",
+  "disclaimer": "Ten raport jest przewodnikiem do autorefleksji, który pomoże ci zrozumieć swoje preferencje w bliskich związkach. To nie jest diagnoza ani werdykt relacji.",
+  "locked": [
+    "Twoje pierwotne i wtórne preferencje miłosne",
+    "Co sprawia, że czujesz się kochany – i co po cichu Cię wyczerpuje",
+    "Jak poprosić o to, czego potrzebujesz, nie brzmiąc wymagająco",
+    "Co podarować partnerce o innym stylu",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Ludzie czują się kochani na różne sposoby: niektórzy potrzebują słów, niektórzy potrzebują czasu, niektórzy potrzebują pomocy przy zmywaniu naczyń. Ten składający się z 30 pytań test mierzy sześć preferencji — od zachęcających słów i skupionego czasu po przemyślane prezenty, praktyczną pomoc, ciepłą bliskość i wspólny rozwój.",
+    "Zobacz swój podstawowy styl miłości za darmo. Odblokuj pełny przewodnik za 9,90 USD, aby zrozumieć swój drugorzędny styl, co Cię wyczerpuje i jak prosić o to, czego potrzebujesz – niezależnie od tego, czy jesteś na randce, czy jesteś w związku małżeńskim."
+  ],
+  "highlights": [
+    "Słowa zachęcające — komplementy, uznanie i szczera pochwała",
+    "Skoncentrowany czas — niepodzielna uwaga bez telefonu w dłoni",
+    "Przemyślane żetony — drobne upominki pokazujące, że ktoś pamięta",
+    "Praktyczna pomoc — ktoś, kto ułatwi Ci dzień",
+    "Ciepła bliskość — uścisk, trzymanie za rękę, fizyczny komfort",
+    "Wspólny rozwój — partner, który wspiera Twoje cele i rozwój"
+  ],
+  "faq": [
+    {
+      "q": "Czy to „5 języków miłości”?",
+      "a": "Nie. To niezależny test obejmujący sześć obszarów preferencji i nasze własne pytania. Nie jest powiązany z żadną książką ani oceną znaku towarowego."
+    },
+    {
+      "q": "Czy pary mogą to zrobić razem?",
+      "a": "Tak – to jeden z najlepszych sposobów jego wykorzystania. Weź to osobno, a następnie porównaj swoje najlepsze style i porozmawiaj o tym, czego każda z Was potrzebuje więcej."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Za darmo: Twój najlepszy styl miłosny i sześć słupków wyników. Płatne (9,90 USD, jednorazowo): pełny przewodnik z Twoim dodatkowym stylem, tym, co Cię wyczerpuje, jak pytać o Twoje potrzeby i wskazówki dotyczące kompatybilności."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Zachęcające słowa"
+    },
+    {
+      "key": "time",
+      "name": "Skoncentrowany czas"
+    },
+    {
+      "key": "tokens",
+      "name": "Przemyślane żetony"
+    },
+    {
+      "key": "help",
+      "name": "Praktyczna pomoc"
+    },
+    {
+      "key": "closeness",
+      "name": "Ciepła bliskość"
+    },
+    {
+      "key": "growth",
+      "name": "Wspólny wzrost"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Najbardziej się o mnie troszczę, gdy ktoś mówi mi, że jest ze mnie dumny."
+    },
+    {
+      "id": "w2",
+      "text": "Szczery komplement potrafi umilić mi cały dzień."
+    },
+    {
+      "id": "w3",
+      "text": "Muszę usłyszeć „kocham cię” lub „doceniam cię”, a nie tylko to zakładać."
+    },
+    {
+      "id": "w4",
+      "text": "Bolesne słowa zostają we mnie na długo."
+    },
+    {
+      "id": "w5",
+      "text": "Kiedy ktoś dziękuje mi za coś drobnego, czuję się autentycznie zauważony."
+    },
+    {
+      "id": "t1",
+      "text": "Powolna kolacja bez telefonu znaczy dla mnie więcej niż drogi prezent."
+    },
+    {
+      "id": "t2",
+      "text": "Czuję się kochana, gdy ktoś poświęca mi całą swoją uwagę."
+    },
+    {
+      "id": "t3",
+      "text": "Najwięcej czerpię ze wspólnie spędzonego czasu, kiedy jesteśmy tylko we dwoje."
+    },
+    {
+      "id": "t4",
+      "text": "Anulowane plany bolą mnie bardziej, niż ludzie mogą sobie wyobrazić."
+    },
+    {
+      "id": "t5",
+      "text": "Spacer i prawdziwa rozmowa to mój pomysł na idealny wieczór."
+    },
+    {
+      "id": "g1",
+      "text": "Mała niespodzianka, która pokazuje, że ktoś coś o mnie pamięta, wiele dla mnie znaczy."
+    },
+    {
+      "id": "g2",
+      "text": "Znaczące prezenty, notatki czy pamiątki przechowuję latami."
+    },
+    {
+      "id": "g3",
+      "text": "Kiedy ktoś przywozi mi coś z podróży, czuję się zaopiekowany."
+    },
+    {
+      "id": "g4",
+      "text": "Przemyślany prezent mówi „znam cię” bardziej niż drogi."
+    },
+    {
+      "id": "g5",
+      "text": "Zapomnienie o ważnej randce boli bardziej, niż zwykle daję po sobie poznać."
+    },
+    {
+      "id": "h1",
+      "text": "Czuję się kochana, gdy ktoś pomaga mi w zadaniu, gdy jestem zmęczona lub zajęta."
+    },
+    {
+      "id": "h2",
+      "text": "Czyny znaczą dla mnie więcej niż słowa."
+    },
+    {
+      "id": "h3",
+      "text": "Kiedy mój partner zajmuje się obowiązkami, których nie lubię, czuję, że się o mnie troszczy."
+    },
+    {
+      "id": "h4",
+      "text": "To wiele dla mnie znaczy, gdy ktoś widzi, że potrzebuję pomocy i po prostu to robi."
+    },
+    {
+      "id": "h5",
+      "text": "Czuję wsparcie, gdy ktoś bez pytania ułatwia mi dzień."
+    },
+    {
+      "id": "c1",
+      "text": "Czuję się bezpieczna i kochana, gdy ktoś trzyma mnie za rękę lub przytula."
+    },
+    {
+      "id": "c2",
+      "text": "Komfort fizyczny uspokaja mnie szybciej niż słowa."
+    },
+    {
+      "id": "c3",
+      "text": "Lubię być blisko osoby, którą kocham, odpoczywając lub oglądając coś."
+    },
+    {
+      "id": "c4",
+      "text": "Ciepły uścisk na koniec ciężkiego dnia robi dla mnie prawdziwą różnicę."
+    },
+    {
+      "id": "c5",
+      "text": "Siedzenie blisko siebie sprawia, że ​​czuję się połączony nawet bez mówienia."
+    },
+    {
+      "id": "d1",
+      "text": "Najbardziej czuję się kochana, gdy ktoś zachęca mnie do rozwoju."
+    },
+    {
+      "id": "d2",
+      "text": "Chcę partnera, który będzie wspierał moje cele i celebrował moje postępy."
+    },
+    {
+      "id": "d3",
+      "text": "Ktoś, kto słucha moich pomysłów i rzuca mi wyzwanie, abym próbował nowych rzeczy, sprawia, że ​​czuję się doceniany."
+    },
+    {
+      "id": "d4",
+      "text": "Czuję się otoczona opieką, gdy ktoś poświęca czas, aby dowiedzieć się, co jest dla mnie ważne."
+    },
+    {
+      "id": "d5",
+      "text": "Najlepsze relacje pomagają mi stać się lepszą wersją siebie."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Zachęcające słowa",
+      "tagline": "Czujesz się kochany, kiedy to słyszysz.",
+      "summary": "Komplementy, uznanie i szczera zachęta głęboko zapadają w pamięć. Przez lata powtarzasz miłe słowa – ale także te bolesne.",
+      "strengths": [
+        "Zauważasz wysiłek i mówisz dziękuję",
+        "Potrafisz kibicować ludziom",
+        "Komunikujesz się ciepło i otwarcie"
+      ],
+      "growth": [
+        "Słowa mogą zostać z Tobą dłużej, niż zamierzałeś",
+        "Cisza może być dla ciebie oznaką dezaprobaty",
+        "Staraj się nie mierzyć miłości tylko tym, co zostało powiedziane na głos"
+      ],
+      "relationships": "Powiedz swojemu partnerowi otwarcie: „Muszę usłyszeć, że mnie doceniasz”. Poproś ich, aby opowiedzieli konkretnie – co zauważyli, a nie tylko „dobrą robotę”.",
+      "tips": [
+        "Poproś o jeden konkretny komplement tygodniowo",
+        "Zauważ, kiedy czyny okazują miłość, nawet jeśli słowa są ciche",
+        "Rozpocznij jedną rozmowę od szczerego podziękowania"
+      ]
+    },
+    "time": {
+      "name": "Skoncentrowany czas",
+      "tagline": "Czujesz się kochany, gdy ktoś poświęca ci całą swoją uwagę.",
+      "summary": "Kolacja bez telefonu, długi spacer, prawdziwa rozmowa – wtedy czujesz się najbardziej doceniony. Anulowane plany i półsłuchanie bolą bardziej, niż ludzie zdają sobie sprawę.",
+      "strengths": [
+        "Jesteś w pełni obecny wśród ludzi",
+        "Tworzysz znaczące wspólne rytuały",
+        "Słuchasz głęboko"
+      ],
+      "growth": [
+        "Możesz czuć się niekochany, nawet jeśli ktoś próbuje w inny sposób",
+        "Zajęte tygodnie mogą sprawić, że poczujesz się ignorowany",
+        "Możesz przesadzić z harmonogramem, aby to zrekompensować"
+      ],
+      "relationships": "Poproś o czas chroniony — cotygodniową randkę, godzinę bez telefonu — i chroń go w obie strony.",
+      "tips": [
+        "Ustaw jedną cykliczną godzinę bez telefonu z ukochaną osobą",
+        "Powiedz: „Tęsknię za tobą, czy możemy wkrótce spotkać się w czasie rzeczywistym?” zamiast czekać",
+        "Spróbujcie raz w tygodniu wybrać się na wspólny 20-minutowy spacer"
+      ]
+    },
+    "tokens": {
+      "name": "Przemyślane żetony",
+      "tagline": "Czujesz się kochany, gdy ktoś pamięta cię w drobny sposób.",
+      "summary": "Mała niespodzianka, notatka, pamiątka z podróży – tu nie chodzi o pieniądze. To dowód na to, że ktoś o Tobie myślał, gdy Cię nie było.",
+      "strengths": [
+        "Świetnie pamiętasz, co ludzie lubią",
+        "Jesteś troskliwy dzięki drobnym gestom",
+        "Zauważasz szczegóły dotyczące osób, które kochasz"
+      ],
+      "growth": [
+        "Możesz przeczytać za dużo w zapomnianej dacie",
+        "Możesz zrównać wydawanie pieniędzy z opieką",
+        "Zamiast sugerować, możesz powiedzieć, co ci się podoba"
+      ],
+      "relationships": "Powiedz partnerowi, co oznacza dla Ciebie ten gest: „Nie chodzi o cenę, tylko o to, że o mnie pomyślałeś”.",
+      "tips": [
+        "Prowadź krótką listę małych rzeczy, które sprawiają, że jesteś szczęśliwy",
+        "Zamiast dawać wskazówki, poproś o notatki lub małe niespodzianki",
+        "Zrób listę darmowych prezentów, które dają ci ludzie"
+      ]
+    },
+    "help": {
+      "name": "Praktyczna pomoc",
+      "tagline": "Czujesz się kochany, gdy ktoś ułatwia Ci dzień.",
+      "summary": "Zauważasz wysiłek. Ktoś, kto zdejmie z Twojego talerza obowiązki, pomoże, gdy jesteś zmęczony lub naprawi coś bez pytania, znaczy więcej niż kwiaty.",
+      "strengths": [
+        "Jesteś niezawodny i praktyczny",
+        "Okazujesz miłość poprzez działanie",
+        "Doceniasz wysiłek i konsekwentność"
+      ],
+      "growth": [
+        "Możesz nie zauważyć słodkich słów, czekając na działanie",
+        "Jeśli pomoc jest jednostronna, możesz czuć się traktowany jako coś oczywistego",
+        "Poproś o pomoc, zanim się wypalisz"
+      ],
+      "relationships": "Prośby formułuj konkretne i miłe: „Czy mógłbyś przejąć kolację we wtorki?” działa lepiej niż „Nigdy nie pomagasz”.",
+      "tips": [
+        "Poproś o jedno konkretne zadanie w tym tygodniu",
+        "Podziękuj ludziom za wysiłek, który widzisz",
+        "Powiedz głośno, że potrzebujesz wsparcia, zanim poczujesz się wyczerpany"
+      ]
+    },
+    "closeness": {
+      "name": "Ciepła bliskość",
+      "tagline": "Czujesz się kochany poprzez dotyk i fizyczną obecność.",
+      "summary": "Uścisk, trzymanie za rękę, siedzenie blisko na sofie – fizyczna bliskość uspokaja i sprawia, że ​​czujesz się bezpiecznie. Odległość, nawet w małych dawkach, może powodować odrzucenie.",
+      "strengths": [
+        "W naturalny sposób dajesz pocieszenie",
+        "Jesteś czuły i obecny",
+        "Uspokajasz ludzi wokół siebie"
+      ],
+      "growth": [
+        "Możesz czuć się odrzucony, gdy ktoś nie jest w drażliwym nastroju",
+        "Odległość fizyczna może wydawać się większa niż jest w rzeczywistości",
+        "Rozmawiaj otwarcie o preferencjach dotyczących dotyku"
+      ],
+      "relationships": "Dziel się tym, co lubisz: przytulaniem po powrocie do domu, trzymaniem się za ręce na spacerze. Zapytaj także, jak Twój partner lubi być dotykany.",
+      "tips": [
+        "Zacznij dzień od prawdziwego uścisku",
+        "Poproś o pocieszenie, kiedy go potrzebujesz, zamiast czuć się przygnębionym",
+        "Sprawdź preferencje partnera — dotyk powinien sprawiać przyjemność obojgu"
+      ]
+    },
+    "growth": {
+      "name": "Wspólny wzrost",
+      "tagline": "Czujesz się kochany, gdy ktoś chce, abyś był najlepszym sobą.",
+      "summary": "Wsparcie dla Twoich celów, ciekawość Twoich pomysłów i partner, który rozwija się razem z Tobą – to właśnie sprawia, że ​​czujesz się doceniany.",
+      "strengths": [
+        "Jesteś osobą ciekawą świata i otwartą na nowe pomysły",
+        "Wspierasz cele ludzi",
+        "Nadajesz dynamikę relacjom"
+      ],
+      "growth": [
+        "Możesz czuć, że utknąłeś, gdy partner nie jest ambitny",
+        "Staraj się nie zamieniać miłości w projekt",
+        "Zapewnij sobie i innym dni odpoczynku"
+      ],
+      "relationships": "Regularnie rozmawiaj o celach i marzeniach — stwórz miejsce na świętowanie zarówno małych postępów, jak i dużych zwycięstw.",
+      "tips": [
+        "Podziel się jednym celem, z którego jesteś podekscytowany w tym tygodniu",
+        "Zapytaj partnera, nad czym pracuje",
+        "Świętuj głośno małe zwycięstwo"
+      ]
+    }
+  }
+}

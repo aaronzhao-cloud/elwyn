@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Geldpersoonlijkheidstest",
+  "navTitle": "Geld persoonlijkheid",
+  "tagline": "Begrijp hoe u werkelijk uitgavenbeslissingen neemt",
+  "metaDescription": "Gratis geld-persoonlijkheidstest met 20 vragen. Ontdek of u een spaarder, spender, planner of gever bent en ontgrendel vervolgens uw volledige gids over geldgewoonten voor $ 5,90.",
+  "resultLabel": "Jouw geldpersoonlijkheid",
+  "resultMeta": "Een van de vier geldgewoonten",
+  "barsTitle": "Je vier geldgewoonten",
+  "disclaimer": "Dit rapport is een zelfreflectiegids over geldgewoonten en persoonlijkheid. Het is geen financieel, fiscaal of beleggingsadvies. Neem voor belangrijke financiële beslissingen contact op met een gekwalificeerde professional.",
+  "locked": [
+    "Je belangrijkste geldpersoonlijkheid en wat deze drijft",
+    "De uitgaventriggers waar u waarschijnlijk voor zult vallen",
+    "Een eenvoudige gewoonte die bij jouw stijl past (geen budgetteringslezing)",
+    "Hoe jouw stijl naar voren komt bij een partner of gezin",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Waarom voelen sommige mensen zich ongemakkelijk tenzij de spaarrekening vol is, terwijl anderen graag geld uitgeven aan de mensen om hen heen? Deze test met twintig vragen onderzoekt vier geldgewoonten: voorzichtig sparen, spontane uitgaven, plannen en geven.",
+    "Bekijk uw primaire geldpersoonlijkheid gratis. Ontgrendel uw volledige gids voor $ 5,90 om inzicht te krijgen in uw triggers, een gewoonte die bij uw stijl past en hoe uw gewoonten tot uiting komen in relaties."
+  ],
+  "highlights": [
+    "Voorzichtige spaarder – veiligheid, demping en toezicht op elke uitstroom",
+    "Spontane spender – nu genieten en impulsief kopen",
+    "Planner - budgetten, doelen en weten waar het geld naartoe gaat",
+    "Generous Giver - vrienden behandelen en mensen helpen van wie je houdt"
+  ],
+  "faq": [
+    {
+      "q": "Geeft dit beleggingsadvies?",
+      "a": "Nee. Het beschrijft alleen geldgewoonten en persoonlijkheid. Het is geen financieel, fiscaal of beleggingsadvies."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: je belangrijkste geldpersoonlijkheid en vier scorebalken. Betaald ($ 5,90, eenmalig): de volledige gids met jouw triggers, een gewoonte die bij jouw stijl past en relatietips."
+    },
+    {
+      "q": "Kunnen koppels het samen doen?",
+      "a": "Ja – het vergelijken van geldpersoonlijkheden is een van de handigste manieren om deze test te gebruiken. Neem het apart en vergelijk de aantekeningen."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Voorzichtige spaarder"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontane spender"
+    },
+    {
+      "key": "planner",
+      "name": "Planner"
+    },
+    {
+      "key": "giver",
+      "name": "Royale Gever"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Ik voel mij ongerust als mijn spaarrekening lager staat dan normaal."
+    },
+    {
+      "id": "s2",
+      "text": "Ik hou ervan om wat geld achter de hand te hebben voor noodgevallen."
+    },
+    {
+      "id": "s3",
+      "text": "Ik vergelijk de prijzen zorgvuldig voordat ik iets koop."
+    },
+    {
+      "id": "s4",
+      "text": "Ik spaar liever voor de toekomst dan dat ik nu geld uitgeef."
+    },
+    {
+      "id": "s5",
+      "text": "Ik houd maandelijks nauwlettend in de gaten wat er van mijn bankrekening afkomt."
+    },
+    {
+      "id": "p1",
+      "text": "Ik koop vaak iets impulsief, gewoon omdat het goed voelt."
+    },
+    {
+      "id": "p2",
+      "text": "Ik geniet ervan mezelf te trakteren zonder vooruit te plannen."
+    },
+    {
+      "id": "p3",
+      "text": "Ik geef liever nu geld uit aan ervaringen dan dat ik spaar voor later."
+    },
+    {
+      "id": "p4",
+      "text": "Verkoop en beperkte aanbiedingen zijn voor mij moeilijk te weerstaan."
+    },
+    {
+      "id": "p5",
+      "text": "Ik geef soms meer uit aan een avondje uit of een reis dan eigenlijk de bedoeling was."
+    },
+    {
+      "id": "l1",
+      "text": "Ik weet ongeveer waar mijn geld elke maand naartoe gaat."
+    },
+    {
+      "id": "l2",
+      "text": "Ik stel besparingsdoelen en houd mijn voortgang bij."
+    },
+    {
+      "id": "l3",
+      "text": "Grote aankopen plan ik van tevoren."
+    },
+    {
+      "id": "l4",
+      "text": "Ik vind het leuk om een ​​budget opgeschreven te hebben."
+    },
+    {
+      "id": "l5",
+      "text": "Ik bekijk mijn uitgaven minimaal één keer per maand."
+    },
+    {
+      "id": "g1",
+      "text": "Ik betaal graag voor vrienden of familie als ik kan."
+    },
+    {
+      "id": "g2",
+      "text": "Ik geef vaak cadeaus die voor de gelegenheid een beetje duur zijn."
+    },
+    {
+      "id": "g3",
+      "text": "Ik vind het moeilijk om niet te helpen als iemand om wie ik geef geld nodig heeft."
+    },
+    {
+      "id": "g4",
+      "text": "Ik voel mij goed als ik de mensen om mij heen kan behandelen."
+    },
+    {
+      "id": "g5",
+      "text": "Ik leen soms geld aan mensen die ik ken."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Voorzichtige spaarder",
+      "tagline": "Je slaapt beter als het vangnet vol is.",
+      "summary": "Je voelt je ongemakkelijk als de buffer dun is en je voelt je opgelucht als het spaargeld groeit. Je controleert prijzen, weegt aankopen en wilt graag weten of morgen gedekt is.",
+      "strengths": [
+        "Gedisciplineerd met dagelijkse uitgaven",
+        "Goed in het voorbereiden op verrassingen",
+        "Zelden beïnvloed door impulsaankopen"
+      ],
+      "growth": [
+        "U kunt zich zelfs schuldig voelen voor kleine lekkernijen",
+        "Angst kan ervoor zorgen dat je je te stevig vasthoudt",
+        "Sparen zonder toestemming om te genieten kan vreugdeloos voelen"
+      ],
+      "relationships": "Je toont zorg door verantwoordelijk te zijn. Praat openlijk over uw zorgen, zodat uw partner het niet als controlerend opvat.",
+      "tips": [
+        "Zet elke maand een klein 'schuldvrij' bestedingsbedrag opzij",
+        "Schrijf één ding op waarvoor u spaart en waarom",
+        "Controleer uw buffer maandelijks, zodat u dagelijks kunt stoppen met controleren"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontane spender",
+      "tagline": "Je gelooft dat het leven bedoeld is om te leven – nu.",
+      "summary": "Je geeft graag geld uit aan ervaringen, lekkernijen en de mensen van wie je houdt. Aanbiedingen en impulsen overvallen u gemakkelijk, en spijt komt soms met het bankafschrift.",
+      "strengths": [
+        "Genereus met ervaringen en goede tijden",
+        "Zeg snel ja tegen kansen",
+        "Je geniet van het leven in het moment"
+      ],
+      "growth": [
+        "Impulsaankopen lopen sneller op dan je verwacht",
+        "In de toekomst zou jij ook graag willen stemmen",
+        "Emoties kunnen meer beslissingen sturen dan je merkt"
+      ],
+      "relationships": "Je brengt plezier en spontaniteit. Spreek een klein bedrag af zonder vragen te stellen, zodat jullie je allebei gerespecteerd voelen.",
+      "tips": [
+        "Wacht 48 uur voordat u een niet-essentiële aankoop boven een vast bedrag doet",
+        "Verplaats een klein automatisch bedrag naar spaargeld op de betaaldag",
+        "Noteer wat u voelde vóór uw laatste impulsaankoop"
+      ]
+    },
+    "planner": {
+      "name": "De Planner",
+      "tagline": "Je wilt graag weten waar elke dollar naartoe gaat.",
+      "summary": "Je stelt doelen, houdt de uitgaven bij en plant grote aankopen vooruit. Je voelt je kalm als de cijfers duidelijk zijn – en ongemakkelijk als de zaken vaag zijn.",
+      "strengths": [
+        "Georganiseerd en doelgericht",
+        "Goed in langetermijndenken",
+        "Rust in financiële beslissingen"
+      ],
+      "growth": [
+        "Het kan zijn dat je kleine dingen te veel optimaliseert",
+        "Verrassingen kunnen je angstig maken",
+        "Een te strak plan is moeilijk vol te houden"
+      ],
+      "relationships": "Je bent een vaste partner. Maak ruimte voor gedeelde doelen in plaats van alleen je eigen plan.",
+      "tips": [
+        "Houd een kleine 'flex'-lijn in uw budget vrij voor verrassingen",
+        "Controleer uw abonnement maandelijks in plaats van dagelijks",
+        "Deel één financieel doel met iemand in uw omgeving"
+      ]
+    },
+    "giver": {
+      "name": "Royale Gever",
+      "tagline": "U voelt zich het beste als er goed voor de mensen om u heen wordt gezorgd.",
+      "summary": "Je vindt het leuk om voor anderen te betalen, attente cadeaus te geven en vrienden in nood te helpen. Soms gaat uw vrijgevigheid verder dan uw portemonnee bedoeld heeft.",
+      "strengths": [
+        "Royaal en attent",
+        "Mensen voelen zich verzorgd om je heen",
+        "Je waardeert relaties boven spullen"
+      ],
+      "growth": [
+        "Ja zeggen tegen iedereen kost meer dan geld",
+        "U mag geven van geld dat u zelf nodig had",
+        "Je verdient dezelfde vriendelijkheid die je geeft"
+      ],
+      "relationships": "Je bent een warme partner. Praat over het vroegtijdig verstrekken van budgetten, zodat vrijgevigheid nooit in wrok verandert.",
+      "tips": [
+        "Stel een maandelijks donatiebedrag in en blijf daarbinnen",
+        "Geef tijd in plaats van geld als het budget krap is",
+        "Laat je af en toe door iemand behandelen"
+      ]
+    }
+  }
+}

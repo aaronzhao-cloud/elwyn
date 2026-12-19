@@ -21,7 +21,7 @@ test('analytics: Analytics.astro prefers PUBLIC_GA_ID env and falls back to conf
 
 test('analytics: key funnel events are wired in quiz and report pages', () => {
   const quiz = read('src/components/QuizRunner.astro');
-  const report = read('src/pages/report.astro');
+  const report = read('src/components/pages/ReportView.astro');
   for (const ev of ['quiz_start', 'quiz_complete']) {
     assert.ok(quiz.includes(`track('${ev}'`), `QuizRunner.astro should track ${ev}`);
   }

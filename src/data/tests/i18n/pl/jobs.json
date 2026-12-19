@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistyczny — praktyczne działania, narzędzia, rzeczy",
+    "I": "Śledczy — analiza, pomysły, rozwiązywanie problemów",
+    "A": "Artystyczne — kreatywność, projektowanie, ekspresja",
+    "S": "Społeczne — pomaganie, nauczanie, ludzie",
+    "E": "Przedsiębiorczy — przewodzi, przekonuje, sprzedaje",
+    "C": "Konwencjonalność – porządek, dane, proces"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Programista backendu",
+      "work": "Tworzy interfejsy API, usługi i modele danych, które zasilają produkty.",
+      "watchOut": "Długie sesje debugowania w pojedynkę — stałe skupienie i cierpliwość w dbaniu o szczegóły."
+    },
+    "frontend-developer": {
+      "title": "Programista frontendowy",
+      "work": "Przekształca projekty w szybkie i dostępne interfejsy, z których ludzie korzystają na co dzień.",
+      "watchOut": "Częste przełączanie kontekstu między projektem, kodem i informacją zwrotną."
+    },
+    "data-analyst": {
+      "title": "Analityk danych",
+      "work": "Zamienia surowe liczby w jasne odpowiedzi i pulpity nawigacyjne umożliwiające podejmowanie decyzji.",
+      "watchOut": "Mnóstwo czyszczenia danych i pytań interesariuszy – precyzja ma znaczenie."
+    },
+    "data-scientist": {
+      "title": "Analityk danych / Inżynier ML",
+      "work": "Buduje modele i eksperymenty w celu przewidywania, klasyfikowania i wyjaśniania.",
+      "watchOut": "Niepewne wyniki i mnóstwo matematyki – wymagany jest komfort w przypadku niejednoznaczności."
+    },
+    "devops-engineer": {
+      "title": "Inżynier DevOps/SRE",
+      "work": "Zapewnia niezawodność systemów dzięki automatyzacji, monitorowaniu i rozwiązywaniu problemów.",
+      "watchOut": "Ciśnienie na wezwanie i szybka reakcja na incydenty."
+    },
+    "qa-engineer": {
+      "title": "Inżynier ds. kontroli jakości / inżynier testowy",
+      "work": "Znajduje to, co się psuje, zanim zrobią to użytkownicy, i utrzymuje przewidywalną jakość.",
+      "watchOut": "Powtarzalne kontrole – liczy się cierpliwość i systematyczne nawyki."
+    },
+    "product-manager": {
+      "title": "Menedżer produktu",
+      "work": "Decyduje, co dalej zbudować i łączy projekt, technologię i biznes.",
+      "watchOut": "Ciągłe spotkania i konkurujące priorytety – potrzebujesz grubej skóry."
+    },
+    "ux-designer": {
+      "title": "Projektant UX/UI",
+      "work": "Bada potrzeby użytkowników i projektuje przepływy i interfejsy, które wydają się łatwe.",
+      "watchOut": "Rundy subiektywnej informacji zwrotnej — musisz bronić i weryfikować pomysły."
+    },
+    "tech-support": {
+      "title": "Inżynier wsparcia technicznego / inżynier ds. sukcesu klienta",
+      "work": "Pomaga klientom rozwiązywać problemy techniczne i uzyskać wartość z produktu.",
+      "watchOut": "Powtarzające się bilety i emocjonalne rozmowy – cierpliwość jest kluczem."
+    },
+    "security-engineer": {
+      "title": "Inżynier Bezpieczeństwa",
+      "work": "Znajduje i zamyka słabe punkty, zanim zrobią to atakujący.",
+      "watchOut": "Musisz być na bieżąco — dbałość o szczegóły nie podlega negocjacjom."
+    },
+    "engineering-manager": {
+      "title": "Menedżer Inżynierii",
+      "work": "Rośnie zespół inżynierów i utrzymuje dostawy w dobrej kondycji.",
+      "watchOut": "Mniej czasu na pisanie kodu — mnóstwo problemów ludzi."
+    },
+    "marketing-manager": {
+      "title": "Menedżer marketingu",
+      "work": "Planuje kampanie i komunikaty, które docierają i przekonują właściwych odbiorców.",
+      "watchOut": "Ciągła presja na osiąganie liczb — liczy się odporność i tolerancja na niejednoznaczność."
+    },
+    "sales-manager": {
+      "title": "Account Executive / Menedżer sprzedaży",
+      "work": "Buduje relacje z klientami i zawiera transakcje spełniające docelowe przychody.",
+      "watchOut": "Odrzucenie jest częścią każdego tygodnia — potrzebujesz grubej skóry i stałego naśladowania."
+    },
+    "accountant": {
+      "title": "Księgowy",
+      "work": "Prowadzi rzetelną dokumentację finansową oraz przygotowuje raporty i zeznania podatkowe.",
+      "watchOut": "Powtarzalna praca nad szczegółami i napięte terminy – naprawienie pomyłki wymaga czasu."
+    },
+    "financial-analyst": {
+      "title": "Analityk finansowy",
+      "work": "Tworzy modele i analizy w celu kierowania budżetami i decyzjami inwestycyjnymi.",
+      "watchOut": "Wysoka stawka za każdy numer – błędy są widoczne, a terminy napięte."
+    },
+    "teacher": {
+      "title": "Nauczyciel",
+      "work": "Planuje lekcje i pomaga uczniom zrozumieć, ćwiczyć i rozwijać się.",
+      "watchOut": "Praca emocjonalna jest stała — cierpliwość i jasne granice pozwalają Ci działać."
+    },
+    "nurse": {
+      "title": "Zarejestrowana pielęgniarka",
+      "work": "Opiekuje się pacjentami, monitoruje ich stan i współpracuje z lekarzami.",
+      "watchOut": "Długie zmiany i duży stres — liczy się wytrzymałość fizyczna i spokój emocjonalny."
+    },
+    "doctor": {
+      "title": "Lekarz",
+      "work": "Diagnozuje schorzenia i decyduje o leczeniu wraz z pacjentami i współpracownikami.",
+      "watchOut": "Lata studiów i decyzje dotyczące życia i śmierci — ciągłe skupienie i odpowiedzialność."
+    },
+    "lawyer": {
+      "title": "Prawnik",
+      "work": "Bada zasady, buduje argumenty i reprezentuje klientów w sporach.",
+      "watchOut": "Długie godziny pracy i praca kontradyktoryjna – precyzja i odporność są niezbędne."
+    },
+    "graphic-designer": {
+      "title": "Projektant graficzny",
+      "work": "Tworzy wizualizacje, układy i marki, które przekazują komunikat.",
+      "watchOut": "Informacje zwrotne od klientów mogą oznaczać wiele poprawek — potrzebujesz grubej skóry i jasnych wytycznych."
+    },
+    "mechanical-engineer": {
+      "title": "Inżynier mechanik",
+      "work": "Projektuje, testuje i udoskonala maszyny, produkty i procesy produkcyjne.",
+      "watchOut": "Projekty muszą przetrwać testy w świecie rzeczywistym – cierpliwość w przypadku iteracji i szczegółów."
+    },
+    "civil-engineer": {
+      "title": "Inżynier budownictwa",
+      "work": "Planuje i nadzoruje budowę dróg, mostów i budynków.",
+      "watchOut": "Zarówno bezpieczeństwo, jak i budżet zależą od Twoich kontroli – liczy się rygor i obecność witryny."
+    },
+    "social-worker": {
+      "title": "Pracownik socjalny",
+      "work": "Wspiera osoby borykające się z trudnościami i łączy je z usługami.",
+      "watchOut": "Ciężkie przypadki emocjonalne — granice i dbanie o siebie nie są opcjonalne."
+    },
+    "operations-manager": {
+      "title": "Menedżer operacyjny",
+      "work": "Zapewnia płynny przebieg codziennych procesów i koordynację zespołów.",
+      "watchOut": "Ciągłe gaszenie pożarów w wielu szczegółach — potrzebujesz spokoju i ustalenia priorytetów."
+    },
+    "research-scientist": {
+      "title": "Naukowiec",
+      "work": "Projektuje badania, przeprowadza eksperymenty i publikuje to, co pokazują dowody.",
+      "watchOut": "Finansowanie i długie ramy czasowe — wytrwałość pomimo niepowodzeń jest częścią tej pracy."
+    },
+    "hr-specialist": {
+      "title": "Specjalista HR/Ludzki",
+      "work": "Rekrutuje, wspiera i rozwija ludzi oraz zajmuje się polityką miejsca pracy.",
+      "watchOut": "Równowaga potrzeb pracowników i zasad firmy — kwestia uczciwości i poufności."
+    }
+  }
+}

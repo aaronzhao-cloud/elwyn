@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Leerstijltest",
+  "navTitle": "Leerstijl",
+  "tagline": "Ontdek hoe u het gemakkelijkst nieuwe informatie opneemt",
+  "metaDescription": "Gratis leerstijltest met 20 vragen voor leerlingen en ouders. Vind jouw favoriete manier van studeren en ontgrendel vervolgens tips en studiestrategieën voor $ 7,90.",
+  "resultLabel": "Jouw leervoorkeur",
+  "resultMeta": "Eén van de vier studievoorkeuren",
+  "barsTitle": "Uw vier voorkeuren",
+  "disclaimer": "Dit rapport beschrijft studievoorkeuren, niet capaciteiten. Onderzoek bewijst niet dat het matchen van lesgeven met een stijl de cijfers verhoogt; gebruik het als een manier om de manier waarop je studeert te variëren, niet als een beperking.",
+  "locked": [
+    "Je belangrijkste leervoorkeur en hoe deze in de les naar voren komt",
+    "Bestudeer technieken die passen bij de manier waarop je leert",
+    "Hoe u kunt herzien zonder tijd te verliezen aan methoden die niet bij u passen",
+    "Wat u kunt proberen als uw gebruikelijke aanpak niet meer werkt",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Sommige mensen herinneren zich een diagram, anderen een podcast, weer anderen een pagina met aantekeningen of doen het zelf. Deze test met 20 vragen laat zien welke manieren om informatie op te nemen voor u het meest natuurlijk aanvoelen: visueel, luisterend, lezend of hands-on.",
+    "Het is geschreven voor studenten en ouders die effectievere studiegewoonten willen. Bekijk gratis uw hoofdvoorkeur; ontgrendel de volledige gids met studietechnieken voor $ 7,90."
+  ],
+  "highlights": [
+    "Visueel — diagrammen, grafieken, kleur en visuele details",
+    "Luisteren - lezingen, discussie en hardop uitleggen",
+    "Lezen en schrijven - notities, samenvattingen en geschreven handleidingen",
+    "Hands-on – doen, oefenen en leren door te proberen"
+  ],
+  "faq": [
+    {
+      "q": "Is het wetenschappelijk bewezen dat dit de cijfers verbetert?",
+      "a": "Nee. Uit onderzoek blijkt niet dat het lesgeven aan mensen in de stijl van hun voorkeur tot betere resultaten leidt. Wat wel helpt, is actief oefenen en elke taak afstemmen op de juiste methode. Deze test is een startpunt om te ontdekken wat voor jou gemakkelijker voelt."
+    },
+    {
+      "q": "Is het voor kinderen of volwassenen?",
+      "a": "De uitspraken zijn geschreven in eenvoudig Engels en passen het beste bij oudere studenten en volwassenen. Jongere leerlingen kunnen deze beantwoorden met hulp van een ouder."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw belangrijkste leervoorkeur en uw vier scorebalken. Betaald ($7,90, eenmalig): bestudeer technieken naar jouw voorkeur, hoe je stijlen combineert en wat je moet proberen als een methode niet meer werkt."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visueel"
+    },
+    {
+      "key": "listening",
+      "name": "Luisteren"
+    },
+    {
+      "key": "reading",
+      "name": "Lezen en schrijven"
+    },
+    {
+      "key": "handson",
+      "name": "Praktisch"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Ik onthoud dingen beter als ik ze in een diagram of diagram zie."
+    },
+    {
+      "id": "v2",
+      "text": "Ik zie dingen in mijn hoofd als iemand ze uitlegt."
+    },
+    {
+      "id": "v3",
+      "text": "Ik geef de voorkeur aan instructies met afbeeldingen of screenshots."
+    },
+    {
+      "id": "v4",
+      "text": "Een kleurrijke mindmap helpt me ideeën te ordenen."
+    },
+    {
+      "id": "v5",
+      "text": "Ik merk de lay-out en visuele details snel op."
+    },
+    {
+      "id": "l1",
+      "text": "Ik onthoud beter wat ik hoorde in een lezing of podcast dan wat ik las."
+    },
+    {
+      "id": "l2",
+      "text": "Ik begrijp nieuwe ideeën beter als iemand ze hardop uitlegt."
+    },
+    {
+      "id": "l3",
+      "text": "Ik praat graag over een probleem om er achter te komen."
+    },
+    {
+      "id": "l4",
+      "text": "Ik onthoud gemakkelijk songteksten of jingles."
+    },
+    {
+      "id": "l5",
+      "text": "Voorlezen helpt mij herinneren wat ik studeer."
+    },
+    {
+      "id": "r1",
+      "text": "Ik leer het beste door duidelijke aantekeningen of een goed geschreven handleiding te lezen."
+    },
+    {
+      "id": "r2",
+      "text": "Tijdens het studeren schrijf ik graag samenvattingen in mijn eigen woorden."
+    },
+    {
+      "id": "r3",
+      "text": "Ik onthoud informatie beter nadat ik het heb opgeschreven."
+    },
+    {
+      "id": "r4",
+      "text": "Ik geef de voorkeur aan schriftelijke instructies boven een video."
+    },
+    {
+      "id": "r5",
+      "text": "Ik maak aantekeningen in volledige zinnen in plaats van in tekeningen."
+    },
+    {
+      "id": "k1",
+      "text": "Ik leer het beste door dingen zelf te proberen."
+    },
+    {
+      "id": "k2",
+      "text": "Ik begrijp iets zodra ik het een keer heb gebouwd of gedaan."
+    },
+    {
+      "id": "k3",
+      "text": "Ik geef de voorkeur aan een praktijkdemonstratie boven een lange uitleg."
+    },
+    {
+      "id": "k4",
+      "text": "Ik hou ervan om te bewegen of ergens mee te spelen terwijl ik nadenk."
+    },
+    {
+      "id": "k5",
+      "text": "Ik herinner me stappen beter nadat ik ze heb geoefend dan nadat ik erover heb gelezen."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visueel",
+      "tagline": "Je leert door te zien hoe dingen in elkaar passen.",
+      "summary": "Diagrammen, grafieken, kleur en lay-out blijven in uw geheugen hangen. Vaak begrijp je een onderwerp sneller als je het voor ogen hebt.",
+      "strengths": [
+        "Ziet snel patronen en structuur",
+        "Goed in het visualiseren van processen",
+        "Leert goed van demo's en video's"
+      ],
+      "growth": [
+        "Zuiver verbale lessen kunnen moeilijker te volgen zijn",
+        "Het kan zijn dat u te veel tijd besteedt aan het mooi maken van aantekeningen",
+        "Probeer de herinneringsoefeningen te combineren, en niet alleen maar diagrammen te herlezen"
+      ],
+      "work": "Verander uw aantekeningen in diagrammen van één pagina en leer het diagram aan iemand anders. Schets het grote geheel voordat u in details duikt.",
+      "tips": [
+        "Teken een hoofdstuk opnieuw als een mindmap van één pagina uit het hoofd",
+        "Gebruik kleur alleen voor belangrijke termen",
+        "Nadat je een video hebt bekeken, sluit je deze en schets je wat je je herinnert"
+      ]
+    },
+    "listening": {
+      "name": "Luisteren",
+      "tagline": "Je leert door het te horen, te zeggen en te bespreken.",
+      "summary": "Lezingen, podcasts en gesprekken blijven je bij. Door een idee hardop uit te leggen, kun je het beter begrijpen en onthouden.",
+      "strengths": [
+        "Goed in luisteren en het oppikken van belangrijke punten",
+        "Leert goed in discussie- en studiegroepen",
+        "Sterk verbaal geheugen"
+      ],
+      "growth": [
+        "Rustige leessessies kunnen traag aanvoelen",
+        "Je denkt misschien dat je iets weet voordat je het daadwerkelijk hebt getest",
+        "Lawaaierige omgevingen maken het moeilijker om zich te concentreren"
+      ],
+      "work": "Studeer door concepten hardop uit te leggen alsof u ze aan het onderwijzen bent, en gebruik waar mogelijk audio. Combineer het met snelle geschreven notities, zodat u het kunt beoordelen.",
+      "tips": [
+        "Leg het onderwerp van vandaag twee minuten hardop uit, zonder aantekeningen",
+        "Neem een korte gesproken samenvatting op en beluister deze later",
+        "Studeer samen met een partner en geef om beurten les in elke sectie"
+      ]
+    },
+    "reading": {
+      "name": "Lezen en schrijven",
+      "tagline": "Je leert door te lezen, schrijven en het in je eigen woorden te verwoorden.",
+      "summary": "Duidelijke schriftelijke uitleg, samenvattingen en aantekeningen zorgen ervoor dat ideeën blijven hangen. Dingen opschrijven is hoe je denkt.",
+      "strengths": [
+        "Goed in het schriftelijk ordenen van informatie",
+        "Leert goed uit leerboeken en gidsen",
+        "Sterke gewoontes om notities te maken"
+      ],
+      "growth": [
+        "Lang lezen kan overgaan in passief skimmen",
+        "Het kan zijn dat u teveel vertrouwt op herlezen in plaats van op zelftesten",
+        "Let op het kopiëren van aantekeningen zonder het te begrijpen"
+      ],
+      "work": "Lees actief: stel vragen voordat u gaat lezen, vat vervolgens elk gedeelte in uw eigen woorden samen en test uzelf.",
+      "tips": [
+        "Sluit na elke pagina het boek en noteer drie belangrijke punten",
+        "Verander kopjes in vragen en beantwoord ze",
+        "Herschrijf notities als korte handleiding voor iemand anders"
+      ]
+    },
+    "handson": {
+      "name": "Hands-on",
+      "tagline": "Je leert door het zelf te doen.",
+      "summary": "Door dingen uit te proberen, te oefenen en te bouwen, worden ideeën werkelijkheid voor u. Lange theorie zonder praktische taak wordt snel saai.",
+      "strengths": [
+        "Leert snel door te oefenen",
+        "Goed in het toepassen van ideeën op echte problemen",
+        "Onthoudt stappen nadat u ze één keer heeft uitgevoerd"
+      ],
+      "growth": [
+        "Het kan zijn dat je de basis overslaat en mist waarom iets werkt",
+        "Stilzitten tijdens lange lessen is moeilijk",
+        "Voor sommige vakken is meer theorie nodig dan praktijk"
+      ],
+      "work": "Verander wat je studeert in een kleine taak, bouw, quiz of experiment. Pauzeer om de stappen uit te leggen, zodat de kennis blijft hangen.",
+      "tips": [
+        "Probeer na het lezen van een theorie meteen een kleine oefening",
+        "Gebruik flashcards of oefen vragen in plaats van herlezen",
+        "Leer iemand stap voor stap hoe het moet"
+      ]
+    }
+  }
+}

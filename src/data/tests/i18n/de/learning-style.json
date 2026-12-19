@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Lernstiltest",
+  "navTitle": "Lernstil",
+  "tagline": "Sehen Sie, wie Sie neue Informationen am einfachsten aufnehmen",
+  "metaDescription": "Kostenloser Lernstiltest mit 20 Fragen für Schüler und Eltern. Finden Sie Ihre bevorzugte Art zu lernen und schalten Sie dann Tipps und Lernstrategien für 7,90 $ frei.",
+  "resultLabel": "Ihre Lernpräferenz",
+  "resultMeta": "Eine von vier Studienpräferenzen",
+  "barsTitle": "Ihre vier Vorlieben",
+  "disclaimer": "Dieser Bericht beschreibt Studienpräferenzen, nicht Fähigkeiten. Die Forschung beweist nicht, dass die Anpassung des Unterrichts an einen bestimmten Stil die Noten verbessert – nutzen Sie es als eine Möglichkeit, Ihren Lernstil zu variieren, nicht als Einschränkung.",
+  "locked": [
+    "Ihre wichtigste Lernpräferenz und wie sie sich im Unterricht zeigt",
+    "Lerntechniken, die zu Ihrem Lernstil passen",
+    "So überarbeiten Sie, ohne Zeit mit Methoden zu verlieren, die nicht zu Ihnen passen",
+    "Was Sie versuchen sollten, wenn Ihr üblicher Ansatz nicht mehr funktioniert",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Manche Menschen erinnern sich an ein Diagramm, andere an einen Podcast, wieder andere an eine Seite mit Notizen oder sie haben die Sache selbst gemacht. Dieser Test mit 20 Fragen zeigt, welche Arten der Informationsaufnahme sich für Sie am natürlichsten anfühlen – visuell, zuhörend, lesend oder praktisch.",
+    "Es richtet sich an Schüler und Eltern, die sich effektivere Lerngewohnheiten wünschen. Sehen Sie sich Ihre Hauptpräferenz kostenlos an; Schalten Sie den vollständigen Leitfaden mit Lerntechniken für 7,90 $ frei."
+  ],
+  "highlights": [
+    "Visuell – Diagramme, Diagramme, Farben und visuelle Details",
+    "Zuhören – Vorträge, Diskussion und lautes Erklären",
+    "Lesen und Schreiben – Notizen, Zusammenfassungen und schriftliche Leitfäden",
+    "Hands-on – machen, üben und lernen durch Ausprobieren"
+  ],
+  "faq": [
+    {
+      "q": "Ist wissenschaftlich erwiesen, dass dies die Noten verbessert?",
+      "a": "Nein. Die Forschung zeigt nicht, dass das Unterrichten von Menschen in ihrem bevorzugten Stil zu besseren Ergebnissen führt. Was hilft, ist aktives Üben und das Zuordnen jeder Aufgabe zur richtigen Methode – dieser Test ist ein Ausgangspunkt, um herauszufinden, was sich für Sie einfacher anfühlt."
+    },
+    {
+      "q": "Ist es für Kinder oder Erwachsene?",
+      "a": "Die Aussagen sind in einfachem Englisch verfasst und eignen sich am besten für ältere Schüler und Erwachsene. Jüngere Schüler können sie mit Hilfe eines Elternteils beantworten."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihre Hauptlernpräferenz und Ihre vier Bewertungsbalken. Kostenpflichtig (7,90 $, einmalig): Lernen Sie Techniken nach Ihren Wünschen, wie Sie Stile kombinieren und was Sie ausprobieren sollten, wenn eine Methode nicht mehr funktioniert."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visuell"
+    },
+    {
+      "key": "listening",
+      "name": "Zuhören"
+    },
+    {
+      "key": "reading",
+      "name": "Lesen und Schreiben"
+    },
+    {
+      "key": "handson",
+      "name": "Praktisch"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Ich erinnere mich besser an Dinge, wenn ich sie in einem Diagramm oder Diagramm sehe."
+    },
+    {
+      "id": "v2",
+      "text": "Ich stelle mir Dinge im Kopf vor, wenn jemand sie erklärt."
+    },
+    {
+      "id": "v3",
+      "text": "Ich bevorzuge Anleitungen mit Bildern oder Screenshots."
+    },
+    {
+      "id": "v4",
+      "text": "Eine farbenfrohe Mindmap hilft mir, Ideen zu organisieren."
+    },
+    {
+      "id": "v5",
+      "text": "Layout und visuelle Details fallen mir schnell auf."
+    },
+    {
+      "id": "l1",
+      "text": "Ich erinnere mich besser an das, was ich in einer Vorlesung oder einem Podcast gehört habe, als an das, was ich gelesen habe."
+    },
+    {
+      "id": "l2",
+      "text": "Ich verstehe neue Ideen besser, wenn jemand sie laut erklärt."
+    },
+    {
+      "id": "l3",
+      "text": "Ich bespreche gerne ein Problem, um es herauszufinden."
+    },
+    {
+      "id": "l4",
+      "text": "Ich kann mir Liedtexte oder Jingles leicht merken."
+    },
+    {
+      "id": "l5",
+      "text": "Vorlesen hilft mir, mich an das zu erinnern, was ich lerne."
+    },
+    {
+      "id": "r1",
+      "text": "Ich lerne am besten, indem ich klare Notizen oder einen gut geschriebenen Leitfaden lese."
+    },
+    {
+      "id": "r2",
+      "text": "Ich schreibe beim Lernen gerne Zusammenfassungen in meinen eigenen Worten."
+    },
+    {
+      "id": "r3",
+      "text": "Ich erinnere mich besser an Informationen, nachdem ich sie aufgeschrieben habe."
+    },
+    {
+      "id": "r4",
+      "text": "Ich bevorzuge schriftliche Anweisungen gegenüber einem Video."
+    },
+    {
+      "id": "r5",
+      "text": "Ich mache Notizen in ganzen Sätzen und nicht in Zeichnungen."
+    },
+    {
+      "id": "k1",
+      "text": "Ich lerne am besten, indem ich Dinge selbst ausprobiere."
+    },
+    {
+      "id": "k2",
+      "text": "Ich verstehe etwas, wenn ich es einmal gebaut oder getan habe."
+    },
+    {
+      "id": "k3",
+      "text": "Ich bevorzuge eine praktische Demo gegenüber einer langen Erklärung."
+    },
+    {
+      "id": "k4",
+      "text": "Ich mag es, mich zu bewegen oder an etwas herumzufummeln, während ich nachdenke."
+    },
+    {
+      "id": "k5",
+      "text": "Ich erinnere mich besser an Schritte, nachdem ich sie geübt habe, als nachdem ich darüber gelesen habe."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visuell",
+      "tagline": "Man lernt, indem man sieht, wie die Dinge zusammenpassen.",
+      "summary": "Diagramme, Diagramme, Farbe und Layout bleiben im Gedächtnis hängen. Oft versteht man ein Thema schneller, wenn man es sich vorstellen kann.",
+      "strengths": [
+        "Erkennt Muster und Strukturen schnell",
+        "Gut darin, Prozesse zu visualisieren",
+        "Lernt gut durch Demos und Videos"
+      ],
+      "growth": [
+        "Rein mündlichem Unterricht kann es schwerer fallen, ihm zu folgen",
+        "Möglicherweise verbringen Sie zu viel Zeit damit, Notizen hübsch aussehen zu lassen",
+        "Versuchen Sie, die Erinnerungsübungen einzubinden und nicht nur Diagramme noch einmal zu lesen"
+      ],
+      "work": "Verwandeln Sie Ihre Notizen in einseitige Diagramme und bringen Sie das Diagramm jemand anderem bei. Skizzieren Sie das Gesamtbild, bevor Sie ins Detail gehen.",
+      "tips": [
+        "Zeichnen Sie ein Kapitel als einseitige Mindmap aus dem Gedächtnis neu",
+        "Verwenden Sie Farbe nur für Schlüsselbegriffe",
+        "Nachdem Sie ein Video angesehen haben, schließen Sie es und skizzieren Sie, woran Sie sich erinnern"
+      ]
+    },
+    "listening": {
+      "name": "Zuhören",
+      "tagline": "Sie lernen, indem Sie es hören, sagen und diskutieren.",
+      "summary": "Vorträge, Podcasts und Gespräche bleiben im Gedächtnis. Wenn Sie eine Idee laut erklären, können Sie sie besser verstehen und sich daran erinnern.",
+      "strengths": [
+        "Gut darin, zuzuhören und wichtige Punkte zu erfassen",
+        "Lernt gut in Diskussions- und Lerngruppen",
+        "Starkes verbale Gedächtnis"
+      ],
+      "growth": [
+        "Ruhige Lesesitzungen können sich langsam anfühlen",
+        "Möglicherweise denken Sie, Sie wüssten etwas, bevor Sie es tatsächlich testen",
+        "Laute Umgebungen erschweren die Konzentration"
+      ],
+      "work": "Lernen Sie, indem Sie Konzepte laut erklären, als ob Sie sie unterrichten würden, und verwenden Sie Audio, wo immer Sie können. Kombinieren Sie es mit kurzen schriftlichen Notizen, damit Sie es überprüfen können.",
+      "tips": [
+        "Erklären Sie das heutige Thema zwei Minuten lang laut und ohne Notizen",
+        "Nehmen Sie eine kurze Sprachzusammenfassung auf und hören Sie sie sich später an",
+        "Lernen Sie mit einem Partner und unterrichten Sie abwechselnd jeden Abschnitt"
+      ]
+    },
+    "reading": {
+      "name": "Lesen und Schreiben",
+      "tagline": "Sie lernen, indem Sie lesen, schreiben und es in Ihre eigenen Worte fassen.",
+      "summary": "Klare schriftliche Erklärungen, Zusammenfassungen und Notizen helfen dabei, Ideen festzuhalten. Dinge aufzuschreiben ist deine Denkweise.",
+      "strengths": [
+        "Gut darin, Informationen schriftlich zu organisieren",
+        "Lernt gut aus Lehrbüchern und Ratgebern",
+        "Starke Notizengewohnheiten"
+      ],
+      "growth": [
+        "Langes Lesen kann zum passiven Überfliegen führen",
+        "Möglicherweise verlassen Sie sich zu sehr auf das erneute Lesen statt auf Selbsttests",
+        "Achten Sie darauf, dass Sie Notizen ohne Verständnis abschreiben"
+      ],
+      "work": "Lesen Sie aktiv: Stellen Sie vor dem Lesen Fragen, fassen Sie dann jeden Abschnitt in Ihren eigenen Worten zusammen und testen Sie sich selbst.",
+      "tips": [
+        "Schließen Sie nach jeder Seite das Buch und schreiben Sie drei wichtige Punkte auf",
+        "Verwandeln Sie Überschriften in Fragen und beantworten Sie diese",
+        "Schreiben Sie Notizen als Kurzanleitung für jemand anderen um"
+      ]
+    },
+    "handson": {
+      "name": "Praktisch",
+      "tagline": "Sie lernen, indem Sie es selbst tun.",
+      "summary": "Durch Ausprobieren, Üben und Bauen werden Ideen für Sie Wirklichkeit. Lange Theorie ohne praktische Aufgabe wird schnell langweilig.",
+      "strengths": [
+        "Lernt schnell durch Üben",
+        "Gut darin, Ideen auf reale Probleme anzuwenden",
+        "Erinnert sich an Schritte, nachdem sie einmal ausgeführt wurden"
+      ],
+      "growth": [
+        "Möglicherweise überspringen Sie die Grundlagen und verpassen, warum etwas funktioniert",
+        "Lange Unterrichtsstunden still zu sitzen ist schwer",
+        "Manche Fächer erfordern mehr Theorie als Praxis"
+      ],
+      "work": "Verwandeln Sie das, was Sie lernen, in eine kleine Aufgabe, bauen Sie, machen Sie ein Quiz oder experimentieren Sie. Machen Sie eine Pause, um die Schritte zu erklären, damit das Wissen im Gedächtnis bleibt.",
+      "tips": [
+        "Nachdem Sie eine Theorie gelesen haben, probieren Sie gleich eine kleine Übung aus",
+        "Verwenden Sie Lernkarten oder üben Sie Fragen, anstatt sie noch einmal zu lesen",
+        "Bringen Sie jemandem Schritt für Schritt bei, wie es geht"
+      ]
+    }
+  }
+}

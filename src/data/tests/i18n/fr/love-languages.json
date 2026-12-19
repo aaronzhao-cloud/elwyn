@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de langage d'amour",
+  "navTitle": "Langues d'amour",
+  "tagline": "Découvrez comment vous vous sentez le plus aimé et pris en charge",
+  "metaDescription": "Test gratuit de langage amoureux de 30 questions pour les couples et les rencontres. Trouvez votre meilleure façon de vous sentir aimé, puis débloquez le guide relationnel complet pour 9,90 $.",
+  "resultLabel": "Votre meilleure façon de vous sentir aimé",
+  "resultMeta": "Une des six préférences amoureuses",
+  "barsTitle": "Vos six préférences",
+  "disclaimer": "Ce rapport est un guide d'auto-réflexion pour comprendre vos préférences dans les relations étroites. Ce n'est pas un diagnostic ou un verdict relationnel.",
+  "locked": [
+    "Vos préférences amoureuses primaires et secondaires",
+    "Qu'est-ce qui vous fait vous sentir aimé - et ce qui vous épuise doucement",
+    "Comment demander ce dont vous avez besoin sans paraître exigeant",
+    "Quoi offrir à un partenaire avec un style différent",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Les gens se sentent aimés de différentes manières : certains ont besoin de mots, d’autres ont besoin de temps, certains ont besoin d’aide pour faire la vaisselle. Ce test de 30 questions mesure six préférences : des mots encourageants et du temps concentré aux cadeaux attentionnés, en passant par l'aide pratique, la proximité chaleureuse et la croissance partagée.",
+    "Découvrez gratuitement votre style d'amour principal. Débloquez le guide complet pour 9,90 $ pour comprendre votre style secondaire, ce qui vous épuise et comment demander ce dont vous avez besoin, que vous soyez en couple ou marié."
+  ],
+  "highlights": [
+    "Mots encourageants : compliments, appréciation et éloges honnêtes",
+    "Temps concentré – une attention totale sans téléphone à la main",
+    "Des jetons bien pensés : de petits cadeaux qui montrent que quelqu'un se souvient",
+    "Une aide pratique : quelqu'un qui facilite votre journée",
+    "Proximité chaleureuse – un câlin, une main tenue, un confort physique",
+    "Croissance partagée – un partenaire qui soutient vos objectifs et votre croissance"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce « Les 5 langages de l’amour » ?",
+      "a": "Non. Il s’agit d’un test indépendant comportant six domaines de préférence et nos propres questions. Il n’est affilié à aucun livre ou évaluation de marque."
+    },
+    {
+      "q": "Les couples peuvent-ils le vivre ensemble ?",
+      "a": "Oui, c'est l'une des meilleures façons de l'utiliser. Prenez-le séparément, puis comparez vos meilleurs styles et parlez de ce dont chacun de vous a le plus besoin."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre style d'amour préféré et vos six barres de score. Payant (9,90 $, une fois) : le guide complet avec votre style secondaire, ce qui vous épuise, comment demander vos besoins et des conseils de compatibilité."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Des mots encourageants"
+    },
+    {
+      "key": "time",
+      "name": "Temps concentré"
+    },
+    {
+      "key": "tokens",
+      "name": "Des jetons réfléchis"
+    },
+    {
+      "key": "help",
+      "name": "Aide pratique"
+    },
+    {
+      "key": "closeness",
+      "name": "Une proximité chaleureuse"
+    },
+    {
+      "key": "growth",
+      "name": "Croissance partagée"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Je me sens plus concerné lorsque quelqu'un me dit qu'il est fier de moi."
+    },
+    {
+      "id": "w2",
+      "text": "Un compliment sincère peut agrémenter ma journée entière."
+    },
+    {
+      "id": "w3",
+      "text": "J'ai besoin d'entendre « Je t'aime » ou « Je t'apprécie », pas seulement de le supposer."
+    },
+    {
+      "id": "w4",
+      "text": "Les mots blessants restent longtemps en moi."
+    },
+    {
+      "id": "w5",
+      "text": "Quand quelqu'un me remercie pour quelque chose de petit, je me sens vraiment vu."
+    },
+    {
+      "id": "t1",
+      "text": "Un dîner lent et sans téléphone signifie plus pour moi qu'un cadeau coûteux."
+    },
+    {
+      "id": "t2",
+      "text": "Je me sens aimé quand quelqu’un m’accorde toute son attention."
+    },
+    {
+      "id": "t3",
+      "text": "Je profite au maximum du temps passé ensemble quand nous sommes juste tous les deux."
+    },
+    {
+      "id": "t4",
+      "text": "Les projets annulés me font plus de mal que les gens ne le pensent."
+    },
+    {
+      "id": "t5",
+      "text": "Une promenade et une vraie conversation sont mon idée d'une soirée parfaite."
+    },
+    {
+      "id": "g1",
+      "text": "Une petite surprise qui montre que quelqu’un se souvient de quelque chose à mon sujet signifie beaucoup."
+    },
+    {
+      "id": "g2",
+      "text": "Je garde des cadeaux, des notes ou des souvenirs significatifs pendant des années."
+    },
+    {
+      "id": "g3",
+      "text": "Quand quelqu’un me rapporte un petit quelque chose d’un voyage, je me sens aimé."
+    },
+    {
+      "id": "g4",
+      "text": "Un cadeau attentionné dit « Je te connais » plus qu'un cadeau coûteux."
+    },
+    {
+      "id": "g5",
+      "text": "Oublier une date importante pique plus que je ne le laisse entendre habituellement."
+    },
+    {
+      "id": "h1",
+      "text": "Je me sens aimé quand quelqu'un m'aide dans une tâche lorsque je suis fatigué ou occupé."
+    },
+    {
+      "id": "h2",
+      "text": "Les actes comptent plus pour moi que les mots."
+    },
+    {
+      "id": "h3",
+      "text": "Lorsque mon partenaire s'occupe d'une corvée que je n'aime pas, je me sens pris en charge."
+    },
+    {
+      "id": "h4",
+      "text": "Cela signifie beaucoup quand quelqu'un remarque que j'ai besoin d'aide et le fait."
+    },
+    {
+      "id": "h5",
+      "text": "Je me sens soutenu lorsque quelqu'un me facilite la journée sans qu'on me le demande."
+    },
+    {
+      "id": "c1",
+      "text": "Je me sens en sécurité et aimé quand quelqu’un me tient la main ou me serre dans ses bras."
+    },
+    {
+      "id": "c2",
+      "text": "Le confort physique me calme plus vite que les mots."
+    },
+    {
+      "id": "c3",
+      "text": "J'aime être proche de la personne que j'aime tout en me relaxant ou en regardant quelque chose."
+    },
+    {
+      "id": "c4",
+      "text": "Un câlin chaleureux à la fin d’une dure journée fait une réelle différence pour moi."
+    },
+    {
+      "id": "c5",
+      "text": "Être assis à proximité me permet de me sentir connecté même sans parler."
+    },
+    {
+      "id": "d1",
+      "text": "Je me sens plus aimé quand quelqu'un m'encourage à grandir."
+    },
+    {
+      "id": "d2",
+      "text": "Je veux un partenaire qui soutient mes objectifs et célèbre mes progrès."
+    },
+    {
+      "id": "d3",
+      "text": "Quelqu'un qui écoute mes idées et me met au défi d'essayer de nouvelles choses me fait me sentir valorisé."
+    },
+    {
+      "id": "d4",
+      "text": "Je me sens pris en charge lorsque quelqu'un prend le temps de découvrir ce qui compte pour moi."
+    },
+    {
+      "id": "d5",
+      "text": "Les meilleures relations m'aident à devenir une meilleure version de moi-même."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Mots encourageants",
+      "tagline": "Vous vous sentez aimé quand vous l'entendez.",
+      "summary": "Les compliments, l’appréciation et les encouragements honnêtes vous touchent profondément. Vous répétez des mots gentils pendant des années – et des mots blessants aussi.",
+      "strengths": [
+        "Vous remarquez un effort et dites merci",
+        "Vous êtes doué pour encourager les gens",
+        "Vous communiquez chaleureusement et ouvertement"
+      ],
+      "growth": [
+        "Les mots peuvent rester avec vous plus longtemps que prévu",
+        "Le silence peut ressembler à de la désapprobation pour vous",
+        "Essayez de ne pas mesurer l'amour uniquement par ce qui est dit à voix haute"
+      ],
+      "relationships": "Dites clairement à votre partenaire : « J'ai besoin d'entendre que vous m'appréciez. Demandez-leur d'être précis : ce qu'ils ont remarqué, pas seulement « bon travail ».",
+      "tips": [
+        "Demandez un compliment spécifique par semaine",
+        "Remarquez quand les actions montrent de l'amour même si les mots sont silencieux",
+        "Démarrez une conversation avec un sincère merci"
+      ]
+    },
+    "time": {
+      "name": "Temps concentré",
+      "tagline": "Vous vous sentez aimé lorsque quelqu’un vous accorde toute son attention.",
+      "summary": "Un dîner sans téléphone, une longue promenade, une vraie conversation : c'est là que vous vous sentez le plus valorisé. Les plans annulés et la demi-écoute font plus mal que les gens ne le pensent.",
+      "strengths": [
+        "Vous êtes pleinement présent auprès des gens",
+        "Vous créez des rituels partagés significatifs",
+        "Vous écoutez profondément"
+      ],
+      "growth": [
+        "Vous pouvez vous sentir mal aimé même lorsque quelqu'un essaie d'une autre manière",
+        "Des semaines chargées peuvent vous donner le sentiment d'être ignoré",
+        "Vous pouvez dépasser votre horaire pour compenser"
+      ],
+      "relationships": "Demandez du temps protégé – un rendez-vous hebdomadaire, une heure sans téléphone – et protégez-le dans les deux sens.",
+      "tips": [
+        "Fixez une heure récurrente sans téléphone avec quelqu'un que vous aimez",
+        "Dites : « Tu me manques, pourrons-nous bientôt passer du temps réel ? » au lieu d'attendre",
+        "Essayez une marche de 20 minutes ensemble une fois par semaine"
+      ]
+    },
+    "tokens": {
+      "name": "Jetons réfléchis",
+      "tagline": "Vous vous sentez aimé lorsque quelqu'un se souvient de vous de manière modeste.",
+      "summary": "Une petite surprise, un mot, un souvenir de voyage, ce n'est pas une question d'argent. C'est la preuve que quelqu'un pensait à vous alors que vous n'étiez pas là.",
+      "strengths": [
+        "Vous êtes doué pour vous souvenir de ce que les gens aiment",
+        "Vous êtes attentionné avec de petits gestes",
+        "Vous remarquez des détails sur les personnes que vous aimez"
+      ],
+      "growth": [
+        "Vous pouvez lire trop de choses sur une date oubliée",
+        "Vous pourriez assimiler dépenses et soins",
+        "C'est bien de dire ce que tu veux au lieu de laisser entendre"
+      ],
+      "relationships": "Dites à votre partenaire ce que le geste signifie pour vous : « Ce n'est pas le prix, c'est que vous avez pensé à moi.",
+      "tips": [
+        "Gardez une courte liste de petites choses qui vous rendent heureux",
+        "Demandez des notes ou des petites surprises au lieu de laisser des indices",
+        "Faites une liste des cadeaux gratuits que les gens vous offrent également"
+      ]
+    },
+    "help": {
+      "name": "Aide pratique",
+      "tagline": "Vous vous sentez aimé lorsque quelqu'un facilite votre journée.",
+      "summary": "Vous remarquez un effort. Quelqu'un qui prend une corvée de votre assiette, vous aide lorsque vous êtes fatigué ou répare quelque chose sans qu'on vous le demande signifie plus que des fleurs.",
+      "strengths": [
+        "Vous êtes fiable et pratique",
+        "Vous montrez votre amour en faisant",
+        "Vous appréciez l'effort et le suivi"
+      ],
+      "growth": [
+        "Vous ne remarquerez peut-être pas les mots doux en attendant l'action",
+        "Vous pouvez vous sentir pris pour acquis si l’aide est unilatérale",
+        "Demandez de l'aide avant de vous épuiser"
+      ],
+      "relationships": "Faites des demandes spécifiques et aimables : « Pourriez-vous prendre en charge le dîner le mardi ? fonctionne mieux que « Vous n’aidez jamais ».",
+      "tips": [
+        "Demandez une tâche concrète cette semaine",
+        "Remerciez les gens pour les efforts que vous voyez",
+        "Dites à voix haute que vous avez besoin de soutien avant d'être épuisé"
+      ]
+    },
+    "closeness": {
+      "name": "Proximité chaleureuse",
+      "tagline": "Vous vous sentez aimé par le toucher et la présence physique.",
+      "summary": "Un câlin, une main tenue, assis tout près sur le canapé : la proximité physique vous calme et vous fait vous sentir en sécurité. La distance, même à petites doses, peut ressembler à un rejet.",
+      "strengths": [
+        "Vous apportez du réconfort naturellement",
+        "Vous êtes affectueux et présent",
+        "Tu calmes les gens autour de toi"
+      ],
+      "growth": [
+        "Vous pouvez vous sentir rejeté lorsque quelqu'un n'est pas d'humeur susceptible",
+        "La distance physique peut sembler plus grande qu’elle ne l’est",
+        "Parlez ouvertement des préférences tactiles"
+      ],
+      "relationships": "Partagez ce que vous aimez : un câlin en rentrant à la maison, se tenir la main lors d'une promenade. Demandez également comment votre partenaire aime être touché.",
+      "tips": [
+        "Commencez la journée avec un vrai câlin",
+        "Demandez du réconfort lorsque vous en avez besoin au lieu de vous sentir déprimé",
+        "Vérifiez les préférences de votre partenaire : le toucher devrait être agréable pour les deux"
+      ]
+    },
+    "growth": {
+      "name": "Croissance partagée",
+      "tagline": "Vous vous sentez aimé quand quelqu’un veut que vous deveniez le meilleur de vous-même.",
+      "summary": "Un soutien pour vos objectifs, une curiosité pour vos idées et un partenaire qui évolue à vos côtés : voilà ce qui vous fait vous sentir valorisé.",
+      "strengths": [
+        "Vous êtes curieux et ouvert aux nouvelles idées",
+        "Vous soutenez les objectifs des gens",
+        "Vous donnez de l'élan aux relations"
+      ],
+      "growth": [
+        "Vous pouvez vous sentir coincé lorsqu'un partenaire n'est pas ambitieux",
+        "Essayez de ne pas transformer l'amour en projet",
+        "Accordez des jours de repos pour vous-même et pour les autres"
+      ],
+      "relationships": "Parlez régulièrement de vos objectifs et de vos rêves et faites de la place pour célébrer les petits progrès ainsi que les grandes victoires.",
+      "tips": [
+        "Partagez un objectif qui vous passionne cette semaine",
+        "Demandez à un partenaire sur quoi il travaille",
+        "Célébrez une petite victoire à haute voix"
+      ]
+    }
+  }
+}

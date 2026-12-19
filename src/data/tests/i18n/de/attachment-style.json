@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Bindungsstiltest",
+  "navTitle": "Bindungsstil",
+  "tagline": "Verstehen Sie, wie Sie in engen Beziehungen eine Bindung aufbauen",
+  "metaDescription": "Kostenloser 30-Fragen-Test zum Bindungsstil für Paare, Dating und Freundschaften. Sehen Sie sich Ihr sicheres, ängstliches, vermeidendes oder ängstliches Muster an und schalten Sie dann den vollständigen Leitfaden für 6,99 $ frei.",
+  "resultLabel": "Ihr Bindungsstil",
+  "resultMeta": "Basierend auf Näheangst und Vermeidung",
+  "barsTitle": "Ihre beiden Partituren",
+  "disclaimer": "Dieser Bericht ist ein Leitfaden zur Selbstreflexion, keine Diagnose und kein Ersatz für eine Therapie. Wenn sich eine Beziehung unsicher anfühlt oder Sie sich überfordert fühlen, wenden Sie sich an einen qualifizierten Fachmann.",
+  "locked": [
+    "Wie Ihr Bindungsstil in alltäglichen Momenten aussieht",
+    "Was Sie tun, wenn Nähe oder Distanz schwierig sind",
+    "Wie Sie beim Dating, bei Paaren und in engen Freundschaften auffallen",
+    "Praktische Schritte, um sich sicherer zu fühlen",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Die Art und Weise, wie Sie mit Menschen in Ihrer Nähe in Kontakt treten, hat großen Einfluss darauf: wie Sie auf eine verspätete Antwort reagieren, wie schnell Sie vertrauen und was Sie tun, wenn eine Beziehung schwierig wird. Dieser 30-Fragen-Test misst zwei Dinge: wie sehr Sie sich Sorgen um Nähe machen und wie sehr Sie es vermeiden, sich auf andere zu stützen.",
+    "Zusammengenommen versetzen Sie die beiden Werte in eines von vier Bindungsmustern – sicher, ängstlich, vermeidend oder ängstlich. Sehen Sie sich Ihr Muster kostenlos an und schalten Sie dann die vollständige Anleitung für 6,99 $ frei."
+  ],
+  "highlights": [
+    "Bindungsangst: Wie sehr machen Sie sich Sorgen, Nähe und Anerkennung zu verlieren?",
+    "Bindungsvermeidung: Wie schwer fällt es Ihnen, sich auf andere zu verlassen?",
+    "Ihr Stil: Sicher, ängstlich, vermeidend oder ängstlich-vermeidend",
+    "Wie Ihre beiden Partituren zusammenwirken, um alltägliche enge Beziehungen zu prägen"
+  ],
+  "faq": [
+    {
+      "q": "Ist das für Paare geeignet?",
+      "a": "Ja. Es ist für enge Beziehungen im Allgemeinen geschrieben – Dating, langfristige Paare und enge Freundschaften. Sie können es alleine nehmen; Der Vergleich der Ergebnisse mit einem Partner ist optional."
+    },
+    {
+      "q": "Handelt es sich um einen klinischen Test oder eine Diagnose?",
+      "a": "Nein. Es ist von der Bindungsforschung inspiriert und für die alltägliche Selbstreflexion geschrieben. Es stellt keine Diagnose dar und ist kein Ersatz für einen Therapeuten."
+    },
+    {
+      "q": "Kann sich mein Bindungsstil ändern?",
+      "a": "Ja. Bindungsmuster werden erlernt und können sich mit neuen Erfahrungen, Beziehungen und Anstrengungen verändern – Ihr Ergebnis ist eine Momentaufnahme, keine lebenslange Haftstrafe."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr Bindungsstil und Ihre beiden Punktebalken. Kostenpflichtig (6,99 $, einmalig): der vollständige Leitfaden mit Mustern, Auswirkungen auf die Beziehung und praktischen Schritten."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Angst vor Nähe"
+    },
+    {
+      "key": "avoidance",
+      "name": "Vermeidung von Nähe"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Ich mache mir Sorgen, dass die Menschen, die mir wichtig sind, sich nicht so sehr um mich kümmern, wie ich um sie."
+    },
+    {
+      "id": "a2",
+      "text": "Ich brauche oft die Gewissheit, dass mein Partner oder enge Freunde mich immer noch bei sich haben wollen."
+    },
+    {
+      "id": "a3",
+      "text": "Ich werde ängstlich, wenn jemand, den ich liebe, lange braucht, um zu antworten."
+    },
+    {
+      "id": "a4",
+      "text": "Manchmal habe ich Angst, dass die Menschen, die mir nahe stehen, weggehen."
+    },
+    {
+      "id": "a5",
+      "text": "Ich bemerke kleine Veränderungen im Tonfall einer Person und mache mir Sorgen, dass etwas nicht stimmt."
+    },
+    {
+      "id": "a6",
+      "text": "Wenn sich Pläne kurzfristig ändern, mache ich mir Sorgen, dass die andere Person mich meidet."
+    },
+    {
+      "id": "a7",
+      "text": "Es fällt mir schwer, nach einer Meinungsverschiedenheit mit jemandem, der mir nahe steht, zur Ruhe zu kommen."
+    },
+    {
+      "id": "a8",
+      "text": "Ich denke darüber nach, wie ich verhindern kann, dass die Leute das Interesse an mir verlieren."
+    },
+    {
+      "id": "a9",
+      "text": "Ich kann mich besonders bedürftig fühlen, wenn ich unter Stress stehe."
+    },
+    {
+      "id": "a10",
+      "text": "Ich mache mir Sorgen, dass ich zu viel bin, als dass die Leute damit umgehen könnten."
+    },
+    {
+      "id": "a11",
+      "text": "Ich mache mir selten Gedanken darüber, ob sich Menschen in meinem Umfeld wirklich darum kümmern."
+    },
+    {
+      "id": "a12",
+      "text": "Wenn jemand ruhig ist, gehe ich normalerweise davon aus, dass er nur beschäftigt ist."
+    },
+    {
+      "id": "a13",
+      "text": "Ich bleibe ruhig, wenn ich eine Weile auf die Antwort eines Freundes oder Partners warten muss."
+    },
+    {
+      "id": "a14",
+      "text": "Ich brauche häufige Zeichen der Zuneigung, um mich sicher zu fühlen."
+    },
+    {
+      "id": "a15",
+      "text": "Manchmal teste ich, ob sich jemand noch interessiert, indem ich mich zurückziehe oder einen Beweis verlange."
+    },
+    {
+      "id": "v1",
+      "text": "Ich bevorzuge es, von niemandem abhängig zu sein, auch nicht von Menschen, die ich liebe."
+    },
+    {
+      "id": "v2",
+      "text": "Wenn es zu eng wird, verspüre ich den Drang, mich zurückzuziehen."
+    },
+    {
+      "id": "v3",
+      "text": "Es fällt mir schwer, mit Menschen, die mir nahe stehen, über meine Gefühle zu sprechen."
+    },
+    {
+      "id": "v4",
+      "text": "Ich behalte meine persönlichen Angelegenheiten gerne für mich."
+    },
+    {
+      "id": "v5",
+      "text": "Wenn jemand mehr Nähe verlangt, als ich möchte, fühle ich mich unwohl."
+    },
+    {
+      "id": "v6",
+      "text": "Ich würde Probleme lieber alleine lösen, als mich auf jemand anderen zu stützen."
+    },
+    {
+      "id": "v7",
+      "text": "Ich vermeide es, der Erste zu sein, der sagt: „Ich vermisse dich“ oder „Ich brauche dich“."
+    },
+    {
+      "id": "v8",
+      "text": "Ich fühle mich unwohl, wenn eine Beziehung zu schnell zu ernst wird."
+    },
+    {
+      "id": "v9",
+      "text": "Wenn ich verletzt bin, ziehe ich mich zurück, anstatt darüber zu reden."
+    },
+    {
+      "id": "v10",
+      "text": "Ich halte die Leute auf Distanz, damit ich nicht verletzt werde."
+    },
+    {
+      "id": "v11",
+      "text": "Es fällt mir leicht, mich auf Menschen zu verlassen, die mir nahe stehen."
+    },
+    {
+      "id": "v12",
+      "text": "Ich teile meine Sorgen gerne mit einem Partner oder einem engen Freund."
+    },
+    {
+      "id": "v13",
+      "text": "Wenn ich Unterstützung brauche, melde ich mich ohne langes Zögern."
+    },
+    {
+      "id": "v14",
+      "text": "Ich habe mich von Beziehungen zurückgezogen, die mehr emotionale Nähe brauchten."
+    },
+    {
+      "id": "v15",
+      "text": "Ich fühle mich sicher, wenn ich den Menschen, die ich liebe, offen darüber spreche, wie ich mich fühle."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Sicher",
+      "tagline": "Komfortabel mit Nähe und Raum.",
+      "summary": "Es fällt Ihnen ziemlich leicht, Menschen zu vertrauen und nach dem zu fragen, was Sie brauchen. Sie können sich nahe sein, ohne sich selbst zu verlieren, und Zeit getrennt verbringen, ohne befürchten zu müssen, dass die Beziehung schwindet.",
+      "strengths": [
+        "Sie kommunizieren Bedürfnisse direkt, anstatt sie anzudeuten",
+        "Sie können mit Meinungsverschiedenheiten umgehen, ohne in Panik zu geraten oder abzuschalten",
+        "Sie geben und nehmen Unterstützung an, ohne Punkte zu sammeln"
+      ],
+      "growth": [
+        "Gehen Sie nicht davon aus, dass Nähe jedem so leicht fällt wie Ihnen",
+        "Achten Sie darauf, dass Sie Partnern, die nicht bereit sind, Ihnen auf halbem Weg entgegenzukommen, zu viel geben",
+        "Schauen Sie immer wieder vorbei – Sicherheit bedeutet nicht, dass nie etwas repariert werden muss"
+      ],
+      "relationships": "Durch Beständigkeit bauen Sie Vertrauen auf und beheben Konflikte schnell. Du bist oft der ruhige Anker in einer Beziehung.",
+      "tips": [
+        "Fragen Sie Ihren Partner, was ihm ein sicheres Gefühl gibt, anstatt zu raten",
+        "Nennen Sie diese Woche ein kleines Bedürfnis, bevor daraus eine größere Beschwerde wird",
+        "Halten Sie neben Ihrer Beziehung auch Ihre eigenen Freundschaften und Interessen aufrecht"
+      ]
+    },
+    "anxious": {
+      "name": "Ängstlich",
+      "tagline": "Sie sind sehr besorgt und haben Angst, die Nähe zu verlieren.",
+      "summary": "In engen Beziehungen spürt man die Dinge sehr stark und bemerkt kleine Veränderungen schnell. Wenn sich jemand zurückzieht oder verstummt, füllt Ihr Geist die Lücke mit Sorgen – und es kann sein, dass Sie sich noch mehr zuwenden, um Bestätigung bitten oder sich nur schwer beruhigen können.",
+      "strengths": [
+        "Tief investiert und aufmerksam für die Beziehung",
+        "Merkt schnell, wenn etwas nicht stimmt",
+        "Großzügig mit Zuneigung und Mühe"
+      ],
+      "growth": [
+        "Kleine Stille ist nicht immer ein Warnzeichen",
+        "Das Streben nach Sicherheit kann Menschen abschrecken, wenn es zu einer Prüfung wird",
+        "Über Ihren Wert entscheidet nicht die Stimmung eines anderen"
+      ],
+      "relationships": "Sie möchten sich ausgewählt fühlen, und wenn Sie das tun, zeigen Sie sich voll und ganz. Eine klare, regelmäßige Kommunikation über Bedürfnisse hilft Ihnen weitaus mehr als nur Hinweise oder Tests.",
+      "tips": [
+        "Bevor Sie auf eine langsame Antwort reagieren, warten Sie 20 Minuten und tun Sie etwas, das Ihre Aufmerksamkeit erregt",
+        "Fragen Sie direkt nach dem, was Sie brauchen („Eine kurze SMS hilft mir, mich einzugewöhnen“), anstatt zu testen",
+        "Wenn Sie den Drang verspüren, sich zurückzuziehen oder der Sache nachzujagen, schreiben Sie das Gefühl zunächst auf"
+      ]
+    },
+    "avoidant": {
+      "name": "Vermeidend",
+      "tagline": "Sie legen Wert auf Unabhängigkeit und behalten Ihre Gefühle nah an Ihrer Brust.",
+      "summary": "Sie sind es gewohnt, Dinge alleine zu bewältigen und fühlen sich am wohlsten, wenn Sie Platz zum Atmen haben. Wenn eine Beziehung nach mehr Nähe oder Emotionen verlangt, ist es Ihr Instinkt, einen Schritt zurückzutreten, anstatt sich vorzubeugen.",
+      "strengths": [
+        "Ruhig und fähig unter Druck",
+        "Respektieren Sie die Unabhängigkeit anderer Menschen",
+        "Löst Probleme, ohne Drama zu erzeugen"
+      ],
+      "growth": [
+        "Sich zurückzuziehen kann so aussehen, als wäre es Ihnen egal",
+        "Gefühle auszudrücken ist eine Fähigkeit – mit der Übung wird es einfacher",
+        "Unabhängigkeit ist nicht dasselbe wie nie jemanden zu brauchen"
+      ],
+      "relationships": "Sie zeigen Sorgfalt durch Zuverlässigkeit und praktische Hilfe. Wenn Sie die Menschen ein wenig hereinlassen – beginnend mit kleinen Gefühlen –, entsteht die Nähe, die Sie sich vielleicht in aller Stille wünschen.",
+      "tips": [
+        "Teilen Sie jeden Tag ein ehrliches Gefühl mit jemandem, dem Sie vertrauen",
+        "Wenn Sie Platz brauchen, sagen Sie „Ich brauche eine Stunde, ich bin nicht verärgert“, anstatt einfach zu schweigen",
+        "Spüren Sie den Drang, sich zurückzuziehen und noch eine Minute länger im Raum zu bleiben"
+      ]
+    },
+    "fearful": {
+      "name": "Ängstlich-vermeidend",
+      "tagline": "Sie wünschen sich Nähe und verspüren gleichzeitig den Drang, sich selbst zu schützen.",
+      "summary": "Du sehnst dich nach einer tiefen Verbindung, doch wenn diese näher kommt, verspürst du den starken Drang, dich selbst zu schützen. Das kann so aussehen, als würde man heiß hereinkommen und dann einen Schritt zurücktreten – man wünscht sich Sicherheit, und dann fällt es ihm schwer, ihr zu vertrauen.",
+      "strengths": [
+        "Zutiefst fürsorglich und einfühlsam gegenüber anderen",
+        "Starkes Bewusstsein dafür, dass etwas nicht stimmt",
+        "Ist zu echtem Wachstum fähig, sobald Sie sich sicher fühlen"
+      ],
+      "growth": [
+        "Das Push-Pull kann für Sie und die Menschen in Ihrer Nähe verwirrend sein",
+        "Schnelles Vertrauen, gefolgt von plötzlicher Distanz, ist es wert, langsamer zu werden",
+        "Alter Schmerz kann lauter sprechen als der gegenwärtige Moment"
+      ],
+      "relationships": "Mit geduldigen, berechenbaren Menschen und klaren Vereinbarungen kommt man am besten zurecht. Wenn Sie laut über Ihr Push-Pull-Muster sprechen, verringert sich dessen Kraft um ein Vielfaches.",
+      "tips": [
+        "Sagen Sie jemandem, dem Sie vertrauen: „Manchmal ziehe ich mich zurück, wenn ich eigentlich in der Nähe sein möchte.“",
+        "Wenn Sie den Drang verspüren, sich zurückzuziehen, sagen Sie es und vereinbaren Sie eine Check-in-Zeit",
+        "Holen Sie sich Unterstützung von einem Therapeuten oder Berater, wenn sich alte Erfahrungen immer wieder wiederholen"
+      ]
+    }
+  }
+}

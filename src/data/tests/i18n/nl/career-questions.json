@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Ik ben het leven van het feest."
+    },
+    {
+      "id": "a1",
+      "text": "Ik voel weinig zorg voor anderen."
+    },
+    {
+      "id": "c1",
+      "text": "Ik ben altijd voorbereid."
+    },
+    {
+      "id": "n1",
+      "text": "Ik raak gemakkelijk gestresseerd."
+    },
+    {
+      "id": "o1",
+      "text": "Ik heb een rijke woordenschat."
+    },
+    {
+      "id": "e2",
+      "text": "Ik praat niet veel."
+    },
+    {
+      "id": "a2",
+      "text": "Ik ben geïnteresseerd in mensen."
+    },
+    {
+      "id": "c2",
+      "text": "Ik laat mijn spullen achter."
+    },
+    {
+      "id": "n2",
+      "text": "Ik ben meestal ontspannen."
+    },
+    {
+      "id": "o2",
+      "text": "Ik heb moeite met het begrijpen van abstracte ideeën."
+    },
+    {
+      "id": "e3",
+      "text": "Ik voel mij op mijn gemak bij mensen."
+    },
+    {
+      "id": "a3",
+      "text": "Ik beledig mensen."
+    },
+    {
+      "id": "c3",
+      "text": "Ik let op details."
+    },
+    {
+      "id": "n3",
+      "text": "Ik maak me zorgen over dingen."
+    },
+    {
+      "id": "o3",
+      "text": "Ik heb een levendige fantasie."
+    },
+    {
+      "id": "e4",
+      "text": "Ik blijf op de achtergrond."
+    },
+    {
+      "id": "a4",
+      "text": "Ik sympathiseer met de gevoelens van anderen."
+    },
+    {
+      "id": "c4",
+      "text": "Ik maak er een puinhoop van."
+    },
+    {
+      "id": "n4",
+      "text": "Ik voel me zelden blauw."
+    },
+    {
+      "id": "o4",
+      "text": "Ik ben niet geïnteresseerd in abstracte ideeën."
+    },
+    {
+      "id": "e5",
+      "text": "Ik begin gesprekken."
+    },
+    {
+      "id": "a5",
+      "text": "Ik ben niet geïnteresseerd in de problemen van anderen."
+    },
+    {
+      "id": "c5",
+      "text": "Ik krijg de klusjes meteen gedaan."
+    },
+    {
+      "id": "n5",
+      "text": "Ik ben gemakkelijk gestoord."
+    },
+    {
+      "id": "o5",
+      "text": "Ik heb uitstekende ideeën."
+    },
+    {
+      "id": "e6",
+      "text": "Ik heb weinig te zeggen."
+    },
+    {
+      "id": "a6",
+      "text": "Ik heb een zacht hart."
+    },
+    {
+      "id": "c6",
+      "text": "Ik vergeet vaak dingen terug op de juiste plaats te zetten."
+    },
+    {
+      "id": "n6",
+      "text": "Ik raak gemakkelijk van streek."
+    },
+    {
+      "id": "o6",
+      "text": "Ik heb geen goede fantasie."
+    },
+    {
+      "id": "e7",
+      "text": "Op feestjes praat ik met veel verschillende mensen."
+    },
+    {
+      "id": "a7",
+      "text": "Ik ben niet echt geïnteresseerd in anderen."
+    },
+    {
+      "id": "c7",
+      "text": "Ik hou van orde."
+    },
+    {
+      "id": "n7",
+      "text": "Ik verander veel van humeur."
+    },
+    {
+      "id": "o7",
+      "text": "Ik begrijp dingen snel."
+    },
+    {
+      "id": "e8",
+      "text": "Ik hou er niet van om de aandacht op mezelf te vestigen."
+    },
+    {
+      "id": "a8",
+      "text": "Ik neem de tijd voor anderen."
+    },
+    {
+      "id": "c8",
+      "text": "Ik onttrek mij aan mijn plichten."
+    },
+    {
+      "id": "n8",
+      "text": "Ik heb regelmatig stemmingswisselingen."
+    },
+    {
+      "id": "o8",
+      "text": "Ik gebruik moeilijke woorden."
+    },
+    {
+      "id": "e9",
+      "text": "Ik vind het niet erg om in het middelpunt van de belangstelling te staan."
+    },
+    {
+      "id": "a9",
+      "text": "Ik voel de emoties van anderen."
+    },
+    {
+      "id": "c9",
+      "text": "Ik volg een schema."
+    },
+    {
+      "id": "n9",
+      "text": "Ik raak snel geïrriteerd."
+    },
+    {
+      "id": "o9",
+      "text": "Ik besteed tijd aan het nadenken over dingen."
+    },
+    {
+      "id": "e10",
+      "text": "Ik ben stil bij vreemden."
+    },
+    {
+      "id": "a10",
+      "text": "Ik zorg ervoor dat mensen zich op hun gemak voelen."
+    },
+    {
+      "id": "c10",
+      "text": "Ik ben veeleisend in mijn werk."
+    },
+    {
+      "id": "n10",
+      "text": "Ik voel me vaak blauw."
+    },
+    {
+      "id": "o10",
+      "text": "Ik zit vol ideeën."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Ik werk graag met mijn handen om dingen te bouwen of te repareren."
+    },
+    {
+      "id": "ir2",
+      "text": "Ik hou ervan om buiten te zijn of te bewegen, in plaats van aan een bureau te zitten."
+    },
+    {
+      "id": "ir3",
+      "text": "Ik zou het leuk vinden om machines, gereedschappen of apparatuur te bedienen."
+    },
+    {
+      "id": "ir4",
+      "text": "Ik hou van taken waarbij ik aan het eind een concreet resultaat kan zien."
+    },
+    {
+      "id": "ir5",
+      "text": "Ik vind het leuk om te leren hoe mechanische of technische dingen werken."
+    },
+    {
+      "id": "ir6",
+      "text": "Ik zit liever aan een bureau dan dat ik met gereedschap of materialen werk."
+    },
+    {
+      "id": "ii1",
+      "text": "Ik vind het leuk om me in een probleem te verdiepen totdat ik de oorzaak ervan begrijp."
+    },
+    {
+      "id": "ii2",
+      "text": "Ik analyseer graag gegevens of bewijsmateriaal om patronen te vinden."
+    },
+    {
+      "id": "ii3",
+      "text": "Ik geniet ervan om onderwerpen diepgaand te lezen of te onderzoeken."
+    },
+    {
+      "id": "ii4",
+      "text": "Ik hou ervan om te vragen waarom en om verklaringen te testen."
+    },
+    {
+      "id": "ii5",
+      "text": "Ik zou het leuk vinden om experimenten of onderzoeken te ontwerpen."
+    },
+    {
+      "id": "ii6",
+      "text": "Ik besteed liever geen tijd aan het analyseren waarom iets is gebeurd, zolang het maar werkt."
+    },
+    {
+      "id": "ia1",
+      "text": "Ik houd van tekenen, schrijven, ontwerpen of dingen maken."
+    },
+    {
+      "id": "ia2",
+      "text": "Ik hou ervan om originele ideeën te bedenken en manieren om deze uit te drukken."
+    },
+    {
+      "id": "ia3",
+      "text": "Ik zou het leuk vinden om beelden, verhalen of muziek te maken."
+    },
+    {
+      "id": "ia4",
+      "text": "Ik geef de voorkeur aan taken met een open einde waarin ik kan improviseren."
+    },
+    {
+      "id": "ia5",
+      "text": "Ik merk schoonheid en design in alledaagse dingen."
+    },
+    {
+      "id": "ia6",
+      "text": "Ik geef de voorkeur aan duidelijke routines boven creatieve taken met een open einde."
+    },
+    {
+      "id": "is1",
+      "text": "Ik vind het leuk om mensen te helpen bij het leren of oplossen van problemen."
+    },
+    {
+      "id": "is2",
+      "text": "Ik luister graag naar mensen en steun ze."
+    },
+    {
+      "id": "is3",
+      "text": "Ik zou het leuk vinden om anderen les te geven, te coachen of te begeleiden."
+    },
+    {
+      "id": "is4",
+      "text": "Ik voel me goed als ik iemands dag beter kan maken."
+    },
+    {
+      "id": "is5",
+      "text": "Ik geef de voorkeur aan werk waar ik het grootste deel van de dag met mensen omga."
+    },
+    {
+      "id": "is6",
+      "text": "Ik werk liever alleen aan taken dan dat ik de hele dag mensen help."
+    },
+    {
+      "id": "ie1",
+      "text": "Ik geniet ervan om mensen te overtuigen en ideeën te pitchen."
+    },
+    {
+      "id": "ie2",
+      "text": "Ik hou ervan om een ​​team naar een doel te leiden."
+    },
+    {
+      "id": "ie3",
+      "text": "Ik zou het leuk vinden om een ​​bedrijf of een nieuwe onderneming te starten."
+    },
+    {
+      "id": "ie4",
+      "text": "Ik voel mij op mijn gemak als ik de leiding neem in een groep."
+    },
+    {
+      "id": "ie5",
+      "text": "Ik houd ervan om te onderhandelen en deals te sluiten."
+    },
+    {
+      "id": "ie6",
+      "text": "Ik volg liever een plan dan anderen te leiden of te overtuigen."
+    },
+    {
+      "id": "ic1",
+      "text": "Ik houd ervan om informatie, bestanden en planningen te ordenen."
+    },
+    {
+      "id": "ic2",
+      "text": "Ik hou ervan om duidelijke processen en checklists te volgen."
+    },
+    {
+      "id": "ic3",
+      "text": "Ik ben goed in het bijhouden van nauwkeurige documenten of spreadsheets."
+    },
+    {
+      "id": "ic4",
+      "text": "Ik werk het liefst met duidelijke regels en voorspelbare stappen."
+    },
+    {
+      "id": "ic5",
+      "text": "Ik controleer graag de details om er zeker van te zijn dat er niets over het hoofd wordt gezien."
+    },
+    {
+      "id": "ic6",
+      "text": "Ik houd er niet van om bestanden, schema's of verslagen te organiseren."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Van welke taak zou u het meeste genieten op een normale werkdag?",
+      "options": [
+        {
+          "text": "Een kapot systeem repareren of iets bouwen dat werkt"
+        },
+        {
+          "text": "Graven in gegevens om een patroon te vinden"
+        },
+        {
+          "text": "Iets origineels ontwerpen, zoals een interface of een visual"
+        },
+        {
+          "text": "Iemand helpen een probleem te begrijpen en op te lossen"
+        },
+        {
+          "text": "Een idee pitchen of een project leiden"
+        },
+        {
+          "text": "Informatie ordenen in duidelijke stappen en checklists"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Welk resultaat geeft jou het meest trotse gevoel op je werk?",
+      "options": [
+        {
+          "text": "Een lastig probleem opgelost"
+        },
+        {
+          "text": "Iets wat mensen mooi of verrukkelijk vinden"
+        },
+        {
+          "text": "Iemand die ik heb helpen groeien of slagen"
+        },
+        {
+          "text": "Een deal gesloten of een beslissing gewonnen"
+        },
+        {
+          "text": "Een project dat op tijd wordt opgeleverd, zonder losse eindjes"
+        },
+        {
+          "text": "Iets dat soepel werkt, met mijn eigen handen gebouwd"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Welke rol neem jij van nature in een team in?",
+      "options": [
+        {
+          "text": "De specialist die diep gaat in het moeilijke gedeelte"
+        },
+        {
+          "text": "De planner die alles op koers houdt"
+        },
+        {
+          "text": "De overtuiger die beslissingen naar voren schuift"
+        },
+        {
+          "text": "De luisteraar die mensen verbonden houdt"
+        },
+        {
+          "text": "De ideepersoon die een frisse invalshoek inbrengt"
+        },
+        {
+          "text": "De doener die het praktische werk gedaan krijgt"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "In welke omgeving zou jij het liefst werken?",
+      "options": [
+        {
+          "text": "Een rustige ruimte waar ik me lange tijd kan concentreren"
+        },
+        {
+          "text": "Een praktijkgerichte setting met tools en systemen"
+        },
+        {
+          "text": "Een studio waar ideeën visueel vorm worden gegeven"
+        },
+        {
+          "text": "Een team waar ik de hele dag met mensen praat"
+        },
+        {
+          "text": "Een snelle plek met doelen en concurrentie"
+        },
+        {
+          "text": "Een gestructureerde plek met duidelijke regels en schema's"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Welk soort leren vind je het leukst?",
+      "options": [
+        {
+          "text": "Diep in een technisch onderwerp duiken"
+        },
+        {
+          "text": "Een praktische vaardigheid oefenen totdat ik deze onder de knie heb"
+        },
+        {
+          "text": "Het verkennen van creatieve ideeën en design"
+        },
+        {
+          "text": "Mensen begrijpen en wat hen drijft"
+        },
+        {
+          "text": "Het leiden van discussies en het overtuigen van anderen"
+        },
+        {
+          "text": "Beheersen van heldere, betrouwbare processen"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Voor welk werkresultaat zou u een hoger salaris inruilen?",
+      "options": [
+        {
+          "text": "Moeilijke problemen oplossen"
+        },
+        {
+          "text": "Iets tastbaars bouwen"
+        },
+        {
+          "text": "Creatieve vrijheid"
+        },
+        {
+          "text": "Mensen helpen"
+        },
+        {
+          "text": "Invloed en erkenning"
+        },
+        {
+          "text": "Stabiliteit en orde"
+        }
+      ]
+    }
+  ]
+}

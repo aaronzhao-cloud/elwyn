@@ -1,0 +1,65 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { TESTS } from '~/data/tests/index';
+import { getLocalizedTest } from '~/data/tests/localized';
+import { localePath, type SiteLang } from '~/i18n/config';
+import { getMessages } from '~/i18n/messages/index';
+import { formatPrice, questionsPerSession, fmt } from '~/utils/quizBank';
+
+export interface Props {
+  lang?: SiteLang;
+}
+
+const { lang = 'en' } = Astro.props;
+const m = getMessages(lang);
+const p = (path: string) => localePath(lang, path);
+const tests = TESTS.map((t) => getLocalizedTest(t.slug, lang) ?? t);
+
+const metadata = {
+  title: m.meta.testsIndexTitle,
+  description: m.meta.testsIndexDescription,
+  robots: { index: true, follow: true },
+};
+---
+
+<PageLayout metadata={metadata} language={lang} path="/tests/" alternates>
+  <section class="mx-auto max-w-6xl px-4 py-14 md:py-20">
+    <div class="mb-10 max-w-2xl">
+      <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">{m.tests.eyebrow}</p>
+      <h1 class="mb-4 text-3xl font-bold font-heading md:text-4xl">{m.tests.h1}</h1>
+      <p class="text-lg text-muted">{m.tests.intro}</p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {
+        tests.map((t) => (
+          <article class="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-900">
+            <h2 class="text-xl font-bold font-heading">
+              <a class="hover:text-primary" href={p(`/tests/${t.slug}/`)}>
+                {t.title}
+              </a>
+            </h2>
+            <p class="mt-2 flex-1 text-muted">{t.tagline}</p>
+            <p class="mt-4 text-xs text-muted">
+              {fmt(m.common.testsIndexQuestionsLine, {
+                n: questionsPerSession(t),
+                min: t.minutes,
+                price: formatPrice(t.priceUsd),
+              })}
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <a class="btn btn-primary text-sm" href={p(`/quiz/${t.slug}/`)}>
+                {m.common.startFree}
+              </a>
+              <a class="btn btn-secondary text-sm" href={p(`/tests/${t.slug}/`)}>
+                {m.common.details}
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <p class="mt-10 text-sm text-muted">{m.tests.disclaimer}</p>
+  </section>
+</PageLayout>

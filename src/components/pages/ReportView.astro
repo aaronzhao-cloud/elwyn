@@ -1,0 +1,584 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { localePath, type SiteLang } from '~/i18n/config';
+import { getMessages } from '~/i18n/messages/index';
+
+export interface Props {
+  lang?: SiteLang;
+}
+
+const { lang = 'en' } = Astro.props;
+const m = getMessages(lang);
+
+const metadata = {
+  title: m.meta.reportTitle,
+  description: m.meta.reportDescription,
+  robots: { index: false, follow: false },
+};
+
+const ui = {
+  ...m.report,
+  lang,
+  testsPath: localePath(lang, '/tests/'),
+  reportPath: localePath(lang, '/report/'),
+  quizBase: localePath(lang, '/quiz/'),
+};
+---
+
+<PageLayout metadata={metadata} language={lang} path="/report/" alternates showLanguageSwitcher={false}>
+  <section class="mx-auto max-w-4xl px-4 py-10 md:py-16">
+    <div id="report-loading" class="py-20 text-center">
+      <h1 class="mb-2 text-2xl font-bold">{m.report.loadingTitle}</h1>
+      <p class="text-muted">{m.report.loadingDesc}</p>
+    </div>
+
+    <div id="report-error" class="hidden py-20 text-center">
+      <h1 class="mb-2 text-2xl font-bold">{m.report.errorTitle}</h1>
+      <p id="report-error-text" class="mb-6 text-muted"></p>
+      <a class="btn btn-primary" href={ui.testsPath}>{m.report.errorCta}</a>
+    </div>
+
+    <div id="report-body" class="hidden"></div>
+  </section>
+
+  <script is:inline id="report-ui" type="application/json" set:html={JSON.stringify(ui)} />
+
+  <script>
+    interface ReportUi {
+      lang: string;
+      testsPath: string;
+      reportPath: string;
+      quizBase: string;
+      loadingTitle: string;
+      loadingDesc: string;
+      errorTitle: string;
+      errorCta: string;
+      notFound: string;
+      buildFail: string;
+      loadFail: string;
+      missingLink: string;
+      confirming: string;
+      confirmingDesc: string;
+      freePreview: string;
+      previewIntro: string;
+      unlockTitle: string;
+      unlockBtn: string;
+      unlockSub: string;
+      lockedFallback: string[];
+      yourResult: string;
+      yourScores: string;
+      moreScores: string;
+      codeLabel: string;
+      paidEyebrow: string;
+      match: string;
+      strengths: string;
+      gaps: string;
+      plan: string;
+      month: string;
+      top3: string;
+      otherRoles: string;
+      openingCheckout: string;
+      paymentsNotOpen: string;
+      checkoutUnavailable: string;
+      networkError: string;
+      downloadPdf: string;
+      retake: string;
+      allTests: string;
+    }
+
+    const UI = JSON.parse(document.getElementById('report-ui')!.textContent || '{}') as ReportUi;
+    const fill = (tpl: string, vars: Record<string, string | number> = {}) =>
+      (tpl || '').replace(/\{(\w+)\}/g, (_, key: string) => (key in vars ? String(vars[key]) : `{${key}}`));
+
+    const esc = (s: unknown) =>
+      String(s ?? '').replace(
+        /[&<>"']/g,
+        (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!
+      );
+
+    const loadingEl = document.getElementById('report-loading')!;
+    const errorEl = document.getElementById('report-error')!;
+    const errorText = document.getElementById('report-error-text')!;
+    const bodyEl = document.getElementById('report-body')!;
+
+    // Fill the server-rendered placeholders in the page language.
+    loadingEl.querySelector('h1')!.textContent = UI.loadingTitle;
+    loadingEl.querySelector('p')!.textContent = UI.loadingDesc;
+    errorEl.querySelector('h1')!.textContent = UI.errorTitle;
+    const errorCta = errorEl.querySelector('a.btn');
+    if (errorCta) {
+      errorCta.textContent = UI.errorCta;
+      errorCta.setAttribute('href', UI.testsPath);
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const token = params.get('token') || '';
+    const justPaid = params.get('paid') === '1';
+    let reportViewTracked = false;
+
+    function track(name: string, params?: Record<string, unknown>) {
+      try {
+        const g = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
+        if (typeof g === 'function') g('event', name, params || {});
+      } catch {
+        /* ignore */
+      }
+    }
+
+    function showError(msg: string) {
+      loadingEl.classList.add('hidden');
+      bodyEl.classList.add('hidden');
+      errorEl.classList.remove('hidden');
+      errorText.textContent = msg;
+    }
+
+    interface PreviewBar {
+      key: string;
+      label: string;
+      value: number;
+    }
+    interface TestPreview {
+      resultLabel: string;
+      resultCode: string | null;
+      resultMeta: string;
+      resultName: string;
+      resultTagline: string;
+      resultScore?: number | null;
+      showBars: boolean;
+      barsTitle: string;
+      bars: PreviewBar[];
+      extraBarsTitle?: string;
+      extraBars?: PreviewBar[];
+    }
+    interface TestInfo {
+      slug: string;
+      title: string;
+      priceUsd: number;
+      minutes: number;
+      locked: string[];
+      resultLabel: string;
+      resultMeta: string;
+      tagline: string;
+    }
+    interface ReportRole {
+      title: string;
+      fit: number;
+      why: string;
+      strengths: string[];
+      gaps: string[];
+      plan: Array<{ month: number; focus: string }>;
+    }
+    interface CareerReport {
+      headline: string;
+      summary: string;
+      disclaimer: string;
+      roles: ReportRole[];
+    }
+    interface ReportBlock {
+      title: string;
+      paragraphs?: string[];
+      bullets?: string[];
+    }
+    interface GenericReport {
+      headline: string;
+      summary: string;
+      disclaimer: string;
+      blocks: ReportBlock[];
+    }
+
+    let currentTest: TestInfo | null = null;
+
+    function priceLabel(usd: number): string {
+      return `$${Number(usd || 0).toFixed(2)}`;
+    }
+
+    function barHtml(b: PreviewBar): string {
+      const v = Math.max(0, Math.min(100, Math.round(Number(b.value) || 0)));
+      return `
+        <div>
+          <div class="mb-1 flex items-center justify-between text-sm">
+            <span class="font-medium">${esc(b.label)}</span>
+            <span class="text-muted">${v}/100</span>
+          </div>
+          <div class="h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+            <div class="h-2 rounded-full bg-primary" style="width:${v}%"></div>
+          </div>
+        </div>`;
+    }
+
+    function barsCard(title: string, bars: PreviewBar[]): string {
+      return `
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+          <h2 class="mb-5 text-lg font-bold">${esc(title)}</h2>
+          <div class="space-y-4">${(bars || []).map(barHtml).join('')}</div>
+        </div>`;
+    }
+
+    function resultCardHtml(preview: TestPreview): string {
+      const score = preview.resultScore;
+      const hasScore = typeof score === 'number' && Number.isFinite(score);
+      const codeHtml = preview.resultCode
+        ? `<p class="mt-1 text-sm text-muted">${esc(preview.resultMeta || UI.codeLabel)}: <span class="font-bold tracking-wider text-gray-900 dark:text-white">${esc(preview.resultCode)}</span></p>`
+        : preview.resultMeta
+          ? `<p class="mt-1 text-sm text-muted">${esc(preview.resultMeta)}</p>`
+          : '';
+      return `
+        <div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+          <p class="mb-1 text-sm font-bold uppercase tracking-wide text-secondary">${esc(preview.resultLabel)}</p>
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h2 class="text-2xl font-bold md:text-3xl">${esc(preview.resultName)}</h2>
+              ${codeHtml}
+            </div>
+            ${hasScore ? `<span class="text-4xl font-extrabold text-primary">${esc(score)}%</span>` : ''}
+          </div>
+          ${
+            hasScore
+              ? `<div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+                   <div class="h-2 rounded-full bg-primary" style="width:${Math.max(0, Math.min(100, Number(score) || 0))}%"></div>
+                 </div>`
+              : ''
+          }
+          ${preview.resultTagline ? `<p class="mt-3 text-muted">${esc(preview.resultTagline)}</p>` : ''}
+        </div>`;
+    }
+
+    function lockedList(test: TestInfo | null): string {
+      const items = test?.locked?.length ? test.locked : UI.lockedFallback;
+      return `<ul class="space-y-2 text-sm">
+        ${items
+          .map(
+            (t) =>
+              `<li class="flex items-start gap-2"><span class="mt-0.5 text-muted" aria-hidden="true">🔒</span><span>${esc(t)}</span></li>`
+          )
+          .join('')}
+      </ul>`;
+    }
+
+    function renderPreview(preview: TestPreview, test: TestInfo | null) {
+      const title = test?.title || UI.yourResult;
+      const price = priceLabel(test?.priceUsd ?? 9.9);
+      const barsBlock = preview.showBars ? barsCard(preview.barsTitle || UI.yourScores, preview.bars) : '';
+      const extraBlock =
+        preview.extraBars && preview.extraBars.length
+          ? `<div class="mt-8">${barsCard(preview.extraBarsTitle || UI.moreScores, preview.extraBars)}</div>`
+          : '';
+
+      bodyEl.innerHTML = `
+        <div class="mb-8">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.freePreview)}</p>
+          <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(title)}</h1>
+          <p class="mt-3 text-lg text-muted">${esc(UI.previewIntro)}</p>
+        </div>
+
+        ${resultCardHtml(preview)}
+
+        <div class="grid gap-8 md:grid-cols-2">
+          ${barsBlock}
+
+          <div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+            <h2 class="mb-4 text-lg font-bold">${esc(UI.unlockTitle)}</h2>
+            ${lockedList(test)}
+            <button id="unlock-btn" type="button" class="btn btn-primary mt-5 w-full justify-center">${esc(fill(UI.unlockBtn, { price }))}</button>
+            <p class="mt-3 text-center text-xs text-muted">${esc(UI.unlockSub)}</p>
+            <p id="checkout-msg" class="mt-3 hidden text-center text-sm text-red-600 dark:text-red-400"></p>
+          </div>
+        </div>
+
+        ${extraBlock}`;
+
+      loadingEl.classList.add('hidden');
+      errorEl.classList.add('hidden');
+      bodyEl.classList.remove('hidden');
+
+      if (!reportViewTracked) {
+        reportViewTracked = true;
+        track('report_preview_view', { test: test?.slug, lang: UI.lang });
+      }
+      const btn = document.getElementById('unlock-btn') as HTMLButtonElement | null;
+      if (btn) btn.addEventListener('click', () => void startCheckout(btn));
+    }
+
+    function renderPaidCareer(
+      data: {
+        report: CareerReport;
+        preview?: TestPreview;
+        more?: Array<{ title: string; fit: number }>;
+      },
+      test: TestInfo | null
+    ) {
+      const { report, preview, more } = data;
+      const slug = test?.slug || 'career-fit';
+      const traitBars = preview?.bars ?? [];
+      const interestBars = preview?.extraBars ?? [];
+      const quizHref = `${UI.quizBase}${encodeURIComponent(slug)}/`;
+
+      const roleCards = (report.roles || [])
+        .map(
+          (r, i) => `
+          <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h3 class="text-xl font-bold md:text-2xl">${i + 1}. ${esc(r.title)}</h3>
+              <span class="rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary">${esc(fill(UI.match, { fit: r.fit }))}</span>
+            </div>
+            <div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+              <div class="h-2 rounded-full bg-primary" style="width:${Math.max(0, Math.min(100, Number(r.fit) || 0))}%"></div>
+            </div>
+            <p class="mt-4 text-muted">${esc(r.why)}</p>
+            <div class="mt-5 grid gap-5 md:grid-cols-2">
+              <div>
+                <h4 class="mb-2 font-bold">${esc(UI.strengths)}</h4>
+                <ul class="list-disc space-y-1 pl-5 text-sm text-muted">${(r.strengths || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+              </div>
+              <div>
+                <h4 class="mb-2 font-bold">${esc(UI.gaps)}</h4>
+                <ul class="list-disc space-y-1 pl-5 text-sm text-muted">${(r.gaps || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+              </div>
+            </div>
+            <div class="mt-5">
+              <h4 class="mb-2 font-bold">${esc(UI.plan)}</h4>
+              <ol class="space-y-2 text-sm text-muted">
+                ${(r.plan || [])
+                  .map(
+                    (p) =>
+                      `<li class="flex gap-3"><span class="shrink-0 rounded-full bg-primary/10 px-2 py-0.5 text-xs font-bold text-primary">${esc(fill(UI.month, { n: p.month }))}</span><span>${esc(p.focus)}</span></li>`
+                  )
+                  .join('')}
+              </ol>
+            </div>
+          </article>`
+        )
+        .join('');
+
+      bodyEl.innerHTML = `
+        <div class="no-print mb-6 flex flex-wrap items-center gap-3">
+          <button id="print-pdf" type="button" class="btn btn-primary">${esc(UI.downloadPdf ?? 'Download PDF')}</button>
+          <a href="${esc(quizHref)}" class="btn btn-secondary">${esc(UI.retake)}</a>
+          <a href="${esc(UI.testsPath)}" class="btn btn-secondary">${esc(UI.allTests)}</a>
+        </div>
+
+        <div class="mb-8">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.paidEyebrow)}</p>
+          <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(report.headline)}</h1>
+          <p class="mt-4 text-lg text-muted">${esc(report.summary)}</p>
+        </div>
+
+        ${
+          traitBars.length
+            ? `<div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+                 <h2 class="mb-5 text-lg font-bold">${esc(preview?.barsTitle || UI.yourScores)}</h2>
+                 <div class="grid gap-4 sm:grid-cols-2">${traitBars.map(barHtml).join('')}</div>
+               </div>`
+            : ''
+        }
+        ${
+          interestBars.length
+            ? `<div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+                 <h2 class="mb-5 text-lg font-bold">${esc(preview?.extraBarsTitle || UI.moreScores)}</h2>
+                 <div class="grid gap-4 sm:grid-cols-2">${interestBars.map(barHtml).join('')}</div>
+               </div>`
+            : ''
+        }
+
+        <h2 class="mb-4 text-2xl font-bold font-heading">${esc(UI.top3)}</h2>
+        <div class="space-y-6">${roleCards}</div>
+
+        ${
+          more?.length
+            ? `<div class="mt-8 rounded-2xl border border-gray-200 bg-white p-6 text-sm dark:border-slate-700 dark:bg-slate-900">
+                <h2 class="mb-2 text-lg font-bold">${esc(UI.otherRoles)}</h2>
+                <p class="text-muted">${more.map((m) => `${esc(m.title)} (${esc(m.fit)}%)`).join(', ')}</p>
+              </div>`
+            : ''
+        }
+
+        <p class="mt-8 text-xs text-muted">${esc(report.disclaimer)}</p>
+        <div class="no-print mt-8">
+          <button id="print-pdf-2" type="button" class="btn btn-primary">${esc(UI.downloadPdf)}</button>
+        </div>`;
+
+      loadingEl.classList.add('hidden');
+      errorEl.classList.add('hidden');
+      bodyEl.classList.remove('hidden');
+
+      for (const id of ['print-pdf', 'print-pdf-2']) {
+        document.getElementById(id)?.addEventListener('click', () => window.print());
+      }
+    }
+
+    function renderPaidGeneric(data: { report: GenericReport; preview?: TestPreview }, test: TestInfo | null) {
+      const { report, preview } = data;
+      const slug = test?.slug || '';
+      const quizHref = `${UI.quizBase}${encodeURIComponent(slug)}/`;
+      const blocks = (report.blocks || [])
+        .map(
+          (b) => `
+          <section class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+            <h2 class="mb-3 text-xl font-bold font-heading">${esc(b.title)}</h2>
+            ${(b.paragraphs || []).map((p) => `<p class="mb-3 text-muted">${esc(p)}</p>`).join('')}
+            ${
+              b.bullets?.length
+                ? `<ul class="list-disc space-y-1 pl-5 text-muted">${b.bullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`
+                : ''
+            }
+          </section>`
+        )
+        .join('');
+
+      bodyEl.innerHTML = `
+        <div class="no-print mb-6 flex flex-wrap items-center gap-3">
+          <button id="print-pdf" type="button" class="btn btn-primary">${esc(UI.downloadPdf)}</button>
+          ${slug ? `<a href="${esc(quizHref)}" class="btn btn-secondary">${esc(UI.retake)}</a>` : ''}
+          <a href="${esc(UI.testsPath)}" class="btn btn-secondary">${esc(UI.allTests)}</a>
+        </div>
+
+        <div class="mb-8">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.paidEyebrow)}</p>
+          <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(report.headline)}</h1>
+          <p class="mt-4 text-lg text-muted">${esc(report.summary)}</p>
+        </div>
+
+        ${preview ? resultCardHtml(preview) : ''}
+        ${preview?.showBars ? `<div class="mb-8">${barsCard(preview.barsTitle || UI.yourScores, preview.bars)}</div>` : ''}
+
+        <div class="space-y-6">${blocks}</div>
+
+        <p class="mt-8 text-xs text-muted">${esc(report.disclaimer)}</p>
+        <div class="no-print mt-8">
+          <button id="print-pdf-2" type="button" class="btn btn-primary">${esc(UI.downloadPdf)}</button>
+        </div>`;
+
+      loadingEl.classList.add('hidden');
+      errorEl.classList.add('hidden');
+      bodyEl.classList.remove('hidden');
+
+      for (const id of ['print-pdf', 'print-pdf-2']) {
+        document.getElementById(id)?.addEventListener('click', () => window.print());
+      }
+    }
+
+    function renderPaid(
+      data: {
+        report: CareerReport | GenericReport;
+        preview?: TestPreview;
+        more?: Array<{ title: string; fit: number }>;
+      },
+      test: TestInfo | null
+    ) {
+      const r = data.report as CareerReport;
+      if (Array.isArray(r.roles) && r.roles.length) {
+        renderPaidCareer({ report: r, preview: data.preview, more: data.more }, test);
+      } else {
+        renderPaidGeneric({ report: data.report as GenericReport, preview: data.preview }, test);
+      }
+      if (!reportViewTracked) {
+        reportViewTracked = true;
+        track('report_paid_view', { test: test?.slug, lang: UI.lang });
+      }
+    }
+
+    async function startCheckout(btn: HTMLButtonElement) {
+      track('begin_checkout', {
+        value: currentTest?.priceUsd ?? 9.9,
+        currency: 'USD',
+        test: currentTest?.slug,
+        lang: UI.lang,
+      });
+      const msg = document.getElementById('checkout-msg');
+      btn.disabled = true;
+      const label = btn.textContent;
+      btn.textContent = UI.openingCheckout;
+      msg?.classList.add('hidden');
+      try {
+        const res = await fetch('/api/checkout', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ token }),
+        });
+        const data = (await res.json().catch(() => null)) as {
+          checkout_url?: string;
+          paid?: boolean;
+          error?: string;
+        } | null;
+        if (data?.checkout_url) {
+          window.location.href = data.checkout_url;
+          return;
+        }
+        if (data?.paid) {
+          void load(0);
+          return;
+        }
+        throw new Error(data?.error || `http_${res.status}`);
+      } catch (err) {
+        const code = err instanceof Error ? err.message : 'unknown';
+        if (msg) {
+          msg.textContent = code === 'payments_not_configured' ? UI.paymentsNotOpen : UI.checkoutUnavailable;
+          msg.classList.remove('hidden');
+        }
+        btn.disabled = false;
+        btn.textContent = label;
+      }
+    }
+
+    async function load(poll: number) {
+      try {
+        const res = await fetch(`/api/report/${encodeURIComponent(token)}`, { cache: 'no-store' });
+        if (res.status === 404) {
+          showError(UI.notFound);
+          return;
+        }
+        if (!res.ok) throw new Error(`http_${res.status}`);
+        const data = (await res.json()) as {
+          paid: boolean;
+          test?: TestInfo;
+          preview?: TestPreview;
+          report?: CareerReport | GenericReport;
+          more?: Array<{ title: string; fit: number }>;
+        };
+        currentTest = data.test ?? null;
+
+        if (!data.paid) {
+          if (justPaid && poll < 40) {
+            loadingEl.querySelector('h1')!.textContent = UI.confirming;
+            loadingEl.querySelector('p')!.textContent = UI.confirmingDesc;
+            window.setTimeout(() => void load(poll + 1), 3000);
+            return;
+          }
+          if (data.preview) renderPreview(data.preview, currentTest);
+          return;
+        }
+
+        if (data.report) {
+          renderPaid({ report: data.report, preview: data.preview, more: data.more }, currentTest);
+          if (justPaid) {
+            // Drop the ?paid=1 flag from the address bar once the payment is confirmed.
+            window.history.replaceState(null, '', `${UI.reportPath}?token=${encodeURIComponent(token)}`);
+          }
+        } else {
+          showError(UI.buildFail);
+        }
+      } catch (err) {
+        showError(fill(UI.loadFail, { err: err instanceof Error ? err.message : UI.networkError }));
+      }
+    }
+
+    if (!token || token.length < 8) {
+      showError(UI.missingLink);
+    } else {
+      void load(0);
+    }
+  </script>
+
+  <style is:global>
+    @media print {
+      header,
+      footer,
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #fff !important;
+      }
+    }
+  </style>
+</PageLayout>

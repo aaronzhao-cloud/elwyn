@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Teste de Estilo de Aprendizagem",
+  "navTitle": "Estilo de aprendizagem",
+  "tagline": "Veja como você absorve novas informações com mais facilidade",
+  "metaDescription": "Teste gratuito de estilo de aprendizagem com 20 perguntas para alunos e pais. Encontre sua forma preferida de estudar e desbloqueie dicas e estratégias de estudo por US$ 7,90.",
+  "resultLabel": "Sua preferência de aprendizagem",
+  "resultMeta": "Uma das quatro preferências de estudo",
+  "barsTitle": "Suas quatro preferências",
+  "disclaimer": "Este relatório descreve preferências de estudo, não habilidades. A pesquisa não prova que combinar o ensino com um estilo aumenta as notas – use isso como uma forma de variar a forma como você estuda, não como um limite.",
+  "locked": [
+    "Sua principal preferência de aprendizagem e como ela aparece nas aulas",
+    "Técnicas de estudo que se adaptam à forma como você aprende",
+    "Como revisar sem perder tempo com métodos que não combinam com você",
+    "O que tentar se sua abordagem usual parar de funcionar",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "Algumas pessoas se lembram de um diagrama, outras de um podcast, outras de uma página de anotações ou de fazerem a coisa sozinhas. Este teste de 20 perguntas mostra quais formas de absorver informações parecem mais naturais para você – visual, auditiva, leitura ou prática.",
+    "Ele foi escrito para estudantes e pais que desejam hábitos de estudo mais eficazes. Consulte gratuitamente sua principal preferência; desbloqueie o guia completo com técnicas de estudo por US$ 7,90."
+  ],
+  "highlights": [
+    "Visual – diagramas, gráficos, cores e detalhes visuais",
+    "Audição - palestras, discussão e explicação em voz alta",
+    "Leitura e Escrita — notas, resumos e guias escritos",
+    "Prática – fazendo, praticando e aprendendo tentando"
+  ],
+  "faq": [
+    {
+      "q": "Isso está cientificamente comprovado para melhorar as notas?",
+      "a": "Não. A pesquisa não mostra que ensinar as pessoas no seu estilo preferido aumenta os resultados. O que ajuda é a prática ativa e combinar cada tarefa com o método certo – este teste é um ponto de partida para explorar o que parece mais fácil para você."
+    },
+    {
+      "q": "É para crianças ou adultos?",
+      "a": "As declarações são escritas em inglês simples e são mais adequadas para estudantes mais velhos e adultos. Os alunos mais novos podem respondê-las com a ajuda dos pais."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Gratuito: sua principal preferência de aprendizagem e suas quatro barras de pontuação. Pago ($ 7,90, uma vez): estude técnicas de sua preferência, como combinar estilos e o que tentar quando um método parar de funcionar."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visuais"
+    },
+    {
+      "key": "listening",
+      "name": "Ouvindo"
+    },
+    {
+      "key": "reading",
+      "name": "Ler e Escrever"
+    },
+    {
+      "key": "handson",
+      "name": "Prática"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Lembro-me melhor das coisas quando as vejo em um diagrama ou gráfico."
+    },
+    {
+      "id": "v2",
+      "text": "Imagino coisas na minha cabeça quando alguém as explica."
+    },
+    {
+      "id": "v3",
+      "text": "Prefiro instruções com fotos ou capturas de tela."
+    },
+    {
+      "id": "v4",
+      "text": "Um mapa mental colorido me ajuda a organizar ideias."
+    },
+    {
+      "id": "v5",
+      "text": "Percebo o layout e os detalhes visuais rapidamente."
+    },
+    {
+      "id": "l1",
+      "text": "Lembro-me melhor do que ouvi em uma palestra ou podcast do que do que li."
+    },
+    {
+      "id": "l2",
+      "text": "Entendo melhor as novas ideias quando alguém as explica em voz alta."
+    },
+    {
+      "id": "l3",
+      "text": "Gosto de conversar sobre um problema para resolvê-lo."
+    },
+    {
+      "id": "l4",
+      "text": "Lembro-me facilmente de letras de músicas ou jingles."
+    },
+    {
+      "id": "l5",
+      "text": "Ler em voz alta me ajuda a lembrar o que estudo."
+    },
+    {
+      "id": "r1",
+      "text": "Aprendo melhor lendo notas claras ou um guia bem escrito."
+    },
+    {
+      "id": "r2",
+      "text": "Gosto de escrever resumos com minhas próprias palavras quando estudo."
+    },
+    {
+      "id": "r3",
+      "text": "Lembro-me melhor das informações depois de anotá-las."
+    },
+    {
+      "id": "r4",
+      "text": "Prefiro instruções escritas a um vídeo."
+    },
+    {
+      "id": "r5",
+      "text": "Faço anotações em frases completas, em vez de desenhos."
+    },
+    {
+      "id": "k1",
+      "text": "Aprendo melhor tentando as coisas sozinho."
+    },
+    {
+      "id": "k2",
+      "text": "Eu entendo algo depois de construí-lo ou fazê-lo uma vez."
+    },
+    {
+      "id": "k3",
+      "text": "Prefiro uma demonstração prática a uma longa explicação."
+    },
+    {
+      "id": "k4",
+      "text": "Gosto de me movimentar ou mexer em alguma coisa enquanto penso."
+    },
+    {
+      "id": "k5",
+      "text": "Lembro-me melhor dos passos depois de praticá-los do que depois de ler sobre eles."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visuais",
+      "tagline": "Você aprende vendo como as coisas se encaixam.",
+      "summary": "Diagramas, gráficos, cores e layout ficam na sua memória. Freqüentemente, você entende um tópico mais rapidamente quando consegue imaginá-lo.",
+      "strengths": [
+        "Detecta padrões e estrutura rapidamente",
+        "Bom em visualizar processos",
+        "Aprende bem com demonstrações e vídeos"
+      ],
+      "growth": [
+        "Lições puramente verbais podem ser mais difíceis de seguir",
+        "Você pode gastar muito tempo fazendo anotações bonitas",
+        "Tente misturar na prática de recordação, não apenas relendo diagramas"
+      ],
+      "work": "Transforme suas anotações em diagramas de uma página e ensine o diagrama para outra pessoa. Esboce o panorama geral antes de mergulhar nos detalhes.",
+      "tips": [
+        "Redesenhe um capítulo como um mapa mental de uma página de memória",
+        "Use cores apenas para termos-chave",
+        "Depois de assistir a um vídeo, feche-o e esboce o que você lembra"
+      ]
+    },
+    "listening": {
+      "name": "Ouvindo",
+      "tagline": "Você aprende ouvindo, dizendo e discutindo.",
+      "summary": "Palestras, podcasts e conversas ficam com você. Explicar uma ideia em voz alta ajuda você a entendê-la e lembrá-la.",
+      "strengths": [
+        "Bom em ouvir e captar pontos-chave",
+        "Aprende bem em grupos de discussão e estudo",
+        "Memória verbal forte"
+      ],
+      "growth": [
+        "Sessões de leitura silenciosas podem parecer lentas",
+        "Você pode pensar que sabe algo antes de testá-lo",
+        "Ambientes barulhentos dificultam o foco"
+      ],
+      "work": "Estude explicando conceitos em voz alta, como se os estivesse ensinando, e use áudio sempre que puder. Combine-o com notas escritas rápidas para que você possa revisar.",
+      "tips": [
+        "Explique o tópico de hoje em voz alta por dois minutos sem anotações",
+        "Grave um breve resumo de voz e ouça mais tarde",
+        "Estude com um parceiro e se revezem no ensino de cada seção"
+      ]
+    },
+    "reading": {
+      "name": "Ler e Escrever",
+      "tagline": "Você aprende lendo, escrevendo e colocando com suas próprias palavras.",
+      "summary": "Explicações escritas claras, resumos e notas ajudam as ideias a se fixarem. Escrever as coisas é como você pensa.",
+      "strengths": [
+        "Bom em organizar informações por escrito",
+        "Aprende bem com livros e guias",
+        "Fortes hábitos de tomar notas"
+      ],
+      "growth": [
+        "A leitura longa pode levar à leitura passiva",
+        "Você pode confiar demais na releitura em vez do autoteste",
+        "Preste atenção para copiar notas sem entender"
+      ],
+      "work": "Leia ativamente: faça perguntas antes de ler, depois resuma cada seção com suas próprias palavras e teste-se.",
+      "tips": [
+        "Após cada página, feche o livro e escreva três pontos-chave",
+        "Transforme títulos em perguntas e responda-as",
+        "Reescrever notas como um breve guia para outra pessoa"
+      ]
+    },
+    "handson": {
+      "name": "Prática",
+      "tagline": "Você aprende fazendo você mesmo.",
+      "summary": "Experimentar coisas, praticar e construir torna as ideias reais para você. Uma longa teoria sem uma tarefa prática rapidamente se torna entediante.",
+      "strengths": [
+        "Aprende rápido praticando",
+        "Bom em aplicar ideias a problemas reais",
+        "Lembra as etapas depois de executá-las uma vez"
+      ],
+      "growth": [
+        "Você pode pular o básico e não entender por que algo funciona",
+        "Ficar parado durante longas aulas é difícil",
+        "Algumas disciplinas precisam de mais teoria do que prática"
+      ],
+      "work": "Transforme o que você estuda em uma pequena tarefa, construção, teste ou experimento. Faça uma pausa para explicar as etapas para que o conhecimento permaneça.",
+      "tips": [
+        "Depois de ler uma teoria, tente um pequeno exercício imediatamente",
+        "Use flashcards ou questões práticas em vez de reler",
+        "Ensine alguém como fazer isso passo a passo"
+      ]
+    }
+  }
+}

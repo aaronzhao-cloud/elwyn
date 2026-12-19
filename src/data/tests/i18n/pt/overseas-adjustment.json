@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Teste de ajuste no exterior",
+  "navTitle": "Ajuste no exterior",
+  "tagline": "Veja como você está se adaptando bem à vida no exterior",
+  "metaDescription": "Teste gratuito de adaptação no exterior com 30 perguntas para estudantes, expatriados e novos imigrantes. Verifique sua adequação social, prática e emocional e, em seguida, desbloqueie conselhos por US$ 7,90.",
+  "resultLabel": "Seu nível de ajuste",
+  "resultMeta": "Baseado no pertencimento, na confiança cotidiana e no equilíbrio emocional",
+  "barsTitle": "Suas três pontuações",
+  "disclaimer": "Este relatório é um guia de autorreflexão para pessoas que vivem, estudam ou trabalham no estrangeiro. Não é um diagnóstico de saúde mental. Se você se sentir persistentemente deprimido, ansioso ou inseguro, entre em contato com um profissional qualificado ou com o serviço de suporte local.",
+  "locked": [
+    "Onde você está se adaptando - e onde está o atrito",
+    "O que suas três pontuações significam para sua vida diária no exterior",
+    "Passos práticos para amigos, idioma e confiança no dia a dia",
+    "Como lidar com a saudade de casa e as semanas solitárias",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "Morar no exterior é emocionante e exaustivo ao mesmo tempo. Este teste de 30 perguntas analisa três partes da adaptação: quão conectado você se sente com as pessoas daqui, quão confiante você está na vida cotidiana e quão equilibradas são suas emoções.",
+    "Você obtém seu nível de ajuste geral gratuitamente. Desbloqueie o guia completo por US$ 7,90 para ver onde está o atrito e o que fazer a respeito – seja você um estudante internacional, um expatriado ou um novo imigrante."
+  ],
+  "highlights": [
+    "Pertencimento social – amigos, comunidade e sentir-se em casa com as pessoas",
+    "Confiança diária – linguagem, tarefas, sistemas e rotinas diárias",
+    "Equilíbrio emocional – humor, saudade, enfrentamento e esperança",
+    "Um nível de ajuste geral de 'ainda se recuperando' até 'estabelecido'"
+  ],
+  "faq": [
+    {
+      "q": "Para quem é este teste?",
+      "a": "Estudantes internacionais, pessoas em trabalho, novos imigrantes e qualquer pessoa que tenha se mudado para um novo país nos últimos anos."
+    },
+    {
+      "q": "Sentir-se sozinho no exterior é normal?",
+      "a": "Muito. A maioria das pessoas passa semanas solitárias ou frustrantes quando se muda para o exterior. Uma pontuação baixa não é um fracasso – mostra onde o apoio ou uma nova abordagem ajudariam mais."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Gratuito: seu nível de ajuste geral e suas três barras de pontuação. Pago ($ 7,90, uma vez): o guia completo com o significado de sua pontuação, etapas práticas e dicas de enfrentamento."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Pertencimento social"
+    },
+    {
+      "key": "practical",
+      "name": "Confiança diária"
+    },
+    {
+      "key": "emotional",
+      "name": "Equilíbrio emocional"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Tenho pelo menos uma pessoa aqui para quem eu poderia ligar se precisasse de ajuda."
+    },
+    {
+      "id": "b2",
+      "text": "Sei como participar de reuniões sociais aqui sem me sentir deslocado."
+    },
+    {
+      "id": "b3",
+      "text": "Sinto-me parte de uma comunidade na minha cidade atual."
+    },
+    {
+      "id": "b4",
+      "text": "Acho fácil iniciar conversas com a população local."
+    },
+    {
+      "id": "b5",
+      "text": "Sinto-me confortável em convidar alguém para um café ou uma refeição."
+    },
+    {
+      "id": "b6",
+      "text": "Tenho pessoas com quem posso comemorar boas notícias."
+    },
+    {
+      "id": "b7",
+      "text": "Sinto-me deslocado em situações sociais aqui."
+    },
+    {
+      "id": "b8",
+      "text": "Muitas vezes me sinto como um estranho olhando para dentro."
+    },
+    {
+      "id": "b9",
+      "text": "Eu sei onde encontrar pessoas que compartilham meus interesses aqui."
+    },
+    {
+      "id": "b10",
+      "text": "Posso ser eu mesmo perto das pessoas daqui."
+    },
+    {
+      "id": "p1",
+      "text": "Posso cuidar das tarefas diárias aqui sem me sentir perdido."
+    },
+    {
+      "id": "p2",
+      "text": "Compreendo como funcionam os sistemas locais – transportes, bancos, cuidados de saúde, habitação."
+    },
+    {
+      "id": "p3",
+      "text": "Sinto-me confiante ao usar o idioma local em situações cotidianas."
+    },
+    {
+      "id": "p4",
+      "text": "Quando algo dá errado – uma conta, uma consulta, um formulário – sei a quem perguntar ou aonde ir."
+    },
+    {
+      "id": "p5",
+      "text": "Tenho minha rotina básica aqui organizada: compras, transporte e casa."
+    },
+    {
+      "id": "p6",
+      "text": "Consigo encontrar as informações que preciso no idioma local sem muito estresse."
+    },
+    {
+      "id": "p7",
+      "text": "A papelada diária aqui me faz sentir impotente."
+    },
+    {
+      "id": "p8",
+      "text": "Evito situações em que tenho que falar a língua local."
+    },
+    {
+      "id": "p9",
+      "text": "Eu sei quais lojas, serviços e aplicativos funcionam melhor para o dia a dia aqui."
+    },
+    {
+      "id": "p10",
+      "text": "Sinto-me no controle da minha vida cotidiana aqui."
+    },
+    {
+      "id": "e1",
+      "text": "Sinto-me acomodado em minha nova vida aqui."
+    },
+    {
+      "id": "e2",
+      "text": "Posso aproveitar minha vida aqui mesmo quando sinto falta de casa."
+    },
+    {
+      "id": "e3",
+      "text": "Meu humor é praticamente estável semana após semana."
+    },
+    {
+      "id": "e4",
+      "text": "Tenho maneiras saudáveis ​​de lidar com a situação quando sinto saudades de casa."
+    },
+    {
+      "id": "e5",
+      "text": "Sinto-me sozinho a maior parte do tempo aqui."
+    },
+    {
+      "id": "e6",
+      "text": "A falta dos meus velhos amigos e familiares me impede de construir uma vida aqui."
+    },
+    {
+      "id": "e7",
+      "text": "Muitas vezes me preocupo com a possibilidade de nunca me encaixar aqui."
+    },
+    {
+      "id": "e8",
+      "text": "Posso conversar com alguém quando as coisas parecem difíceis."
+    },
+    {
+      "id": "e9",
+      "text": "Durmo e descanso bem na maioria das semanas."
+    },
+    {
+      "id": "e10",
+      "text": "Sinto-me esperançoso com a minha vida aqui."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Resolvido",
+      "tagline": "Você construiu uma vida aqui que funciona principalmente.",
+      "summary": "Você se sente em casa no seu dia a dia, tem pessoas com quem pode contar e aguenta as semanas mais difíceis sem perder o equilíbrio.",
+      "strengths": [
+        "Rotinas diárias fortes e conhecimento local",
+        "Uma rede de suporte na qual você pode contar",
+        "Maneiras saudáveis de lidar com a saudade de casa"
+      ],
+      "growth": [
+        "Continue investindo em amizades – elas ainda precisam de manutenção",
+        "Fique atento ao 'segundo mergulho' quando a novidade passar",
+        "Abra espaço para pessoas mais novas que você"
+      ],
+      "relationships": "Você está em um bom lugar para construir amizades locais mais profundas. Continue dizendo sim aos convites e dê o primeiro passo também.",
+      "tips": [
+        "Agende um plano social por semana",
+        "Mantenha uma tradição local e outra de casa",
+        "Verifique alguém que se mudou para cá há mais tempo que você"
+      ]
+    },
+    "moderate": {
+      "name": "Estabelecendo-se",
+      "tagline": "Você está se recuperando - algumas partes parecem fáceis, outras ainda exigem esforço.",
+      "summary": "Você tem dias bons e dias difíceis. Partes da vida aqui já parecem normais, enquanto outras áreas – amigos, linguagem ou papelada – ainda parecem trabalho.",
+      "strengths": [
+        "Você está se adaptando e continua aparecendo",
+        "Você já sabe o que é difícil e o que está funcionando",
+        "Você fez progressos desde que chegou"
+      ],
+      "growth": [
+        "Semanas solitárias ou frustrantes são normais – não são prova de que você está falhando",
+        "Mire na área que mais drena você",
+        "Não espere até se sentir pronto para entrar em contato"
+      ],
+      "relationships": "Você já pode ter um pequeno círculo. Experimente uma atividade de baixa pressão este mês (uma aula, um grupo de hobby, um turno de voluntariado) para conhecer pessoas com interesses em comum.",
+      "tips": [
+        "Escolha a pontuação mais baixa de suas três e realize uma pequena ação esta semana",
+        "Reserve algo que você espera no calendário",
+        "Diga a uma pessoa em casa como você realmente está"
+      ]
+    },
+    "low": {
+      "name": "Ainda encontrando seus pés",
+      "tagline": "A vida aqui parece difícil agora – e isso é mais comum do que as pessoas admitem.",
+      "summary": "As tarefas diárias, fazer amigos ou o seu humor podem parecer uma luta no momento. Muitas pessoas atingiram esse estágio depois de se mudarem para o exterior – isso não significa que você tomou a decisão errada.",
+      "strengths": [
+        "Você é honesto sobre como as coisas estão indo",
+        "Você está carregando muita coisa de uma vez e ainda vai",
+        "Pequenas mudanças podem fazer uma diferença maior do que você imagina"
+      ],
+      "growth": [
+        "O isolamento torna tudo pior – a conexão é a primeira prioridade",
+        "Divida grandes problemas em um pequeno passo de cada vez",
+        "Considere o apoio profissional ou comunitário desde o início, não apenas quando as coisas piorarem"
+      ],
+      "relationships": "Comece com uma pessoa: um colega de turma, um colega, um vizinho ou uma comunidade online do seu país de origem. Uma conversa por semana é suficiente para começar.",
+      "tips": [
+        "Escolha o menor passo possível: uma mensagem, uma caminhada, um compromisso",
+        "Peça ajuda de um serviço estudantil, centro comunitário ou linha de apoio local",
+        "Se você se sentir persistentemente deprimido ou inseguro, entre em contato com um médico ou profissional de saúde mental"
+      ]
+    }
+  }
+}

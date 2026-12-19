@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Communicatiestijltest",
+  "navTitle": "Communicatiestijl",
+  "tagline": "Kijk hoe je overkomt op het werk en thuis",
+  "metaDescription": "Gratis communicatiestijltest met 24 vragen. Ontdek of je direct, energiek, ondersteunend of analytisch bent en ontgrendel vervolgens de volledige gids voor $ 9,90.",
+  "resultLabel": "Jouw communicatiestijl",
+  "resultMeta": "Eén van de vier stijlen",
+  "barsTitle": "Jouw vier stijlen",
+  "disclaimer": "Dit rapport is een zelfreflectiegids over communicatievoorkeuren. Mensen passen zich aan de context aan, dus behandel je stijl als standaard en niet als label.",
+  "locked": [
+    "Jouw volledige stijlprofiel: sterke punten en blinde vlekken",
+    "Hoe andere stijlen jou ervaren op je werk",
+    "Hoe om te gaan met conflicten bij elke stijl",
+    "Wat je nodig hebt in een partner of teamgenoot met een andere stijl",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Iedereen heeft een standaardmanier van praten, luisteren en omgaan met meningsverschillen. Deze test met 24 vragen laat zien of u direct, energiek, ondersteunend of analytisch bent – ​​en wat dat betekent in vergaderingen, thuis en in conflicten.",
+    "Je krijgt je primaire stijl gratis. Ontgrendel de volledige gids voor $ 9,90 om te zien hoe anderen je ervaren, hoe je met verschillende stijlen kunt praten en praktische scripts voor lastige gesprekken."
+  ],
+  "highlights": [
+    "Direct – resultaten eerst, snelle beslissingen, korte zinnen",
+    "Energiek – enthousiasme, verhalen, ideeën en mensenenergie",
+    "Ondersteunend – luisteren, harmonie, geduld en zorgzaamheid",
+    "Analytisch - feiten, details, bewijsmateriaal en zorgvuldig nadenken"
+  ],
+  "faq": [
+    {
+      "q": "Is dit de DISC-test?",
+      "a": "Nee. Dit is een onafhankelijke communicatietest in vier stijlen met onze eigen vragen. Het is niet gekoppeld aan een beoordeling met een handelsmerk."
+    },
+    {
+      "q": "Is deze test alleen voor werk?",
+      "a": "Nee. Het is nuttig voor teams en managers, maar dezelfde stijl komt terug in vriendschappen en relaties. Het rapport behandelt beide."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw primaire communicatiestijl en uw vier scorebalken. Betaald ($9,90, eenmalig): de volledige gids met blinde vlekken, conflictscripts en tips voor het matchen van stijlen."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Direct"
+    },
+    {
+      "key": "energetic",
+      "name": "Energiek"
+    },
+    {
+      "key": "supportive",
+      "name": "Ondersteunend"
+    },
+    {
+      "key": "analytical",
+      "name": "Analytisch"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "In gesprekken kom ik direct tot de kern."
+    },
+    {
+      "id": "d2",
+      "text": "Het gaat mij meer om de beslissing dan om het feit dat iedereen zich op zijn gemak voelt."
+    },
+    {
+      "id": "d3",
+      "text": "Tijdens vergaderingen streef ik naar een duidelijk resultaat en volgende stappen."
+    },
+    {
+      "id": "d4",
+      "text": "Ik kan bot klinken, zelfs als dat niet mijn bedoeling is."
+    },
+    {
+      "id": "d5",
+      "text": "Ik neem liever snel een beslissing dan te wachten op meer informatie."
+    },
+    {
+      "id": "d6",
+      "text": "Ik ben graag degene die de richting bepaalt."
+    },
+    {
+      "id": "e1",
+      "text": "Ik breng energie en enthousiasme in gesprekken."
+    },
+    {
+      "id": "e2",
+      "text": "Ik denk hardop en raak opgewonden als de ideeën de lucht in vliegen."
+    },
+    {
+      "id": "e3",
+      "text": "Ik houd ervan verhalen te vertellen en mensen aan het lachen te maken."
+    },
+    {
+      "id": "e4",
+      "text": "Ik geef de voorkeur aan grote, snelle gesprekken boven gedetailleerde gesprekken."
+    },
+    {
+      "id": "e5",
+      "text": "Ik overtuig vaak mensen met enthousiasme."
+    },
+    {
+      "id": "e6",
+      "text": "Ik verveel me in gesprekken die lang te serieus blijven."
+    },
+    {
+      "id": "s1",
+      "text": "Tijdens een gesprek luister ik meer dan dat ik praat."
+    },
+    {
+      "id": "s2",
+      "text": "Ik merk het als iemand in het team boos is voordat anderen dat doen."
+    },
+    {
+      "id": "s3",
+      "text": "Ik probeer conflicten te vermijden en zoek naar een compromis."
+    },
+    {
+      "id": "s4",
+      "text": "Ik vraag hoe mensen zich voelen voordat ik naar het volgende onderwerp ga."
+    },
+    {
+      "id": "s5",
+      "text": "Mensen komen naar mij toe als ze hun hart moeten luchten."
+    },
+    {
+      "id": "s6",
+      "text": "Ik geef de voorkeur aan een stabiel, rustig tempo in gesprekken."
+    },
+    {
+      "id": "a1",
+      "text": "Ik vraag om feiten en gegevens voordat ik een mening vorm."
+    },
+    {
+      "id": "a2",
+      "text": "Ik denk graag na voordat ik antwoord geef."
+    },
+    {
+      "id": "a3",
+      "text": "Ik merk fouten en inconsistenties op in wat mensen zeggen."
+    },
+    {
+      "id": "a4",
+      "text": "Ik geef de voorkeur aan schriftelijke, gedetailleerde communicatie boven snelle chats."
+    },
+    {
+      "id": "a5",
+      "text": "Ik wil het bewijs zien voordat ik overtuigd ben."
+    },
+    {
+      "id": "a6",
+      "text": "Waar mogelijk houd ik emoties buiten mijn beslissingen."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Direct",
+      "tagline": "Resultaten eerst. Zeg wat je bedoelt, meen wat je zegt.",
+      "summary": "Je waardeert duidelijkheid en momentum. Je komt to the point, dringt aan op beslissingen en geeft de voorkeur aan een duidelijk antwoord boven een lang verhaal.",
+      "strengths": [
+        "Duidelijk en besluitvaardig onder druk",
+        "Goed in het doorbreken van vage praatjes",
+        "Mensen weten waar ze met jou aan toe zijn"
+      ],
+      "growth": [
+        "Je snelheid kan voelen als druk voor langzamere stijlen",
+        "U kunt het 'waarom' overslaan en de buy-in verliezen",
+        "Botheid kan harder aankomen dan je van plan bent"
+      ],
+      "work": "Je bent op je best als er beslissingen moeten worden genomen en iemand de zaken vooruit moet helpen. Geef mensen eerst de kop en daarna de details.",
+      "relationships": "Je toont zorg door zaken op te lossen en de leiding te nemen. Pauzeer om te vragen hoe de ander zich voelt voordat je een oplossing aanbiedt.",
+      "tips": [
+        "Begin met de kop en vraag vervolgens 'wat denk je ervan?'",
+        "Voeg een 'waarom' van één regel toe aan uw verzoeken",
+        "Zeg in een gespannen gesprek eerst wat u begrijpt en daarna uw punt"
+      ]
+    },
+    "energetic": {
+      "name": "Energiek",
+      "tagline": "Ideeën, verhalen en mensen. Je tilt de kamer op.",
+      "summary": "Jij denkt hardop, besmet mensen met jouw enthousiasme en maakt snel verbinding. Het grote geheel en de variatie houden je betrokken; droge details zuigen je leeg.",
+      "strengths": [
+        "Overtuigend en makkelijk om mee te praten",
+        "Brengt energie en optimisme naar teams",
+        "Goed in brainstormen en netwerken"
+      ],
+      "growth": [
+        "U kunt eerst een stap verder gaan voordat u de details controleert",
+        "Lange geschreven berichten kunnen onbeantwoord blijven",
+        "Je kunt op dit moment te veel beloven"
+      ],
+      "work": "Jij schittert op pitches, aftrappen en het in beweging krijgen van mensen. Volg grote gesprekken op met een korte schriftelijke samenvatting, zodat er niets verloren gaat.",
+      "relationships": "Je brengt plezier en genegenheid. Maak ook ruimte voor rustigere gesprekken; niet alles heeft een clou nodig.",
+      "tips": [
+        "Beëindig elke pitch met een volgende stap van één regel",
+        "Schrijf beloftes op die je op dat moment doet",
+        "Vraag een detailbewust persoon om uw plan te controleren"
+      ]
+    },
+    "supportive": {
+      "name": "Ondersteunend",
+      "tagline": "Jij luistert eerst en houdt het team bij elkaar.",
+      "summary": "Je merkt hoe mensen zich voelen, je luistert diep en je houdt van stabiele, respectvolle gesprekken. Harmonie is belangrijk voor jou, en dat geldt ook voor het feit dat je er bent als het telt.",
+      "strengths": [
+        "Empathische luisteraar die mensen vertrouwen",
+        "Patiënt met verschillende gezichtspunten",
+        "Rustige aanwezigheid in een gespannen ruimte"
+      ],
+      "growth": [
+        "Je mag je eigen mening achterhouden om de vrede te bewaren",
+        "Grote veranderingen kunnen overweldigend aanvoelen",
+        "Conflictvermijding laat problemen groeien"
+      ],
+      "work": "Je bent de lijm van een team: onboarding, klantenservice, luisteren en conflicten gladstrijken. Zeg uw mening vroeg in vergaderingen, in plaats van te wachten tot erom wordt gevraagd.",
+      "relationships": "Je bent warm en loyaal. Vergeet niet dat jouw behoeften ook meetellen; nee zeggen is onderdeel van de zorg voor de relatie.",
+      "tips": [
+        "Geef uw mening in de eerste vijf minuten van een vergadering",
+        "Vraag om een korte pauze voordat u grote beslissingen neemt",
+        "Probeer deze week een direct, vriendelijk 'nee'"
+      ]
+    },
+    "analytical": {
+      "name": "Analytisch",
+      "tagline": "Feiten, logica en zorgvuldig nadenken.",
+      "summary": "Je wilt het bewijs voordat je een verbintenis aangaat. Je signaleert tekortkomingen die anderen over het hoofd zien, stelt goede vragen en geeft er de voorkeur aan om even na te denken voordat je antwoord geeft.",
+      "strengths": [
+        "Zorgvuldig en accuraat",
+        "Vragen die beslissingen verbeteren",
+        "Kalm en objectief als anderen reageren"
+      ],
+      "growth": [
+        "Het kan zijn dat u sceptisch of afstandelijk overkomt",
+        "Analyse kan actie vertragen",
+        "Mensen delen mogelijk minder ideeën als ze kritiek verwachten"
+      ],
+      "work": "Je presteert het beste als kwaliteit en nauwkeurigheid ertoe doen. Deel uw mening vroeg in ruwe vorm, zodat anderen stilte niet aanzien voor onenigheid.",
+      "relationships": "Je toont zorg door betrouwbaar en attent te zijn. Bied ook warmte aan. Soms hebben mensen 'Ik hoor je' nodig voordat er een oplossing komt.",
+      "tips": [
+        "Deel uw conceptredenering, niet alleen het eindoordeel",
+        "Vraag 'hebben we nu genoeg om te beslissen?'",
+        "Begin feedback met wat goed is, vóór wat er ontbreekt"
+      ]
+    }
+  }
+}

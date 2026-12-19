@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn: autotest onesti con risultati gratuiti",
+    "siteDescription": "Autovalutazioni gratuite: idoneità alla carriera, 16 tipi di personalità, stile di attaccamento, linguaggi dell'amore, stile di comunicazione, stile di apprendimento, controllo del burnout, adattamento all'estero e personalità monetaria. Visualizza il tuo risultato gratuitamente; i rapporti completi sono pagamenti una tantum.",
+    "testsIndexTitle": "Tutti i test: autovalutazioni gratuite",
+    "testsIndexDescription": "Autovalutazioni gratuite con risultati onesti: idoneità alla carriera, 16 tipi di personalità, stile di attaccamento, linguaggi dell'amore, stile di comunicazione, stile di apprendimento, controllo del burnout, adattamento all'estero e personalità monetaria.",
+    "testTitle": "{title}: gratuito, onesto, senza registrazione",
+    "quizTitle": "{title} — Free Test",
+    "reportTitle": "La tua relazione",
+    "reportDescription": "Il tuo report Elwyn personalizzato."
+  },
+  "nav": {
+    "home": "Casa",
+    "tests": "Test",
+    "howItWorks": "Come funziona",
+    "faq": "Domande frequenti",
+    "cta": "Fai un test gratuito",
+    "language": "Lingua"
+  },
+  "footer": {
+    "tests": "Test",
+    "elwyn": "Elwyn",
+    "company": "Compagnia",
+    "allTests": "Tutti i test",
+    "careerFit": "Test di idoneità alla carriera",
+    "type16": "16 tipi di personalità",
+    "attachment": "Stile di attaccamento",
+    "money": "Personalità monetaria",
+    "howItWorks": "Come funziona",
+    "faq": "Domande frequenti",
+    "guides": "Guide",
+    "shouldIChangeJobs": "Dovrei cambiare lavoro?",
+    "whatCareerFitsMe": "Quale carriera è adatta a me?",
+    "about": "Circa",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Termini di servizio",
+    "rights": "© {year} Elwyn. All rights reserved."
+  },
+  "common": {
+    "startFree": "Inizia gratis",
+    "details": "Dettagli",
+    "allTests": "Tutti i test",
+    "retake": "Rifai il test",
+    "downloadPdf": "Scarica PDF",
+    "aboutTest": "← A proposito di questo test",
+    "questionsLine": "{n} questions · {min} min · {price} full report",
+    "testsIndexQuestionsLine": "{n} questions · {min} min · free result · {price} full report",
+    "questionCount": "{n} domande",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Risultati gratuiti · Nessuna registrazione",
+    "heroTagline": "Autovalutazioni",
+    "heroTitleA": "Conosci te stesso un po' meglio.",
+    "heroTitleB": "Visualizza il tuo risultato gratuitamente.",
+    "heroSubtitle": "Nove rapide autovalutazioni: dall'idoneità alla carriera e al tipo di personalità, allo stile di attaccamento, alla comunicazione, alle abitudini finanziarie e al burnout. Rispondi onestamente, guarda il tuo risultato gratuitamente e sblocca il rapporto completo solo se desideri i dettagli.",
+    "browseAll": "Sfoglia tutti i test",
+    "careerFit": "Test di idoneità alla carriera",
+    "noteTitle": "Onesto per progettazione:",
+    "noteDesc": "Nessun account necessario. Ogni test dura 3-8 minuti. Si tratta di strumenti di auto-riflessione, non di consigli medici, psicologici o finanziari.",
+    "testsEyebrow": "Test",
+    "testsHeading": "Scegli un test",
+    "testsIntro": "Ogni test ti dà un risultato gratuito. Il rapporto completo prevede un pagamento una tantum, senza abbonamento.",
+    "whyTagline": "Perché Elwyn",
+    "whyTitle": "Risultati che puoi effettivamente utilizzare",
+    "whySubtitle": "Nessun discorso sull'oroscopo di quattro lettere. Risposte semplici, limiti onesti e qualcosa da provare questa settimana.",
+    "features": [
+      {
+        "title": "Prima il risultato gratuito",
+        "description": "Vedi il tuo tipo, livello o partita principale prima di pagare qualsiasi cosa. Nessun accesso e-mail per vedere la parte gratuita."
+      },
+      {
+        "title": "Linguaggio semplice, senza gergo",
+        "description": "I punteggi vengono spiegati con parole di tutti i giorni, con passaggi pratici successivi, non con muri di termini psicologici."
+      },
+      {
+        "title": "Prezzo una tantum, nessun abbonamento",
+        "description": "I report completi costano $ 5,90– $ 9,90 una volta. Nessun account, nessun addebito ricorrente, conservalo in formato PDF."
+      },
+      {
+        "title": "Onesto sui limiti",
+        "description": "Diciamo chiaramente cosa è e cosa non è ogni risultato. Nessuna diagnosi clinica, nessun consiglio di investimento, nessuna rivendicazione eccessiva."
+      }
+    ],
+    "stepsTagline": "Come funziona",
+    "stepsTitle": "Dalle domande agli approfondimenti utili in pochi minuti",
+    "stepsSubtitle": "Una domanda per schermata. Torna indietro in qualsiasi momento.",
+    "steps": [
+      {
+        "title": "1. Scegli un test",
+        "description": "Nove test che riguardano lavoro, personalità, relazioni, apprendimento, denaro e stress."
+      },
+      {
+        "title": "2. Rispondi onestamente",
+        "description": "3–8 minuti. Le domande ruotano ad ogni visita, quindi una ripetizione sembra fresca."
+      },
+      {
+        "title": "3. Visualizza il tuo risultato gratuitamente",
+        "description": "Il tuo tipo, codice o livello, oltre alle barre del punteggio dove possono essere utili."
+      },
+      {
+        "title": "4. Se lo desideri, sblocca il rapporto completo",
+        "description": "Pagamento una tantum. Punti di forza, punti ciechi, consigli pratici e un PDF da stampare."
+      }
+    ],
+    "stepsCta": "Sfoglia tutti i test",
+    "faqTagline": "Domande frequenti",
+    "faqTitle": "Domande, risposte",
+    "faq": [
+      {
+        "q": "Quali test posso sostenere?",
+        "a": "Adattamento alla carriera, 16 tipi di personalità, stile di attaccamento, linguaggi dell'amore, stile di comunicazione, stile di apprendimento, autocontrollo del burnout, adattamento all'estero e personalità monetaria."
+      },
+      {
+        "q": "È una diagnosi psicologica?",
+        "a": "No. Ogni test è uno strumento di auto-riflessione costruito a partire dalle tue risposte. Non diagnostica alcuna condizione: se hai difficoltà, parla con un professionista qualificato."
+      },
+      {
+        "q": "Cosa è gratuito e cosa è a pagamento?",
+        "a": "Gratuito: il risultato principale e le barre del punteggio, se rilevanti. A pagamento: il report completo con sezioni dettagliate e consigli pratici. Ogni test elenca il suo prezzo prima di pagare."
+      },
+      {
+        "q": "Ho bisogno di un account o di un'e-mail?",
+        "a": "Nessun account necessario. Le tue risposte sono collegate a un collegamento al rapporto privato. Il pagamento è gestito da Creem."
+      },
+      {
+        "q": "Ogni volta vengono poste le stesse domande?",
+        "a": "No. Ogni visita genera una serie di domande nuove ed equilibrate e mescola l'ordine, quindi ripetere un test sembra fresco."
+      },
+      {
+        "q": "Posso ottenere un rimborso?",
+        "a": "Se il rapporto non viene caricato o qualcosa non funziona, contatta support@elwyn.app e sistemeremo la situazione. Consulta la pagina Termini per i dettagli."
+      }
+    ],
+    "ctaTitle": "Pronto a capirti un po' meglio?",
+    "ctaSubtitle": "Risultati gratuiti per ogni test. I report completi prevedono pagamenti una tantum, senza abbonamento.",
+    "ctaBrowse": "Sfoglia tutti i test",
+    "ctaHow": "Come funziona"
+  },
+  "tests": {
+    "eyebrow": "Test",
+    "h1": "Autovalutazioni gratuite",
+    "intro": "Scegli un test, rispondi onestamente e guarda il tuo risultato gratuitamente. Ogni test è uno strumento di auto-riflessione: nessun account, nessun abbonamento e il rapporto completo prevede un pagamento una tantum solo se desideri maggiori dettagli.",
+    "disclaimer": "Tutti i test servono solo per riflettere. Non costituiscono consulenza medica, psicologica, finanziaria o legale. Una valutazione di gruppo per piccoli team è prevista in seguito."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Test",
+    "startTest": "Inizia il test gratuito",
+    "questionsLine": "{n} domande · circa {min} minuti · non è necessario alcun account",
+    "looksAt": "Cosa esamina questo test",
+    "freeVsPaid": "Anteprima gratuita rispetto al rapporto completo",
+    "free": "Gratuito",
+    "fullReport": "Full report — {price} one time",
+    "oneTimeNote": "Pagamento una tantum. Nessun abbonamento. Il pagamento è gestito in modo sicuro da Creem. Puoi salvare il report come PDF dal tuo browser.",
+    "pleaseNote": "Notare che:",
+    "faq": "Domande frequenti",
+    "tryFree": "Provalo gratuitamente",
+    "tryFreeText": "{n} domande, circa {min} minuti. Guarda il tuo risultato prima di decidere sul rapporto completo.",
+    "otherTests": "Altri test:",
+    "seeAll": "Vedi tutti i test",
+    "barsFreeItem": "Le barre del punteggio per ciascuna area"
+  },
+  "quiz": {
+    "questionOf": "Question {n} of {total}",
+    "likertHint": "Quanto accuratamente ti descrive?",
+    "choiceHint": "Scegli l'opzione più adatta a te",
+    "back": "Indietro",
+    "startOver": "Ricominciare da capo",
+    "scoringTitle": "Punteggio delle tue risposte...",
+    "scoringDesc": "L'operazione richiede alcuni secondi.",
+    "saveError": "Impossibile salvare le risposte ({err}). Controlla la connessione e scegli di nuovo l'ultima opzione.",
+    "scale": [
+      "Fortemente in disaccordo",
+      "Non sono d'accordo",
+      "Neutro",
+      "D'accordo",
+      "Fortemente d'accordo"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Caricamento del rapporto…",
+    "loadingDesc": "Se hai appena pagato, questa pagina potrebbe aggiornarsi per alcuni secondi.",
+    "errorTitle": "Rapporto non trovato",
+    "errorCta": "Fai un test gratuito",
+    "notFound": "Questo collegamento al rapporto non esiste. Controlla il collegamento o fai un test per crearne uno nuovo.",
+    "buildFail": "Qualcosa è andato storto durante la creazione del report. Aggiorna la pagina.",
+    "loadFail": "Impossibile caricare il rapporto ({err}). Aggiorna la pagina.",
+    "missingLink": "Collegamento al rapporto mancante. Fai un test per ottenere il tuo rapporto.",
+    "confirming": "Conferma del pagamento...",
+    "confirmingDesc": "Aspetta: in genere l'operazione richiede alcuni secondi.",
+    "freePreview": "Anteprima gratuita",
+    "previewIntro": "Ecco cosa mostrano le tue risposte. Sblocca il rapporto completo per vedere i dettagli.",
+    "unlockTitle": "Sblocca il rapporto completo",
+    "unlockBtn": "Sblocca il rapporto completo: {price}",
+    "unlockSub": "Pagamento una tantum. Nessun abbonamento. Checkout tramite Creem.",
+    "lockedFallback": [
+      "Dettagli completi del rapporto",
+      "Prossimi passi pratici",
+      "Un PDF pulito che puoi conservare"
+    ],
+    "yourResult": "Il tuo risultato",
+    "yourScores": "I tuoi punteggi",
+    "moreScores": "Più punteggi",
+    "codeLabel": "Codice",
+    "paidEyebrow": "Il tuo rapporto completo",
+    "match": "{fit}% di corrispondenza",
+    "strengths": "Punti di forza",
+    "gaps": "Lacune da colmare",
+    "plan": "Piano di 90 giorni",
+    "month": "Mese {n}",
+    "top3": "Le tue prime 3 partite",
+    "otherRoles": "Altri ruoli ravvicinati",
+    "openingCheckout": "Apertura del pagamento sicuro…",
+    "paymentsNotOpen": "I pagamenti per questo rapporto non sono ancora aperti. Ti invitiamo a ricontrollare presto.",
+    "checkoutUnavailable": "Il pagamento è temporaneamente non disponibile. Per favore riprova tra un minuto.",
+    "networkError": "errore di rete",
+    "downloadPdf": "Scarica PDF",
+    "retake": "Ripetere il test",
+    "allTests": "Tutti i test"
+  },
+  "server": {
+    "blockStrengths": "I tuoi punti di forza",
+    "blockGrowth": "Dove puoi crescere",
+    "blockWork": "Al lavoro",
+    "blockRelationships": "Nelle relazioni strette",
+    "blockTips": "Prossimi passi pratici",
+    "highestScore": "Il tuo punteggio più alto è {name} ({score}%).",
+    "lowestScore": "Il tuo punteggio più basso è {name} ({score}%).",
+    "defaultDisclaimer": "Questo rapporto è uno strumento di auto-riflessione costruito a partire dalle tue risposte. Non è una diagnosi psicologica o medica.",
+    "careerResultLabel": "La tua partita più importante della tua carriera",
+    "careerResultMeta": "Codice Olanda (interessi)",
+    "careerResultTagline": "Punteggio della corrispondenza da 0 a 100, in base alle risposte sui tuoi interessi e sulla tua personalità.",
+    "careerBarsTitle": "Il tuo profilo di personalità",
+    "careerExtraBarsTitle": "Il tuo profilo di interesse (RIASEC)",
+    "traits": {
+      "O": "Apertura",
+      "C": "Coscienziosità",
+      "E": "Estroversione",
+      "A": "Piacevolezza",
+      "N": "Reattività emotiva"
+    },
+    "riasec": {
+      "R": "Realistico",
+      "I": "Investigativo",
+      "A": "Artistico",
+      "S": "Sociale",
+      "E": "Intraprendente",
+      "C": "Convenzionale"
+    },
+    "careerFallback": {
+      "disclaimer": "Questo rapporto è uno strumento di auto-riflessione costruito a partire dalle tue risposte. Non è una diagnosi psicologica e il punteggio di una partita non è una promessa di successo lavorativo.",
+      "headline": "La tua corrispondenza più forte: {name}",
+      "summary": "Le tue risposte puntano maggiormente a {first} ({firstFit}% corrispondenza), seguito da {second} ({secondFit}%) e {third} ({thirdFit}%). Altri ruoli vicini: {others}. La tua caratteristica più chiara è {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthAbove": "- al di sopra di ciò di cui questo ruolo normalmente ha bisogno.",
+      "strengthClose": "- vicino a ciò di cui questo ruolo di solito ha bisogno.",
+      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "noGaps": "Nessun grande punto cieco sulle caratteristiche che interessano a questo ruolo: continua a dimostrarlo su progetti reali.",
+      "why": "{work} Your interest profile lines up {riasecFit}% with what people in this role enjoy doing, and your personality answers are {traitFit}% close to the role's typical profile.",
+      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan2": "Lavora prima sul divario più grande. {gap} Chiedi a qualcuno che già ricopre il ruolo un feedback di 20 minuti sul tuo lavoro.",
+      "plan3": "Prepara il tuo lavoro in un breve caso di studio e inseriscilo nel tuo CV o portfolio. Candidati a 5 ruoli o intraprendi un progetto correlato al tuo lavoro attuale."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "curioso, fantasioso e aperto a nuove idee",
+        "low": "pratico, con i piedi per terra e preferisce metodi comprovati",
+        "tip": "scegli un piccolo progetto secondario in una nuova area e finiscilo."
+      },
+      "C": {
+        "high": "organizzato, affidabile e segue fino in fondo",
+        "low": "flessibile e spontaneo, meno vincolato dalla routine",
+        "tip": "utilizza un semplice piano settimanale e monitora le scadenze fino a quando il follow-through diventa automatico."
+      },
+      "E": {
+        "high": "energizzato dalle persone e dalla conversazione",
+        "low": "lavorare comodamente in silenzio e in modo indipendente",
+        "tip": "parla una volta in ogni riunione e fornisci un breve aggiornamento al tuo team ogni settimana."
+      },
+      "A": {
+        "high": "cooperativo, empatico e orientato al lavoro di squadra",
+        "low": "diretto, tenace e disposto a sfidare gli altri",
+        "tip": "pratica l'ascolto attivo e chiedi a un compagno di squadra un feedback su come gestisci il disaccordo."
+      },
+      "N": {
+        "high": "pronto a sentire la pressione e attento ai rischi",
+        "low": "calmo e costante sotto pressione",
+        "tip": "proteggere il sonno e l'esercizio fisico e suddividere i grandi compiti in piccoli passi per mantenere lo stress gestibile."
+      }
+    }
+  }
+}

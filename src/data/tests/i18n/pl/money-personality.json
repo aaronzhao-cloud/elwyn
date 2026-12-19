@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test osobowości pieniężnej",
+  "navTitle": "Osobowość pieniężna",
+  "tagline": "Zrozum, jak naprawdę podejmujesz decyzje dotyczące wydatków",
+  "metaDescription": "Bezpłatny test osobowości pieniężnej składający się z 20 pytań. Dowiedz się, czy jesteś osobą oszczędzającą, wydającą, planującą czy dawcą, a następnie odblokuj pełny przewodnik po nawykach finansowych za 5,90 USD.",
+  "resultLabel": "Twoja osobowość pieniężna",
+  "resultMeta": "Jeden z czterech nawyków finansowych",
+  "barsTitle": "Twoje cztery nawyki związane z pieniędzmi",
+  "disclaimer": "Niniejszy raport jest przewodnikiem po autorefleksji na temat nawyków finansowych i osobowości. Nie jest to porada finansowa, podatkowa ani inwestycyjna. W przypadku poważnych decyzji finansowych porozmawiaj z wykwalifikowanym specjalistą.",
+  "locked": [
+    "Twoja główna osobowość finansowa i co ją napędza",
+    "Czynniki wydawania pieniędzy, na które najprawdopodobniej się zakochasz",
+    "Prosty nawyk, który pasuje do Twojego stylu (nie wykład o budżetowaniu)",
+    "Jak Twój styl pojawia się w oczach partnera lub rodziny",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Dlaczego niektórzy ludzie czują się nieswojo, jeśli konto oszczędnościowe nie jest pełne, a inni chętnie wydają pieniądze na otaczających ich ludzi? Ten składający się z 20 pytań test sprawdza cztery nawyki związane z pieniędzmi: ostrożne oszczędzanie, spontaniczne wydawanie, planowanie i dawanie.",
+    "Zobacz swoją główną osobowość finansową za darmo. Odblokuj pełny przewodnik za 5,90 USD, aby zrozumieć wyzwalacze, nawyk pasujący do Twojego stylu i sposób, w jaki Twoje nawyki pojawiają się w związkach."
+  ],
+  "highlights": [
+    "Cautious Saver — bezpieczeństwo, poduszka i obserwacja każdego wypływu",
+    "Spontaniczne wydawanie pieniędzy — cieszenie się teraz i kupowanie pod wpływem impulsu",
+    "Planista — budżety, cele i wiedza, na co idą pieniądze",
+    "Hojny Dawca — traktowanie przyjaciół i pomaganie osobom, które kochasz"
+  ],
+  "faq": [
+    {
+      "q": "Czy to stanowi poradę inwestycyjną?",
+      "a": "Nie. Opisuje jedynie nawyki finansowe i osobowość. Nie jest to porada finansowa, podatkowa ani inwestycyjna."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twoja główna osobowość pieniężna i cztery paski wyników. Płatne (5,90 USD, jednorazowo): pełny przewodnik z wyzwalaczami, nawyk pasujący do Twojego stylu i wskazówki dotyczące relacji."
+    },
+    {
+      "q": "Czy pary mogą to zrobić razem?",
+      "a": "Tak — porównywanie osobowości finansowych jest jednym z najbardziej przydatnych sposobów wykorzystania tego testu. Weź to osobno i porównaj notatki."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Ostrożny oszczędzacz"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontaniczny wydawca"
+    },
+    {
+      "key": "planner",
+      "name": "Planista"
+    },
+    {
+      "key": "giver",
+      "name": "Hojny Dawca"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Odczuwam niepokój, gdy stan mojego konta oszczędnościowego jest niższy niż zwykle."
+    },
+    {
+      "id": "s2",
+      "text": "Lubię mieć poduszkę pieniężną na wypadek sytuacji awaryjnych."
+    },
+    {
+      "id": "s3",
+      "text": "Zanim coś kupię, dokładnie porównuję ceny."
+    },
+    {
+      "id": "s4",
+      "text": "Wolę oszczędzać na przyszłość niż wydawać teraz."
+    },
+    {
+      "id": "s5",
+      "text": "Uważnie obserwuję, co co miesiąc opuszcza moje konto bankowe."
+    },
+    {
+      "id": "p1",
+      "text": "Często kupuję coś pod wpływem impulsu, bo po prostu dobrze się w tym czuję."
+    },
+    {
+      "id": "p2",
+      "text": "Lubię leczyć się bez planowania z wyprzedzeniem."
+    },
+    {
+      "id": "p3",
+      "text": "Wolę wydać teraz na doświadczenia, niż odkładać na później."
+    },
+    {
+      "id": "p4",
+      "text": "Trudno mi się oprzeć wyprzedażom i limitowanym ofertom."
+    },
+    {
+      "id": "p5",
+      "text": "Czasami wydaję więcej, niż zamierzałem, na wieczorne wyjście lub wycieczkę."
+    },
+    {
+      "id": "l1",
+      "text": "Wiem mniej więcej, na co idą moje pieniądze każdego miesiąca."
+    },
+    {
+      "id": "l2",
+      "text": "Wyznaczam cele oszczędzania i śledzę swoje postępy."
+    },
+    {
+      "id": "l3",
+      "text": "Duże zakupy planuję z wyprzedzeniem."
+    },
+    {
+      "id": "l4",
+      "text": "Lubię mieć spisany budżet."
+    },
+    {
+      "id": "l5",
+      "text": "Przynajmniej raz w miesiącu dokonuję przeglądu swoich wydatków."
+    },
+    {
+      "id": "g1",
+      "text": "Kiedy tylko mogę, lubię płacić za przyjaciół lub rodzinę."
+    },
+    {
+      "id": "g2",
+      "text": "Często daję prezenty, które są trochę droższe na tę okazję."
+    },
+    {
+      "id": "g3",
+      "text": "Trudno mi nie pomóc, gdy ktoś, na kim mi zależy, potrzebuje pieniędzy."
+    },
+    {
+      "id": "g4",
+      "text": "Czuję się dobrze, kiedy mogę leczyć ludzi wokół mnie."
+    },
+    {
+      "id": "g5",
+      "text": "Czasami pożyczam pieniądze znajomym."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Ostrożny oszczędzacz",
+      "tagline": "Lepiej śpisz, gdy siatka zabezpieczająca jest pełna.",
+      "summary": "Czujesz niepokój, gdy bufor jest cienki i ulgę, gdy oszczędności rosną. Sprawdzasz ceny, ważysz zakupy i chcesz wiedzieć, że jutro masz już zapewnione.",
+      "strengths": [
+        "Zdyscyplinowany w codziennych wydatkach",
+        "Dobry w przygotowywaniu się na niespodzianki",
+        "Rzadko ulega zakupom pod wpływem impulsu"
+      ],
+      "growth": [
+        "Możesz czuć się winny nawet z powodu małych smakołyków",
+        "Lęk może sprawić, że będziesz trzymał się zbyt mocno",
+        "Oszczędzanie bez pozwolenia na radość może wydawać się pozbawione radości"
+      ],
+      "relationships": "Okazujesz troskę, będąc odpowiedzialnym. Mów otwarcie o swoich zmartwieniach, aby partner nie odczytał tego jako kontrolowania.",
+      "tips": [
+        "Odłóż co miesiąc niewielką kwotę na wydatki wolne od poczucia winy",
+        "Zapisz jedną rzecz, na którą oszczędzasz i dlaczego",
+        "Sprawdzaj swój bufor co miesiąc, aby móc przestać sprawdzać codziennie"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontaniczny wydawca",
+      "tagline": "Wierzysz, że życie jest po to, żeby żyć – właśnie teraz.",
+      "summary": "Lubisz wydawać na przeżycia, smakołyki i ludzi, których kochasz. Oferty i impulsy łatwo Cię łapią, a żal czasami pojawia się wraz z wyciągiem bankowym.",
+      "strengths": [
+        "Hojny z doświadczeniami i dobrymi chwilami",
+        "Szybko wyrażaj zgodę na możliwości",
+        "Cieszysz się życiem chwilą"
+      ],
+      "growth": [
+        "Zakupy impulsowe sumują się szybciej, niż się spodziewasz",
+        "Przyszłość - ty też chciałbyś głosować",
+        "Emocje mogą wpływać na więcej decyzji, niż zauważasz"
+      ],
+      "relationships": "Wnosisz zabawę i spontaniczność. Uzgodnijcie niewielką kwotę „bez zadawania pytań”, abyście oboje czuli się szanowani.",
+      "tips": [
+        "Odczekaj 48 godzin przed jakimkolwiek nieistotnym zakupem powyżej ustalonej kwoty",
+        "Przenieś niewielką automatyczną kwotę na oszczędności w dniu wypłaty",
+        "Zwróć uwagę, co czułeś przed ostatnim zakupem pod wpływem impulsu"
+      ]
+    },
+    "planner": {
+      "name": "Planista",
+      "tagline": "Lubisz wiedzieć, na co trafia każdy dolar.",
+      "summary": "Wyznaczasz cele, śledzisz wydatki i planujesz duże zakupy z wyprzedzeniem. Czujesz spokój, gdy liczby są jasne, i niepokój, gdy wszystko jest niejasne.",
+      "strengths": [
+        "Zorganizowany i zorientowany na cel",
+        "Dobry w myśleniu długoterminowym",
+        "Spokój w decyzjach finansowych"
+      ],
+      "growth": [
+        "Możesz nadmiernie optymalizować małe rzeczy",
+        "Niespodzianki mogą wywołać niepokój",
+        "Zbyt napiętego planu trudno jest trzymać się"
+      ],
+      "relationships": "Jesteś stałym partnerem. Zrób miejsce na wspólne cele, a nie tylko na własny plan.",
+      "tips": [
+        "Zostaw w swoim budżecie małą „elastyczną” linię na niespodzianki",
+        "Przeglądaj swój plan co miesiąc, a nie codziennie",
+        "Podziel się jednym celem finansowym z bliską Ci osobą"
+      ]
+    },
+    "giver": {
+      "name": "Hojny Dawca",
+      "tagline": "Najlepiej czujesz się, gdy wokół ciebie opiekują się ludzie.",
+      "summary": "Lubisz płacić za innych, dawać przemyślane prezenty i pomagać przyjaciołom w potrzebie. Czasami Twoja hojność sięga dalej, niż zamierzał Twój portfel.",
+      "strengths": [
+        "Hojny i troskliwy",
+        "Ludzie wokół ciebie czują się otoczeni opieką",
+        "Cenisz relacje ponad rzeczy"
+      ],
+      "growth": [
+        "Powiedzenie „tak” każdemu kosztuje więcej niż pieniądze",
+        "Możesz dać z pieniędzy, których sam potrzebowałeś",
+        "Zasługujesz na tę samą życzliwość, którą dajesz"
+      ],
+      "relationships": "Jesteś ciepłym partnerem. Porozmawiaj o wczesnym przekazywaniu budżetów, aby hojność nigdy nie przerodziła się w urazę.",
+      "tips": [
+        "Ustaw miesięczną kwotę darowizny i trzymaj się jej",
+        "Gdy budżet jest napięty, zamiast pieniędzy daj czas",
+        "Pozwól, żeby ktoś cię potraktował raz na jakiś czas"
+      ]
+    }
+  }
+}

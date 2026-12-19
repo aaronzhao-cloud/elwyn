@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Burn-out en stress-zelfcontrole",
+  "navTitle": "Burn-out-check",
+  "tagline": "Kijk of werkstress u begint te vermoeien",
+  "metaDescription": "Gratis zelftest voor burn-out en stress met 24 vragen. Bekijk gratis uw risiconiveau en ontgrendel vervolgens praktische herstelstappen en grensadvies voor $ 6,90.",
+  "resultLabel": "Uw burn-outrisiconiveau",
+  "resultMeta": "Gebaseerd op uitputting, onthechting en gevoel van voldoening",
+  "barsTitle": "Jouw drie scores",
+  "disclaimer": "Dit is een zelfcontrole, geen medische of psychologische diagnose. Als u zich aanhoudend hopeloos voelt, niet in staat bent om ermee om te gaan, of gedachten heeft over zelfbeschadiging, neem dan onmiddellijk contact op met een arts, een gekwalificeerde professional in de geestelijke gezondheidszorg of uw plaatselijke hulpdienst.",
+  "locked": [
+    "Welk gebied put je uit: vermoeidheid, onthechting of verloren vertrouwen",
+    "Wat uw scores betekenen in gewoon Engels",
+    "Kleine herstelstappen waar je deze week mee kunt beginnen",
+    "Hoe je grenzen kunt stellen zonder bruggen te verbranden",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Je moe voelen is normaal. Je moe en uitgeschakeld voelen en het gevoel hebben dat niets wat je doet er wekenlang toe doet, is een teken dat je stress niet wordt verlicht. Bij deze zelfcontrole met 24 vragen wordt gekeken naar drie tekenen: uitputting, onthechting en een lager gevoel van voldoening.",
+    "Uw risiconiveau is gratis. Ontgrendel de volledige gids voor $ 6,90 voor een duidelijk beeld van welk gebied eerst aandacht nodig heeft en praktische stappen om te herstellen."
+  ],
+  "highlights": [
+    "Uitputting – je uitgeput voelen en leeglopen",
+    "Onthechting - cynisch worden, de verbinding verliezen of door de bewegingen gaan",
+    "Laag gevoel van voldoening – twijfel aan uw werk en voortgang",
+    "Een risiconiveau in eenvoudige taal: laag, gemiddeld of hoog"
+  ],
+  "faq": [
+    {
+      "q": "Is dit een medische of psychologische diagnose?",
+      "a": "Nee. Het is alleen een zelfcontrole ter reflectie. Als u hier moeite mee heeft, neem dan contact op met een arts of een professional in de geestelijke gezondheidszorg."
+    },
+    {
+      "q": "Is dit gebaseerd op een auteursrechtelijk beschermde burn-outschaal?",
+      "a": "Nee. Alle verklaringen zijn van ons en geschreven voor deze zelfcontrole. De drie gebieden – uitputting, onthechting en prestatie – zijn vaak besproken dimensies van burn-out."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw algehele risiconiveau en drie scorebalken. Betaald ($6,90, eenmalig): de volledige gids met wat uw scores betekenen en praktische herstelstappen."
+    },
+    {
+      "q": "Is een hoge score een reden tot paniek?",
+      "a": "Nee. Het is een aanwijzing om uw stress serieus te nemen en veranderingen aan te brengen – vaak met steun van mensen om u heen of van een professional."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Uitputting"
+    },
+    {
+      "key": "detachment",
+      "name": "Onthechting"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Verloren vertrouwen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Ik voel me emotioneel uitgeput als ik klaar ben met werken."
+    },
+    {
+      "id": "x2",
+      "text": "Ik word moe wakker, zelfs na een volledige nachtrust."
+    },
+    {
+      "id": "x3",
+      "text": "Ik vind het moeilijk om mijn energie terug te krijgen tijdens mijn vrije tijd."
+    },
+    {
+      "id": "x4",
+      "text": "Ik voel me uitgeput voordat de werkdag zelfs maar begint."
+    },
+    {
+      "id": "x5",
+      "text": "Kleine taken voelen veel zwaarder aan dan vroeger."
+    },
+    {
+      "id": "x6",
+      "text": "Aan het eind van de week voel ik mij vaak lichamelijk uitgeput."
+    },
+    {
+      "id": "x7",
+      "text": "Ik heb minder geduld met mensen dan vroeger."
+    },
+    {
+      "id": "x8",
+      "text": "Ik heb het gevoel dat ik de meeste dagen leeg loop."
+    },
+    {
+      "id": "d1",
+      "text": "Ik ben cynischer geworden over mijn werk."
+    },
+    {
+      "id": "d2",
+      "text": "Ik geef minder om de uitkomst van mijn werk dan vroeger."
+    },
+    {
+      "id": "d3",
+      "text": "Ik merk dat ik door de bewegingen heen ga."
+    },
+    {
+      "id": "d4",
+      "text": "Ik betwijfel of mijn werk een verschil maakt."
+    },
+    {
+      "id": "d5",
+      "text": "Ik vermijd zoveel mogelijk na te denken over mijn werk."
+    },
+    {
+      "id": "d6",
+      "text": "Ik voel mij vervreemd van de mensen met wie ik werk."
+    },
+    {
+      "id": "d7",
+      "text": "Ik vind het moeilijk om geïnteresseerd te raken in mijn taken."
+    },
+    {
+      "id": "d8",
+      "text": "Ik doe het minimum en schakel zo snel mogelijk uit."
+    },
+    {
+      "id": "i1",
+      "text": "Ik heb het gevoel dat ik niets zinvols gedaan krijg."
+    },
+    {
+      "id": "i2",
+      "text": "Ik heb moeite om mijn eigen vooruitgang of prestaties te zien."
+    },
+    {
+      "id": "i3",
+      "text": "Ik voel me ineffectief in het oplossen van de problemen waarmee ik op het werk te maken krijg."
+    },
+    {
+      "id": "i4",
+      "text": "Ik twijfel aan mijn vermogen om mijn werk goed te doen."
+    },
+    {
+      "id": "i5",
+      "text": "Ik heb het gevoel dat ik het vertrouwen heb verloren in de vaardigheden die ik ooit had."
+    },
+    {
+      "id": "i6",
+      "text": "Ik heb het gevoel dat niets wat ik doe een verschil zal maken."
+    },
+    {
+      "id": "i7",
+      "text": "Ik vind het moeilijker om met problemen op het werk om te gaan dan vroeger."
+    },
+    {
+      "id": "i8",
+      "text": "Ik voel me teleurgesteld over wat ik bereik."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Evenwichtig",
+      "tagline": "Uw stressniveaus lijken momenteel beheersbaar.",
+      "summary": "Je hebt net als iedereen vermoeide dagen, maar je herstelt en je voelt je nog steeds verbonden met wat je doet. Je risico op een burn-out lijkt op dit moment laag.",
+      "strengths": [
+        "Je herstelt goed tijdens je vrije tijd",
+        "Je vindt nog steeds betekenis in je werk",
+        "Je hebt energie voor dingen buiten je werk"
+      ],
+      "growth": [
+        "Bescherm de gewoonten die u stabiel houden",
+        "Let op vroege signalen tijdens drukke seizoenen",
+        "Neem contact op met collega's die meer gespannen lijken dan jij"
+      ],
+      "work": "Houd grenzen aan uw tijd en blijf doen wat werkt: slapen, sporten, pauzes en echte vrije tijd.",
+      "tips": [
+        "Bescherm één NIET-werkavond per week",
+        "Boek nu uw volgende echte vakantie",
+        "Vraag een collega hoe het echt met hem gaat"
+      ]
+    },
+    "moderate": {
+      "name": "Gespannen",
+      "tagline": "Stress begint zichtbaar te worden: handel voordat het normaal wordt.",
+      "summary": "U bent vaker wel dan niet moe, en het werk kan zwaarder of minder betekenisvol aanvoelen dan voorheen. Dit is het punt waarop kleine veranderingen het grootste effect hebben.",
+      "strengths": [
+        "Je merkt toch dat er iets niet klopt",
+        "Er zijn gebieden in je leven die je nog steeds opladen",
+        "Je kunt dit omdraaien met een paar gerichte veranderingen"
+      ],
+      "growth": [
+        "Wacht niet op een vakantie om dit op te lossen",
+        "Zoek de grootste afvoer en stel er een grens omheen",
+        "Praat met iemand die u vertrouwt over hoe u zich voelt"
+      ],
+      "work": "Kijk naar je week: welke taken, mensen of uren kosten je het meeste? Snijd, delegeer of heronderhandel er een van, en bescherm een ​​echte lunchpauze.",
+      "tips": [
+        "Kies één werkgrens en houd deze twee weken aan",
+        "Beweeg of loop 20 minuten per dag",
+        "Vertel een vriend of manager één eerlijke zin over hoe u zich voelt"
+      ]
+    },
+    "high": {
+      "name": "Wordt leeg uitgevoerd",
+      "tagline": "Je vertoont sterke tekenen van burn-out – neem dit alsjeblieft serieus.",
+      "summary": "Uitputting, onthechting of verloren vertrouwen komen bij jou sterk naar voren. Dit is geen karakterfout of een teken dat je zwak bent; het is wat er gebeurt als de stress te lang aanhoudt zonder voldoende herstel.",
+      "strengths": [
+        "Je hebt eerlijk geantwoord – daar is moed voor nodig",
+        "Je hebt al gezien wat er mis is",
+        "Dit kan verbeteren met ondersteuning en echte veranderingen"
+      ],
+      "growth": [
+        "Probeer dit niet alleen op te lossen of door harder te duwen",
+        "Praat deze week met een arts, een professional in de geestelijke gezondheidszorg of een vertrouwd persoon",
+        "Verminder de eisen waar u kunt: vrije tijd, minder verplichtingen, om hulp vragen"
+      ],
+      "work": "Een burn-out herstelt zich niet met wilskracht. Neem indien mogelijk echt vrije tijd, praat met uw manager of HR over de werkdruk en zoek professionele ondersteuning.",
+      "tips": [
+        "Boek deze week een dokters- of adviesafspraak",
+        "Vertel een persoon die u vertrouwt hoe het werkelijk met u gaat",
+        "Snijd één verplichting uit uw week – vandaag"
+      ]
+    }
+  }
+}

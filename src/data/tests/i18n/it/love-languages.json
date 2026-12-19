@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test sul linguaggio dell'amore",
+  "navTitle": "Lingue d'amore",
+  "tagline": "Scopri come ti senti più amato e curato",
+  "metaDescription": "Test gratuito di linguaggio dell'amore di 30 domande per coppie e appuntamenti. Trova il modo migliore per sentirti amato, quindi sblocca la guida completa alle relazioni per $ 9,90.",
+  "resultLabel": "Il tuo modo migliore per sentirti amato",
+  "resultMeta": "Una delle sei preferenze d'amore",
+  "barsTitle": "Le tue sei preferenze",
+  "disclaimer": "Questo rapporto è una guida di auto-riflessione per comprendere le tue preferenze nelle relazioni intime. Non è una diagnosi o un verdetto sulla relazione.",
+  "locked": [
+    "Le tue preferenze amorose primarie e secondarie",
+    "Ciò che ti fa sentire amato e ciò che ti prosciuga silenziosamente",
+    "Come chiedere ciò di cui hai bisogno senza sembrare esigente",
+    "Cosa regalare ad un partner con uno stile diverso",
+    "Un PDF pulito che puoi conservare"
+  ],
+  "intro": [
+    "Le persone si sentono amate in modi diversi: alcune hanno bisogno di parole, altre di tempo, altre di aiuto con i piatti. Questo test di 30 domande misura sei preferenze: dalle parole incoraggianti e dal tempo dedicato ai doni premurosi, all'aiuto pratico, alla calda vicinanza e alla crescita condivisa.",
+    "Guarda gratuitamente il tuo stile d'amore primario. Sblocca la guida completa per $ 9,90 per capire il tuo stile secondario, cosa ti stanca e come chiedere ciò di cui hai bisogno, che tu stia frequentando o sposando."
+  ],
+  "highlights": [
+    "Parole incoraggianti: complimenti, apprezzamento e lodi sincere",
+    "Tempo concentrato: attenzione totale senza telefono in mano",
+    "Gettoni premurosi: piccoli regali che mostrano che qualcuno ricorda",
+    "Aiuto pratico: qualcuno che ti semplifica la giornata",
+    "Calorosa vicinanza: un abbraccio, una mano, conforto fisico",
+    "Crescita condivisa: un partner che supporta i tuoi obiettivi e la tua crescita"
+  ],
+  "faq": [
+    {
+      "q": "Sono \"I 5 linguaggi dell'amore\"?",
+      "a": "No. Questo è un test indipendente con sei aree di preferenza e nostre domande. Non è affiliato con alcun libro o valutazione con marchio registrato."
+    },
+    {
+      "q": "Le coppie possono prenderlo insieme?",
+      "a": "Sì, questo è uno dei modi migliori per usarlo. Prendetelo separatamente, quindi confrontate i vostri stili migliori e parlate di ciò di cui ognuno di voi ha bisogno di più."
+    },
+    {
+      "q": "Cosa è gratuito e cosa è a pagamento?",
+      "a": "Gratuito: il tuo stile d'amore migliore e le tue sei barre del punteggio. A pagamento ($ 9,90, una volta): la guida completa con il tuo stile secondario, cosa ti stanca, come chiedere le tue esigenze e consigli di compatibilità."
+    },
+    {
+      "q": "Ho bisogno di un account o di un'e-mail?",
+      "a": "Nessun account necessario. Le tue risposte sono collegate a un collegamento di segnalazione privato e il pagamento è gestito da Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Parole incoraggianti"
+    },
+    {
+      "key": "time",
+      "name": "Tempo concentrato"
+    },
+    {
+      "key": "tokens",
+      "name": "Gettoni premurosi"
+    },
+    {
+      "key": "help",
+      "name": "Aiuto pratico"
+    },
+    {
+      "key": "closeness",
+      "name": "Calda vicinanza"
+    },
+    {
+      "key": "growth",
+      "name": "Crescita condivisa"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Mi sento più curato quando qualcuno mi dice che è orgoglioso di me."
+    },
+    {
+      "id": "w2",
+      "text": "Un complimento sincero può rallegrare tutta la mia giornata."
+    },
+    {
+      "id": "w3",
+      "text": "Ho bisogno di sentire \"ti amo\" o \"ti apprezzo\", non solo darlo per scontato."
+    },
+    {
+      "id": "w4",
+      "text": "Le parole offensive rimangono con me per molto tempo."
+    },
+    {
+      "id": "w5",
+      "text": "Quando qualcuno mi ringrazia per qualcosa di piccolo, mi sento sinceramente visto."
+    },
+    {
+      "id": "t1",
+      "text": "Per me una cena lenta e senza telefono significa più di un regalo costoso."
+    },
+    {
+      "id": "t2",
+      "text": "Mi sento amato quando qualcuno mi presta tutta la sua attenzione."
+    },
+    {
+      "id": "t3",
+      "text": "Ottengo il massimo dal tempo insieme quando siamo solo noi due."
+    },
+    {
+      "id": "t4",
+      "text": "I piani annullati mi feriscono più di quanto le persone possano immaginare."
+    },
+    {
+      "id": "t5",
+      "text": "Una passeggiata e una vera conversazione sono la mia idea di serata perfetta."
+    },
+    {
+      "id": "g1",
+      "text": "Una piccola sorpresa che dimostra che qualcuno si è ricordato di qualcosa di me significa molto."
+    },
+    {
+      "id": "g2",
+      "text": "Conservo regali, appunti o souvenir significativi per anni."
+    },
+    {
+      "id": "g3",
+      "text": "Quando qualcuno mi riporta qualcosa da un viaggio, mi sento accudito."
+    },
+    {
+      "id": "g4",
+      "text": "Un regalo premuroso dice \"ti conosco\" più di uno costoso."
+    },
+    {
+      "id": "g5",
+      "text": "Dimenticare una data importante mi brucia più di quanto di solito lasci intendere."
+    },
+    {
+      "id": "h1",
+      "text": "Mi sento amato quando qualcuno mi aiuta con un compito quando sono stanco o occupato."
+    },
+    {
+      "id": "h2",
+      "text": "Le azioni per me significano più delle parole."
+    },
+    {
+      "id": "h3",
+      "text": "Quando il mio partner si occupa di un compito che non mi piace, mi sento curato."
+    },
+    {
+      "id": "h4",
+      "text": "Significa molto quando qualcuno nota che ho bisogno di aiuto e lo fa e basta."
+    },
+    {
+      "id": "h5",
+      "text": "Mi sento supportato quando qualcuno mi semplifica la giornata senza che me lo chieda."
+    },
+    {
+      "id": "c1",
+      "text": "Mi sento sicuro e amato quando qualcuno mi tiene la mano o mi abbraccia."
+    },
+    {
+      "id": "c2",
+      "text": "Il conforto fisico mi calma più velocemente delle parole."
+    },
+    {
+      "id": "c3",
+      "text": "Mi piace stare vicino alla persona che amo mentre mi rilasso o guardo qualcosa."
+    },
+    {
+      "id": "c4",
+      "text": "Un caloroso abbraccio alla fine di una dura giornata fa davvero la differenza per me."
+    },
+    {
+      "id": "c5",
+      "text": "Stare seduti vicini mi fa sentire connesso anche senza parlare."
+    },
+    {
+      "id": "d1",
+      "text": "Mi sento più amato quando qualcuno mi incoraggia a crescere."
+    },
+    {
+      "id": "d2",
+      "text": "Voglio un partner che supporti i miei obiettivi e celebri i miei progressi."
+    },
+    {
+      "id": "d3",
+      "text": "Qualcuno che ascolta le mie idee e mi sfida a provare cose nuove mi fa sentire apprezzato."
+    },
+    {
+      "id": "d4",
+      "text": "Mi sento curato quando qualcuno si prende del tempo per conoscere ciò che conta per me."
+    },
+    {
+      "id": "d5",
+      "text": "Le migliori relazioni mi aiutano a diventare una versione migliore di me stesso."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Parole incoraggianti",
+      "tagline": "Ti senti amato quando lo senti.",
+      "summary": "I complimenti, l'apprezzamento e l'incoraggiamento sincero ti colpiscono profondamente. Ripeti parole gentili per anni – e anche quelle dolorose.",
+      "strengths": [
+        "Noti lo sforzo e dici grazie",
+        "Sei bravo a incoraggiare la gente",
+        "Comunichi calorosamente e apertamente"
+      ],
+      "growth": [
+        "Le parole possono rimanere con te più a lungo del previsto",
+        "Il silenzio può sembrare disapprovazione per te",
+        "Cerca di non misurare l'amore solo in base a ciò che viene detto ad alta voce"
+      ],
+      "relationships": "Di' chiaramente al tuo partner: \"Ho bisogno di sentire che mi apprezzi\". Chiedi loro di essere specifici: cosa hanno notato, non solo \"buon lavoro\".",
+      "tips": [
+        "Chiedi un complimento specifico a settimana",
+        "Nota quando le azioni mostrano amore anche se le parole sono silenziose",
+        "Inizia una conversazione con un sincero ringraziamento"
+      ]
+    },
+    "time": {
+      "name": "Tempo concentrato",
+      "tagline": "Ti senti amato quando qualcuno ti presta tutta la sua attenzione.",
+      "summary": "Una cena senza telefono, una lunga passeggiata, una vera conversazione: è lì che ti senti più apprezzato. I piani annullati e l’ascolto a metà fanno più male di quanto le persone credano.",
+      "strengths": [
+        "Sei pienamente presente con le persone",
+        "Crei rituali condivisi significativi",
+        "Ascolti profondamente"
+      ],
+      "growth": [
+        "Puoi sentirti non amato anche quando qualcuno si impegna in altri modi",
+        "Le settimane impegnative possono farti sentire ignorato",
+        "Potresti programmare troppo per compensare"
+      ],
+      "relationships": "Chiedi un tempo protetto - un appuntamento settimanale, un'ora senza telefono - e proteggilo in entrambi i modi.",
+      "tips": [
+        "Imposta un'ora ricorrente senza telefono con qualcuno che ami",
+        "Di' \"Mi manchi, possiamo avere del tempo reale presto?\" invece di aspettare",
+        "Provate a fare una passeggiata di 20 minuti insieme una volta alla settimana"
+      ]
+    },
+    "tokens": {
+      "name": "Gettoni premurosi",
+      "tagline": "Ti senti amato quando qualcuno ti ricorda in piccoli modi.",
+      "summary": "Una piccola sorpresa, un biglietto, un ricordo di un viaggio: non è una questione di soldi. È la prova che qualcuno pensava a te quando non eri lì.",
+      "strengths": [
+        "Sei bravissimo a ricordare cosa piace alla gente",
+        "Sei premuroso con piccoli gesti",
+        "Noti dettagli sulle persone che ami"
+      ],
+      "growth": [
+        "Potresti leggere troppo in una data dimenticata",
+        "Potresti equiparare la spesa alla cura",
+        "Va bene dire quello che ti piace invece di suggerire"
+      ],
+      "relationships": "Spiega al tuo partner cosa significa per te il gesto: \"Non è il prezzo, è che hai pensato a me\".",
+      "tips": [
+        "Tieni un breve elenco di piccole cose che ti rendono felice",
+        "Chiedi appunti o piccole sorprese invece di lasciare suggerimenti",
+        "Fai un elenco dei regali gratuiti che le persone ti fanno"
+      ]
+    },
+    "help": {
+      "name": "Aiuto pratico",
+      "tagline": "Ti senti amato quando qualcuno ti semplifica la giornata.",
+      "summary": "Noti lo sforzo. Qualcuno che ti toglie un compito dal piatto, ti aiuta quando sei stanco o ti aggiusta qualcosa senza che ti venga chiesto, significa più dei fiori.",
+      "strengths": [
+        "Sei affidabile e pratico",
+        "Mostri amore attraverso il fare",
+        "Apprezzi lo sforzo e il follow-through"
+      ],
+      "growth": [
+        "Potresti non notare le parole dolci mentre aspetti l'azione",
+        "Puoi sentirti dato per scontato se l'aiuto è unilaterale",
+        "Chiedi aiuto prima di esaurirti"
+      ],
+      "relationships": "Fai richieste specifiche e gentili: \"Potresti occuparti tu della cena il martedì?\" funziona meglio di \"Non aiuti mai\".",
+      "tips": [
+        "Chiedi un compito concreto questa settimana",
+        "Ringrazia le persone per lo sforzo che vedi",
+        "Di' ad alta voce che desideri supporto prima di essere esausto"
+      ]
+    },
+    "closeness": {
+      "name": "Calda vicinanza",
+      "tagline": "Ti senti amato attraverso il tatto e la presenza fisica.",
+      "summary": "Un abbraccio, una mano, seduto vicino al divano: la vicinanza fisica ti calma e ti fa sentire sicuro. La distanza, anche a piccole dosi, può sembrare un rifiuto.",
+      "strengths": [
+        "Dai conforto in modo naturale",
+        "Sei affettuoso e presente",
+        "Calmi le persone intorno a te"
+      ],
+      "growth": [
+        "Puoi sentirti rifiutato quando qualcuno non è di umore permaloso",
+        "La distanza fisica può sembrare più grande di quello che è",
+        "Parla apertamente delle preferenze touch"
+      ],
+      "relationships": "Condividi ciò che ti piace: un abbraccio quando torni a casa, tenendoti per mano durante una passeggiata. Chiedi anche come preferisce essere toccato al tuo partner.",
+      "tips": [
+        "Inizia la giornata con un vero abbraccio",
+        "Chiedi conforto quando ne hai bisogno invece di sentirti giù",
+        "Controlla le preferenze del tuo partner: il tocco dovrebbe far sentire bene entrambi"
+      ]
+    },
+    "growth": {
+      "name": "Crescita condivisa",
+      "tagline": "Ti senti amato quando qualcuno vuole che tu diventi il meglio di te stesso.",
+      "summary": "Supporto per i tuoi obiettivi, curiosità per le tue idee e un partner che cresce al tuo fianco: questo è ciò che ti fa sentire apprezzato.",
+      "strengths": [
+        "Sei curioso e aperto a nuove idee",
+        "Sostieni gli obiettivi delle persone",
+        "Dai slancio alle relazioni"
+      ],
+      "growth": [
+        "Potresti sentirti bloccato quando un partner non è ambizioso",
+        "Cerca di non trasformare l'amore in un progetto",
+        "Concedete giorni di riposo a voi stessi e agli altri"
+      ],
+      "relationships": "Parla regolarmente di obiettivi e sogni e fai spazio per celebrare i piccoli progressi così come le grandi vittorie.",
+      "tips": [
+        "Condividi un obiettivo di cui sei entusiasta questa settimana",
+        "Chiedi a un partner su cosa stanno lavorando",
+        "Festeggia ad alta voce una piccola vittoria"
+      ]
+    }
+  }
+}

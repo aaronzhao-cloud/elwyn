@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Test stylu przywiązania",
+  "navTitle": "Styl przywiązania",
+  "tagline": "Zrozum, jak tworzą się więzi w bliskich związkach",
+  "metaDescription": "Bezpłatny test na styl przywiązania składający się z 30 pytań dla par, randek i przyjaźni. Zobacz swój wzorzec bezpieczeństwa, niepokoju, unikania lub strachu, a następnie odblokuj pełny przewodnik za 6,99 USD.",
+  "resultLabel": "Twój styl przywiązania",
+  "resultMeta": "Opiera się na lęku przed bliskością i unikaniu",
+  "barsTitle": "Twoje dwa wyniki",
+  "disclaimer": "Raport ten jest przewodnikiem do autorefleksji, a nie diagnozą czy substytutem terapii. Jeśli związek wydaje się niebezpieczny lub czujesz się przytłoczony, skontaktuj się z wykwalifikowanym specjalistą.",
+  "locked": [
+    "Jak wygląda Twój styl przywiązania w codziennych chwilach",
+    "Co robisz, gdy bliskość lub dystans są trudne",
+    "Jak pojawiasz się na randkach, parach i bliskich przyjaźniach",
+    "Praktyczne kroki, aby czuć się bezpieczniej",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Sposób, w jaki nawiązujesz kontakt z bliskimi Ci osobami, ma ogromne znaczenie: jak reagujesz na spóźnioną odpowiedź, jak szybko ufasz i co robisz, gdy związek staje się trudny. Ten składający się z 30 pytań test mierzy dwie rzeczy: jak bardzo martwisz się o bliskość i jak bardzo unikasz polegania na innych.",
+    "Łącznie te dwa wyniki plasują Cię w jednym z czterech wzorców przywiązania – bezpiecznym, niespokojnym, unikającym lub bojącym się. Zobacz swój wzór za darmo, a następnie odblokuj pełny przewodnik za 6,99 USD."
+  ],
+  "highlights": [
+    "Lęk przed przywiązaniem: jak bardzo martwisz się utratą bliskości i aprobaty",
+    "Unikanie przywiązania: jak bardzo trudno ci polegać na innych",
+    "Twój styl: Bezpieczny, Niespokojny, Unikający lub Strach-unikający",
+    "Jak Twoje dwa wyniki łączą się, aby kształtować codzienne bliskie relacje"
+  ],
+  "faq": [
+    {
+      "q": "Czy to jest odpowiednie dla par?",
+      "a": "Tak. Jest napisana ogólnie z myślą o bliskich związkach – randkach, długotrwałych parach i bliskich przyjaźniach. Możesz wziąć to sam; porównywanie wyników z partnerem jest opcjonalne."
+    },
+    {
+      "q": "Czy to test kliniczny czy diagnoza?",
+      "a": "Nie. Inspirowana jest badaniami nad przywiązaniem i napisana z myślą o codziennej autorefleksji. Niczego nie diagnozuje i nie zastępuje terapeuty."
+    },
+    {
+      "q": "Czy mój styl przywiązania może się zmienić?",
+      "a": "Tak. Wzory przywiązania są wyuczone i mogą się zmieniać wraz z nowymi doświadczeniami, relacjami i wysiłkiem — Twój wynik to migawka chwili obecnej, a nie wyrok na całe życie."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twój styl przywiązania i dwa paski wyników. Płatne (6,99 USD, jednorazowo): pełny przewodnik ze wzorami, wpływem na relacje i praktycznymi krokami."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Lęk przed bliskością"
+    },
+    {
+      "key": "avoidance",
+      "name": "Unikanie bliskości"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Martwię się, że ludzie, na których mi zależy, nie dbają o mnie tak bardzo, jak ja o nich."
+    },
+    {
+      "id": "a2",
+      "text": "Często potrzebuję zapewnienia, że ​​mój partner lub bliscy przyjaciele nadal chcą mnie w pobliżu."
+    },
+    {
+      "id": "a3",
+      "text": "Denerwuję się, gdy odpowiedź komuś, kogo kocham, zajmuje dużo czasu."
+    },
+    {
+      "id": "a4",
+      "text": "Czasami boję się, że bliskie mi osoby odejdą."
+    },
+    {
+      "id": "a5",
+      "text": "Zauważam niewielkie zmiany w czyimś tonie i martwię się, że coś jest nie tak."
+    },
+    {
+      "id": "a6",
+      "text": "Kiedy plany zmieniają się w krótkim czasie, martwię się, że druga osoba mnie unika."
+    },
+    {
+      "id": "a7",
+      "text": "Trudno mi się uspokoić po nieporozumieniu z bliską osobą."
+    },
+    {
+      "id": "a8",
+      "text": "Zastanawiam się, jak sprawić, by ludzie nie stracili zainteresowania moją osobą."
+    },
+    {
+      "id": "a9",
+      "text": "Szczególnie potrzebuję, kiedy jestem pod wpływem stresu."
+    },
+    {
+      "id": "a10",
+      "text": "Martwię się, że jestem zbyt duży, aby ludzie mogli sobie z nim poradzić."
+    },
+    {
+      "id": "a11",
+      "text": "Rzadko martwię się o to, czy bliskie mi osoby naprawdę się mną przejmują."
+    },
+    {
+      "id": "a12",
+      "text": "Kiedy ktoś milczy, zwykle zakładam, że jest po prostu zajęty."
+    },
+    {
+      "id": "a13",
+      "text": "Zachowuję spokój, gdy muszę chwilę poczekać na odpowiedź przyjaciela lub partnera."
+    },
+    {
+      "id": "a14",
+      "text": "Aby czuć się bezpiecznie, potrzebuję częstych oznak uczuć."
+    },
+    {
+      "id": "a15",
+      "text": "Czasami sprawdzam, czy kogoś to nadal obchodzi, wycofując się lub prosząc o dowód."
+    },
+    {
+      "id": "v1",
+      "text": "Wolę nie być zależna od nikogo, nawet od osób, które kocham."
+    },
+    {
+      "id": "v2",
+      "text": "Kiedy sprawy stają się zbyt blisko, czuję potrzebę wycofania się."
+    },
+    {
+      "id": "v3",
+      "text": "Trudno mi rozmawiać o swoich uczuciach z bliskimi mi osobami."
+    },
+    {
+      "id": "v4",
+      "text": "Lubię zachować swoje osobiste sprawy dla siebie."
+    },
+    {
+      "id": "v5",
+      "text": "Jeśli ktoś prosi o więcej bliskości, niż bym chciała, czuję się niekomfortowo."
+    },
+    {
+      "id": "v6",
+      "text": "Wolę radzić sobie z problemami sama, niż polegać na kimś innym."
+    },
+    {
+      "id": "v7",
+      "text": "Unikam bycia pierwszą osobą, która powie „tęsknię za tobą” lub „potrzebuję cię”."
+    },
+    {
+      "id": "v8",
+      "text": "Czuję się nieswojo, gdy związek zbyt szybko staje się zbyt poważny."
+    },
+    {
+      "id": "v9",
+      "text": "Kiedy czuję się zraniony, raczej się odsuwam, niż o tym rozmawiam."
+    },
+    {
+      "id": "v10",
+      "text": "Trzymam ludzi na dystans, żeby nie stała mi się krzywda."
+    },
+    {
+      "id": "v11",
+      "text": "Łatwo jest mi polegać na bliskich mi osobach."
+    },
+    {
+      "id": "v12",
+      "text": "Czuję się komfortowo dzieląc się swoimi zmartwieniami z partnerem lub bliskim przyjacielem."
+    },
+    {
+      "id": "v13",
+      "text": "Kiedy potrzebuję wsparcia, bez wahania sięgam po niego."
+    },
+    {
+      "id": "v14",
+      "text": "Wycofałem się ze związków, które potrzebowały większej bliskości emocjonalnej."
+    },
+    {
+      "id": "v15",
+      "text": "Czuję się bezpiecznie, mówiąc otwarcie o tym, co czuję przy ludziach, których kocham."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Bezpieczne",
+      "tagline": "Wygodny bliskość i przestrzeń.",
+      "summary": "Łatwo ci ufać ludziom i prosić o to, czego potrzebujesz. Możesz być blisko, nie zatracając siebie i spędzać czas osobno, nie martwiąc się, że związek wygasa.",
+      "strengths": [
+        "Komunikujesz potrzeby bezpośrednio, zamiast sugerować",
+        "Możesz poradzić sobie z nieporozumieniem bez paniki i zamykania się",
+        "Dajesz i akceptujesz wsparcie bez zapisywania wyników"
+      ],
+      "growth": [
+        "Nie zakładaj, że bliskość jest dla każdego tak łatwa jak Ty",
+        "Uważaj na nadmierne dawanie partnerom, którzy nie są gotowi spotkać się z Tobą w połowie drogi",
+        "Melduj się dalej — bezpieczeństwo nie oznacza, że nic nigdy nie będzie wymagało pracy"
+      ],
+      "relationships": "Budujesz zaufanie poprzez konsekwentność i szybko naprawiasz konflikt po konflikcie. Często jesteś spokojną kotwicą w związku.",
+      "tips": [
+        "Zamiast zgadywać, zapytaj partnera, co sprawia, że ​​czuje się bezpiecznie",
+        "Wymień jedną małą potrzebę w tym tygodniu, zanim zamieni się ona w większą skargę",
+        "Utrzymuj przy życiu swoje przyjaźnie i zainteresowania obok swojego związku"
+      ]
+    },
+    "anxious": {
+      "name": "Niespokojny",
+      "tagline": "Bardzo Ci zależy i martwisz się utratą bliskości.",
+      "summary": "Mocno odczuwasz pewne rzeczy w bliskich związkach i szybko zauważasz małe zmiany. Kiedy ktoś się odsuwa lub milknie, twój umysł wypełnia lukę zmartwieniami – i możesz sięgnąć dalej, poprosić o wsparcie lub trudno ci się uspokoić.",
+      "strengths": [
+        "Głęboko zaangażowany i uważny w związek",
+        "Szybko zauważysz, gdy coś jest nie tak",
+        "Hojny z uczuciem i wysiłkiem"
+      ],
+      "growth": [
+        "Małe milczenie nie zawsze jest sygnałem ostrzegawczym",
+        "Poszukiwanie pocieszenia może odepchnąć ludzi, jeśli stanie się testem",
+        "O Twojej wartości nie decyduje nastrój innej osoby"
+      ],
+      "relationships": "Chcesz czuć się wybrany i pojawiasz się wtedy w pełni. Jasna, regularna komunikacja na temat potrzeb pomaga ustalić znacznie więcej niż wskazówki i testy.",
+      "tips": [
+        "Zanim zareagujesz na powolną odpowiedź, odczekaj 20 minut i zrób coś, co odwróci Twoją uwagę",
+        "Zapytaj bezpośrednio o to, czego potrzebujesz („Krótki SMS pomoże mi się uspokoić”) zamiast testować",
+        "Kiedy poczujesz potrzebę wycofania się lub pościgu, najpierw zapisz to uczucie"
+      ]
+    },
+    "avoidant": {
+      "name": "Unikający",
+      "tagline": "Cenisz niezależność i trzymasz uczucia blisko piersi.",
+      "summary": "Jesteś przyzwyczajony do radzenia sobie ze sprawami sam i czujesz się najlepiej, gdy masz przestrzeń do oddychania. Kiedy związek wymaga więcej bliskości lub emocji, instynktownie podpowiada Ci, aby się wycofać, a nie pochylić.",
+      "strengths": [
+        "Spokojny i zdolny pod presją",
+        "Szanujący niezależność innych ludzi",
+        "Rozwiązuje problemy bez tworzenia dramatu"
+      ],
+      "growth": [
+        "Odsuwanie się może wyglądać, jakbyś się tym nie przejął",
+        "Wyrażanie uczuć to umiejętność – staje się łatwiejsza wraz z praktyką",
+        "Niezależność to nie to samo, co nigdy nikogo nie potrzebować"
+      ],
+      "relationships": "Okazujesz troskę poprzez niezawodność i praktyczną pomoc. Wpuszczanie ludzi do środka – zaczynając od drobnych uczuć – buduje bliskość, której możesz po cichu pragnąć.",
+      "tips": [
+        "Podziel się jednym szczerym uczuciem dziennie z kimś, komu ufasz",
+        "Jeśli potrzebujesz przestrzeni, powiedz: „Potrzebuję godziny, nie jestem zdenerwowany”, zamiast po prostu się uspokoić",
+        "Zauważ potrzebę wycofania się i pozostania w pokoju przez dodatkową minutę"
+      ]
+    },
+    "fearful": {
+      "name": "Strach-unikający",
+      "tagline": "Pragniesz bliskości, a jednocześnie czujesz potrzebę ochrony siebie.",
+      "summary": "Pragniesz głębokiego połączenia, ale kiedy się ono zbliża, czujesz silną potrzebę ochrony siebie. Może to wyglądać jak przyjście na scenę, a potem wycofywanie się – chęć zapewnienia sobie pewności, a potem trudno jej zaufać.",
+      "strengths": [
+        "Głęboko opiekuńczy i wrażliwy na innych",
+        "Silna świadomość, że coś jest nie tak",
+        "Zdolny do prawdziwego rozwoju, gdy poczujesz się bezpiecznie"
+      ],
+      "growth": [
+        "Push-pull może być mylący dla Ciebie i bliskich Ci osób",
+        "Szybkie zaufanie, po którym następuje nagły dystans, warto zwolnić",
+        "Dawne zranienie może mówić głośniej niż obecna chwila"
+      ],
+      "relationships": "Najlepiej radzisz sobie z cierpliwymi, przewidywalnymi ludźmi i jasnymi umowami. Głośne mówienie o układzie push-pull znacznie zmniejsza jego moc.",
+      "tips": [
+        "Powiedz zaufanej osobie: „Czasami odsuwam się, choć naprawdę chcę być blisko”",
+        "Gdy poczujesz potrzebę wycofania się, powiedz to i ustal godzinę odprawy",
+        "Uzyskaj wsparcie od terapeuty lub doradcy, jeśli stare doświadczenia się powtarzają"
+      ]
+    }
+  }
+}

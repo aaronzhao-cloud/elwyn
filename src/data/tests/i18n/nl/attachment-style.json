@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Hechtingsstijltest",
+  "navTitle": "Stijl van bijlage",
+  "tagline": "Begrijp hoe u hecht in hechte relaties",
+  "metaDescription": "Gratis hechtingsstijltest met 30 vragen voor koppels, dating en vriendschappen. Bekijk uw veilige, angstige, vermijdende of angstige patroon en ontgrendel vervolgens de volledige gids voor $ 6,99.",
+  "resultLabel": "Jouw hechtingsstijl",
+  "resultMeta": "Gebaseerd op nabijheidsangst en vermijding",
+  "barsTitle": "Jouw twee scores",
+  "disclaimer": "Dit rapport is een gids voor zelfreflectie, geen diagnose of vervanging van therapie. Als een relatie onveilig aanvoelt of als u zich overweldigd voelt, neem dan contact op met een gekwalificeerde professional.",
+  "locked": [
+    "Hoe uw hechtingsstijl er op alledaagse momenten uitziet",
+    "Wat je doet als nabijheid of afstand moeilijk voelt",
+    "Hoe je opduikt in dating, koppels en hechte vriendschappen",
+    "Praktische stappen om u veiliger te voelen",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "De manier waarop u contact maakt met mensen die dicht bij u staan, heeft veel invloed: hoe u reageert op een laat antwoord, hoe snel u vertrouwt en wat u doet als een relatie moeilijk wordt. Deze test met 30 vragen meet twee dingen: hoeveel u zich zorgen maakt over nabijheid en hoeveel u vermijdt om op anderen te leunen.",
+    "Samen plaatsen de twee scores u in een van de vier hechtingspatronen: veilig, angstig, vermijdend of angstig. Bekijk uw patroon gratis en ontgrendel vervolgens de volledige gids voor $ 6,99."
+  ],
+  "highlights": [
+    "Hechtingsangst: hoeveel u zich zorgen maakt over het verliezen van nabijheid en goedkeuring",
+    "Hechtingsvermijding: in welke mate u het moeilijk vindt om afhankelijk te zijn van anderen",
+    "Jouw stijl: veilig, angstig, vermijdend of angstig-vermijdend",
+    "Hoe uw twee scores worden gecombineerd om dagelijkse hechte relaties vorm te geven"
+  ],
+  "faq": [
+    {
+      "q": "Is dit geschikt voor koppels?",
+      "a": "Ja. Het is geschreven voor hechte relaties in het algemeen: daten, langdurige koppels en hechte vriendschappen. Je kunt het alleen doen; het vergelijken van resultaten met een partner is optioneel."
+    },
+    {
+      "q": "Is dit een klinische test of diagnose?",
+      "a": "Nee. Het is geïnspireerd door gehechtheidsonderzoek en geschreven voor dagelijkse zelfreflectie. Het diagnosticeert niets en is geen vervanging voor een therapeut."
+    },
+    {
+      "q": "Kan mijn hechtingsstijl veranderen?",
+      "a": "Ja. Hechtingspatronen zijn aangeleerd en kunnen veranderen door nieuwe ervaringen, relaties en inspanningen. Het resultaat is een momentopname van nu, geen levenslange gevangenisstraf."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw hechtingsstijl en uw twee scorebalken. Betaald ($6,99, eenmalig): de volledige gids met patronen, relatie-impact en praktische stappen."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Nabijheidsangst"
+    },
+    {
+      "key": "avoidance",
+      "name": "Nabijheid vermijden"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Ik ben bang dat de mensen om wie ik geef, niet zoveel om mij geven als ik om hen."
+    },
+    {
+      "id": "a2",
+      "text": "Ik heb vaak de geruststelling nodig dat mijn partner of goede vrienden mij nog steeds in de buurt willen hebben."
+    },
+    {
+      "id": "a3",
+      "text": "Ik word ongerust als iemand van wie ik houd er lang over doet om te antwoorden."
+    },
+    {
+      "id": "a4",
+      "text": "Ik ben soms bang dat de mensen die dicht bij mij staan, zullen vertrekken."
+    },
+    {
+      "id": "a5",
+      "text": "Ik merk kleine veranderingen in iemands toon en ben bang dat er iets mis is."
+    },
+    {
+      "id": "a6",
+      "text": "Als plannen op korte termijn veranderen, ben ik bang dat de ander mij ontwijkt."
+    },
+    {
+      "id": "a7",
+      "text": "Ik vind het moeilijk om te kalmeren na een meningsverschil met een naaste."
+    },
+    {
+      "id": "a8",
+      "text": "Ik denk na over manieren om te voorkomen dat mensen hun interesse in mij verliezen."
+    },
+    {
+      "id": "a9",
+      "text": "Ik kan me vooral behoeftig voelen als ik onder stress sta."
+    },
+    {
+      "id": "a10",
+      "text": "Ik ben bang dat ik te veel ben voor mensen."
+    },
+    {
+      "id": "a11",
+      "text": "Ik maak me er zelden zorgen over of mensen die dicht bij mij staan ​​er echt om geven."
+    },
+    {
+      "id": "a12",
+      "text": "Als iemand stil is, ga ik er meestal van uit dat hij het gewoon druk heeft."
+    },
+    {
+      "id": "a13",
+      "text": "Ik blijf kalm als ik een tijdje moet wachten op een antwoord van een vriend of partner."
+    },
+    {
+      "id": "a14",
+      "text": "Ik heb frequente tekenen van genegenheid nodig om me veilig te voelen."
+    },
+    {
+      "id": "a15",
+      "text": "Ik test wel eens of iemand er nog om geeft door zich terug te trekken of om bewijs te vragen."
+    },
+    {
+      "id": "v1",
+      "text": "Ik geef er de voorkeur aan om van niemand afhankelijk te zijn, zelfs niet van mensen van wie ik hou."
+    },
+    {
+      "id": "v2",
+      "text": "Als dingen te dichtbij komen, voel ik de drang om me terug te trekken."
+    },
+    {
+      "id": "v3",
+      "text": "Ik vind het moeilijk om over mijn gevoelens te praten met mensen die dicht bij mij staan."
+    },
+    {
+      "id": "v4",
+      "text": "Ik houd mijn persoonlijke zaken graag voor mezelf."
+    },
+    {
+      "id": "v5",
+      "text": "Als iemand om meer nabijheid vraagt ​​dan ik wil, voel ik me ongemakkelijk."
+    },
+    {
+      "id": "v6",
+      "text": "Ik los problemen liever alleen op dan op iemand anders te leunen."
+    },
+    {
+      "id": "v7",
+      "text": "Ik vermijd dat ik de eerste ben die zegt: 'Ik mis je' of 'Ik heb je nodig'."
+    },
+    {
+      "id": "v8",
+      "text": "Ik voel me ongemakkelijk als een relatie te snel te serieus wordt."
+    },
+    {
+      "id": "v9",
+      "text": "Als ik gekwetst ben, trek ik me terug in plaats van erover te praten."
+    },
+    {
+      "id": "v10",
+      "text": "Ik houd mensen op afstand, zodat ik niet gewond raak."
+    },
+    {
+      "id": "v11",
+      "text": "Ik vind het gemakkelijk om te vertrouwen op mensen die dicht bij mij staan."
+    },
+    {
+      "id": "v12",
+      "text": "Ik vind het prettig om mijn zorgen te delen met een partner of goede vriend."
+    },
+    {
+      "id": "v13",
+      "text": "Als ik steun nodig heb, neem ik zonder veel aarzeling contact op."
+    },
+    {
+      "id": "v14",
+      "text": "Ik heb afstand genomen van relaties die meer emotionele nabijheid nodig hadden."
+    },
+    {
+      "id": "v15",
+      "text": "Ik voel me veilig als ik open ben over hoe ik me voel bij de mensen van wie ik hou."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Veilig",
+      "tagline": "Comfortabel met nabijheid en met ruimte.",
+      "summary": "Je vindt het vrij gemakkelijk om mensen te vertrouwen en te vragen wat je nodig hebt. Je kunt een hechte band hebben zonder jezelf te verliezen en tijd zonder elkaar doorbrengen zonder je zorgen te hoeven maken dat de relatie vervaagt.",
+      "strengths": [
+        "Je communiceert behoeften direct in plaats van hints te geven",
+        "Je kunt omgaan met meningsverschillen zonder in paniek te raken of je af te sluiten",
+        "Je geeft en accepteert steun zonder de score bij te houden"
+      ],
+      "growth": [
+        "Ga er niet van uit dat iedereen nabijheid net zo gemakkelijk vindt als jij",
+        "Pas op dat u niet te veel geeft aan partners die er nog niet klaar voor zijn om u halverwege tegemoet te komen",
+        "Blijf inchecken: veilig betekent niet dat er nooit iets aan hoeft te gebeuren"
+      ],
+      "relationships": "Je bouwt vertrouwen op door consistentie en herstelt snel na conflicten. Je bent vaak het rustige anker in een relatie.",
+      "tips": [
+        "Vraag je partner waardoor hij of zij zich veilig voelt, in plaats van te gissen",
+        "Noem één kleine behoefte deze week voordat deze uitmondt in een grotere klacht",
+        "Houd uw eigen vriendschappen en interesses levend naast uw relatie"
+      ]
+    },
+    "anxious": {
+      "name": "Angstig",
+      "tagline": "Je geeft veel om jezelf en bent bang dat je de nabijheid verliest.",
+      "summary": "Je voelt dingen sterk aan in hechte relaties en merkt kleine verschuivingen snel op. Wanneer iemand zich terugtrekt of stil wordt, vult je geest het gat met zorgen – en kun je meer contact opnemen, om geruststelling vragen of moeite hebben om te kalmeren.",
+      "strengths": [
+        "Diep geïnvesteerd en aandacht voor de relatie",
+        "Je merkt snel wanneer er iets niet klopt",
+        "Genereus met genegenheid en inspanning"
+      ],
+      "growth": [
+        "Kleine stiltes zijn niet altijd een waarschuwingssignaal",
+        "Het zoeken naar geruststelling kan mensen wegjagen als het een beproeving wordt",
+        "Jouw waarde wordt niet bepaald door de stemming van iemand anders"
+      ],
+      "relationships": "Je wilt je gekozen voelen, en je komt volledig opdagen als je dat doet. Door duidelijke, regelmatige communicatie over uw behoeften kunt u veel meer regelen dan alleen hints of tests.",
+      "tips": [
+        "Voordat u op een langzaam antwoord reageert, wacht u 20 minuten en doet u iets dat uw aandacht trekt",
+        "Vraag direct wat je nodig hebt ('Een kort smsje helpt me om tot rust te komen') in plaats van te testen",
+        "Wanneer je de drang voelt om je terug te trekken of te achtervolgen, schrijf dat gevoel dan eerst op"
+      ]
+    },
+    "avoidant": {
+      "name": "Vermijdend",
+      "tagline": "Je waardeert onafhankelijkheid en houdt gevoelens dicht bij je borst.",
+      "summary": "Je bent gewend om dingen alleen aan te pakken en voelt je het meest op je gemak als je ruimte hebt om te ademen. Wanneer een relatie om meer nabijheid of emotie vraagt, is het je instinct om een stapje terug te doen in plaats van naar voren te leunen.",
+      "strengths": [
+        "Kalm en capabel onder druk",
+        "Met respect voor de onafhankelijkheid van anderen",
+        "Lost problemen op zonder drama te creëren"
+      ],
+      "growth": [
+        "Als u zich terugtrekt, kan het lijken alsof het u niets kan schelen",
+        "Het uiten van gevoelens is een vaardigheid; het wordt gemakkelijker als je oefent",
+        "Onafhankelijkheid is niet hetzelfde als nooit iemand nodig hebben"
+      ],
+      "relationships": "Je toont zorg door betrouwbaarheid en praktische hulp. Door mensen een beetje binnen te laten – te beginnen met kleine gevoelens – bouw je de nabijheid op die je misschien stilletjes wilt.",
+      "tips": [
+        "Deel één eerlijk gevoel per dag met iemand die u vertrouwt",
+        "Als je ruimte wilt, zeg dan 'Ik heb een uur nodig, ik ben niet van streek' in plaats van gewoon stil te worden",
+        "Merk de drang op om je terug te trekken en een extra minuut in de kamer te blijven"
+      ]
+    },
+    "fearful": {
+      "name": "Angstig-vermijdend",
+      "tagline": "Je wilt nabijheid en voelt tegelijkertijd de drang om jezelf te beschermen.",
+      "summary": "Je hunkert naar een diepe verbinding, maar als die dichtbij komt, voel je een sterke aantrekkingskracht om jezelf te beschermen. Dat kan lijken alsof je warm binnenkomt en dan een stap terug doet – geruststelling wilt en het dan moeilijk vindt om erop te vertrouwen.",
+      "strengths": [
+        "Zeer zorgzaam en gevoelig voor anderen",
+        "Sterk besef dat iets niet goed voelt",
+        "In staat tot echte groei zodra je je veilig voelt"
+      ],
+      "growth": [
+        "De push-pull kan verwarrend zijn voor u en de mensen in uw omgeving",
+        "Snel vertrouwen, gevolgd door plotselinge afstand, is de moeite waard om te vertragen",
+        "Oude pijn kan luider spreken dan het huidige moment"
+      ],
+      "relationships": "Je komt het beste tot je recht met geduldige, voorspelbare mensen en duidelijke afspraken. Als je hardop over je push-pull-patroon praat, wordt de kracht ervan een stuk lager.",
+      "tips": [
+        "Vertel iemand die je vertrouwt: 'Soms trek ik me terug terwijl ik eigenlijk dichtbij wil zijn'",
+        "Als u de drang voelt om u terug te trekken, zeg dat dan en spreek een inchecktijd af",
+        "Zoek steun van een therapeut of hulpverlener als oude ervaringen zich blijven herhalen"
+      ]
+    }
+  }
+}

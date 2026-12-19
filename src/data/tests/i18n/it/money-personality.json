@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test della personalità monetaria",
+  "navTitle": "Personalità monetaria",
+  "tagline": "Comprendi come prendi realmente le decisioni di spesa",
+  "metaDescription": "Test gratuito della personalità monetaria di 20 domande. Scopri se sei un risparmiatore, uno spendaccione, un pianificatore o un donatore, quindi sblocca la tua guida completa alle abitudini monetarie per $ 5,90.",
+  "resultLabel": "La tua personalità monetaria",
+  "resultMeta": "Una delle quattro abitudini monetarie",
+  "barsTitle": "Le tue quattro abitudini monetarie",
+  "disclaimer": "Questo rapporto è una guida di auto-riflessione sulle abitudini monetarie e sulla personalità. Non si tratta di consulenza finanziaria, fiscale o di investimento. Per importanti decisioni finanziarie, parla con un professionista qualificato.",
+  "locked": [
+    "La tua principale personalità monetaria e cosa la guida",
+    "I trigger di spesa di cui è più probabile che ti innamori",
+    "Una semplice abitudine che si adatta al tuo stile (non una lezione sul budget)",
+    "Come si manifesta il tuo stile con il partner o la famiglia",
+    "Un PDF pulito che puoi conservare"
+  ],
+  "intro": [
+    "Perché alcune persone si sentono a disagio se il conto di risparmio non è pieno, mentre altri spendono volentieri per le persone che li circondano? Questo test di 20 domande esamina quattro abitudini monetarie: risparmio prudente, spesa spontanea, pianificazione e donazione.",
+    "Visualizza gratuitamente la tua personalità monetaria primaria. Sblocca la tua guida completa per $ 5,90 per comprendere i tuoi fattori scatenanti, un'abitudine che si adatta al tuo stile e come le tue abitudini si manifestano nelle relazioni."
+  ],
+  "highlights": [
+    "Risparmiatore cauto: sicurezza, ammortizzazione e controllo di ogni deflusso",
+    "Spendere spontaneo: divertiti adesso e acquista d'impulso",
+    "Pianificatore: budget, obiettivi e sapere dove vanno i soldi",
+    "Donatore generoso: curare gli amici e aiutare le persone che ami"
+  ],
+  "faq": [
+    {
+      "q": "Fornisce consigli sugli investimenti?",
+      "a": "No. Descrive solo le abitudini monetarie e la personalità. Non si tratta di consulenza finanziaria, fiscale o di investimento."
+    },
+    {
+      "q": "Cosa è gratuito e cosa è a pagamento?",
+      "a": "Gratuito: la tua personalità monetaria principale e quattro barre del punteggio. A pagamento ($ 5,90, una volta): la guida completa con i tuoi fattori scatenanti, un'abitudine che si adatta al tuo stile e suggerimenti sulle relazioni."
+    },
+    {
+      "q": "Le coppie possono prenderlo insieme?",
+      "a": "Sì, confrontare le personalità monetarie è uno dei modi più utili per utilizzare questo test. Prendilo separatamente e confronta gli appunti."
+    },
+    {
+      "q": "Ho bisogno di un account o di un'e-mail?",
+      "a": "Nessun account necessario. Le tue risposte sono collegate a un collegamento di segnalazione privato e il pagamento è gestito da Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Risparmiatore prudente"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spendere spontaneo"
+    },
+    {
+      "key": "planner",
+      "name": "Pianificatore"
+    },
+    {
+      "key": "giver",
+      "name": "Donatore generoso"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Mi sento in ansia quando il mio conto di risparmio è inferiore al solito."
+    },
+    {
+      "id": "s2",
+      "text": "Mi piace avere un cuscino di soldi per le emergenze."
+    },
+    {
+      "id": "s3",
+      "text": "Confronto attentamente i prezzi prima di acquistare qualcosa."
+    },
+    {
+      "id": "s4",
+      "text": "Preferisco risparmiare per il futuro piuttosto che spendere adesso."
+    },
+    {
+      "id": "s5",
+      "text": "Tengo d'occhio ciò che lascia il mio conto bancario ogni mese."
+    },
+    {
+      "id": "p1",
+      "text": "Spesso compro qualcosa d'impulso solo perché mi fa sentire bene."
+    },
+    {
+      "id": "p2",
+      "text": "Mi piace coccolarmi senza pianificare in anticipo."
+    },
+    {
+      "id": "p3",
+      "text": "Preferirei spendere in esperienze adesso piuttosto che risparmiare per dopo."
+    },
+    {
+      "id": "p4",
+      "text": "Per me è difficile resistere ai saldi e alle offerte limitate."
+    },
+    {
+      "id": "p5",
+      "text": "A volte spendo più del previsto per una serata fuori o un viaggio."
+    },
+    {
+      "id": "l1",
+      "text": "So più o meno dove vanno i miei soldi ogni mese."
+    },
+    {
+      "id": "l2",
+      "text": "Imposto obiettivi di risparmio e monitoro i miei progressi."
+    },
+    {
+      "id": "l3",
+      "text": "Pianifico in anticipo i grandi acquisti."
+    },
+    {
+      "id": "l4",
+      "text": "Mi piace avere un budget scritto."
+    },
+    {
+      "id": "l5",
+      "text": "Rivedo le mie spese almeno una volta al mese."
+    },
+    {
+      "id": "g1",
+      "text": "Mi piace pagare per amici o familiari quando posso."
+    },
+    {
+      "id": "g2",
+      "text": "Faccio spesso regali un po' costosi per l'occasione."
+    },
+    {
+      "id": "g3",
+      "text": "Trovo difficile non aiutare quando qualcuno a cui tengo ha bisogno di soldi."
+    },
+    {
+      "id": "g4",
+      "text": "Mi sento bene quando posso trattare le persone intorno a me."
+    },
+    {
+      "id": "g5",
+      "text": "A volte presto soldi a persone che conosco."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Risparmiatore prudente",
+      "tagline": "Dormi meglio quando la rete di sicurezza è piena.",
+      "summary": "Ti senti a disagio quando il margine è scarso e ti senti sollevato quando i risparmi crescono. Controlli i prezzi, pesi gli acquisti e vuoi sapere che il domani è coperto.",
+      "strengths": [
+        "Disciplinato nella spesa quotidiana",
+        "Bravo a prepararsi alle sorprese",
+        "Raramente influenzato dagli acquisti d'impulso"
+      ],
+      "growth": [
+        "Potresti sentirti in colpa anche per piccoli dolcetti",
+        "L’ansia può farti trattenere troppo forte",
+        "Risparmiare senza il permesso di divertirsi può sembrare senza gioia"
+      ],
+      "relationships": "Dimostri cura essendo responsabile. Parla apertamente della tua preoccupazione in modo che il tuo partner non la interpreti come un controllo.",
+      "tips": [
+        "Metti da parte ogni mese un piccolo importo di spesa \"senza sensi di colpa\".",
+        "Scrivi una cosa per cui stai risparmiando e perché",
+        "Controlla il tuo buffer mensilmente in modo da poter smettere di controllare quotidianamente"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spendere spontaneo",
+      "tagline": "Credi che la vita sia fatta per essere vissuta, proprio adesso.",
+      "summary": "Ti piace spendere in esperienze, prelibatezze e nelle persone che ami. Offerte e impulsi ti prendono facilmente, e il pentimento a volte arriva con l'estratto conto.",
+      "strengths": [
+        "Generoso con le esperienze e i bei momenti",
+        "Si affretta a dire sì alle opportunità",
+        "Ti godi la vita in questo momento"
+      ],
+      "growth": [
+        "Gli acquisti d’impulso si sommano più velocemente di quanto ti aspetti",
+        "Futuro: anche tu vorresti un voto",
+        "Le emozioni possono guidare più decisioni di quanto si noti"
+      ],
+      "relationships": "Porti divertimento e spontaneità. Concordate un piccolo importo \"senza fare domande\" in modo che entrambi vi sentiate rispettati.",
+      "tips": [
+        "Attendi 48 ore prima di qualsiasi acquisto non essenziale superiore a un importo stabilito",
+        "Sposta un piccolo importo automatico nel risparmio il giorno dello stipendio",
+        "Nota cosa provavi prima del tuo ultimo acquisto d'impulso"
+      ]
+    },
+    "planner": {
+      "name": "Il pianificatore",
+      "tagline": "Ti piace sapere dove va a finire ogni dollaro.",
+      "summary": "Stabilisci obiettivi, tieni traccia delle spese e pianifichi grandi acquisti in anticipo. Ti senti calmo quando i numeri sono chiari e a disagio quando le cose sono vaghe.",
+      "strengths": [
+        "Organizzato e orientato agli obiettivi",
+        "Bravo a pensare a lungo termine",
+        "Calma nelle decisioni finanziarie"
+      ],
+      "growth": [
+        "Potresti ottimizzare eccessivamente le piccole cose",
+        "Le sorprese possono renderti ansioso",
+        "È difficile attenersi a un piano troppo serrato"
+      ],
+      "relationships": "Sei un partner stabile. Fai spazio agli obiettivi condivisi piuttosto che solo al tuo piano.",
+      "tips": [
+        "Lascia una piccola linea \"flessibile\" nel tuo budget per le sorprese",
+        "Rivedi il tuo piano mensilmente anziché quotidianamente",
+        "Condividi un obiettivo finanziario con qualcuno vicino a te"
+      ]
+    },
+    "giver": {
+      "name": "Donatore generoso",
+      "tagline": "Ti senti meglio quando ci prendiamo cura delle persone intorno a te.",
+      "summary": "Ti piace pagare per gli altri, fare regali premurosi e aiutare gli amici bisognosi. A volte la tua generosità va oltre le aspettative del tuo portafoglio.",
+      "strengths": [
+        "Generoso e premuroso",
+        "Le persone intorno a te si sentono curate",
+        "Dai valore alle relazioni piuttosto che alle cose"
+      ],
+      "growth": [
+        "Dire sì a tutti costa più dei soldi",
+        "Puoi donare il denaro di cui avevi bisogno tu stesso",
+        "Meriti la stessa gentilezza che dai"
+      ],
+      "relationships": "Sei un partner caloroso. Parla di dare i budget in anticipo in modo che la generosità non si trasformi mai in risentimento.",
+      "tips": [
+        "Stabilisci un importo di donazione mensile e rimani al suo interno",
+        "Concedere tempo anziché denaro quando il budget è limitato",
+        "Lascia che qualcuno ti tratti una volta ogni tanto"
+      ]
+    }
+  }
+}

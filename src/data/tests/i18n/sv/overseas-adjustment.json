@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Utlandsjusteringstest",
+  "navTitle": "Utomlands justering",
+  "tagline": "Se hur väl du kommer in i livet utomlands",
+  "metaDescription": "Gratis 30-frågor utomlands anpassningstest för studenter, expats och nya invandrare. Kontrollera din sociala, praktiska och emotionella passform och lås sedan upp råd för $7,90.",
+  "resultLabel": "Din justeringsnivå",
+  "resultMeta": "Bygger på tillhörighet, vardagsförtroende och känslomässig balans",
+  "barsTitle": "Dina tre poäng",
+  "disclaimer": "Denna rapport är en självreflektionsguide för personer som bor, studerar eller arbetar utomlands. Det är inte en diagnos för psykisk hälsa. Om du känner dig ständigt låg, orolig eller osäker, vänligen kontakta en kvalificerad professionell eller lokal supporttjänst.",
+  "locked": [
+    "Var du bosätter dig - och var friktionen finns",
+    "Vad dina tre poäng betyder för ditt dagliga liv utomlands",
+    "Praktiska steg för vänner, språk och vardagsförtroende",
+    "Hur man klarar hemlängtan och ensamma veckor",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Att bo utomlands är spännande och utmattande på samma gång. Detta test med 30 frågor tittar på tre delar av att bosätta sig: hur kopplad du känner dig till människor här, hur säker du är i vardagen och hur balanserade dina känslor är.",
+    "Du får din totala justeringsnivå gratis. Lås upp hela guiden för $7,90 för att se var friktionen är och vad du ska göra åt det - oavsett om du är en internationell student, en expat eller en ny invandrare."
+  ],
+  "highlights": [
+    "Social tillhörighet — vänner, gemenskap och att känna sig hemma med människor",
+    "Vardagsförtroende — språk, ärenden, system och dagliga rutiner",
+    "Känslomässig balans — humör, hemlängtan, ork och hopp",
+    "En övergripande anpassningsnivå från \"fortfarande hitta dina fötter\" till \"fast\""
+  ],
+  "faq": [
+    {
+      "q": "Vem är detta test till för?",
+      "a": "Internationella studenter, personer på arbetsuppgifter, nya invandrare och alla som har flyttat till ett nytt land de senaste åren."
+    },
+    {
+      "q": "Är det normalt att känna sig ensam utomlands?",
+      "a": "Mycket. De flesta har ensamma eller frustrerande veckor när de flyttar utomlands. Ett lågt betyg är inte ett misslyckande – det visar var stöd eller ett nytt tillvägagångssätt skulle hjälpa mest."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din totala justeringsnivå och dina tre poängstaplar. Betalt ($7,90, en gång): den fullständiga guiden med vad dina poäng betyder, praktiska steg och hanteringstips."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Social tillhörighet"
+    },
+    {
+      "key": "practical",
+      "name": "Vardagsförtroende"
+    },
+    {
+      "key": "emotional",
+      "name": "Känslomässig balans"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Jag har minst en person här som jag kan ringa om jag behövde hjälp."
+    },
+    {
+      "id": "b2",
+      "text": "Jag vet hur man deltar i sociala sammankomster här utan att känna mig malplacerad."
+    },
+    {
+      "id": "b3",
+      "text": "Jag känner mig som en del av en gemenskap i min nuvarande stad."
+    },
+    {
+      "id": "b4",
+      "text": "Jag tycker att det är lätt att starta konversationer med lokalbefolkningen."
+    },
+    {
+      "id": "b5",
+      "text": "Jag känner mig bekväm med att bjuda ut någon på en kaffe eller en måltid."
+    },
+    {
+      "id": "b6",
+      "text": "Jag har människor som jag kan fira goda nyheter med."
+    },
+    {
+      "id": "b7",
+      "text": "Jag känner mig malplacerad i sociala situationer här."
+    },
+    {
+      "id": "b8",
+      "text": "Jag känner mig ofta som en utomstående som tittar in."
+    },
+    {
+      "id": "b9",
+      "text": "Jag vet var man kan träffa människor som delar mina intressen här."
+    },
+    {
+      "id": "b10",
+      "text": "Jag kan vara mig själv runt människor här."
+    },
+    {
+      "id": "p1",
+      "text": "Jag klarar vardagsärenden här utan att känna mig vilse."
+    },
+    {
+      "id": "p2",
+      "text": "Jag förstår hur lokala system fungerar — transport, bank, hälsovård, bostäder."
+    },
+    {
+      "id": "p3",
+      "text": "Jag känner mig säker på att använda det lokala språket i dagliga situationer."
+    },
+    {
+      "id": "p4",
+      "text": "När något går fel - en räkning, ett möte, ett formulär - vet jag vem jag ska fråga eller vart jag ska vända mig."
+    },
+    {
+      "id": "p5",
+      "text": "Jag har min grundläggande rutin här sorterad: mat, transport och hem."
+    },
+    {
+      "id": "p6",
+      "text": "Jag kan hitta den information jag behöver på det lokala språket utan mycket stress."
+    },
+    {
+      "id": "p7",
+      "text": "Det dagliga pappersarbetet här får mig att känna mig hjälplös."
+    },
+    {
+      "id": "p8",
+      "text": "Jag undviker situationer där jag måste tala det lokala språket."
+    },
+    {
+      "id": "p9",
+      "text": "Jag vet vilka butiker, tjänster och appar som fungerar bäst för vardagen här."
+    },
+    {
+      "id": "p10",
+      "text": "Jag känner att jag har kontroll över min vardag här."
+    },
+    {
+      "id": "e1",
+      "text": "Jag känner mig trygg i mitt nya liv här."
+    },
+    {
+      "id": "e2",
+      "text": "Jag kan njuta av mitt liv här även när jag saknar hem."
+    },
+    {
+      "id": "e3",
+      "text": "Mitt humör är för det mesta stabilt från vecka till vecka."
+    },
+    {
+      "id": "e4",
+      "text": "Jag har hälsosamma sätt att klara mig när jag känner hemlängtan."
+    },
+    {
+      "id": "e5",
+      "text": "Jag känner mig ensam för det mesta här."
+    },
+    {
+      "id": "e6",
+      "text": "Saknaden av mina gamla vänner och familj hindrar mig från att bygga ett liv här."
+    },
+    {
+      "id": "e7",
+      "text": "Jag oroar mig ofta för att jag aldrig riktigt kommer att passa in här."
+    },
+    {
+      "id": "e8",
+      "text": "Jag kan prata med någon när det känns jobbigt."
+    },
+    {
+      "id": "e9",
+      "text": "Jag sover och vilar bra de flesta veckorna."
+    },
+    {
+      "id": "e10",
+      "text": "Jag känner mig hoppfull om mitt liv här."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Avgjorde",
+      "tagline": "Du har byggt ett liv här som mest fungerar.",
+      "summary": "Du känner dig hemma i din vardag, du har människor du kan lita på och du klarar de svårare veckorna utan att tappa fotfästet.",
+      "strengths": [
+        "Starka vardagsrutiner och lokalt kunnande",
+        "Ett supportnätverk du kan luta dig mot",
+        "Hälsosamma sätt att hantera hemlängtan"
+      ],
+      "growth": [
+        "Fortsätt investera i vänskap – de behöver fortfarande underhåll",
+        "Håll utkik efter det \"andra doppet\" när det nya tar slut",
+        "Gör plats för människor som är nyare än dig"
+      ],
+      "relationships": "Du är på ett bra ställe att bygga djupare lokala vänskaper. Fortsätt att säga ja till inbjudningar och ta det första steget också.",
+      "tips": [
+        "Schemalägg en social plan i veckan",
+        "Håll en lokal tradition och en hemifrån",
+        "Kolla in någon som flyttat hit mer nyligen än du"
+      ]
+    },
+    "moderate": {
+      "name": "Att bosätta sig",
+      "tagline": "Du hittar dina fötter — vissa delar känns lätta, andra kräver fortfarande ansträngning.",
+      "summary": "Du har bra dagar och jobbiga dagar. Delar av livet här känns redan normalt, medan andra områden – vänner, språk eller pappersarbete – fortfarande känns som jobb.",
+      "strengths": [
+        "Du anpassar dig och fortsätter att dyka upp",
+        "Du vet redan vad som är svårt och vad som fungerar",
+        "Du har gjort framsteg sedan du kom"
+      ],
+      "growth": [
+        "Ensamma eller frustrerande veckor är normala – de är inte ett bevis på att du misslyckas",
+        "Inrikta dig på det område som dränerar dig mest",
+        "Vänta inte tills du känner dig redo att nå ut"
+      ],
+      "relationships": "Du kanske redan har en liten cirkel. Prova en lågtrycksaktivitet den här månaden (en klass, en hobbygrupp, ett volontärskifte) för att träffa människor med gemensamma intressen.",
+      "tips": [
+        "Välj det lägsta av dina tre poäng och gör en liten åtgärd den här veckan",
+        "Boka en sak du ser fram emot i kalendern",
+        "Berätta för en person där hemma hur du verkligen mår"
+      ]
+    },
+    "low": {
+      "name": "Hittar fortfarande dina fötter",
+      "tagline": "Livet här känns jobbigt just nu - och det är vanligare än vad folk erkänner.",
+      "summary": "Vardagliga sysslor, att få vänner eller ditt humör kan kännas som en kamp för tillfället. Många människor når det här stadiet efter att ha flyttat utomlands - det betyder inte att du gjorde fel.",
+      "strengths": [
+        "Du är ärlig om hur det går",
+        "Du bär mycket på en gång och går fortfarande",
+        "Små förändringar kan göra större skillnad än du tror"
+      ],
+      "growth": [
+        "Isolering gör att allt känns värre - anslutning är första prioritet",
+        "Dela upp stora problem i ett litet steg i taget",
+        "Överväg professionellt stöd eller gemenskapsstöd tidigt, inte bara när saker och ting blir värre"
+      ],
+      "relationships": "Börja med en person: en klasskamrat, en kollega, en granne eller en onlinegemenskap från ditt hemland. Ett samtal i veckan räcker för att börja.",
+      "tips": [
+        "Välj det minsta möjliga steget: ett meddelande, en promenad, en tid",
+        "Be om hjälp från en studenttjänst, bygdegård eller lokal hjälptelefon",
+        "Om du känner dig ihållande låg eller osäker, kontakta en läkare eller psykiatriker"
+      ]
+    }
+  }
+}

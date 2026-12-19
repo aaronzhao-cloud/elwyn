@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Test d'adéquation à la carrière",
+  "navTitle": "Adaptation à la carrière",
+  "tagline": "Trouvez la carrière qui vous correspond réellement",
+  "metaDescription": "Test d'adéquation de carrière gratuit de 56 questions utilisant la personnalité des Big Five et les intérêts RIASEC. Consultez gratuitement votre meilleur match de carrière ; débloquez le rapport complet pour 9,90 $.",
+  "resultLabel": "Votre meilleur match",
+  "resultMeta": "Code Hollande (intérêts)",
+  "barsTitle": "Vos scores",
+  "disclaimer": "Ce rapport est un outil d’autoréflexion construit à partir de vos propres réponses. Il ne s’agit pas d’un diagnostic psychologique et un score de correspondance n’est pas une promesse de réussite professionnelle.",
+  "locked": [
+    "Top 3 des correspondances de rôle en détail",
+    "Vos forces et lacunes pour chaque rôle",
+    "Un plan d'action sur 90 jours",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Devriez-vous changer d’emploi ou rester ? Le Career Fit Test combine un profil de personnalité Big Five avec une évaluation des intérêts RIASEC pour montrer quels types de travail correspondent à la façon dont vous aimez réellement penser et travailler.",
+    "Vous répondez à 56 questions rapides, consultez gratuitement votre meilleure carrière et pouvez débloquer le rapport complet avec vos 3 principaux rôles, les lacunes à combler et un plan d'action de 90 jours pour 9,90 $ – une fois, sans abonnement."
+  ],
+  "highlights": [
+    "Personnalité : ouverture d'esprit, conscience, extraversion, agrément et réactivité émotionnelle, issus des éléments IPIP Big Five du domaine public",
+    "Intérêts : six domaines RIASEC – Réaliste, Investigateur, Artistique, Social, Entreprenant et Conventionnel",
+    "Faites correspondre les scores pour 26 rôles dans les domaines de la technologie, de la santé, de l'éducation, des affaires, du droit et du travail créatif.",
+    "Un code Hollande (trois lettres) et votre rôle principal gratuit"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce un véritable test psychologique ?",
+      "a": "Il utilise des éléments IPIP Big Five du domaine public et un modèle de correspondance simple inspiré du cadre RIASEC. Il s’agit d’un outil d’autoréflexion, et non d’une évaluation clinique ou d’une garantie d’emploi."
+    },
+    {
+      "q": "Combien de temps cela prend-il?",
+      "a": "Environ 8 minutes. 56 questions, une par écran, et vous pouvez y revenir à tout moment."
+    },
+    {
+      "q": "Les mêmes questions sont-elles posées à chaque fois ?",
+      "a": "Non. Chaque visite dessine un nouvel ensemble d'éléments de personnalité et d'intérêt et mélange l'ordre, de sorte que le test reste à jour si vous le repassez."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : vos barres de score, votre code Hollande et votre meilleur match en carrière. Payant (9,90 $, une fois) : les 3 principaux rôles en détail, les lacunes et un plan de 90 jours."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé. Le paiement est géré par Creem."
+    },
+    {
+      "q": "Puis-je obtenir un remboursement ?",
+      "a": "Si le rapport ne se charge pas ou si quelque chose est cassé, contactez support@elwyn.app et nous y remédierons. Consultez la page Conditions pour plus de détails."
+    }
+  ]
+}

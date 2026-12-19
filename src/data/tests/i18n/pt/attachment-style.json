@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Teste de estilo de anexo",
+  "navTitle": "Estilo de anexo",
+  "tagline": "Entenda como você se relaciona em relacionamentos íntimos",
+  "metaDescription": "Teste gratuito de estilo de apego com 30 perguntas para casais, namoro e amizades. Veja seu padrão de segurança, ansiedade, evitação ou medo e desbloqueie o guia completo por US$ 6,99.",
+  "resultLabel": "Seu estilo de apego",
+  "resultMeta": "Baseado na ansiedade e evitação de proximidade",
+  "barsTitle": "Suas duas pontuações",
+  "disclaimer": "Este relatório é um guia de autorreflexão, não um diagnóstico ou um substituto para a terapia. Se um relacionamento parecer inseguro ou você se sentir sobrecarregado, procure um profissional qualificado.",
+  "locked": [
+    "Como é o seu estilo de apego nos momentos do dia a dia",
+    "O que você faz quando a proximidade ou distância parece difícil",
+    "Como você aparece em namoros, casais e amizades íntimas",
+    "Passos práticos para se sentir mais seguro",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "A maneira como você se conecta com pessoas próximas a você influencia muito: como você reage a uma resposta tardia, com que rapidez você confia e o que você faz quando um relacionamento fica difícil. Este teste de 30 perguntas mede duas coisas: o quanto você se preocupa com a proximidade e o quanto evita apoiar-se nos outros.",
+    "Juntas, as duas pontuações colocam você em um dos quatro padrões de apego – seguro, ansioso, evitativo ou medroso. Veja seu padrão gratuitamente e desbloqueie o guia completo por US$ 6,99."
+  ],
+  "highlights": [
+    "Ansiedade de apego: o quanto você se preocupa em perder proximidade e aprovação",
+    "Evitar o apego: o quanto você acha difícil depender dos outros",
+    "Seu estilo: Seguro, Ansioso, Evitativo ou Medo-evitativo",
+    "Como suas duas pontuações se combinam para moldar os relacionamentos íntimos do dia a dia"
+  ],
+  "faq": [
+    {
+      "q": "Isso é adequado para casais?",
+      "a": "Sim. Foi escrito para relacionamentos íntimos em geral – namoro, casais de longa data e amizades íntimas. Você pode fazer isso sozinho; comparar os resultados com um parceiro é opcional."
+    },
+    {
+      "q": "Este é um teste clínico ou diagnóstico?",
+      "a": "Não. Ele é inspirado na pesquisa de apego e escrito para a autorreflexão cotidiana. Não diagnostica nada e não substitui um terapeuta."
+    },
+    {
+      "q": "Meu estilo de apego pode mudar?",
+      "a": "Sim. Os padrões de apego são aprendidos e podem mudar com novas experiências, relacionamentos e esforços – seu resultado é um instantâneo do agora, não uma sentença de prisão perpétua."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Gratuito: seu estilo de fixação e suas duas barras de pontuação. Pago (US$ 6,99, uma vez): o guia completo com padrões, impacto no relacionamento e etapas práticas."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Ansiedade de proximidade"
+    },
+    {
+      "key": "avoidance",
+      "name": "Evitar proximidade"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Preocupo-me que as pessoas de quem gosto não se importem comigo tanto quanto eu me importo com elas."
+    },
+    {
+      "id": "a2",
+      "text": "Muitas vezes preciso ter certeza de que meu parceiro ou amigos próximos ainda me querem por perto."
+    },
+    {
+      "id": "a3",
+      "text": "Fico ansioso quando alguém que amo demora muito para responder."
+    },
+    {
+      "id": "a4",
+      "text": "Às vezes temo que as pessoas próximas a mim vão embora."
+    },
+    {
+      "id": "a5",
+      "text": "Percebo pequenas mudanças no tom de alguém e me preocupo com a possibilidade de algo estar errado."
+    },
+    {
+      "id": "a6",
+      "text": "Quando os planos mudam num curto espaço de tempo, fico preocupado que a outra pessoa esteja me evitando."
+    },
+    {
+      "id": "a7",
+      "text": "Acho difícil me acalmar depois de um desentendimento com alguém próximo."
+    },
+    {
+      "id": "a8",
+      "text": "Penso em maneiras de evitar que as pessoas percam o interesse em mim."
+    },
+    {
+      "id": "a9",
+      "text": "Posso me sentir especialmente carente quando estou sob estresse."
+    },
+    {
+      "id": "a10",
+      "text": "Eu me preocupo por ser demais para as pessoas aguentarem."
+    },
+    {
+      "id": "a11",
+      "text": "Raramente me preocupo se as pessoas próximas a mim realmente se importam."
+    },
+    {
+      "id": "a12",
+      "text": "Quando alguém está quieto, geralmente presumo que esteja apenas ocupado."
+    },
+    {
+      "id": "a13",
+      "text": "Fico calmo quando tenho que esperar um pouco pela resposta de um amigo ou parceiro."
+    },
+    {
+      "id": "a14",
+      "text": "Preciso de sinais frequentes de afeto para me sentir seguro."
+    },
+    {
+      "id": "a15",
+      "text": "Às vezes testo se alguém ainda se importa, retirando-me ou pedindo provas."
+    },
+    {
+      "id": "v1",
+      "text": "Prefiro não depender de ninguém, mesmo das pessoas que amo."
+    },
+    {
+      "id": "v2",
+      "text": "Quando as coisas ficam muito próximas, sinto vontade de recuar."
+    },
+    {
+      "id": "v3",
+      "text": "É difícil para mim falar sobre meus sentimentos com pessoas próximas a mim."
+    },
+    {
+      "id": "v4",
+      "text": "Gosto de manter meus assuntos pessoais para mim."
+    },
+    {
+      "id": "v5",
+      "text": "Se alguém pede mais proximidade do que eu quero, fico desconfortável."
+    },
+    {
+      "id": "v6",
+      "text": "Prefiro lidar com os problemas sozinho do que confiar em outra pessoa."
+    },
+    {
+      "id": "v7",
+      "text": "Evito ser o primeiro a dizer 'estou com saudades' ou 'preciso de você'."
+    },
+    {
+      "id": "v8",
+      "text": "Sinto-me desconfortável quando um relacionamento se torna muito sério muito rapidamente."
+    },
+    {
+      "id": "v9",
+      "text": "Quando estou magoado, eu me afasto em vez de conversar sobre o assunto."
+    },
+    {
+      "id": "v10",
+      "text": "Eu mantenho as pessoas à distância para não me machucar."
+    },
+    {
+      "id": "v11",
+      "text": "Acho fácil confiar em pessoas próximas a mim."
+    },
+    {
+      "id": "v12",
+      "text": "Sinto-me confortável em compartilhar minhas preocupações com um parceiro ou amigo próximo."
+    },
+    {
+      "id": "v13",
+      "text": "Quando preciso de apoio, estendo a mão sem muita hesitação."
+    },
+    {
+      "id": "v14",
+      "text": "Afastei-me de relacionamentos que precisavam de mais proximidade emocional."
+    },
+    {
+      "id": "v15",
+      "text": "Sinto-me seguro em ser aberto sobre como me sinto com as pessoas que amo."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Seguro",
+      "tagline": "Confortável com proximidade e com espaço.",
+      "summary": "Você acha bastante fácil confiar nas pessoas e pedir o que precisa. Você pode estar próximo sem se perder e passar um tempo separados sem se preocupar se o relacionamento está acabando.",
+      "strengths": [
+        "Você comunica as necessidades diretamente, em vez de sugerir",
+        "Você pode lidar com desentendimentos sem entrar em pânico ou desligar",
+        "Você dá e aceita apoio sem marcar pontos"
+      ],
+      "growth": [
+        "Não presuma que todos acham a proximidade tão fácil quanto você",
+        "Cuidado com o excesso de parceiros que não estão prontos para encontrá-lo no meio do caminho",
+        "Continue fazendo check-in – seguro não significa que nada precise de reparos"
+      ],
+      "relationships": "Você constrói confiança por meio da consistência e repara rapidamente após o conflito. Muitas vezes você é a âncora calma de um relacionamento.",
+      "tips": [
+        "Pergunte ao seu parceiro o que o faz se sentir seguro, em vez de adivinhar",
+        "Cite uma pequena necessidade desta semana antes que se transforme em uma reclamação maior",
+        "Mantenha suas próprias amizades e interesses vivos ao lado de seu relacionamento"
+      ]
+    },
+    "anxious": {
+      "name": "Ansioso",
+      "tagline": "Você se preocupa profundamente e se preocupa em perder a proximidade.",
+      "summary": "Você sente as coisas fortemente em relacionamentos íntimos e percebe pequenas mudanças rapidamente. Quando alguém se afasta ou fica quieto, sua mente preenche a lacuna com preocupação – e você pode estender a mão mais, pedir garantias ou sentir dificuldade em se acalmar.",
+      "strengths": [
+        "Profundamente investido e atento ao relacionamento",
+        "Rápido para perceber quando algo está errado",
+        "Generoso com carinho e esforço"
+      ],
+      "growth": [
+        "Pequenos silêncios nem sempre são um sinal de alerta",
+        "A busca por garantias pode afastar as pessoas se se tornar um teste",
+        "Seu valor não é decidido pelo humor de outra pessoa"
+      ],
+      "relationships": "Você quer se sentir escolhido e aparece plenamente quando isso acontece. A comunicação clara e regular sobre as necessidades ajuda você a resolver muito mais do que dicas ou testes.",
+      "tips": [
+        "Antes de reagir a uma resposta lenta, espere 20 minutos e faça algo que chame sua atenção",
+        "Peça diretamente o que você precisa (“Uma mensagem rápida me ajuda a resolver”) em vez de testar",
+        "Quando você sentir vontade de se retirar ou perseguir, anote o sentimento primeiro"
+      ]
+    },
+    "avoidant": {
+      "name": "Evitante",
+      "tagline": "Você valoriza a independência e mantém os sentimentos sob controle.",
+      "summary": "Você está acostumado a lidar com as coisas sozinho e se sente mais confortável quando tem espaço para respirar. Quando um relacionamento pede mais proximidade ou emoção, seu instinto é recuar em vez de se inclinar.",
+      "strengths": [
+        "Calmo e capaz sob pressão",
+        "Respeito pela independência das outras pessoas",
+        "Resolve problemas sem criar drama"
+      ],
+      "growth": [
+        "Afastar-se pode parecer que você não se importa",
+        "Expressar sentimentos é uma habilidade – fica mais fácil com a prática",
+        "Independência não é o mesmo que nunca precisar de ninguém"
+      ],
+      "relationships": "Você demonstra cuidado por meio de confiabilidade e ajuda prática. Deixar as pessoas entrarem um pouco - começando com pequenos sentimentos - cria a proximidade que você pode desejar silenciosamente.",
+      "tips": [
+        "Compartilhe um sentimento honesto por dia com alguém em quem você confia",
+        "Quando você quiser espaço, diga 'Preciso de uma hora, não estou chateado' em vez de apenas ficar quieto",
+        "Observe a vontade de recuar e ficar na sala por mais um minuto"
+      ]
+    },
+    "fearful": {
+      "name": "Medroso-evitativo",
+      "tagline": "Você deseja proximidade e sente necessidade de se proteger ao mesmo tempo.",
+      "summary": "Você anseia por uma conexão profunda, mas quando ela se aproxima você sente uma forte atração para se proteger. Isso pode parecer como chegar quente e depois recuar - querendo garantias e depois achando difícil confiar nela.",
+      "strengths": [
+        "Profundamente atencioso e sensível com os outros",
+        "Forte consciência de que algo parece errado",
+        "Capaz de crescimento real quando você se sentir seguro"
+      ],
+      "growth": [
+        "O push-pull pode ser confuso para você e para as pessoas próximas a você",
+        "Vale a pena desacelerar a confiança rápida seguida de uma distância repentina",
+        "Mágoas antigas podem falar mais alto que o momento presente"
+      ],
+      "relationships": "Você se sai melhor com pessoas pacientes e previsíveis e acordos claros. Falar sobre seu padrão push-pull em voz alta diminui um pouco seu poder.",
+      "tips": [
+        "Diga a alguém em quem você confia: 'Às vezes eu me afasto quando na verdade quero estar perto'",
+        "Quando você sentir vontade de se retirar, diga isso e combine um horário de check-in",
+        "Obtenha apoio de um terapeuta ou conselheiro se experiências antigas continuarem se repetindo"
+      ]
+    }
+  }
+}

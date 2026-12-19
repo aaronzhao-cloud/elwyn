@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Honest Self-Tests with Free Results",
+    "siteDescription": "Free self-assessments: career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout check, overseas adjustment and money personality. See your result free; full reports are one-time payments.",
+    "testsIndexTitle": "All Tests — Free Self-Assessments",
+    "testsIndexDescription": "Free self-assessments with honest results: career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout check, overseas adjustment and money personality.",
+    "testTitle": "{title} — Free, Honest, No Sign-up",
+    "quizTitle": "{title} — Free Test",
+    "reportTitle": "Your Report",
+    "reportDescription": "Your personalised Elwyn report."
+  },
+  "nav": {
+    "home": "Home",
+    "tests": "Tests",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "cta": "Take a free test",
+    "language": "Language"
+  },
+  "footer": {
+    "tests": "Tests",
+    "elwyn": "Elwyn",
+    "company": "Company",
+    "allTests": "All tests",
+    "careerFit": "Career fit test",
+    "type16": "16 personality types",
+    "attachment": "Attachment style",
+    "money": "Money personality",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "guides": "Guides",
+    "shouldIChangeJobs": "Should I change jobs?",
+    "whatCareerFitsMe": "What career fits me?",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "© {year} Elwyn. All rights reserved."
+  },
+  "common": {
+    "startFree": "Start free",
+    "details": "Details",
+    "allTests": "All tests",
+    "retake": "Retake the test",
+    "downloadPdf": "Download PDF",
+    "aboutTest": "← About this test",
+    "questionsLine": "{n} questions · {min} min · {price} full report",
+    "testsIndexQuestionsLine": "{n} questions · {min} min · free result · {price} full report",
+    "questionCount": "{n} questions",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Free results · No sign-up",
+    "heroTagline": "Self-assessments",
+    "heroTitleA": "Know yourself a little better.",
+    "heroTitleB": "See your result free.",
+    "heroSubtitle": "Nine quick self-assessments — from career fit and personality type to attachment style, communication, money habits and burnout. Answer honestly, see your result free, and unlock the full report only if you want the detail.",
+    "browseAll": "Browse all tests",
+    "careerFit": "Career fit test",
+    "noteTitle": "Honest by design:",
+    "noteDesc": "No account needed. Each test takes 3–8 minutes. These are self-reflection tools, not medical, psychological or financial advice.",
+    "testsEyebrow": "Tests",
+    "testsHeading": "Pick a test",
+    "testsIntro": "Every test gives you a free result. The full report is a one-time payment — no subscription.",
+    "whyTagline": "Why Elwyn",
+    "whyTitle": "Results you can actually use",
+    "whySubtitle": "No four-letter horoscope talk. Plain answers, honest limits, and something to try this week.",
+    "features": [
+      {
+        "title": "Free result first",
+        "description": "You see your type, level or main match before paying anything. No email gate to see the free part."
+      },
+      {
+        "title": "Plain language, no jargon",
+        "description": "Scores are explained in everyday words, with practical next steps — not walls of psychology terms."
+      },
+      {
+        "title": "One-time price, no subscription",
+        "description": "Full reports cost $5.90–$9.90 once. No account, no recurring charge, keep it as a PDF."
+      },
+      {
+        "title": "Honest about limits",
+        "description": "We say clearly what each result is and is not. No clinical diagnoses, no investment advice, no overclaiming."
+      }
+    ],
+    "stepsTagline": "How it works",
+    "stepsTitle": "From questions to useful insight in a few minutes",
+    "stepsSubtitle": "One question per screen. Go back anytime.",
+    "steps": [
+      {
+        "title": "1. Pick a test",
+        "description": "Nine tests covering work, personality, relationships, learning, money and stress."
+      },
+      {
+        "title": "2. Answer honestly",
+        "description": "3–8 minutes. Questions rotate on every visit so a retake feels fresh."
+      },
+      {
+        "title": "3. See your result free",
+        "description": "Your type, code or level — plus score bars where they help."
+      },
+      {
+        "title": "4. Unlock the full report if you want it",
+        "description": "One-time payment. Strengths, blind spots, practical tips and a PDF you can print."
+      }
+    ],
+    "stepsCta": "Browse all tests",
+    "faqTagline": "FAQ",
+    "faqTitle": "Questions, answered",
+    "faq": [
+      {
+        "q": "What tests can I take?",
+        "a": "Career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout self-check, overseas adjustment and money personality."
+      },
+      {
+        "q": "Is this a psychological diagnosis?",
+        "a": "No. Every test is a self-reflection tool built from your own answers. It does not diagnose any condition — if you are struggling, talk to a qualified professional."
+      },
+      {
+        "q": "What is free and what is paid?",
+        "a": "Free: your main result and score bars where relevant. Paid: the full report with detailed sections and practical tips. Each test lists its price before you pay."
+      },
+      {
+        "q": "Do I need an account or email?",
+        "a": "No account needed. Your answers are linked to a private report link. Payment is handled by Creem."
+      },
+      {
+        "q": "Are the same questions asked every time?",
+        "a": "No. Each visit draws a fresh balanced set of questions and shuffles the order, so retaking a test feels fresh."
+      },
+      {
+        "q": "Can I get a refund?",
+        "a": "If the report does not load or something is broken, contact support@elwyn.app and we will make it right. See the Terms page for details."
+      }
+    ],
+    "ctaTitle": "Ready to understand yourself a little better?",
+    "ctaSubtitle": "Free results on every test. Full reports are one-time payments — no subscription.",
+    "ctaBrowse": "Browse all tests",
+    "ctaHow": "How it works"
+  },
+  "tests": {
+    "eyebrow": "Tests",
+    "h1": "Free self-assessments",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account, no subscription, and the full report is a one-time payment only if you want more detail.",
+    "disclaimer": "All tests are for reflection only. They are not medical, psychological, financial or legal advice. A team assessment for small teams is planned for later."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Tests",
+    "startTest": "Start the free test",
+    "questionsLine": "{n} questions · about {min} min · no account needed",
+    "looksAt": "What this test looks at",
+    "freeVsPaid": "Free preview vs full report",
+    "free": "Free",
+    "fullReport": "Full report — {price} one time",
+    "oneTimeNote": "One-time payment. No subscription. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
+    "pleaseNote": "Please note:",
+    "faq": "FAQ",
+    "tryFree": "Try it free",
+    "tryFreeText": "{n} questions, about {min} minutes. See your result before you decide on the full report.",
+    "otherTests": "Other tests:",
+    "seeAll": "See all tests",
+    "barsFreeItem": "Your score bars for each area"
+  },
+  "quiz": {
+    "questionOf": "Question {n} of {total}",
+    "likertHint": "How accurately does this describe you?",
+    "choiceHint": "Pick the option that fits you best",
+    "back": "Back",
+    "startOver": "Start over",
+    "scoringTitle": "Scoring your answers…",
+    "scoringDesc": "This takes a few seconds.",
+    "saveError": "Could not save your answers ({err}). Please check your connection and pick the last option again.",
+    "scale": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Loading your report…",
+    "loadingDesc": "If you just paid, this page may refresh for a few seconds.",
+    "errorTitle": "Report not found",
+    "errorCta": "Take a free test",
+    "notFound": "This report link does not exist. Check the link, or take a test to create a new one.",
+    "buildFail": "Something went wrong while building your report. Please refresh the page.",
+    "loadFail": "Could not load your report ({err}). Please refresh the page.",
+    "missingLink": "Missing report link. Take a test to get your own report.",
+    "confirming": "Confirming your payment…",
+    "confirmingDesc": "Hang tight — this usually takes a few seconds.",
+    "freePreview": "Free preview",
+    "previewIntro": "Here is what your answers show. Unlock the full report to see the detail.",
+    "unlockTitle": "Unlock the full report",
+    "unlockBtn": "Unlock the full report — {price}",
+    "unlockSub": "One-time payment. No subscription. Checkout by Creem.",
+    "lockedFallback": [
+      "Full report details",
+      "Practical next steps",
+      "A clean PDF you can keep"
+    ],
+    "yourResult": "Your result",
+    "yourScores": "Your scores",
+    "moreScores": "More scores",
+    "codeLabel": "Code",
+    "paidEyebrow": "Your full report",
+    "match": "{fit}% match",
+    "strengths": "Strengths",
+    "gaps": "Gaps to close",
+    "plan": "90-day plan",
+    "month": "Month {n}",
+    "top3": "Your top 3 matches",
+    "otherRoles": "Other close roles",
+    "openingCheckout": "Opening secure checkout…",
+    "paymentsNotOpen": "Payments for this report are not open yet. Please check back soon.",
+    "checkoutUnavailable": "Checkout is temporarily unavailable. Please try again in a minute.",
+    "networkError": "network error",
+    "downloadPdf": "Download PDF",
+    "retake": "Retake test",
+    "allTests": "All tests"
+  },
+  "server": {
+    "blockStrengths": "Your strengths",
+    "blockGrowth": "Where you can grow",
+    "blockWork": "At work",
+    "blockRelationships": "In close relationships",
+    "blockTips": "Practical next steps",
+    "highestScore": " Your highest score is {name} ({score}%).",
+    "lowestScore": " Your lowest score is {name} ({score}%).",
+    "defaultDisclaimer": "This report is a self-reflection tool built from your own answers. It is not a psychological or medical diagnosis.",
+    "careerResultLabel": "Your top career match",
+    "careerResultMeta": "Holland code (interests)",
+    "careerResultTagline": "Match score 0–100, based on your interest and personality answers.",
+    "careerBarsTitle": "Your personality profile",
+    "careerExtraBarsTitle": "Your interest profile (RIASEC)",
+    "traits": {
+      "O": "Openness",
+      "C": "Conscientiousness",
+      "E": "Extraversion",
+      "A": "Agreeableness",
+      "N": "Emotional reactivity"
+    },
+    "riasec": {
+      "R": "Realistic",
+      "I": "Investigative",
+      "A": "Artistic",
+      "S": "Social",
+      "E": "Enterprising",
+      "C": "Conventional"
+    },
+    "careerFallback": {
+      "disclaimer": "This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.",
+      "headline": "Your strongest match: {name}",
+      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthAbove": " — above what this role usually needs.",
+      "strengthClose": " — close to what this role usually needs.",
+      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "noGaps": "No major blind spots on the traits this role cares about — keep proving it on real projects.",
+      "why": "{work} Your interest profile lines up {riasecFit}% with what people in this role enjoy doing, and your personality answers are {traitFit}% close to the role's typical profile.",
+      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan2": "Work on the biggest gap first. {gap} Ask someone already in the role for 20 minutes of feedback on your work.",
+      "plan3": "Package your work into a short case study and put it on your CV or portfolio. Apply to 5 roles, or take on a related project in your current job."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "curious, imaginative and open to new ideas",
+        "low": "practical, grounded and prefers proven ways",
+        "tip": "pick one small side project in a new area and finish it."
+      },
+      "C": {
+        "high": "organised, dependable and follows through",
+        "low": "flexible and spontaneous, less bound by routine",
+        "tip": "use a simple weekly plan and track deadlines until follow-through becomes automatic."
+      },
+      "E": {
+        "high": "energised by people and conversation",
+        "low": "comfortable working quietly and independently",
+        "tip": "speak up once in every meeting and give a short update to your team each week."
+      },
+      "A": {
+        "high": "cooperative, empathetic and team-oriented",
+        "low": "direct, tough-minded and willing to challenge others",
+        "tip": "practise active listening and ask a teammate for feedback on how you handle disagreement."
+      },
+      "N": {
+        "high": "quick to feel pressure and alert to risks",
+        "low": "calm and steady under pressure",
+        "tip": "protect sleep and exercise, and break big tasks into small steps to keep stress manageable."
+      }
+    }
+  }
+}

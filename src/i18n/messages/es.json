@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn: autoevaluaciones honestas con resultados gratuitos",
+    "siteDescription": "Autoevaluaciones gratuitas: adaptación profesional, 16 tipos de personalidad, estilo de apego, lenguajes del amor, estilo de comunicación, estilo de aprendizaje, control de agotamiento, adaptación en el extranjero y personalidad monetaria. Vea su resultado gratis; Los informes completos son pagos únicos.",
+    "testsIndexTitle": "Todas las pruebas: autoevaluaciones gratuitas",
+    "testsIndexDescription": "Autoevaluaciones gratuitas con resultados honestos: adaptación profesional, 16 tipos de personalidad, estilo de apego, lenguajes del amor, estilo de comunicación, estilo de aprendizaje, control de agotamiento, adaptación en el extranjero y personalidad monetaria.",
+    "testTitle": "{title} - Gratis, honesto, sin registro",
+    "quizTitle": "{title} — Free Test",
+    "reportTitle": "Su informe",
+    "reportDescription": "Tu informe personalizado de Elwyn."
+  },
+  "nav": {
+    "home": "Inicio",
+    "tests": "Pruebas",
+    "howItWorks": "como funciona",
+    "faq": "Preguntas frecuentes",
+    "cta": "Haz una prueba gratuita",
+    "language": "Idioma"
+  },
+  "footer": {
+    "tests": "Pruebas",
+    "elwyn": "elwyn",
+    "company": "Empresa",
+    "allTests": "Todas las pruebas",
+    "careerFit": "Prueba de adecuación profesional",
+    "type16": "16 tipos de personalidad",
+    "attachment": "Estilo de archivo adjunto",
+    "money": "personalidad del dinero",
+    "howItWorks": "como funciona",
+    "faq": "Preguntas frecuentes",
+    "guides": "Guías",
+    "shouldIChangeJobs": "¿Debería cambiar de trabajo?",
+    "whatCareerFitsMe": "¿Qué carrera me conviene?",
+    "about": "Acerca de",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "rights": "© {year} Elwyn. All rights reserved."
+  },
+  "common": {
+    "startFree": "Empieza gratis",
+    "details": "Detalles",
+    "allTests": "Todas las pruebas",
+    "retake": "volver a tomar la prueba",
+    "downloadPdf": "Descargar PDF",
+    "aboutTest": "← Sobre esta prueba",
+    "questionsLine": "{n} questions · {min} min · {price} full report",
+    "testsIndexQuestionsLine": "{n} questions · {min} min · free result · {price} full report",
+    "questionCount": "{n} preguntas",
+    "minutesCount": "{min} minutos"
+  },
+  "home": {
+    "heroBadge": "Resultados gratuitos · Sin registro",
+    "heroTagline": "Autoevaluaciones",
+    "heroTitleA": "Conócete un poco mejor.",
+    "heroTitleB": "Vea su resultado gratis.",
+    "heroSubtitle": "Nueve autoevaluaciones rápidas: desde la idoneidad profesional y el tipo de personalidad hasta el estilo de apego, la comunicación, los hábitos económicos y el agotamiento. Responda honestamente, vea su resultado gratis y desbloquee el informe completo solo si desea obtener detalles.",
+    "browseAll": "Explorar todas las pruebas",
+    "careerFit": "Prueba de adecuación profesional",
+    "noteTitle": "Honesto por diseño:",
+    "noteDesc": "No se necesita cuenta. Cada prueba dura entre 3 y 8 minutos. Se trata de herramientas de autorreflexión, no de consejos médicos, psicológicos o financieros.",
+    "testsEyebrow": "Pruebas",
+    "testsHeading": "Elige una prueba",
+    "testsIntro": "Cada prueba te da un resultado gratuito. El informe completo es un pago único, sin suscripción.",
+    "whyTagline": "¿Por qué Elwyn?",
+    "whyTitle": "Resultados que realmente puedes usar",
+    "whySubtitle": "Nada de charlas sobre horóscopos de cuatro letras. Respuestas sencillas, límites honestos y algo que probar esta semana.",
+    "features": [
+      {
+        "title": "Resultado gratuito primero",
+        "description": "Ves tu tipo, nivel o partido principal antes de pagar nada. No hay puerta de correo electrónico para ver la parte gratuita."
+      },
+      {
+        "title": "Lenguaje sencillo, sin jerga",
+        "description": "Las puntuaciones se explican con palabras cotidianas, con próximos pasos prácticos, no con muros de términos psicológicos."
+      },
+      {
+        "title": "Precio único, sin suscripción",
+        "description": "Los informes completos cuestan entre 5,90 y 9,90 dólares una vez. Sin cuenta, sin cargo recurrente, mantenlo como PDF."
+      },
+      {
+        "title": "Honesto sobre los límites",
+        "description": "Decimos claramente qué es y qué no es cada resultado. Sin diagnósticos clínicos, sin consejos de inversión, sin reclamaciones excesivas."
+      }
+    ],
+    "stepsTagline": "como funciona",
+    "stepsTitle": "De preguntas a información útil en unos minutos",
+    "stepsSubtitle": "Una pregunta por pantalla. Vuelve en cualquier momento.",
+    "steps": [
+      {
+        "title": "1. Elige una prueba",
+        "description": "Nueve pruebas que cubren trabajo, personalidad, relaciones, aprendizaje, dinero y estrés."
+      },
+      {
+        "title": "2. Responde honestamente",
+        "description": "3 a 8 minutos. Las preguntas se rotan en cada visita para que volver a tomarlas se sienta fresco."
+      },
+      {
+        "title": "3. Mira tu resultado gratis",
+        "description": "Su tipo, código o nivel, además de barras de puntuación que le ayudarán."
+      },
+      {
+        "title": "4. Desbloquea el informe completo si lo deseas.",
+        "description": "Pago único. Fortalezas, puntos ciegos, consejos prácticos y un PDF que puedes imprimir."
+      }
+    ],
+    "stepsCta": "Explorar todas las pruebas",
+    "faqTagline": "Preguntas frecuentes",
+    "faqTitle": "Preguntas, respondidas",
+    "faq": [
+      {
+        "q": "¿Qué pruebas puedo realizar?",
+        "a": "Ajuste profesional, 16 tipos de personalidad, estilo de apego, lenguajes del amor, estilo de comunicación, estilo de aprendizaje, autoevaluación del agotamiento, adaptación al extranjero y personalidad monetaria."
+      },
+      {
+        "q": "¿Es este un diagnóstico psicológico?",
+        "a": "No. Cada prueba es una herramienta de autorreflexión construida a partir de tus propias respuestas. No diagnostica ninguna afección; si tiene dificultades, hable con un profesional calificado."
+      },
+      {
+        "q": "¿Qué es gratis y qué es de pago?",
+        "a": "Gratis: tu resultado principal y barras de puntuación cuando sea relevante. Pagado: el informe completo con secciones detalladas y consejos prácticos. Cada prueba indica su precio antes de pagar."
+      },
+      {
+        "q": "¿Necesito una cuenta o un correo electrónico?",
+        "a": "No se necesita cuenta. Sus respuestas están vinculadas a un enlace de informe privado. El pago es manejado por Creem."
+      },
+      {
+        "q": "¿Se hacen siempre las mismas preguntas?",
+        "a": "No. Cada visita genera un nuevo conjunto equilibrado de preguntas y cambia el orden, por lo que volver a realizar un examen se siente fresco."
+      },
+      {
+        "q": "¿Puedo obtener un reembolso?",
+        "a": "Si el informe no se carga o algo no funciona, comuníquese con support@elwyn.app y lo arreglaremos. Consulte la página de Términos para obtener más detalles."
+      }
+    ],
+    "ctaTitle": "¿Listo para entenderte a ti mismo un poco mejor?",
+    "ctaSubtitle": "Resultados gratuitos en cada prueba. Los informes completos son pagos únicos, sin suscripción.",
+    "ctaBrowse": "Explorar todas las pruebas",
+    "ctaHow": "como funciona"
+  },
+  "tests": {
+    "eyebrow": "Pruebas",
+    "h1": "Autoevaluaciones gratuitas",
+    "intro": "Elija una prueba, responda honestamente y vea su resultado gratis. Cada prueba es una herramienta de autorreflexión: sin cuenta, sin suscripción, y el informe completo es un pago único si desea obtener más detalles.",
+    "disclaimer": "Todas las pruebas son sólo para reflexión. No son consejos médicos, psicológicos, financieros o legales. Está prevista una evaluación de equipo para equipos pequeños más adelante."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Pruebas",
+    "startTest": "Inicia la prueba gratuita",
+    "questionsLine": "{n} preguntas · sobre {min} min · no se necesita cuenta",
+    "looksAt": "Qué analiza esta prueba",
+    "freeVsPaid": "Vista previa gratuita versus informe completo",
+    "free": "Gratis",
+    "fullReport": "Informe completo: {price} una vez",
+    "oneTimeNote": "Pago único. Sin suscripción. Creem gestiona el pago de forma segura. Puede guardar el informe como PDF desde su navegador.",
+    "pleaseNote": "Tenga en cuenta:",
+    "faq": "Preguntas frecuentes",
+    "tryFree": "Pruébalo gratis",
+    "tryFreeText": "{n} preguntas, alrededor de {min} minutos. Vea su resultado antes de decidirse por el informe completo.",
+    "otherTests": "Otras pruebas:",
+    "seeAll": "Ver todas las pruebas",
+    "barsFreeItem": "Tus barras de puntuación para cada área"
+  },
+  "quiz": {
+    "questionOf": "Pregunta {n} de {total}",
+    "likertHint": "¿Con qué precisión te describe esto?",
+    "choiceHint": "Elige la opción que mejor se adapte a ti",
+    "back": "Atrás",
+    "startOver": "Empezar de nuevo",
+    "scoringTitle": "Calificando tus respuestas...",
+    "scoringDesc": "Esto lleva unos segundos.",
+    "saveError": "No se pudieron guardar sus respuestas ({err}). Verifique su conexión y elija la última opción nuevamente.",
+    "scale": [
+      "Totalmente en desacuerdo",
+      "En desacuerdo",
+      "Neutro",
+      "De acuerdo",
+      "Totalmente de acuerdo"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Cargando su informe...",
+    "loadingDesc": "Si acaba de pagar, es posible que esta página se actualice durante unos segundos.",
+    "errorTitle": "Informe no encontrado",
+    "errorCta": "Haz una prueba gratuita",
+    "notFound": "Este enlace de informe no existe. Consulte el enlace o realice una prueba para crear uno nuevo.",
+    "buildFail": "Algo salió mal al crear su informe. Por favor actualice la página.",
+    "loadFail": "No se pudo cargar su informe ({err}). Por favor actualice la página.",
+    "missingLink": "Falta el enlace del informe. Realice una prueba para obtener su propio informe.",
+    "confirming": "Confirmando su pago...",
+    "confirmingDesc": "Espera, esto suele tardar unos segundos.",
+    "freePreview": "Vista previa gratuita",
+    "previewIntro": "Esto es lo que muestran tus respuestas. Desbloquea el informe completo para ver los detalles.",
+    "unlockTitle": "Desbloquea el informe completo",
+    "unlockBtn": "Desbloquear el informe completo: {price}",
+    "unlockSub": "Pago único. Sin suscripción. Pagar por Creem.",
+    "lockedFallback": [
+      "Detalles completos del informe",
+      "Próximos pasos prácticos",
+      "Un PDF limpio que puedes conservar"
+    ],
+    "yourResult": "tu resultado",
+    "yourScores": "Tus puntuaciones",
+    "moreScores": "Más puntuaciones",
+    "codeLabel": "Código",
+    "paidEyebrow": "Tu informe completo",
+    "match": "{fit}% de coincidencia",
+    "strengths": "Fortalezas",
+    "gaps": "Brechas por cerrar",
+    "plan": "plan de 90 días",
+    "month": "Mes {n}",
+    "top3": "Tus 3 mejores partidos",
+    "otherRoles": "Otros roles cercanos",
+    "openingCheckout": "Abriendo pago seguro...",
+    "paymentsNotOpen": "Los pagos para este informe aún no están abiertos. Vuelva a consultar pronto.",
+    "checkoutUnavailable": "El pago no está disponible temporalmente. Inténtelo de nuevo en un minuto.",
+    "networkError": "error de red",
+    "downloadPdf": "Descargar PDF",
+    "retake": "Volver a tomar la prueba",
+    "allTests": "Todas las pruebas"
+  },
+  "server": {
+    "blockStrengths": "Tus puntos fuertes",
+    "blockGrowth": "donde puedes crecer",
+    "blockWork": "en el trabajo",
+    "blockRelationships": "En relaciones cercanas",
+    "blockTips": "Próximos pasos prácticos",
+    "highestScore": "Tu puntuación más alta es {name} ({score}%).",
+    "lowestScore": "Su puntuación más baja es {name} ({score}%).",
+    "defaultDisclaimer": "Este informe es una herramienta de autorreflexión construida a partir de sus propias respuestas. No es un diagnóstico psicológico ni médico.",
+    "careerResultLabel": "Tu mejor partido profesional",
+    "careerResultMeta": "Código de Holanda (intereses)",
+    "careerResultTagline": "Puntuación de coincidencia de 0 a 100, según sus intereses y respuestas de personalidad.",
+    "careerBarsTitle": "Tu perfil de personalidad",
+    "careerExtraBarsTitle": "Tu perfil de interés (RIASEC)",
+    "traits": {
+      "O": "Apertura",
+      "C": "escrupulosidad",
+      "E": "Extraversión",
+      "A": "Amabilidad",
+      "N": "Reactividad emocional"
+    },
+    "riasec": {
+      "R": "Realista",
+      "I": "investigativo",
+      "A": "artístico",
+      "S": "sociales",
+      "E": "emprendedor",
+      "C": "convencional"
+    },
+    "careerFallback": {
+      "disclaimer": "Este informe es una herramienta de autorreflexión construida a partir de sus propias respuestas. No es un diagnóstico psicológico y una puntuación coincidente no es una promesa de éxito laboral.",
+      "headline": "Your strongest match: {name}",
+      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthAbove": "– por encima de lo que este rol suele necesitar.",
+      "strengthClose": "– cerca de lo que normalmente necesita este rol.",
+      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "noGaps": "No hay puntos ciegos importantes sobre los rasgos que le interesan a este rol; siga demostrándolo en proyectos reales.",
+      "why": "{work} Tu perfil de intereses se alinea un {riasecFit}% con lo que las personas en este rol disfrutan hacer, y tus respuestas de personalidad están un {traitFit}% cerca del perfil típico del rol.",
+      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan2": "Trabaja primero en la brecha más grande. {gap} Pídele a alguien que ya esté en el puesto 20 minutos de comentarios sobre tu trabajo.",
+      "plan3": "Empaqueta tu trabajo en un breve estudio de caso y ponlo en tu CV o portafolio. Postúlate para 5 roles o asume un proyecto relacionado en tu trabajo actual."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "Curioso, imaginativo y abierto a nuevas ideas.",
+        "low": "práctico, fundamentado y prefiere métodos probados",
+        "tip": "Elija un pequeño proyecto paralelo en una nueva área y termínelo."
+      },
+      "C": {
+        "high": "organizado, confiable y con seguimiento",
+        "low": "Flexible y espontáneo, menos atado a la rutina.",
+        "tip": "utilice un plan semanal simple y realice un seguimiento de los plazos hasta que el seguimiento se vuelva automático."
+      },
+      "E": {
+        "high": "energizado por la gente y la conversación",
+        "low": "Cómodo trabajando de forma silenciosa e independiente.",
+        "tip": "hable una vez en cada reunión y brinde una breve actualización a su equipo cada semana."
+      },
+      "A": {
+        "high": "cooperativo, empático y orientado al equipo",
+        "low": "Directo, tenaz y dispuesto a desafiar a los demás.",
+        "tip": "practique la escucha activa y pídale comentarios a un compañero de equipo sobre cómo maneja los desacuerdos."
+      },
+      "N": {
+        "high": "Rápido para sentir presión y estar alerta a los riesgos.",
+        "low": "tranquilo y estable bajo presión",
+        "tip": "proteja el sueño y el ejercicio, y divida las tareas grandes en pequeños pasos para mantener el estrés manejable."
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de personnalité monétaire",
+  "navTitle": "Personnalité financière",
+  "tagline": "Comprenez comment vous prenez réellement vos décisions en matière de dépenses",
+  "metaDescription": "Test de personnalité financier gratuit de 20 questions. Découvrez si vous êtes un épargnant, un dépensier, un planificateur ou un donateur, puis débloquez votre guide complet des habitudes financières pour 5,90 $.",
+  "resultLabel": "Votre personnalité financière",
+  "resultMeta": "Une des quatre habitudes financières",
+  "barsTitle": "Vos quatre habitudes financières",
+  "disclaimer": "Ce rapport est un guide d’autoréflexion sur les habitudes financières et la personnalité. Il ne s’agit pas de conseils financiers, fiscaux ou d’investissement. Pour des décisions financières importantes, parlez-en à un professionnel qualifié.",
+  "locked": [
+    "Votre principale personnalité financière et ce qui la motive",
+    "Les déclencheurs de dépenses pour lesquels vous êtes le plus susceptible de craquer",
+    "Une habitude simple qui correspond à votre style (pas un cours sur la budgétisation)",
+    "Comment votre style se manifeste auprès d'un partenaire ou d'une famille",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Pourquoi certaines personnes se sentent-elles mal à l’aise si leur compte d’épargne n’est pas plein, alors que d’autres dépensent volontiers pour leur entourage ? Ce test de 20 questions examine quatre habitudes financières : épargne prudente, dépenses spontanées, planification et dons.",
+    "Découvrez gratuitement votre personnalité financière principale. Débloquez votre guide complet pour 5,90 $ pour comprendre vos déclencheurs, une habitude qui correspond à votre style et comment vos habitudes se manifestent dans les relations."
+  ],
+  "highlights": [
+    "Cautious Saver – sécurité, amorti et surveillance de chaque sortie",
+    "Dépensier spontané : profiter maintenant et acheter de manière impulsive",
+    "Planificateur : budgets, objectifs et savoir où va l'argent",
+    "Generous Giver – traiter vos amis et aider les personnes que vous aimez"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce que cela donne des conseils en investissement ?",
+      "a": "Non. Il décrit uniquement les habitudes financières et la personnalité. Il ne s’agit pas de conseils financiers, fiscaux ou d’investissement."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre personnalité financière principale et quatre barres de score. Payant (5,90 $, une fois) : le guide complet avec vos déclencheurs, une habitude qui correspond à votre style et des conseils relationnels."
+    },
+    {
+      "q": "Les couples peuvent-ils le vivre ensemble ?",
+      "a": "Oui, comparer les personnalités financières est l’un des moyens les plus utiles d’utiliser ce test. Prenez-le séparément et comparez les notes."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Économiseur prudent"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Dépensier spontané"
+    },
+    {
+      "key": "planner",
+      "name": "Planificateur"
+    },
+    {
+      "key": "giver",
+      "name": "Donateur généreux"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Je me sens anxieux lorsque mon compte d’épargne est plus bas que d’habitude."
+    },
+    {
+      "id": "s2",
+      "text": "J'aime avoir un coussin d'argent pour les urgences."
+    },
+    {
+      "id": "s3",
+      "text": "Je compare soigneusement les prix avant d’acheter quelque chose."
+    },
+    {
+      "id": "s4",
+      "text": "Je préfère épargner pour l’avenir plutôt que de dépenser maintenant."
+    },
+    {
+      "id": "s5",
+      "text": "Je surveille de près ce qui sort de mon compte bancaire chaque mois."
+    },
+    {
+      "id": "p1",
+      "text": "J’achète souvent quelque chose de façon impulsive simplement parce que ça fait du bien."
+    },
+    {
+      "id": "p2",
+      "text": "J'aime me faire plaisir sans planifier à l'avance."
+    },
+    {
+      "id": "p3",
+      "text": "Je préfère dépenser pour des expériences maintenant plutôt que d'économiser pour plus tard."
+    },
+    {
+      "id": "p4",
+      "text": "Il est difficile pour moi de résister aux soldes et aux offres limitées."
+    },
+    {
+      "id": "p5",
+      "text": "Je dépense parfois plus que prévu pour une soirée ou un voyage."
+    },
+    {
+      "id": "l1",
+      "text": "Je sais à peu près où va mon argent chaque mois."
+    },
+    {
+      "id": "l2",
+      "text": "Je me fixe des objectifs d’épargne et je suis mes progrès."
+    },
+    {
+      "id": "l3",
+      "text": "Je planifie les gros achats à l’avance."
+    },
+    {
+      "id": "l4",
+      "text": "J'aime avoir un budget écrit."
+    },
+    {
+      "id": "l5",
+      "text": "Je révise mes dépenses au moins une fois par mois."
+    },
+    {
+      "id": "g1",
+      "text": "J'aime payer pour mes amis ou ma famille quand je le peux."
+    },
+    {
+      "id": "g2",
+      "text": "J'offre souvent des cadeaux un peu chers pour l'occasion."
+    },
+    {
+      "id": "g3",
+      "text": "J'ai du mal à ne pas aider quand quelqu'un qui m'est cher a besoin d'argent."
+    },
+    {
+      "id": "g4",
+      "text": "Je me sens bien quand je peux traiter les gens autour de moi."
+    },
+    {
+      "id": "g5",
+      "text": "Je prête parfois de l'argent à des gens que je connais."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Économiseur prudent",
+      "tagline": "Vous dormez mieux lorsque le filet de sécurité est plein.",
+      "summary": "Vous vous sentez mal à l’aise lorsque la réserve est mince et soulagé lorsque l’épargne augmente. Vous vérifiez les prix, pesez les achats et aimez savoir que demain est couvert.",
+      "strengths": [
+        "Discipliné avec les dépenses quotidiennes",
+        "Bon pour préparer les surprises",
+        "Rarement influencé par les achats impulsifs"
+      ],
+      "growth": [
+        "Vous pourriez vous sentir coupable même pour de petites friandises",
+        "L'anxiété peut vous pousser à vous accrocher trop fort",
+        "Épargner sans autorisation pour en profiter peut sembler sans joie"
+      ],
+      "relationships": "Vous faites preuve d’attention en étant responsable. Parlez ouvertement de votre inquiétude afin qu'un partenaire ne la considère pas comme un contrôle.",
+      "tips": [
+        "Mettez de côté un petit montant de dépenses « sans culpabilité » chaque mois",
+        "Notez une chose pour laquelle vous économisez et pourquoi",
+        "Vérifiez votre tampon mensuellement afin de pouvoir arrêter de vérifier quotidiennement"
+      ]
+    },
+    "spontaneous": {
+      "name": "Dépensier spontané",
+      "tagline": "Vous croyez que la vie est à vivre – maintenant.",
+      "summary": "Vous aimez dépenser pour des expériences, des friandises et les personnes que vous aimez. Les offres et les impulsions vous attrapent facilement, et les regrets arrivent parfois avec le relevé bancaire.",
+      "strengths": [
+        "Généreux d'expériences et de bons moments",
+        "Rapide à dire oui aux opportunités",
+        "Vous profitez de la vie dans l'instant présent"
+      ],
+      "growth": [
+        "Les achats impulsifs s’accumulent plus rapidement que prévu",
+        "Avenir, tu aimerais aussi voter",
+        "Les émotions peuvent conduire à plus de décisions que vous ne le pensez"
+      ],
+      "relationships": "Vous apportez du plaisir et de la spontanéité. Convenez d'un petit montant « sans poser de questions » pour que vous vous sentiez tous les deux respectés.",
+      "tips": [
+        "Attendez 48 heures avant tout achat non essentiel supérieur à un montant fixé",
+        "Transférez automatiquement un petit montant vers l’épargne le jour de paie",
+        "Notez ce que vous ressentiez avant votre dernier achat impulsif"
+      ]
+    },
+    "planner": {
+      "name": "Le planificateur",
+      "tagline": "Vous aimez savoir où va chaque dollar.",
+      "summary": "Vous fixez des objectifs, suivez vos dépenses et planifiez de gros achats à l’avance. Vous vous sentez calme lorsque les chiffres sont clairs et inquiet lorsque les choses sont vagues.",
+      "strengths": [
+        "Organisé et orienté vers les objectifs",
+        "Bon pour la réflexion à long terme",
+        "Calme dans les décisions financières"
+      ],
+      "growth": [
+        "Vous pouvez sur-optimiser les petites choses",
+        "Les surprises peuvent vous rendre anxieux",
+        "Un plan trop serré est difficile à respecter"
+      ],
+      "relationships": "Vous êtes un partenaire stable. Faites de la place pour des objectifs communs plutôt que pour votre propre plan.",
+      "tips": [
+        "Laissez une petite ligne « flexible » dans votre budget pour les surprises",
+        "Révisez votre forfait mensuellement plutôt que quotidiennement",
+        "Partagez un objectif financier avec un proche"
+      ]
+    },
+    "giver": {
+      "name": "Donateur généreux",
+      "tagline": "Vous vous sentez mieux lorsque les gens autour de vous sont pris en charge.",
+      "summary": "Vous aimez payer pour les autres, offrir des cadeaux attentionnés et aider vos amis dans le besoin. Parfois, votre générosité va plus loin que ce que votre portefeuille avait prévu.",
+      "strengths": [
+        "Généreux et attentionné",
+        "Les gens se sentent pris en charge autour de vous",
+        "Vous valorisez les relations plutôt que les choses"
+      ],
+      "growth": [
+        "Dire oui à tout le monde coûte plus cher que de l'argent",
+        "Vous pouvez donner de l'argent dont vous avez besoin",
+        "Tu mérites la même gentillesse que tu donnes"
+      ],
+      "relationships": "Vous êtes un partenaire chaleureux. Parlez de donner des budgets tôt afin que la générosité ne se transforme jamais en ressentiment.",
+      "tips": [
+        "Fixez un montant de don mensuel et restez-y",
+        "Donner du temps plutôt que de l'argent lorsque le budget est serré",
+        "Laissez quelqu'un vous soigner de temps en temps"
+      ]
+    }
+  }
+}
