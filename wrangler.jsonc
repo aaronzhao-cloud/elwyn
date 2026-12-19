@@ -1,13 +1,15 @@
-// Cloudflare Workers configuration for the "Deploy to Cloudflare" button in the
-// README. The site is fully static, so the
-// Worker only serves the `dist/` folder as assets; no adapter is needed.
-// Docs: https://developers.cloudflare.com/workers/static-assets/
+// Cloudflare Worker config for elwyn.
+// The Worker serves the built Astro site from ./dist as static assets, and only
+// runs worker/index.ts for /api/* (quiz, report, Creem checkout + webhook).
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "astrowind",
+  "name": "elwyn",
   "compatibility_date": "2026-09-01",
+  "main": "worker/index.ts",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-  },
+    "run_worker_first": ["/api/*"]
+  }
 }
