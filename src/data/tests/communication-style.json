@@ -1,0 +1,171 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "title": "Communication Style Test",
+  "navTitle": "Communication Style",
+  "tagline": "See how you come across at work and at home",
+  "metaDescription": "Free 24-question communication style test. Find whether you are direct, energetic, supportive or analytical, then unlock the full guide for $9.90.",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "resultLabel": "Your communication style",
+  "resultMeta": "One of four styles",
+  "barsTitle": "Your four styles",
+  "showBars": true,
+  "count": 1,
+  "locked": [
+    "Your full style profile: strengths and blind spots",
+    "How other styles experience you at work",
+    "How to handle conflict with each style",
+    "What you need in a partner or teammate with a different style",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide about communication preferences. People adapt to context, so treat your style as a default, not a label.",
+  "intro": [
+    "Everyone has a default way of talking, listening and handling disagreement. This 24-question test shows whether you lean direct, energetic, supportive or analytical — and what that means in meetings, at home and in conflict.",
+    "You get your primary style free. Unlock the full guide for $9.90 to see how others experience you, how to talk to different styles, and practical scripts for tough conversations."
+  ],
+  "highlights": [
+    "Direct — results first, quick decisions, short sentences",
+    "Energetic — enthusiasm, stories, ideas and people energy",
+    "Supportive — listening, harmony, patience and care",
+    "Analytical — facts, detail, evidence and careful thought"
+  ],
+  "faq": [
+    {
+      "q": "Is this the DISC test?",
+      "a": "No. This is an independent four-style communication test with our own questions. It is not affiliated with any trademarked assessment."
+    },
+    {
+      "q": "Is this test only for work?",
+      "a": "No. It is useful for teams and managers, but the same style shows up in friendships and relationships. The report covers both."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your primary communication style and your four score bars. Paid ($9.90, one time): the full guide with blind spots, conflict scripts and style-matching tips."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "direct", "name": "Direct" },
+    { "key": "energetic", "name": "Energetic" },
+    { "key": "supportive", "name": "Supportive" },
+    { "key": "analytical", "name": "Analytical" }
+  ],
+  "perDim": { "direct": 6, "energetic": 6, "supportive": 6, "analytical": 6 },
+  "questions": [
+    { "id": "d1", "dim": "direct", "text": "I get straight to the point in conversations." },
+    { "id": "d2", "dim": "direct", "text": "I care more about the decision than about everyone feeling comfortable." },
+    { "id": "d3", "dim": "direct", "text": "In meetings, I push for a clear outcome and next steps." },
+    { "id": "d4", "dim": "direct", "text": "I can sound blunt even when I do not mean to." },
+    { "id": "d5", "dim": "direct", "text": "I would rather make a fast decision than wait for more information." },
+    { "id": "d6", "dim": "direct", "text": "I like to be the one who sets the direction." },
+    { "id": "e1", "dim": "energetic", "text": "I bring energy and enthusiasm into conversations." },
+    { "id": "e2", "dim": "energetic", "text": "I think out loud and get excited when ideas are flying." },
+    { "id": "e3", "dim": "energetic", "text": "I enjoy telling stories and making people laugh." },
+    { "id": "e4", "dim": "energetic", "text": "I prefer big-picture, fast-paced conversations over detailed ones." },
+    { "id": "e5", "dim": "energetic", "text": "I often win people over with enthusiasm." },
+    { "id": "e6", "dim": "energetic", "text": "I get bored in conversations that stay too serious for long." },
+    { "id": "s1", "dim": "supportive", "text": "I listen more than I talk in a conversation." },
+    { "id": "s2", "dim": "supportive", "text": "I notice when someone on the team is upset before others do." },
+    { "id": "s3", "dim": "supportive", "text": "I try to avoid conflict and look for a compromise." },
+    { "id": "s4", "dim": "supportive", "text": "I ask how people feel before moving to the next topic." },
+    { "id": "s5", "dim": "supportive", "text": "People come to me when they need to vent." },
+    { "id": "s6", "dim": "supportive", "text": "I prefer a steady, calm pace in conversations." },
+    { "id": "a1", "dim": "analytical", "text": "I ask for facts and data before forming an opinion." },
+    { "id": "a2", "dim": "analytical", "text": "I like to think things through before I answer." },
+    { "id": "a3", "dim": "analytical", "text": "I notice mistakes and inconsistencies in what people say." },
+    { "id": "a4", "dim": "analytical", "text": "I prefer written, detailed communication over quick chats." },
+    { "id": "a5", "dim": "analytical", "text": "I want to see the evidence before I am convinced." },
+    { "id": "a6", "dim": "analytical", "text": "I keep emotions out of decisions when I can." }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Direct",
+      "tagline": "Results first. Say what you mean, mean what you say.",
+      "summary": "You value clarity and momentum. You get to the point, push for decisions and prefer a straight answer over a long story.",
+      "strengths": [
+        "Clear and decisive under pressure",
+        "Good at cutting through vague talk",
+        "People know where they stand with you"
+      ],
+      "growth": [
+        "Your speed can feel like pressure to slower styles",
+        "You may skip the 'why' and lose buy-in",
+        "Bluntness can land harder than you intend"
+      ],
+      "work": "You are at your best when decisions need to be made and someone has to move things forward. Give people the headline first, then the detail.",
+      "relationships": "You show care by fixing things and taking charge. Pause to ask how the other person feels before offering a solution.",
+      "tips": [
+        "Lead with the headline, then ask 'what do you think?'",
+        "Add a one-line 'why' to your requests",
+        "In a tense talk, say what you understand first, then your point"
+      ]
+    },
+    "energetic": {
+      "name": "Energetic",
+      "tagline": "Ideas, stories and people. You lift the room.",
+      "summary": "You think out loud, infect people with your enthusiasm and connect quickly. Big picture and variety keep you engaged; dry detail drains you.",
+      "strengths": [
+        "Persuasive and easy to talk to",
+        "Brings energy and optimism to teams",
+        "Great at brainstorming and networking"
+      ],
+      "growth": [
+        "You may jump ahead before checking details",
+        "Long written messages can go unanswered",
+        "You can over-promise in the moment"
+      ],
+      "work": "You shine in pitches, kickoffs and getting people moving. Follow up big conversations with a short written summary so nothing gets lost.",
+      "relationships": "You bring fun and affection. Make space for quieter conversations too — not everything needs a punchline.",
+      "tips": [
+        "End every pitch with a one-line next step",
+        "Write down promises you make in the moment",
+        "Ask a detail-minded person to check your plan"
+      ]
+    },
+    "supportive": {
+      "name": "Supportive",
+      "tagline": "You listen first and keep the team together.",
+      "summary": "You notice how people feel, you listen deeply and you prefer steady, respectful conversations. Harmony matters to you, and so does being there when it counts.",
+      "strengths": [
+        "Empathetic listener people trust",
+        "Patient with different viewpoints",
+        "Calm presence in a tense room"
+      ],
+      "growth": [
+        "You may hold back your own opinion to keep the peace",
+        "Big changes can feel overwhelming",
+        "Conflict avoidance lets problems grow"
+      ],
+      "work": "You are the glue of a team: onboarding, customer care, listening and smoothing conflict. Say your view early in meetings instead of waiting to be asked.",
+      "relationships": "You are warm and loyal. Remember that your needs count too — saying no is part of caring for the relationship.",
+      "tips": [
+        "State your opinion in the first five minutes of a meeting",
+        "Ask for a short pause before big decisions",
+        "Try one direct, kind 'no' this week"
+      ]
+    },
+    "analytical": {
+      "name": "Analytical",
+      "tagline": "Facts, logic and careful thinking.",
+      "summary": "You want the evidence before you commit. You spot flaws others miss, ask good questions and prefer time to think before answering.",
+      "strengths": ["Careful and accurate", "Questions that improve decisions", "Calm and objective when others react"],
+      "growth": [
+        "You may come across as sceptical or distant",
+        "Analysis can delay action",
+        "People may share ideas less if they expect a critique"
+      ],
+      "work": "You do best where quality and accuracy matter. Share your thinking early in rough form so others do not mistake silence for disagreement.",
+      "relationships": "You show care by being dependable and thoughtful. Offer warmth too — sometimes people need 'I hear you' before a solution.",
+      "tips": [
+        "Share your draft reasoning, not only the final verdict",
+        "Ask 'do we have enough to decide now?'",
+        "Start feedback with what is good before what is missing"
+      ]
+    }
+  }
+}

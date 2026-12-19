@@ -1,0 +1,157 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "title": "Burnout & Stress Self-Check",
+  "navTitle": "Burnout Check",
+  "tagline": "See whether work stress is starting to wear you down",
+  "metaDescription": "Free 24-question burnout and stress self-check. See your risk level free, then unlock practical recovery steps and boundaries advice for $6.90.",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "resultLabel": "Your burnout risk level",
+  "resultMeta": "Based on exhaustion, detachment and sense of accomplishment",
+  "barsTitle": "Your three scores",
+  "showBars": true,
+  "bands": [
+    { "max": 33, "key": "low" },
+    { "max": 66, "key": "moderate" },
+    { "max": 100, "key": "high" }
+  ],
+  "locked": [
+    "Which area is wearing you down: tiredness, detachment or lost confidence",
+    "What your scores mean in plain English",
+    "Small recovery steps you can start this week",
+    "How to set boundaries without burning bridges",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This is a self-check, not a medical or psychological diagnosis. If you feel persistently hopeless, unable to cope, or are having thoughts of self-harm, contact a doctor, a qualified mental health professional or your local emergency service right away.",
+  "intro": [
+    "Feeling tired is normal. Feeling tired, switched off and like nothing you do matters — for weeks — is a sign your stress is not being relieved. This 24-question self-check looks at three signs: exhaustion, detachment and a lower sense of accomplishment.",
+    "Your risk level is free. Unlock the full guide for $6.90 for a clear picture of which area needs attention first and practical steps to recover."
+  ],
+  "highlights": [
+    "Exhaustion — feeling drained and running on empty",
+    "Detachment — growing cynical, disconnected or going through the motions",
+    "Low sense of accomplishment — doubting your work and progress",
+    "A plain-language risk level: low, moderate or high"
+  ],
+  "faq": [
+    {
+      "q": "Is this a medical or psychological diagnosis?",
+      "a": "No. It is a self-check for reflection only. If you are struggling, contact a doctor or mental health professional."
+    },
+    {
+      "q": "Is this based on a copyrighted burnout scale?",
+      "a": "No. All statements are our own and written for this self-check. The three areas — exhaustion, detachment and accomplishment — are commonly discussed dimensions of burnout."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your overall risk level and three score bars. Paid ($6.90, one time): the full guide with what your scores mean and practical recovery steps."
+    },
+    {
+      "q": "Is a high score a reason to panic?",
+      "a": "No. It is a prompt to take your stress seriously and make changes — often with support from people around you or a professional."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "exhaustion", "name": "Exhaustion" },
+    { "key": "detachment", "name": "Detachment" },
+    { "key": "inefficacy", "name": "Lost confidence" }
+  ],
+  "perDim": { "exhaustion": 8, "detachment": 8, "inefficacy": 8 },
+  "questions": [
+    { "id": "x1", "dim": "exhaustion", "text": "I feel emotionally drained when I finish work." },
+    { "id": "x2", "dim": "exhaustion", "text": "I wake up tired even after a full night's sleep." },
+    { "id": "x3", "dim": "exhaustion", "text": "I find it hard to get my energy back during time off." },
+    { "id": "x4", "dim": "exhaustion", "text": "I feel exhausted before the workday even starts." },
+    { "id": "x5", "dim": "exhaustion", "text": "Small tasks feel much heavier than they used to." },
+    { "id": "x6", "dim": "exhaustion", "text": "I often feel physically worn out by the end of the week." },
+    { "id": "x7", "dim": "exhaustion", "text": "I have less patience with people than I used to." },
+    { "id": "x8", "dim": "exhaustion", "text": "I feel like I am running on empty most days." },
+    { "id": "d1", "dim": "detachment", "text": "I have become more cynical about my work." },
+    { "id": "d2", "dim": "detachment", "text": "I care less about the outcome of my work than I used to." },
+    { "id": "d3", "dim": "detachment", "text": "I find myself going through the motions." },
+    { "id": "d4", "dim": "detachment", "text": "I doubt whether my work makes a difference." },
+    { "id": "d5", "dim": "detachment", "text": "I avoid thinking about work as much as possible." },
+    { "id": "d6", "dim": "detachment", "text": "I feel disconnected from the people I work with." },
+    { "id": "d7", "dim": "detachment", "text": "I find it hard to get interested in my tasks." },
+    { "id": "d8", "dim": "detachment", "text": "I do the minimum and switch off as soon as I can." },
+    { "id": "i1", "dim": "inefficacy", "text": "I feel like I am not getting anything meaningful done." },
+    { "id": "i2", "dim": "inefficacy", "text": "I struggle to see my own progress or achievements." },
+    { "id": "i3", "dim": "inefficacy", "text": "I feel ineffective at solving the problems I face at work." },
+    { "id": "i4", "dim": "inefficacy", "text": "I doubt my ability to do my job well." },
+    { "id": "i5", "dim": "inefficacy", "text": "I feel I have lost confidence in skills I once had." },
+    { "id": "i6", "dim": "inefficacy", "text": "I feel that nothing I do will make a difference." },
+    { "id": "i7", "dim": "inefficacy", "text": "I find it harder to handle problems at work than I used to." },
+    { "id": "i8", "dim": "inefficacy", "text": "I feel disappointed with what I achieve." }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Balanced",
+      "tagline": "Your stress levels look manageable right now.",
+      "summary": "You have tired days like everyone, but you recover and you still feel connected to what you do. Your risk of burnout looks low at the moment.",
+      "strengths": [
+        "You recover well during time off",
+        "You still find meaning in your work",
+        "You have energy for things outside work"
+      ],
+      "growth": [
+        "Protect the habits that are keeping you steady",
+        "Watch for early signs during busy seasons",
+        "Check in with colleagues who seem more stretched than you"
+      ],
+      "work": "Keep boundaries around your time and keep doing whatever is working — sleep, exercise, breaks and real time off.",
+      "tips": [
+        "Protect one NO-work evening a week",
+        "Book your next real break now",
+        "Ask one colleague how they are really doing"
+      ]
+    },
+    "moderate": {
+      "name": "Strained",
+      "tagline": "Stress is starting to show — act before it becomes normal.",
+      "summary": "You are tired more often than not, and work may feel heavier or less meaningful than before. This is the point where small changes have the biggest effect.",
+      "strengths": [
+        "You still notice that something is off",
+        "You have areas of your life that still recharge you",
+        "You can turn this around with a few focused changes"
+      ],
+      "growth": [
+        "Do not wait for a holiday to fix this",
+        "Find the biggest drain and set one boundary around it",
+        "Talk to someone you trust about how you feel"
+      ],
+      "work": "Look at your week: which tasks, people or hours drain you most? Cut, delegate or renegotiate one of them, and protect a real lunch break.",
+      "tips": [
+        "Pick one work boundary and keep it for two weeks",
+        "Move or walk 20 minutes a day",
+        "Tell a friend or manager one honest sentence about how you feel"
+      ]
+    },
+    "high": {
+      "name": "Running on Empty",
+      "tagline": "You are showing strong signs of burnout — please take this seriously.",
+      "summary": "Exhaustion, detachment or lost confidence are showing up strongly for you. This is not a character flaw or a sign you are weak — it is what happens when stress goes on too long without enough recovery.",
+      "strengths": [
+        "You answered honestly — that takes courage",
+        "You have already spotted what is wrong",
+        "This can improve with support and real changes"
+      ],
+      "growth": [
+        "Do not try to fix this alone or by pushing harder",
+        "Talk to a doctor, a mental health professional or a trusted person this week",
+        "Reduce demands where you can: time off, fewer commitments, asking for help"
+      ],
+      "work": "Burnout does not fix itself with willpower. Take real time off if you can, talk to your manager or HR about workload, and seek professional support.",
+      "tips": [
+        "Book a doctor or counselling appointment this week",
+        "Tell one person you trust how you are really doing",
+        "Cut one commitment from your week — today"
+      ]
+    }
+  }
+}

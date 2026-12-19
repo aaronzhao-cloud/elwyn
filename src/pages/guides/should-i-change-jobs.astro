@@ -37,10 +37,10 @@ const metadata = { title, description };
 
     <div class="space-y-5 text-lg text-muted">
       <p>
-        <strong class="text-gray-900 dark:text-white">Short answer:</strong> change jobs when the reason is structural
-        and repeated — no growth, a steady drain on your energy, pay below your market, or a mismatch with how you
-        work — not when it is just one bad week. Use the 7 questions below to separate a real reason from a bad mood,
-        then decide your next move.
+        <strong class="text-gray-900 dark:text-white">Short answer:</strong> change jobs when the reason is structural and
+        repeated — no growth, a steady drain on your energy, pay below your market, or a mismatch with how you work — not
+        when it is just one bad week. Use the 7 questions below to separate a real reason from a bad mood, then decide your
+        next move.
       </p>
     </div>
 
@@ -48,13 +48,12 @@ const metadata = { title, description };
     <ol class="list-decimal space-y-3 pl-6 text-lg text-muted">
       <li>
         <strong class="text-gray-900 dark:text-white">Is the problem the job or the week?</strong>
-        Write down what has gone wrong for the last three months. If it is one event, wait. If it is a pattern, keep
-        going.
+        Write down what has gone wrong for the last three months. If it is one event, wait. If it is a pattern, keep going.
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">Have I stopped learning?</strong>
-        A year with nothing new to learn is a common reason to move. Look at your last six months of work: anything
-        you could put on a CV?
+        A year with nothing new to learn is a common reason to move. Look at your last six months of work: anything you could
+        put on a CV?
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">How do I feel on Sunday evening and Monday morning?</strong>
@@ -66,28 +65,27 @@ const metadata = { title, description };
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">What would I do instead — and is it a guess?</strong>
-        Name two concrete alternatives. If you cannot, you are not ready to quit; you are ready to research or take a
-        career fit test.
+        Name two concrete alternatives. If you cannot, you are not ready to quit; you are ready to research or take a career
+        fit test.
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">What will leaving cost?</strong>
-        Savings runway, notice period, visa or relocation issues, and what you would lose in vesting or seniority.
-        If the cost is high, build the runway before you move.
+        Savings runway, notice period, visa or relocation issues, and what you would lose in vesting or seniority. If the
+        cost is high, build the runway before you move.
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">Could I change the current job first?</strong>
-        A new team, a transfer, fewer hours, a different manager: if a role change is possible, try that before you
-        resign.
+        A new team, a transfer, fewer hours, a different manager: if a role change is possible, try that before you resign.
       </li>
     </ol>
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">When a career fit test helps</h2>
     <p class="text-lg text-muted">
-      If questions 1–4 say “something has to change” but question 5 is still blank, a short self-assessment can give
-      you a starting list. The free
-      <a class="text-primary underline" href="/quiz">Elwyn career fit test</a> asks 26 questions (about 4 minutes),
-      shows your top career match for free, and keeps the detailed top 3 roles, gaps and 90-day plan optional at $9.90.
-      It is a self-reflection tool, not a judgement about whether you should quit.
+      If questions 1–4 say “something has to change” but question 5 is still blank, a short self-assessment can give you
+      a starting list. The free
+      <a class="text-primary underline" href="/quiz">Elwyn career fit test</a> asks 56 questions (about 8 minutes), shows
+      your top career match for free, and keeps the detailed top 3 roles, gaps and 90-day plan optional at $9.90. It is a
+      self-reflection tool, not a judgement about whether you should quit.
     </p>
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">One thing not to do</h2>
@@ -98,18 +96,20 @@ const metadata = { title, description };
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">FAQ</h2>
     <div class="space-y-4 text-lg text-muted">
-      {faq.map((f) => (
-        <div>
-          <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
-          <p>{f.a}</p>
-        </div>
-      ))}
+      {
+        faq.map((f) => (
+          <div>
+            <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))
+      }
     </div>
 
     <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
       <p class="mb-3 text-lg font-bold">Still not sure what fits?</p>
       <p class="mb-4 text-muted">
-        Take the free 26-question career fit test and see your top match in about 4 minutes.
+        Take the free 56-question career fit test and see your top match in about 8 minutes.
       </p>
       <a class="btn btn-primary" href="/quiz">Start the free test</a>
     </div>

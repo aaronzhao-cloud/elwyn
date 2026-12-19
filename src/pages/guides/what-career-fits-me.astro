@@ -37,9 +37,9 @@ const metadata = { title, description };
 
     <div class="space-y-5 text-lg text-muted">
       <p>
-        <strong class="text-gray-900 dark:text-white">Short answer:</strong> a career fits you when your strengths,
-        what you can stand doing every day, and what people pay for overlap. Instead of guessing a job title, check
-        past evidence, get outside feedback, and test one or two directions with real tasks.
+        <strong class="text-gray-900 dark:text-white">Short answer:</strong> a career fits you when your strengths, what you
+        can stand doing every day, and what people pay for overlap. Instead of guessing a job title, check past evidence,
+        get outside feedback, and test one or two directions with real tasks.
       </p>
     </div>
 
@@ -51,8 +51,7 @@ const metadata = { title, description };
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">Notice your energy, not just your skills.</strong>
-        People can be good at work they hate. Ask which tasks leave you tired but satisfied, and which leave you
-        flat.
+        People can be good at work they hate. Ask which tasks leave you tired but satisfied, and which leave you flat.
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">Ask two people who know you.</strong>
@@ -60,22 +59,22 @@ const metadata = { title, description };
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">Check the market.</strong>
-        Search a few real job posts for the direction you have in mind and read the five most common tasks. Would you
-        do them for a year?
+        Search a few real job posts for the direction you have in mind and read the five most common tasks. Would you do them
+        for a year?
       </li>
       <li>
         <strong class="text-gray-900 dark:text-white">Run a small test.</strong>
-        A side project, a short course, a job-shadowing chat or a freelance job tells you more than any quiz. Then
-        review: was the work itself good?
+        A side project, a short course, a job-shadowing chat or a freelance job tells you more than any quiz. Then review:
+        was the work itself good?
       </li>
     </ol>
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">What a career fit test can tell you</h2>
     <p class="text-lg text-muted">
       A structured self-assessment gives you a clearer starting list to test. The free
-      <a class="text-primary underline" href="/quiz">Elwyn career fit test</a> uses 20 public-domain Big Five items and
-      6 work-preference questions. It shows your top career match free; the optional $9.90 report adds your top 3
-      roles, your gaps and a 90-day plan.
+      <a class="text-primary underline" href="/quiz">Elwyn career fit test</a> uses 20 public-domain Big Five items, 30 interest
+      statements and 6 work-preference questions, and matches you against 26 roles. It shows your top career match free; the
+      optional $9.90 report adds your top 3 roles, your gaps and a 90-day plan.
     </p>
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">What it cannot tell you</h2>
@@ -86,17 +85,19 @@ const metadata = { title, description };
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">FAQ</h2>
     <div class="space-y-4 text-lg text-muted">
-      {faq.map((f) => (
-        <div>
-          <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
-          <p>{f.a}</p>
-        </div>
-      ))}
+      {
+        faq.map((f) => (
+          <div>
+            <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))
+      }
     </div>
 
     <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
       <p class="mb-3 text-lg font-bold">Curious where you fit?</p>
-      <p class="mb-4 text-muted">Take the free 26-question career fit test. About 4 minutes.</p>
+      <p class="mb-4 text-muted">Take the free 56-question career fit test. About 8 minutes.</p>
       <a class="btn btn-primary" href="/quiz">Start the free test</a>
     </div>
 

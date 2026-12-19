@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Edit this file to change the quiz. bigfive items are public-domain IPIP items (Goldberg, 1992): https://ipip.ori.org/New_IPIP-50-item-scale.htm . trait = E (Extraversion), A (Agreeableness), C (Conscientiousness), N (Neuroticism), O (Openness). reverse=true means the answer is flipped (6 - value) before scoring. Each quiz session randomly picks bigFivePerTrait items per trait and shuffles the order.",
+  "note": "Edit this file to change the quiz. bigfive items are public-domain IPIP items (Goldberg, 1992): https://ipip.ori.org/New_IPIP-50-item-scale.htm . trait = E (Extraversion), A (Agreeableness), C (Conscientiousness), N (Neuroticism), O (Openness). reverse=true means the answer is flipped (6 - value) before scoring. Each quiz session randomly picks bigFivePerTrait items per trait, interestPerSession items per RIASEC area and careerPerSession career-choice questions, then shuffles the order. interests are our own Likert items: 1 = strongly disagree … 5 = strongly agree; reverse=true means the answer is flipped (6 - value) before scoring.",
   "scale": [
     {
       "value": 1,
@@ -583,6 +583,195 @@
           }
         }
       ]
+    }
+  ],
+  "interestPerSession": 5,
+  "interests": [
+    {
+      "id": "ir1",
+      "code": "R",
+      "text": "I enjoy working with my hands to build or repair things."
+    },
+    {
+      "id": "ir2",
+      "code": "R",
+      "text": "I like being outdoors or moving around rather than sitting at a desk."
+    },
+    {
+      "id": "ir3",
+      "code": "R",
+      "text": "I would enjoy operating machines, tools or equipment."
+    },
+    {
+      "id": "ir4",
+      "code": "R",
+      "text": "I like tasks where I can see a concrete result at the end."
+    },
+    {
+      "id": "ir5",
+      "code": "R",
+      "text": "I enjoy learning how mechanical or technical things work."
+    },
+    {
+      "id": "ir6",
+      "code": "R",
+      "reverse": true,
+      "text": "I would rather sit at a desk than work with tools or materials."
+    },
+    {
+      "id": "ii1",
+      "code": "I",
+      "text": "I enjoy digging into a problem until I understand the root cause."
+    },
+    {
+      "id": "ii2",
+      "code": "I",
+      "text": "I like analysing data or evidence to find patterns."
+    },
+    {
+      "id": "ii3",
+      "code": "I",
+      "text": "I enjoy reading or researching topics deeply."
+    },
+    {
+      "id": "ii4",
+      "code": "I",
+      "text": "I like asking why and testing explanations."
+    },
+    {
+      "id": "ii5",
+      "code": "I",
+      "text": "I would enjoy designing experiments or studies."
+    },
+    {
+      "id": "ii6",
+      "code": "I",
+      "reverse": true,
+      "text": "I prefer not to spend time analysing why something happened, as long as it works."
+    },
+    {
+      "id": "ia1",
+      "code": "A",
+      "text": "I enjoy drawing, writing, designing or making things."
+    },
+    {
+      "id": "ia2",
+      "code": "A",
+      "text": "I like coming up with original ideas and ways to express them."
+    },
+    {
+      "id": "ia3",
+      "code": "A",
+      "text": "I would enjoy creating visuals, stories or music."
+    },
+    {
+      "id": "ia4",
+      "code": "A",
+      "text": "I prefer open-ended tasks where I can improvise."
+    },
+    {
+      "id": "ia5",
+      "code": "A",
+      "text": "I notice beauty and design in everyday things."
+    },
+    {
+      "id": "ia6",
+      "code": "A",
+      "reverse": true,
+      "text": "I prefer clear routines to open-ended creative tasks."
+    },
+    {
+      "id": "is1",
+      "code": "S",
+      "text": "I enjoy helping people learn or solve problems."
+    },
+    {
+      "id": "is2",
+      "code": "S",
+      "text": "I like listening to people and supporting them."
+    },
+    {
+      "id": "is3",
+      "code": "S",
+      "text": "I would enjoy teaching, coaching or mentoring others."
+    },
+    {
+      "id": "is4",
+      "code": "S",
+      "text": "I feel good when I can make someone's day better."
+    },
+    {
+      "id": "is5",
+      "code": "S",
+      "text": "I prefer work where I interact with people most of the day."
+    },
+    {
+      "id": "is6",
+      "code": "S",
+      "reverse": true,
+      "text": "I prefer working alone on tasks rather than helping people all day."
+    },
+    {
+      "id": "ie1",
+      "code": "E",
+      "text": "I enjoy persuading people and pitching ideas."
+    },
+    {
+      "id": "ie2",
+      "code": "E",
+      "text": "I like leading a team towards a goal."
+    },
+    {
+      "id": "ie3",
+      "code": "E",
+      "text": "I would enjoy starting a business or a new venture."
+    },
+    {
+      "id": "ie4",
+      "code": "E",
+      "text": "I am comfortable taking charge in a group."
+    },
+    {
+      "id": "ie5",
+      "code": "E",
+      "text": "I enjoy negotiating and closing deals."
+    },
+    {
+      "id": "ie6",
+      "code": "E",
+      "reverse": true,
+      "text": "I would rather follow a plan than lead or persuade others."
+    },
+    {
+      "id": "ic1",
+      "code": "C",
+      "text": "I enjoy organising information, files and schedules."
+    },
+    {
+      "id": "ic2",
+      "code": "C",
+      "text": "I like following clear processes and checklists."
+    },
+    {
+      "id": "ic3",
+      "code": "C",
+      "text": "I am good at keeping accurate records or spreadsheets."
+    },
+    {
+      "id": "ic4",
+      "code": "C",
+      "text": "I prefer work with clear rules and predictable steps."
+    },
+    {
+      "id": "ic5",
+      "code": "C",
+      "text": "I enjoy checking details to make sure nothing is missed."
+    },
+    {
+      "id": "ic6",
+      "code": "C",
+      "reverse": true,
+      "text": "I dislike organising files, schedules or records."
     }
   ]
 }

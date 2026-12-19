@@ -14,6 +14,8 @@ export interface Env {
   SITE_URL?: string;
   CREEM_API_KEY?: string;
   CREEM_PRODUCT_ID?: string;
+  /** Optional JSON map of test slug → Creem product id, e.g. {"type-16":"prod_xxx"}. */
+  CREEM_PRODUCT_IDS?: string;
   /** Defaults to https://api.creem.io. Use https://test-api.creem.io for test mode. */
   CREEM_API_URL?: string;
   CREEM_WEBHOOK_SECRET?: string;
@@ -32,6 +34,7 @@ export interface SessionRow {
   id: string;
   created_at: string;
   lang: string;
+  test?: string;
   answers: string;
   scores: string;
   paid: number;

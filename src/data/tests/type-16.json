@@ -1,0 +1,477 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "title": "16 Personality Types Test",
+  "navTitle": "16 Types",
+  "tagline": "Find your 16-type personality profile",
+  "metaDescription": "Free 16 personality types test: 32 quick statements give you a four-letter type. Unlock strengths, careers and relationship insights for $9.90.",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "resultLabel": "Your type",
+  "resultMeta": "16-type code",
+  "barsTitle": "Your preference scores",
+  "showBars": false,
+  "locked": [
+    "Your full profile: strengths and blind spots",
+    "Work style and career directions that fit",
+    "How you show up in relationships",
+    "Practical growth tips",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection tool. Personality types are a snapshot of your preferences, not a diagnosis or a limit on what you can do.",
+  "intro": [
+    "The 16 Personality Types Test looks at four everyday preference pairs — how you recharge, take in information, make decisions and organise your life. Answer 32 short statements and get a four-letter type you can use to understand your habits and work style.",
+    "Your type is free. Unlock the full report for $9.90 to get your strengths, blind spots, work style, relationships and practical next steps."
+  ],
+  "highlights": [
+    "Extraversion vs Introversion — where you get your energy",
+    "Sensing vs Intuition — how you take in information",
+    "Thinking vs Feeling — how you make decisions",
+    "Judging vs Perceiving — how you plan your day"
+  ],
+  "faq": [
+    {
+      "q": "Is this the official MBTI test?",
+      "a": "No. This is an independent 16-type test inspired by the same four preference pairs. The questions are our own and this site is not affiliated with any trademarked assessment."
+    },
+    {
+      "q": "How is my type calculated?",
+      "a": "Each statement is scored on a five-point agreement scale. For each of the four pairs, the side with the higher score gives one letter — for example E or I — and the four letters make your type."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your four-letter type and its name. Paid ($9.90, one time): the full profile with strengths, blind spots, work style, relationships and tips."
+    },
+    {
+      "q": "Can my type change?",
+      "a": "Preference scores often drift a little with mood, age and situation. Treat your type as a useful snapshot, not a fixed box."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "E", "name": "Extraversion" },
+    { "key": "I", "name": "Introversion" },
+    { "key": "S", "name": "Sensing" },
+    { "key": "N", "name": "Intuition" },
+    { "key": "T", "name": "Thinking" },
+    { "key": "F", "name": "Feeling" },
+    { "key": "J", "name": "Judging" },
+    { "key": "P", "name": "Perceiving" }
+  ],
+  "perDim": { "E": 4, "I": 4, "S": 4, "N": 4, "T": 4, "F": 4, "J": 4, "P": 4 },
+  "pairs": [
+    ["E", "I"],
+    ["S", "N"],
+    ["T", "F"],
+    ["J", "P"]
+  ],
+  "questions": [
+    { "id": "e1", "dim": "E", "text": "I feel energised after spending time with a group of people." },
+    { "id": "e2", "dim": "E", "text": "I start conversations with strangers without much hesitation." },
+    { "id": "e3", "dim": "E", "text": "In meetings, I am usually one of the first to speak up." },
+    { "id": "e4", "dim": "E", "text": "I enjoy being the centre of attention at a party or event." },
+    {
+      "id": "e5",
+      "dim": "E",
+      "reverse": true,
+      "text": "Long stretches of socialising drain me more than they energise me."
+    },
+    { "id": "i1", "dim": "I", "text": "I prefer to think things through quietly before I share them." },
+    { "id": "i2", "dim": "I", "text": "I prefer one-to-one conversations to big group gatherings." },
+    { "id": "i3", "dim": "I", "text": "I need plenty of time alone to recharge after a busy day." },
+    { "id": "i4", "dim": "I", "text": "I often replay conversations in my head after they happen." },
+    { "id": "i5", "dim": "I", "reverse": true, "text": "I get bored quickly when I am not around other people." },
+    { "id": "s1", "dim": "S", "text": "I trust facts and hands-on experience more than theories." },
+    { "id": "s2", "dim": "S", "text": "I notice small details in my surroundings that others miss." },
+    { "id": "s3", "dim": "S", "text": "I prefer proven, practical methods over experiments." },
+    { "id": "s4", "dim": "S", "text": "I like clear, step-by-step instructions." },
+    {
+      "id": "s5",
+      "dim": "S",
+      "reverse": true,
+      "text": "I often get lost in abstract ideas that have no obvious use yet."
+    },
+    { "id": "n1", "dim": "N", "text": "I often think about how things could be different in the future." },
+    { "id": "n2", "dim": "N", "text": "I enjoy discussing abstract ideas and possibilities." },
+    { "id": "n3", "dim": "N", "text": "I quickly see patterns and connections between unrelated things." },
+    { "id": "n4", "dim": "N", "text": "I get bored by routine and look for new ways of doing things." },
+    {
+      "id": "n5",
+      "dim": "N",
+      "reverse": true,
+      "text": "I prefer focusing on what is happening now rather than what might happen."
+    },
+    { "id": "t1", "dim": "T", "text": "I make decisions based on logic more than feelings." },
+    {
+      "id": "t2",
+      "dim": "T",
+      "text": "When someone disagrees with me, I focus on the facts, not on keeping the mood pleasant."
+    },
+    { "id": "t3", "dim": "T", "text": "I can give critical feedback without much discomfort." },
+    { "id": "t4", "dim": "T", "text": "I value fairness more than harmony when I have to choose." },
+    {
+      "id": "t5",
+      "dim": "T",
+      "reverse": true,
+      "text": "I often put myself in others' shoes before judging a decision."
+    },
+    { "id": "f1", "dim": "F", "text": "I quickly notice when someone in the room feels uncomfortable." },
+    { "id": "f2", "dim": "F", "text": "I weigh how a decision will affect people before I weigh the numbers." },
+    { "id": "f3", "dim": "F", "text": "It bothers me when people argue, even if I am not involved." },
+    { "id": "f4", "dim": "F", "text": "I often praise others and try to keep the mood warm." },
+    {
+      "id": "f5",
+      "dim": "F",
+      "reverse": true,
+      "text": "I can push ahead with a decision even if it upsets people I care about."
+    },
+    { "id": "j1", "dim": "J", "text": "I like to have a plan before I start a task." },
+    { "id": "j2", "dim": "J", "text": "I feel uneasy when things are left open until the last minute." },
+    { "id": "j3", "dim": "J", "text": "I make to-do lists and mostly follow them." },
+    { "id": "j4", "dim": "J", "text": "I finish tasks before the deadline so nothing hangs over me." },
+    { "id": "j5", "dim": "J", "reverse": true, "text": "I prefer to keep my options open and decide later." },
+    { "id": "p1", "dim": "P", "text": "I prefer to adapt as I go rather than follow a fixed plan." },
+    { "id": "p2", "dim": "P", "text": "I do some of my best work close to the deadline." },
+    { "id": "p3", "dim": "P", "text": "I enjoy changing plans at the last minute." },
+    { "id": "p4", "dim": "P", "text": "I feel stressed when everything is planned out well in advance." },
+    { "id": "p5", "dim": "P", "text": "I keep my workspace flexible rather than neatly organised." }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "The Steady Organiser",
+      "tagline": "Reliable, methodical and quietly dependable.",
+      "summary": "You get things done the way you said you would. You trust facts, clear rules and steady effort, and people quickly learn they can count on you.",
+      "strengths": [
+        "Reliable — you finish what you start",
+        "Organised and detail-focused",
+        "Calm under pressure when plans fall apart"
+      ],
+      "growth": [
+        "Can resist new methods even when they would help",
+        "May shoulder too much instead of delegating",
+        "Could share your reasoning more openly with others"
+      ],
+      "work": "You do best where expectations are clear, quality matters and follow-through is valued.",
+      "relationships": "You show care through actions and loyalty more than words — being reliable is how you say 'I care'.",
+      "tips": [
+        "Pick one process you could simplify instead of repeating it",
+        "Delegate one task this week and focus on the outcome",
+        "Say what you appreciate in people out loud once a week"
+      ]
+    },
+    "ISFJ": {
+      "name": "The Quiet Guardian",
+      "tagline": "Warm, careful and loyal.",
+      "summary": "You notice what people need and quietly make sure it gets done. You value stability, clear expectations and a small circle you deeply trust.",
+      "strengths": [
+        "Thoughtful and attentive to others' needs",
+        "Careful with details and commitments",
+        "Patient and steady when things go wrong"
+      ],
+      "growth": [
+        "Find it hard to say no or ask for help",
+        "Can take criticism personally",
+        "May avoid change even when it would help"
+      ],
+      "work": "You thrive where you can support people or keep important systems running reliably.",
+      "relationships": "You show love through small, consistent acts of care and remember details others forget.",
+      "tips": [
+        "Name one thing you need instead of hoping others notice",
+        "Try one small new approach this month without judging it early",
+        "Ask for help with one task you would usually handle alone"
+      ]
+    },
+    "INFJ": {
+      "name": "The Private Idealist",
+      "tagline": "Insightful, principled and quietly determined.",
+      "summary": "You read people and situations quickly and care about meaning, fairness and doing things right. You share your deepest thoughts with only a few.",
+      "strengths": [
+        "Deep insight into people and motives",
+        "Focused on long-term meaning and values",
+        "Creative, original thinking"
+      ],
+      "growth": [
+        "Can be a perfectionist and burn out quietly",
+        "May hold back criticism until you withdraw",
+        "Can find it hard to delegate"
+      ],
+      "work": "You work best on problems that matter, with autonomy and time to think deeply.",
+      "relationships": "You want close, honest connections and give a lot once you trust someone.",
+      "tips": [
+        "Share a half-formed idea before it feels perfect",
+        "Set one clear boundary this week",
+        "Test a worry with someone you trust instead of settling it alone"
+      ]
+    },
+    "INTJ": {
+      "name": "The Independent Architect",
+      "tagline": "Strategic, curious and self-directed.",
+      "summary": "You think in systems and plans, and you like to solve hard problems your own way. You value competence and results over small talk.",
+      "strengths": [
+        "Sees the big picture and the path to it",
+        "Independent and decisive under pressure",
+        "Quick to learn complex topics"
+      ],
+      "growth": [
+        "Can come across as blunt or impatient",
+        "May dismiss feelings as noise",
+        "Can over-plan instead of acting"
+      ],
+      "work": "You do best with complex problems, autonomy and high standards.",
+      "relationships": "You show care by solving problems and being dependable; you need space and respect.",
+      "tips": [
+        "Ask how a decision will land for people before you announce it",
+        "Ship a rough version earlier than feels comfortable",
+        "Say one appreciative thing out loud each day"
+      ]
+    },
+    "ISTP": {
+      "name": "The Hands-On Problem Solver",
+      "tagline": "Practical, calm and quick on your feet.",
+      "summary": "You like to understand how things work by taking them apart, and you stay calm when something breaks. You prefer doing to discussing.",
+      "strengths": ["Practical problem-solving", "Calm and resourceful in a crisis", "Learns fast by doing"],
+      "growth": [
+        "Can lose interest once the challenge is gone",
+        "May avoid long-term plans and commitments",
+        "Can seem distant to people who want to talk"
+      ],
+      "work": "You thrive with hands-on, varied work where you can fix, build or troubleshoot.",
+      "relationships": "You care through actions and shared activities rather than long emotional talks.",
+      "tips": [
+        "Write a simple three-month goal so you do not drift",
+        "Tell someone important what you appreciate in plain words",
+        "Finish one task before starting something new"
+      ]
+    },
+    "ISFP": {
+      "name": "The Gentle Maker",
+      "tagline": "Warm, observant and quietly creative.",
+      "summary": "You notice beauty in people and moments, and you live by your own values more than anyone else's rules. You prefer showing care through actions.",
+      "strengths": [
+        "Sensitive to people's moods and surroundings",
+        "Creative with a strong personal taste",
+        "Adaptable and easy to be around"
+      ],
+      "growth": [
+        "Can avoid conflict until it builds up",
+        "May struggle with long-term planning",
+        "Can take criticism of your work too personally"
+      ],
+      "work": "You do your best work in a supportive setting where you can create and see the impact on people.",
+      "relationships": "You are loyal and gentle, and you notice the small gestures others miss.",
+      "tips": [
+        "Raise a small concern early instead of letting it slide",
+        "Plan one thing you care about this month and block time for it",
+        "Ask for feedback on a draft rather than the finished piece"
+      ]
+    },
+    "INFP": {
+      "name": "The Inner-World Dreamer",
+      "tagline": "Imaginative, idealistic and deeply caring.",
+      "summary": "You have a rich inner world and strong values, and you want your work to mean something. You are gentle with others but often hard on yourself.",
+      "strengths": ["Creative and open-minded", "Deeply empathetic and accepting", "Driven by strong personal values"],
+      "growth": [
+        "Can struggle to finish an imperfect idea",
+        "May take criticism too personally",
+        "Can overthink small decisions"
+      ],
+      "work": "You thrive on meaningful, creative work with space to focus and a supportive team.",
+      "relationships": "You want authenticity and deep connection, and give a lot to the people you trust.",
+      "tips": [
+        "Pick one idea and ship a small version this week",
+        "Write down what you would tell a friend in your situation",
+        "Say no to one request that does not fit your priorities"
+      ]
+    },
+    "INTP": {
+      "name": "The Curious Analyst",
+      "tagline": "Logical, inventive and endlessly curious.",
+      "summary": "You love understanding why things work and exploring ideas in depth. You are at your best with open problems and bored by routine.",
+      "strengths": ["Sharp analytical thinking", "Original ideas and healthy scepticism", "Independent learner"],
+      "growth": [
+        "Can overthink and keep postponing action",
+        "May come across as detached",
+        "Can lose track of deadlines and admin"
+      ],
+      "work": "You do best with complex, open-ended problems and the freedom to explore them.",
+      "relationships": "You show care by sharing ideas and respecting independence; remember to express feelings too.",
+      "tips": [
+        "Set a deadline and a rough first version for your next idea",
+        "Ask someone how their day went and just listen",
+        "Automate or schedule the admin you always forget"
+      ]
+    },
+    "ESTP": {
+      "name": "The Fast-Moving Doer",
+      "tagline": "Energetic, direct and action-first.",
+      "summary": "You act first and adjust as you go, and you are good at reading a room and seizing chances. You get bored by long meetings and theory.",
+      "strengths": ["Decisive and quick to act", "Calm in fast-changing situations", "Persuasive and easy to talk to"],
+      "growth": [
+        "Can rush past details and long-term consequences",
+        "May get restless with routines",
+        "Can be impatient with slower people"
+      ],
+      "work": "You thrive where there is action, variety and immediate feedback.",
+      "relationships": "You are fun, generous and up for anything; slow down for the deeper conversations too.",
+      "tips": [
+        "Pause for a day before big impulsive decisions",
+        "Finish one thing you started before jumping to the next",
+        "Ask a quieter person what they think before deciding"
+      ]
+    },
+    "ESFP": {
+      "name": "The Bright Spark",
+      "tagline": "Spontaneous, warm and lives in the moment.",
+      "summary": "You bring energy and warmth to the room and help people feel at ease. You learn best by trying things and prefer experiences over theories.",
+      "strengths": [
+        "Enthusiastic and encouraging",
+        "Practically helpful to people around you",
+        "Adapts quickly to change"
+      ],
+      "growth": [
+        "May avoid conflict to keep the peace",
+        "Can struggle with long-term planning",
+        "Can give too much of your time to others"
+      ],
+      "work": "You do best in people-facing, active work where you see results right away.",
+      "relationships": "You are affectionate and present — you make ordinary days feel good.",
+      "tips": [
+        "Save or plan for one thing you actually want",
+        "Raise a small issue while it is still small",
+        "Keep one hour a week just for yourself"
+      ]
+    },
+    "ENFP": {
+      "name": "The Idea Starter",
+      "tagline": "Curious, warm and full of possibilities.",
+      "summary": "You see patterns and potential everywhere, and you bring a spark to people and projects. You love starting things and need help finishing them.",
+      "strengths": [
+        "Creative and constantly curious",
+        "Warm and quick to connect with people",
+        "Sees possibilities others miss"
+      ],
+      "growth": [
+        "Can start more than you finish",
+        "May take setbacks personally",
+        "Can lose interest once the novelty fades"
+      ],
+      "work": "You flourish with variety, people and creative problem-solving; routine drains you fast.",
+      "relationships": "You want deep, genuine connection and are affectionate and attentive — leave room for your own needs too.",
+      "tips": [
+        "Keep at most two active projects at a time",
+        "Finish one small thing before starting the next",
+        "Block 20 minutes a week to review what matters"
+      ]
+    },
+    "ENTP": {
+      "name": "The Sharp Debater",
+      "tagline": "Inventive, quick-witted and loves a challenge.",
+      "summary": "You enjoy testing ideas, arguing both sides and finding smarter ways to do things. You spot problems fast and enjoy the game of thinking.",
+      "strengths": [
+        "Quick, original thinker",
+        "Confident in debates and brainstorming",
+        "Good at spotting flaws in plans"
+      ],
+      "growth": [
+        "Can argue for the sake of winning",
+        "May drop projects once they get routine",
+        "Can come across as insensitive"
+      ],
+      "work": "You thrive where there is challenge, change and room to experiment.",
+      "relationships": "You show engagement through discussion; you need people who can push back and laugh about it.",
+      "tips": [
+        "Ask 'is this useful now?' before offering a critique",
+        "Take one idea all the way through to the finish",
+        "Check how your tone lands with quieter people"
+      ]
+    },
+    "ESTJ": {
+      "name": "The Take-Charge Manager",
+      "tagline": "Organised, direct and gets things done.",
+      "summary": "You like clear goals, clear roles and decisions that move things forward. You are reliable and not afraid to lead when others hesitate.",
+      "strengths": [
+        "Organised and decisive",
+        "Strong sense of responsibility",
+        "Good at setting standards and meeting them"
+      ],
+      "growth": [
+        "Can be inflexible about 'the right way'",
+        "May forget to ask how people feel about changes",
+        "Can take on too much control"
+      ],
+      "work": "You do best where there are clear goals, authority and measurable results.",
+      "relationships": "You show care by showing up and sorting things out; sometimes people want listening, not solutions.",
+      "tips": [
+        "Ask for one alternative before deciding",
+        "Listen for feelings as well as facts in a disagreement",
+        "Delegate one task fully and resist checking every detail"
+      ]
+    },
+    "ESFJ": {
+      "name": "The Warm Host",
+      "tagline": "Caring, sociable and dependable.",
+      "summary": "You are tuned into other people, you enjoy being useful and you like plans that keep everyone happy. You value belonging and harmony.",
+      "strengths": [
+        "Warm, welcoming and easy to trust",
+        "Organised and dependable",
+        "Good at bringing people together"
+      ],
+      "growth": [
+        "May care too much what others think",
+        "Can avoid conflict until it hurts",
+        "May overcommit to helping others"
+      ],
+      "work": "You do well in people-facing, organised environments where your care is valued.",
+      "relationships": "You are generous and attentive, and often the one who keeps everyone in touch.",
+      "tips": [
+        "Say no to one request a week to protect your time",
+        "Ask what you want before asking what others will think",
+        "Let someone help you for a change"
+      ]
+    },
+    "ENFJ": {
+      "name": "The Encouraging Guide",
+      "tagline": "Warm, driven and people-centred.",
+      "summary": "You notice people's potential and naturally step up to guide and encourage them. You care about harmony and doing something meaningful together.",
+      "strengths": [
+        "Empathetic and inspiring",
+        "Natural organiser of people and plans",
+        "Good at giving feedback that helps"
+      ],
+      "growth": [
+        "May take on other people's problems as your own",
+        "Can be hurt by criticism or conflict",
+        "May avoid decisions that disappoint people"
+      ],
+      "work": "You thrive where you grow people and move a team towards something meaningful.",
+      "relationships": "You give generously and want deep loyalty; let others show up for you too.",
+      "tips": [
+        "Check your own energy before fixing someone else's",
+        "Say the hard thing kindly instead of postponing it",
+        "Accept help without feeling you owe something back"
+      ]
+    },
+    "ENTJ": {
+      "name": "The Decisive Leader",
+      "tagline": "Bold, strategic and goal-driven.",
+      "summary": "You see what needs to happen and like to get others moving with you. You are confident in decisions and impatient with wasted time.",
+      "strengths": ["Strategic and decisive", "Confident under pressure", "Good at turning plans into results"],
+      "growth": [
+        "Can come across as dominating",
+        "May overlook feelings and burnout — yours and others'",
+        "Can be impatient with slower processes"
+      ],
+      "work": "You do best where you can lead, set ambitious goals and be measured on outcomes.",
+      "relationships": "You show care by taking charge and solving things; leave room for conversations that are not about outcomes.",
+      "tips": [
+        "Ask 'what am I missing?' before pushing your plan",
+        "Schedule downtime you will not cancel",
+        "Give feedback focused on the person's growth, not their mistake"
+      ]
+    }
+  }
+}

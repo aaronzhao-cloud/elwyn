@@ -2,8 +2,8 @@
 import Layout from '~/layouts/PageLayout.astro';
 
 const metadata = {
-  title: 'Your Career Fit Report',
-  description: 'Your personalised career fit report.',
+  title: 'Your Report',
+  description: 'Your personalised Elwyn report.',
   robots: { index: false, follow: false },
 };
 ---
@@ -18,21 +18,13 @@ const metadata = {
     <div id="report-error" class="hidden py-20 text-center">
       <h1 class="mb-2 text-2xl font-bold">Report not found</h1>
       <p id="report-error-text" class="mb-6 text-muted"></p>
-      <a class="btn btn-primary" href="/quiz">Take the free test</a>
+      <a class="btn btn-primary" href="/tests/">Take a free test</a>
     </div>
 
     <div id="report-body" class="hidden"></div>
   </section>
 
   <script>
-    const TRAIT_LABELS: Record<string, string> = {
-      O: 'Openness',
-      C: 'Conscientiousness',
-      E: 'Extraversion',
-      A: 'Agreeableness',
-      N: 'Emotional reactivity',
-    };
-
     const esc = (s: unknown) =>
       String(s ?? '').replace(
         /[&<>"']/g,
@@ -65,31 +57,121 @@ const metadata = {
       errorText.textContent = msg;
     }
 
-    function bars(scores: Record<string, number>): string {
-      return Object.entries(TRAIT_LABELS)
-        .map(([key, label]) => {
-          const v = Math.max(0, Math.min(100, Number(scores?.[key] ?? 0)));
-          return `
-            <div>
-              <div class="mb-1 flex items-center justify-between text-sm">
-                <span class="font-medium">${esc(label)}</span>
-                <span class="text-muted">${v}/100</span>
-              </div>
-              <div class="h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
-                <div class="h-2 rounded-full bg-primary" style="width:${v}%"></div>
-              </div>
-            </div>`;
-        })
-        .join('');
+    interface PreviewBar {
+      key: string;
+      label: string;
+      value: number;
+    }
+    interface TestPreview {
+      resultLabel: string;
+      resultCode: string | null;
+      resultMeta: string;
+      resultName: string;
+      resultTagline: string;
+      resultScore?: number | null;
+      showBars: boolean;
+      barsTitle: string;
+      bars: PreviewBar[];
+      extraBarsTitle?: string;
+      extraBars?: PreviewBar[];
+    }
+    interface TestInfo {
+      slug: string;
+      title: string;
+      priceUsd: number;
+      minutes: number;
+      locked: string[];
+      resultLabel: string;
+      resultMeta: string;
+      tagline: string;
+    }
+    interface ReportRole {
+      title: string;
+      fit: number;
+      why: string;
+      strengths: string[];
+      gaps: string[];
+      plan: Array<{ month: number; focus: string }>;
+    }
+    interface CareerReport {
+      headline: string;
+      summary: string;
+      disclaimer: string;
+      roles: ReportRole[];
+    }
+    interface ReportBlock {
+      title: string;
+      paragraphs?: string[];
+      bullets?: string[];
+    }
+    interface GenericReport {
+      headline: string;
+      summary: string;
+      disclaimer: string;
+      blocks: ReportBlock[];
     }
 
-    function lockedList(): string {
-      const items = [
-        'Top 3 role matches in full detail',
-        'Your strengths and gaps for each role',
-        'A 90-day action plan',
-        'A clean PDF you can keep',
-      ];
+    let currentTest: TestInfo | null = null;
+
+    function priceLabel(usd: number): string {
+      return `$${Number(usd || 0).toFixed(2)}`;
+    }
+
+    function barHtml(b: PreviewBar): string {
+      const v = Math.max(0, Math.min(100, Math.round(Number(b.value) || 0)));
+      return `
+        <div>
+          <div class="mb-1 flex items-center justify-between text-sm">
+            <span class="font-medium">${esc(b.label)}</span>
+            <span class="text-muted">${v}/100</span>
+          </div>
+          <div class="h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+            <div class="h-2 rounded-full bg-primary" style="width:${v}%"></div>
+          </div>
+        </div>`;
+    }
+
+    function barsCard(title: string, bars: PreviewBar[]): string {
+      return `
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+          <h2 class="mb-5 text-lg font-bold">${esc(title)}</h2>
+          <div class="space-y-4">${(bars || []).map(barHtml).join('')}</div>
+        </div>`;
+    }
+
+    function resultCardHtml(preview: TestPreview): string {
+      const score = preview.resultScore;
+      const hasScore = typeof score === 'number' && Number.isFinite(score);
+      const codeHtml = preview.resultCode
+        ? `<p class="mt-1 text-sm text-muted">${esc(preview.resultMeta || 'Code')}: <span class="font-bold tracking-wider text-gray-900 dark:text-white">${esc(preview.resultCode)}</span></p>`
+        : preview.resultMeta
+          ? `<p class="mt-1 text-sm text-muted">${esc(preview.resultMeta)}</p>`
+          : '';
+      return `
+        <div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+          <p class="mb-1 text-sm font-bold uppercase tracking-wide text-secondary">${esc(preview.resultLabel)}</p>
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h2 class="text-2xl font-bold md:text-3xl">${esc(preview.resultName)}</h2>
+              ${codeHtml}
+            </div>
+            ${hasScore ? `<span class="text-4xl font-extrabold text-primary">${esc(score)}%</span>` : ''}
+          </div>
+          ${
+            hasScore
+              ? `<div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+                   <div class="h-2 rounded-full bg-primary" style="width:${Math.max(0, Math.min(100, Number(score) || 0))}%"></div>
+                 </div>`
+              : ''
+          }
+          ${preview.resultTagline ? `<p class="mt-3 text-muted">${esc(preview.resultTagline)}</p>` : ''}
+        </div>`;
+    }
+
+    function lockedList(test: TestInfo | null): string {
+      const items = test?.locked?.length
+        ? test.locked
+        : ['Full report details', 'Practical next steps', 'A clean PDF you can keep'];
       return `<ul class="space-y-2 text-sm">
         ${items
           .map(
@@ -100,55 +182,37 @@ const metadata = {
       </ul>`;
     }
 
-    interface PreviewData {
-      bigfive: Record<string, number>;
-      top: Array<{ title: string; fit: number }>;
-    }
+    function renderPreview(preview: TestPreview, test: TestInfo | null) {
+      const title = test?.title || 'Your result';
+      const price = priceLabel(test?.priceUsd ?? 9.9);
+      const barsBlock = preview.showBars ? barsCard(preview.barsTitle || 'Your scores', preview.bars) : '';
+      const extraBlock =
+        preview.extraBars && preview.extraBars.length
+          ? `<div class="mt-8">${barsCard(preview.extraBarsTitle || 'More scores', preview.extraBars)}</div>`
+          : '';
 
-    function renderPreview(preview: PreviewData, paid: boolean) {
-      const top = preview?.top?.[0];
       bodyEl.innerHTML = `
         <div class="mb-8">
-          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${paid ? 'Your report' : 'Free preview'}</p>
-          <h1 class="text-3xl font-bold font-heading md:text-4xl">Your career fit preview</h1>
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">Free preview</p>
+          <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(title)}</h1>
           <p class="mt-3 text-lg text-muted">Here is what your answers show. Unlock the full report to see the detail.</p>
         </div>
 
-        ${
-          top
-            ? `<div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
-                <p class="mb-1 text-sm font-bold uppercase tracking-wide text-secondary">Your top match</p>
-                <div class="flex flex-wrap items-end justify-between gap-4">
-                  <h2 class="text-2xl font-bold md:text-3xl">${esc(top.title)}</h2>
-                  <span class="text-4xl font-extrabold text-primary">${esc(top.fit)}%</span>
-                </div>
-                <div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
-                  <div class="h-2 rounded-full bg-primary" style="width:${Number(top.fit) || 0}%"></div>
-                </div>
-                <p class="mt-2 text-sm text-muted">Match score 0–100, based on your interest and personality answers.</p>
-              </div>`
-            : ''
-        }
+        ${resultCardHtml(preview)}
 
         <div class="grid gap-8 md:grid-cols-2">
-          <div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
-            <h2 class="mb-1 text-lg font-bold">Your personality profile</h2>
-            <p class="mb-5 text-sm text-muted">Five traits from the public-domain IPIP Big Five items.</p>
-            <div class="space-y-4">${bars(preview?.bigfive || {})}</div>
-          </div>
+          ${barsBlock}
 
           <div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
-            <h2 class="mb-1 text-lg font-bold">${paid ? 'What else is in your report' : 'Unlock the full report'}</h2>
-            ${lockedList()}
-            ${
-              paid
-                ? `<p class="mt-4 text-sm text-muted">Your full report is below.</p>`
-                : `<button id="unlock-btn" type="button" class="btn btn-primary mt-5 w-full justify-center">Unlock the full report — $9.90</button>
-                   <p class="mt-3 text-center text-xs text-muted">One-time payment. No subscription. Checkout by Creem.</p>
-                   <p id="checkout-msg" class="mt-3 hidden text-center text-sm text-red-600 dark:text-red-400"></p>`
-            }
+            <h2 class="mb-4 text-lg font-bold">Unlock the full report</h2>
+            ${lockedList(test)}
+            <button id="unlock-btn" type="button" class="btn btn-primary mt-5 w-full justify-center">Unlock the full report — ${esc(price)}</button>
+            <p class="mt-3 text-center text-xs text-muted">One-time payment. No subscription. Checkout by Creem.</p>
+            <p id="checkout-msg" class="mt-3 hidden text-center text-sm text-red-600 dark:text-red-400"></p>
           </div>
-        </div>`;
+        </div>
+
+        ${extraBlock}`;
 
       loadingEl.classList.add('hidden');
       errorEl.classList.add('hidden');
@@ -156,33 +220,25 @@ const metadata = {
 
       if (!reportViewTracked) {
         reportViewTracked = true;
-        track(paid ? 'report_paid_view' : 'report_preview_view');
+        track('report_preview_view', { test: test?.slug });
       }
       const btn = document.getElementById('unlock-btn') as HTMLButtonElement | null;
       if (btn) btn.addEventListener('click', () => void startCheckout(btn));
     }
 
-    interface ReportRole {
-      title: string;
-      fit: number;
-      why: string;
-      strengths: string[];
-      gaps: string[];
-      plan: Array<{ month: number; focus: string }>;
-    }
-    interface ReportData {
-      headline: string;
-      summary: string;
-      disclaimer: string;
-      roles: ReportRole[];
-    }
+    function renderPaidCareer(
+      data: {
+        report: CareerReport;
+        preview?: TestPreview;
+        more?: Array<{ title: string; fit: number }>;
+      },
+      test: TestInfo | null
+    ) {
+      const { report, preview, more } = data;
+      const slug = test?.slug || 'career-fit';
+      const traitBars = preview?.bars ?? [];
+      const interestBars = preview?.extraBars ?? [];
 
-    function renderPaid(data: {
-      scores: { bigfive: Record<string, number> };
-      report: ReportData;
-      more?: Array<{ title: string; fit: number }>;
-    }) {
-      const { report, scores, more } = data;
       const roleCards = (report.roles || [])
         .map(
           (r, i) => `
@@ -223,7 +279,8 @@ const metadata = {
       bodyEl.innerHTML = `
         <div class="no-print mb-6 flex flex-wrap items-center gap-3">
           <button id="print-pdf" type="button" class="btn btn-primary">Download PDF</button>
-          <a href="/quiz" class="btn btn-secondary">Retake the test</a>
+          <a href="/quiz/${esc(slug)}/" class="btn btn-secondary">Retake the test</a>
+          <a href="/tests/" class="btn btn-secondary">All tests</a>
         </div>
 
         <div class="mb-8">
@@ -232,10 +289,22 @@ const metadata = {
           <p class="mt-4 text-lg text-muted">${esc(report.summary)}</p>
         </div>
 
-        <div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
-          <h2 class="mb-5 text-lg font-bold">Your personality profile</h2>
-          <div class="grid gap-4 sm:grid-cols-2">${bars(scores?.bigfive || {})}</div>
-        </div>
+        ${
+          traitBars.length
+            ? `<div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+                 <h2 class="mb-5 text-lg font-bold">${esc(preview?.barsTitle || 'Your scores')}</h2>
+                 <div class="grid gap-4 sm:grid-cols-2">${traitBars.map(barHtml).join('')}</div>
+               </div>`
+            : ''
+        }
+        ${
+          interestBars.length
+            ? `<div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+                 <h2 class="mb-5 text-lg font-bold">${esc(preview?.extraBarsTitle || 'More scores')}</h2>
+                 <div class="grid gap-4 sm:grid-cols-2">${interestBars.map(barHtml).join('')}</div>
+               </div>`
+            : ''
+        }
 
         <h2 class="mb-4 text-2xl font-bold font-heading">Your top 3 matches</h2>
         <div class="space-y-6">${roleCards}</div>
@@ -263,8 +332,82 @@ const metadata = {
       }
     }
 
+    function renderPaidGeneric(data: { report: GenericReport; preview?: TestPreview }, test: TestInfo | null) {
+      const { report, preview } = data;
+      const slug = test?.slug || '';
+      const blocks = (report.blocks || [])
+        .map(
+          (b) => `
+          <section class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+            <h2 class="mb-3 text-xl font-bold font-heading">${esc(b.title)}</h2>
+            ${(b.paragraphs || []).map((p) => `<p class="mb-3 text-muted">${esc(p)}</p>`).join('')}
+            ${
+              b.bullets?.length
+                ? `<ul class="list-disc space-y-1 pl-5 text-muted">${b.bullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`
+                : ''
+            }
+          </section>`
+        )
+        .join('');
+
+      bodyEl.innerHTML = `
+        <div class="no-print mb-6 flex flex-wrap items-center gap-3">
+          <button id="print-pdf" type="button" class="btn btn-primary">Download PDF</button>
+          ${slug ? `<a href="/quiz/${esc(slug)}/" class="btn btn-secondary">Retake the test</a>` : ''}
+          <a href="/tests/" class="btn btn-secondary">All tests</a>
+        </div>
+
+        <div class="mb-8">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">Your full report</p>
+          <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(report.headline)}</h1>
+          <p class="mt-4 text-lg text-muted">${esc(report.summary)}</p>
+        </div>
+
+        ${preview ? resultCardHtml(preview) : ''}
+        ${preview?.showBars ? `<div class="mb-8">${barsCard(preview.barsTitle || 'Your scores', preview.bars)}</div>` : ''}
+
+        <div class="space-y-6">${blocks}</div>
+
+        <p class="mt-8 text-xs text-muted">${esc(report.disclaimer)}</p>
+        <div class="no-print mt-8">
+          <button id="print-pdf-2" type="button" class="btn btn-primary">Download PDF</button>
+        </div>`;
+
+      loadingEl.classList.add('hidden');
+      errorEl.classList.add('hidden');
+      bodyEl.classList.remove('hidden');
+
+      for (const id of ['print-pdf', 'print-pdf-2']) {
+        document.getElementById(id)?.addEventListener('click', () => window.print());
+      }
+    }
+
+    function renderPaid(
+      data: {
+        report: CareerReport | GenericReport;
+        preview?: TestPreview;
+        more?: Array<{ title: string; fit: number }>;
+      },
+      test: TestInfo | null
+    ) {
+      const r = data.report as CareerReport;
+      if (Array.isArray(r.roles) && r.roles.length) {
+        renderPaidCareer({ report: r, preview: data.preview, more: data.more }, test);
+      } else {
+        renderPaidGeneric({ report: data.report as GenericReport, preview: data.preview }, test);
+      }
+      if (!reportViewTracked) {
+        reportViewTracked = true;
+        track('report_paid_view', { test: test?.slug });
+      }
+    }
+
     async function startCheckout(btn: HTMLButtonElement) {
-      track('begin_checkout', { value: 9.9, currency: 'USD' });
+      track('begin_checkout', {
+        value: currentTest?.priceUsd ?? 9.9,
+        currency: 'USD',
+        test: currentTest?.slug,
+      });
       const msg = document.getElementById('checkout-msg');
       btn.disabled = true;
       const label = btn.textContent;
@@ -295,7 +438,7 @@ const metadata = {
         if (msg) {
           msg.textContent =
             code === 'payments_not_configured'
-              ? 'Payments are not open yet. Please check back soon.'
+              ? 'Payments for this report are not open yet. Please check back soon.'
               : 'Checkout is temporarily unavailable. Please try again in a minute.';
           msg.classList.remove('hidden');
         }
@@ -308,17 +451,18 @@ const metadata = {
       try {
         const res = await fetch(`/api/report/${encodeURIComponent(token)}`, { cache: 'no-store' });
         if (res.status === 404) {
-          showError('This report link does not exist. Check the link, or take the test to create a new one.');
+          showError('This report link does not exist. Check the link, or take a test to create a new one.');
           return;
         }
         if (!res.ok) throw new Error(`http_${res.status}`);
         const data = (await res.json()) as {
           paid: boolean;
-          preview?: PreviewData;
-          scores?: { bigfive: Record<string, number> };
-          report?: ReportData;
+          test?: TestInfo;
+          preview?: TestPreview;
+          report?: CareerReport | GenericReport;
           more?: Array<{ title: string; fit: number }>;
         };
+        currentTest = data.test ?? null;
 
         if (!data.paid) {
           if (justPaid && poll < 40) {
@@ -327,12 +471,12 @@ const metadata = {
             window.setTimeout(() => void load(poll + 1), 3000);
             return;
           }
-          if (data.preview) renderPreview(data.preview, false);
+          if (data.preview) renderPreview(data.preview, currentTest);
           return;
         }
 
-        if (data.report && data.scores) {
-          renderPaid({ scores: data.scores, report: data.report, more: data.more });
+        if (data.report) {
+          renderPaid({ report: data.report, preview: data.preview, more: data.more }, currentTest);
           if (justPaid) {
             // Drop the ?paid=1 flag from the address bar once the payment is confirmed.
             window.history.replaceState(null, '', `/report/?token=${encodeURIComponent(token)}`);
@@ -348,7 +492,7 @@ const metadata = {
     }
 
     if (!token || token.length < 8) {
-      showError('Missing report link. Take the test to get your own report.');
+      showError('Missing report link. Take a test to get your own report.');
     } else {
       void load(0);
     }

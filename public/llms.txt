@@ -1,25 +1,31 @@
 # Elwyn (https://elwyn.app)
 
-> A free 26-question career fit test built on public-domain Big Five (IPIP) items. See your top career match free; an optional one-time $9.90 report gives your top 3 role matches, skill gaps and a 90-day plan. No subscription, no account required.
+> Free, honest self-assessments with plain-English results. Each test shows your result free; an optional one-time full report adds detailed sections, practical tips and a printable PDF. No subscription, no account required.
 
-Elwyn is a self-reflection tool, not a clinical psychological assessment or a job guarantee.
+Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
+
+## Tests
+
+- [Career Fit Test](https://elwyn.app/tests/career-fit/): Big Five personality + RIASEC interests, 56 questions, about 8 minutes. Free: your personality scores, interest scores, Holland code and top career match. Full report $9.90: top 3 role matches out of 26 roles, gaps and a 90-day plan.
+- [16 Personality Types Test](https://elwyn.app/tests/type-16/): 32 questions across four preference pairs. Free: your four-letter type. Full report $9.90: strengths, growth areas, work style and relationships.
+- [Attachment Style Test](https://elwyn.app/tests/attachment-style/): 30 questions on anxiety and avoidance. Free: secure, anxious, avoidant or fearful-leaning style. Full report $6.99: what drives it, strengths and relationship tips.
+- [Love Languages Test](https://elwyn.app/tests/love-languages/): 30 questions across six ways of showing care. Free: your top way. Full report $9.90: what it means and how to use it with a partner.
+- [Communication Style Test](https://elwyn.app/tests/communication-style/): 24 questions across four styles. Free: your main style. Full report $9.90: strengths, blind spots and advice for work and relationships.
+- [Learning Style Test](https://elwyn.app/tests/learning-style/): 20 questions across four learning preferences. Free: your top preference. Full report $7.90: study tips that fit your style.
+- [Burnout & Stress Self-Check](https://elwyn.app/tests/burnout-check/): 24 questions on exhaustion, detachment and confidence. Free: your risk level. Full report $6.90: which area needs attention and practical recovery steps. Not a diagnosis.
+- [Overseas Adjustment Test](https://elwyn.app/tests/overseas-adjustment/): 30 questions on belonging, practical adjustment and emotional adjustment. Free: your overall score and level. Full report $7.90: where you are struggling and tips for students, expats and new movers.
+- [Money Personality Test](https://elwyn.app/tests/money-personality/): 20 questions across four money habits. Free: your main money personality. Full report $5.90: triggers, habits that fit your style and relationship tips. Not investment advice.
 
 ## Pages
 
-- [Home](https://elwyn.app/): what the career fit test is, what you get, pricing and FAQ
-- [Take the free test](https://elwyn.app/quiz): 26 questions, about 4 minutes, free preview
-- [About](https://elwyn.app/about): how the score works and what Elwyn is not
+- [Home](https://elwyn.app/): overview and all tests
+- [All tests](https://elwyn.app/tests/): list of every test
+- [About](https://elwyn.app/about): how the scores work and what Elwyn is not
 - [Guides](https://elwyn.app/guides): articles on changing jobs and finding a career that fits
-
-## Guides
-
-- [Should I change jobs?](https://elwyn.app/guides/should-i-change-jobs): 7 questions to ask before you quit
-- [What career fits me?](https://elwyn.app/guides/what-career-fits-me): how to figure out fit without guessing
-- [Career fit test: what it measures](https://elwyn.app/guides/career-fit-test): what the 26 questions measure and how the report works
 
 ## Key facts
 
-- Price: free preview; full report $9.90 one time (USD), no subscription
-- Length: 26 questions, about 4 minutes
-- Method: IPIP Big Five items (Goldberg, 1992) plus 6 work-preference questions and a simple role-matching model
-- Privacy: no account or email required; each visit draws a fresh set of questions; payment handled by Creem
+- Prices: free result on every test; full reports from $5.90 to $9.90 one time (USD), no subscription
+- Payment: handled by Creem
+- Privacy: no account or email required; answers are linked to a private report link; each visit draws a fresh set of questions
+- Support: support@elwyn.app

@@ -3,18 +3,28 @@ import { getPermalink } from './utils/permalinks';
 export const headerData = {
   links: [
     { text: 'Home', href: getPermalink('/') },
+    { text: 'Tests', href: getPermalink('/tests') },
     { text: 'How it works', href: getPermalink('/#how-it-works') },
     { text: 'FAQ', href: getPermalink('/#faq') },
   ],
-  actions: [{ text: 'Take the free test', href: getPermalink('/quiz') }],
+  actions: [{ text: 'Take a free test', href: getPermalink('/tests') }],
 };
 
 export const footerData = {
   links: [
     {
+      title: 'Tests',
+      links: [
+        { text: 'All tests', href: getPermalink('/tests') },
+        { text: 'Career fit test', href: getPermalink('/tests/career-fit') },
+        { text: '16 personality types', href: getPermalink('/tests/type-16') },
+        { text: 'Attachment style', href: getPermalink('/tests/attachment-style') },
+        { text: 'Money personality', href: getPermalink('/tests/money-personality') },
+      ],
+    },
+    {
       title: 'Elwyn',
       links: [
-        { text: 'Take the free test', href: getPermalink('/quiz') },
         { text: 'How it works', href: getPermalink('/#how-it-works') },
         { text: 'FAQ', href: getPermalink('/#faq') },
         { text: 'Guides', href: getPermalink('/guides') },

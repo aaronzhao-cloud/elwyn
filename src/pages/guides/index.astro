@@ -10,8 +10,7 @@ const guides = [
   {
     href: '/guides/should-i-change-jobs',
     title: 'Should I change jobs? 7 questions to ask before you quit',
-    summary:
-      'Separate a real reason to leave from a bad week, and see what to check before you resign.',
+    summary: 'Separate a real reason to leave from a bad week, and see what to check before you resign.',
   },
   {
     href: '/guides/what-career-fits-me',
@@ -21,7 +20,7 @@ const guides = [
   {
     href: '/guides/career-fit-test',
     title: 'Career fit test: what it measures and how the report works',
-    summary: 'What the 26 questions measure, free vs paid, and how to read your result honestly.',
+    summary: 'What the 56 questions measure, free vs paid, and how to read your result honestly.',
   },
 ];
 ---
@@ -36,19 +35,23 @@ const guides = [
     </p>
 
     <ul class="space-y-6">
-      {guides.map((g) => (
-        <li>
-          <h2 class="text-xl font-bold font-heading">
-            <a class="text-primary underline" href={g.href}>{g.title}</a>
-          </h2>
-          <p class="mt-1 text-muted">{g.summary}</p>
-        </li>
-      ))}
+      {
+        guides.map((g) => (
+          <li>
+            <h2 class="text-xl font-bold font-heading">
+              <a class="text-primary underline" href={g.href}>
+                {g.title}
+              </a>
+            </h2>
+            <p class="mt-1 text-muted">{g.summary}</p>
+          </li>
+        ))
+      }
     </ul>
 
     <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
       <p class="mb-3 text-lg font-bold">Want a starting list?</p>
-      <p class="mb-4 text-muted">Take the free 26-question career fit test. About 4 minutes.</p>
+      <p class="mb-4 text-muted">Take the free 56-question career fit test. About 8 minutes.</p>
       <a class="btn btn-primary" href="/quiz">Start the free test</a>
     </div>
   </section>

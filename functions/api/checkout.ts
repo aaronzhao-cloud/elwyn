@@ -1,13 +1,16 @@
 import { json, type PageContext } from '../_lib/http';
+import { productIdFor } from '../_lib/products';
+import { getTest } from '../../src/data/tests/index';
 
 interface SessionLite {
   id: string;
   paid: number;
+  test?: string | null;
 }
 
 /**
  * POST /api/checkout — body: { token }.
- * Creates a Creem one-time checkout for the full report and returns { checkout_url }.
+ * Creates a Creem one-time checkout for the full report of the session's test and returns { checkout_url }.
  */
 export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
   if (!env.DB) return json({ error: 'db_not_configured' }, 500);
@@ -17,11 +20,17 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
   const token = typeof body.token === 'string' ? body.token : '';
   if (!token) return json({ error: 'missing_token' }, 400);
 
-  const row = await env.DB.prepare('SELECT id, paid FROM quiz_sessions WHERE id = ?').bind(token).first<SessionLite>();
+  const row = await env.DB.prepare('SELECT id, paid, test FROM quiz_sessions WHERE id = ?')
+    .bind(token)
+    .first<SessionLite>();
   if (!row) return json({ error: 'not_found' }, 404);
   if (row.paid) return json({ paid: true });
 
-  if (!env.CREEM_API_KEY || !env.CREEM_PRODUCT_ID) {
+  const slug = row.test || 'career-fit';
+  if (!getTest(slug)) return json({ error: 'not_found' }, 404);
+  const productId = productIdFor(env, slug);
+
+  if (!env.CREEM_API_KEY || !productId) {
     return json({ error: 'payments_not_configured' }, 503);
   }
 
@@ -37,10 +46,10 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
         'x-api-key': env.CREEM_API_KEY,
       },
       body: JSON.stringify({
-        product_id: env.CREEM_PRODUCT_ID,
+        product_id: productId,
         request_id: token,
         success_url: `${site}/report/?token=${encodeURIComponent(token)}&paid=1`,
-        metadata: { token },
+        metadata: { token, test: slug },
       }),
     });
   } catch {

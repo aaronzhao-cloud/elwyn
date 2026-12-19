@@ -7,12 +7,14 @@ import Steps from '~/components/widgets/Steps.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import StructuredData from '~/components/common/StructuredData.astro';
+import { TESTS } from '~/data/tests/index';
+import { formatPrice, questionsPerSession } from '~/utils/quizBank';
 
 const metadata = {
-  title: 'Elwyn — Find the career that actually fits you',
+  title: 'Elwyn — Honest Self-Tests with Free Results',
   ignoreTitleTemplate: true,
   description:
-    'Take a free 26-question career fit test. See your top career match free, then unlock a personalised report with your top 3 roles, skill gaps and a 90-day plan for $9.90.',
+    'Free self-assessments: career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout check, overseas adjustment and money personality. See your result free; full reports are one-time payments.',
 };
 
 const homeSchema = [
@@ -21,7 +23,7 @@ const homeSchema = [
     '@type': 'WebSite',
     name: 'Elwyn',
     url: 'https://elwyn.app',
-    description: 'Free 26-question career fit test with an optional one-time personalised report.',
+    description: 'Free self-assessments with honest results and optional one-time full reports.',
   },
   {
     '@context': 'https://schema.org',
@@ -32,18 +34,14 @@ const homeSchema = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Elwyn Career Fit Test',
-    applicationCategory: 'LifestyleApplication',
-    operatingSystem: 'Web',
-    url: 'https://elwyn.app/quiz',
-    description:
-      'A free 26-question career fit test based on public-domain Big Five items and work-preference questions.',
-    publisher: { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app' },
-    offers: [
-      { '@type': 'Offer', name: 'Free preview', price: '0', priceCurrency: 'USD' },
-      { '@type': 'Offer', name: 'Full career fit report', price: '9.90', priceCurrency: 'USD' },
-    ],
+    '@type': 'ItemList',
+    name: 'Elwyn self-assessments',
+    itemListElement: TESTS.map((t, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: t.title,
+      url: `https://elwyn.app/tests/${t.slug}/`,
+    })),
   },
 ];
 ---
@@ -52,55 +50,92 @@ const homeSchema = [
   <StructuredData slot="head" schema={homeSchema} />
 
   <Hero
-    badge="Free preview · No sign-up"
-    tagline="Career fit test"
+    badge="Free results · No sign-up"
+    tagline="Self-assessments"
     actions={[
-      { variant: 'primary', text: 'Start the free test', href: '/quiz', icon: 'tabler:arrow-right' },
-      { text: 'How it works', href: '#how-it-works' },
+      { variant: 'primary', text: 'Browse all tests', href: '/tests/', icon: 'tabler:arrow-right' },
+      { text: 'Career fit test', href: '/quiz/career-fit/' },
     ]}
   >
     <Fragment slot="title">
-      Should you switch jobs?<br />
-      <span class="text-accent dark:text-white">Find where you actually fit.</span>
+      Know yourself a little better.<br />
+      <span class="text-accent dark:text-white">See your result free.</span>
     </Fragment>
     <Fragment slot="subtitle">
-      26 quick questions about how you work and what you enjoy. See your top career match free — unlock the full report
-      for $9.90, one time.
+      Nine quick self-assessments — from career fit and personality type to attachment style, communication, money
+      habits and burnout. Answer honestly, see your result free, and unlock the full report only if you want the detail.
     </Fragment>
   </Hero>
 
   <Note
     title="Honest by design:"
-    description="No account needed, takes about 4 minutes. It is a self-reflection tool, not a psychological diagnosis."
+    description="No account needed. Each test takes 3–8 minutes. These are self-reflection tools, not medical, psychological or financial advice."
   />
+
+  <section id="tests" class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+    <div class="mb-8 max-w-2xl">
+      <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">Tests</p>
+      <h2 class="mb-3 text-3xl font-bold font-heading md:text-4xl">Pick a test</h2>
+      <p class="text-lg text-muted">
+        Every test gives you a free result. The full report is a one-time payment — no subscription.
+      </p>
+    </div>
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {
+        TESTS.map((t) => (
+          <article class="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-900">
+            <h3 class="text-lg font-bold font-heading">
+              <a class="hover:text-primary" href={`/tests/${t.slug}/`}>
+                {t.title}
+              </a>
+            </h3>
+            <p class="mt-2 flex-1 text-sm text-muted">{t.tagline}</p>
+            <p class="mt-4 text-xs text-muted">
+              {questionsPerSession(t)} questions · {t.minutes} min · {formatPrice(t.priceUsd)} full report
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <a class="btn btn-primary text-sm" href={`/quiz/${t.slug}/`}>
+                Start free
+              </a>
+              <a class="btn btn-secondary text-sm" href={`/tests/${t.slug}/`}>
+                Details
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
 
   <Features
     id="what-you-get"
-    tagline="What you get"
-    title="A report you can act on"
-    subtitle="Not a four-letter label. A ranked list of roles, your gaps, and a 90-day plan."
+    tagline="Why Elwyn"
+    title="Results you can actually use"
+    subtitle="No four-letter horoscope talk. Plain answers, honest limits, and something to try this week."
     columns={2}
     items={[
       {
-        title: 'Top 3 role matches',
+        title: 'Free result first',
         description:
-          'A 0–100 match score for each role, built from your interests and your Big Five personality answers.',
-        icon: 'tabler:target-arrow',
+          'You see your type, level or main match before paying anything. No email gate to see the free part.',
+        icon: 'tabler:eye',
       },
       {
-        title: 'Your profile explained',
-        description: 'What your scores mean for the way you like to work — in plain English, not jargon.',
-        icon: 'tabler:user-search',
+        title: 'Plain English, no jargon',
+        description:
+          'Scores are explained in everyday words, with practical next steps — not walls of psychology terms.',
+        icon: 'tabler:message-circle',
       },
       {
-        title: 'Your gaps',
-        description: 'The one or two traits each role needs more of, with a practical way to close each gap.',
-        icon: 'tabler:alert-triangle',
+        title: 'One-time price, no subscription',
+        description: 'Full reports cost $5.90–$9.90 once. No account, no recurring charge, keep it as a PDF.',
+        icon: 'tabler:receipt',
       },
       {
-        title: 'A 90-day plan',
-        description: 'Three concrete steps: what to try in month 1, month 2 and month 3 before you commit to a move.',
-        icon: 'tabler:route',
+        title: 'Honest about limits',
+        description:
+          'We say clearly what each result is and is not. No clinical diagnoses, no investment advice, no overclaiming.',
+        icon: 'tabler:shield-check',
       },
     ]}
   />
@@ -108,28 +143,27 @@ const homeSchema = [
   <Steps
     id="how-it-works"
     tagline="How it works"
-    title="From answers to action plan in about 4 minutes"
+    title="From questions to useful insight in a few minutes"
     subtitle="One question per screen. Go back anytime."
     items={[
       {
-        title: '1. Take the test',
-        description:
-          '26 questions: 20 about how you usually think and act (public-domain Big Five items), 6 about the work you enjoy. Questions rotate on every visit.',
+        title: '1. Pick a test',
+        description: 'Nine tests covering work, personality, relationships, learning, money and stress.',
       },
       {
-        title: '2. See your free preview',
-        description: 'Your five personality scores and your top career match, free.',
+        title: '2. Answer honestly',
+        description: '3–8 minutes. Questions rotate on every visit so a retake feels fresh.',
       },
       {
-        title: '3. Unlock the full report',
-        description: 'One payment of $9.90. Top 3 roles in detail, your gaps, and a 90-day plan.',
+        title: '3. See your result free',
+        description: 'Your type, code or level — plus score bars where they help.',
       },
       {
-        title: '4. Keep it as a PDF',
-        description: 'Read it online, or save it as a PDF from your browser with one click.',
+        title: '4. Unlock the full report if you want it',
+        description: 'One-time payment. Strengths, blind spots, practical tips and a PDF you can print.',
       },
     ]}
-    callToAction={{ text: 'Start the free test', href: '/quiz', variant: 'primary' }}
+    callToAction={{ text: 'Browse all tests', href: '/tests/', variant: 'primary' }}
   />
 
   <FAQs
@@ -139,23 +173,19 @@ const homeSchema = [
     columns={2}
     items={[
       {
-        title: 'Is this a real psychological test?',
+        title: 'What tests can I take?',
         description:
-          'It uses the public-domain IPIP Big Five items (Goldberg, 1992) and a simple matching model. It is a self-reflection tool, not a clinical assessment or a job guarantee.',
+          'Career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout self-check, overseas adjustment and money personality. All pages are in English.',
       },
       {
-        title: 'How long does it take?',
-        description: 'About 4 minutes. 26 questions, one per screen.',
-      },
-      {
-        title: 'Are the same questions asked every time?',
+        title: 'Is this a psychological diagnosis?',
         description:
-          'No. Each visit draws a fresh set of Big Five items and shuffles the order, so the test stays fresh if you retake it.',
+          'No. Every test is a self-reflection tool built from your own answers. It does not diagnose any condition — if you are struggling, talk to a qualified professional.',
       },
       {
         title: 'What is free and what is paid?',
         description:
-          'Free: your five personality scores and your top career match. Paid ($9.90, one time): top 3 roles in detail, gaps and a 90-day plan.',
+          'Free: your main result and score bars where relevant. Paid: the full report with detailed sections and practical tips. Each test lists its price before you pay.',
       },
       {
         title: 'Do I need an account or email?',
@@ -163,19 +193,24 @@ const homeSchema = [
           'No account needed. Your answers are linked to a private report link. Payment is handled by Creem.',
       },
       {
+        title: 'Are the same questions asked every time?',
+        description:
+          'No. Each visit draws a fresh balanced set of questions and shuffles the order, so retaking a test feels fresh.',
+      },
+      {
         title: 'Can I get a refund?',
         description:
-          'If the report does not load or something is broken, contact us and we will make it right. See the Terms page for details.',
+          'If the report does not load or something is broken, contact support@elwyn.app and we will make it right. See the Terms page for details.',
       },
     ]}
     schema
   />
 
   <CallToAction
-    title="Ready to see where you fit?"
-    subtitle="Free preview. $9.90 only if you want the full report. No subscription."
+    title="Ready to understand yourself a little better?"
+    subtitle="Free results on every test. Full reports are one-time payments — no subscription."
     actions={[
-      { variant: 'primary', text: 'Start the free test', href: '/quiz' },
+      { variant: 'primary', text: 'Browse all tests', href: '/tests/' },
       { text: 'How it works', href: '#how-it-works' },
     ]}
   />

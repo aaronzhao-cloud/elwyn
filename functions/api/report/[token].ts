@@ -1,6 +1,9 @@
 import { json, type PageContext, type SessionRow } from '../../_lib/http';
 import { rankRoles, type Scores } from '../../_lib/scoring';
-import { generateReport, type Report } from '../../_lib/report';
+import { generateGenericReport, generateReport, type Report } from '../../_lib/report';
+import { buildPreview, type GenericReport, type GenericScores } from '../../_lib/engine';
+import { buildCareerPreview, testInfo } from '../../_lib/preview';
+import { getTest } from '../../../src/data/tests/index';
 
 /** GET /api/report/:token — free preview when unpaid, full report when paid (generated on first view). */
 export async function onRequestGet({ params, env }: PageContext): Promise<Response> {
@@ -12,46 +15,82 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
   const row = await env.DB.prepare('SELECT * FROM quiz_sessions WHERE id = ?').bind(token).first<SessionRow>();
   if (!row) return json({ error: 'not_found' }, 404);
 
-  let scores: Scores;
+  const test = getTest(row.test || 'career-fit');
+  if (!test) return json({ error: 'not_found' }, 404);
+  const info = testInfo(test);
+
+  if (test.engine === 'career') {
+    let scores: Scores;
+    try {
+      scores = JSON.parse(row.scores) as Scores;
+    } catch {
+      return json({ error: 'not_found' }, 404);
+    }
+    const ranked = rankRoles(scores);
+    const preview = buildCareerPreview(scores, ranked);
+
+    if (!row.paid) {
+      return json({ token, paid: false, test: info, preview });
+    }
+
+    let report: Report | null = null;
+    if (row.report) {
+      try {
+        report = JSON.parse(row.report) as Report;
+      } catch {
+        report = null;
+      }
+    }
+    if (!report) {
+      const gen = await generateReport(env, scores, ranked);
+      report = gen.report;
+      await env.DB.prepare('UPDATE quiz_sessions SET report = ?, report_model = ? WHERE id = ?')
+        .bind(JSON.stringify(report), gen.model, token)
+        .run();
+    }
+
+    return json({
+      token,
+      paid: true,
+      test: info,
+      preview,
+      scores,
+      report,
+      more: ranked.slice(3, 5).map((r) => ({ title: r.title, fit: r.fit })),
+    });
+  }
+
+  let scores: GenericScores;
   try {
-    scores = JSON.parse(row.scores) as Scores;
+    const parsed = JSON.parse(row.scores) as GenericScores;
+    if (!parsed || typeof parsed !== 'object' || !parsed.dims || typeof parsed.dims !== 'object') {
+      return json({ error: 'not_found' }, 404);
+    }
+    scores = parsed;
   } catch {
     return json({ error: 'not_found' }, 404);
   }
-  const ranked = rankRoles(scores);
-
-  const preview = {
-    bigfive: scores.bigfive,
-    riasec: scores.riasec,
-    top: ranked.slice(0, 1).map((r) => ({ title: r.title, fit: r.fit })),
-  };
+  const preview = buildPreview(test, scores);
 
   if (!row.paid) {
-    return json({ token, paid: false, preview });
+    return json({ token, paid: false, test: info, preview });
   }
 
-  let report: Report | null = null;
+  let report: GenericReport | null = null;
   if (row.report) {
     try {
-      report = JSON.parse(row.report) as Report;
+      report = JSON.parse(row.report) as GenericReport;
     } catch {
       report = null;
     }
   }
   if (!report) {
-    const gen = await generateReport(env, scores, ranked);
+    const gen = await generateGenericReport(env, test, scores);
     report = gen.report;
-    const model = gen.model;
     await env.DB.prepare('UPDATE quiz_sessions SET report = ?, report_model = ? WHERE id = ?')
-      .bind(JSON.stringify(report), model, token)
+      .bind(JSON.stringify(report), gen.model, token)
       .run();
   }
 
-  return json({
-    token,
-    paid: true,
-    scores,
-    report,
-    more: ranked.slice(3, 5).map((r) => ({ title: r.title, fit: r.fit })),
-  });
+  return json({ token, paid: true, test: info, preview, scores, report });
 }

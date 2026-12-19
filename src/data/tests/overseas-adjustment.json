@@ -1,0 +1,185 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "title": "Overseas Adjustment Test",
+  "navTitle": "Overseas Adjustment",
+  "tagline": "See how well you are settling into life abroad",
+  "metaDescription": "Free 30-question overseas adjustment test for students, expats and new immigrants. Check your social, practical and emotional fit, then unlock advice for $7.90.",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "resultLabel": "Your adjustment level",
+  "resultMeta": "Based on belonging, everyday confidence and emotional balance",
+  "barsTitle": "Your three scores",
+  "showBars": true,
+  "bands": [
+    { "max": 33, "key": "low" },
+    { "max": 66, "key": "moderate" },
+    { "max": 100, "key": "high" }
+  ],
+  "locked": [
+    "Where you are settling in — and where the friction is",
+    "What your three scores mean for your daily life abroad",
+    "Practical steps for friends, language and everyday confidence",
+    "How to cope with homesickness and lonely weeks",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide for people living, studying or working abroad. It is not a mental health diagnosis. If you feel persistently low, anxious or unsafe, please contact a qualified professional or local support service.",
+  "intro": [
+    "Living abroad is exciting and exhausting at the same time. This 30-question test looks at three parts of settling in: how connected you feel to people here, how confident you are with everyday life, and how balanced your emotions are.",
+    "You get your overall adjustment level free. Unlock the full guide for $7.90 to see where the friction is and what to do about it — whether you are an international student, an expat or a new immigrant."
+  ],
+  "highlights": [
+    "Social belonging — friends, community and feeling at home with people",
+    "Everyday confidence — language, errands, systems and daily routines",
+    "Emotional balance — mood, homesickness, coping and hope",
+    "An overall adjustment level from 'still finding your feet' to 'settled'"
+  ],
+  "faq": [
+    {
+      "q": "Who is this test for?",
+      "a": "International students, people on work assignments, new immigrants and anyone who has moved to a new country in the last few years."
+    },
+    {
+      "q": "Is feeling lonely abroad normal?",
+      "a": "Very. Most people have lonely or frustrating weeks when they move abroad. A low score is not a failure — it shows where support or a new approach would help most."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your overall adjustment level and your three score bars. Paid ($7.90, one time): the full guide with what your scores mean, practical steps and coping tips."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "belonging", "name": "Social belonging" },
+    { "key": "practical", "name": "Everyday confidence" },
+    { "key": "emotional", "name": "Emotional balance" }
+  ],
+  "perDim": { "belonging": 10, "practical": 10, "emotional": 10 },
+  "questions": [
+    { "id": "b1", "dim": "belonging", "text": "I have at least one person here I could call if I needed help." },
+    {
+      "id": "b2",
+      "dim": "belonging",
+      "text": "I know how to join in social gatherings here without feeling out of place."
+    },
+    { "id": "b3", "dim": "belonging", "text": "I feel like part of a community in my current city." },
+    { "id": "b4", "dim": "belonging", "text": "I find it easy to start conversations with local people." },
+    { "id": "b5", "dim": "belonging", "text": "I feel comfortable inviting someone out for a coffee or a meal." },
+    { "id": "b6", "dim": "belonging", "text": "I have people I can celebrate good news with." },
+    { "id": "b7", "dim": "belonging", "reverse": true, "text": "I feel out of place in social situations here." },
+    { "id": "b8", "dim": "belonging", "reverse": true, "text": "I often feel like an outsider looking in." },
+    { "id": "b9", "dim": "belonging", "text": "I know where to meet people who share my interests here." },
+    { "id": "b10", "dim": "belonging", "text": "I can be myself around people here." },
+    { "id": "p1", "dim": "practical", "text": "I can handle everyday errands here without feeling lost." },
+    {
+      "id": "p2",
+      "dim": "practical",
+      "text": "I understand how local systems work — transport, banking, health care, housing."
+    },
+    { "id": "p3", "dim": "practical", "text": "I feel confident using the local language in daily situations." },
+    {
+      "id": "p4",
+      "dim": "practical",
+      "text": "When something goes wrong — a bill, an appointment, a form — I know who to ask or where to go."
+    },
+    { "id": "p5", "dim": "practical", "text": "I have my basic routine here sorted: groceries, transport and home." },
+    {
+      "id": "p6",
+      "dim": "practical",
+      "text": "I can find the information I need in the local language without much stress."
+    },
+    { "id": "p7", "dim": "practical", "reverse": true, "text": "Everyday paperwork here makes me feel helpless." },
+    {
+      "id": "p8",
+      "dim": "practical",
+      "reverse": true,
+      "text": "I avoid situations where I have to speak the local language."
+    },
+    { "id": "p9", "dim": "practical", "text": "I know which shops, services and apps work best for daily life here." },
+    { "id": "p10", "dim": "practical", "text": "I feel in control of my day-to-day life here." },
+    { "id": "e1", "dim": "emotional", "text": "I feel settled in my new life here." },
+    { "id": "e2", "dim": "emotional", "text": "I can enjoy my life here even when I miss home." },
+    { "id": "e3", "dim": "emotional", "text": "My mood is mostly stable from week to week." },
+    { "id": "e4", "dim": "emotional", "text": "I have healthy ways to cope when I feel homesick." },
+    { "id": "e5", "dim": "emotional", "reverse": true, "text": "I feel lonely most of the time here." },
+    {
+      "id": "e6",
+      "dim": "emotional",
+      "reverse": true,
+      "text": "Missing my old friends and family stops me from building a life here."
+    },
+    { "id": "e7", "dim": "emotional", "reverse": true, "text": "I often worry that I will never really fit in here." },
+    { "id": "e8", "dim": "emotional", "text": "I can talk to someone when things feel hard." },
+    { "id": "e9", "dim": "emotional", "text": "I sleep and rest well most weeks." },
+    { "id": "e10", "dim": "emotional", "text": "I feel hopeful about my life here." }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Settled",
+      "tagline": "You have built a life here that mostly works.",
+      "summary": "You feel at home in your daily routine, you have people you can count on and you can handle the harder weeks without losing your footing.",
+      "strengths": [
+        "Strong everyday routines and local know-how",
+        "A support network you can lean on",
+        "Healthy ways to cope with homesickness"
+      ],
+      "growth": [
+        "Keep investing in friendships — they still need maintenance",
+        "Watch for the 'second dip' when the newness wears off",
+        "Make room for people newer than you"
+      ],
+      "relationships": "You are in a good place to build deeper local friendships. Keep saying yes to invitations and make the first move too.",
+      "tips": [
+        "Schedule one social plan a week",
+        "Keep one local tradition and one from home",
+        "Check in on someone who moved here more recently than you"
+      ]
+    },
+    "moderate": {
+      "name": "Settling In",
+      "tagline": "You are finding your feet — some parts feel easy, others still take effort.",
+      "summary": "You have good days and hard days. Parts of life here already feel normal, while other areas — friends, language or paperwork — still feel like work.",
+      "strengths": [
+        "You are adapting and keep showing up",
+        "You already know what is hard and what is working",
+        "You have made progress since arriving"
+      ],
+      "growth": [
+        "Lonely or frustrating weeks are normal — they are not proof you are failing",
+        "Target the one area that drains you most",
+        "Do not wait until you feel ready to reach out"
+      ],
+      "relationships": "You may have a small circle already. Try one low-pressure activity this month (a class, a hobby group, a volunteering shift) to meet people with shared interests.",
+      "tips": [
+        "Pick the lowest of your three scores and take one small action this week",
+        "Book one thing you look forward to on the calendar",
+        "Tell one person back home how you are really doing"
+      ]
+    },
+    "low": {
+      "name": "Still Finding Your Feet",
+      "tagline": "Life here feels hard right now — and that is more common than people admit.",
+      "summary": "Everyday tasks, making friends or your mood may feel like a struggle at the moment. Many people hit this stage after moving abroad — it does not mean you made the wrong move.",
+      "strengths": [
+        "You are honest about how things are going",
+        "You are carrying a lot at once and still going",
+        "Small changes can make a bigger difference than you think"
+      ],
+      "growth": [
+        "Isolation makes everything feel worse — connection is the first priority",
+        "Break big problems into one small step at a time",
+        "Consider professional or community support early, not only when things get worse"
+      ],
+      "relationships": "Start with one person: a classmate, a colleague, a neighbour or an online community from your home country. One conversation a week is enough to begin.",
+      "tips": [
+        "Choose the smallest possible step: one message, one walk, one appointment",
+        "Ask for help from a student service, community centre or local helpline",
+        "If you feel persistently low or unsafe, contact a doctor or mental health professional"
+      ]
+    }
+  }
+}

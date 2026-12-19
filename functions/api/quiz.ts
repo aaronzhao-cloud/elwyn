@@ -1,23 +1,42 @@
 import { cleanAnswers, scoreAnswers } from '../_lib/scoring';
+import { cleanTestAnswers, minAnswersFor, scoreTest } from '../_lib/engine';
 import { json, randomToken, type PageContext } from '../_lib/http';
+import { getTest } from '../../src/data/tests/index';
 
-/** POST /api/quiz — body: { answers: [{id, v}, ...] } → { token } */
+/** POST /api/quiz — body: { test?: string, answers: [{id, v}, ...] } → { token } */
 export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
   if (!env.DB) return json({ error: 'db_not_configured' }, 500);
 
-  const body = (await request.json().catch(() => null)) as { answers?: unknown } | null;
+  const body = (await request.json().catch(() => null)) as { test?: unknown; answers?: unknown } | null;
   if (!body) return json({ error: 'bad_json' }, 400);
 
-  const answers = cleanAnswers(body?.answers);
-  const scores = scoreAnswers(answers);
-  if (scores.answered.bigfive < 10 || scores.answered.career < 4) {
-    return json({ error: 'not_enough_answers' }, 400);
+  const slug = typeof body.test === 'string' && body.test.trim() ? body.test.trim() : 'career-fit';
+  const test = getTest(slug);
+  if (!test) return json({ error: 'unknown_test' }, 400);
+
+  let answers: Array<{ id: string; v: number }>;
+  let scores: unknown;
+  if (test.engine === 'career') {
+    answers = cleanAnswers(body.answers);
+    const careerScores = scoreAnswers(answers);
+    if (careerScores.answered.bigfive < 10 || careerScores.answered.career < 4 || careerScores.answered.interest < 12) {
+      return json({ error: 'not_enough_answers' }, 400);
+    }
+    scores = careerScores;
+  } else {
+    answers = cleanTestAnswers(test, body.answers);
+    if (answers.length < minAnswersFor(test)) {
+      return json({ error: 'not_enough_answers' }, 400);
+    }
+    scores = scoreTest(test, answers);
   }
 
   const token = randomToken();
   const now = new Date().toISOString();
-  await env.DB.prepare('INSERT INTO quiz_sessions (id, created_at, lang, answers, scores) VALUES (?, ?, ?, ?, ?)')
-    .bind(token, now, 'en', JSON.stringify(answers), JSON.stringify(scores))
+  await env.DB.prepare(
+    'INSERT INTO quiz_sessions (id, created_at, lang, test, answers, scores) VALUES (?, ?, ?, ?, ?, ?)'
+  )
+    .bind(token, now, 'en', test.slug, JSON.stringify(answers), JSON.stringify(scores))
     .run();
 
   return json({ token });

@@ -1,6 +1,8 @@
 import { TRAITS, TRAIT_INFO, type RankedRole, type Scores, type Trait } from './scoring';
 import type { Env } from './http';
-import jobs from '../../src/data/jobs.json';
+import jobs from '../../src/data/jobs.json' with { type: 'json' };
+import type { TestDef } from '../../src/data/tests/types';
+import { buildGenericReport, resolveResult, type GenericReport, type GenericScores, type ReportBlock } from './engine';
 
 export interface ReportRole {
   title: string;
@@ -195,6 +197,103 @@ export async function generateReport(
     const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
     const content = data?.choices?.[0]?.message?.content ?? '';
     return { report: normalizeReport(extractJson(content), fallback), model: env.AI_MODEL };
+  } catch {
+    return { report: fallback, model: 'rules-v1' };
+  }
+}
+
+function textList(v: unknown, max: number): string[] | undefined {
+  if (!Array.isArray(v)) return undefined;
+  const out = v.filter((x): x is string => typeof x === 'string' && x.trim().length > 0).slice(0, max);
+  return out.length ? out.map((x) => x.trim()) : undefined;
+}
+
+function normalizeGenericReport(input: unknown, fallback: GenericReport): GenericReport {
+  const obj = input && typeof input === 'object' ? (input as Record<string, unknown>) : null;
+  if (!obj) return fallback;
+  const rawBlocks = Array.isArray(obj.blocks) ? obj.blocks : [];
+  const blocks: ReportBlock[] = [];
+  for (const raw of rawBlocks) {
+    if (!raw || typeof raw !== 'object') continue;
+    const b = raw as Record<string, unknown>;
+    const title = typeof b.title === 'string' && b.title.trim() ? b.title.trim() : '';
+    if (!title) continue;
+    const paragraphs = textList(b.paragraphs, 4);
+    const bullets = textList(b.bullets, 6);
+    if (!paragraphs && !bullets) continue;
+    blocks.push({ title, ...(paragraphs ? { paragraphs } : {}), ...(bullets ? { bullets } : {}) });
+  }
+  return {
+    headline: typeof obj.headline === 'string' && obj.headline.trim() ? obj.headline.trim() : fallback.headline,
+    summary: typeof obj.summary === 'string' && obj.summary.trim() ? obj.summary.trim() : fallback.summary,
+    blocks: blocks.length ? blocks.slice(0, 6) : fallback.blocks,
+    // Disclaimer always comes from the test template, never from the model.
+    disclaimer: fallback.disclaimer,
+  };
+}
+
+/**
+ * Paid narrative for any non-career test. Uses the same OpenAI-compatible model settings as
+ * the career report and falls back to the deterministic template report on any failure.
+ */
+export async function generateGenericReport(
+  env: Env,
+  test: TestDef,
+  scores: GenericScores
+): Promise<{ report: GenericReport; model: string }> {
+  const fallback = buildGenericReport(test, scores);
+  if (!env.AI_BASE_URL || !env.AI_API_KEY || !env.AI_MODEL) {
+    return { report: fallback, model: 'rules-v1' };
+  }
+
+  try {
+    const resolved = resolveResult(test, scores);
+    const dims = (test.dimensions ?? []).map((d) => ({
+      name: d.name,
+      score: scores.dims[d.key] ?? 50,
+    }));
+    const payload = {
+      test: test.title,
+      result: resolved.profile.name,
+      code: resolved.code,
+      resultSummary: resolved.profile.summary,
+      resultStrengths: resolved.profile.strengths ?? [],
+      resultGrowth: resolved.profile.growth ?? [],
+      resultWork: resolved.profile.work ?? '',
+      resultRelationships: resolved.profile.relationships ?? '',
+      dimensions: dims,
+      disclaimerRequired: test.disclaimer ?? '',
+    };
+
+    const system = [
+      'You write a concise, honest, warm but direct self-reflection report in plain English, second person ("you").',
+      'Use ONLY the data supplied. Never invent scores, statistics or test results.',
+      'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',
+      'Return ONLY valid JSON with this exact shape:',
+      '{"headline":string,"summary":string,"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
+      'Write 4 to 6 blocks covering: what this result means in plain words, strengths, where to grow, work/study or daily life, relationships (if relevant), and 2-4 practical next steps.',
+      'Each block needs a title plus paragraphs, bullets, or both. Keep every block under 80 words.',
+    ].join(' ');
+
+    const res = await fetch(`${env.AI_BASE_URL.replace(/\/+$/, '')}/chat/completions`, {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        authorization: `Bearer ${env.AI_API_KEY}`,
+      },
+      body: JSON.stringify({
+        model: env.AI_MODEL,
+        temperature: 0.6,
+        messages: [
+          { role: 'system', content: system },
+          { role: 'user', content: JSON.stringify(payload) },
+        ],
+      }),
+    });
+    if (!res.ok) throw new Error(`ai_http_${res.status}`);
+    const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
+    const content = data?.choices?.[0]?.message?.content ?? '';
+    return { report: normalizeGenericReport(extractJson(content), fallback), model: env.AI_MODEL };
   } catch {
     return { report: fallback, model: 'rules-v1' };
   }

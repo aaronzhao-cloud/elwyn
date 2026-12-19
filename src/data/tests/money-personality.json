@@ -1,0 +1,163 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "title": "Money Personality Test",
+  "navTitle": "Money Personality",
+  "tagline": "Understand how you really make spending decisions",
+  "metaDescription": "Free 20-question money personality test. Find whether you are a saver, spender, planner or giver, then unlock your full money habits guide for $5.90.",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "resultLabel": "Your money personality",
+  "resultMeta": "One of four money habits",
+  "barsTitle": "Your four money habits",
+  "showBars": true,
+  "count": 1,
+  "locked": [
+    "Your main money personality and what drives it",
+    "The spending triggers you are most likely to fall for",
+    "A simple habit that fits your style (not a budgeting lecture)",
+    "How your style shows up with a partner or family",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide about money habits and personality. It is not financial, tax or investment advice. For major financial decisions, talk to a qualified professional.",
+  "intro": [
+    "Why do some people feel uneasy unless the savings account is full, while others happily spend on the people around them? This 20-question test looks at four money habits: cautious saving, spontaneous spending, planning and giving.",
+    "See your primary money personality free. Unlock your full guide for $5.90 to understand your triggers, a habit that fits your style and how your habits show up in relationships."
+  ],
+  "highlights": [
+    "Cautious Saver — safety, cushion and watching every outflow",
+    "Spontaneous Spender — enjoying now and buying on impulse",
+    "Planner — budgets, goals and knowing where money goes",
+    "Generous Giver — treating friends and helping people you love"
+  ],
+  "faq": [
+    {
+      "q": "Does this give investment advice?",
+      "a": "No. It only describes money habits and personality. It is not financial, tax or investment advice."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your main money personality and four score bars. Paid ($5.90, one time): the full guide with your triggers, a habit that fits your style and relationship tips."
+    },
+    {
+      "q": "Can couples take it together?",
+      "a": "Yes — comparing money personalities is one of the most useful ways to use this test. Take it separately and compare notes."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "security", "name": "Cautious Saver" },
+    { "key": "spontaneous", "name": "Spontaneous Spender" },
+    { "key": "planner", "name": "Planner" },
+    { "key": "giver", "name": "Generous Giver" }
+  ],
+  "perDim": { "security": 5, "spontaneous": 5, "planner": 5, "giver": 5 },
+  "questions": [
+    { "id": "s1", "dim": "security", "text": "I feel anxious when my savings account is lower than usual." },
+    { "id": "s2", "dim": "security", "text": "I like to have a cushion of money for emergencies." },
+    { "id": "s3", "dim": "security", "text": "I compare prices carefully before buying something." },
+    { "id": "s4", "dim": "security", "text": "I would rather save for the future than spend now." },
+    { "id": "s5", "dim": "security", "text": "I keep a close eye on what leaves my bank account each month." },
+    { "id": "p1", "dim": "spontaneous", "text": "I often buy something on impulse just because it feels good." },
+    { "id": "p2", "dim": "spontaneous", "text": "I enjoy treating myself without planning ahead." },
+    { "id": "p3", "dim": "spontaneous", "text": "I would rather spend on experiences now than save for later." },
+    { "id": "p4", "dim": "spontaneous", "text": "Sales and limited offers are hard for me to resist." },
+    { "id": "p5", "dim": "spontaneous", "text": "I sometimes spend more than I meant to on a night out or a trip." },
+    { "id": "l1", "dim": "planner", "text": "I know roughly where my money goes each month." },
+    { "id": "l2", "dim": "planner", "text": "I set saving goals and track my progress." },
+    { "id": "l3", "dim": "planner", "text": "I plan big purchases in advance." },
+    { "id": "l4", "dim": "planner", "text": "I like having a budget written down." },
+    { "id": "l5", "dim": "planner", "text": "I review my spending at least once a month." },
+    { "id": "g1", "dim": "giver", "text": "I enjoy paying for friends or family when I can." },
+    { "id": "g2", "dim": "giver", "text": "I often give gifts that are a little expensive for the occasion." },
+    { "id": "g3", "dim": "giver", "text": "I find it hard not to help when someone I care about needs money." },
+    { "id": "g4", "dim": "giver", "text": "I feel good when I can treat the people around me." },
+    { "id": "g5", "dim": "giver", "text": "I sometimes lend money to people I know." }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Cautious Saver",
+      "tagline": "You sleep better when the safety net is full.",
+      "summary": "You feel uneasy when the buffer is thin and relief when the savings grow. You check prices, weigh purchases and like to know tomorrow is covered.",
+      "strengths": [
+        "Disciplined with everyday spending",
+        "Good at preparing for surprises",
+        "Rarely swayed by impulse buys"
+      ],
+      "growth": [
+        "You may feel guilty even for small treats",
+        "Anxiety can make you hold on too tightly",
+        "Saving without permission to enjoy can feel joyless"
+      ],
+      "relationships": "You show care by being responsible. Talk openly about your worry so a partner does not read it as controlling.",
+      "tips": [
+        "Set aside a small 'guilt-free' spending amount each month",
+        "Write down one thing you are saving for and why",
+        "Check your buffer monthly so you can stop checking daily"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontaneous Spender",
+      "tagline": "You believe life is for living — right now.",
+      "summary": "You enjoy spending on experiences, treats and the people you love. Offers and impulses catch you easily, and regret sometimes arrives with the bank statement.",
+      "strengths": [
+        "Generous with experiences and good times",
+        "Quick to say yes to opportunities",
+        "You enjoy life in the moment"
+      ],
+      "growth": [
+        "Impulse buys add up faster than you expect",
+        "Future-you would like a vote too",
+        "Emotions can drive more decisions than you notice"
+      ],
+      "relationships": "You bring fun and spontaneity. Agree on a small 'no questions asked' amount so both of you feel respected.",
+      "tips": [
+        "Wait 48 hours before any non-essential purchase over a set amount",
+        "Move a small automatic amount to savings on payday",
+        "Note what you were feeling before your last impulse buy"
+      ]
+    },
+    "planner": {
+      "name": "The Planner",
+      "tagline": "You like to know where every dollar is going.",
+      "summary": "You set goals, track spending and plan big purchases ahead. You feel calm when the numbers are clear — and uneasy when things are vague.",
+      "strengths": ["Organised and goal-oriented", "Good at long-term thinking", "Calm in financial decisions"],
+      "growth": [
+        "You may over-optimise small things",
+        "Surprises can make you anxious",
+        "A plan that is too tight is hard to stick to"
+      ],
+      "relationships": "You are a steady partner. Make room for shared goals rather than only your own plan.",
+      "tips": [
+        "Leave a small 'flex' line in your budget for surprises",
+        "Review your plan monthly instead of daily",
+        "Share one financial goal with someone close to you"
+      ]
+    },
+    "giver": {
+      "name": "Generous Giver",
+      "tagline": "You feel best when the people around you are looked after.",
+      "summary": "You enjoy paying for others, giving thoughtful gifts and helping friends in need. Sometimes your generosity goes further than your wallet intended.",
+      "strengths": [
+        "Generous and thoughtful",
+        "People feel looked after around you",
+        "You value relationships over stuff"
+      ],
+      "growth": [
+        "Saying yes to everyone costs more than money",
+        "You may give from money you needed yourself",
+        "You deserve the same kindness you give"
+      ],
+      "relationships": "You are a warm partner. Talk about giving budgets early so generosity never turns into resentment.",
+      "tips": [
+        "Set a monthly giving amount and stay inside it",
+        "Give time instead of money when the budget is tight",
+        "Let someone treat you once in a while"
+      ]
+    }
+  }
+}

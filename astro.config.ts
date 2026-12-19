@@ -51,7 +51,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // 个人报告页是私有的，不进 sitemap（页面本身也设了 noindex）
-      filter: (page) => !/\/report\/?$/.test(page),
+      filter: (page) => !/\/report\/?$/.test(page) && !/\/quiz\/?$/.test(page),
     }),
     mdx(),
     icon({

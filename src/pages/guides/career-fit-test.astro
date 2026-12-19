@@ -5,15 +5,15 @@ import { buildGuideSchema } from '~/utils/guide-schema';
 
 const title = 'Career Fit Test: What It Measures and How the Report Works';
 const description =
-  'What a career fit test measures (Big Five personality + work preferences), how the free preview differs from the $9.90 report, and how to read your results honestly.';
+  'What a career fit test measures (Big Five personality + RIASEC interests), how the free preview differs from the $9.90 report, and how to read your results honestly.';
 const faq = [
   {
     q: 'How many questions does the Elwyn career fit test have?',
-    a: '26 questions: 20 public-domain IPIP Big Five items and 6 questions about the kind of work you enjoy. It takes about 4 minutes and each visit draws a fresh set and shuffles the order.',
+    a: '56 questions: 20 public-domain IPIP Big Five items, 30 interest statements on the six RIASEC areas and 6 questions about the kind of work you enjoy. It takes about 8 minutes and each visit draws a fresh set and shuffles the order.',
   },
   {
     q: 'What do I get for free?',
-    a: 'Your five Big Five scores and your top career match. The paid report unlocks your top 3 role matches in detail, your skill gaps and a 90-day plan.',
+    a: 'Your five Big Five scores, your six interest scores, your Holland code and your top career match. The paid report unlocks your top 3 role matches out of 26 roles, your skill gaps and a 90-day plan.',
   },
   {
     q: 'How much does the full report cost?',
@@ -37,23 +37,26 @@ const metadata = { title, description };
 
     <div class="space-y-5 text-lg text-muted">
       <p>
-        <strong class="text-gray-900 dark:text-white">Short answer:</strong> a career fit test combines how you tend to
-        think and act with the kind of work you enjoy, then matches you against roles. Elwyn uses 20 public-domain Big
-        Five items and 6 work-preference questions. The free preview shows your top match; the one-time $9.90 report
-        adds your top 3 roles, gaps and a 90-day plan.
+        <strong class="text-gray-900 dark:text-white">Short answer:</strong> a career fit test combines how you tend to think
+        and act with the kind of work you enjoy, then matches you against roles. Elwyn uses 20 public-domain Big Five items,
+        30 interest statements and 6 work-preference questions. The free preview shows your Holland code, your scores and
+        your top match; the one-time $9.90 report adds your top 3 roles out of 26, gaps and a 90-day plan.
       </p>
     </div>
 
-    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">What the 26 questions measure</h2>
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">What the 56 questions measure</h2>
     <ul class="list-disc space-y-2 pl-6 text-lg text-muted">
       <li>
-        <strong class="text-gray-900 dark:text-white">Big Five (20 items):</strong> openness, conscientiousness,
-        extraversion, agreeableness and emotional reactivity — drawn from the public-domain IPIP item pool
-        (Goldberg, 1992).
+        <strong class="text-gray-900 dark:text-white">Big Five (20 items):</strong> openness, conscientiousness, extraversion,
+        agreeableness and emotional reactivity — drawn from the public-domain IPIP item pool (Goldberg, 1992).
       </li>
       <li>
-        <strong class="text-gray-900 dark:text-white">Work preferences (6 items):</strong> whether you prefer working
-        with people, ideas, tools, structure or creative problems.
+        <strong class="text-gray-900 dark:text-white">Interests (30 items):</strong> how much you enjoy six RIASEC areas —
+        Realistic, Investigative, Artistic, Social, Enterprising and Conventional.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Work preferences (6 items):</strong> whether you prefer working with
+        people, ideas, tools, structure or creative problems.
       </li>
     </ul>
     <p class="mt-3 text-lg text-muted">
@@ -74,6 +77,11 @@ const metadata = { title, description };
         <tbody class="text-muted">
           <tr class="border-b border-gray-100 dark:border-gray-800">
             <td class="py-2 pr-4 text-gray-900 dark:text-white">Five Big Five scores</td>
+            <td class="py-2 pr-4">Yes</td>
+            <td class="py-2">Yes</td>
+          </tr>
+          <tr class="border-b border-gray-100 dark:border-gray-800">
+            <td class="py-2 pr-4 text-gray-900 dark:text-white">Six interest scores + Holland code</td>
             <td class="py-2 pr-4">Yes</td>
             <td class="py-2">Yes</td>
           </tr>
@@ -110,17 +118,19 @@ const metadata = { title, description };
 
     <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">FAQ</h2>
     <div class="space-y-4 text-lg text-muted">
-      {faq.map((f) => (
-        <div>
-          <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
-          <p>{f.a}</p>
-        </div>
-      ))}
+      {
+        faq.map((f) => (
+          <div>
+            <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))
+      }
     </div>
 
     <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
       <p class="mb-3 text-lg font-bold">Try it free</p>
-      <p class="mb-4 text-muted">26 questions, about 4 minutes. No account needed.</p>
+      <p class="mb-4 text-muted">56 questions, about 8 minutes. No account needed.</p>
       <a class="btn btn-primary" href="/quiz">Start the free test</a>
     </div>
 

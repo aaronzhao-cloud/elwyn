@@ -1,0 +1,235 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "title": "Love Language Test",
+  "navTitle": "Love Languages",
+  "tagline": "Discover how you most feel loved and cared for",
+  "metaDescription": "Free 30-question love language test for couples and dating. Find your top way of feeling loved, then unlock the full relationship guide for $9.90.",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "resultLabel": "Your top way to feel loved",
+  "resultMeta": "One of six love preferences",
+  "barsTitle": "Your six preferences",
+  "showBars": true,
+  "count": 1,
+  "locked": [
+    "Your primary and secondary love preferences",
+    "What makes you feel loved — and what quietly drains you",
+    "How to ask for what you need without sounding demanding",
+    "What to give a partner with a different style",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide for understanding your preferences in close relationships. It is not a diagnosis or a relationship verdict.",
+  "intro": [
+    "People feel loved in different ways: some need words, some need time, some need help with the dishes. This 30-question test measures six preferences — from encouraging words and focused time to thoughtful gifts, practical help, warm closeness and shared growth.",
+    "See your primary love style free. Unlock the full guide for $9.90 to understand your secondary style, what drains you, and how to ask for what you need — whether you are dating or married."
+  ],
+  "highlights": [
+    "Encouraging words — compliments, appreciation and honest praise",
+    "Focused time — undivided attention without a phone in hand",
+    "Thoughtful tokens — small gifts that show someone remembers",
+    "Hands-on help — someone making your day easier",
+    "Warm closeness — a hug, a hand held, physical comfort",
+    "Shared growth — a partner who supports your goals and growth"
+  ],
+  "faq": [
+    {
+      "q": "Is this 'The 5 Love Languages'?",
+      "a": "No. This is an independent test with six preference areas and our own questions. It is not affiliated with any book or trademarked assessment."
+    },
+    {
+      "q": "Can couples take it together?",
+      "a": "Yes — that is one of the best ways to use it. Take it separately, then compare your top styles and talk about what each of you needs more of."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your top love style and your six score bars. Paid ($9.90, one time): the full guide with your secondary style, what drains you, how to ask for your needs and compatibility tips."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "words", "name": "Encouraging words" },
+    { "key": "time", "name": "Focused time" },
+    { "key": "tokens", "name": "Thoughtful tokens" },
+    { "key": "help", "name": "Hands-on help" },
+    { "key": "closeness", "name": "Warm closeness" },
+    { "key": "growth", "name": "Shared growth" }
+  ],
+  "perDim": { "words": 5, "time": 5, "tokens": 5, "help": 5, "closeness": 5, "growth": 5 },
+  "questions": [
+    { "id": "w1", "dim": "words", "text": "I feel most cared for when someone tells me they are proud of me." },
+    { "id": "w2", "dim": "words", "text": "A sincere compliment can make my whole day." },
+    { "id": "w3", "dim": "words", "text": "I need to hear 'I love you' or 'I appreciate you', not just assume it." },
+    { "id": "w4", "dim": "words", "text": "Hurtful words stay with me for a long time." },
+    { "id": "w5", "dim": "words", "text": "When someone thanks me for something small, I feel genuinely seen." },
+    { "id": "t1", "dim": "time", "text": "A slow, phone-free dinner means more to me than an expensive gift." },
+    { "id": "t2", "dim": "time", "text": "I feel loved when someone gives me their full attention." },
+    { "id": "t3", "dim": "time", "text": "I get the most from time together when it is just the two of us." },
+    { "id": "t4", "dim": "time", "text": "Cancelled plans hurt me more than people might realise." },
+    { "id": "t5", "dim": "time", "text": "A walk and a real conversation is my idea of a perfect evening." },
+    {
+      "id": "g1",
+      "dim": "tokens",
+      "text": "A small surprise that shows someone remembered something about me means a lot."
+    },
+    { "id": "g2", "dim": "tokens", "text": "I keep meaningful gifts, notes or souvenirs for years." },
+    {
+      "id": "g3",
+      "dim": "tokens",
+      "text": "When someone brings me back a little something from a trip, I feel cared for."
+    },
+    { "id": "g4", "dim": "tokens", "text": "A thoughtful gift says 'I know you' more than an expensive one." },
+    { "id": "g5", "dim": "tokens", "text": "Forgetting an important date stings more than I usually let on." },
+    { "id": "h1", "dim": "help", "text": "I feel loved when someone helps me with a task when I am tired or busy." },
+    { "id": "h2", "dim": "help", "text": "Actions mean more to me than words." },
+    { "id": "h3", "dim": "help", "text": "When my partner handles a chore I dislike, I feel cared for." },
+    { "id": "h4", "dim": "help", "text": "It means a lot when someone notices I need help and just does it." },
+    { "id": "h5", "dim": "help", "text": "I feel supported when someone makes my day easier without being asked." },
+    { "id": "c1", "dim": "closeness", "text": "I feel safe and loved when someone holds my hand or hugs me." },
+    { "id": "c2", "dim": "closeness", "text": "Physical comfort calms me faster than words." },
+    {
+      "id": "c3",
+      "dim": "closeness",
+      "text": "I like to be close to the person I love while relaxing or watching something."
+    },
+    { "id": "c4", "dim": "closeness", "text": "A warm hug at the end of a hard day makes a real difference to me." },
+    { "id": "c5", "dim": "closeness", "text": "Sitting close together makes me feel connected even without talking." },
+    { "id": "d1", "dim": "growth", "text": "I feel most loved when someone encourages me to grow." },
+    { "id": "d2", "dim": "growth", "text": "I want a partner who supports my goals and celebrates my progress." },
+    {
+      "id": "d3",
+      "dim": "growth",
+      "text": "Someone who listens to my ideas and challenges me to try new things makes me feel valued."
+    },
+    {
+      "id": "d4",
+      "dim": "growth",
+      "text": "I feel cared for when someone takes time to learn about what matters to me."
+    },
+    { "id": "d5", "dim": "growth", "text": "The best relationships help me become a better version of myself." }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Encouraging Words",
+      "tagline": "You feel loved when you hear it.",
+      "summary": "Compliments, appreciation and honest encouragement land deeply for you. You replay kind words for years — and hurtful ones too.",
+      "strengths": [
+        "You notice effort and say thank you",
+        "You are good at cheering people on",
+        "You communicate warmly and openly"
+      ],
+      "growth": [
+        "Words can stay with you longer than intended",
+        "Silence can feel like disapproval to you",
+        "Try not to measure love only by what is said out loud"
+      ],
+      "relationships": "Tell your partner plainly: 'I need to hear that you appreciate me.' Ask them to be specific — what they noticed, not just 'good job'.",
+      "tips": [
+        "Ask for one specific compliment a week",
+        "Notice when actions show love even if words are quiet",
+        "Start one conversation with a sincere thank-you"
+      ]
+    },
+    "time": {
+      "name": "Focused Time",
+      "tagline": "You feel loved when someone gives you their full attention.",
+      "summary": "A phone-free dinner, a long walk, a real conversation — that is where you feel most valued. Cancelled plans and half-listening hurt more than people realise.",
+      "strengths": ["You are fully present with people", "You create meaningful shared rituals", "You listen deeply"],
+      "growth": [
+        "You can feel unloved even when someone is trying in other ways",
+        "Busy weeks can leave you feeling ignored",
+        "You may over-schedule to compensate"
+      ],
+      "relationships": "Ask for protected time — a weekly date, a phone-free hour — and protect it both ways.",
+      "tips": [
+        "Set one recurring phone-free hour with someone you love",
+        "Say 'I miss you, can we have real time soon?' instead of waiting",
+        "Try a 20-minute walk together once a week"
+      ]
+    },
+    "tokens": {
+      "name": "Thoughtful Tokens",
+      "tagline": "You feel loved when someone remembers you in small ways.",
+      "summary": "A little surprise, a note, a souvenir from a trip — it is not about money. It is proof that someone was thinking of you when you were not there.",
+      "strengths": [
+        "You are great at remembering what people like",
+        "You are thoughtful with small gestures",
+        "You notice details about the people you love"
+      ],
+      "growth": [
+        "You may read too much into a forgotten date",
+        "You might equate spending with caring",
+        "It is okay to say what you like instead of hinting"
+      ],
+      "relationships": "Tell your partner what the gesture means to you: 'It is not the price, it is that you thought of me.'",
+      "tips": [
+        "Keep a short list of small things that make you happy",
+        "Ask for notes or small surprises instead of dropping hints",
+        "Make a list of the free gifts people give you too"
+      ]
+    },
+    "help": {
+      "name": "Hands-on Help",
+      "tagline": "You feel loved when someone makes your day easier.",
+      "summary": "You notice effort. Someone taking a chore off your plate, helping when you are tired or fixing something without being asked means more than flowers.",
+      "strengths": [
+        "You are reliable and practical",
+        "You show love through doing",
+        "You appreciate effort and follow-through"
+      ],
+      "growth": [
+        "You may not notice sweet words while waiting for action",
+        "You can feel taken for granted if help is one-sided",
+        "Ask for help before you burn out"
+      ],
+      "relationships": "Make requests specific and kind: 'Could you take over dinner on Tuesdays?' works better than 'You never help'.",
+      "tips": [
+        "Ask for one concrete task this week",
+        "Thank people for the effort you see",
+        "Say out loud that you want support before you are exhausted"
+      ]
+    },
+    "closeness": {
+      "name": "Warm Closeness",
+      "tagline": "You feel loved through touch and physical presence.",
+      "summary": "A hug, a hand held, sitting close on the sofa — physical closeness calms you and makes you feel safe. Distance, even in small doses, can feel like rejection.",
+      "strengths": ["You give comfort naturally", "You are affectionate and present", "You calm the people around you"],
+      "growth": [
+        "You can feel rejected when someone is not in a touchy mood",
+        "Physical distance can feel bigger than it is",
+        "Talk about touch preferences openly"
+      ],
+      "relationships": "Share what you like: a hug when you get home, holding hands on a walk. Also ask how your partner likes to be touched.",
+      "tips": [
+        "Start the day with a real hug",
+        "Ask for comfort when you need it instead of feeling low",
+        "Check your partner's preferences — touch should feel good for both"
+      ]
+    },
+    "growth": {
+      "name": "Shared Growth",
+      "tagline": "You feel loved when someone wants you to become your best self.",
+      "summary": "Support for your goals, curiosity about your ideas and a partner who grows alongside you — that is what makes you feel valued.",
+      "strengths": [
+        "You are curious and open to new ideas",
+        "You support people's goals",
+        "You bring momentum to relationships"
+      ],
+      "growth": [
+        "You may feel stuck when a partner is not ambitious",
+        "Try not to turn love into a project",
+        "Allow rest days for yourself and others"
+      ],
+      "relationships": "Talk about goals and dreams regularly — and make room to celebrate small progress as well as big wins.",
+      "tips": [
+        "Share one goal you are excited about this week",
+        "Ask a partner what they are working towards",
+        "Celebrate a small win out loud"
+      ]
+    }
+  }
+}

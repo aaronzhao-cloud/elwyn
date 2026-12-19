@@ -1,0 +1,239 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "title": "Attachment Style Test",
+  "navTitle": "Attachment Style",
+  "tagline": "Understand how you bond in close relationships",
+  "metaDescription": "Free 30-question attachment style test for couples, dating and friendships. See your secure, anxious, avoidant or fearful pattern, then unlock the full guide for $6.99.",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "resultLabel": "Your attachment style",
+  "resultMeta": "Based on closeness anxiety and avoidance",
+  "barsTitle": "Your two scores",
+  "showBars": true,
+  "locked": [
+    "What your attachment style looks like in everyday moments",
+    "What you do when closeness or distance feels hard",
+    "How you show up in dating, couples and close friendships",
+    "Practical steps to feel more secure",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide, not a diagnosis or a substitute for therapy. If a relationship feels unsafe or you feel overwhelmed, reach out to a qualified professional.",
+  "intro": [
+    "How you connect with people close to you shapes a lot: how you react to a late reply, how quickly you trust, and what you do when a relationship gets hard. This 30-question test measures two things: how much you worry about closeness and how much you avoid leaning on others.",
+    "Together, the two scores place you in one of four attachment patterns — secure, anxious, avoidant or fearful. See your pattern free, then unlock the full guide for $6.99."
+  ],
+  "highlights": [
+    "Attachment anxiety: how much you worry about losing closeness and approval",
+    "Attachment avoidance: how much you find it hard to depend on others",
+    "Your style: Secure, Anxious, Avoidant or Fearful-avoidant",
+    "How your two scores combine to shape everyday close relationships"
+  ],
+  "faq": [
+    {
+      "q": "Is this suitable for couples?",
+      "a": "Yes. It is written for close relationships in general — dating, long-term couples and close friendships. You can take it alone; comparing results with a partner is optional."
+    },
+    {
+      "q": "Is this a clinical test or diagnosis?",
+      "a": "No. It is inspired by attachment research and written for everyday self-reflection. It does not diagnose anything and is not a substitute for a therapist."
+    },
+    {
+      "q": "Can my attachment style change?",
+      "a": "Yes. Attachment patterns are learned and can shift with new experiences, relationships and effort — your result is a snapshot of now, not a life sentence."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your attachment style and your two score bars. Paid ($6.99, one time): the full guide with patterns, relationship impact and practical steps."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "anxiety", "name": "Closeness anxiety" },
+    { "key": "avoidance", "name": "Closeness avoidance" }
+  ],
+  "perDim": { "anxiety": 15, "avoidance": 15 },
+  "axes": { "x": "avoidance", "y": "anxiety" },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "questions": [
+    {
+      "id": "a1",
+      "dim": "anxiety",
+      "text": "I worry that people I care about do not care about me as much as I care about them."
+    },
+    {
+      "id": "a2",
+      "dim": "anxiety",
+      "text": "I often need reassurance that my partner or close friends still want me around."
+    },
+    { "id": "a3", "dim": "anxiety", "text": "I become anxious when someone I love takes a long time to reply." },
+    { "id": "a4", "dim": "anxiety", "text": "I sometimes fear that the people close to me will leave." },
+    {
+      "id": "a5",
+      "dim": "anxiety",
+      "text": "I notice small changes in someone's tone and worry that something is wrong."
+    },
+    {
+      "id": "a6",
+      "dim": "anxiety",
+      "text": "When plans change at short notice, I worry the other person is avoiding me."
+    },
+    { "id": "a7", "dim": "anxiety", "text": "I find it hard to calm down after a disagreement with someone close." },
+    { "id": "a8", "dim": "anxiety", "text": "I think about ways to keep people from losing interest in me." },
+    { "id": "a9", "dim": "anxiety", "text": "I can feel especially needy when I am under stress." },
+    { "id": "a10", "dim": "anxiety", "text": "I worry that I am too much for people to handle." },
+    {
+      "id": "a11",
+      "dim": "anxiety",
+      "reverse": true,
+      "text": "I rarely worry about whether people close to me really care."
+    },
+    {
+      "id": "a12",
+      "dim": "anxiety",
+      "reverse": true,
+      "text": "When someone is quiet, I usually assume they are just busy."
+    },
+    {
+      "id": "a13",
+      "dim": "anxiety",
+      "reverse": true,
+      "text": "I stay calm when I have to wait a while for a friend or partner to reply."
+    },
+    { "id": "a14", "dim": "anxiety", "text": "I need frequent signs of affection to feel secure." },
+    {
+      "id": "a15",
+      "dim": "anxiety",
+      "text": "I sometimes test whether someone still cares by withdrawing or asking for proof."
+    },
+    { "id": "v1", "dim": "avoidance", "text": "I prefer not to depend on anyone, even people I love." },
+    { "id": "v2", "dim": "avoidance", "text": "When things get too close, I feel the urge to pull back." },
+    { "id": "v3", "dim": "avoidance", "text": "It is hard for me to talk about my feelings with people close to me." },
+    { "id": "v4", "dim": "avoidance", "text": "I like to keep my personal matters to myself." },
+    { "id": "v5", "dim": "avoidance", "text": "If someone asks for more closeness than I want, I feel uncomfortable." },
+    { "id": "v6", "dim": "avoidance", "text": "I would rather deal with problems alone than lean on someone else." },
+    { "id": "v7", "dim": "avoidance", "text": "I avoid being the first to say 'I miss you' or 'I need you'." },
+    { "id": "v8", "dim": "avoidance", "text": "I feel uneasy when a relationship gets too serious too quickly." },
+    { "id": "v9", "dim": "avoidance", "text": "When I am hurt, I pull away rather than talk it through." },
+    { "id": "v10", "dim": "avoidance", "text": "I keep people at arm's length so I will not get hurt." },
+    { "id": "v11", "dim": "avoidance", "reverse": true, "text": "I find it easy to rely on people close to me." },
+    {
+      "id": "v12",
+      "dim": "avoidance",
+      "reverse": true,
+      "text": "I am comfortable sharing my worries with a partner or close friend."
+    },
+    {
+      "id": "v13",
+      "dim": "avoidance",
+      "reverse": true,
+      "text": "When I need support, I reach out without much hesitation."
+    },
+    {
+      "id": "v14",
+      "dim": "avoidance",
+      "text": "I have stepped back from relationships that needed more emotional closeness."
+    },
+    {
+      "id": "v15",
+      "dim": "avoidance",
+      "reverse": true,
+      "text": "I feel safe being open about how I feel with the people I love."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Secure",
+      "tagline": "Comfortable with closeness and with space.",
+      "summary": "You find it fairly easy to trust people and to ask for what you need. You can be close without losing yourself and spend time apart without worrying the relationship is fading.",
+      "strengths": [
+        "You communicate needs directly instead of hinting",
+        "You can handle disagreement without panicking or shutting down",
+        "You give and accept support without keeping score"
+      ],
+      "growth": [
+        "Do not assume everyone finds closeness as easy as you do",
+        "Watch for over-giving to partners who are not ready to meet you halfway",
+        "Keep checking in — secure does not mean nothing ever needs work"
+      ],
+      "relationships": "You build trust through consistency and repair quickly after conflict. You are often the calm anchor in a relationship.",
+      "tips": [
+        "Ask your partner what makes them feel safe instead of guessing",
+        "Name one small need this week before it turns into a bigger complaint",
+        "Keep your own friendships and interests alive alongside your relationship"
+      ]
+    },
+    "anxious": {
+      "name": "Anxious",
+      "tagline": "You care deeply and worry about losing closeness.",
+      "summary": "You feel things strongly in close relationships and notice small shifts quickly. When someone pulls away or goes quiet, your mind fills the gap with worry — and you may reach out more, ask for reassurance or feel hard to calm down.",
+      "strengths": [
+        "Deeply invested and attentive to the relationship",
+        "Quick to notice when something is off",
+        "Generous with affection and effort"
+      ],
+      "growth": [
+        "Small silences are not always a warning sign",
+        "Reassurance-seeking can push people away if it becomes a test",
+        "Your worth is not decided by someone else's mood"
+      ],
+      "relationships": "You want to feel chosen, and you show up fully when you do. Clear, regular communication about needs helps you settle far more than hints or tests.",
+      "tips": [
+        "Before reacting to a slow reply, wait 20 minutes and do something that takes your attention",
+        "Ask directly for what you need ('A quick text helps me settle') instead of testing",
+        "When you feel the urge to withdraw or chase, write the feeling down first"
+      ]
+    },
+    "avoidant": {
+      "name": "Avoidant",
+      "tagline": "You value independence and keep feelings close to your chest.",
+      "summary": "You are used to handling things alone and feel most comfortable when you have room to breathe. When a relationship asks for more closeness or emotion, your instinct is to step back rather than lean in.",
+      "strengths": [
+        "Calm and capable under pressure",
+        "Respectful of other people's independence",
+        "Solves problems without creating drama"
+      ],
+      "growth": [
+        "Pulling away can look like you do not care",
+        "Expressing feelings is a skill — it gets easier with practice",
+        "Independence is not the same as never needing anyone"
+      ],
+      "relationships": "You show care through reliability and practical help. Letting people in a little — starting with small feelings — builds the closeness you may quietly want.",
+      "tips": [
+        "Share one honest feeling a day with someone you trust",
+        "When you want space, say 'I need an hour, I am not upset' instead of just going quiet",
+        "Notice the urge to pull back and stay in the room for one extra minute"
+      ]
+    },
+    "fearful": {
+      "name": "Fearful-avoidant",
+      "tagline": "You want closeness and feel the urge to protect yourself at the same time.",
+      "summary": "You crave deep connection, yet when it gets close you feel a strong pull to protect yourself. That can look like coming in hot and then stepping back — wanting reassurance and then finding it hard to trust it.",
+      "strengths": [
+        "Deeply caring and sensitive to others",
+        "Strong awareness that something feels off",
+        "Capable of real growth once you feel safe"
+      ],
+      "growth": [
+        "The push-pull can be confusing for you and the people close to you",
+        "Fast trust followed by sudden distance is worth slowing down",
+        "Old hurt can speak louder than the present moment"
+      ],
+      "relationships": "You do best with patient, predictable people and clear agreements. Talking about your push-pull pattern out loud takes its power down a notch.",
+      "tips": [
+        "Tell someone you trust: 'Sometimes I pull away when I actually want to be close'",
+        "When you feel the urge to withdraw, say so and agree on a check-in time",
+        "Get support from a therapist or counsellor if old experiences keep repeating"
+      ]
+    }
+  }
+}

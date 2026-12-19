@@ -1,5 +1,5 @@
-import questions from '../../src/data/questions.json';
-import jobs from '../../src/data/jobs.json';
+import questions from '../../src/data/questions.json' with { type: 'json' };
+import jobs from '../../src/data/jobs.json' with { type: 'json' };
 
 export type Trait = 'O' | 'C' | 'E' | 'A' | 'N';
 export type RiasecCode = 'R' | 'I' | 'A' | 'S' | 'E' | 'C';
@@ -48,7 +48,7 @@ export interface QuizAnswer {
 export interface Scores {
   bigfive: Record<Trait, number>;
   riasec: Record<RiasecCode, number>;
-  answered: { bigfive: number; career: number };
+  answered: { bigfive: number; career: number; interest: number };
 }
 
 export interface RankedRole {
@@ -68,6 +68,12 @@ const careerBank = questions.career as Array<{
   id: string;
   text: string;
   options: Array<{ text: string; weights: Partial<Record<RiasecCode, number>> }>;
+}>;
+const interestBank = (questions.interests ?? []) as Array<{
+  id: string;
+  code: RiasecCode;
+  reverse?: boolean;
+  text: string;
 }>;
 const roles = jobs.roles as Array<{
   id: string;
@@ -102,6 +108,12 @@ export function cleanAnswers(input: unknown): QuizAnswer[] {
         seen.add(id);
         out.push({ id, v });
       }
+      continue;
+    }
+    const iq = interestBank.find((q) => q.id === id);
+    if (iq && Number.isInteger(v) && v >= 1 && v <= 5) {
+      seen.add(id);
+      out.push({ id, v });
     }
   }
   return out;
@@ -110,8 +122,10 @@ export function cleanAnswers(input: unknown): QuizAnswer[] {
 export function scoreAnswers(answers: QuizAnswer[]): Scores {
   const buckets: Record<Trait, number[]> = { O: [], C: [], E: [], A: [], N: [] };
   const ri: Record<RiasecCode, number> = { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 };
+  const riMax: Record<RiasecCode, number> = { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 };
   let bigCount = 0;
   let careerCount = 0;
+  let interestCount = 0;
 
   for (const ans of answers) {
     const bq = bigfiveBank.find((q) => q.id === ans.id);
@@ -129,7 +143,24 @@ export function scoreAnswers(answers: QuizAnswer[]): Scores {
           ri[code as RiasecCode] += Number(w) || 0;
         }
       }
+      // Max points this question could give each code, so normalization uses what was actually asked.
+      for (const c of RIASEC_CODES) {
+        let max = 0;
+        for (const o of cq.options) {
+          const w = Number(o.weights?.[c] ?? 0);
+          if (w > max) max = w;
+        }
+        riMax[c] += max;
+      }
       careerCount++;
+      continue;
+    }
+    const iq = interestBank.find((q) => q.id === ans.id);
+    if (iq) {
+      const adjusted = iq.reverse ? 6 - ans.v : ans.v;
+      ri[iq.code] += adjusted - 1;
+      riMax[iq.code] += 4;
+      interestCount++;
     }
   }
 
@@ -145,13 +176,20 @@ export function scoreAnswers(answers: QuizAnswer[]): Scores {
     bigfive[t] = Math.round(((mean - 1) / 4) * 100);
   }
 
-  const maxPerCode = Math.max(1, careerCount * 2);
   const riasec = {} as Record<RiasecCode, number>;
   for (const c of RIASEC_CODES) {
-    riasec[c] = Math.round(Math.min(100, (ri[c] / maxPerCode) * 100));
+    riasec[c] = riMax[c] ? Math.round(Math.min(100, (ri[c] / riMax[c]) * 100)) : 0;
   }
 
-  return { bigfive, riasec, answered: { bigfive: bigCount, career: careerCount } };
+  return { bigfive, riasec, answered: { bigfive: bigCount, career: careerCount, interest: interestCount } };
+}
+
+/** Holland-style three-letter summary, e.g. "ISE". */
+export function riasecCode(riasec: Record<RiasecCode, number>): string {
+  return [...RIASEC_CODES]
+    .sort((a, b) => riasec[b] - riasec[a])
+    .slice(0, 3)
+    .join('');
 }
 
 function cosine(a: Record<string, number>, b: Record<string, number>, keys: string[]): number {

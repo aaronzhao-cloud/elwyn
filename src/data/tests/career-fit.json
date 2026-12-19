@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "title": "Career Fit Test",
+  "navTitle": "Career Fit",
+  "tagline": "Find the career that actually fits you",
+  "metaDescription": "Free 56-question career fit test using Big Five personality and RIASEC interests. See your top career match free; unlock the full report for $9.90.",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "resultLabel": "Your top match",
+  "resultMeta": "Holland code (interests)",
+  "barsTitle": "Your scores",
+  "showBars": true,
+  "locked": [
+    "Top 3 role matches in full detail",
+    "Your strengths and gaps for each role",
+    "A 90-day action plan",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.",
+  "intro": [
+    "Should you switch jobs — or stay? The Career Fit Test combines a Big Five personality profile with a RIASEC interest assessment to show which kinds of work fit the way you actually like to think and work.",
+    "You answer 56 quick questions, see your top career match free, and can unlock the full report with your top 3 roles, gaps to close and a 90-day action plan for $9.90 — one time, no subscription."
+  ],
+  "highlights": [
+    "Personality: openness, conscientiousness, extraversion, agreeableness and emotional reactivity, from public-domain IPIP Big Five items",
+    "Interests: six RIASEC areas — Realistic, Investigative, Artistic, Social, Enterprising and Conventional",
+    "Match scores for 26 roles across tech, healthcare, education, business, law and creative work",
+    "A Holland code (three letters) and your top role free"
+  ],
+  "faq": [
+    {
+      "q": "Is this a real psychological test?",
+      "a": "It uses public-domain IPIP Big Five items and a simple matching model inspired by the RIASEC framework. It is a self-reflection tool, not a clinical assessment or a job guarantee."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "About 8 minutes. 56 questions, one per screen, and you can go back at any time."
+    },
+    {
+      "q": "Are the same questions asked every time?",
+      "a": "No. Each visit draws a fresh set of personality and interest items and shuffles the order, so the test stays fresh if you retake it."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your score bars, your Holland code and your top career match. Paid ($9.90, one time): top 3 roles in detail, gaps and a 90-day plan."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link. Payment is handled by Creem."
+    },
+    {
+      "q": "Can I get a refund?",
+      "a": "If the report does not load or something is broken, contact support@elwyn.app and we will make it right. See the Terms page for details."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "title": "Learning Style Test",
+  "navTitle": "Learning Style",
+  "tagline": "See how you take in new information most easily",
+  "metaDescription": "Free 20-question learning style test for students and parents. Find your preferred way of studying, then unlock tips and study strategies for $7.90.",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "resultLabel": "Your learning preference",
+  "resultMeta": "One of four study preferences",
+  "barsTitle": "Your four preferences",
+  "showBars": true,
+  "count": 1,
+  "locked": [
+    "Your main learning preference and how it shows up in class",
+    "Study techniques that fit how you learn",
+    "How to revise without losing time on methods that do not suit you",
+    "What to try if your usual approach stops working",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report describes study preferences, not abilities. Research does not prove that matching teaching to a style lifts grades — use it as one way to vary how you study, not as a limit.",
+  "intro": [
+    "Some people remember a diagram, others a podcast, others a page of notes or doing the thing themselves. This 20-question test shows which ways of taking in information feel most natural to you — visual, listening, reading or hands-on.",
+    "It is written for students and parents who want more effective study habits. See your main preference free; unlock the full guide with study techniques for $7.90."
+  ],
+  "highlights": [
+    "Visual — diagrams, charts, colour and visual detail",
+    "Listening — lectures, discussion and explaining out loud",
+    "Reading & Writing — notes, summaries and written guides",
+    "Hands-on — doing it, practising and learning by trying"
+  ],
+  "faq": [
+    {
+      "q": "Is this scientifically proven to improve grades?",
+      "a": "No. Research does not show that teaching people in their preferred style raises results. What does help is active practice and matching each task to the right method — this test is a starting point to explore what feels easier for you."
+    },
+    {
+      "q": "Is it for kids or adults?",
+      "a": "The statements are written in plain English and suit older students and adults best. Younger students can answer them with help from a parent."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your main learning preference and your four score bars. Paid ($7.90, one time): study techniques for your preference, how to combine styles and what to try when a method stops working."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    { "key": "visual", "name": "Visual" },
+    { "key": "listening", "name": "Listening" },
+    { "key": "reading", "name": "Reading & Writing" },
+    { "key": "handson", "name": "Hands-on" }
+  ],
+  "perDim": { "visual": 5, "listening": 5, "reading": 5, "handson": 5 },
+  "questions": [
+    { "id": "v1", "dim": "visual", "text": "I remember things better when I see them in a diagram or chart." },
+    { "id": "v2", "dim": "visual", "text": "I picture things in my head when someone explains them." },
+    { "id": "v3", "dim": "visual", "text": "I prefer instructions with pictures or screenshots." },
+    { "id": "v4", "dim": "visual", "text": "A colourful mind map helps me organise ideas." },
+    { "id": "v5", "dim": "visual", "text": "I notice layout and visual details quickly." },
+    {
+      "id": "l1",
+      "dim": "listening",
+      "text": "I remember what I heard in a lecture or podcast better than what I read."
+    },
+    { "id": "l2", "dim": "listening", "text": "I understand new ideas better when someone explains them out loud." },
+    { "id": "l3", "dim": "listening", "text": "I like to talk through a problem to figure it out." },
+    { "id": "l4", "dim": "listening", "text": "I remember song lyrics or jingles easily." },
+    { "id": "l5", "dim": "listening", "text": "Reading aloud helps me remember what I study." },
+    { "id": "r1", "dim": "reading", "text": "I learn best by reading clear notes or a well-written guide." },
+    { "id": "r2", "dim": "reading", "text": "I like to write summaries in my own words when studying." },
+    { "id": "r3", "dim": "reading", "text": "I remember information better after writing it down." },
+    { "id": "r4", "dim": "reading", "text": "I prefer written instructions over a video." },
+    { "id": "r5", "dim": "reading", "text": "I take notes in full sentences rather than drawings." },
+    { "id": "k1", "dim": "handson", "text": "I learn best by trying things myself." },
+    { "id": "k2", "dim": "handson", "text": "I understand something once I have built or done it once." },
+    { "id": "k3", "dim": "handson", "text": "I prefer a hands-on demo over a long explanation." },
+    { "id": "k4", "dim": "handson", "text": "I like to move around or fiddle with something while I think." },
+    {
+      "id": "k5",
+      "dim": "handson",
+      "text": "I remember steps better after practising them than after reading about them."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visual",
+      "tagline": "You learn by seeing how things fit together.",
+      "summary": "Diagrams, charts, colour and layout stick in your memory. You often understand a topic faster once you can picture it.",
+      "strengths": [
+        "Spots patterns and structure quickly",
+        "Good at visualising processes",
+        "Learns well from demos and videos"
+      ],
+      "growth": [
+        "Purely verbal lessons can be harder to follow",
+        "You may spend too long making notes look pretty",
+        "Try mixing in recall practice, not just rereading diagrams"
+      ],
+      "work": "Turn your notes into one-page diagrams and teach the diagram to someone else. Sketch the big picture before diving into detail.",
+      "tips": [
+        "Redraw a chapter as a one-page mind map from memory",
+        "Use colour for key terms only",
+        "After watching a video, close it and sketch what you remember"
+      ]
+    },
+    "listening": {
+      "name": "Listening",
+      "tagline": "You learn by hearing it, saying it and discussing it.",
+      "summary": "Lectures, podcasts and conversations stick with you. Explaining an idea out loud helps you understand it and remember it.",
+      "strengths": [
+        "Good at listening and picking up key points",
+        "Learns well in discussion and study groups",
+        "Strong verbal memory"
+      ],
+      "growth": [
+        "Quiet reading sessions can feel slow",
+        "You may think you know something before actually testing it",
+        "Noisy environments make focus harder"
+      ],
+      "work": "Study by explaining concepts out loud as if you were teaching them, and use audio where you can. Pair it with quick written notes so you can review.",
+      "tips": [
+        "Explain today's topic out loud for two minutes without notes",
+        "Record a short voice summary and listen to it later",
+        "Study with a partner and take turns teaching each section"
+      ]
+    },
+    "reading": {
+      "name": "Reading & Writing",
+      "tagline": "You learn by reading, writing and putting it in your own words.",
+      "summary": "Clear written explanations, summaries and notes help ideas stick. Writing things down is how you think.",
+      "strengths": [
+        "Good at organising information in writing",
+        "Learns well from textbooks and guides",
+        "Strong note-taking habits"
+      ],
+      "growth": [
+        "Long reading can drift into passive skimming",
+        "You may over-rely on rereading instead of self-testing",
+        "Watch for copying notes without understanding"
+      ],
+      "work": "Read actively: ask questions before you read, then summarise each section in your own words and test yourself.",
+      "tips": [
+        "After each page, close the book and write three key points",
+        "Turn headings into questions and answer them",
+        "Rewrite notes as a short guide for someone else"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "You learn by doing it yourself.",
+      "summary": "Trying things, practising and building makes ideas real for you. Long theory without a practical task quickly gets boring.",
+      "strengths": [
+        "Learns fast by practising",
+        "Good at applying ideas to real problems",
+        "Remembers steps after doing them once"
+      ],
+      "growth": [
+        "You may skip the basics and miss why something works",
+        "Sitting still for long lessons is hard",
+        "Some subjects need more theory than practice"
+      ],
+      "work": "Turn what you study into a small task, build, quiz or experiment. Pause to explain the steps so the knowledge sticks.",
+      "tips": [
+        "After reading a theory, try one small exercise right away",
+        "Use flashcards or practice questions instead of rereading",
+        "Teach someone how to do it step by step"
+      ]
+    }
+  }
+}
