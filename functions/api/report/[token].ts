@@ -38,11 +38,10 @@ export async function onRequestGet({ params, env }: PageContext): Promise<Respon
       report = null;
     }
   }
-  let model = row.report_model || 'rules-v1';
   if (!report) {
     const gen = await generateReport(env, scores, ranked);
     report = gen.report;
-    model = gen.model;
+    const model = gen.model;
     await env.DB.prepare('UPDATE quiz_sessions SET report = ?, report_model = ? WHERE id = ?')
       .bind(JSON.stringify(report), model, token)
       .run();

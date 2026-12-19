@@ -34,7 +34,10 @@ const metadata = {
     };
 
     const esc = (s: unknown) =>
-      String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+      String(s ?? '').replace(
+        /[&<>"']/g,
+        (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!
+      );
 
     const loadingEl = document.getElementById('report-loading')!;
     const errorEl = document.getElementById('report-error')!;
@@ -273,7 +276,11 @@ const metadata = {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ token }),
         });
-        const data = (await res.json().catch(() => null)) as { checkout_url?: string; paid?: boolean; error?: string } | null;
+        const data = (await res.json().catch(() => null)) as {
+          checkout_url?: string;
+          paid?: boolean;
+          error?: string;
+        } | null;
         if (data?.checkout_url) {
           window.location.href = data.checkout_url;
           return;

@@ -5,12 +5,8 @@ import { json, randomToken, type PageContext } from '../_lib/http';
 export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
   if (!env.DB) return json({ error: 'db_not_configured' }, 500);
 
-  let body: { answers?: unknown } | null = null;
-  try {
-    body = (await request.json()) as { answers?: unknown };
-  } catch {
-    return json({ error: 'bad_json' }, 400);
-  }
+  const body = (await request.json().catch(() => null)) as { answers?: unknown } | null;
+  if (!body) return json({ error: 'bad_json' }, 400);
 
   const answers = cleanAnswers(body?.answers);
   const scores = scoreAnswers(answers);
@@ -20,9 +16,7 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
 
   const token = randomToken();
   const now = new Date().toISOString();
-  await env.DB.prepare(
-    'INSERT INTO quiz_sessions (id, created_at, lang, answers, scores) VALUES (?, ?, ?, ?, ?)'
-  )
+  await env.DB.prepare('INSERT INTO quiz_sessions (id, created_at, lang, answers, scores) VALUES (?, ?, ?, ?, ?)')
     .bind(token, now, 'en', JSON.stringify(answers), JSON.stringify(scores))
     .run();
 

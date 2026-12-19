@@ -23,7 +23,9 @@ const metadata = {
         </div>
       </div>
 
-      <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-10 dark:border-slate-700 dark:bg-slate-900">
+      <div
+        class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-10 dark:border-slate-700 dark:bg-slate-900"
+      >
         <p id="q-hint" class="mb-3 text-sm font-semibold uppercase tracking-wide text-secondary"></p>
         <h1 id="q-text" class="mb-8 text-2xl font-bold font-heading md:text-3xl"></h1>
         <div id="q-options" class="grid gap-3"></div>
@@ -31,12 +33,20 @@ const metadata = {
 
       <div class="mt-6 flex items-center justify-between">
         <button id="q-back" type="button" class="btn btn-secondary" hidden>Back</button>
-        <button id="q-restart" type="button" class="ml-auto cursor-pointer text-sm text-muted underline hover:text-primary">
+        <button
+          id="q-restart"
+          type="button"
+          class="ml-auto cursor-pointer text-sm text-muted underline hover:text-primary"
+        >
           Start over
         </button>
       </div>
 
-      <div id="q-error" class="mt-6 hidden rounded-md bg-red-50 p-4 text-sm text-red-700 dark:bg-red-950/40 dark:text-red-300"></div>
+      <div
+        id="q-error"
+        class="mt-6 hidden rounded-md bg-red-50 p-4 text-sm text-red-700 dark:bg-red-950/40 dark:text-red-300"
+      >
+      </div>
     </div>
 
     <div id="quiz-done" class="hidden py-20 text-center">
@@ -45,7 +55,7 @@ const metadata = {
     </div>
   </section>
 
-  <script is:inline id="quiz-bank" type="application/json" set:html={JSON.stringify(bank)}></script>
+  <script is:inline id="quiz-bank" type="application/json" set:html={JSON.stringify(bank)} />
 
   <script>
     type BigQ = { id: string; trait: string; reverse: boolean; text: string };
@@ -165,9 +175,7 @@ const metadata = {
 
       backBtn.hidden = state.index === 0;
       hintEl.textContent =
-        q.kind === 'likert'
-          ? 'How accurately does this describe you?'
-          : 'Pick the option that fits you best';
+        q.kind === 'likert' ? 'How accurately does this describe you?' : 'Pick the option that fits you best';
       textEl.textContent = q.kind === 'likert' ? `"${q.text}"` : q.text;
 
       optionsEl.innerHTML = '';

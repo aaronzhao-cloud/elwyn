@@ -74,7 +74,10 @@ export function buildFallbackReport(scores: Scores, ranked: RankedRole[]): Repor
     };
   });
 
-  const others = ranked.slice(3, 5).map((r) => `${r.title} (${r.fit}%)`).join(', ');
+  const others = ranked
+    .slice(3, 5)
+    .map((r) => `${r.title} (${r.fit}%)`)
+    .join(', ');
 
   return {
     headline: `Your strongest match: ${top[0].title}`,

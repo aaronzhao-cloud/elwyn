@@ -12,13 +12,9 @@ interface SessionLite {
 export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
   if (!env.DB) return json({ error: 'db_not_configured' }, 500);
 
-  let body: { token?: unknown } | null = null;
-  try {
-    body = (await request.json()) as { token?: unknown };
-  } catch {
-    return json({ error: 'bad_json' }, 400);
-  }
-  const token = typeof body?.token === 'string' ? body.token : '';
+  const body = (await request.json().catch(() => null)) as { token?: unknown } | null;
+  if (!body) return json({ error: 'bad_json' }, 400);
+  const token = typeof body.token === 'string' ? body.token : '';
   if (!token) return json({ error: 'missing_token' }, 400);
 
   const row = await env.DB.prepare('SELECT id, paid FROM quiz_sessions WHERE id = ?').bind(token).first<SessionLite>();
@@ -53,12 +49,7 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
 
   if (!res.ok) return json({ error: 'checkout_failed', status: res.status }, 502);
 
-  let data: { checkout_url?: string } | null = null;
-  try {
-    data = (await res.json()) as { checkout_url?: string };
-  } catch {
-    data = null;
-  }
+  const data = (await res.json().catch(() => null)) as { checkout_url?: string } | null;
   if (!data?.checkout_url) return json({ error: 'checkout_failed' }, 502);
 
   return json({ checkout_url: data.checkout_url });
