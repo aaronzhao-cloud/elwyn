@@ -1,0 +1,122 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import { buildGuideSchema } from '~/utils/guide-schema';
+
+const title = 'Should I Change Jobs? 7 Questions to Ask Before You Quit';
+const description =
+  'Not sure whether to change jobs? Answer 7 practical questions about energy, growth, pay, people and timing before you quit, and see when a career fit test helps.';
+const faq = [
+  {
+    q: 'When should I change jobs?',
+    a: 'When the problem is structural and keeps repeating — no growth for a year or more, a persistent energy drain, underpayment for your market value, or a role that no longer fits how you work. One bad month is a signal to investigate, not a reason to quit.',
+  },
+  {
+    q: 'Should I quit before I find a new job?',
+    a: 'Usually no, unless the job is affecting your health or you have at least several months of savings. It is much easier to negotiate and to compare offers while you still have income.',
+  },
+  {
+    q: 'What if I do not know what I want to do instead?',
+    a: 'Start with the parts of work you are good at and do not dread, not with a job title. A structured self-assessment such as a career fit test can help you list realistic directions before you start applying.',
+  },
+  {
+    q: 'Is changing careers at 30 or 40 too late?',
+    a: 'No. People change careers at every age. Skills transfer more than most people think, but expect a ramp-up period and plan the financial side before you leap.',
+  },
+];
+const schema = buildGuideSchema({ title, description, path: '/guides/should-i-change-jobs', faq });
+const metadata = { title, description };
+---
+
+<Layout metadata={metadata}>
+  <StructuredData slot="head" schema={schema} />
+
+  <article class="mx-auto max-w-3xl px-4 py-14 md:py-20">
+    <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">Guides · Career change</p>
+    <h1 class="mb-6 text-3xl font-bold font-heading md:text-4xl">{title}</h1>
+
+    <div class="space-y-5 text-lg text-muted">
+      <p>
+        <strong class="text-gray-900 dark:text-white">Short answer:</strong> change jobs when the reason is structural
+        and repeated — no growth, a steady drain on your energy, pay below your market, or a mismatch with how you
+        work — not when it is just one bad week. Use the 7 questions below to separate a real reason from a bad mood,
+        then decide your next move.
+      </p>
+    </div>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">7 questions to ask before you change jobs</h2>
+    <ol class="list-decimal space-y-3 pl-6 text-lg text-muted">
+      <li>
+        <strong class="text-gray-900 dark:text-white">Is the problem the job or the week?</strong>
+        Write down what has gone wrong for the last three months. If it is one event, wait. If it is a pattern, keep
+        going.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Have I stopped learning?</strong>
+        A year with nothing new to learn is a common reason to move. Look at your last six months of work: anything
+        you could put on a CV?
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">How do I feel on Sunday evening and Monday morning?</strong>
+        Dread every week is a data point. So is the opposite: calm on Monday but flat on good days.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Am I paid at market?</strong>
+        Check one or two salary benchmarks for your role and city. A gap is about negotiation first, leaving second.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">What would I do instead — and is it a guess?</strong>
+        Name two concrete alternatives. If you cannot, you are not ready to quit; you are ready to research or take a
+        career fit test.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">What will leaving cost?</strong>
+        Savings runway, notice period, visa or relocation issues, and what you would lose in vesting or seniority.
+        If the cost is high, build the runway before you move.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Could I change the current job first?</strong>
+        A new team, a transfer, fewer hours, a different manager: if a role change is possible, try that before you
+        resign.
+      </li>
+    </ol>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">When a career fit test helps</h2>
+    <p class="text-lg text-muted">
+      If questions 1–4 say “something has to change” but question 5 is still blank, a short self-assessment can give
+      you a starting list. The free
+      <a class="text-primary underline" href="/quiz">Elwyn career fit test</a> asks 26 questions (about 4 minutes),
+      shows your top career match for free, and keeps the detailed top 3 roles, gaps and 90-day plan optional at $9.90.
+      It is a self-reflection tool, not a judgement about whether you should quit.
+    </p>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">One thing not to do</h2>
+    <p class="text-lg text-muted">
+      Do not resign on the strength of an online test, a bad performance review or a single recruiter call. Use the
+      questions above, talk to two people who will tell you the truth, and make the move with a plan.
+    </p>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">FAQ</h2>
+    <div class="space-y-4 text-lg text-muted">
+      {faq.map((f) => (
+        <div>
+          <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
+      <p class="mb-3 text-lg font-bold">Still not sure what fits?</p>
+      <p class="mb-4 text-muted">
+        Take the free 26-question career fit test and see your top match in about 4 minutes.
+      </p>
+      <a class="btn btn-primary" href="/quiz">Start the free test</a>
+    </div>
+
+    <p class="mt-8 text-sm text-muted">
+      Related: <a class="underline" href="/guides/what-career-fits-me">What career fits me?</a> ·
+      <a class="underline" href="/guides/career-fit-test">How the career fit test works</a>
+    </p>
+  </article>
+</Layout>

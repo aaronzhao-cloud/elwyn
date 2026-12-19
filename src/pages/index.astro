@@ -6,6 +6,7 @@ import Features from '~/components/widgets/Features.astro';
 import Steps from '~/components/widgets/Steps.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
 
 const metadata = {
   title: 'Elwyn — Find the career that actually fits you',
@@ -13,9 +14,43 @@ const metadata = {
   description:
     'Take a free 26-question career fit test. See your top career match free, then unlock a personalised report with your top 3 roles, skill gaps and a 90-day plan for $9.90.',
 };
+
+const homeSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Elwyn',
+    url: 'https://elwyn.app',
+    description: 'Free 26-question career fit test with an optional one-time personalised report.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Elwyn',
+    url: 'https://elwyn.app',
+    email: 'support@elwyn.app',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Elwyn Career Fit Test',
+    applicationCategory: 'LifestyleApplication',
+    operatingSystem: 'Web',
+    url: 'https://elwyn.app/quiz',
+    description:
+      'A free 26-question career fit test based on public-domain Big Five items and work-preference questions.',
+    publisher: { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app' },
+    offers: [
+      { '@type': 'Offer', name: 'Free preview', price: '0', priceCurrency: 'USD' },
+      { '@type': 'Offer', name: 'Full career fit report', price: '9.90', priceCurrency: 'USD' },
+    ],
+  },
+];
 ---
 
 <Layout metadata={metadata}>
+  <StructuredData slot="head" schema={homeSchema} />
+
   <Hero
     badge="Free preview · No sign-up"
     tagline="Career fit test"

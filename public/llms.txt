@@ -1,0 +1,25 @@
+# Elwyn (https://elwyn.app)
+
+> A free 26-question career fit test built on public-domain Big Five (IPIP) items. See your top career match free; an optional one-time $9.90 report gives your top 3 role matches, skill gaps and a 90-day plan. No subscription, no account required.
+
+Elwyn is a self-reflection tool, not a clinical psychological assessment or a job guarantee.
+
+## Pages
+
+- [Home](https://elwyn.app/): what the career fit test is, what you get, pricing and FAQ
+- [Take the free test](https://elwyn.app/quiz): 26 questions, about 4 minutes, free preview
+- [About](https://elwyn.app/about): how the score works and what Elwyn is not
+- [Guides](https://elwyn.app/guides): articles on changing jobs and finding a career that fits
+
+## Guides
+
+- [Should I change jobs?](https://elwyn.app/guides/should-i-change-jobs): 7 questions to ask before you quit
+- [What career fits me?](https://elwyn.app/guides/what-career-fits-me): how to figure out fit without guessing
+- [Career fit test: what it measures](https://elwyn.app/guides/career-fit-test): what the 26 questions measure and how the report works
+
+## Key facts
+
+- Price: free preview; full report $9.90 one time (USD), no subscription
+- Length: 26 questions, about 4 minutes
+- Method: IPIP Big Five items (Goldberg, 1992) plus 6 work-preference questions and a simple role-matching model
+- Privacy: no account or email required; each visit draws a fresh set of questions; payment handled by Creem

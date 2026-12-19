@@ -17,6 +17,9 @@ export const footerData = {
         { text: 'Take the free test', href: getPermalink('/quiz') },
         { text: 'How it works', href: getPermalink('/#how-it-works') },
         { text: 'FAQ', href: getPermalink('/#faq') },
+        { text: 'Guides', href: getPermalink('/guides') },
+        { text: 'Should I change jobs?', href: getPermalink('/guides/should-i-change-jobs') },
+        { text: 'What career fits me?', href: getPermalink('/guides/what-career-fits-me') },
       ],
     },
     {

@@ -1,0 +1,108 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import { buildGuideSchema } from '~/utils/guide-schema';
+
+const title = 'What Career Fits Me? How to Find Out Without Guessing';
+const description =
+  'Ask "what career fits me?" Five practical steps to find work that fits your strengths, interests and preferred style, plus what a career fit test can and cannot tell you.';
+const faq = [
+  {
+    q: 'How do I know what career fits me?',
+    a: 'Look for the overlap of three things: work you can do well, work you do not dread doing, and work someone will pay for. Collect evidence from past roles, ask people who know you, then test one or two directions with small real tasks.',
+  },
+  {
+    q: 'Is a personality test accurate for choosing a career?',
+    a: 'Personality tests are useful as a structured starting point, not a verdict. They describe your tendencies; they cannot measure your skills, values, market demand or whether you would actually enjoy the day-to-day.',
+  },
+  {
+    q: 'Should I use MBTI or Big Five for career fit?',
+    a: 'Big Five (openness, conscientiousness, extraversion, agreeableness, emotional reactivity) has much stronger research support than MBTI and is free to use. Any test result should be treated as a hypothesis to check, not a label.',
+  },
+  {
+    q: 'What if my interests are all over the place?',
+    a: 'That is common. Instead of picking one title, look for roles where the same core activities repeat — for example problem solving, explaining things, building things or helping people. Then pick industries that need them.',
+  },
+];
+const schema = buildGuideSchema({ title, description, path: '/guides/what-career-fits-me', faq });
+const metadata = { title, description };
+---
+
+<Layout metadata={metadata}>
+  <StructuredData slot="head" schema={schema} />
+
+  <article class="mx-auto max-w-3xl px-4 py-14 md:py-20">
+    <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">Guides · Career fit</p>
+    <h1 class="mb-6 text-3xl font-bold font-heading md:text-4xl">{title}</h1>
+
+    <div class="space-y-5 text-lg text-muted">
+      <p>
+        <strong class="text-gray-900 dark:text-white">Short answer:</strong> a career fits you when your strengths,
+        what you can stand doing every day, and what people pay for overlap. Instead of guessing a job title, check
+        past evidence, get outside feedback, and test one or two directions with real tasks.
+      </p>
+    </div>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">How to find out what career fits you</h2>
+    <ol class="list-decimal space-y-3 pl-6 text-lg text-muted">
+      <li>
+        <strong class="text-gray-900 dark:text-white">List your evidence, not your wishes.</strong>
+        Write three pieces of work you did well and three you avoided. Look for the activity underneath them.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Notice your energy, not just your skills.</strong>
+        People can be good at work they hate. Ask which tasks leave you tired but satisfied, and which leave you
+        flat.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Ask two people who know you.</strong>
+        “What do you think I am better at than most people?” Their answers often catch things you take for granted.
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Check the market.</strong>
+        Search a few real job posts for the direction you have in mind and read the five most common tasks. Would you
+        do them for a year?
+      </li>
+      <li>
+        <strong class="text-gray-900 dark:text-white">Run a small test.</strong>
+        A side project, a short course, a job-shadowing chat or a freelance job tells you more than any quiz. Then
+        review: was the work itself good?
+      </li>
+    </ol>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">What a career fit test can tell you</h2>
+    <p class="text-lg text-muted">
+      A structured self-assessment gives you a clearer starting list to test. The free
+      <a class="text-primary underline" href="/quiz">Elwyn career fit test</a> uses 20 public-domain Big Five items and
+      6 work-preference questions. It shows your top career match free; the optional $9.90 report adds your top 3
+      roles, your gaps and a 90-day plan.
+    </p>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">What it cannot tell you</h2>
+    <p class="text-lg text-muted">
+      It cannot measure your skills, your values, local demand or how your manager will be. It is a self-reflection
+      tool, not a psychological diagnosis or a job guarantee. Treat the result as a hint to investigate.
+    </p>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">FAQ</h2>
+    <div class="space-y-4 text-lg text-muted">
+      {faq.map((f) => (
+        <div>
+          <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
+      <p class="mb-3 text-lg font-bold">Curious where you fit?</p>
+      <p class="mb-4 text-muted">Take the free 26-question career fit test. About 4 minutes.</p>
+      <a class="btn btn-primary" href="/quiz">Start the free test</a>
+    </div>
+
+    <p class="mt-8 text-sm text-muted">
+      Related: <a class="underline" href="/guides/should-i-change-jobs">Should I change jobs?</a> ·
+      <a class="underline" href="/guides/career-fit-test">How the career fit test works</a>
+    </p>
+  </article>
+</Layout>
