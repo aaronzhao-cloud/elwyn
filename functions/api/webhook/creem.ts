@@ -1,4 +1,5 @@
 import { json, type PageContext } from '../../_lib/http';
+import { deliverReportEmail } from '../../_lib/deliver';
 
 async function verifyHmacHex(secret: string, body: string, provided: string): Promise<boolean> {
   if (!provided) return false;
@@ -23,6 +24,8 @@ interface CreemEvent {
     order?: { id?: string };
     order_id?: string;
     customer?: { email?: string };
+    email?: string;
+    customer_email?: string;
     metadata?: { token?: string };
   };
 }
@@ -48,11 +51,12 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
   }
 
   const type = evt.eventType || evt.type;
+  let emailStatus: string | undefined;
   if (type === 'checkout.completed') {
     const obj = evt.object || {};
     const token = obj.metadata?.token || obj.request_id || '';
     if (token) {
-      const email = obj.customer?.email ?? null;
+      const email = obj.customer?.email || obj.customer_email || obj.email || null;
       const checkoutId = obj.id ?? null;
       const orderId = obj.order?.id ?? obj.order_id ?? null;
       await env.DB.prepare(
@@ -66,8 +70,17 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
       )
         .bind(new Date().toISOString(), email, checkoutId, orderId, token)
         .run();
+
+      // Unlock is already saved; generate the PDF + send the email now. Failures are
+      // recorded in report_emails and must never fail the webhook (Creem would retry).
+      try {
+        const res = await deliverReportEmail(env, token);
+        emailStatus = res.status;
+      } catch {
+        emailStatus = 'failed';
+      }
     }
   }
 
-  return json({ received: true });
+  return json({ received: true, ...(emailStatus ? { email: emailStatus } : {}) });
 }

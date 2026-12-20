@@ -22,6 +22,12 @@ export interface Env {
   AI_BASE_URL?: string;
   AI_API_KEY?: string;
   AI_MODEL?: string;
+  /** Resend API key used to email the PDF report (see secrets/凭据.md). */
+  RESEND_API_KEY?: string;
+  /** Sender shown in the email, e.g. "Elwyn <reports@elwyn.app>". Defaults to reports@elwyn.app. */
+  MAIL_FROM?: string;
+  /** Optional override of https://api.resend.com (tests / staging). */
+  RESEND_API_URL?: string;
 }
 
 export interface PageContext {

@@ -315,5 +315,19 @@
     "ctaBtn": "Udělejte si bezplatný test Career Fit",
     "ctaSub": "Volný výsledek za cca 8 minut. Úplná zpráva je jednorázová {price} — žádný účet, žádné předplatné.",
     "sampleProfile": "Ukázkový profil"
+  },
+  "email": {
+    "subject": "Vaše zpráva Elwyn je hotová",
+    "greeting": "Dobrý den,",
+    "intro": "Děkujeme za nákup. Vaše úplná zpráva pro {test} je přiložena k tomuto e-mailu ve formátu PDF.",
+    "result": "Váš výsledek: {result}",
+    "viewOnline": "Zprávu si můžete přečíst také online:",
+    "openReport": "Otevřít moji zprávu",
+    "keepNote": "Uchovejte si tento e-mail, abyste se ke zprávě mohli kdykoli vrátit.",
+    "signoff": "— Tým Elwyn",
+    "footer": "Tento e-mail dostáváte, protože jste si na Elwyn koupili zprávu."
+  },
+  "pdf": {
+    "page": "Strana {n} z {total}"
   }
 }

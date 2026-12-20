@@ -315,5 +315,19 @@
     "ctaBtn": "Faceți gratuit testul Career Fit",
     "ctaSub": "Rezultat gratuit in aproximativ 8 minute. Raportul complet este un {price} unic — fără cont, fără abonament.",
     "sampleProfile": "Profilul eșantionului"
+  },
+  "email": {
+    "subject": "Raportul tău Elwyn este gata",
+    "greeting": "Bună,",
+    "intro": "Îți mulțumim pentru achiziție. Raportul tău complet pentru {test} este atașat acestui e-mail în format PDF.",
+    "result": "Rezultatul tău: {result}",
+    "viewOnline": "Poți citi raportul și online:",
+    "openReport": "Deschide raportul meu",
+    "keepNote": "Păstrează acest e-mail ca să poți reveni oricând la raport.",
+    "signoff": "— Echipa Elwyn",
+    "footer": "Primești acest e-mail pentru că ai cumpărat un raport pe Elwyn."
+  },
+  "pdf": {
+    "page": "Pagina {n} din {total}"
   }
 }

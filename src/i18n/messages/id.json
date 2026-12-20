@@ -315,5 +315,19 @@
     "ctaBtn": "Ikuti tes Career Fit gratis",
     "ctaSub": "Hasil gratis dalam waktu sekitar 8 menit. Laporan lengkap hanya sekali {price} — tanpa akun, tanpa berlangganan.",
     "sampleProfile": "Contoh profil"
+  },
+  "email": {
+    "subject": "Laporan Elwyn Anda sudah siap",
+    "greeting": "Halo,",
+    "intro": "Terima kasih atas pembelian Anda. Laporan lengkap Anda untuk {test} terlampir pada email ini dalam format PDF.",
+    "result": "Hasil Anda: {result}",
+    "viewOnline": "Anda juga dapat membaca laporan secara online:",
+    "openReport": "Buka laporan saya",
+    "keepNote": "Simpan email ini agar Anda bisa kembali ke laporan kapan saja.",
+    "signoff": "— Tim Elwyn",
+    "footer": "Anda menerima email ini karena Anda membeli laporan di Elwyn."
+  },
+  "pdf": {
+    "page": "Halaman {n} dari {total}"
   }
 }

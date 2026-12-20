@@ -315,5 +315,19 @@
     "ctaBtn": "Töltse ki a Career Fit tesztet ingyenesen",
     "ctaSub": "Ingyenes eredmény körülbelül 8 perc alatt. A teljes jelentés egyszeri {price} – nincs fiók, nincs előfizetés.",
     "sampleProfile": "Mintaprofil"
+  },
+  "email": {
+    "subject": "Elkészült az Elwyn-jelentésed",
+    "greeting": "Szia,",
+    "intro": "Köszönjük a vásárlást. A(z) {test} teljes jelentésed PDF formátumban mellékelve van ehhez az e-mailhez.",
+    "result": "Az eredményed: {result}",
+    "viewOnline": "A jelentést online is elolvashatod:",
+    "openReport": "Jelentésem megnyitása",
+    "keepNote": "Őrizd meg ezt az e-mailt, hogy bármikor visszatérhess a jelentéshez.",
+    "signoff": "— Az Elwyn csapata",
+    "footer": "Azért kapod ezt az e-mailt, mert jelentést vásároltál az Elwynen."
+  },
+  "pdf": {
+    "page": "{n}. oldal / {total}"
   }
 }

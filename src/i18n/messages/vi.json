@@ -315,5 +315,19 @@
     "ctaBtn": "Làm bài kiểm tra Career Fit miễn phí",
     "ctaSub": "Kết quả miễn phí trong khoảng 8 phút. Báo cáo đầy đủ là {price} một lần — không có tài khoản, không đăng ký.",
     "sampleProfile": "Hồ sơ mẫu"
+  },
+  "email": {
+    "subject": "Báo cáo Elwyn của bạn đã sẵn sàng",
+    "greeting": "Xin chào,",
+    "intro": "Cảm ơn bạn đã mua hàng. Báo cáo đầy đủ cho {test} của bạn được đính kèm trong email này dưới dạng PDF.",
+    "result": "Kết quả của bạn: {result}",
+    "viewOnline": "Bạn cũng có thể đọc báo cáo trực tuyến:",
+    "openReport": "Mở báo cáo của tôi",
+    "keepNote": "Hãy giữ email này để có thể quay lại báo cáo bất cứ lúc nào.",
+    "signoff": "— Đội ngũ Elwyn",
+    "footer": "Bạn nhận được email này vì bạn đã mua một báo cáo trên Elwyn."
+  },
+  "pdf": {
+    "page": "Trang {n} / {total}"
   }
 }

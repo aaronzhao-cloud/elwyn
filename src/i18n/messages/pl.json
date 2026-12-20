@@ -315,5 +315,19 @@
     "ctaBtn": "Weź udział w bezpłatnym teście Career Fit",
     "ctaSub": "Bezpłatny wynik w ciągu około 8 minut. Pełny raport to jednorazowy {price} — bez konta, bez subskrypcji.",
     "sampleProfile": "Przykładowy profil"
+  },
+  "email": {
+    "subject": "Twój raport Elwyn jest gotowy",
+    "greeting": "Cześć,",
+    "intro": "Dziękujemy za zakup. Twój pełny raport dla {test} jest dołączony do tej wiadomości w formacie PDF.",
+    "result": "Twój wynik: {result}",
+    "viewOnline": "Możesz też przeczytać raport online:",
+    "openReport": "Otwórz mój raport",
+    "keepNote": "Zachowaj tę wiadomość, aby móc wrócić do raportu w dowolnym momencie.",
+    "signoff": "— Zespół Elwyn",
+    "footer": "Otrzymujesz tę wiadomość, ponieważ kupiłeś raport w Elwyn."
+  },
+  "pdf": {
+    "page": "Strona {n} z {total}"
   }
 }

@@ -315,5 +315,19 @@
     "ctaBtn": "Doe gratis de Career Fit test",
     "ctaSub": "Gratis resultaat in ongeveer 8 minuten. Het volledige rapport is eenmalig {price} — geen account, geen abonnement.",
     "sampleProfile": "Voorbeeld profiel"
+  },
+  "email": {
+    "subject": "Je Elwyn-rapport is klaar",
+    "greeting": "Hoi,",
+    "intro": "Bedankt voor je aankoop. Je volledige rapport voor {test} is als pdf bij deze e-mail gevoegd.",
+    "result": "Jouw resultaat: {result}",
+    "viewOnline": "Je kunt je rapport ook online lezen:",
+    "openReport": "Mijn rapport openen",
+    "keepNote": "Bewaar deze e-mail zodat je altijd terug kunt naar je rapport.",
+    "signoff": "— Het Elwyn-team",
+    "footer": "Je ontvangt deze e-mail omdat je een rapport hebt gekocht op Elwyn."
+  },
+  "pdf": {
+    "page": "Pagina {n} van {total}"
   }
 }

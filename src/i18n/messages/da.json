@@ -315,5 +315,19 @@
     "ctaBtn": "Tag Career Fit-testen gratis",
     "ctaSub": "Frit resultat på cirka 8 minutter. Fuld rapport er en engangsrapport {price} — ingen konto, intet abonnement.",
     "sampleProfile": "Eksempel profil"
+  },
+  "email": {
+    "subject": "Din Elwyn-rapport er klar",
+    "greeting": "Hej,",
+    "intro": "Tak for dit køb. Din fulde rapport for {test} er vedhæftet denne e-mail som PDF.",
+    "result": "Dit resultat: {result}",
+    "viewOnline": "Du kan også læse rapporten online:",
+    "openReport": "Åbn min rapport",
+    "keepNote": "Gem denne e-mail, så du altid kan vende tilbage til rapporten.",
+    "signoff": "— Elwyn-teamet",
+    "footer": "Du modtager denne e-mail, fordi du har købt en rapport på Elwyn."
+  },
+  "pdf": {
+    "page": "Side {n} af {total}"
   }
 }

@@ -315,5 +315,19 @@
     "ctaBtn": "Kariyer Uyumluluğu testine ücretsiz katılın",
     "ctaSub": "Yaklaşık 8 dakikada ücretsiz sonuç. Tam rapor tek seferlik {price} şeklindedir; hesap yok, abonelik yok.",
     "sampleProfile": "Örnek profil"
+  },
+  "email": {
+    "subject": "Elwyn raporunuz hazır",
+    "greeting": "Merhaba,",
+    "intro": "Satın alımınız için teşekkürler. {test} için tam raporunuz bu e-postaya PDF olarak eklenmiştir.",
+    "result": "Sonucunuz: {result}",
+    "viewOnline": "Raporunuzu ayrıca çevrimiçi de okuyabilirsiniz:",
+    "openReport": "Raporumu aç",
+    "keepNote": "Raporunuza istediğiniz zaman dönebilmek için bu e-postayı saklayın.",
+    "signoff": "— Elwyn ekibi",
+    "footer": "Bu e-postayı Elwyn'de bir rapor satın aldığınız için aldınız."
+  },
+  "pdf": {
+    "page": "Sayfa {n} / {total}"
   }
 }

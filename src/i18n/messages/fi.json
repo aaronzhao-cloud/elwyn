@@ -315,5 +315,19 @@
     "ctaBtn": "Tee Career Fit -testi ilmaiseksi",
     "ctaSub": "Ilmainen tulos noin 8 minuutissa. Koko raportti on kertaluonteinen {price} – ei tiliä, ei tilausta.",
     "sampleProfile": "Esimerkkiprofiili"
+  },
+  "email": {
+    "subject": "Elwyn-raporttisi on valmis",
+    "greeting": "Hei,",
+    "intro": "Kiitos ostoksestasi. Täysi raporttisi ({test}) on liitteenä tässä sähköpostissa PDF-muodossa.",
+    "result": "Tuloksesi: {result}",
+    "viewOnline": "Voit myös lukea raporttisi verkossa:",
+    "openReport": "Avaa raporttini",
+    "keepNote": "Säilytä tämä sähköposti, niin voit palata raporttiin milloin tahansa.",
+    "signoff": "— Elwyn-tiimi",
+    "footer": "Saat tämän sähköpostin, koska ostit raportin Elwynissä."
+  },
+  "pdf": {
+    "page": "Sivu {n} / {total}"
   }
 }
