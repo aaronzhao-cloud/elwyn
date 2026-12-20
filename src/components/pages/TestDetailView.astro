@@ -193,10 +193,13 @@ const freeItems = [resultLabel, ...(test.showBars !== false ? [m.testDetail.bars
       {
         lang === 'en' && resultPages.length ? (
           <section id="personality-types">
-            <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">Explore the 16 personality types</h2>
+            <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">
+              {slug === 'type-16' ? 'Explore the 16 personality types' : 'Explore every result'}
+            </h2>
             <p class="mb-4 text-muted">
-              Each type has a full guide: what the letters mean, how the type works and relates, and where it gets
-              stuck.
+              {slug === 'type-16'
+                ? 'Each type has a full guide: what the letters mean, how the type works and relates, and where it gets stuck.'
+                : 'Each result has its own guide: what it means, how it shows up in everyday life, and practical ways to grow.'}
             </p>
             <div class="flex flex-wrap gap-2">
               {resultPages.map((r) => (
