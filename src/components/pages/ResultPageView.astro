@@ -2,6 +2,7 @@
 import PageLayout from '~/layouts/PageLayout.astro';
 import StructuredData from '~/components/common/StructuredData.astro';
 import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
+import TestIcon from '~/components/common/TestIcon.astro';
 import { getResultPage, resultPagesFor, RESULTS_UPDATED, type ResultPage } from '~/data/tests/results';
 
 export interface Props {
@@ -17,6 +18,9 @@ const profile = page.profile;
 const all = resultPagesFor(testSlug);
 const ctaHref = `/quiz/${test.slug}/`;
 const testHref = `/tests/${test.slug}/`;
+const isType16 = testSlug === 'type-16';
+const codeLabel = isType16 ? page.code : profile.name;
+const resultWord = isType16 ? 'type' : 'result';
 
 const metadata = {
   title: c.title,
@@ -45,7 +49,7 @@ const schema: Array<Record<string, unknown>> = [
       { '@type': 'ListItem', position: 1, name: 'Elwyn', item: 'https://elwyn.app/' },
       { '@type': 'ListItem', position: 2, name: 'Tests', item: 'https://elwyn.app/tests/' },
       { '@type': 'ListItem', position: 3, name: test.navTitle || test.title, item: `https://elwyn.app${testHref}` },
-      { '@type': 'ListItem', position: 4, name: page.code, item: `https://elwyn.app${page.path}` },
+      { '@type': 'ListItem', position: 4, name: codeLabel, item: `https://elwyn.app${page.path}` },
     ],
   },
   {
@@ -76,14 +80,22 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
     <article class="mx-auto max-w-3xl px-4 py-14 md:py-20">
       <p class="mb-3 text-sm font-bold uppercase tracking-wide text-secondary">
         <a class="hover:text-primary" href="/tests/">Tests</a> ·
-        <a class="hover:text-primary" href={testHref}>{test.navTitle}</a> · {page.code}
+        <a class="hover:text-primary" href={testHref}>{test.navTitle}</a> · {codeLabel}
       </p>
 
       <div class="mb-4 flex items-center gap-4">
-        <span
-          class="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-violet-600 text-lg font-bold tracking-wide text-white shadow-lg shadow-primary/25 sm:inline-flex"
-          aria-hidden="true">{page.code}</span
-        >
+        {
+          isType16 ? (
+            <span
+              class="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-violet-600 text-lg font-bold tracking-wide text-white shadow-lg shadow-primary/25 sm:inline-flex"
+              aria-hidden="true"
+            >
+              {page.code}
+            </span>
+          ) : (
+            <TestIcon slug={test.slug} size="lg" class="hidden sm:inline-flex" />
+          )
+        }
         <h1 class="text-3xl font-bold font-heading md:text-4xl">{c.title}</h1>
       </div>
       {profile.tagline ? <p class="mb-6 text-lg text-muted">{profile.tagline}</p> : null}
@@ -113,7 +125,7 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
       {
         profile.strengths?.length || profile.growth?.length ? (
           <section id="strengths">
-            <h2 class="mt-10 mb-4 text-2xl font-bold font-heading">{page.code} strengths and watch-outs</h2>
+            <h2 class="mt-10 mb-4 text-2xl font-bold font-heading">{codeLabel} strengths and watch-outs</h2>
             <div class="grid gap-4 md:grid-cols-2">
               {profile.strengths?.length ? (
                 <div class="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-5">
@@ -158,7 +170,7 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
       }
 
       <section>
-        <h2 class="mt-10 mb-4 text-2xl font-bold font-heading">{page.code} FAQ</h2>
+        <h2 class="mt-10 mb-4 text-2xl font-bold font-heading">{codeLabel} FAQ</h2>
         <div class="space-y-4 text-lg text-muted">
           {
             c.faq.map((f) => (
@@ -174,7 +186,7 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
       <div
         class="relative mt-10 overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-indigo-600 to-violet-600 p-6 text-white shadow-xl shadow-primary/20"
       >
-        <p class="mb-2 text-lg font-bold text-white">Not sure this is your type?</p>
+        <p class="mb-2 text-lg font-bold text-white">Not sure this is your {resultWord}?</p>
         <p class="mb-4 text-white/85">
           Take the free {test.navTitle} in about {test.minutes} minutes. You get a short free preview and can unlock the full
           report for ${test.priceUsd.toFixed(2)} — one-time, no account needed.
@@ -184,7 +196,7 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
           href={ctaHref}
           data-track="test_start_click"
           data-track-test={test.slug}
-          data-track-result={page.code}
+          data-track-result={codeLabel}
           data-track-placement="result_page"
         >
           Take the free test
@@ -194,15 +206,22 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
       {
         page.related.length ? (
           <section id="related">
-            <h2 class="mt-12 mb-4 text-2xl font-bold font-heading">Related personality types</h2>
+            <h2 class="mt-12 mb-4 text-2xl font-bold font-heading">
+              {isType16 ? 'Related personality types' : 'Related results'}
+            </h2>
             <div class="grid gap-4 sm:grid-cols-3">
               {page.related.map((r) => (
                 <a
                   class="group rounded-2xl border border-gray-200 bg-white/60 p-4 transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md dark:border-gray-700 dark:bg-gray-900/40"
                   href={r.path}
                 >
-                  <span class="font-bold tracking-wide text-primary">{r.code}</span>
-                  <span class="mt-1 block font-heading font-bold text-gray-900 group-hover:text-primary dark:text-white">
+                  {isType16 ? <span class="font-bold tracking-wide text-primary">{r.code}</span> : null}
+                  <span
+                    class:list={[
+                      'block font-heading font-bold text-gray-900 group-hover:text-primary dark:text-white',
+                      { 'mt-1': isType16 },
+                    ]}
+                  >
                     {r.name}
                   </span>
                   <span class="mt-1 block text-sm text-muted">{r.tagline}</span>
@@ -214,7 +233,9 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
       }
 
       <section>
-        <h2 class="mt-12 mb-4 text-2xl font-bold font-heading">All 16 personality types</h2>
+        <h2 class="mt-12 mb-4 text-2xl font-bold font-heading">
+          {isType16 ? 'All 16 personality types' : 'Explore all results'}
+        </h2>
         <div class="flex flex-wrap gap-2">
           {
             all.map((r) => (
@@ -228,7 +249,7 @@ const updatedLabel = new Intl.DateTimeFormat('en', {
                 href={r.path}
                 aria-current={r.code === page.code ? 'page' : undefined}
               >
-                {r.code}
+                {isType16 ? r.code : r.profile.name}
               </a>
             ))
           }

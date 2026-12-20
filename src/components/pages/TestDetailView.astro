@@ -204,7 +204,7 @@ const freeItems = [resultLabel, ...(test.showBars !== false ? [m.testDetail.bars
                   class="rounded-full border border-gray-200 px-4 py-2 text-sm font-semibold text-gray-700 transition hover:border-primary/50 hover:text-primary dark:border-gray-700 dark:text-gray-200"
                   href={r.path}
                 >
-                  {r.code} · {r.profile.name}
+                  {slug === 'type-16' ? `${r.code} · ${r.profile.name}` : r.profile.name}
                 </a>
               ))}
             </div>
