@@ -129,7 +129,7 @@
       },
       {
         "q": "Kaphatok visszatérítést?",
-        "a": "Ha a jelentés nem töltődik be, vagy valami elromlott, írjon a support@elwyn.app címre, és mi helyrehozzuk. A részletekért lásd a Feltételek oldalt."
+        "a": "Nem. Minden vásárlás végleges, és nem kínálunk pénzvisszafizetést. Ha a jelentés nem töltődik be, vagy valami elromlott, írjon a support@elwyn.app címre, és mi helyrehozzuk. A részletekért lásd a Feltételek oldalt."
       }
     ],
     "ctaTitle": "Készen állsz arra, hogy egy kicsit jobban megértsd magad?",
@@ -143,7 +143,7 @@
     "intro": "Válasszon egy tesztet, válaszoljon őszintén, és nézze meg az eredményt ingyenesen. Minden teszt önreflexiós eszköz – nincs számla, nincs előfizetés, és a teljes jelentés egyszeri kifizetés, csak ha további részletekre van szüksége.",
     "disclaimer": "Valamennyi teszt csak áttekintésre szolgál. Ezek nem orvosi, pszichológiai, pénzügyi vagy jogi tanácsok. A későbbiekben tervezik a kis csapatok csapatértékelését.",
     "searchPlaceholder": "Tesztek keresése…",
-    "searchEmpty": "Nincs a keresésnek megfelelő teszt."
+    "searchEmpty": "Egyetlen teszt sem felel meg a keresésnek."
   },
   "testDetail": {
     "breadcrumbHome": "Tesztek",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): Ön {phrase}{suffix}",
-      "strengthAbove": "— meghaladja azt, amire ennek a szerepnek általában szüksége van.",
-      "strengthClose": "— közel ahhoz, amire ennek a szerepnek általában szüksége van.",
-      "gapLine": "{name}: a szerepkörnek általában {need} körül kell, válaszai szerint {you}. A szakadék bezárása: {tip}",
+      "strengthAbove": "— több, mint ennek a szerepkörnek a tipikus profilja.",
+      "strengthClose": "— közel áll ennek a szerepkörnek a tipikus profiljához.",
+      "gapLine": "{name}: ennek a szerepkörnek a jellemző profilja {need} körüli pontszámot ér el, míg válaszai {you}-ra utalnak. A szakadék bezárása: {tip}",
       "noGaps": "Nincsenek nagyobb vakfoltok azokon a tulajdonságokon, amelyekkel ez a szerep törődik – bizonyítsd tovább valódi projekteken.",
       "why": "{work} Érdeklődési profilod {riasecFit}%-ban összhangban van azzal, amit ebben a szerepkörben az emberek szívesen csinálnak, és a személyiségre adott válaszaid {traitFit}%-ban közel állnak a szerepkör tipikus profiljához.",
       "plan1": "Kezdje egy kicsi, valódi feladattal ezen a területen (heti 3-4 óra), és fejezzen be valamit, amit fel tud mutatni. {watchOut}",
-      "plan2": "Először a legnagyobb hiányosságon dolgozzon. {gap} Kérjen valakit, aki már a szerepkörben van, 20 percnyi visszajelzést a munkájáról.",
-      "plan3": "Csomagolja össze munkáját egy rövid esettanulmányba, és írja be önéletrajzába vagy portfóliójába. Jelentkezzen 5 szerepkörre, vagy vállaljon egy kapcsolódó projektet jelenlegi munkahelyén."
+      "plan2": "Folyamatosan építsd fel az alkalmasság bizonyítékát: kérj 20 percnyi visszajelzést valakitől, aki már a szerepet tölti be.",
+      "plan3": "Csomagolja össze munkáját egy rövid esettanulmányba, és írja be önéletrajzába vagy portfóliójába. Jelentkezzen 5 szerepkörre, vagy vállaljon egy kapcsolódó projektet jelenlegi munkahelyén.",
+      "summaryBalanced": "Válaszai a legerősebben a {first}-ra mutatnak ({firstFit}%-os egyezés), ezt követi a {second} ({secondFit}%) és a {third} ({thirdFit}%). Egyéb közeli szerepek: {others}. Válaszai meglehetősen kiegyensúlyozottak az öt személyiségjegy között, így még egyetlen tulajdonság sem emelkedik ki – ezeket az egyezéseket tekintse kiindulópontnak, ne ítéletnek.",
+      "strengthBelow": "— e szerepkör tipikus profilja alatt, ami a munkához illik.",
+      "noStrengths": "Egyelőre egyetlen személyiségvonás sem tűnik ki erősen a válaszaidból – az előnyöd itt inkább az általad felépített készségekből, semmint a természetes illeszkedésből fakad.",
+      "plan2Gap": "Először dolgozzon a legnagyobb hiányosságon — {name}: válaszai {you} egy tipikus {need}-hoz képest. {tip} Kérjen valakit, aki már a szerepkörben van, 20 percnyi visszajelzést a munkájáról."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "válasszon egy kis mellékprojektet egy új területen, és fejezze be."
       },
       "C": {
-        "high": "szervezett, megbízható és követhető",
+        "high": "szervezett, megbízható és követi",
         "low": "rugalmas és spontán, kevésbé kötődik a rutinhoz",
         "tip": "használjon egyszerű heti tervet, és kövesse nyomon a határidőket, amíg a követés automatikussá nem válik."
       },
@@ -319,17 +323,17 @@
     "sampleProfile": "Mintaprofil"
   },
   "email": {
-    "subject": "Elkészült az Elwyn-jelentésed",
-    "greeting": "Szia,",
-    "intro": "Köszönjük a vásárlást. A(z) {test} teljes jelentésed PDF formátumban mellékelve van ehhez az e-mailhez.",
-    "result": "Az eredményed: {result}",
-    "viewOnline": "A jelentést online is elolvashatod:",
-    "openReport": "Jelentésem megnyitása",
-    "keepNote": "Őrizd meg ezt az e-mailt, hogy bármikor visszatérhess a jelentéshez.",
-    "signoff": "— Az Elwyn csapata",
-    "footer": "Azért kapod ezt az e-mailt, mert jelentést vásároltál az Elwynen."
+    "subject": "Elwyn-jelentésed készen áll",
+    "greeting": "Szia",
+    "intro": "Köszönjük a vásárlást. A(z) {test} teljes jelentését PDF formátumban csatoltuk ehhez az e-mailhez.",
+    "result": "Az Ön eredménye: {result}",
+    "viewOnline": "Beszámolóját online is elolvashatja:",
+    "openReport": "Nyissa meg a jelentésemet",
+    "keepNote": "Őrizze meg ezt az e-mailt, hogy bármikor visszatérhessen jelentéséhez.",
+    "signoff": "— Az Elwyn csapat",
+    "footer": "Azért kapta ezt az e-mailt, mert megvásárolt egy jelentést Elwynről."
   },
   "pdf": {
-    "page": "{n}. oldal / {total}"
+    "page": "{total} / {n} oldal"
   }
 }

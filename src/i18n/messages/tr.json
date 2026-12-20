@@ -129,7 +129,7 @@
       },
       {
         "q": "Geri ödeme alabilir miyim?",
-        "a": "Rapor yüklenmezse veya bir şey bozulursa support@elwyn.app ile iletişime geçin, biz de sorunu düzeltelim. Ayrıntılar için Şartlar sayfasına bakın."
+        "a": "Hayır. Tüm satın almalar kesindir ve iade sunmuyoruz. Rapor yüklenmezse veya bir şey bozulursa support@elwyn.app ile iletişime geçin, biz de sorunu düzeltelim. Ayrıntılar için Koşullar sayfasına bakın."
       }
     ],
     "ctaTitle": "Kendinizi biraz daha iyi anlamaya hazır mısınız?",
@@ -142,7 +142,7 @@
     "h1": "Ücretsiz öz değerlendirmeler",
     "intro": "Bir test seçin, dürüstçe yanıtlayın ve sonucunuzu ücretsiz görün. Her test bir öz değerlendirme aracıdır; hesap yok, abonelik yok ve raporun tamamı yalnızca daha fazla ayrıntı istiyorsanız tek seferlik ödemedir.",
     "disclaimer": "Tüm testler yalnızca yansıtma amaçlıdır. Bunlar tıbbi, psikolojik, mali veya hukuki tavsiye değildir. Küçük takımlar için bir takım değerlendirmesinin daha sonra yapılması planlanıyor.",
-    "searchPlaceholder": "Test ara…",
+    "searchPlaceholder": "Testleri ara…",
     "searchEmpty": "Aramanızla eşleşen test yok."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): sen {phrase}{suffix}'sin",
-      "strengthAbove": "- bu rolün genellikle ihtiyaç duyduğunun üstünde.",
-      "strengthClose": "— bu rolün genellikle ihtiyaç duyduğu şeye yakın.",
-      "gapLine": "{name}: rolün genellikle {need} civarına ihtiyacı var, cevaplarınız {you} olduğunu gösteriyor. Boşluğu kapatmak için: {tip}",
+      "strengthAbove": "— bu rolün tipik profilinden daha fazlası.",
+      "strengthClose": "— bu rolün tipik profiline yakın.",
+      "gapLine": "{name}: bu rolün tipik profil puanı {need} civarındadır, yanıtlarınız ise {you}'yi önerir. Boşluğu kapatmak için: {tip}",
       "noGaps": "Bu rolün önemsediği özellikler konusunda büyük kör noktalar yok; bunu gerçek projelerde kanıtlamaya devam edin.",
       "why": "{work} İlgi profiliniz, bu roldeki kişilerin yapmaktan hoşlandığı şeylerle %{riasecFit} örtüşüyor ve kişilik yanıtlarınız, rolün tipik profiline %{traitFit} yakın.",
       "plan1": "Bu alanda küçük, gerçek bir görevle başlayın (haftada 3-4 saat) ve gösterebileceğiniz bir şeyi bitirin. {watchOut}",
-      "plan2": "Önce en büyük boşluk üzerinde çalışın. {gap} Zaten rolde olan birinden, çalışmanızla ilgili 20 dakikalık geri bildirim isteyin.",
-      "plan3": "Çalışmanızı kısa bir vaka çalışması halinde paketleyin ve CV'nize veya portföyünüze ekleyin. 5 role başvurun veya mevcut işinizle ilgili bir projeyi üstlenin."
+      "plan2": "Uygunluğunuzun kanıtını oluşturmaya devam edin: Halihazırda bu rolde olan birinden işinizle ilgili 20 dakikalık geri bildirim isteyin.",
+      "plan3": "Çalışmanızı kısa bir vaka çalışması halinde paketleyin ve CV'nize veya portföyünüze ekleyin. 5 role başvurun veya mevcut işinizle ilgili bir projeyi üstlenin.",
+      "summaryBalanced": "Yanıtlarınız en güçlü şekilde {first} ({firstFit} eşleşme), ardından {second} (%{secondFit}) ve {third} (%{thirdFit})'ye işaret ediyor. Diğer yakın roller: {others}. Cevaplarınız beş kişilik özelliği açısından oldukça dengeli, bu nedenle henüz tek bir özellik öne çıkmıyor; bu eşleşmeleri bir karar olarak değil, bir başlangıç ​​noktası olarak değerlendirin.",
+      "strengthBelow": "— bu rolün işe uygun tipik profilinin altında.",
+      "noStrengths": "Cevaplarınızda henüz hiçbir kişilik özelliği güçlü bir şekilde öne çıkmıyor; buradaki avantajınız, doğal bir uyumdan ziyade geliştirdiğiniz becerilerden gelecektir.",
+      "plan2Gap": "İlk önce en büyük boşluğunuz üzerinde çalışın — {name}: yanıtlarınız tipik bir {need}'ye karşı {you}'yi gösteriyor. {tip} Halihazırda bu rolde olan birinden çalışmanızla ilgili 20 dakikalık geri bildirim isteyin."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "yeni bir alanda küçük bir yan proje seçin ve bitirin."
       },
       "C": {
-        "high": "organize, güvenilir ve takip eden",
+        "high": "organize, güvenilir ve takip ediyorsunuz",
         "low": "Esnek ve kendiliğinden, rutine daha az bağlı",
         "tip": "Basit bir haftalık plan kullanın ve takip otomatik hale gelene kadar son teslim tarihlerini takip edin."
       },
@@ -321,13 +325,13 @@
   "email": {
     "subject": "Elwyn raporunuz hazır",
     "greeting": "Merhaba,",
-    "intro": "Satın alımınız için teşekkürler. {test} için tam raporunuz bu e-postaya PDF olarak eklenmiştir.",
+    "intro": "Satın aldığınız için teşekkür ederiz. {test} ile ilgili tam raporunuz bu e-postaya PDF olarak eklenmiştir.",
     "result": "Sonucunuz: {result}",
-    "viewOnline": "Raporunuzu ayrıca çevrimiçi de okuyabilirsiniz:",
+    "viewOnline": "Raporunuzu çevrimiçi olarak da okuyabilirsiniz:",
     "openReport": "Raporumu aç",
-    "keepNote": "Raporunuza istediğiniz zaman dönebilmek için bu e-postayı saklayın.",
+    "keepNote": "Raporunuza istediğiniz zaman dönebilmeniz için bu e-postayı saklayın.",
     "signoff": "— Elwyn ekibi",
-    "footer": "Bu e-postayı Elwyn'de bir rapor satın aldığınız için aldınız."
+    "footer": "Bu e-postayı Elwyn hakkında bir rapor satın aldığınız için alıyorsunuz."
   },
   "pdf": {
     "page": "Sayfa {n} / {total}"

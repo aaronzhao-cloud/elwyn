@@ -129,7 +129,7 @@
       },
       {
         "q": "Kann ich eine Rückerstattung erhalten?",
-        "a": "Wenn der Bericht nicht geladen wird oder etwas kaputt ist, wenden Sie sich an support@elwyn.app und wir werden das Problem beheben. Einzelheiten finden Sie auf der Seite „Bedingungen“."
+        "a": "Nein. Alle Käufe sind endgültig, Rückerstattungen bieten wir nicht an. Wenn der Bericht nicht lädt oder etwas defekt ist, wenden Sie sich an support@elwyn.app und wir beheben das Problem. Details finden Sie auf der Seite mit den Bedingungen."
       }
     ],
     "ctaTitle": "Sind Sie bereit, sich selbst ein wenig besser zu verstehen?",
@@ -142,8 +142,8 @@
     "h1": "Kostenlose Selbsteinschätzungen",
     "intro": "Wählen Sie einen Test aus, antworten Sie ehrlich und sehen Sie Ihr Ergebnis kostenlos. Jeder Test ist ein Werkzeug zur Selbstreflexion – kein Konto, kein Abonnement und der vollständige Bericht ist eine einmalige Zahlung, nur wenn Sie mehr Details wünschen.",
     "disclaimer": "Alle Tests dienen nur der Reflexion. Es handelt sich nicht um medizinische, psychologische, finanzielle oder rechtliche Beratung. Eine Teambewertung für kleine Teams ist für später geplant.",
-    "searchPlaceholder": "Tests suchen…",
-    "searchEmpty": "Keine Tests passen zu Ihrer Suche."
+    "searchPlaceholder": "Suchtests…",
+    "searchEmpty": "Zu Ihrer Suche passen keine Tests."
   },
   "testDetail": {
     "breadcrumbHome": "Tests",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): Sie sind {phrase}{suffix}",
-      "strengthAbove": "– über dem, was diese Rolle normalerweise benötigt.",
-      "strengthClose": "– in der Nähe dessen, was diese Rolle normalerweise benötigt.",
-      "gapLine": "{name}: Die Rolle benötigt normalerweise etwa {need}, Ihre Antworten deuten auf {you} hin. Um die Lücke zu schließen: {tip}",
+      "strengthAbove": "– mehr als das typische Profil dieser Rolle.",
+      "strengthClose": "– kommt dem typischen Profil dieser Rolle nahe.",
+      "gapLine": "{name}: Das typische Profil dieser Rolle erreicht einen Wert von etwa {need}, während Ihre Antworten {you} nahelegen. Um die Lücke zu schließen: {tip}",
       "noGaps": "Keine großen blinden Flecken in Bezug auf die Eigenschaften, die dieser Rolle wichtig sind – beweisen Sie es weiterhin bei realen Projekten.",
       "why": "{work} Ihr Interessenprofil stimmt um {riasecFit} % mit dem überein, was Menschen in dieser Rolle gerne tun, und Ihre Persönlichkeitsantworten liegen um {traitFit} % nahe am typischen Profil der Rolle.",
       "plan1": "Beginnen Sie mit einer kleinen, echten Aufgabe in diesem Bereich (3–4 Stunden pro Woche) und erledigen Sie etwas, das Sie vorzeigen können. {watchOut}",
-      "plan2": "Arbeiten Sie zuerst an der größten Lücke. {gap} Bitten Sie jemanden, der die Rolle bereits innehat, um 20 Minuten Feedback zu Ihrer Arbeit.",
-      "plan3": "Packen Sie Ihre Arbeit in eine kurze Fallstudie und fügen Sie sie in Ihren Lebenslauf oder Ihr Portfolio ein. Bewerben Sie sich auf 5 Stellen oder übernehmen Sie ein verwandtes Projekt in Ihrem aktuellen Job."
+      "plan2": "Beweisen Sie weiterhin Ihre Eignung: Bitten Sie jemanden, der bereits in der Position ist, um 20 Minuten Feedback zu Ihrer Arbeit.",
+      "plan3": "Packen Sie Ihre Arbeit in eine kurze Fallstudie und fügen Sie sie in Ihren Lebenslauf oder Ihr Portfolio ein. Bewerben Sie sich auf 5 Stellen oder übernehmen Sie ein verwandtes Projekt in Ihrem aktuellen Job.",
+      "summaryBalanced": "Ihre Antworten weisen am stärksten auf {first} ({firstFit}% Übereinstimmung) hin, gefolgt von {second} ({secondFit}%) und {third} ({thirdFit}%). Andere enge Rollen: {others}. Ihre Antworten sind hinsichtlich der fünf Persönlichkeitsmerkmale ziemlich ausgewogen, sodass noch kein einzelnes Merkmal hervorsticht – betrachten Sie diese Übereinstimmungen als Ausgangspunkt, nicht als Urteil.",
+      "strengthBelow": "– unterhalb des typischen Profils dieser Rolle, das zur Arbeit passt.",
+      "noStrengths": "In Ihren Antworten sticht noch kein Persönlichkeitsmerkmal hervor – Ihr Vorteil liegt hier eher in den Fähigkeiten, die Sie aufbauen, als in einer natürlichen Passung.",
+      "plan2Gap": "Arbeiten Sie zuerst an Ihrer größten Lücke – {name}: Ihre Antworten schlagen {you} gegenüber einem typischen {need} vor. {tip} Bitten Sie jemanden, der bereits in der Rolle ist, um 20 Minuten Feedback zu Ihrer Arbeit."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "Wählen Sie ein kleines Nebenprojekt in einem neuen Bereich aus und beenden Sie es."
       },
       "C": {
-        "high": "organisiert, zuverlässig und konsequent",
+        "high": "organisiert, zuverlässig und zielstrebig",
         "low": "flexibel und spontan, weniger an Routine gebunden",
         "tip": "Verwenden Sie einen einfachen Wochenplan und verfolgen Sie Fristen, bis die Einhaltung automatisch erfolgt."
       },
@@ -321,13 +325,13 @@
   "email": {
     "subject": "Ihr Elwyn-Bericht ist fertig",
     "greeting": "Hallo,",
-    "intro": "Vielen Dank für Ihren Kauf. Ihr vollständiger Bericht für {test} ist als PDF an diese E-Mail angehängt.",
+    "intro": "Vielen Dank für Ihren Einkauf. Ihr vollständiger Bericht für {test} ist dieser E-Mail als PDF beigefügt.",
     "result": "Ihr Ergebnis: {result}",
     "viewOnline": "Sie können Ihren Bericht auch online lesen:",
-    "openReport": "Meinen Bericht öffnen",
+    "openReport": "Öffne meinen Bericht",
     "keepNote": "Bewahren Sie diese E-Mail auf, damit Sie jederzeit zu Ihrem Bericht zurückkehren können.",
-    "signoff": "— Ihr Elwyn-Team",
-    "footer": "Sie erhalten diese E-Mail, weil Sie auf Elwyn einen Bericht gekauft haben."
+    "signoff": "— Das Elwyn-Team",
+    "footer": "Sie erhalten diese E-Mail, weil Sie einen Bericht über Elwyn gekauft haben."
   },
   "pdf": {
     "page": "Seite {n} von {total}"

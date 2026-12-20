@@ -129,7 +129,7 @@
       },
       {
         "q": "Can I get a refund?",
-        "a": "If the report does not load or something is broken, contact support@elwyn.app and we will make it right. See the Terms page for details."
+        "a": "No. All purchases are final and we do not offer refunds. If the report does not load or something is broken, contact support@elwyn.app and we will fix it. See the Terms page for details."
       }
     ],
     "ctaTitle": "Ready to understand yourself a little better?",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
-      "strengthAbove": " — above what this role usually needs.",
-      "strengthClose": " — close to what this role usually needs.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "strengthAbove": " — more than this role's typical profile.",
+      "strengthClose": " — close to this role's typical profile.",
+      "gapLine": "{name}: this role's typical profile scores around {need}, while your answers suggest {you}. To close the gap: {tip}",
       "noGaps": "No major blind spots on the traits this role cares about — keep proving it on real projects.",
       "why": "{work} Your interest profile lines up {riasecFit}% with what people in this role enjoy doing, and your personality answers are {traitFit}% close to the role's typical profile.",
       "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
-      "plan2": "Work on the biggest gap first. {gap} Ask someone already in the role for 20 minutes of feedback on your work.",
-      "plan3": "Package your work into a short case study and put it on your CV or portfolio. Apply to 5 roles, or take on a related project in your current job."
+      "plan2": "Keep building proof of your fit: ask someone already in the role for 20 minutes of feedback on your work.",
+      "plan3": "Package your work into a short case study and put it on your CV or portfolio. Apply to 5 roles, or take on a related project in your current job.",
+      "summaryBalanced": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your answers are fairly balanced across the five personality traits, so no single trait stands out yet — treat these matches as a starting point, not a verdict.",
+      "strengthBelow": " — below this role's typical profile, which suits the work.",
+      "noStrengths": "No personality trait stands out strongly in your answers yet — your edge here will come from skills you build rather than a natural fit.",
+      "plan2Gap": "Work on your biggest gap first — {name}: your answers suggest {you} against a typical {need}. {tip} Ask someone already in the role for 20 minutes of feedback on your work."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "pick one small side project in a new area and finish it."
       },
       "C": {
-        "high": "organised, dependable and follows through",
+        "high": "organised, dependable and you follow through",
         "low": "flexible and spontaneous, less bound by routine",
         "tip": "use a simple weekly plan and track deadlines until follow-through becomes automatic."
       },

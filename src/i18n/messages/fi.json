@@ -129,7 +129,7 @@
       },
       {
         "q": "Voinko saada hyvityksen?",
-        "a": "Jos raportti ei lataudu tai jokin on rikki, ota yhteyttä support@elwyn.app niin korjaamme asian. Katso lisätiedot Ehdot-sivulta."
+        "a": "Ei. Kaikki ostokset ovat lopullisia, emmekä tarjoa palautuksia. Jos raportti ei lataudu tai jokin on rikki, ota yhteyttä support@elwyn.app niin korjaamme asian. Katso lisätiedot ehdoista."
       }
     ],
     "ctaTitle": "Oletko valmis ymmärtämään itseäsi hieman paremmin?",
@@ -142,7 +142,7 @@
     "h1": "Ilmaiset itsearvioinnit",
     "intro": "Valitse testi, vastaa rehellisesti ja näet tuloksesi ilmaiseksi. Jokainen testi on itsetutkiskelutyökalu – ei tiliä, ei tilausta, ja koko raportti on kertamaksu vain, jos haluat lisätietoja.",
     "disclaimer": "Kaikki testit ovat vain pohdintaa varten. Ne eivät ole lääketieteellisiä, psykologisia, taloudellisia tai oikeudellisia neuvoja. Pienten ryhmien ryhmäarviointi on suunniteltu myöhemmin.",
-    "searchPlaceholder": "Hae testejä…",
+    "searchPlaceholder": "Etsi testejä…",
     "searchEmpty": "Yksikään testi ei vastaa hakuasi."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): olet {phrase}{suffix}",
-      "strengthAbove": "— enemmän kuin mitä tämä rooli yleensä tarvitsee.",
-      "strengthClose": "– lähellä sitä, mitä tämä rooli yleensä tarvitsee.",
-      "gapLine": "{name}: rooli tarvitsee yleensä noin {need}, vastauksesi viittaavat {you}. Tukeaksesi aukko: {tip}",
+      "strengthAbove": "— enemmän kuin tämän roolin tyypillinen profiili.",
+      "strengthClose": "— lähellä tämän roolin tyypillistä profiilia.",
+      "gapLine": "{name}: tämän roolin tyypillinen profiili saa noin {need}, kun taas vastauksesi viittaavat {you}. Tukeaksesi aukko: {tip}",
       "noGaps": "Ei suuria sokeita pisteitä ominaisuuksissa, joista tämä rooli välittää – todista se jatkuvasti oikeissa projekteissa.",
       "why": "{work} Kiinnostusprofiilisi vastaa {riasecFit}% sen kanssa, mitä tässä roolissa olevat ihmiset tekevät, ja persoonallisuutesi vastaukset ovat {traitFit}% lähellä roolin tyypillistä profiilia.",
       "plan1": "Aloita yhdellä pienellä, todellisella tehtävällä tällä alalla (3–4 tuntia viikossa) ja tee jotain, jonka voit näyttää. {watchOut}",
-      "plan2": "Työskentele ensin suurimman aukon parissa. {gap} Pyydä joltakulta roolissa olevalta henkilöltä 20 minuuttia palautetta työstäsi.",
-      "plan3": "Pakkaa työsi lyhyeen tapaustutkimukseen ja liitä se CV:hen tai portfolioosi. Hae viiteen rooliin tai ota vastaan ​​vastaava projekti nykyisessä työssäsi."
+      "plan2": "Jatka todisteiden rakentamista sopivuudestasi: pyydä joltakulta roolissa olevalta henkilöltä 20 minuuttia palautetta työstäsi.",
+      "plan3": "Pakkaa työsi lyhyeen tapaustutkimukseen ja liitä se CV:hen tai portfolioosi. Hae viiteen rooliin tai ota vastaan ​​vastaava projekti nykyisessä työssäsi.",
+      "summaryBalanced": "Vastauksesi viittaa voimakkaimmin kohtaan {first} ({firstFit}% vastaavuus), jota seuraa {second} ({secondFit}%) ja {third} ({thirdFit}%). Muut läheiset roolit: {others}. Vastauksesi ovat melko tasapainossa viiden persoonallisuuden piirteen välillä, joten mikään yksittäinen piirre ei erotu vielä – pidä näitä osumia lähtökohtana, älä tuomiona.",
+      "strengthBelow": "— alle tämän roolin tyypillisen profiilin, joka sopii työhön.",
+      "noStrengths": "Mikään persoonallisuuden piirre ei erotu vielä vahvasti vastauksistasi – etusi tulee rakentamistasi taidoista, ei luonnollisesta istuvuudestasi.",
+      "plan2Gap": "Harkitse ensin suurinta eroasi — {name}: vastauksesi viittaavat {you} tyypilliseen {need}. {tip} Pyydä joltakulta roolissa olevalta henkilöltä 20 minuuttia palautetta työstäsi."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "valitse yksi pieni sivuprojekti uudella alueella ja viimeistele se."
       },
       "C": {
-        "high": "organisoitu, luotettava ja läpikäyvä",
+        "high": "organisoitu, luotettava ja seuraat sitä",
         "low": "joustava ja spontaani, vähemmän rutiinin sidottu",
         "tip": "käytä yksinkertaista viikkosuunnitelmaa ja seuraa määräaikoja, kunnes seuranta muuttuu automaattiseksi."
       },
@@ -321,13 +325,13 @@
   "email": {
     "subject": "Elwyn-raporttisi on valmis",
     "greeting": "Hei,",
-    "intro": "Kiitos ostoksestasi. Täysi raporttisi ({test}) on liitteenä tässä sähköpostissa PDF-muodossa.",
+    "intro": "Kiitos ostoksestasi. Täydellinen raporttisi {test} on tämän sähköpostin liitteenä PDF-tiedostona.",
     "result": "Tuloksesi: {result}",
-    "viewOnline": "Voit myös lukea raporttisi verkossa:",
+    "viewOnline": "Voit lukea raporttisi myös verkossa:",
     "openReport": "Avaa raporttini",
-    "keepNote": "Säilytä tämä sähköposti, niin voit palata raporttiin milloin tahansa.",
-    "signoff": "— Elwyn-tiimi",
-    "footer": "Saat tämän sähköpostin, koska ostit raportin Elwynissä."
+    "keepNote": "Säilytä tämä sähköposti, jotta voit palata raporttiin milloin tahansa.",
+    "signoff": "– Elwynin joukkue",
+    "footer": "Sait tämän sähköpostin, koska ostit raportin Elwynistä."
   },
   "pdf": {
     "page": "Sivu {n} / {total}"

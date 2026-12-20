@@ -129,7 +129,7 @@
       },
       {
         "q": "Bisakah saya mendapatkan pengembalian dana?",
-        "a": "Jika laporan tidak dimuat atau ada yang rusak, hubungi support@elwyn.app dan kami akan memperbaikinya. Lihat halaman Persyaratan untuk detailnya."
+        "a": "Tidak. Semua pembelian bersifat final dan kami tidak menawarkan pengembalian dana. Jika laporan tidak dimuat atau ada yang rusak, hubungi support@elwyn.app dan kami akan memperbaikinya. Lihat halaman Ketentuan untuk detailnya."
       }
     ],
     "ctaTitle": "Siap untuk memahami diri Anda sedikit lebih baik?",
@@ -142,7 +142,7 @@
     "h1": "Penilaian mandiri gratis",
     "intro": "Pilih tes, jawab dengan jujur, dan lihat hasilnya secara gratis. Setiap tes adalah alat refleksi diri — tanpa akun, tanpa berlangganan, dan laporan lengkap hanya dibayar satu kali jika Anda menginginkan detail lebih lanjut.",
     "disclaimer": "Semua tes hanya untuk refleksi. Itu bukan nasihat medis, psikologis, keuangan atau hukum. Penilaian tim untuk tim kecil direncanakan nanti.",
-    "searchPlaceholder": "Cari tes…",
+    "searchPlaceholder": "Tes pencarian…",
     "searchEmpty": "Tidak ada tes yang cocok dengan pencarian Anda."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): Anda {phrase}{suffix}",
-      "strengthAbove": "— melebihi apa yang biasanya dibutuhkan peran ini.",
-      "strengthClose": "— mendekati apa yang biasanya dibutuhkan peran ini.",
-      "gapLine": "{name}: peran biasanya dibutuhkan sekitar {need}, jawaban Anda menyarankan {you}. Untuk menutup kesenjangan: {tip}",
+      "strengthAbove": "— lebih dari profil khas peran ini.",
+      "strengthClose": "— dekat dengan profil khas peran ini.",
+      "gapLine": "{name}: profil umum peran ini mendapat skor sekitar {need}, sedangkan jawaban Anda menyarankan {you}. Untuk menutup kesenjangan: {tip}",
       "noGaps": "Tidak ada titik buta besar pada sifat-sifat yang menjadi perhatian peran ini — terus buktikan dalam proyek nyata.",
       "why": "{work} Profil minat Anda sesuai {riasecFit}% dengan apa yang disukai orang-orang dalam peran ini, dan jawaban kepribadian Anda {traitFit}% mendekati profil umum peran tersebut.",
       "plan1": "Mulailah dengan satu tugas kecil dan nyata di bidang ini (3–4 jam seminggu) dan selesaikan sesuatu yang dapat Anda tunjukkan. {watchOut}",
-      "plan2": "Kerjakan kesenjangan terbesar terlebih dahulu. {gap} Mintalah masukan selama 20 menit kepada seseorang yang sudah memegang peran tersebut mengenai pekerjaan Anda.",
-      "plan3": "Kemas pekerjaan Anda ke dalam studi kasus singkat dan masukkan ke dalam CV atau portofolio Anda. Lamar ke 5 peran, atau ambil proyek terkait dalam pekerjaan Anda saat ini."
+      "plan2": "Teruslah membangun bukti kecocokan Anda: mintalah umpan balik dari seseorang yang sudah memegang posisi tersebut selama 20 menit mengenai pekerjaan Anda.",
+      "plan3": "Kemas pekerjaan Anda ke dalam studi kasus singkat dan masukkan ke dalam CV atau portofolio Anda. Lamar ke 5 peran, atau ambil proyek terkait dalam pekerjaan Anda saat ini.",
+      "summaryBalanced": "Jawaban Anda paling kuat menunjuk pada {first} ({firstFit}% cocok), diikuti oleh {second} ({secondFit}%) dan {third} ({thirdFit}%). Peran dekat lainnya: {others}. Jawaban Anda cukup seimbang dalam lima ciri kepribadian, jadi belum ada satu pun ciri yang menonjol — perlakukan kecocokan ini sebagai titik awal, bukan keputusan.",
+      "strengthBelow": "— di bawah profil khas peran ini, yang sesuai dengan pekerjaannya.",
+      "noStrengths": "Belum ada ciri kepribadian yang menonjol dalam jawaban Anda — keunggulan Anda di sini akan datang dari keterampilan yang Anda bangun, bukan dari kecocokan alami.",
+      "plan2Gap": "Atasi kesenjangan terbesar Anda terlebih dahulu — {name}: jawaban Anda menyarankan {you} dibandingkan {need} pada umumnya. {tip} Mintalah masukan selama 20 menit kepada seseorang yang sudah memegang peran tersebut mengenai pekerjaan Anda."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "pilih satu proyek sampingan kecil di area baru dan selesaikan."
       },
       "C": {
-        "high": "terorganisir, dapat diandalkan, dan tindak lanjut",
+        "high": "terorganisir, dapat diandalkan, dan Anda menindaklanjutinya",
         "low": "fleksibel dan spontan, tidak terikat oleh rutinitas",
         "tip": "gunakan rencana mingguan sederhana dan lacak tenggat waktu hingga tindak lanjut menjadi otomatis."
       },
@@ -320,13 +324,13 @@
   },
   "email": {
     "subject": "Laporan Elwyn Anda sudah siap",
-    "greeting": "Halo,",
-    "intro": "Terima kasih atas pembelian Anda. Laporan lengkap Anda untuk {test} terlampir pada email ini dalam format PDF.",
+    "greeting": "Hai,",
+    "intro": "Terima kasih atas pembelian Anda. Laporan lengkap Anda untuk {test} dilampirkan pada email ini dalam bentuk PDF.",
     "result": "Hasil Anda: {result}",
-    "viewOnline": "Anda juga dapat membaca laporan secara online:",
+    "viewOnline": "Anda juga dapat membaca laporan Anda secara online:",
     "openReport": "Buka laporan saya",
-    "keepNote": "Simpan email ini agar Anda bisa kembali ke laporan kapan saja.",
-    "signoff": "— Tim Elwyn",
+    "keepNote": "Simpan email ini agar Anda dapat kembali ke laporan Anda kapan saja.",
+    "signoff": "– Tim Elwyn",
     "footer": "Anda menerima email ini karena Anda membeli laporan di Elwyn."
   },
   "pdf": {

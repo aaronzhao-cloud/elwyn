@@ -129,7 +129,7 @@
       },
       {
         "q": "Pot primi o rambursare?",
-        "a": "Dacă raportul nu se încarcă sau ceva este rupt, contactați support@elwyn.app și îl vom corecta. Consultați pagina Termeni pentru detalii."
+        "a": "Nu. Toate achizițiile sunt definitive și nu oferim rambursări. Dacă raportul nu se încarcă sau ceva este rupt, contactați support@elwyn.app și îl vom corecta. Consultați pagina Termeni pentru detalii."
       }
     ],
     "ctaTitle": "Sunteți gata să vă înțelegeți puțin mai bine?",
@@ -142,8 +142,8 @@
     "h1": "Autoevaluări gratuite",
     "intro": "Alegeți un test, răspundeți sincer și vedeți rezultatul gratuit. Fiecare test este un instrument de auto-reflecție — fără cont, fără abonament, iar raportul complet este o plată unică doar dacă doriți mai multe detalii.",
     "disclaimer": "Toate testele sunt doar pentru reflecție. Nu sunt sfaturi medicale, psihologice, financiare sau juridice. O evaluare a echipei pentru echipele mici este planificată pentru mai târziu.",
-    "searchPlaceholder": "Căutați teste…",
-    "searchEmpty": "Niciun test nu corespunde căutării."
+    "searchPlaceholder": "Teste de căutare...",
+    "searchEmpty": "Niciun test nu corespunde căutării dvs."
   },
   "testDetail": {
     "breadcrumbHome": "Teste",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): ești {phrase}{suffix}",
-      "strengthAbove": "— peste ceea ce are nevoie de obicei acest rol.",
-      "strengthClose": "— aproape de ceea ce are nevoie de obicei pentru acest rol.",
-      "gapLine": "{name}: rolul are nevoie de obicei în jurul {need}, răspunsurile tale sugerează {you}. Pentru a reduce decalajul: {tip}",
+      "strengthAbove": "— mai mult decât profilul tipic al acestui rol.",
+      "strengthClose": "— aproape de profilul tipic al acestui rol.",
+      "gapLine": "{name}: profilul tipic al acestui rol are scoruri în jur de {need}, în timp ce răspunsurile dvs. sugerează {you}. Pentru a reduce decalajul: {tip}",
       "noGaps": "Fără puncte oarbe majore cu privire la trăsăturile care îi pasă acestui rol – continuă să dovedească acest lucru în proiecte reale.",
       "why": "{work} Profilul dvs. de interese se aliniază {riasecFit}% cu ceea ce le place să facă oamenilor din acest rol, iar răspunsurile dvs. de personalitate sunt {traitFit}% apropiate de profilul tipic al rolului.",
       "plan1": "Începeți cu o sarcină mică și reală în acest domeniu (3-4 ore pe săptămână) și finalizați ceva ce puteți arăta. {watchOut}",
-      "plan2": "Lucrează mai întâi la cel mai mare decalaj. {gap} Cereți cuiva care este deja în rol pentru 20 de minute de feedback cu privire la munca dvs.",
-      "plan3": "Împachetați-vă munca într-un scurt studiu de caz și puneți-l pe CV-ul sau portofoliul dvs. Aplicați pentru 5 roluri sau preluați un proiect similar în jobul dvs. actual."
+      "plan2": "Continuați să construiți dovezi ale potrivirii dvs.: cereți cuiva care este deja în rol pentru 20 de minute de feedback cu privire la munca dvs.",
+      "plan3": "Împachetați-vă munca într-un scurt studiu de caz și puneți-l pe CV-ul sau portofoliul dvs. Aplicați pentru 5 roluri sau preluați un proiect similar în jobul dvs. actual.",
+      "summaryBalanced": "Răspunsurile tale indică cel mai puternic spre {first} ({firstFit}% potrivire), urmat de {second} ({secondFit}%) și {third} ({thirdFit}%). Alte roluri apropiate: {others}. Răspunsurile tale sunt destul de echilibrate între cele cinci trăsături de personalitate, așa că nicio trăsătură nu iese în evidență încă - tratați aceste potriviri ca un punct de plecare, nu un verdict.",
+      "strengthBelow": "— sub profilul tipic al acestui rol, care se potrivește muncii.",
+      "noStrengths": "Nicio trăsătură de personalitate nu iese în evidență încă puternic în răspunsurile tale – avantajul tău aici va veni din abilitățile pe care le construiești, mai degrabă decât o potrivire naturală.",
+      "plan2Gap": "Lucrează mai întâi la cel mai mare decalaj al tău — {name}: răspunsurile tale sugerează {you} față de un {need} tipic. {tip} Cereți cuiva care este deja în rol pentru 20 de minute de feedback cu privire la munca dvs."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "alegeți un mic proiect secundar într-o zonă nouă și finalizați-l."
       },
       "C": {
-        "high": "organizat, de încredere și împlinit",
+        "high": "organizat, de încredere și pe care îl urmați",
         "low": "flexibil și spontan, mai puțin legat de rutină",
         "tip": "utilizați un plan săptămânal simplu și urmăriți termenele limită până când urmărirea devine automată."
       },
@@ -321,13 +325,13 @@
   "email": {
     "subject": "Raportul tău Elwyn este gata",
     "greeting": "Bună,",
-    "intro": "Îți mulțumim pentru achiziție. Raportul tău complet pentru {test} este atașat acestui e-mail în format PDF.",
-    "result": "Rezultatul tău: {result}",
-    "viewOnline": "Poți citi raportul și online:",
-    "openReport": "Deschide raportul meu",
-    "keepNote": "Păstrează acest e-mail ca să poți reveni oricând la raport.",
+    "intro": "Vă mulțumim pentru achiziție. Raportul dvs. complet pentru {test} este atașat la acest e-mail sub formă de PDF.",
+    "result": "Rezultatul dvs.: {result}",
+    "viewOnline": "De asemenea, puteți citi raportul dvs. online:",
+    "openReport": "Deschide-mi raportul",
+    "keepNote": "Păstrați acest e-mail pentru a vă putea întoarce oricând la raportul dvs.",
     "signoff": "— Echipa Elwyn",
-    "footer": "Primești acest e-mail pentru că ai cumpărat un raport pe Elwyn."
+    "footer": "Primiți acest e-mail deoarece ați achiziționat un raport despre Elwyn."
   },
   "pdf": {
     "page": "Pagina {n} din {total}"

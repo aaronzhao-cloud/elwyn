@@ -129,7 +129,7 @@
       },
       {
         "q": "Posso ottenere un rimborso?",
-        "a": "Se il rapporto non viene caricato o qualcosa non funziona, contatta support@elwyn.app e sistemeremo la situazione. Consulta la pagina Termini per i dettagli."
+        "a": "No. Tutti gli acquisti sono definitivi e non offriamo rimborsi. Se il rapporto non si carica o qualcosa non funziona, contatta support@elwyn.app e lo risolveremo. Vedi la pagina Termini per i dettagli."
       }
     ],
     "ctaTitle": "Pronto a capirti un po' meglio?",
@@ -142,7 +142,7 @@
     "h1": "Autovalutazioni gratuite",
     "intro": "Scegli un test, rispondi onestamente e guarda il tuo risultato gratuitamente. Ogni test è uno strumento di auto-riflessione: nessun account, nessun abbonamento e il rapporto completo prevede un pagamento una tantum solo se desideri maggiori dettagli.",
     "disclaimer": "Tutti i test servono solo per riflettere. Non costituiscono consulenza medica, psicologica, finanziaria o legale. Una valutazione di gruppo per piccoli team è prevista in seguito.",
-    "searchPlaceholder": "Cerca test…",
+    "searchPlaceholder": "Cerca test...",
     "searchEmpty": "Nessun test corrisponde alla tua ricerca."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): sei {phrase}{suffix}",
-      "strengthAbove": "- al di sopra di ciò di cui questo ruolo normalmente ha bisogno.",
-      "strengthClose": "- vicino a ciò di cui questo ruolo di solito ha bisogno.",
-      "gapLine": "{name}: il ruolo solitamente richiede circa {need}, le tue risposte suggeriscono {you}. Per colmare il divario: {tip}",
+      "strengthAbove": "- più del profilo tipico di questo ruolo.",
+      "strengthClose": "- vicino al profilo tipico di questo ruolo.",
+      "gapLine": "{name}: il profilo tipico di questo ruolo ottiene un punteggio intorno a {need}, mentre le tue risposte suggeriscono {you}. Per colmare il divario: {tip}",
       "noGaps": "Nessun grande punto cieco sulle caratteristiche che interessano a questo ruolo: continua a dimostrarlo su progetti reali.",
       "why": "{work} Il tuo profilo di interessi è in linea del {riasecFit}% con ciò che piace fare alle persone in questo ruolo e le tue risposte sulla personalità sono vicine al {traitFit}% del profilo tipico del ruolo.",
       "plan1": "Inizia con un piccolo compito reale in questo campo (3-4 ore a settimana) e finisci qualcosa che puoi mostrare. {watchOut}",
-      "plan2": "Lavora prima sul divario più grande. {gap} Chiedi a qualcuno che già ricopre il ruolo un feedback di 20 minuti sul tuo lavoro.",
-      "plan3": "Prepara il tuo lavoro in un breve caso di studio e inseriscilo nel tuo CV o portfolio. Candidati a 5 ruoli o intraprendi un progetto correlato al tuo lavoro attuale."
+      "plan2": "Continua a dimostrare la tua idoneità: chiedi a qualcuno già nel ruolo un feedback di 20 minuti sul tuo lavoro.",
+      "plan3": "Prepara il tuo lavoro in un breve caso di studio e inseriscilo nel tuo CV o portfolio. Candidati a 5 ruoli o intraprendi un progetto correlato al tuo lavoro attuale.",
+      "summaryBalanced": "Le tue risposte puntano maggiormente a {first} ({firstFit}% di corrispondenza), seguito da {second} ({secondFit}%) e {third} ({thirdFit}%). Altri ruoli ravvicinati: {others}. Le tue risposte sono abbastanza bilanciate tra i cinque tratti della personalità, quindi nessun tratto emerge ancora: considera queste corrispondenze come un punto di partenza, non un verdetto.",
+      "strengthBelow": "- al di sotto del profilo tipico di questo ruolo, che si adatta al lavoro.",
+      "noStrengths": "Nessun tratto della personalità risalta ancora in modo evidente nelle tue risposte: il tuo vantaggio qui deriverà dalle abilità che acquisisci piuttosto che da una predisposizione naturale.",
+      "plan2Gap": "Lavora prima sul divario più grande: {name}: le tue risposte suggeriscono {you} rispetto a un tipico {need}. {tip} Chiedi a qualcuno che già ricopre il ruolo un feedback di 20 minuti sul tuo lavoro."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "scegli un piccolo progetto secondario in una nuova area e finiscilo."
       },
       "C": {
-        "high": "organizzato, affidabile e segue fino in fondo",
+        "high": "organizzato, affidabile e segui fino in fondo",
         "low": "flessibile e spontaneo, meno vincolato dalla routine",
         "tip": "utilizza un semplice piano settimanale e monitora le scadenze fino a quando il follow-through diventa automatico."
       },
@@ -319,15 +323,15 @@
     "sampleProfile": "Profilo del campione"
   },
   "email": {
-    "subject": "Il tuo report Elwyn è pronto",
+    "subject": "Il tuo rapporto Elwyn è pronto",
     "greeting": "Ciao,",
-    "intro": "Grazie per l'acquisto. Il tuo report completo per {test} è allegato a questa email in formato PDF.",
+    "intro": "Grazie per il tuo acquisto Il rapporto completo per {test} è allegato a questa email in formato PDF.",
     "result": "Il tuo risultato: {result}",
-    "viewOnline": "Puoi leggere il report anche online:",
-    "openReport": "Apri il mio report",
-    "keepNote": "Conserva questa email per tornare al report quando vuoi.",
-    "signoff": "— Il team di Elwyn",
-    "footer": "Ricevi questa email perché hai acquistato un report su Elwyn."
+    "viewOnline": "Puoi anche leggere il tuo rapporto online:",
+    "openReport": "Apri il mio rapporto",
+    "keepNote": "Conserva questa email per poter tornare al tuo rapporto in qualsiasi momento.",
+    "signoff": "— La squadra dell'Elwyn",
+    "footer": "Hai ricevuto questa email perché hai acquistato un rapporto su Elwyn."
   },
   "pdf": {
     "page": "Pagina {n} di {total}"

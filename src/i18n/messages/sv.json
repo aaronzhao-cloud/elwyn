@@ -129,7 +129,7 @@
       },
       {
         "q": "Kan jag få en återbetalning?",
-        "a": "Om rapporten inte laddas eller något är trasigt, kontakta support@elwyn.app så fixar vi det. Se sidan med villkor för mer information."
+        "a": "Nej. Alla köp är slutgiltiga och vi erbjuder inga återbetalningar. Om rapporten inte laddas eller något är trasigt, kontakta support@elwyn.app så fixar vi det. Se sidan Villkor för detaljer."
       }
     ],
     "ctaTitle": "Är du redo att förstå dig själv lite bättre?",
@@ -142,7 +142,7 @@
     "h1": "Gratis självutvärdering",
     "intro": "Välj ett test, svara ärligt och se ditt resultat gratis. Varje test är ett verktyg för självreflektion - inget konto, ingen prenumeration, och hela rapporten är en engångsbetalning endast om du vill ha mer information.",
     "disclaimer": "Alla tester är endast för reflektion. De är inte medicinska, psykologiska, ekonomiska eller juridiska råd. En lagbedömning för små team planeras till senare.",
-    "searchPlaceholder": "Sök tester…",
+    "searchPlaceholder": "Sök tester...",
     "searchEmpty": "Inga tester matchar din sökning."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): du är {phrase}{suffix}",
-      "strengthAbove": "— över vad denna roll vanligtvis behöver.",
-      "strengthClose": "— nära vad denna roll vanligtvis behöver.",
-      "gapLine": "{name}: rollen behöver vanligtvis runt {need}, dina svar föreslår {you}. För att täppa till gapet: {tip}",
+      "strengthAbove": "— mer än den här rollens typiska profil.",
+      "strengthClose": "— nära den här rollens typiska profil.",
+      "gapLine": "{name}: den här rollens typiska profil får runt {need}, medan dina svar tyder på {you}. För att täppa till gapet: {tip}",
       "noGaps": "Inga större blinda fläckar på egenskaperna som denna roll bryr sig om – fortsätt att bevisa det i riktiga projekt.",
       "why": "{work} Din intresseprofil överensstämmer med {riasecFit} % med vad personer i den här rollen tycker om att göra, och dina personlighetssvar är {traitFit} % nära rollens typiska profil.",
       "plan1": "Börja med en liten, verklig uppgift inom detta område (3–4 timmar i veckan) och avsluta något du kan visa. {watchOut}",
-      "plan2": "Arbeta med den största luckan först. {gap} Be någon som redan är i rollen om 20 minuters feedback om ditt arbete.",
-      "plan3": "Paketera ditt arbete i en kort fallstudie och lägg den på ditt CV eller portfolio. Ansök till 5 roller, eller ta ett relaterat projekt i ditt nuvarande jobb."
+      "plan2": "Fortsätt bygga bevis på din passform: be någon som redan är i rollen om 20 minuters feedback på ditt arbete.",
+      "plan3": "Paketera ditt arbete i en kort fallstudie och lägg den på ditt CV eller portfolio. Ansök till 5 roller, eller ta ett relaterat projekt i ditt nuvarande jobb.",
+      "summaryBalanced": "Dina svar pekar mest på {first} ({firstFit}% matchning), följt av {second} ({secondFit}%) och {third} ({thirdFit}%). Andra nära roller: {others}. Dina svar är ganska balanserade över de fem personlighetsdragen, så ingen enskild egenskap sticker ut ännu - behandla dessa matchningar som en utgångspunkt, inte ett omdöme.",
+      "strengthBelow": "— under denna rolls typiska profil, som passar arbetet.",
+      "noStrengths": "Inget personlighetsdrag sticker ut starkt i dina svar ännu - din fördel här kommer från färdigheter du bygger snarare än en naturlig passform.",
+      "plan2Gap": "Arbeta på din största lucka först — {name}: dina svar tyder på {you} mot en typisk {need}. {tip} Be någon som redan är i rollen om 20 minuters feedback om ditt arbete."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "välj ett litet sidoprojekt i ett nytt område och avsluta det."
       },
       "C": {
-        "high": "organiserad, pålitlig och följer upp",
+        "high": "organiserad, pålitlig och du följer upp",
         "low": "flexibel och spontan, mindre bunden av rutin",
         "tip": "använd en enkel veckoplan och spåra deadlines tills uppföljningen blir automatisk."
       },
@@ -320,14 +324,14 @@
   },
   "email": {
     "subject": "Din Elwyn-rapport är klar",
-    "greeting": "Hej,",
-    "intro": "Tack för ditt köp. Din fullständiga rapport för {test} finns bifogad som PDF i det här mejlet.",
+    "greeting": "Hej!",
+    "intro": "Tack för ditt köp. Din fullständiga rapport för {test} bifogas detta e-postmeddelande som PDF.",
     "result": "Ditt resultat: {result}",
-    "viewOnline": "Du kan också läsa rapporten online:",
+    "viewOnline": "Du kan också läsa din rapport online:",
     "openReport": "Öppna min rapport",
-    "keepNote": "Spara det här mejlet så att du kan återvända till rapporten när du vill.",
+    "keepNote": "Behåll det här e-postmeddelandet så att du kan återgå till din rapport när som helst.",
     "signoff": "— Elwyn-teamet",
-    "footer": "Du får det här mejlet eftersom du köpte en rapport på Elwyn."
+    "footer": "Du får det här e-postmeddelandet för att du köpte en rapport om Elwyn."
   },
   "pdf": {
     "page": "Sida {n} av {total}"

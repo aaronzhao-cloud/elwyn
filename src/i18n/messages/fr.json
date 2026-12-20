@@ -129,7 +129,7 @@
       },
       {
         "q": "Puis-je obtenir un remboursement ?",
-        "a": "Si le rapport ne se charge pas ou si quelque chose est cassé, contactez support@elwyn.app et nous y remédierons. Consultez la page Conditions pour plus de détails."
+        "a": "Non. Tous les achats sont définitifs et nous n'offrons pas de remboursement. Si le rapport ne se charge pas ou si quelque chose est cassé, contactez support@elwyn.app et nous le réparerons. Voir la page Conditions pour plus de détails."
       }
     ],
     "ctaTitle": "Prêt à vous comprendre un peu mieux ?",
@@ -142,7 +142,7 @@
     "h1": "Auto-évaluations gratuites",
     "intro": "Choisissez un test, répondez honnêtement et consultez votre résultat gratuitement. Chaque test est un outil d'auto-réflexion : pas de compte, pas d'abonnement, et le rapport complet est un paiement unique uniquement si vous souhaitez plus de détails.",
     "disclaimer": "Tous les tests sont uniquement à titre de réflexion. Il ne s’agit pas de conseils médicaux, psychologiques, financiers ou juridiques. Une évaluation d'équipe pour les petites équipes est prévue ultérieurement.",
-    "searchPlaceholder": "Rechercher un test…",
+    "searchPlaceholder": "Rechercher des tests…",
     "searchEmpty": "Aucun test ne correspond à votre recherche."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100) : vous êtes {phrase}{suffix}",
-      "strengthAbove": "– au-dessus de ce dont ce rôle a habituellement besoin.",
-      "strengthClose": "– proche de ce dont ce rôle a habituellement besoin.",
-      "gapLine": "{name} : le rôle nécessite généralement environ {need}, vos réponses suggèrent {you}. Pour combler l'écart : {tip}",
+      "strengthAbove": "- plus que le profil typique de ce rôle.",
+      "strengthClose": "— proche du profil type de ce rôle.",
+      "gapLine": "{name} : le profil type de ce rôle obtient un score d'environ {need}, tandis que vos réponses suggèrent {you}. Pour combler l'écart : {tip}",
       "noGaps": "Aucun angle mort majeur sur les caractéristiques qui intéressent ce rôle : continuez à le prouver sur de vrais projets.",
       "why": "{work} Votre profil d'intérêt correspond à {riasecFit} % à ce que les personnes occupant ce poste aiment faire, et vos réponses en matière de personnalité sont {traitFit} % proches du profil typique du poste.",
       "plan1": "Commencez par une petite et réelle tâche dans ce domaine (3 à 4 heures par semaine) et terminez quelque chose que vous pouvez montrer. {watchOut}",
-      "plan2": "Travaillez d’abord sur le plus grand écart. {gap} Demandez à quelqu'un déjà en poste 20 minutes de retour sur votre travail.",
-      "plan3": "Regroupez votre travail dans une courte étude de cas et mettez-la sur votre CV ou votre portfolio. Postulez à 5 postes ou entreprenez un projet connexe dans votre emploi actuel."
+      "plan2": "Continuez à prouver votre adéquation : demandez à quelqu'un déjà en poste de donner 20 minutes de feedback sur votre travail.",
+      "plan3": "Regroupez votre travail dans une courte étude de cas et mettez-la sur votre CV ou votre portfolio. Postulez à 5 postes ou entreprenez un projet connexe dans votre emploi actuel.",
+      "summaryBalanced": "Vos réponses pointent le plus fortement vers {first} ({firstFit}% de correspondance), suivi de {second} ({secondFit}%) et {third} ({thirdFit}%). Autres rôles proches : {others}. Vos réponses sont assez équilibrées entre les cinq traits de personnalité, donc aucun trait ne se démarque encore – considérez ces correspondances comme un point de départ et non comme un verdict.",
+      "strengthBelow": "— en dessous du profil type de ce rôle, qui convient au travail.",
+      "noStrengths": "Aucun trait de personnalité ne ressort encore fortement dans vos réponses : votre avantage ici viendra des compétences que vous développerez plutôt que d'une adéquation naturelle.",
+      "plan2Gap": "Travaillez d'abord sur votre plus grand écart — {name} : vos réponses suggèrent {you} contre un {need} typique. {tip} Demandez à quelqu'un déjà en poste 20 minutes de retour sur votre travail."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "choisissez un petit projet parallèle dans une nouvelle zone et terminez-le."
       },
       "C": {
-        "high": "organisé, fiable et donne suite",
+        "high": "organisé, fiable et vous suivez jusqu'au bout",
         "low": "flexible et spontané, moins lié par la routine",
         "tip": "utilisez un plan hebdomadaire simple et suivez les délais jusqu'à ce que le suivi devienne automatique."
       },
@@ -320,12 +324,12 @@
   },
   "email": {
     "subject": "Votre rapport Elwyn est prêt",
-    "greeting": "Bonjour,",
+    "greeting": "Salut,",
     "intro": "Merci pour votre achat. Votre rapport complet pour {test} est joint à cet e-mail au format PDF.",
-    "result": "Votre résultat : {result}",
-    "viewOnline": "Vous pouvez aussi lire votre rapport en ligne :",
+    "result": "Votre résultat : {result}",
+    "viewOnline": "Vous pouvez également lire votre rapport en ligne :",
     "openReport": "Ouvrir mon rapport",
-    "keepNote": "Conservez cet e-mail pour pouvoir revenir à votre rapport à tout moment.",
+    "keepNote": "Conservez cet e-mail afin de pouvoir revenir à votre rapport à tout moment.",
     "signoff": "— L'équipe Elwyn",
     "footer": "Vous recevez cet e-mail car vous avez acheté un rapport sur Elwyn."
   },

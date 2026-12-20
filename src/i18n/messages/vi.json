@@ -129,7 +129,7 @@
       },
       {
         "q": "Tôi có thể được hoàn lại tiền không?",
-        "a": "Nếu báo cáo không tải hoặc có lỗi xảy ra, hãy liên hệ với support@elwyn.app và chúng tôi sẽ khắc phục. Xem trang Điều khoản để biết chi tiết."
+        "a": "Không. Mọi giao dịch mua đều là cuối cùng và chúng tôi không hoàn tiền. Nếu báo cáo không tải hoặc có lỗi xảy ra, hãy liên hệ với support@elwyn.app và chúng tôi sẽ khắc phục. Xem trang Điều khoản để biết chi tiết."
       }
     ],
     "ctaTitle": "Sẵn sàng để hiểu bản thân tốt hơn một chút?",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
-      "strengthAbove": "- trên những gì vai trò này thường cần.",
-      "strengthClose": "- gần với những gì vai trò này thường cần.",
-      "gapLine": "{name}: vai trò thường cần khoảng {need}, câu trả lời của bạn gợi ý {you}. Để thu hẹp khoảng cách: {tip}",
+      "strengthAbove": "- nhiều hơn hồ sơ điển hình của vai trò này.",
+      "strengthClose": "- gần với hồ sơ điển hình của vai trò này.",
+      "gapLine": "{name}: hồ sơ điển hình của vai trò này đạt điểm khoảng {need}, trong khi câu trả lời của bạn gợi ý {you}. Để thu hẹp khoảng cách: {tip}",
       "noGaps": "Không có điểm mù lớn nào về những đặc điểm mà vai trò này quan tâm - hãy tiếp tục chứng minh điều đó trong các dự án thực tế.",
       "why": "{work} Hồ sơ sở thích của bạn phù hợp với {riasecFit}% những gì mọi người ở vai trò này thích làm và câu trả lời về tính cách của bạn {traitFit}% gần với hồ sơ điển hình của vai trò đó.",
       "plan1": "Bắt đầu với một nhiệm vụ nhỏ, thực tế trong lĩnh vực này (3–4 giờ một tuần) và hoàn thành nhiệm vụ mà bạn có thể thể hiện. {watchOut}",
-      "plan2": "Hãy xử lý khoảng trống lớn nhất trước tiên. {gap} Yêu cầu người đã đảm nhận vai trò này đưa ra phản hồi trong 20 phút về công việc của bạn.",
-      "plan3": "Hãy gói công việc của bạn thành một nghiên cứu điển hình ngắn và đưa nó vào CV hoặc portfolio của bạn. Ứng tuyển vào 5 vai trò hoặc đảm nhận một dự án liên quan trong công việc hiện tại của bạn."
+      "plan2": "Tiếp tục xây dựng bằng chứng về sự phù hợp của bạn: yêu cầu ai đó đã đảm nhận vai trò này trong 20 phút để phản hồi về công việc của bạn.",
+      "plan3": "Hãy gói công việc của bạn thành một nghiên cứu điển hình ngắn và đưa nó vào CV hoặc portfolio của bạn. Ứng tuyển vào 5 vai trò hoặc đảm nhận một dự án liên quan trong công việc hiện tại của bạn.",
+      "summaryBalanced": "Câu trả lời của bạn tập trung nhiều nhất vào {first} ({firstFit}% match), tiếp theo là {second} ({secondFit}%) và {third} ({thirdFit}%). Các vai trò thân thiết khác: {others}. Câu trả lời của bạn khá cân bằng về năm đặc điểm tính cách, vì vậy chưa có đặc điểm nào nổi bật - hãy coi những trận đấu này như điểm khởi đầu chứ không phải là phán quyết.",
+      "strengthBelow": "- bên dưới hồ sơ điển hình của vai trò này, phù hợp với công việc.",
+      "noStrengths": "Chưa có đặc điểm tính cách nào nổi bật rõ ràng trong câu trả lời của bạn - lợi thế của bạn ở đây sẽ đến từ những kỹ năng bạn xây dựng hơn là sự phù hợp bẩm sinh.",
+      "plan2Gap": "Trước tiên hãy giải quyết khoảng cách lớn nhất của bạn — {name}: câu trả lời của bạn gợi ý {you} so với {need} điển hình. {tip} Yêu cầu người đã đảm nhận vai trò này đưa ra phản hồi trong 20 phút về công việc của bạn."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "chọn một dự án phụ nhỏ ở một khu vực mới và hoàn thành nó."
       },
       "C": {
-        "high": "có tổ chức, đáng tin cậy và tuân theo",
+        "high": "có tổ chức, đáng tin cậy và bạn làm theo",
         "low": "linh hoạt và tự phát, ít bị ràng buộc bởi thói quen",
         "tip": "sử dụng một kế hoạch hàng tuần đơn giản và theo dõi thời hạn cho đến khi việc theo dõi trở nên tự động."
       },
@@ -321,15 +325,15 @@
   "email": {
     "subject": "Báo cáo Elwyn của bạn đã sẵn sàng",
     "greeting": "Xin chào,",
-    "intro": "Cảm ơn bạn đã mua hàng. Báo cáo đầy đủ cho {test} của bạn được đính kèm trong email này dưới dạng PDF.",
+    "intro": "Cảm ơn bạn đã mua hàng. Báo cáo đầy đủ của bạn cho {test} được đính kèm với email này dưới dạng PDF.",
     "result": "Kết quả của bạn: {result}",
-    "viewOnline": "Bạn cũng có thể đọc báo cáo trực tuyến:",
+    "viewOnline": "Bạn cũng có thể đọc báo cáo của mình trực tuyến:",
     "openReport": "Mở báo cáo của tôi",
-    "keepNote": "Hãy giữ email này để có thể quay lại báo cáo bất cứ lúc nào.",
-    "signoff": "— Đội ngũ Elwyn",
-    "footer": "Bạn nhận được email này vì bạn đã mua một báo cáo trên Elwyn."
+    "keepNote": "Hãy giữ email này để bạn có thể quay lại báo cáo của mình bất kỳ lúc nào.",
+    "signoff": "— Đội Elwyn",
+    "footer": "Bạn nhận được email này vì bạn đã mua báo cáo về Elwyn."
   },
   "pdf": {
-    "page": "Trang {n} / {total}"
+    "page": "Trang {n} trong số {total}"
   }
 }

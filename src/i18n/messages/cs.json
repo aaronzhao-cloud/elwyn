@@ -129,7 +129,7 @@
       },
       {
         "q": "Mohu získat náhradu?",
-        "a": "Pokud se sestava nenačte nebo je něco nefunkční, kontaktujte support@elwyn.app a my to napravíme. Podrobnosti naleznete na stránce Podmínky."
+        "a": "Ne. Všechny nákupy jsou konečné a neposkytujeme vrácení peněz. Pokud se sestava nenačte nebo je něco nefunkční, kontaktujte support@elwyn.app a my to napravíme. Podrobnosti najdete na stránce Podmínky."
       }
     ],
     "ctaTitle": "Jste připraveni trochu lépe porozumět sami sobě?",
@@ -142,8 +142,8 @@
     "h1": "Bezplatné sebehodnocení",
     "intro": "Vyberte si test, upřímně odpovězte a uvidíte svůj výsledek zdarma. Každý test je nástrojem sebereflexe – žádný účet, žádné předplatné a úplný přehled je jednorázová platba, pouze pokud chcete více podrobností.",
     "disclaimer": "Všechny testy jsou pouze pro reflexi. Nejedná se o lékařské, psychologické, finanční nebo právní poradenství. Týmové hodnocení pro malé týmy je plánováno později.",
-    "searchPlaceholder": "Hledat testy…",
-    "searchEmpty": "Žádný test neodpovídá vašemu hledání."
+    "searchPlaceholder": "Vyhledávací testy…",
+    "searchEmpty": "Vašemu hledání neodpovídají žádné testy."
   },
   "testDetail": {
     "breadcrumbHome": "Testy",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): jste {phrase}{suffix}",
-      "strengthAbove": "— nad rámec toho, co tato role obvykle potřebuje.",
-      "strengthClose": "— blízko tomu, co tato role obvykle potřebuje.",
-      "gapLine": "{name}: role obvykle potřebuje kolem {need}, vaše odpovědi naznačují {you}. Pro uzavření mezery: {tip}",
+      "strengthAbove": "— více než typický profil této role.",
+      "strengthClose": "— blízký typickému profilu této role.",
+      "gapLine": "{name}: typický profil této role má skóre kolem {need}, zatímco vaše odpovědi naznačují {you}. Pro uzavření mezery: {tip}",
       "noGaps": "Žádná velká slepá místa ve vlastnostech, na kterých tato role záleží – dokazujte to na skutečných projektech.",
       "why": "{work} Váš profil zájmů odpovídá {riasecFit}% tomu, co lidé v této roli rádi dělají, a vaše osobní odpovědi se {traitFit}% blíží typickému profilu role.",
       "plan1": "Začněte s jedním malým, skutečným úkolem v této oblasti (3–4 hodiny týdně) a dokončete něco, co můžete ukázat. {watchOut}",
-      "plan2": "Nejprve zapracujte na největší mezeře. {gap} Požádejte někoho, kdo je již v roli, o 20 minut zpětné vazby na vaši práci.",
-      "plan3": "Zabalte svou práci do krátké případové studie a vložte ji do svého životopisu nebo portfolia. Přihlaste se na 5 rolí nebo se pusťte do souvisejícího projektu ve své současné práci."
+      "plan2": "Udržujte si důkaz o své vhodnosti: požádejte někoho, kdo je již v roli, o 20 minut zpětné vazby na vaši práci.",
+      "plan3": "Zabalte svou práci do krátké případové studie a vložte ji do svého životopisu nebo portfolia. Přihlaste se na 5 rolí nebo se pusťte do souvisejícího projektu ve své současné práci.",
+      "summaryBalanced": "Vaše odpovědi nejvíce ukazují na {first} ({firstFit}% shoda), následuje {second} ({secondFit}%) a {third} ({thirdFit}%). Další blízké role: {others}. Vaše odpovědi jsou v pěti osobnostních rysech poměrně vyvážené, takže zatím žádná z nich nevyčnívá – berte tyto shody jako výchozí bod, nikoli verdikt.",
+      "strengthBelow": "— pod typickým profilem této role, který vyhovuje dané práci.",
+      "noStrengths": "Ve vašich odpovědích zatím žádná osobnost výrazně nevyčnívá – váš náskok zde bude pocházet spíše z dovedností, které si vybudujete, než z přirozené kondice.",
+      "plan2Gap": "Nejprve zapracujte na své největší propasti — {name}: vaše odpovědi naznačují {you} oproti typickému {need}. {tip} Požádejte někoho, kdo je již v roli, o 20 minut zpětné vazby na vaši práci."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "vyberte jeden malý boční projekt v nové oblasti a dokončete jej."
       },
       "C": {
-        "high": "organizované, spolehlivé a dodržované",
+        "high": "organizované, spolehlivé a dodržujete",
         "low": "flexibilní a spontánní, méně svázaný rutinou",
         "tip": "použijte jednoduchý týdenní plán a sledujte termíny, dokud se plnění nestane automatickým."
       },
@@ -319,17 +323,17 @@
     "sampleProfile": "Ukázkový profil"
   },
   "email": {
-    "subject": "Vaše zpráva Elwyn je hotová",
-    "greeting": "Dobrý den,",
-    "intro": "Děkujeme za nákup. Vaše úplná zpráva pro {test} je přiložena k tomuto e-mailu ve formátu PDF.",
+    "subject": "Vaše Elwynovo hlášení je připraveno",
+    "greeting": "ahoj,",
+    "intro": "Děkujeme za nákup. Vaše úplná zpráva pro {test} je přiložena k tomuto e-mailu jako PDF.",
     "result": "Váš výsledek: {result}",
-    "viewOnline": "Zprávu si můžete přečíst také online:",
-    "openReport": "Otevřít moji zprávu",
-    "keepNote": "Uchovejte si tento e-mail, abyste se ke zprávě mohli kdykoli vrátit.",
+    "viewOnline": "Svou zprávu si také můžete přečíst online:",
+    "openReport": "Otevřít můj přehled",
+    "keepNote": "Uschovejte si tento e-mail, abyste se ke svému přehledu mohli kdykoli vrátit.",
     "signoff": "— Tým Elwyn",
-    "footer": "Tento e-mail dostáváte, protože jste si na Elwyn koupili zprávu."
+    "footer": "You are receiving this email because you purchased a report on Elwyn."
   },
   "pdf": {
-    "page": "Strana {n} z {total}"
+    "page": "Stránka {n} z {total}"
   }
 }

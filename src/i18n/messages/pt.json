@@ -129,7 +129,7 @@
       },
       {
         "q": "Posso obter um reembolso?",
-        "a": "Se o relatório não carregar ou algo estiver quebrado, entre em contato com support@elwyn.app e nós consertaremos. Consulte a página Termos para obter detalhes."
+        "a": "Não. Todas as compras são finais e não oferecemos reembolsos. Se o relatório não carregar ou algo estiver quebrado, entre em contato com support@elwyn.app e nós corrigiremos. Veja a página de Termos para mais detalhes."
       }
     ],
     "ctaTitle": "Pronto para se entender um pouco melhor?",
@@ -142,7 +142,7 @@
     "h1": "Autoavaliações gratuitas",
     "intro": "Escolha um teste, responda honestamente e veja o resultado gratuitamente. Cada teste é uma ferramenta de autorreflexão – sem conta, sem assinatura, e o relatório completo é um pagamento único apenas se você quiser mais detalhes.",
     "disclaimer": "Todos os testes são apenas para reflexão. Não são conselhos médicos, psicológicos, financeiros ou jurídicos. Uma avaliação de equipe para equipes pequenas está planejada para mais tarde.",
-    "searchPlaceholder": "Pesquisar testes…",
+    "searchPlaceholder": "Testes de pesquisa…",
     "searchEmpty": "Nenhum teste corresponde à sua pesquisa."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): você é {phrase}{suffix}",
-      "strengthAbove": "- acima do que essa função normalmente precisa.",
-      "strengthClose": "- perto do que essa função normalmente precisa.",
-      "gapLine": "{name}: a função geralmente precisa de cerca de {need}, suas respostas sugerem {you}. Para fechar a lacuna: {tip}",
+      "strengthAbove": "– mais do que o perfil típico desta função.",
+      "strengthClose": "— próximo ao perfil típico desta função.",
+      "gapLine": "{name}: as pontuações típicas do perfil desta função são em torno de {need}, enquanto suas respostas sugerem {you}. Para fechar a lacuna: {tip}",
       "noGaps": "Não há grandes pontos cegos nas características com as quais esta função se preocupa – continue provando isso em projetos reais.",
       "why": "{work} Seu perfil de interesse se alinha {riasecFit}% com o que as pessoas nesta função gostam de fazer, e suas respostas de personalidade são {traitFit}% próximas do perfil típico da função.",
       "plan1": "Comece com uma tarefa pequena e real nesta área (3–4 horas por semana) e termine algo que você possa mostrar. {watchOut}",
-      "plan2": "Trabalhe primeiro na maior lacuna. {gap} Peça a alguém que já esteja na função 20 minutos de feedback sobre seu trabalho.",
-      "plan3": "Reúna seu trabalho em um breve estudo de caso e coloque-o em seu currículo ou portfólio. Candidate-se a 5 funções ou assuma um projeto relacionado em seu trabalho atual."
+      "plan2": "Continue construindo provas de sua adequação: peça a alguém que já esteja na função 20 minutos de feedback sobre seu trabalho.",
+      "plan3": "Reúna seu trabalho em um breve estudo de caso e coloque-o em seu currículo ou portfólio. Candidate-se a 5 funções ou assuma um projeto relacionado em seu trabalho atual.",
+      "summaryBalanced": "Suas respostas apontam mais fortemente para {first} ({firstFit}% de correspondência), seguida por {second} ({secondFit}%) e {third} ({thirdFit}%). Outras funções próximas: {others}. Suas respostas são bastante equilibradas entre os cinco traços de personalidade, portanto, nenhum traço se destaca ainda – trate essas correspondências como um ponto de partida, não como um veredicto.",
+      "strengthBelow": "— abaixo do perfil típico desta função, adequado ao trabalho.",
+      "noStrengths": "Nenhum traço de personalidade se destaca fortemente em suas respostas ainda – sua vantagem aqui virá das habilidades que você desenvolver, e não de um ajuste natural.",
+      "plan2Gap": "Trabalhe primeiro em sua maior lacuna - {name}: suas respostas sugerem {you} em comparação com um típico {need}. {tip} Peça a alguém que já esteja na função 20 minutos de feedback sobre seu trabalho."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "escolha um pequeno projeto paralelo em uma nova área e termine-o."
       },
       "C": {
-        "high": "organizado, confiável e que acompanha",
+        "high": "organizado, confiável e você segue em frente",
         "low": "flexível e espontâneo, menos limitado pela rotina",
         "tip": "use um plano semanal simples e controle os prazos até que o acompanhamento se torne automático."
       },
@@ -321,13 +325,13 @@
   "email": {
     "subject": "Seu relatório Elwyn está pronto",
     "greeting": "Olá,",
-    "intro": "Obrigado pela compra. Seu relatório completo de {test} está anexado a este e-mail em PDF.",
+    "intro": "Obrigado pela sua compra. Seu relatório completo para {test} está anexado a este e-mail em formato PDF.",
     "result": "Seu resultado: {result}",
     "viewOnline": "Você também pode ler seu relatório online:",
     "openReport": "Abrir meu relatório",
-    "keepNote": "Guarde este e-mail para voltar ao seu relatório quando quiser.",
-    "signoff": "— Equipe Elwyn",
-    "footer": "Você recebeu este e-mail porque comprou um relatório na Elwyn."
+    "keepNote": "Guarde este e-mail para que você possa retornar ao seu relatório a qualquer momento.",
+    "signoff": "- A equipe Elwyn",
+    "footer": "Você está recebendo este e-mail porque comprou um relatório sobre Elwyn."
   },
   "pdf": {
     "page": "Página {n} de {total}"

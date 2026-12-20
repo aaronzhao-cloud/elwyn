@@ -129,7 +129,7 @@
       },
       {
         "q": "Kan ik een terugbetaling krijgen?",
-        "a": "Als het rapport niet wordt geladen of als er iets kapot is, neem dan contact op met support@elwyn.app en wij zullen het in orde maken. Zie de pagina Voorwaarden voor meer informatie."
+        "a": "Nee. Alle aankopen zijn definitief en we bieden geen restituties aan. Als het rapport niet laadt of er is iets kapot, neem dan contact op met support@elwyn.app en wij lossen het op. Zie de pagina Voorwaarden voor meer informatie."
       }
     ],
     "ctaTitle": "Klaar om jezelf een beetje beter te begrijpen?",
@@ -142,8 +142,8 @@
     "h1": "Gratis zelfevaluaties",
     "intro": "Kies een test, antwoord eerlijk en bekijk gratis uw resultaat. Elke test is een hulpmiddel voor zelfreflectie: geen account, geen abonnement, en het volledige rapport is een eenmalige betaling als u meer details wilt.",
     "disclaimer": "Alle tests zijn alleen ter reflectie. Het is geen medisch, psychologisch, financieel of juridisch advies. Een teamassessment voor kleine teams staat later gepland.",
-    "searchPlaceholder": "Tests zoeken…",
-    "searchEmpty": "Geen tests gevonden voor je zoekopdracht."
+    "searchPlaceholder": "Zoek testen…",
+    "searchEmpty": "Er zijn geen tests die overeenkomen met uw zoekopdracht."
   },
   "testDetail": {
     "breadcrumbHome": "Testen",
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): jij bent {phrase}{suffix}",
-      "strengthAbove": "– boven wat deze rol gewoonlijk nodig heeft.",
-      "strengthClose": "– dicht bij wat deze rol gewoonlijk nodig heeft.",
-      "gapLine": "{name}: de rol heeft meestal ongeveer {need} nodig, uw antwoorden suggereren {you}. Om het gat te dichten: {tip}",
+      "strengthAbove": "– meer dan het typische profiel van deze rol.",
+      "strengthClose": "— dicht bij het typische profiel van deze rol.",
+      "gapLine": "{name}: het typische profiel van deze rol scoort rond {need}, terwijl uw antwoorden {you} suggereren. Om het gat te dichten: {tip}",
       "noGaps": "Geen grote blinde vlekken op de eigenschappen waar deze rol om geeft; blijf dit bewijzen in echte projecten.",
       "why": "{work} Je interesseprofiel komt voor {riasecFit}% overeen met wat mensen in deze rol graag doen, en je persoonlijkheidsantwoorden liggen voor {traitFit}% dicht bij het typische profiel van de rol.",
       "plan1": "Begin met een kleine, echte taak op dit gebied (3-4 uur per week) en maak iets af wat je kunt laten zien. {watchOut}",
-      "plan2": "Werk eerst aan het grootste gat. {gap} Vraag iemand die al in de rol zit, om 20 minuten feedback op je werk.",
-      "plan3": "Verpak uw werk in een korte casestudy en plaats deze op uw CV of portfolio. Solliciteer op 5 functies, of neem een ​​gerelateerd project aan in je huidige baan."
+      "plan2": "Blijf bewijzen dat u geschikt bent: vraag iemand die al in de functie zit, om 20 minuten feedback op uw werk.",
+      "plan3": "Verpak uw werk in een korte casestudy en plaats deze op uw CV of portfolio. Solliciteer op 5 functies, of neem een ​​gerelateerd project aan in je huidige baan.",
+      "summaryBalanced": "Uw antwoorden wijzen het sterkst naar {first} ({firstFit}% overeenkomst), gevolgd door {second} ({secondFit}%) en {third} ({thirdFit}%). Andere nauwe rollen: {others}. Je antwoorden zijn redelijk evenwichtig verdeeld over de vijf persoonlijkheidskenmerken, dus geen enkele eigenschap springt er nog uit. Beschouw deze overeenkomsten als uitgangspunt en niet als oordeel.",
+      "strengthBelow": "— onder het typische profiel van deze rol, dat past bij het werk.",
+      "noStrengths": "Er is nog geen persoonlijkheidskenmerk dat sterk naar voren komt in uw antwoorden; uw voordeel hier zal voortkomen uit de vaardigheden die u opbouwt in plaats van uit een natuurlijke match.",
+      "plan2Gap": "Werk eerst aan uw grootste gat — {name}: uw antwoorden suggereren {you} tegen een typische {need}. {tip} Vraag iemand die al in de functie zit 20 minuten feedback op je werk."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "kies een klein bijproject in een nieuw gebied en maak het af."
       },
       "C": {
-        "high": "georganiseerd, betrouwbaar en volgt de afspraken op",
+        "high": "georganiseerd, betrouwbaar en je volgt de afspraken op",
         "low": "flexibel en spontaan, minder gebonden aan routine",
         "tip": "gebruik een eenvoudig weekplan en houd deadlines bij totdat de opvolging automatisch wordt."
       },
@@ -319,15 +323,15 @@
     "sampleProfile": "Voorbeeld profiel"
   },
   "email": {
-    "subject": "Je Elwyn-rapport is klaar",
-    "greeting": "Hoi,",
-    "intro": "Bedankt voor je aankoop. Je volledige rapport voor {test} is als pdf bij deze e-mail gevoegd.",
-    "result": "Jouw resultaat: {result}",
-    "viewOnline": "Je kunt je rapport ook online lezen:",
-    "openReport": "Mijn rapport openen",
-    "keepNote": "Bewaar deze e-mail zodat je altijd terug kunt naar je rapport.",
+    "subject": "Uw Elwyn-rapport is klaar",
+    "greeting": "Hallo,",
+    "intro": "Bedankt voor uw aankoop. Uw volledige rapport voor {test} is als PDF bij deze e-mail gevoegd.",
+    "result": "Uw resultaat: {result}",
+    "viewOnline": "U kunt uw rapport ook online lezen:",
+    "openReport": "Open mijn rapport",
+    "keepNote": "Bewaar deze e-mail, zodat u op elk gewenst moment naar uw rapport kunt terugkeren.",
     "signoff": "— Het Elwyn-team",
-    "footer": "Je ontvangt deze e-mail omdat je een rapport hebt gekocht op Elwyn."
+    "footer": "U ontvangt deze e-mail omdat u een rapport op Elwyn heeft gekocht."
   },
   "pdf": {
     "page": "Pagina {n} van {total}"

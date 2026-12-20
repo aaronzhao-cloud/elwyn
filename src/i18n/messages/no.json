@@ -129,7 +129,7 @@
       },
       {
         "q": "Kan jeg få refusjon?",
-        "a": "Hvis rapporten ikke laster inn eller noe er ødelagt, kontakt support@elwyn.app, så ordner vi det. Se vilkårssiden for detaljer."
+        "a": "Nei. Alle kjøp er endelige, og vi tilbyr ikke refusjon. Hvis rapporten ikke laster inn eller noe er ødelagt, kontakt support@elwyn.app, så ordner vi det. Se vilkårssiden for detaljer."
       }
     ],
     "ctaTitle": "Klar til å forstå deg selv litt bedre?",
@@ -142,7 +142,7 @@
     "h1": "Gratis egenvurderinger",
     "intro": "Velg en test, svar ærlig, og se resultatet ditt gratis. Hver test er et selvrefleksjonsverktøy - ingen konto, ingen abonnement, og hele rapporten er en engangsbetaling bare hvis du ønsker mer detaljer.",
     "disclaimer": "Alle tester er kun for refleksjon. De er ikke medisinske, psykologiske, økonomiske eller juridiske råd. Det planlegges en teamvurdering for små lag senere.",
-    "searchPlaceholder": "Søk etter tester…",
+    "searchPlaceholder": "Søk etter tester...",
     "searchEmpty": "Ingen tester samsvarer med søket ditt."
   },
   "testDetail": {
@@ -269,14 +269,18 @@
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): du er {phrase}{suffix}",
-      "strengthAbove": "— over det denne rollen vanligvis trenger.",
-      "strengthClose": "— nær det denne rollen vanligvis trenger.",
-      "gapLine": "{name}: rollen trenger vanligvis rundt {need}, svarene dine antyder {you}. Slik lukker du gapet: {tip}",
+      "strengthAbove": "— mer enn denne rollens typiske profil.",
+      "strengthClose": "— nær denne rollens typiske profil.",
+      "gapLine": "{name}: Denne rollens typiske profil scorer rundt {need}, mens svarene dine antyder {you}. Slik lukker du gapet: {tip}",
       "noGaps": "Ingen store blinde flekker på egenskapene denne rollen bryr seg om – fortsett å bevise det på ekte prosjekter.",
       "why": "{work} Interesseprofilen din er i samsvar med {riasecFit}% med hva folk i denne rollen liker å gjøre, og personlighetssvarene dine er {traitFit}% nær rollens typiske profil.",
       "plan1": "Start med en liten, ekte oppgave på dette feltet (3–4 timer i uken) og fullfør noe du kan vise. {watchOut}",
-      "plan2": "Arbeid med det største gapet først. {gap} Spør noen som allerede er i rollen om 20 minutter med tilbakemelding på arbeidet ditt.",
-      "plan3": "Pakk arbeidet ditt inn i en kort casestudie og legg den på CV-en eller porteføljen din. Søk på 5 roller, eller ta på deg et relatert prosjekt i din nåværende jobb."
+      "plan2": "Fortsett å bygge bevis på at du passer: spør noen som allerede er i rollen om 20 minutters tilbakemelding på arbeidet ditt.",
+      "plan3": "Pakk arbeidet ditt inn i en kort casestudie og legg den på CV-en eller porteføljen din. Søk på 5 roller, eller ta på deg et relatert prosjekt i din nåværende jobb.",
+      "summaryBalanced": "Svarene dine peker sterkest på {first} ({firstFit}% samsvar), etterfulgt av {second} ({secondFit}%) og {third} ({thirdFit}%). Andre nære roller: {others}. Svarene dine er ganske balansert på tvers av de fem personlighetstrekkene, så ingen enkelttrekk skiller seg ut ennå – betrakt disse kampene som et utgangspunkt, ikke en dom.",
+      "strengthBelow": "— under denne rollens typiske profil, som passer til arbeidet.",
+      "noStrengths": "Ingen personlighetstrekk skiller seg sterkt ut i svarene dine ennå - fordelen din her vil komme fra ferdigheter du bygger i stedet for en naturlig passform.",
+      "plan2Gap": "Arbeid med det største gapet ditt først — {name}: svarene dine antyder {you} mot en typisk {need}. {tip} Spør noen som allerede er i rollen om 20 minutters tilbakemelding på arbeidet ditt."
     },
     "traitInfo": {
       "O": {
@@ -285,7 +289,7 @@
         "tip": "velg et lite sideprosjekt i et nytt område og fullfør det."
       },
       "C": {
-        "high": "organisert, pålitelig og følger opp",
+        "high": "organisert, pålitelig og du følger opp",
         "low": "fleksibel og spontan, mindre bundet av rutine",
         "tip": "bruk en enkel ukeplan og spor tidsfrister til oppfølgingen blir automatisk."
       },
@@ -320,14 +324,14 @@
   },
   "email": {
     "subject": "Elwyn-rapporten din er klar",
-    "greeting": "Hei,",
-    "intro": "Takk for kjøpet. Den fulle rapporten din for {test} er vedlagt denne e-posten som PDF.",
-    "result": "Resultatet ditt: {result}",
-    "viewOnline": "Du kan også lese rapporten på nettet:",
+    "greeting": "hei!",
+    "intro": "Takk for kjøpet. Den fullstendige rapporten for {test} er vedlagt denne e-posten som PDF.",
+    "result": "Ditt resultat: {result}",
+    "viewOnline": "Du kan også lese rapporten din på nettet:",
     "openReport": "Åpne rapporten min",
-    "keepNote": "Ta vare på denne e-posten så du kan gå tilbake til rapporten når du vil.",
+    "keepNote": "Behold denne e-posten slik at du når som helst kan gå tilbake til rapporten.",
     "signoff": "— Elwyn-teamet",
-    "footer": "Du mottar denne e-posten fordi du kjøpte en rapport på Elwyn."
+    "footer": "Du mottar denne e-posten fordi du har kjøpt en rapport om Elwyn."
   },
   "pdf": {
     "page": "Side {n} av {total}"

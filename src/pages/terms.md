@@ -3,7 +3,7 @@ title: 'Terms of Service'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-_Last updated: December 19, 2026_
+_Last updated: December 20, 2026_
 
 By using elwyn.app you agree to these terms.
 
@@ -19,13 +19,11 @@ Elwyn provides a free career-fit test and an optional paid report. The report is
 
 ## Refunds
 
-Because the report is a digital product delivered immediately, all sales are final, except when:
+All purchases are final, and **we do not offer refunds**. The report is a digital product delivered immediately after payment.
 
-- your report does not unlock, or
-- a technical fault prevents you from reading your report, or
-- you were charged twice.
+If your report does not unlock, a technical fault prevents you from reading it, or you were charged twice, email **support@elwyn.app** within 14 days of purchase with your report link or Creem order ID. We will fix the problem so you get the report you paid for — and, where a duplicate charge or a failure on our side cannot be fixed, correct the charge.
 
-In those cases, email **support@elwyn.app** within 14 days of purchase with your report link or Creem order ID and we will fix it or refund you.
+Nothing in this section limits rights you have under mandatory consumer law in your country.
 
 ## Your report link
 
