@@ -129,7 +129,7 @@
       },
       {
         "q": "Kaphatok visszatérítést?",
-        "a": "Nem. Minden vásárlás végleges, és nem kínálunk pénzvisszafizetést. Ha a jelentés nem töltődik be, vagy valami elromlott, írjon a support@elwyn.app címre, és mi helyrehozzuk. A részletekért lásd a Feltételek oldalt."
+        "a": "Nem. Minden vásárlás végleges, és nem biztosítunk visszatérítést. Ha a jelentés nem töltődik be, vagy valami elromlott, írjon a support@elwyn.app címre, és kijavítjuk. A részletekért lásd a Feltételek oldalt."
       }
     ],
     "ctaTitle": "Készen állsz arra, hogy egy kicsit jobban megértsd magad?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Mintajelentés – Elwyn Career Fit Test",
-    "metaDescription": "Tekintse meg, hogyan néz ki egy Elwyn Career Fit teljes jelentés: a 3 legjobb szerepmeccs, miért illenek össze, erősségek, bezárandó hiányosságok és egy 90 napos cselekvési terv.",
-    "eyebrow": "Jelentésminta",
-    "title": "Így néz ki egy teljes jelentés",
-    "intro": "Ez egy igazi példa a Career Fit teljes jelentésére, amely egy mintaprofilhoz készült. A saját jelentés az Ön válaszait és a 3 legfontosabb szerepét használja fel.",
-    "notice": "Csak példaprofil. A jelentés a saját válaszaiból épül fel.",
-    "ctaTitle": "Szeretnéd látni a saját top 3 szerepedet?",
-    "ctaBtn": "Töltse ki a Career Fit tesztet ingyenesen",
-    "ctaSub": "Ingyenes eredmény körülbelül 8 perc alatt. A teljes jelentés egyszeri {price} – nincs fiók, nincs előfizetés.",
-    "sampleProfile": "Mintaprofil"
+    "metaTitle": "Minta teljes jelentés – Elwyn Career Fit Test",
+    "metaDescription": "Olvassa el az Elwyn Career Fit teljes jelentését: a pontszámok magyarázata, a 3 legjobb szerepkör, miért illik, mire kell figyelni, és egy 90 napos cselekvési terv.",
+    "eyebrow": "Minta teljes jelentés",
+    "title": "Nézd meg pontosan, mit kapsz",
+    "intro": "Teljes jelentés egy kitalált példaprofilhoz: pontszámok, 3 legjobb szerepkör, miért illik hozzád, mire figyelj, és az első 90 napod.",
+    "notice": "Példaprofil – a jelentése a saját válaszaiból épül fel.",
+    "ctaTitle": "Készen áll a saját jelentésére?",
+    "ctaBtn": "Töltse ki a Career Fit tesztet – ingyenes",
+    "ctaSub": "Ingyenes eredmény körülbelül 8 perc alatt. A teljes jelentés egy egyszeri {price}: PDF-et e-mailben kapsz közvetlenül a fizetés után, nincs fiók, nincs előfizetés.",
+    "sampleProfile": "Példa profil",
+    "guide": {
+      "glanceTitle": "Egy pillantásra",
+      "glanceBody": "A legerősebb párod az UX/UI Designer (90%), ezt követi a Teacher (82%) és a Graphic Designer (74%). Erős kreatív pályát (Artistic 85) kombinálsz az emberek iránti valódi érdeklődéssel (Social 78). Személyisége nyitott, megbízható, meleg és nyugodt a nyomás alatt – olyan kombináció, amely illeszkedik a munkához, ahol megtervez, tanít vagy magyaráz el dolgokat másoknak.",
+      "topMatchLabel": "A legerősebb párod",
+      "profileLabel": "A példaprofil",
+      "profileText": "Egy 29 éves műveleti koordinátor, aki egy kreatívabb, emberekkel szembeni szerepkörbe kíván lépni.",
+      "personalityTitle": "A személyiséged",
+      "personalityNote": "A Big Five önértékelési pontszámai, 0–100. Az érzelmi reaktivitás esetében az alacsonyabb pontszám nyugalmat jelent.",
+      "traits": {
+        "O": {
+          "read": "Kíváncsi és ötletes – élvezi az új ötleteket és a nyitott végű problémákat."
+        },
+        "C": {
+          "read": "Szervezett és megbízható – befejezheti, amit elkezdett."
+        },
+        "E": {
+          "read": "Kényelmes bemutatás a szobában és ugyanolyan boldog önálló munkavégzés."
+        },
+        "A": {
+          "read": "Meleg és együttműködő – az emberek könnyen dolgozhatnak veled."
+        },
+        "N": {
+          "read": "Állandó nyomás alatt – a határidők és a nyers visszajelzések ritkán zörgetnek meg."
+        }
+      },
+      "interestsTitle": "Az Ön érdekeit",
+      "interestsNote": "Holland kód (RIASEC), 0–100 – milyen munkát szeretsz.",
+      "interestsRead": "Az Ön holland kódja ASE – művészi, közösségi, vállalkozó szellemű. Vonzza Önt az a munka, amely lehetővé teszi, hogy dolgokat hozzon létre (85. művészi), embereket vonz be (Social 78), és teret ad a bemutatásra vagy a vezetésre (Vállalkozó 60). A gyakorlati és rutinfeladatok kevésbé vonzóak (Reális 35, Hagyományos 48).",
+      "rolesTitle": "Ahol megfelelsz – a legjobb 3",
+      "whyTitle": "Miért illik hozzád",
+      "bringTitle": "Amit hoznál",
+      "watchTitle": "Vigyázz",
+      "planTitle": "Az első 90 nap",
+      "alsoTitle": "Szintén érdemes megnézni",
+      "roles": [
+        {
+          "title": "UX / UI tervező",
+          "why": "Az UX/UI tervezés pontosan azt a keveréket jutalmazza, amivel rendelkezel: a kreatív gondolkodást, az emberek iránti érdeklődést és a türelmet a megoldás finomításához, amíg az valóban működik. Napjait azzal töltené, hogy kiderítse, hol akadnak el a felhasználók, folyamokat és képernyőket vázol, és teszteli, hogy ötletei megkönnyítik-e az életüket. Az Openness 80 segítségével élvezni fogja a zűrzavaros, korai stádiumú problémákat; a Lelkiismeretesség 70 segítségével befejezi a részleteket, ahelyett, hogy az első ötletnél megállna.",
+          "bring": [
+            "Empátia a felhasználók felé – Az Agreeableness 72 és Social 78 azt jelenti, hogy valóban szereti hallani mások véleményét.",
+            "Vizuális képzelőerő — Artistic 85: élvezi, ha az elrendezést, a színeket és a tónusokat olyanná formázhatja, ami megfelelőnek tűnik.",
+            "Állandóan a kritika alatt – Érzelmi reaktivitás 36: a tervezési vélemények nyersek lehetnek, és ritkán veszi személyesen."
+          ],
+          "watch": [
+            "A tervezési döntéseket bizonyítékokkal (felhasználói idézetek, teszteredmények) védje meg, ne ízléssel – a nagy nyitottság olyan okos ötletek felé terelheti, amelyeket a felhasználók még nem értenek.",
+            "Lehet, hogy túlságosan kedves a visszajelzésben: kérdezd meg, hogy \"mi zavarta meg pontosan?\" ahelyett, hogy csendesen elsimítaná a dolgokat."
+          ],
+          "plan": [
+            {
+              "title": "1. hónap – Vedd szét a dolgokat",
+              "text": "Válasszon ki két naponta használt alkalmazást, és mindegyikről írjon egy oldalas lebontást: mit próbál a felhasználó, hol válik zavaróvá, és egy változtatást, amelyet javasolna. Heti körülbelül 3-4 órát. Fejezze be egy képernyőből álló Figma drótvázzal."
+            },
+            {
+              "title": "2. hónap – Teszteljen valódi emberekkel",
+              "text": "Tervezz újra egy képernyőt a lebontásból, és mutasd meg három technikán kívüli embernek. Kérjen meg mindenkit egy feladat elvégzésére, miközben nézi. Javítsa ki a két legrosszabb botlási pontot, és őrizze meg előtte/utána képernyőképeket."
+            },
+            {
+              "title": "3. hónap – A bizonyíték közzététele",
+              "text": "Változtassa a projektet egy kétoldalas esettanulmányba: a probléma, amit próbált, amit a felhasználók mondtak, az utolsó képernyők. Tedd fel a LinkedInre vagy egy egyszerű portfólióra, kérj 10 tervezőtől 20 perc visszajelzést, és jelentkezz 5 junior vagy szerződéses pozícióra."
+            }
+          ]
+        },
+        {
+          "title": "tanár",
+          "why": "A tanítás ugyanazokat az erősségeket használja más szemszögből. Az Artistic 85 segít abban, hogy az ötletek világosak és emlékezetesek legyenek, a Social 78 azt jelenti, hogy élvezi a pillanatot, amikor valaki végre megkapja, a Conscientiousness 70 pedig lehetővé teszi, hogy megtervezze az órákat, és továbbra is felkészülten jelenjen meg. Az érzelmi reaktivitás 36 többet számít, mint amilyennek hangzik: az osztálytermek kiszámíthatatlanok, és szilárdan maradsz, ha az óra oldalra megy.",
+          "bring": [
+            "Ragaszkodóvá teszed az ötleteket – az Artistic 85 segít elmagyarázni egy fogalmat történeten, példán vagy képen keresztül, ahelyett, hogy elmesélnéd.",
+            "Élvezed az emberek fejlődését – Social 78: a villanykörte pillanata az, amit kifizetődőnek találsz, nem csak magát a témát.",
+            "Megbízható felkészülés – A Lelkiismeretesség 70 azt jelenti, hogy az óravázlatok, a jelölések és a határidők elkészültek."
+          ],
+          "watch": [
+            "A tanítás sok ismétlést és tantermi irányítást igényel, ami lassúnak tűnhet, ha az Openness 80 újdonságot keres – nézzen meg egy valós órát, mielőtt döntene.",
+            "Az Ön egyetértése 72 eleinte kényelmetlenné teheti a nehéz beszélgetéseket a tanulókkal vagy a szülőkkel: gyakorolja kedvesen a világos szavakat."
+          ],
+          "plan": [
+            {
+              "title": "1. hónap – Próbálja ki, mielőtt elkötelezi magát",
+              "text": "Állítson be egy tanárt egy napra, vagy önkéntesként tartson egy leckét egy helyi kódolóklubban, nyelviskolában vagy közösségi központban. Írd le, mit élveztél, és mi az, ami kimerített."
+            },
+            {
+              "title": "2. hónap – Tanítson meg egy rövid kurzust",
+              "text": "Futtasson egy 3 alkalomból álló mini tanfolyamot (online vagy személyesen) valami jól ismert tárgyon, 4–8 fő számára. Kérdezz meg minden résztvevőtől egy dolgot, ami működött, és egyet, ami nem."
+            },
+            {
+              "title": "3. hónap – Ellenőrizze az útvonalat",
+              "text": "Hasonlítsa össze a tanítás helyi követelményeit (képesítés, jogosítvány, portfólió), és beszéljen két dolgozó tanárral. Jelentkezzen egy asszisztensre, oktatóra vagy oktatói szerepkörre az illeszkedés teszteléséhez."
+            }
+          ]
+        },
+        {
+          "title": "Grafikus tervező",
+          "why": "A grafikai tervezés a legjobban a kézművességre összpontosító a három közül: a rövidnadrágok elrendezésekké, márkaidentitásokká, közösségi kampányokká és látványelemekké alakíthatók. Az Artistic 85 a motor – anélkül, hogy felszólítanák, észreveszi a tipográfiát, a színeket és az egyensúlyt. A Your Social 78 és a Agreeableness 72 segít meghallgatni, hogy az ügyfélnek valójában mire van szüksége, ahelyett, hogy csak magának tervezne, a Conscientiousness 70 pedig azt jelenti, hogy időben kézbesítheti a fájlokat, és kezelheti a revíziókat.",
+          "bring": [
+            "Erős szem — Artistic 85: a szín, a típus és a kompozíció olyan dolgok, amelyekre természetesen odafigyel.",
+            "Client-sense — Social 78 és Agreeableness 72 megkönnyíti, hogy meghalljuk a valódi célt egy rövid leírás mögött.",
+            "A határidők betartása – A Conscientiousness 70 rendben tartja a verziófájlokat, és elvégzi a munkát."
+          ],
+          "watch": [
+            "A munka gyakran vizuális ismétlés (átméretezés, variációk, exportálás) – ha az Openness 80 minden héten új problémákra vágyik, célozzon stúdiókat vagy házon belüli márkacsapatokat, ne pedig produkciós ügynökségeket.",
+            "A felülvizsgálatok személyesnek tűnhetnek: használja a nyugalmát (Érzelmi reaktivitás 36), hogy megkérdezze, melyik változtatás a legfontosabb, ahelyett, hogy mindent újra csinálna."
+          ],
+          "plan": [
+            {
+              "title": "1. hónap – Építs újjá három valódi dolgot",
+              "text": "Válasszon három valódi márkát vagy posztert, amelyet gyengének tart, és mindegyiket tervezze újra. Írjon darabonként két mondatot, magyarázza el a célt és a választott döntést."
+            },
+            {
+              "title": "2. hónap – Építsen fel egy kis vizuális rendszert",
+              "text": "Hozzon létre egy egyszerű márkakészletet egy kitalált kávézóhoz vagy mellékprojekthez: logó, színpaletta, tipográfia és három közösségi bejegyzés. Mutasd meg öt embernek, és kérdezd meg, melyik darab érzi a leggyengébbnek."
+            },
+            {
+              "title": "3. hónap – Lépjen az ügyfelek elé",
+              "text": "Tedd közzé hat legjobb darabodat a Behance-en vagy egy tiszta portfólióoldalon. Ajánljon fel egy kis fizetett vagy pro-bono állást egy helyi vállalkozásnak, majd kérjen írásbeli ajánlást, és jelentkezzen 5 junior tervezői szerepkörre."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Hogyan kell olvasni ezt a jelentést",
+      "howBody": "A pontszámok a saját válaszaiból származnak – preferenciákat írnak le, nem korlátokat. A magas egyezés azt jelenti, hogy a munka általában megfelel a profilodnak megfelelő embereknek; ez nem a siker ígérete vagy a tanulnivalók ítélete. A jelentés segítségével válassza ki, hogy mit teszteljen először a valós világban, majd hagyja, hogy a valódi tapasztalat döntsön.",
+      "disclaimer": "Ez a jelentés egy önreflexiós eszköz, amely saját válaszaiból épül fel. Ez nem pszichológiai diagnózis, és a mérkőzés pontszáma nem a munka sikerének ígérete."
+    }
   },
   "email": {
     "subject": "Elwyn-jelentésed készen áll",

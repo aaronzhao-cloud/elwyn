@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Sample Report — Elwyn Career Fit Test",
-    "metaDescription": "See what an Elwyn Career Fit full report looks like: top 3 role matches, why they fit, strengths, gaps to close and a 90-day action plan.",
-    "eyebrow": "Sample report",
-    "title": "What a full report looks like",
-    "intro": "This is a real example of the Career Fit full report, generated for a sample profile. Your own report uses your answers and your top 3 roles.",
-    "notice": "Example profile only. Your report is built from your own answers.",
-    "ctaTitle": "Want to see your own top 3 roles?",
-    "ctaBtn": "Take the Career Fit test free",
-    "ctaSub": "Free result in about 8 minutes. Full report is a one-time {price} — no account, no subscription.",
-    "sampleProfile": "Sample profile"
+    "metaTitle": "Sample Full Report — Elwyn Career Fit Test",
+    "metaDescription": "Read a complete sample Elwyn Career Fit full report: your scores explained, your top 3 roles, why they fit, what to watch for and a 90-day action plan.",
+    "eyebrow": "Sample full report",
+    "title": "See exactly what you get",
+    "intro": "A complete full report for a fictional example profile: scores, top 3 roles, why they fit you, what to watch for, and your first 90 days.",
+    "notice": "Example profile — your report is built from your own answers.",
+    "ctaTitle": "Ready for your own report?",
+    "ctaBtn": "Take the Career Fit test — free",
+    "ctaSub": "Free result in about 8 minutes. The full report is a one-time {price}: PDF emailed to you right after checkout, no account, no subscription.",
+    "sampleProfile": "Example profile",
+    "guide": {
+      "glanceTitle": "At a glance",
+      "glanceBody": "Your strongest match is UX / UI Designer (90%), followed by Teacher (82%) and Graphic Designer (74%). You combine a strong creative streak (Artistic 85) with a real interest in people (Social 78). Your personality is open, dependable, warm and calm under pressure — a combination that fits work where you design, teach or explain things to other people.",
+      "topMatchLabel": "Your strongest match",
+      "profileLabel": "The example profile",
+      "profileText": "A 29-year-old operations coordinator exploring a move into a more creative, people-facing role.",
+      "personalityTitle": "Your personality",
+      "personalityNote": "Big Five self-report scores, 0–100. For Emotional reactivity a lower score means calmer.",
+      "traits": {
+        "O": {
+          "read": "Curious and imaginative — you enjoy new ideas and open-ended problems."
+        },
+        "C": {
+          "read": "Organised and dependable — you finish what you start."
+        },
+        "E": {
+          "read": "Comfortable presenting to a room and equally happy working on your own."
+        },
+        "A": {
+          "read": "Warm and cooperative — people find you easy to work with."
+        },
+        "N": {
+          "read": "Steady under pressure — deadlines and blunt feedback rarely rattle you."
+        }
+      },
+      "interestsTitle": "Your interests",
+      "interestsNote": "Holland code (RIASEC), 0–100 — what kind of work you enjoy.",
+      "interestsRead": "Your Holland code is ASE — Artistic, Social, Enterprising. You are drawn to work that lets you create things (Artistic 85), involves people (Social 78) and gives you room to pitch or lead (Enterprising 60). Hands-on and routine tasks appeal less (Realistic 35, Conventional 48).",
+      "rolesTitle": "Where you fit — your top 3",
+      "whyTitle": "Why it fits you",
+      "bringTitle": "What you'd bring",
+      "watchTitle": "Watch out for",
+      "planTitle": "Your first 90 days",
+      "alsoTitle": "Also worth a look",
+      "roles": [
+        {
+          "title": "UX / UI Designer",
+          "why": "UX / UI design rewards exactly the mix you have: creative thinking, interest in people, and the patience to refine a solution until it actually works. You would spend your days finding out where users get stuck, sketching flows and screens, and testing whether your ideas make their life easier. With Openness 80 you will enjoy the messy, early-stage problems; with Conscientiousness 70 you will finish the details instead of stopping at the first idea.",
+          "bring": [
+            "Empathy for users — Agreeableness 72 and Social 78 mean you genuinely like hearing how other people think.",
+            "Visual imagination — Artistic 85: you enjoy shaping layout, colour and tone into something that feels right.",
+            "Steady under critique — Emotional reactivity 36: design reviews can be blunt, and you rarely take it personally."
+          ],
+          "watch": [
+            "Defend design decisions with evidence (user quotes, test results), not taste — high Openness can pull you toward clever ideas users don't understand yet.",
+            "You may be too agreeable in feedback: ask \"what exactly confused you?\" instead of quietly smoothing things over."
+          ],
+          "plan": [
+            {
+              "title": "Month 1 — Take things apart",
+              "text": "Pick two apps you use daily and write a one-page teardown of each: what the user is trying to do, where it gets confusing, and one change you'd propose. About 3–4 hours a week. Finish with a Figma wireframe of one screen."
+            },
+            {
+              "title": "Month 2 — Test with real people",
+              "text": "Redesign one screen from your teardown and show it to three people outside tech. Ask each to complete one task while you watch. Fix the two worst stumbling points and keep before/after screenshots."
+            },
+            {
+              "title": "Month 3 — Publish proof",
+              "text": "Turn the project into a two-page case study: the problem, what you tried, what users said, final screens. Put it on LinkedIn or a simple portfolio, ask 10 designers for 20 minutes of feedback, and apply to 5 junior or contract roles."
+            }
+          ]
+        },
+        {
+          "title": "Teacher",
+          "why": "Teaching uses the same strengths from a different angle. Artistic 85 helps you make ideas clear and memorable, Social 78 means you enjoy the moment someone finally gets it, and Conscientiousness 70 lets you plan lessons and still turn up prepared. Emotional reactivity 36 matters more than it sounds: classrooms are unpredictable, and you stay steady when a lesson goes sideways.",
+          "bring": [
+            "You make ideas stick — Artistic 85 helps you explain a concept through story, example or picture instead of just telling it.",
+            "You enjoy people's progress — Social 78: the lightbulb moment is what you find rewarding, not only the subject itself.",
+            "Reliable preparation — Conscientiousness 70 means lesson plans, marking and deadlines get done."
+          ],
+          "watch": [
+            "Teaching involves a lot of repetition and classroom management, which can feel slow if your Openness 80 is looking for novelty — watch a real class before deciding.",
+            "Your Agreeableness 72 may make difficult conversations with students or parents uncomfortable at first: practise saying the clear thing kindly."
+          ],
+          "plan": [
+            {
+              "title": "Month 1 — Try it before you commit",
+              "text": "Shadow a teacher for a day or volunteer to teach one lesson at a local coding club, language school or community centre. Write down what you enjoyed and what drained you."
+            },
+            {
+              "title": "Month 2 — Teach one short course",
+              "text": "Run a 3-session mini course (online or in person) on something you know well, for 4–8 people. Ask every participant for one thing that worked and one that didn't."
+            },
+            {
+              "title": "Month 3 — Check the route",
+              "text": "Compare the local requirements for teaching (qualification, licence, portfolio) and speak to two working teachers. Apply to one assistant, tutor or training role to test the fit."
+            }
+          ]
+        },
+        {
+          "title": "Graphic Designer",
+          "why": "Graphic design is the most craft-focused of your top three: turning briefs into layouts, brand identities, social campaigns and visuals. Artistic 85 is the engine — you notice typography, colour and balance without being told to. Your Social 78 and Agreeableness 72 help you listen to what a client actually needs rather than designing only for yourself, and Conscientiousness 70 means you can deliver files on time and handle revisions.",
+          "bring": [
+            "A strong eye — Artistic 85: colour, type and composition are things you naturally pay attention to.",
+            "Client-sense — Social 78 and Agreeableness 72 make it easier to hear the real goal behind a brief.",
+            "Deadline discipline — Conscientiousness 70 keeps version files tidy and gets work delivered."
+          ],
+          "watch": [
+            "The work is often visual repetition (resizing, variations, exports) — if your Openness 80 craves new problems every week, aim for studios or in-house brand teams rather than production agencies.",
+            "Revisions can feel personal: use your calm (Emotional reactivity 36) to ask which single change matters most instead of redoing everything."
+          ],
+          "plan": [
+            {
+              "title": "Month 1 — Rebuild three real things",
+              "text": "Choose three real brands or posters you think are weak and redesign each one. Write two sentences per piece explaining the goal and the choice you made."
+            },
+            {
+              "title": "Month 2 — Build a small visual system",
+              "text": "Create a simple brand kit for a fictional café or side project: logo, colour palette, typography and three social posts. Show it to five people and ask which piece feels weakest."
+            },
+            {
+              "title": "Month 3 — Get in front of clients",
+              "text": "Post your six best pieces on Behance or a clean portfolio page. Offer one small paid or pro-bono job to a local business, then ask for a written testimonial and apply to 5 junior design roles."
+            }
+          ]
+        }
+      ],
+      "howTitle": "How to read this report",
+      "howBody": "Scores come from your own answers — they describe preferences, not limits. A high match means the work tends to suit people with your profile; it is not a promise of success or a verdict on what you can learn. Use the report to choose what to test first in the real world, then let real experience decide.",
+      "disclaimer": "This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success."
+    }
   },
   "email": {
     "subject": "Your Elwyn report is ready",

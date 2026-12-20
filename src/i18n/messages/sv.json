@@ -129,7 +129,7 @@
       },
       {
         "q": "Kan jag få en återbetalning?",
-        "a": "Nej. Alla köp är slutgiltiga och vi erbjuder inga återbetalningar. Om rapporten inte laddas eller något är trasigt, kontakta support@elwyn.app så fixar vi det. Se sidan Villkor för detaljer."
+        "a": "Nej. Alla köp är slutgiltiga och vi erbjuder inga återbetalningar. Om rapporten inte laddas eller något är trasigt, kontakta support@elwyn.app så fixar vi det. Se sidan med villkor för mer information."
       }
     ],
     "ctaTitle": "Är du redo att förstå dig själv lite bättre?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Exempelrapport — Elwyn Career Fit Test",
-    "metaDescription": "Se hur en fullständig rapport från Elwyn Career Fit ser ut: topp 3 rollmatchningar, varför de passar, styrkor, luckor att täppa till och en 90-dagars handlingsplan.",
-    "eyebrow": "Provrapport",
-    "title": "Hur en fullständig rapport ser ut",
-    "intro": "Det här är ett verkligt exempel på Career Fit-rapporten, genererad för en exempelprofil. Din egen rapport använder dina svar och dina topp 3 roller.",
-    "notice": "Endast exempelprofil. Din rapport är byggd utifrån dina egna svar.",
-    "ctaTitle": "Vill du se dina egna topp 3 roller?",
-    "ctaBtn": "Gör Career Fit-testet gratis",
-    "ctaSub": "Fritt resultat på ca 8 minuter. Hela rapporten är en engångsrapport {price} — inget konto, ingen prenumeration.",
-    "sampleProfile": "Exempel på profil"
+    "metaTitle": "Exempel på fullständig rapport — Elwyn Career Fit Test",
+    "metaDescription": "Läs ett komplett exempel på Elwyn Career Fit-rapporten: dina poäng förklaras, dina tre bästa roller, varför de passar, vad du ska titta efter och en 90-dagars handlingsplan.",
+    "eyebrow": "Exempel på fullständig rapport",
+    "title": "Se exakt vad du får",
+    "intro": "En komplett fullständig rapport för en fiktiv exempelprofil: poäng, topp 3 roller, varför de passar dig, vad du ska titta efter och dina första 90 dagar.",
+    "notice": "Exempelprofil — din rapport är byggd från dina egna svar.",
+    "ctaTitle": "Redo för din egen rapport?",
+    "ctaBtn": "Gör Career Fit-testet – gratis",
+    "ctaSub": "Fritt resultat på ca 8 minuter. Den fullständiga rapporten är en engångsrapport {price}: PDF skickas till dig direkt efter kassan, inget konto, ingen prenumeration.",
+    "sampleProfile": "Exempelprofil",
+    "guide": {
+      "glanceTitle": "Med en blick",
+      "glanceBody": "Din starkaste match är UX / UI Designer (90 %), följt av lärare (82 %) och grafisk designer (74 %). Du kombinerar en stark kreativ streak (konstnärlig 85) med ett verkligt intresse för människor (Social 78). Din personlighet är öppen, pålitlig, varm och lugn under press - en kombination som passar arbete där du designar, lär ut eller förklarar saker för andra människor.",
+      "topMatchLabel": "Din starkaste match",
+      "profileLabel": "Exempelprofilen",
+      "profileText": "En 29-årig verksamhetskoordinator som utforskar en övergång till en mer kreativ roll som möter människor.",
+      "personalityTitle": "Din personlighet",
+      "personalityNote": "Big Five självrapporteringspoäng, 0–100. För emotionell reaktivitet betyder lägre poäng lugnare.",
+      "traits": {
+        "O": {
+          "read": "Nyfiken och fantasifull — du tycker om nya idéer och öppna problem."
+        },
+        "C": {
+          "read": "Organiserad och pålitlig – du avslutar det du börjar."
+        },
+        "E": {
+          "read": "Bekväm att presentera för ett rum och lika gärna arbeta på egen hand."
+        },
+        "A": {
+          "read": "Varm och samarbetsvillig – människor tycker att du är lätt att arbeta med."
+        },
+        "N": {
+          "read": "Stadig under press – deadlines och trubbig feedback skramlar dig sällan."
+        }
+      },
+      "interestsTitle": "Dina intressen",
+      "interestsNote": "Holland-kod (RIASEC), 0–100 — vilken typ av arbete du tycker om.",
+      "interestsRead": "Din Holland-kod är ASE — Konstnärlig, social, företagsam. Du dras till arbete som låter dig skapa saker (Konstnärlig 85), involverar människor (Social 78) och ger dig utrymme att pitcha eller leda (Enterprising 60). Hands-on och rutinuppgifter tilltalar mindre (Realistic 35, Conventional 48).",
+      "rolesTitle": "Där du passar – din topp 3",
+      "whyTitle": "Varför det passar dig",
+      "bringTitle": "Vad du skulle ta med",
+      "watchTitle": "Se upp för",
+      "planTitle": "Dina första 90 dagar",
+      "alsoTitle": "Också värt en titt",
+      "roles": [
+        {
+          "title": "UX / UI Designer",
+          "why": "UX/UI-design belönar exakt den mix du har: kreativt tänkande, intresse för människor och tålamodet att förfina en lösning tills den faktiskt fungerar. Du skulle ägna dina dagar åt att ta reda på var användare fastnar, skissa flöden och skärmar och testa om dina idéer underlättar deras liv. Med Openness 80 kommer du att njuta av de stökiga problemen i tidiga skeden; med Conscientiousness 70 kommer du att avsluta detaljerna istället för att stanna vid den första idén.",
+          "bring": [
+            "Empati för användare — Agreeableness 72 och Social 78 betyder att du verkligen gillar att höra hur andra tänker.",
+            "Visuell fantasi — Artistic 85: du tycker om att forma layout, färg och ton till något som känns rätt.",
+            "Stadig under kritik — Emotionell reaktivitet 36: designrecensioner kan vara raka, och du tar det sällan personligt."
+          ],
+          "watch": [
+            "Försvara designbeslut med bevis (användarcitat, testresultat), inte smak – hög Öppenhet kan dra dig mot smarta idéer som användare inte förstår ännu.",
+            "Du kanske är för trevlig i feedback: fråga \"vad förvirrade dig egentligen?\" istället för att tyst jämna ut saker."
+          ],
+          "plan": [
+            {
+              "title": "Månad 1 - Ta isär saker",
+              "text": "Välj två appar som du använder dagligen och skriv ned en sida av var och en: vad användaren försöker göra, var det blir förvirrande och en ändring du skulle föreslå. Ca 3-4 timmar i veckan. Avsluta med en Figma wireframe av en skärm."
+            },
+            {
+              "title": "Månad 2 — Testa med riktiga människor",
+              "text": "Designa om en skärm från din rivning och visa den för tre personer utanför tekniken. Be var och en att slutföra en uppgift medan du tittar. Fixa de två värsta snubbelpunkterna och behåll före/efter skärmdumpar."
+            },
+            {
+              "title": "Månad 3 — Publicera bevis",
+              "text": "Förvandla projektet till en tvåsidig fallstudie: problemet, vad du försökte, vad användarna sa, sista skärmbilder. Lägg den på LinkedIn eller en enkel portfolio, be 10 designers om 20 minuters feedback och ansök till 5 junior- eller kontraktsroller."
+            }
+          ]
+        },
+        {
+          "title": "Lärare",
+          "why": "Undervisningen använder samma styrkor från en annan vinkel. Artistic 85 hjälper dig att göra idéer tydliga och minnesvärda, Social 78 betyder att du njuter av ögonblicket som någon äntligen får det, och Conscientiousness 70 låter dig planera lektioner och ändå dyka upp förberedd. Emotionell reaktivitet 36 betyder mer än det låter: klassrummen är oförutsägbara och du håller dig stadig när en lektion går åt sidan.",
+          "bring": [
+            "Du får idéer att fästa — Artistic 85 hjälper dig att förklara ett koncept genom berättelse, exempel eller bild istället för att bara berätta det.",
+            "Du njuter av människors framsteg — Social 78: glödlampsögonblicket är vad du tycker är givande, inte bara själva ämnet.",
+            "Pålitlig förberedelse — Samvetsgrannhet 70 innebär att lektionsplaneringar, märkning och deadlines blir gjorda."
+          ],
+          "watch": [
+            "Undervisning involverar mycket upprepning och klassrumsledning, vilket kan kännas långsamt om din Openness 80 letar efter nyhet — titta på en riktig klass innan du bestämmer dig.",
+            "Din Agreeableness 72 kan göra svåra samtal med elever eller föräldrar obekväma i början: träna på att säga det tydliga vänligt."
+          ],
+          "plan": [
+            {
+              "title": "Månad 1 – Prova innan du binder dig",
+              "text": "Skugga en lärare för en dag eller anmäl dig som volontär för att undervisa en lektion på en lokal kodningsklubb, språkskola eller samhällscenter. Skriv ner vad du tyckte om och vad som dränerade dig."
+            },
+            {
+              "title": "Månad 2 — Undervisa en kort kurs",
+              "text": "Kör en 3-sessions minikurs (online eller personligen) om något du kan väl, för 4–8 personer. Fråga alla deltagare om en sak som fungerade och en som inte gjorde det."
+            },
+            {
+              "title": "Månad 3 — Kontrollera rutten",
+              "text": "Jämför de lokala kraven för undervisning (behörighet, licens, portfolio) och prata med två arbetande lärare. Ansök till en assistent-, handledare- eller utbildningsroll för att testa passformen."
+            }
+          ]
+        },
+        {
+          "title": "Grafisk formgivare",
+          "why": "Grafisk design är den mest hantverksfokuserade av dina topp tre: förvandla trosor till layouter, varumärkesidentiteter, sociala kampanjer och visuella effekter. Artistic 85 är motorn — du märker typografi, färg och balans utan att bli tillsagd. Your Social 78 och Agreeableness 72 hjälper dig att lyssna på vad en klient faktiskt behöver snarare än att bara designa för dig själv, och Conscientiousness 70 betyder att du kan leverera filer i tid och hantera revisioner.",
+          "bring": [
+            "Ett starkt öga — Konstnärlig 85: färg, typ och komposition är saker du naturligt uppmärksammar.",
+            "Client-sense — Social 78 och Agreeableness 72 gör det lättare att höra det verkliga målet bakom en brief.",
+            "Deadline disciplin — Conscientiousness 70 håller versionsfiler snyggt och får arbete levererat."
+          ],
+          "watch": [
+            "Arbetet är ofta visuell upprepning (storleksändring, variationer, export) — om din Openness 80 längtar efter nya problem varje vecka, sikta på studior eller interna varumärkesteam snarare än produktionsbyråer.",
+            "Revideringar kan kännas personliga: använd ditt lugn (Emotionell reaktivitet 36) för att fråga vilken enstaka förändring som är viktigast istället för att göra om allt."
+          ],
+          "plan": [
+            {
+              "title": "Månad 1 — Bygg om tre riktiga saker",
+              "text": "Välj tre riktiga märken eller affischer som du tycker är svaga och designa om var och en. Skriv två meningar per del som förklarar målet och valet du gjorde."
+            },
+            {
+              "title": "Månad 2 — Bygg ett litet visuellt system",
+              "text": "Skapa ett enkelt varumärkespaket för ett fiktivt café eller sidoprojekt: logotyp, färgpalett, typografi och tre sociala inlägg. Visa den för fem personer och fråga vilken bit som känns svagast."
+            },
+            {
+              "title": "Månad 3 — Kom framför kunderna",
+              "text": "Lägg upp dina sex bästa stycken på Behance eller en ren portföljsida. Erbjud ett litet betalt eller pro-bono-jobb till ett lokalt företag, be sedan om ett skriftligt omdöme och ansök till 5 juniordesignroller."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Hur man läser denna rapport",
+      "howBody": "Poäng kommer från dina egna svar - de beskriver preferenser, inte gränser. En hög matchning betyder att arbetet tenderar att passa personer med din profil; det är inte ett löfte om framgång eller ett omdöme om vad du kan lära dig. Använd rapporten för att välja vad som ska testas först i den verkliga världen och låt sedan den verkliga erfarenheten avgöra.",
+      "disclaimer": "Denna rapport är ett verktyg för självreflektion byggt utifrån dina egna svar. Det är inte en psykologisk diagnos, och en matchpoäng är inte ett löfte om framgång på jobbet."
+    }
   },
   "email": {
     "subject": "Din Elwyn-rapport är klar",

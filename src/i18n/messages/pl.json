@@ -129,7 +129,7 @@
       },
       {
         "q": "Czy mogę otrzymać zwrot pieniędzy?",
-        "a": "Nie. Wszystkie zakupy są ostateczne i nie oferujemy zwrotów. Jeśli raport się nie ładuje lub coś jest uszkodzone, napisz na adres support@elwyn.app, a my to naprawimy. Szczegóły na stronie Warunków."
+        "a": "Nie. Wszystkie zakupy są ostateczne i nie oferujemy zwrotów pieniędzy. Jeśli raport się nie ładuje lub coś jest uszkodzone, napisz na adres support@elwyn.app, a my to naprawimy. Aby uzyskać szczegółowe informacje, zobacz stronę Warunki."
       }
     ],
     "ctaTitle": "Gotowy, aby zrozumieć siebie trochę lepiej?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Przykładowy raport — Test dopasowania kariery Elwyn",
-    "metaDescription": "Zobacz, jak wygląda pełny raport Elwyn Career Fit: 3 najlepsze dopasowania ról, dlaczego pasują, mocne strony, luki do uzupełnienia i 90-dniowy plan działania.",
-    "eyebrow": "Przykładowy raport",
-    "title": "Jak wygląda pełny raport",
-    "intro": "To jest prawdziwy przykład pełnego raportu Career Fit, wygenerowanego dla przykładowego profilu. Twój własny raport wykorzystuje Twoje odpowiedzi i 3 najważniejsze role.",
-    "notice": "Tylko przykładowy profil. Twój raport składa się z Twoich własnych odpowiedzi.",
-    "ctaTitle": "Chcesz zobaczyć swoje 3 najlepsze role?",
-    "ctaBtn": "Weź udział w bezpłatnym teście Career Fit",
-    "ctaSub": "Bezpłatny wynik w ciągu około 8 minut. Pełny raport to jednorazowy {price} — bez konta, bez subskrypcji.",
-    "sampleProfile": "Przykładowy profil"
+    "metaTitle": "Przykładowy pełny raport — Test dopasowania kariery Elwyn",
+    "metaDescription": "Przeczytaj przykładowy pełny raport Elwyn Career Fit: objaśnienie wyników, 3 najważniejsze role, dlaczego pasują, na co zwrócić uwagę i 90-dniowy plan działania.",
+    "eyebrow": "Przykładowy pełny raport",
+    "title": "Zobacz dokładnie, co otrzymasz",
+    "intro": "Kompletny, pełny raport dla fikcyjnego przykładowego profilu: wyniki, 3 najlepsze role, dlaczego pasują do Ciebie, na co zwrócić uwagę i Twoje pierwsze 90 dni.",
+    "notice": "Przykładowy profil — Twój raport jest zbudowany na podstawie Twoich własnych odpowiedzi.",
+    "ctaTitle": "Gotowy na własny raport?",
+    "ctaBtn": "Weź udział w teście Career Fit — bezpłatnie",
+    "ctaSub": "Bezpłatny wynik w ciągu około 8 minut. Pełny raport to jednorazowy {price}: plik PDF wysyłany do Ciebie e-mailem zaraz po dokonaniu płatności, bez konta i bez subskrypcji.",
+    "sampleProfile": "Przykładowy profil",
+    "guide": {
+      "glanceTitle": "W skrócie",
+      "glanceBody": "Twój najsilniejszy odpowiednik to Projektant UX / UI (90%), następnie Nauczyciel (82%) i Projektant graficzny (74%). Łączysz silną pasję twórczą (Artystyczny 85) z prawdziwym zainteresowaniem ludźmi (Społeczny 78). Twoja osobowość jest otwarta, niezawodna, ciepła i spokojna pod presją – połączenie, które pasuje do pracy, w której projektujesz, uczysz lub wyjaśniasz różne rzeczy innym osobom.",
+      "topMatchLabel": "Twój najsilniejszy mecz",
+      "profileLabel": "Przykładowy profil",
+      "profileText": "29-letnia koordynatorka operacyjna rozważająca możliwość przejścia na bardziej kreatywną rolę skierowaną do ludzi.",
+      "personalityTitle": "Twoja osobowość",
+      "personalityNote": "Wyniki samoopisu Wielkiej Piątki, 0–100. W przypadku reaktywności emocjonalnej niższy wynik oznacza spokój.",
+      "traits": {
+        "O": {
+          "read": "Ciekawy i pełen wyobraźni — lubisz nowe pomysły i otwarte problemy."
+        },
+        "C": {
+          "read": "Zorganizowany i niezawodny — kończysz to, co zacząłeś."
+        },
+        "E": {
+          "read": "Wygodna prezentacja w pomieszczeniu i równie przyjemna praca na własną rękę."
+        },
+        "A": {
+          "read": "Ciepły i chętny do współpracy — ludzie uważają, że łatwo się z Tobą współpracuje."
+        },
+        "N": {
+          "read": "Bądź pod presją — terminy i bezpośrednie informacje zwrotne rzadko Cię denerwują."
+        }
+      },
+      "interestsTitle": "Twoje zainteresowania",
+      "interestsNote": "Kod Holland (RIASEC), 0–100 — jaki rodzaj pracy lubisz.",
+      "interestsRead": "Twój kod Holland to ASE — artystyczny, społeczny, przedsiębiorczy. Pociąga Cię praca, która pozwala tworzyć rzeczy (Artystyczny 85), angażuje ludzi (Społeczność 78) i daje Ci przestrzeń do przedstawiania propozycji lub przewodzenia (Przedsiębiorczy 60). Zadania praktyczne i rutynowe są mniej atrakcyjne (Realistyczny 35, Konwencjonalny 48).",
+      "rolesTitle": "Gdzie pasujesz — Twoje top 3",
+      "whyTitle": "Dlaczego ci pasuje",
+      "bringTitle": "Co byś przyniósł",
+      "watchTitle": "Uważaj na",
+      "planTitle": "Twoje pierwsze 90 dni",
+      "alsoTitle": "Warto też zajrzeć",
+      "roles": [
+        {
+          "title": "Projektant UX/UI",
+          "why": "Projektowanie UX/UI nagradza dokładnie to, co masz: kreatywne myślenie, zainteresowanie ludźmi i cierpliwość w udoskonalaniu rozwiązania, aż faktycznie zadziała. Spędzałbyś całe dnie, sprawdzając, gdzie utknęli użytkownicy, szkicując przepływy i ekrany oraz testując, czy Twoje pomysły ułatwiają im życie. Dzięki Openness 80 będziesz cieszyć się chaotycznymi problemami na wczesnym etapie; z Sumiennością 70 dokończysz szczegóły, zamiast zatrzymywać się na pierwszym pomyśle.",
+          "bring": [
+            "Empatia dla użytkowników — Ugodowość 72 i Społeczność 78 oznaczają, że naprawdę lubisz słuchać, co myślą inni ludzie.",
+            "Wyobraźnia wizualna — Artystyczna 85: lubisz kształtować układ, kolor i ton w coś, co wydaje się właściwe.",
+            "Stały pod wpływem krytyki — Reaktywność emocjonalna 36: recenzje projektów mogą być bezceremonialne i rzadko bierzesz je do siebie."
+          ],
+          "watch": [
+            "Broń decyzji projektowych za pomocą dowodów (cytaty użytkowników, wyniki testów), a nie smaku — wysoka otwartość może pociągnąć Cię w stronę sprytnych pomysłów, których użytkownicy jeszcze nie rozumieją.",
+            "Możesz być zbyt ugodowy w udzielaniu informacji zwrotnych: zapytaj „co dokładnie Cię zmyliło?” zamiast po cichu załagodzić sytuację."
+          ],
+          "plan": [
+            {
+              "title": "Miesiąc 1 — Rozłóż wszystko na części",
+              "text": "Wybierz dwie aplikacje, których używasz codziennie i napisz jednostronicowy opis każdej z nich: co użytkownik próbuje zrobić, gdzie staje się to mylące i jedną zmianę, którą proponujesz. Około 3-4 godzin tygodniowo. Zakończ modelem szkieletowym Figma składającym się z jednego ekranu."
+            },
+            {
+              "title": "Miesiąc 2 — Testuj z prawdziwymi ludźmi",
+              "text": "Przeprojektuj jeden ekran z rozbiórki i pokaż go trzem osobom spoza branży technologicznej. Podczas oglądania poproś każdego o wykonanie jednego zadania. Napraw dwa najgorsze punkty potknięcia i zachowaj zrzuty ekranu przed/po."
+            },
+            {
+              "title": "Miesiąc 3 — Publikacja dowodu",
+              "text": "Zamień projekt w dwustronicowe studium przypadku: problem, czego próbowałeś, co powiedzieli użytkownicy, ekrany końcowe. Umieść to na LinkedIn lub w prostym portfolio, poproś 10 projektantów o 20 minut na uwagi i aplikuj na 5 stanowisk juniorskich lub kontraktowych."
+            }
+          ]
+        },
+        {
+          "title": "Nauczyciel",
+          "why": "Nauczanie wykorzystuje te same mocne strony z innej perspektywy. Artystyczny 85 pomaga Ci przedstawiać pomysły w sposób jasny i zapadający w pamięć, Społeczny 78 oznacza, że ​​cieszysz się chwilą, gdy ktoś w końcu to zrozumie, a Sumienność 70 pozwala planować lekcje i mimo to pojawiać się przygotowanym. Reaktywność emocjonalna 36 ma większe znaczenie, niż się wydaje: sale lekcyjne są nieprzewidywalne i zachowujesz stabilność, gdy lekcja idzie w złym kierunku.",
+          "bring": [
+            "Utrwalasz pomysły — Artistic 85 pomaga wyjaśnić koncepcję za pomocą historii, przykładu lub obrazu, zamiast po prostu ją opowiadać.",
+            "Cieszysz się z postępu innych — Społeczność 78: moment, w którym zapala się żarówka, jest tym, co uważasz za satysfakcjonujące, a nie tylko sam temat.",
+            "Rzetelne przygotowanie — Sumienność 70 oznacza, że ​​plany lekcji, oceny i terminy zostaną wykonane."
+          ],
+          "watch": [
+            "Nauczanie wiąże się z dużą ilością powtórzeń i zarządzaniem klasą, co może wydawać się powolne, jeśli Twój Otwartość 80 szuka nowości — obejrzyj prawdziwe zajęcia, zanim podejmiesz decyzję.",
+            "Twoja ugodowość może początkowo sprawić, że trudne rozmowy z uczniami lub rodzicami będą niewygodne: przećwicz życzliwe mówienie jasnych rzeczy."
+          ],
+          "plan": [
+            {
+              "title": "Miesiąc 1 — wypróbuj, zanim podejmiesz decyzję",
+              "text": "Obserwuj nauczyciela przez jeden dzień lub zgłoś się na ochotnika, aby poprowadzić jedną lekcję w lokalnym klubie kodowania, szkole językowej lub domu kultury. Zapisz, co sprawiło Ci przyjemność, a co Cię zmęczyło."
+            },
+            {
+              "title": "Miesiąc 2 — Naucz jeden krótki kurs",
+              "text": "Przeprowadź minikurs składający się z 3 sesji (online lub osobiście) na temat, który dobrze znasz, dla 4–8 osób. Zapytaj każdego uczestnika o jedną rzecz, która zadziałała, i taką, która nie."
+            },
+            {
+              "title": "Miesiąc 3 — Sprawdź trasę",
+              "text": "Porównaj lokalne wymagania dotyczące nauczania (kwalifikacje, licencja, portfolio) i porozmawiaj z dwoma pracującymi nauczycielami. Aplikuj do jednego asystenta, nauczyciela lub trenera, aby sprawdzić dopasowanie."
+            }
+          ]
+        },
+        {
+          "title": "Projektant graficzny",
+          "why": "Projektowanie graficzne to najbardziej rzemieślniczy z trzech najważniejszych elementów: przekształcanie briefów w układy, tożsamość marki, kampanie społeczne i elementy wizualne. Silnik Artistic 85 to silnik — zauważysz typografię, kolor i równowagę bez ostrzeżenia. Twoje Społeczność 78 i Ugodowość 72 pomagają Ci słuchać, czego faktycznie potrzebuje klient, zamiast projektować tylko dla siebie, a Sumienność 70 oznacza, że ​​możesz dostarczać pliki na czas i radzić sobie z poprawkami.",
+          "bring": [
+            "Mocne oko — Artistic 85: kolor, rodzaj i kompozycja to rzeczy, na które w naturalny sposób zwracasz uwagę.",
+            "Wyczucie klienta — Społeczność 78 i Ugodowość 72 ułatwiają usłyszenie prawdziwego celu zawartego w briefie.",
+            "Dyscyplina terminów — Sumienność 70 utrzymuje porządek w plikach wersji i zapewnia realizację pracy."
+          ],
+          "watch": [
+            "Praca często polega na wizualnych powtórzeniach (zmiana rozmiaru, zmiany, eksport) — jeśli Twoja Openness 80 co tydzień wymaga nowych problemów, celuj w studia lub wewnętrzne zespoły ds. marki, a nie w agencje produkcyjne.",
+            "Powtórki mogą mieć charakter osobisty: wykorzystaj swój spokój (Reaktywność emocjonalna 36), aby zapytać, która pojedyncza zmiana jest najważniejsza, zamiast powtarzać wszystko."
+          ],
+          "plan": [
+            {
+              "title": "Miesiąc 1 — Odbuduj trzy prawdziwe rzeczy",
+              "text": "Wybierz trzy prawdziwe marki lub plakaty, które Twoim zdaniem są słabe i przeprojektuj każdy z nich. Napisz po dwa zdania w każdym fragmencie, wyjaśniając cel i dokonany wybór."
+            },
+            {
+              "title": "Miesiąc 2 — Zbuduj mały system wizualny",
+              "text": "Stwórz prosty zestaw marki dla fikcyjnej kawiarni lub projektu pobocznego: logo, paleta kolorów, typografia i trzy posty społecznościowe. Pokaż go pięciu osobom i zapytaj, który element wydaje Ci się najsłabszy."
+            },
+            {
+              "title": "Miesiąc 3 — Wystąp do klientów",
+              "text": "Opublikuj sześć najlepszych prac w serwisie Behance lub na czystej stronie portfolio. Zaoferuj jedną małą, płatną lub pro-bono pracę lokalnej firmie, następnie poproś o pisemne referencje i aplikuj na 5 stanowisk młodszych projektantów."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Jak czytać ten raport",
+      "howBody": "Wyniki pochodzą z Twoich własnych odpowiedzi — opisują preferencje, a nie ograniczenia. Wysokie dopasowanie oznacza, że ​​praca zazwyczaj pasuje do osób o Twoim profilu; nie jest to obietnica sukcesu ani ocena tego, czego możesz się nauczyć. Skorzystaj z raportu, aby wybrać, co najpierw przetestować w prawdziwym świecie, a następnie pozwól, aby zadecydowało prawdziwe doświadczenie.",
+      "disclaimer": "Ten raport jest narzędziem do autorefleksji zbudowanym na podstawie Twoich własnych odpowiedzi. To nie jest diagnoza psychologiczna, a wynik dopasowania nie jest obietnicą sukcesu zawodowego."
+    }
   },
   "email": {
     "subject": "Twój raport Elwyn jest gotowy",

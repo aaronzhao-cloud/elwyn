@@ -129,7 +129,7 @@
       },
       {
         "q": "Voinko saada hyvityksen?",
-        "a": "Ei. Kaikki ostokset ovat lopullisia, emmekä tarjoa palautuksia. Jos raportti ei lataudu tai jokin on rikki, ota yhteyttä support@elwyn.app niin korjaamme asian. Katso lisätiedot ehdoista."
+        "a": "Ei. Kaikki ostokset ovat lopullisia, emmekä tarjoa hyvityksiä. Jos raportti ei lataudu tai jokin on rikki, ota yhteyttä support@elwyn.app niin korjaamme asian. Katso lisätiedot Ehdot-sivulta."
       }
     ],
     "ctaTitle": "Oletko valmis ymmärtämään itseäsi hieman paremmin?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Näyteraportti — Elwynin uratesti",
-    "metaDescription": "Katso, miltä Elwyn Career Fit -raportti näyttää: 3 parasta rooliottelua, miksi ne sopivat, vahvuudet, korjattavat puutteet ja 90 päivän toimintasuunnitelma.",
-    "eyebrow": "Esimerkkiraportti",
-    "title": "Miltä täydellinen raportti näyttää",
-    "intro": "Tämä on todellinen esimerkki Career Fit -raportista, joka on luotu esimerkkiprofiilia varten. Omassa raportissasi käytetään vastauksiasi ja kolmea parasta rooliasi.",
-    "notice": "Vain esimerkkiprofiili. Raporttisi on rakennettu omista vastauksistasi.",
-    "ctaTitle": "Haluatko nähdä omat kolme parasta rooliasi?",
-    "ctaBtn": "Tee Career Fit -testi ilmaiseksi",
-    "ctaSub": "Ilmainen tulos noin 8 minuutissa. Koko raportti on kertaluonteinen {price} – ei tiliä, ei tilausta.",
-    "sampleProfile": "Esimerkkiprofiili"
+    "metaTitle": "Näyte täydellinen raportti — Elwynin uratesti",
+    "metaDescription": "Lue täydellinen näyte Elwyn Career Fit -raportti: pisteytesi selitetty, kolme parasta rooliasi, miksi ne sopivat, mitä kannattaa seurata ja 90 päivän toimintasuunnitelma.",
+    "eyebrow": "Esimerkki koko raportista",
+    "title": "Katso tarkalleen mitä saat",
+    "intro": "Täydellinen täydellinen raportti kuvitteellisesta esimerkkiprofiilista: pisteet, 3 parasta roolia, miksi ne sopivat sinulle, mitä kannattaa seurata ja ensimmäiset 90 päivää.",
+    "notice": "Esimerkkiprofiili – raporttisi on rakennettu omista vastauksistasi.",
+    "ctaTitle": "Oletko valmis omaan raporttiisi?",
+    "ctaBtn": "Tee Career Fit -testi – ilmainen",
+    "ctaSub": "Ilmainen tulos noin 8 minuutissa. Täysi raportti on kertaluonteinen {price}: PDF lähetetään sinulle sähköpostitse heti kassan jälkeen, ei tiliä, ei tilausta.",
+    "sampleProfile": "Esimerkkiprofiili",
+    "guide": {
+      "glanceTitle": "Yhdellä silmäyksellä",
+      "glanceBody": "Vahvin ottelusi on UX / UI Designer (90 %), jota seuraavat Opettaja (82 %) ja Graafinen suunnittelija (74 %). Yhdistät vahvan luovuuden (taiteellinen 85) todelliseen kiinnostukseen ihmisiin (Sosiaalinen 78). Persoonallisuutesi on avoin, luotettava, lämmin ja rauhallinen paineen alla – yhdistelmä, joka sopii työhön, jossa suunnittelet, opetat tai selität asioita muille ihmisille.",
+      "topMatchLabel": "Vahvin ottelusi",
+      "profileLabel": "Esimerkkiprofiili",
+      "profileText": "29-vuotias operaatiokoordinaattori tutkii siirtymistä luovampaan, ihmiskeskeiseen rooliin.",
+      "personalityTitle": "Sinun persoonallisuutesi",
+      "personalityNote": "Big Five -arvostelut, 0–100. Emotionaaliselle reaktiivisuudelle pienempi pistemäärä tarkoittaa rauhallisempaa.",
+      "traits": {
+        "O": {
+          "read": "Utelias ja mielikuvituksellinen – nautit uusista ideoista ja avoimista ongelmista."
+        },
+        "C": {
+          "read": "Organisoitu ja luotettava – saat päätökseen sen, minkä aloitit."
+        },
+        "E": {
+          "read": "Mukava esittely huoneessa ja yhtä onnellinen työskentely yksin."
+        },
+        "A": {
+          "read": "Lämmin ja yhteistyöhaluinen – ihmisten mielestä sinun on helppo työskennellä."
+        },
+        "N": {
+          "read": "Tasainen paineen alla – määräajat ja tylsä ​​palaute harvoin häiritsevät sinua."
+        }
+      },
+      "interestsTitle": "Sinun etujasi",
+      "interestsNote": "Hollanti-koodi (RIASEC), 0–100 - millaista työtä pidät.",
+      "interestsRead": "Holland-koodisi on ASE — Artistic, Social, Enterprise. Sinua vetää työhön, jonka avulla voit luoda asioita (Taiteellinen 85), ottaa ihmisiä mukaan (Sosiaalinen 78) ja antaa sinulle tilaa esittelyyn tai johtamiseen (Enterprising 60). Käytännön ja rutiinitehtävät houkuttelevat vähemmän (realistinen 35, perinteinen 48).",
+      "rolesTitle": "Missä sovit - sinun top 3",
+      "whyTitle": "Miksi se sopii sinulle",
+      "bringTitle": "Mitä toisit",
+      "watchTitle": "Varo",
+      "planTitle": "Ensimmäiset 90 päivääsi",
+      "alsoTitle": "Myös katsomisen arvoinen",
+      "roles": [
+        {
+          "title": "UX / UI-suunnittelija",
+          "why": "UX/UI-suunnittelu palkitsee juuri sen yhdistelmän, joka sinulla on: luova ajattelu, kiinnostus ihmisiin ja kärsivällisyys hioa ratkaisua, kunnes se todella toimii. Käytit päiväsi selvittääkseen, missä käyttäjät juuttuvat, luonnostelemalla virtauksia ja näyttöjä ja testaamalla, helpottavatko ideasi heidän elämäänsä. Openness 80:n avulla voit nauttia sotkuisista, alkuvaiheen ongelmista; Conscientiousness 70:n avulla viimeistelet yksityiskohdat sen sijaan, että pysähtyisit ensimmäiseen ideaan.",
+          "bring": [
+            "Empatiaa käyttäjiä kohtaan – Agreeableness 72 ja Social 78 tarkoittavat, että haluat todella kuulla muiden ihmisten ajatuksia.",
+            "Visuaalinen mielikuvitus — Artistic 85: nautit asettelun, värin ja sävyn muokkaamisesta oikealta tuntuiseksi.",
+            "Tasainen kritiikin alla – Emotionaalinen reaktiivisuus 36: Suunnitteluarviot voivat olla tylsiä, ja otat sen harvoin henkilökohtaisesti."
+          ],
+          "watch": [
+            "Puolusta suunnittelupäätökset todisteilla (käyttäjien lainaukset, testitulokset), älä maun avulla – korkea avoimuus voi vetää sinut kohti älykkäitä ideoita, joita käyttäjät eivät vielä ymmärrä.",
+            "Saatat olla liian miellyttävä palautteessa: kysy \"mikä hämmensi sinua?\" sen sijaan, että tasoittaisit asioita hiljaa."
+          ],
+          "plan": [
+            {
+              "title": "Kuukausi 1 – Pura asiat osiin",
+              "text": "Valitse kaksi päivittäin käyttämääsi sovellusta ja kirjoita jokaisesta yhden sivun mittainen purku: mitä käyttäjä yrittää tehdä, missä se hämmentää, ja yksi ehdottamasi muutos. Noin 3-4 tuntia viikossa. Viimeistele yhden näytön Figma-lankakehyksellä."
+            },
+            {
+              "title": "Kuukausi 2 – Testaa oikeiden ihmisten kanssa",
+              "text": "Suunnittele uudelleen yksi näyttö purkamisestasi ja näytä se kolmelle tekniikan ulkopuolella olevalle henkilölle. Pyydä kutakin suorittamaan yksi tehtävä katsellessasi. Korjaa kaksi pahinta kompastuskohtaa ja säilytä ennen/jälkeen kuvakaappaukset."
+            },
+            {
+              "title": "3. kuukausi – Julkaise todiste",
+              "text": "Tee projektista kaksisivuinen tapaustutkimus: ongelma, mitä yritit, mitä käyttäjät sanoivat, viimeiset näytöt. Laita se LinkedIniin tai yksinkertaiseen portfolioon, pyydä 10 suunnittelijalta 20 minuuttia palautetta ja hae viiteen juniori- tai sopimusrooliin."
+            }
+          ]
+        },
+        {
+          "title": "Opettaja",
+          "why": "Opetuksessa käytetään samoja vahvuuksia eri näkökulmasta. Artistic 85 auttaa sinua tekemään ideoista selkeitä ja mieleenpainuvia, Social 78 tarkoittaa, että nautit hetkestä, kun joku vihdoin saa sen, ja Conscientiousness 70 antaa sinun suunnitella oppitunteja ja silti ilmestyä valmistautuneena. Emotionaalinen reaktiivisuus 36 merkitsee enemmän kuin miltä se kuulostaa: luokkahuoneet ovat arvaamattomia, ja pysyt vakaana, kun oppitunti menee sivuttain.",
+          "bring": [
+            "Saat ideat kiinni — Artistic 85 auttaa sinua selittämään konseptin tarinan, esimerkin tai kuvan avulla sen sijaan, että kerrot sen.",
+            "Nautit ihmisten edistymisestä — Social 78: hehkulamppuhetki on palkitsevaa, ei vain itse aihe.",
+            "Luotettava valmistautuminen — Conscientiousness 70 tarkoittaa, että tuntisuunnitelmat, merkinnät ja määräajat on tehty."
+          ],
+          "watch": [
+            "Opetukseen liittyy paljon toistoa ja luokkahuoneen hallintaa, mikä voi tuntua hitaalta, jos Openness 80 etsii uutta – katso oikea luokka ennen päätöksentekoa.",
+            "Suvaitsevaisuus 72 voi tehdä vaikeasta keskustelusta opiskelijoiden tai vanhempien kanssa aluksi epämukavaksi: harjoittele selkeän asian sanomista ystävällisesti."
+          ],
+          "plan": [
+            {
+              "title": "Kuukausi 1 – Kokeile sitä ennen kuin sitoudut",
+              "text": "Varjosta opettaja päiväksi tai vapaaehtoisena opettamaan yksi oppitunti paikallisessa koodausklubissa, kielikoulussa tai yhteisökeskuksessa. Kirjoita ylös, mistä pidit ja mikä väsytti sinua."
+            },
+            {
+              "title": "Kuukausi 2 – Opeta yksi lyhyt kurssi",
+              "text": "Suorita kolmen istunnon minikurssi (verkossa tai henkilökohtaisesti) aiheesta, jonka tunnet hyvin, 4–8 hengelle. Pyydä jokaiselta osallistujalta yksi asia, joka toimi ja yksi, joka ei toiminut."
+            },
+            {
+              "title": "Kuukausi 3 — Tarkista reitti",
+              "text": "Vertaa paikallisia opetuksen vaatimuksia (pätevyys, lisenssi, portfolio) ja keskustele kahden työskentelevän opettajan kanssa. Hae yhteen assistenttiin, ohjaajaan tai koulutusrooliin testaamaan sopivuutta."
+            }
+          ]
+        },
+        {
+          "title": "Graafinen suunnittelija",
+          "why": "Graafinen suunnittelu on käsityökeskeisin kolmesta parhaasta: alushousujen muuttaminen ulkoasuiksi, brändi-identiteeteiksi, sosiaalisiksi kampanjoiksi ja visuaaleiksi. Artistic 85 on moottori – huomaat typografian, värit ja tasapainon käskemättä. Your Social 78 ja Agreeableness 72 auttavat sinua kuuntelemaan, mitä asiakas todella tarvitsee sen sijaan, että suunnittelet vain itseäsi varten, ja Conscientiousness 70 tarkoittaa, että voit toimittaa tiedostot ajoissa ja käsitellä korjauksia.",
+          "bring": [
+            "Vahva silmä — Artistic 85: värit, tyyppi ja sommittelu ovat asioita, joihin kiinnität luonnollisesti huomiota.",
+            "Client-sense — Social 78 ja Agreeableness 72 helpottavat todellisen tavoitteen kuulemista puheenvuoron takana.",
+            "Määräaikakuri – Conscientiousness 70 pitää versiotiedostot siistinä ja saa työn perille."
+          ],
+          "watch": [
+            "Työ on usein visuaalista toistoa (kokomuutoksia, muunnelmia, vientiä) – jos Openness 80 kaipaa uusia ongelmia joka viikko, suuntaa tuotantotoimistojen sijaan studioille tai talon sisäisille bränditiimeille.",
+            "Muutokset voivat tuntua henkilökohtaisilta: käytä rauhallisuuttasi (Emotionaalinen reaktiivisuus 36) kysyäksesi, mikä yksittäinen muutos on tärkein sen sijaan, että tekisit kaiken uudelleen."
+          ],
+          "plan": [
+            {
+              "title": "Kuukausi 1 – Rakenna kolme todellista asiaa uudelleen",
+              "text": "Valitse kolme todellista merkkiä tai julistetta, jotka ovat mielestäsi heikkoja ja suunnittele jokainen uudelleen. Kirjoita kaksi lausetta kappaletta kohden ja selitä tavoite ja tekemäsi valinta."
+            },
+            {
+              "title": "Kuukausi 2 – Rakenna pieni visuaalinen järjestelmä",
+              "text": "Luo yksinkertainen brändisarja kuvitteelliseen kahvilaan tai sivuprojektiin: logo, väripaletti, typografia ja kolme sosiaalista viestiä. Näytä se viidelle henkilölle ja kysy, mikä kappale tuntuu heikommalta."
+            },
+            {
+              "title": "Kuukausi 3 – Astu asiakkaiden eteen",
+              "text": "Julkaise kuusi parasta kappalettasi Behancelle tai puhtaalle portfoliosivulle. Tarjoa yksi pieni palkallinen tai pro-bono-työ paikalliselle yritykselle, pyydä sitten kirjallinen lausunto ja hae viiteen junior-suunnittelijan tehtävään."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Kuinka lukea tämä raportti",
+      "howBody": "Pisteet tulevat omista vastauksistasi – ne kuvaavat mieltymyksiä, eivät rajoja. Korkea vastaavuus tarkoittaa, että työ sopii ihmisille, joilla on profiilisi; se ei ole lupaus menestyksestä tai tuomio siitä, mitä voit oppia. Valitse raportin avulla, mitä testataan ensin todellisessa maailmassa, ja anna sitten todellisen kokemuksen päättää.",
+      "disclaimer": "Tämä raportti on itsetutkiskelutyökalu, joka on rakennettu omista vastauksistasi. Se ei ole psykologinen diagnoosi, eikä ottelutulos ole lupaus työn menestyksestä."
+    }
   },
   "email": {
     "subject": "Elwyn-raporttisi on valmis",

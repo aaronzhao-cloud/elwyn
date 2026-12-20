@@ -129,7 +129,7 @@
       },
       {
         "q": "Kan jeg få refusjon?",
-        "a": "Nei. Alle kjøp er endelige, og vi tilbyr ikke refusjon. Hvis rapporten ikke laster inn eller noe er ødelagt, kontakt support@elwyn.app, så ordner vi det. Se vilkårssiden for detaljer."
+        "a": "Nei. Alle kjøp er endelige og vi tilbyr ikke refusjon. Hvis rapporten ikke laster inn eller noe er ødelagt, kontakt support@elwyn.app så fikser vi det. Se vilkårssiden for detaljer."
       }
     ],
     "ctaTitle": "Klar til å forstå deg selv litt bedre?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Eksempelrapport — Elwyn Career Fit Test",
-    "metaDescription": "Se hvordan en fullstendig rapport fra Elwyn Career Fit ser ut: topp 3 rollematcher, hvorfor de passer, styrker, hull som må lukkes og en 90-dagers handlingsplan.",
-    "eyebrow": "Eksempelrapport",
-    "title": "Hvordan en fullstendig rapport ser ut",
-    "intro": "Dette er et ekte eksempel på Career Fit-rapporten, generert for en prøveprofil. Din egen rapport bruker dine svar og dine topp 3 roller.",
-    "notice": "Kun eksempelprofil. Rapporten din er bygget opp fra dine egne svar.",
-    "ctaTitle": "Vil du se dine egne topp 3 roller?",
-    "ctaBtn": "Ta Career Fit-testen gratis",
-    "ctaSub": "Gratis resultat på ca 8 minutter. Hele rapporten er en engangs {price} - ingen konto, ingen abonnement.",
-    "sampleProfile": "Eksempelprofil"
+    "metaTitle": "Eksempel på fullstendig rapport — Elwyn Career Fit Test",
+    "metaDescription": "Les et fullstendig eksempel på Elwyn Career Fit-rapporten: poengsummene dine forklart, de tre beste rollene dine, hvorfor de passer, hva du bør se etter og en 90-dagers handlingsplan.",
+    "eyebrow": "Eksempel på full rapport",
+    "title": "Se nøyaktig hva du får",
+    "intro": "En fullstendig fullstendig rapport for en fiktiv eksempelprofil: poeng, topp 3 roller, hvorfor de passer deg, hva du skal se etter og dine første 90 dager.",
+    "notice": "Eksempelprofil – rapporten din er bygget opp fra dine egne svar.",
+    "ctaTitle": "Klar for din egen rapport?",
+    "ctaBtn": "Ta Career Fit-testen – gratis",
+    "ctaSub": "Gratis resultat på ca 8 minutter. Den fullstendige rapporten er en engangs {price}: PDF sendt til deg på e-post rett etter utsjekking, ingen konto, ingen abonnement.",
+    "sampleProfile": "Eksempelprofil",
+    "guide": {
+      "glanceTitle": "Med et blikk",
+      "glanceBody": "Din sterkeste match er UX / UI Designer (90 %), etterfulgt av lærer (82 %) og grafisk designer (74 %). Du kombinerer en sterk kreativ strek (Kunstnerisk 85) med en reell interesse for mennesker (Sosial 78). Personligheten din er åpen, pålitelig, varm og rolig under press – en kombinasjon som passer til arbeid der du designer, underviser eller forklarer ting til andre mennesker.",
+      "topMatchLabel": "Din sterkeste kamp",
+      "profileLabel": "Eksempelprofilen",
+      "profileText": "En 29 år gammel operasjonskoordinator som utforsker en overgang til en mer kreativ rolle som møter mennesker.",
+      "personalityTitle": "Din personlighet",
+      "personalityNote": "Big Five-score for selvrapportering, 0–100. For emosjonell reaktivitet betyr lavere poengsum roligere.",
+      "traits": {
+        "O": {
+          "read": "Nysgjerrig og fantasifull - du liker nye ideer og åpne problemer."
+        },
+        "C": {
+          "read": "Organisert og pålitelig – du fullfører det du starter."
+        },
+        "E": {
+          "read": "Komfortabel å presentere for et rom og like gjerne å jobbe på egen hånd."
+        },
+        "A": {
+          "read": "Varm og samarbeidsvillig – folk synes du er lett å jobbe med."
+        },
+        "N": {
+          "read": "Jevnt under press – tidsfrister og butte tilbakemeldinger larmer deg sjelden."
+        }
+      },
+      "interestsTitle": "Dine interesser",
+      "interestsNote": "Holland-kode (RIASEC), 0–100 — hva slags arbeid du liker.",
+      "interestsRead": "Holland-koden din er ASE — kunstnerisk, sosial, foretaksom. Du blir tiltrukket av arbeid som lar deg skape ting (Kunstnerisk 85), involverer mennesker (Social 78) og gir deg rom til å pitche eller lede (Enterprising 60). Hands-on og rutineoppgaver appellerer mindre (realistisk 35, konvensjonell 48).",
+      "rolesTitle": "Hvor du passer – din topp 3",
+      "whyTitle": "Hvorfor det passer deg",
+      "bringTitle": "Hva du ville tatt med",
+      "watchTitle": "Se opp for",
+      "planTitle": "Dine første 90 dager",
+      "alsoTitle": "Også verdt en titt",
+      "roles": [
+        {
+          "title": "UX / UI designer",
+          "why": "UX / UI-design belønner akkurat den blandingen du har: kreativ tenkning, interesse for mennesker og tålmodigheten til å avgrense en løsning til den faktisk fungerer. Du vil bruke dagene dine på å finne ut hvor brukere sitter fast, skissere flyter og skjermer, og teste om ideene dine gjør livet deres enklere. Med Openness 80 vil du nyte de rotete problemene i tidlig fase; med Conscientiousness 70 vil du fullføre detaljene i stedet for å stoppe ved den første ideen.",
+          "bring": [
+            "Empati for brukere — Agreeableness 72 og Social 78 betyr at du virkelig liker å høre hvordan andre tenker.",
+            "Visuell fantasi — Artistic 85: du liker å forme layout, farge og tone til noe som føles riktig.",
+            "Stadig under kritikk — Emosjonell reaktivitet 36: designanmeldelser kan være sløve, og du tar det sjelden personlig."
+          ],
+          "watch": [
+            "Forsvar designbeslutninger med bevis (brukersitater, testresultater), ikke smak – høy Åpenhet kan trekke deg mot smarte ideer brukere ikke forstår ennå.",
+            "Du kan være for hyggelig i tilbakemeldingen: spør \"hva var det som forvirret deg?\" i stedet for å jevne ut ting rolig."
+          ],
+          "plan": [
+            {
+              "title": "Måned 1 - Ta ting fra hverandre",
+              "text": "Velg to apper du bruker daglig, og skriv ned én side av hver: hva brukeren prøver å gjøre, hvor det blir forvirrende, og én endring du vil foreslå. Ca 3-4 timer i uken. Avslutt med en Figma wireframe av én skjerm."
+            },
+            {
+              "title": "Måned 2 - Test med ekte mennesker",
+              "text": "Redesign én skjerm fra nedbyggingen og vis den til tre personer utenfor teknologien. Be hver enkelt om å fullføre én oppgave mens du ser på. Fiks de to verste snublepunktene og behold før/etter skjermbilder."
+            },
+            {
+              "title": "Måned 3 - Publiser bevis",
+              "text": "Gjør prosjektet om til en to-siders casestudie: problemet, hva du prøvde, hva brukerne sa, siste skjermbilder. Legg den på LinkedIn eller en enkel portefølje, be 10 designere om 20 minutters tilbakemelding, og søk på 5 junior- eller kontraktsroller."
+            }
+          ]
+        },
+        {
+          "title": "Lærer",
+          "why": "Undervisningen bruker de samme styrkene fra en annen vinkel. Artistic 85 hjelper deg å gjøre ideer klare og minneverdige, Social 78 betyr at du nyter øyeblikket noen endelig får det, og Conscientiousness 70 lar deg planlegge leksjoner og fortsatt møte forberedt. Emosjonell reaktivitet 36 betyr mer enn det høres ut: klasserom er uforutsigbare, og du holder deg stødig når en leksjon går sidelengs.",
+          "bring": [
+            "Du får ideer til å feste seg — Artistic 85 hjelper deg å forklare et konsept gjennom historie, eksempel eller bilde i stedet for bare å fortelle det.",
+            "Du nyter folks fremgang — Sosial 78: lyspæreøyeblikket er det du synes er givende, ikke bare selve motivet.",
+            "Pålitelig forberedelse — Samvittighetsfullhet 70 betyr at leksjonsplaner, merking og tidsfrister blir gjort."
+          ],
+          "watch": [
+            "Undervisning involverer mye repetisjon og klasseromsledelse, noe som kan føles tregt hvis din Openness 80 er på utkikk etter noe nytt – se en skikkelig klasse før du bestemmer deg.",
+            "Din godhet 72 kan gjøre vanskelige samtaler med elever eller foreldre ukomfortable i begynnelsen: øv deg på å si det klare og vennlige."
+          ],
+          "plan": [
+            {
+              "title": "Måned 1 - Prøv det før du forplikter deg",
+              "text": "Skygg en lærer for en dag eller meld deg frivillig til å undervise én leksjon på en lokal kodeklubb, språkskole eller samfunnssenter. Skriv ned hva du likte og hva som drenerte deg."
+            },
+            {
+              "title": "Måned 2 - Undervis ett kort kurs",
+              "text": "Kjør et 3-sesjoner minikurs (online eller personlig) om noe du kjenner godt, for 4–8 personer. Spør hver deltaker om en ting som fungerte og en som ikke gjorde det."
+            },
+            {
+              "title": "Måned 3 — Sjekk ruten",
+              "text": "Sammenlign de lokale kravene til undervisning (kvalifikasjon, lisens, mappe) og snakk med to arbeidende lærere. Søk på én assistent-, veileder- eller treningsrolle for å teste passformen."
+            }
+          ]
+        },
+        {
+          "title": "Grafisk designer",
+          "why": "Grafisk design er den mest håndverksfokuserte av dine topp tre: Gjør om truser til layouter, merkeidentiteter, sosiale kampanjer og visuelle elementer. Artistic 85 er motoren – du legger merke til typografi, farger og balanse uten å bli bedt om det. Your Social 78 og Agreeableness 72 hjelper deg å lytte til hva en klient faktisk trenger i stedet for å designe kun for deg selv, og Conscientiousness 70 betyr at du kan levere filer i tide og håndtere revisjoner.",
+          "bring": [
+            "Et sterkt øye — Artistic 85: farge, type og komposisjon er ting du naturlig legger merke til.",
+            "Klientfølelse — Sosial 78 og Agreeableness 72 gjør det lettere å høre det virkelige målet bak en brief.",
+            "Deadline disiplin — Conscientiousness 70 holder versjonsfiler ryddige og får arbeid levert."
+          ],
+          "watch": [
+            "Arbeidet er ofte visuell repetisjon (endring av størrelse, variasjoner, eksport) - hvis din Openness 80 trenger nye problemer hver uke, sikt deg mot studioer eller interne merkevareteam i stedet for produksjonsbyråer.",
+            "Revideringer kan føles personlige: bruk roen din (Emosjonell reaktivitet 36) til å spørre hvilken enkelt endring som betyr mest i stedet for å gjøre om alt."
+          ],
+          "plan": [
+            {
+              "title": "Måned 1 - Gjenoppbygg tre virkelige ting",
+              "text": "Velg tre ekte merker eller plakater du synes er svake og redesign hver enkelt. Skriv to setninger per stykke som forklarer målet og valget du tok."
+            },
+            {
+              "title": "Måned 2 — Bygg et lite visuelt system",
+              "text": "Lag et enkelt merkevaresett for en fiktiv kafé eller sideprosjekt: logo, fargepalett, typografi og tre sosiale innlegg. Vis den til fem personer og spør hvilken brikke som føles svakest."
+            },
+            {
+              "title": "Måned 3 – Kom foran kundene",
+              "text": "Legg ut dine seks beste stykker på Behance eller en ren porteføljeside. Tilby en liten betalt eller pro-bono jobb til en lokal bedrift, be deretter om en skriftlig attest og søk på 5 juniordesignroller."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Hvordan lese denne rapporten",
+      "howBody": "Poeng kommer fra dine egne svar - de beskriver preferanser, ikke grenser. En høy match betyr at arbeidet har en tendens til å passe folk med profilen din; det er ikke et løfte om suksess eller en dom over hva du kan lære. Bruk rapporten til å velge hva du skal teste først i den virkelige verden, og la deretter ekte erfaring avgjøre.",
+      "disclaimer": "Denne rapporten er et selvrefleksjonsverktøy bygget ut fra dine egne svar. Det er ikke en psykologisk diagnose, og en kampscore er ikke et løfte om jobbsuksess."
+    }
   },
   "email": {
     "subject": "Elwyn-rapporten din er klar",

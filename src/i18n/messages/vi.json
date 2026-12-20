@@ -129,7 +129,7 @@
       },
       {
         "q": "Tôi có thể được hoàn lại tiền không?",
-        "a": "Không. Mọi giao dịch mua đều là cuối cùng và chúng tôi không hoàn tiền. Nếu báo cáo không tải hoặc có lỗi xảy ra, hãy liên hệ với support@elwyn.app và chúng tôi sẽ khắc phục. Xem trang Điều khoản để biết chi tiết."
+        "a": "Không. Tất cả các giao dịch mua đều là cuối cùng và chúng tôi không hoàn lại tiền. Nếu báo cáo không tải hoặc có lỗi xảy ra, hãy liên hệ với support@elwyn.app và chúng tôi sẽ khắc phục. Xem trang Điều khoản để biết chi tiết."
       }
     ],
     "ctaTitle": "Sẵn sàng để hiểu bản thân tốt hơn một chút?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Báo cáo mẫu - Bài kiểm tra mức độ phù hợp với nghề nghiệp của Elwyn",
-    "metaDescription": "Xem báo cáo đầy đủ của Elwyn Career Fit trông như thế nào: 3 vai trò phù hợp nhất, lý do họ phù hợp, điểm mạnh, khoảng trống cần thu hẹp và kế hoạch hành động trong 90 ngày.",
-    "eyebrow": "Báo cáo mẫu",
-    "title": "Một báo cáo đầy đủ trông như thế nào",
-    "intro": "Đây là ví dụ thực tế về báo cáo đầy đủ của Career Fit, được tạo cho một hồ sơ mẫu. Báo cáo của riêng bạn sử dụng câu trả lời và 3 vai trò hàng đầu của bạn.",
-    "notice": "Chỉ hồ sơ ví dụ. Báo cáo của bạn được xây dựng từ câu trả lời của riêng bạn.",
-    "ctaTitle": "Bạn muốn xem 3 vai trò hàng đầu của riêng bạn?",
-    "ctaBtn": "Làm bài kiểm tra Career Fit miễn phí",
-    "ctaSub": "Kết quả miễn phí trong khoảng 8 phút. Báo cáo đầy đủ là {price} một lần — không có tài khoản, không đăng ký.",
-    "sampleProfile": "Hồ sơ mẫu"
+    "metaTitle": "Báo cáo đầy đủ mẫu - Elwyn Career Fit Test",
+    "metaDescription": "Đọc báo cáo đầy đủ mẫu hoàn chỉnh của Elwyn Career Fit: giải thích điểm số của bạn, 3 vai trò hàng đầu của bạn, lý do chúng phù hợp, nội dung cần chú ý và kế hoạch hành động trong 90 ngày.",
+    "eyebrow": "Mẫu báo cáo đầy đủ",
+    "title": "Xem chính xác những gì bạn nhận được",
+    "intro": "Một báo cáo đầy đủ đầy đủ về một hồ sơ ví dụ hư cấu: điểm số, 3 vai trò hàng đầu, lý do chúng phù hợp với bạn, nội dung cần xem và 90 ngày đầu tiên của bạn.",
+    "notice": "Hồ sơ mẫu - báo cáo của bạn được xây dựng từ câu trả lời của riêng bạn.",
+    "ctaTitle": "Sẵn sàng cho báo cáo của riêng bạn?",
+    "ctaBtn": "Làm bài kiểm tra Career Fit — miễn phí",
+    "ctaSub": "Kết quả miễn phí trong khoảng 8 phút. Báo cáo đầy đủ là bản PDF một lần {price}: được gửi qua email cho bạn ngay sau khi thanh toán, không có tài khoản, không đăng ký.",
+    "sampleProfile": "Hồ sơ mẫu",
+    "guide": {
+      "glanceTitle": "Trong nháy mắt",
+      "glanceBody": "Đối tượng mạnh nhất của bạn là Nhà thiết kế UX/UI (90%), tiếp theo là Giáo viên (82%) và Nhà thiết kế đồ họa (74%). Bạn kết hợp khả năng sáng tạo mạnh mẽ (Nghệ thuật 85) với sự quan tâm thực sự đến con người (Xã hội 78). Tính cách của bạn cởi mở, đáng tin cậy, ấm áp và bình tĩnh trước áp lực - một sự kết hợp phù hợp với công việc bạn thiết kế, giảng dạy hoặc giải thích mọi thứ cho người khác.",
+      "topMatchLabel": "Trận đấu mạnh nhất của bạn",
+      "profileLabel": "Hồ sơ ví dụ",
+      "profileText": "Một điều phối viên hoạt động 29 tuổi đang tìm cách chuyển sang một vai trò sáng tạo hơn, hướng tới mọi người hơn.",
+      "personalityTitle": "Tính cách của bạn",
+      "personalityNote": "Điểm tự báo cáo của Big Five, 0–100. Đối với phản ứng cảm xúc, điểm thấp hơn có nghĩa là bình tĩnh hơn.",
+      "traits": {
+        "O": {
+          "read": "Tò mò và giàu trí tưởng tượng - bạn thích những ý tưởng mới và những vấn đề mở."
+        },
+        "C": {
+          "read": "Có tổ chức và đáng tin cậy - bạn hoàn thành những gì bạn bắt đầu."
+        },
+        "E": {
+          "read": "Thoải mái trình bày trước phòng và vui vẻ không kém khi tự mình làm việc."
+        },
+        "A": {
+          "read": "Ấm áp và hợp tác - mọi người thấy bạn dễ làm việc cùng."
+        },
+        "N": {
+          "read": "Kiên định dưới áp lực - thời hạn và phản hồi thẳng thắn hiếm khi khiến bạn lo lắng."
+        }
+      },
+      "interestsTitle": "Sở thích của bạn",
+      "interestsNote": "Mã Hà Lan (RIASEC), 0–100 - bạn thích loại công việc nào.",
+      "interestsRead": "Mã Hà Lan của bạn là ASE - Nghệ thuật, Xã hội, Doanh nghiệp. Bạn bị cuốn hút vào công việc cho phép bạn tạo ra mọi thứ (Nghệ thuật 85), thu hút sự tham gia của mọi người (Xã hội 78) và cho phép bạn có cơ hội thuyết trình hoặc lãnh đạo (Doanh nghiệp 60). Các công việc thực hành và thường ngày ít hấp dẫn hơn (Thực tế 35, Thông thường 48).",
+      "rolesTitle": "Nơi bạn phù hợp - top 3 của bạn",
+      "whyTitle": "Tại sao nó phù hợp với bạn",
+      "bringTitle": "Những gì bạn sẽ mang theo",
+      "watchTitle": "coi chừng",
+      "planTitle": "90 ngày đầu tiên của bạn",
+      "alsoTitle": "Cũng đáng xem",
+      "roles": [
+        {
+          "title": "Nhà thiết kế UX/UI",
+          "why": "Thiết kế UX / UI mang lại chính xác sự kết hợp mà bạn có: tư duy sáng tạo, sự quan tâm đến mọi người và sự kiên nhẫn để tinh chỉnh giải pháp cho đến khi nó thực sự hiệu quả. Bạn sẽ dành nhiều ngày để tìm ra chỗ người dùng gặp khó khăn, phác thảo các quy trình và màn hình, đồng thời kiểm tra xem ý tưởng của bạn có giúp cuộc sống của họ dễ dàng hơn hay không. Với Openness 80 bạn sẽ thích thú với những vấn đề lộn xộn ở giai đoạn đầu; với Conscientiousness 70 bạn sẽ hoàn thành các chi tiết thay vì dừng lại ở ý tưởng đầu tiên.",
+          "bring": [
+            "Đồng cảm với người dùng - Sự dễ chịu 72 và Xã hội 78 có nghĩa là bạn thực sự thích nghe suy nghĩ của người khác.",
+            "Trí tưởng tượng trực quan - Nghệ thuật 85: bạn thích định hình bố cục, màu sắc và tông màu thành thứ gì đó mà bạn cảm thấy phù hợp.",
+            "Kiên định trước sự phê bình - Phản ứng cảm xúc 36: đánh giá thiết kế có thể thẳng thừng và bạn hiếm khi coi đó là chuyện cá nhân."
+          ],
+          "watch": [
+            "Bảo vệ các quyết định thiết kế bằng bằng chứng (trích dẫn của người dùng, kết quả thử nghiệm), chứ không phải hương vị - Tính cởi mở cao có thể kéo bạn đến những ý tưởng thông minh mà người dùng chưa hiểu.",
+            "Bạn có thể quá đồng ý trong phản hồi: hãy hỏi \"chính xác thì điều gì khiến bạn bối rối?\" thay vì lặng lẽ giải quyết mọi việc."
+          ],
+          "plan": [
+            {
+              "title": "Tháng 1 - Tách rời mọi thứ",
+              "text": "Chọn hai ứng dụng bạn sử dụng hàng ngày và viết bản tóm tắt dài một trang cho mỗi ứng dụng: người dùng đang cố gắng làm gì, điều đó gây nhầm lẫn ở đâu và một thay đổi bạn đề xuất. Khoảng 3–4 giờ một tuần. Kết thúc với wireframe Figma của một màn hình."
+            },
+            {
+              "title": "Tháng 2 - Thử nghiệm với người thật",
+              "text": "Thiết kế lại một màn hình từ phần chia nhỏ của bạn và hiển thị nó cho ba người không thuộc nhóm kỹ thuật. Yêu cầu mỗi người hoàn thành một nhiệm vụ trong khi bạn xem. Khắc phục hai điểm vấp ngã tồi tệ nhất và giữ lại ảnh chụp màn hình trước/sau."
+            },
+            {
+              "title": "Tháng 3 - Xuất bản bằng chứng",
+              "text": "Biến dự án thành một nghiên cứu điển hình dài hai trang: vấn đề, những gì bạn đã cố gắng, những gì người dùng đã nói, màn hình cuối cùng. Đưa nó lên LinkedIn hoặc một danh mục đầu tư đơn giản, yêu cầu 10 nhà thiết kế đưa ra phản hồi trong 20 phút và ứng tuyển vào 5 vai trò cấp dưới hoặc hợp đồng."
+            }
+          ]
+        },
+        {
+          "title": "giáo viên",
+          "why": "Việc giảng dạy sử dụng những điểm mạnh giống nhau từ một góc độ khác. Artistic 85 giúp bạn biến các ý tưởng trở nên rõ ràng và dễ nhớ, Social 78 có nghĩa là bạn tận hưởng khoảnh khắc cuối cùng ai đó cũng hiểu được nó, và Conscientiousness 70 cho phép bạn lập kế hoạch bài học mà vẫn có mặt trong sự chuẩn bị. Phản ứng cảm xúc quan trọng hơn những gì bạn tưởng: lớp học không thể đoán trước được và bạn vẫn giữ vững lập trường khi bài học đi chệch hướng.",
+          "bring": [
+            "Bạn làm cho các ý tưởng trở nên gắn kết - Artistic 85 giúp bạn giải thích một khái niệm thông qua câu chuyện, ví dụ hoặc hình ảnh thay vì chỉ kể nó.",
+            "Bạn thích thú với sự tiến bộ của mọi người - Xã hội 78: khoảnh khắc bừng sáng là điều bạn thấy bổ ích, không chỉ bản thân chủ đề.",
+            "Sự chuẩn bị đáng tin cậy — Sự tận tâm 70 có nghĩa là kế hoạch bài học, chấm điểm và thời hạn được hoàn thành."
+          ],
+          "watch": [
+            "Việc giảng dạy bao gồm nhiều sự lặp lại và quản lý lớp học, điều này có thể khiến bạn cảm thấy chậm chạp nếu Độ cởi mở 80 của bạn đang tìm kiếm sự mới lạ - hãy xem một lớp học thực tế trước khi quyết định.",
+            "Sự dễ chịu của bạn 72 ban đầu có thể khiến những cuộc trò chuyện khó khăn với học sinh hoặc phụ huynh trở nên khó chịu: hãy tập nói những điều rõ ràng một cách tử tế."
+          ],
+          "plan": [
+            {
+              "title": "Tháng 1 - Hãy thử trước khi quyết tâm",
+              "text": "Theo dõi giáo viên trong một ngày hoặc tình nguyện dạy một bài học tại câu lạc bộ viết mã, trường ngôn ngữ hoặc trung tâm cộng đồng ở địa phương. Viết ra những gì bạn thích và những gì khiến bạn kiệt sức."
+            },
+            {
+              "title": "Tháng 2 - Dạy một khóa học ngắn hạn",
+              "text": "Tổ chức một khóa học nhỏ kéo dài 3 buổi (trực tuyến hoặc trực tiếp) về chủ đề mà bạn biết rõ, dành cho 4–8 người. Hãy hỏi từng người tham gia về một việc đã hiệu quả và một việc chưa hiệu quả."
+            },
+            {
+              "title": "Tháng 3 - Kiểm tra lộ trình",
+              "text": "So sánh các yêu cầu của địa phương đối với việc giảng dạy (bằng cấp, giấy phép, danh mục đầu tư) và nói chuyện với hai giáo viên đang làm việc. Áp dụng cho một trợ lý, gia sư hoặc vai trò đào tạo để kiểm tra mức độ phù hợp."
+            }
+          ]
+        },
+        {
+          "title": "Nhà thiết kế đồ họa",
+          "why": "Thiết kế đồ họa là công việc tập trung vào thủ công nhất trong ba công việc hàng đầu của bạn: biến bản tóm tắt thành bố cục, nhận diện thương hiệu, chiến dịch xã hội và hình ảnh. Artistic 85 chính là công cụ - bạn chú ý đến kiểu chữ, màu sắc và sự cân bằng mà không cần phải yêu cầu. Xã hội 78 và Sự dễ chịu 72 giúp bạn lắng nghe những gì khách hàng thực sự cần thay vì chỉ thiết kế cho chính mình và Sự tận tâm 70 có nghĩa là bạn có thể gửi tệp đúng hạn và xử lý các bản sửa đổi.",
+          "bring": [
+            "Một con mắt tinh tường — Nghệ thuật 85: màu sắc, kiểu chữ và bố cục là những thứ bạn chú ý đến một cách tự nhiên.",
+            "Cảm nhận của khách hàng - Xã hội 78 và Sự dễ chịu 72 giúp bạn dễ dàng nghe thấy mục tiêu thực sự đằng sau bản tóm tắt hơn.",
+            "Kỷ luật về thời hạn - Tận tâm 70 giữ cho các tập tin phiên bản gọn gàng và hoàn thành công việc."
+          ],
+          "watch": [
+            "Công việc thường là sự lặp lại trực quan (thay đổi kích thước, biến thể, xuất) - nếu Độ mở 80 của bạn khao khát những vấn đề mới mỗi tuần, hãy nhắm đến các studio hoặc nhóm thương hiệu nội bộ thay vì các cơ quan sản xuất.",
+            "Việc sửa đổi có thể mang tính cá nhân: hãy sử dụng sự bình tĩnh của bạn (Phản ứng cảm xúc 36) để hỏi xem thay đổi nào quan trọng nhất thay vì làm lại mọi thứ."
+          ],
+          "plan": [
+            {
+              "title": "Tháng 1 - Xây dựng lại ba điều thực tế",
+              "text": "Chọn ba thương hiệu hoặc áp phích thực sự mà bạn cho là yếu và thiết kế lại từng thương hiệu hoặc áp phích đó. Viết hai câu cho mỗi phần giải thích mục tiêu và sự lựa chọn của bạn."
+            },
+            {
+              "title": "Tháng 2 - Xây dựng một hệ thống hình ảnh nhỏ",
+              "text": "Tạo bộ thương hiệu đơn giản cho một quán cà phê hư cấu hoặc dự án phụ: logo, bảng màu, kiểu chữ và ba bài đăng trên mạng xã hội. Đưa nó cho năm người xem và hỏi xem quân cờ nào yếu nhất."
+            },
+            {
+              "title": "Tháng 3 - Tiếp cận khách hàng",
+              "text": "Đăng sáu tác phẩm hay nhất của bạn lên Behance hoặc một trang portfolio rõ ràng. Cung cấp một công việc được trả lương nhỏ hoặc miễn phí cho một doanh nghiệp địa phương, sau đó yêu cầu lời chứng thực bằng văn bản và ứng tuyển vào 5 vai trò thiết kế cấp dưới."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Cách đọc báo cáo này",
+      "howBody": "Điểm số đến từ câu trả lời của chính bạn — chúng mô tả sở thích chứ không phải giới hạn. Mức độ phù hợp cao có nghĩa là công việc có xu hướng phù hợp với những người có hồ sơ của bạn; nó không phải là một lời hứa hẹn về sự thành công hay một lời phán xét về những gì bạn có thể học được. Sử dụng báo cáo để chọn những gì cần kiểm tra trước trong thế giới thực, sau đó để trải nghiệm thực tế quyết định.",
+      "disclaimer": "Báo cáo này là một công cụ tự phản ánh được xây dựng từ các câu trả lời của chính bạn. Đó không phải là một chẩn đoán tâm lý, và điểm số trận đấu không phải là lời hứa hẹn thành công trong công việc."
+    }
   },
   "email": {
     "subject": "Báo cáo Elwyn của bạn đã sẵn sàng",

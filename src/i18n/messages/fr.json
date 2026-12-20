@@ -129,7 +129,7 @@
       },
       {
         "q": "Puis-je obtenir un remboursement ?",
-        "a": "Non. Tous les achats sont définitifs et nous n'offrons pas de remboursement. Si le rapport ne se charge pas ou si quelque chose est cassé, contactez support@elwyn.app et nous le réparerons. Voir la page Conditions pour plus de détails."
+        "a": "Non. Tous les achats sont définitifs et nous n’offrons aucun remboursement. Si le rapport ne se charge pas ou si quelque chose est cassé, contactez support@elwyn.app et nous le réparerons. Consultez la page Conditions pour plus de détails."
       }
     ],
     "ctaTitle": "Prêt à vous comprendre un peu mieux ?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Exemple de rapport — Test d’adéquation à la carrière d’Elwyn",
-    "metaDescription": "Découvrez à quoi ressemble un rapport complet d'Elwyn Career Fit : les 3 principales correspondances de rôle, les raisons pour lesquelles elles correspondent, les points forts, les lacunes à combler et un plan d'action sur 90 jours.",
-    "eyebrow": "Exemple de rapport",
-    "title": "À quoi ressemble un rapport complet",
-    "intro": "Ceci est un exemple réel du rapport complet Career Fit, généré pour un exemple de profil. Votre propre rapport utilise vos réponses et vos 3 principaux rôles.",
-    "notice": "Exemple de profil uniquement. Votre rapport est construit à partir de vos propres réponses.",
-    "ctaTitle": "Vous voulez voir vos trois principaux rôles ?",
-    "ctaBtn": "Passez le test Career Fit gratuitement",
-    "ctaSub": "Résultat gratuit en 8 minutes environ. Le rapport complet est un {price} unique — pas de compte, pas d'abonnement.",
-    "sampleProfile": "Exemple de profil"
+    "metaTitle": "Exemple de rapport complet — Test d’adéquation à la carrière d’Elwyn",
+    "metaDescription": "Lisez un exemple complet de rapport complet Elwyn Career Fit : vos scores expliqués, vos 3 principaux rôles, pourquoi ils vous conviennent, ce qu'il faut surveiller et un plan d'action sur 90 jours.",
+    "eyebrow": "Exemple de rapport complet",
+    "title": "Voyez exactement ce que vous obtenez",
+    "intro": "Un rapport complet pour un exemple de profil fictif : scores, 3 principaux rôles, pourquoi ils vous conviennent, ce qu'il faut surveiller et vos 90 premiers jours.",
+    "notice": "Exemple de profil : votre rapport est construit à partir de vos propres réponses.",
+    "ctaTitle": "Prêt pour votre propre rapport ?",
+    "ctaBtn": "Passez le test Career Fit — gratuitement",
+    "ctaSub": "Résultat gratuit en 8 minutes environ. Le rapport complet est un {price} unique : PDF qui vous est envoyé par e-mail juste après le paiement, pas de compte, pas d'abonnement.",
+    "sampleProfile": "Exemple de profil",
+    "guide": {
+      "glanceTitle": "En un coup d'oeil",
+      "glanceBody": "Votre correspondance la plus forte est UX/UI Designer (90 %), suivi de Teacher (82 %) et Graphic Designer (74 %). Vous combinez une forte dynamique créative (Artistique 85) avec un réel intérêt pour les gens (Social 78). Votre personnalité est ouverte, fiable, chaleureuse et calme sous pression – une combinaison qui convient au travail dans lequel vous concevez, enseignez ou expliquez des choses à d’autres personnes.",
+      "topMatchLabel": "Votre match le plus fort",
+      "profileLabel": "L'exemple de profil",
+      "profileText": "Un coordinateur des opérations de 29 ans qui envisage d'évoluer vers un rôle plus créatif et plus proche des gens.",
+      "personalityTitle": "Votre personnalité",
+      "personalityNote": "Scores d’auto-évaluation des Big Five, 0 à 100. Pour la réactivité émotionnelle, un score inférieur signifie plus calme.",
+      "traits": {
+        "O": {
+          "read": "Curieux et imaginatif : vous aimez les nouvelles idées et les problèmes ouverts."
+        },
+        "C": {
+          "read": "Organisé et fiable : vous terminez ce que vous avez commencé."
+        },
+        "E": {
+          "read": "À l’aise pour présenter dans une salle et tout aussi heureux de travailler seul."
+        },
+        "A": {
+          "read": "Chaleureux et coopératif : il est facile de travailler avec les gens."
+        },
+        "N": {
+          "read": "Restez sous pression : les délais et les commentaires directs vous ébranlent rarement."
+        }
+      },
+      "interestsTitle": "Vos intérêts",
+      "interestsNote": "Code Holland (RIASEC), 0-100 — quel genre de travail vous aimez.",
+      "interestsRead": "Votre code Holland est ASE – Artistique, Social, Entreprenant. Vous êtes attiré par un travail qui vous permet de créer des choses (Artistique 85), qui implique les gens (Social 78) et qui vous donne la possibilité de présenter ou de diriger (Entreprenant 60). Les tâches pratiques et routinières sont moins attrayantes (Réaliste 35, Conventionnel 48).",
+      "rolesTitle": "Où vous situez-vous – votre top 3",
+      "whyTitle": "Pourquoi ça te va",
+      "bringTitle": "Ce que tu apporterais",
+      "watchTitle": "Attention à",
+      "planTitle": "Vos 90 premiers jours",
+      "alsoTitle": "Ça vaut aussi le détour",
+      "roles": [
+        {
+          "title": "Concepteur UX/UI",
+          "why": "La conception UX/UI récompense exactement la combinaison que vous avez : la pensée créative, l’intérêt pour les gens et la patience pour affiner une solution jusqu’à ce qu’elle fonctionne réellement. Vous passeriez vos journées à découvrir où les utilisateurs sont bloqués, à dessiner des flux et des écrans et à tester si vos idées leur facilitent la vie. Avec Openness 80, vous apprécierez les problèmes désordonnés à un stade précoce ; avec Conscience 70, vous terminerez les détails au lieu de vous arrêter à la première idée.",
+          "bring": [
+            "Empathie pour les utilisateurs – Agréabilité 72 et Social 78 signifient que vous aimez vraiment entendre ce que pensent les autres.",
+            "Imagination visuelle – Artistique 85 : vous aimez façonner la mise en page, la couleur et le ton en quelque chose qui vous convient.",
+            "Stablement critiqué – Réactivité émotionnelle 36 : les critiques de conception peuvent être brutales et vous les prenez rarement personnellement."
+          ],
+          "watch": [
+            "Défendez les décisions de conception avec des preuves (citations d'utilisateurs, résultats de tests), et non avec du goût : une ouverture élevée peut vous attirer vers des idées intelligentes que les utilisateurs ne comprennent pas encore.",
+            "Vous êtes peut-être trop aimable dans vos commentaires : demandez « qu'est-ce qui vous a dérouté exactement ? » au lieu de calmer les choses en silence."
+          ],
+          "plan": [
+            {
+              "title": "Mois 1 — Démonter les choses",
+              "text": "Choisissez deux applications que vous utilisez quotidiennement et rédigez un démontage d'une page de chacune : ce que l'utilisateur essaie de faire, les points qui prêtent à confusion et un changement que vous proposeriez. Environ 3 à 4 heures par semaine. Terminez avec un wireframe Figma d'un écran."
+            },
+            {
+              "title": "Mois 2 — Testez avec de vraies personnes",
+              "text": "Redessinez un écran de votre démontage et montrez-le à trois personnes extérieures au service technique. Demandez à chacun d’accomplir une tâche pendant que vous regardez. Corrigez les deux pires points d’achoppement et conservez les captures d’écran avant/après."
+            },
+            {
+              "title": "Mois 3 — Publier la preuve",
+              "text": "Transformez le projet en une étude de cas de deux pages : le problème, ce que vous avez essayé, ce que les utilisateurs ont dit, les écrans finaux. Mettez-le sur LinkedIn ou sur un simple portfolio, demandez à 10 designers un feedback de 20 minutes et postulez à 5 postes juniors ou contractuels."
+            }
+          ]
+        },
+        {
+          "title": "Enseignant",
+          "why": "L’enseignement utilise les mêmes atouts sous un angle différent. Artistique 85 vous aide à rendre les idées claires et mémorables, Social 78 signifie que vous appréciez le moment où quelqu'un comprend enfin, et Consciencieuseté 70 vous permet de planifier des cours tout en étant préparé. La réactivité émotionnelle 36 compte plus qu'il n'y paraît : les salles de classe sont imprévisibles et vous restez stable lorsqu'une leçon tourne mal.",
+          "bring": [
+            "Vous faites perdurer les idées – Artistic 85 vous aide à expliquer un concept à travers une histoire, un exemple ou une image au lieu de simplement le raconter.",
+            "Vous appréciez le progrès des gens — Social 78 : le moment lumineux est ce que vous trouvez gratifiant, pas seulement le sujet lui-même.",
+            "Préparation fiable — Conscience 70 signifie que les plans de cours, la notation et les délais sont terminés."
+          ],
+          "watch": [
+            "L'enseignement implique beaucoup de répétitions et de gestion de classe, ce qui peut sembler lent si votre Openness 80 est à la recherche de nouveauté : regardez un vrai cours avant de prendre une décision.",
+            "Votre Agréabilité 72 peut rendre inconfortables les conversations difficiles avec les élèves ou les parents au début : entraînez-vous à dire les choses claires avec gentillesse."
+          ],
+          "plan": [
+            {
+              "title": "Mois 1 — Essayez-le avant de vous engager",
+              "text": "Suivez un enseignant pendant une journée ou faites du bénévolat pour donner une leçon dans un club de codage, une école de langue ou un centre communautaire local. Notez ce que vous avez apprécié et ce qui vous a épuisé."
+            },
+            {
+              "title": "Mois 2 — Enseigner un cours court",
+              "text": "Organisez un mini-cours de 3 séances (en ligne ou en personne) sur quelque chose que vous connaissez bien, pour 4 à 8 personnes. Demandez à chaque participant une chose qui a fonctionné et une autre qui n'a pas fonctionné."
+            },
+            {
+              "title": "Mois 3 — Vérifier l'itinéraire",
+              "text": "Comparez les exigences locales en matière d'enseignement (qualification, licence, portfolio) et parlez à deux enseignants en activité. Postulez à un poste d’assistant, de tuteur ou de formation pour tester l’adéquation."
+            }
+          ]
+        },
+        {
+          "title": "Graphiste",
+          "why": "La conception graphique est la plus axée sur l'artisanat de votre top trois : transformer des briefs en mises en page, en identités de marque, en campagnes sociales et en visuels. Artistic 85 est le moteur : vous remarquez la typographie, la couleur et l'équilibre sans qu'on vous le demande. Votre Social 78 et votre Agréabilité 72 vous aident à écouter ce dont un client a réellement besoin plutôt que de concevoir uniquement pour vous-même, et votre Conscience 70 signifie que vous pouvez livrer les fichiers à temps et gérer les révisions.",
+          "bring": [
+            "Un œil fort — Artistique 85 : la couleur, le type et la composition sont des choses auxquelles vous prêtez naturellement attention.",
+            "Sens du client — Social 78 et Agréabilité 72 permettent d'entendre plus facilement le véritable objectif derrière un brief.",
+            "Discipline en matière de délais – Consciencieux 70 garde les fichiers de version bien rangés et fait livrer le travail."
+          ],
+          "watch": [
+            "Le travail est souvent une répétition visuelle (redimensionnement, variations, exportations) — si votre Openness 80 a envie de nouveaux problèmes chaque semaine, visez les studios ou les équipes de marque internes plutôt que les agences de production.",
+            "Les révisions peuvent sembler personnelles : utilisez votre calme (Réactivité émotionnelle 36) pour demander quel changement compte le plus au lieu de tout refaire."
+          ],
+          "plan": [
+            {
+              "title": "Mois 1 — Reconstruire trois choses réelles",
+              "text": "Choisissez trois vraies marques ou affiches que vous jugez faibles et repensez chacune d’entre elles. Écrivez deux phrases par morceau expliquant l'objectif et le choix que vous avez fait."
+            },
+            {
+              "title": "Mois 2 — Construire un petit système visuel",
+              "text": "Créez un kit de marque simple pour un café fictif ou un projet parallèle : logo, palette de couleurs, typographie et trois publications sociales. Montrez-le à cinq personnes et demandez-leur quelle pièce vous semble la plus faible."
+            },
+            {
+              "title": "Mois 3 — Soyez devant les clients",
+              "text": "Publiez vos six meilleures pièces sur Behance ou sur une page de portfolio propre. Offrez un petit travail rémunéré ou bénévole à une entreprise locale, puis demandez un témoignage écrit et postulez à 5 postes de design junior."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Comment lire ce rapport",
+      "howBody": "Les scores proviennent de vos propres réponses : ils décrivent des préférences et non des limites. Une correspondance élevée signifie que le travail a tendance à convenir aux personnes ayant votre profil ; ce n’est pas une promesse de réussite ni un verdict sur ce que vous pouvez apprendre. Utilisez le rapport pour choisir ce que vous souhaitez tester en premier dans le monde réel, puis laissez l'expérience réelle décider.",
+      "disclaimer": "Ce rapport est un outil d’autoréflexion construit à partir de vos propres réponses. Il ne s’agit pas d’un diagnostic psychologique et un score de correspondance n’est pas une promesse de réussite professionnelle."
+    }
   },
   "email": {
     "subject": "Votre rapport Elwyn est prêt",

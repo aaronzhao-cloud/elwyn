@@ -129,7 +129,7 @@
       },
       {
         "q": "Posso ottenere un rimborso?",
-        "a": "No. Tutti gli acquisti sono definitivi e non offriamo rimborsi. Se il rapporto non si carica o qualcosa non funziona, contatta support@elwyn.app e lo risolveremo. Vedi la pagina Termini per i dettagli."
+        "a": "No. Tutti gli acquisti sono definitivi e non offriamo rimborsi. Se il rapporto non viene caricato o qualcosa non funziona, contatta support@elwyn.app e lo sistemeremo. Consulta la pagina Termini per i dettagli."
       }
     ],
     "ctaTitle": "Pronto a capirti un po' meglio?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Rapporto di esempio: test di idoneità alla carriera di Elwyn",
-    "metaDescription": "Scopri come si presenta un rapporto completo Elwyn Career Fit: le 3 principali corrispondenze di ruolo, perché si adattano, punti di forza, lacune da colmare e un piano d'azione di 90 giorni.",
-    "eyebrow": "Rapporto di esempio",
-    "title": "Come si presenta un rapporto completo",
-    "intro": "Questo è un esempio reale del rapporto completo Career Fit, generato per un profilo di esempio. Il tuo report utilizza le tue risposte e i tuoi 3 ruoli principali.",
-    "notice": "Solo profilo di esempio. Il tuo report è costruito in base alle tue risposte.",
-    "ctaTitle": "Vuoi vedere i tuoi primi 3 ruoli?",
-    "ctaBtn": "Sostieni gratuitamente il test Career Fit",
-    "ctaSub": "Risultato gratuito in circa 8 minuti. Il rapporto completo è un {price} una tantum: nessun account, nessun abbonamento.",
-    "sampleProfile": "Profilo del campione"
+    "metaTitle": "Esempio di rapporto completo: test di idoneità alla carriera di Elwyn",
+    "metaDescription": "Leggi un esempio completo del rapporto completo Elwyn Career Fit: spiegazione dei tuoi punteggi, 3 ruoli principali, perché si adattano, cosa tenere d'occhio e un piano d'azione di 90 giorni.",
+    "eyebrow": "Esempio di rapporto completo",
+    "title": "Guarda esattamente cosa ottieni",
+    "intro": "Un rapporto completo completo per un profilo di esempio immaginario: punteggi, i primi 3 ruoli, perché sono adatti a te, cosa cercare e i tuoi primi 90 giorni.",
+    "notice": "Profilo di esempio: il tuo rapporto è creato in base alle tue risposte.",
+    "ctaTitle": "Pronto per il tuo rapporto?",
+    "ctaBtn": "Sostieni il test Career Fit — gratuitamente",
+    "ctaSub": "Risultato gratuito in circa 8 minuti. Il rapporto completo è un {price} una tantum: PDF inviato via email subito dopo il pagamento, senza account, senza abbonamento.",
+    "sampleProfile": "Profilo di esempio",
+    "guide": {
+      "glanceTitle": "A colpo d'occhio",
+      "glanceBody": "La tua corrispondenza più forte è UX/UI Designer (90%), seguita da Teacher (82%) e Graphic Designer (74%). Combini una forte vena creativa (Artistico 85) con un reale interesse per le persone (Sociale 78). La tua personalità è aperta, affidabile, calda e calma sotto pressione: una combinazione che si adatta al lavoro in cui progetti, insegni o spieghi cose ad altre persone.",
+      "topMatchLabel": "La tua partita più forte",
+      "profileLabel": "Il profilo di esempio",
+      "profileText": "Un coordinatore operativo di 29 anni che esplora il passaggio a un ruolo più creativo e a contatto con le persone.",
+      "personalityTitle": "La tua personalità",
+      "personalityNote": "Punteggi autovalutati dei Big Five, 0–100. Per la Reattività emotiva un punteggio più basso significa più calmo.",
+      "traits": {
+        "O": {
+          "read": "Curioso e fantasioso: ti piacciono le nuove idee e i problemi aperti."
+        },
+        "C": {
+          "read": "Organizzato e affidabile: finisci ciò che inizi."
+        },
+        "E": {
+          "read": "Comoda presentazione in una stanza e altrettanto felice lavorando da solo."
+        },
+        "A": {
+          "read": "Cordiale e collaborativo: le persone trovano facile lavorare con te."
+        },
+        "N": {
+          "read": "Costante sotto pressione: scadenze e feedback schietti raramente ti scuotono."
+        }
+      },
+      "interestsTitle": "I tuoi interessi",
+      "interestsNote": "Codice olandese (RIASEC), 0–100: che tipo di lavoro ti piace.",
+      "interestsRead": "Il tuo codice olandese è ASE: Artistico, Sociale, Intraprendente. Sei attratto dal lavoro che ti consente di creare cose (Artistico 85), coinvolge le persone (Sociale 78) e ti dà spazio per proporre o guidare (Intraprendente 60). Le attività pratiche e di routine attraggono meno (Realistico 35, Convenzionale 48).",
+      "rolesTitle": "Dove ti adatti: i tuoi primi 3",
+      "whyTitle": "Perché ti sta bene",
+      "bringTitle": "Cosa porteresti",
+      "watchTitle": "Attenzione",
+      "planTitle": "I tuoi primi 90 giorni",
+      "alsoTitle": "Vale anche la pena dare un'occhiata",
+      "roles": [
+        {
+          "title": "Progettista UX/UI",
+          "why": "Il design UX/UI premia esattamente il mix che hai: pensiero creativo, interesse per le persone e la pazienza di perfezionare una soluzione finché non funziona davvero. Trascorrerai le tue giornate scoprendo dove gli utenti rimangono bloccati, disegnando flussi e schermate e testando se le tue idee rendono loro la vita più semplice. Con Openness 80 ti divertirai con i problemi disordinati nella fase iniziale; con Coscienziosità 70 finirai i dettagli invece di fermarti alla prima idea.",
+          "bring": [
+            "Empatia per gli utenti: Piacevolezza 72 e Sociale 78 significano che ti piace davvero sentire come pensano gli altri.",
+            "Immaginazione visiva - Artistico 85: ti piace modellare layout, colore e tono in qualcosa che ti sembra giusto.",
+            "Stabile sotto critica – Reattività emotiva 36: le revisioni del progetto possono essere brusche e raramente la prendi sul personale."
+          ],
+          "watch": [
+            "Difendi le decisioni di progettazione con prove (citazioni degli utenti, risultati dei test), non con gusto: un'elevata apertura può spingerti verso idee intelligenti che gli utenti non capiscono ancora.",
+            "Potresti essere troppo gentile nel feedback: chiedi \"cosa ti ha confuso esattamente?\" invece di appianare silenziosamente le cose."
+          ],
+          "plan": [
+            {
+              "title": "Mese 1: smonta le cose",
+              "text": "Scegli due app che usi quotidianamente e scrivi uno smontaggio di una pagina per ciascuna: cosa sta cercando di fare l'utente, dove crea confusione e una modifica che proporresti. Circa 3-4 ore settimanali. Termina con un wireframe Figma di uno schermo."
+            },
+            {
+              "title": "Mese 2: prova con persone reali",
+              "text": "Riprogetta una schermata dello smontaggio e mostrala a tre persone esterne al reparto tecnico. Chiedi a ciascuno di completare un'attività mentre guardi. Risolvi i due peggiori punti d'inciampo e conserva gli screenshot prima/dopo."
+            },
+            {
+              "title": "Mese 3: Pubblica prova",
+              "text": "Trasforma il progetto in un case study di due pagine: il problema, cosa hai provato, cosa hanno detto gli utenti, schermate finali. Mettilo su LinkedIn o su un semplice portfolio, chiedi a 10 designer 20 minuti di feedback e candidati a 5 ruoli junior o a contratto."
+            }
+          ]
+        },
+        {
+          "title": "Insegnante",
+          "why": "L’insegnamento utilizza gli stessi punti di forza da una prospettiva diversa. Artistico 85 ti aiuta a rendere le idee chiare e memorabili, Sociale 78 ti consente di goderti il ​​momento in cui qualcuno finalmente le capisce, e Coscienziosità 70 ti consente di pianificare le lezioni e presentarti comunque preparato. La reattività emotiva 36 conta più di quanto sembri: le aule sono imprevedibili e tu rimani costante quando una lezione va di traverso.",
+          "bring": [
+            "Fai in modo che le idee si attacchino: Artistico 85 ti aiuta a spiegare un concetto attraverso una storia, un esempio o un'immagine invece di limitarlo a raccontarlo.",
+            "Ti piacciono i progressi delle persone - Social 78: il momento della lampadina è ciò che trovi gratificante, non solo l'argomento in sé.",
+            "Preparazione affidabile: coscienziosità 70 significa che i piani delle lezioni, le correzioni e le scadenze vengono rispettati."
+          ],
+          "watch": [
+            "L'insegnamento comporta molte ripetizioni e gestione della classe, il che può sembrare lento se il tuo Openness 80 è alla ricerca di novità: guarda una vera lezione prima di decidere.",
+            "La tua gradevolezza 72 può rendere inizialmente scomode le conversazioni difficili con studenti o genitori: esercitati a dire con gentilezza le cose chiare."
+          ],
+          "plan": [
+            {
+              "title": "Mese 1: provalo prima di impegnarti",
+              "text": "Segui un insegnante per un giorno o fai volontariato per insegnare una lezione in un club di programmazione, una scuola di lingue o un centro comunitario locale. Scrivi cosa ti è piaciuto e cosa ti ha stancato."
+            },
+            {
+              "title": "Mese 2: insegna un breve corso",
+              "text": "Organizza un mini corso di 3 sessioni (online o di persona) su qualcosa che conosci bene, per 4-8 persone. Chiedi a ogni partecipante una cosa che ha funzionato e una che non ha funzionato."
+            },
+            {
+              "title": "Mese 3: controlla il percorso",
+              "text": "Confronta i requisiti locali per l'insegnamento (qualifica, licenza, portfolio) e parla con due insegnanti in servizio. Candidati a un assistente, tutor o ruolo di formazione per testare l'idoneità."
+            }
+          ]
+        },
+        {
+          "title": "Grafico",
+          "why": "Il graphic design è quello più incentrato sull'artigianato tra i tuoi primi tre: trasformare i brief in layout, identità di marchio, campagne social e immagini. Artistic 85 è il motore: noti la tipografia, il colore e l'equilibrio senza che te lo dica. Sociale 78 e Piacevolezza 72 ti aiutano ad ascoltare ciò di cui un cliente ha effettivamente bisogno piuttosto che progettare solo per te stesso, e Coscienziosità 70 significa che puoi consegnare i file in tempo e gestire le revisioni.",
+          "bring": [
+            "Un occhio forte – Artistico 85: colore, tipo e composizione sono cose a cui presti naturalmente attenzione.",
+            "Senso del cliente: Social 78 e Piacevolezza 72 rendono più facile comprendere il vero obiettivo dietro un brief.",
+            "Disciplina delle scadenze: coscienziosità 70 mantiene i file di versione in ordine e consegna il lavoro."
+          ],
+          "watch": [
+            "Il lavoro è spesso una ripetizione visiva (ridimensionamento, variazioni, esportazioni): se il tuo Openness 80 brama nuovi problemi ogni settimana, punta a studi o team interni del marchio piuttosto che ad agenzie di produzione.",
+            "Le revisioni possono sembrare personali: usa la tua calma (Reattività emotiva 36) per chiedere quale singolo cambiamento conta di più invece di rifare tutto."
+          ],
+          "plan": [
+            {
+              "title": "Mese 1 – Ricostruisci tre cose reali",
+              "text": "Scegli tre marchi o poster reali che ritieni deboli e ridisegna ciascuno di essi. Scrivi due frasi per pezzo spiegando l'obiettivo e la scelta che hai fatto."
+            },
+            {
+              "title": "Mese 2: costruisci un piccolo sistema visivo",
+              "text": "Crea un semplice kit per il marchio per un bar immaginario o un progetto parallelo: logo, tavolozza dei colori, tipografia e tre post sui social. Mostralo a cinque persone e chiedi quale pezzo sembra più debole."
+            },
+            {
+              "title": "Mese 3: fatti conoscere dai clienti",
+              "text": "Pubblica i tuoi sei migliori pezzi su Behance o su una pagina portfolio pulita. Offri un piccolo lavoro retribuito o pro bono a un'azienda locale, quindi chiedi una testimonianza scritta e candidati a 5 ruoli di progettazione junior."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Come leggere questo rapporto",
+      "howBody": "I punteggi derivano dalle tue risposte: descrivono le preferenze, non i limiti. Una corrispondenza alta significa che il lavoro tende a soddisfare le persone con il tuo profilo; non è una promessa di successo o un verdetto su ciò che puoi imparare. Utilizza il report per scegliere cosa testare prima nel mondo reale, poi lascia che sia l'esperienza reale a decidere.",
+      "disclaimer": "Questo rapporto è uno strumento di auto-riflessione costruito a partire dalle tue risposte. Non è una diagnosi psicologica e il punteggio di una partita non è una promessa di successo lavorativo."
+    }
   },
   "email": {
     "subject": "Il tuo rapporto Elwyn è pronto",

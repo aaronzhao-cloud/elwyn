@@ -129,7 +129,7 @@
       },
       {
         "q": "Kann ich eine Rückerstattung erhalten?",
-        "a": "Nein. Alle Käufe sind endgültig, Rückerstattungen bieten wir nicht an. Wenn der Bericht nicht lädt oder etwas defekt ist, wenden Sie sich an support@elwyn.app und wir beheben das Problem. Details finden Sie auf der Seite mit den Bedingungen."
+        "a": "Nein. Alle Käufe sind endgültig und wir bieten keine Rückerstattung an. Wenn der Bericht nicht geladen wird oder etwas kaputt ist, wenden Sie sich an support@elwyn.app und wir werden das Problem beheben. Einzelheiten finden Sie auf der Seite „Bedingungen“."
       }
     ],
     "ctaTitle": "Sind Sie bereit, sich selbst ein wenig besser zu verstehen?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Beispielbericht – Elwyn Career Fit Test",
-    "metaDescription": "Sehen Sie, wie ein vollständiger Elwyn Career Fit-Bericht aussieht: Die drei besten Rollen passen, warum sie passen, Stärken, zu schließende Lücken und ein 90-Tage-Aktionsplan.",
-    "eyebrow": "Beispielbericht",
-    "title": "Wie ein vollständiger Bericht aussieht",
-    "intro": "Dies ist ein echtes Beispiel für den vollständigen Career Fit-Bericht, der für ein Beispielprofil erstellt wurde. Ihr eigener Bericht verwendet Ihre Antworten und Ihre drei wichtigsten Rollen.",
-    "notice": "Nur Beispielprofil. Ihr Bericht basiert auf Ihren eigenen Antworten.",
-    "ctaTitle": "Möchten Sie Ihre eigenen Top-3-Rollen sehen?",
-    "ctaBtn": "Machen Sie den Career Fit-Test kostenlos",
-    "ctaSub": "Kostenloses Ergebnis in ca. 8 Minuten. Der vollständige Bericht ist einmalig {price} – kein Konto, kein Abonnement.",
-    "sampleProfile": "Beispielprofil"
+    "metaTitle": "Beispiel für einen vollständigen Bericht – Elwyn Career Fit Test",
+    "metaDescription": "Lesen Sie einen vollständigen Beispielbericht von Elwyn Career Fit: Erläuterung Ihrer Ergebnisse, Ihre drei besten Rollen, warum sie passen, worauf Sie achten sollten und ein 90-Tage-Aktionsplan.",
+    "eyebrow": "Beispiel für einen vollständigen Bericht",
+    "title": "Sehen Sie genau, was Sie bekommen",
+    "intro": "Ein vollständiger Bericht für ein fiktives Beispielprofil: Ergebnisse, Top-3-Rollen, warum sie zu Ihnen passen, worauf Sie achten sollten und Ihre ersten 90 Tage.",
+    "notice": "Beispielprofil – Ihr Bericht basiert auf Ihren eigenen Antworten.",
+    "ctaTitle": "Bereit für Ihren eigenen Bericht?",
+    "ctaBtn": "Machen Sie den Career Fit-Test – kostenlos",
+    "ctaSub": "Kostenloses Ergebnis in ca. 8 Minuten. Der vollständige Bericht ist ein einmaliges {price}: PDF, das Ihnen direkt nach dem Bezahlen per E-Mail zugesandt wird, kein Konto, kein Abonnement.",
+    "sampleProfile": "Beispielprofil",
+    "guide": {
+      "glanceTitle": "Auf einen Blick",
+      "glanceBody": "Ihre stärkste Übereinstimmung ist UX/UI-Designer (90 %), gefolgt von Lehrer (82 %) und Grafikdesigner (74 %). Sie vereinen eine ausgeprägte kreative Ader (Künstlerisch 85) mit echtem Interesse an Menschen (Sozial 78). Ihre Persönlichkeit ist offen, zuverlässig, warmherzig und ruhig unter Druck – eine Kombination, die zu einer Arbeit passt, bei der Sie Dinge entwerfen, unterrichten oder anderen Menschen erklären.",
+      "topMatchLabel": "Dein stärkstes Spiel",
+      "profileLabel": "Das Beispielprofil",
+      "profileText": "Ein 29-jähriger Betriebskoordinator erwägt den Wechsel in eine kreativere, den Menschen zugewandte Rolle.",
+      "personalityTitle": "Deine Persönlichkeit",
+      "personalityNote": "Big Five-Selbstberichtswerte, 0–100. Bei der emotionalen Reaktivität bedeutet ein niedrigerer Wert, dass Sie ruhiger sind.",
+      "traits": {
+        "O": {
+          "read": "Neugierig und einfallsreich – Sie haben Freude an neuen Ideen und offenen Problemen."
+        },
+        "C": {
+          "read": "Organisiert und zuverlässig – Sie bringen zu Ende, was Sie begonnen haben."
+        },
+        "E": {
+          "read": "Bequemes Präsentieren in einem Raum und ebenso viel Freude beim selbstständigen Arbeiten."
+        },
+        "A": {
+          "read": "Herzlich und kooperativ – die Zusammenarbeit mit Ihnen fällt den Menschen leicht."
+        },
+        "N": {
+          "read": "Bleiben Sie unter Druck – Fristen und unverblümtes Feedback bringen Sie selten aus der Fassung."
+        }
+      },
+      "interestsTitle": "Ihre Interessen",
+      "interestsNote": "Holland-Code (RIASEC), 0–100 – welche Art von Arbeit Ihnen Spaß macht.",
+      "interestsRead": "Ihr Holland-Code ist ASE – Artistic, Social, Enterprising. Sie fühlen sich zu einer Arbeit hingezogen, die es Ihnen ermöglicht, Dinge zu erschaffen (künstlerisch 85), die Menschen einbezieht (sozial 78) und Ihnen Raum für Präsentationen oder Führung gibt (unternehmungslustig 60). Praktische Aufgaben und Routineaufgaben sind weniger attraktiv (Realistisch 35, Konventionell 48).",
+      "rolesTitle": "Wo Sie hinpassen – Ihre Top 3",
+      "whyTitle": "Warum es zu Ihnen passt",
+      "bringTitle": "Was du mitbringen würdest",
+      "watchTitle": "Achten Sie auf",
+      "planTitle": "Ihre ersten 90 Tage",
+      "alsoTitle": "Auch einen Blick wert",
+      "roles": [
+        {
+          "title": "UX/UI-Designer",
+          "why": "UX/UI-Design belohnt genau die Mischung, die Sie haben: kreatives Denken, Interesse an Menschen und die Geduld, eine Lösung so lange zu verfeinern, bis sie tatsächlich funktioniert. Sie würden Ihre Tage damit verbringen, herauszufinden, wo Benutzer stecken bleiben, Abläufe und Bildschirme zu skizzieren und zu testen, ob Ihre Ideen ihnen das Leben erleichtern. Mit Openness 80 werden Sie Freude an den chaotischen Problemen im Frühstadium haben; Mit Gewissenhaftigkeit 70 werden Sie die Details fertigstellen, anstatt bei der ersten Idee stehen zu bleiben.",
+          "bring": [
+            "Empathie für Benutzer – Verträglichkeit 72 und Soziales 78 bedeuten, dass Sie wirklich gerne hören, wie andere Menschen denken.",
+            "Visuelle Vorstellungskraft – Künstlerisch 85: Sie genießen es, Layout, Farbe und Ton so zu gestalten, dass sie sich richtig anfühlen.",
+            "Ständig unter Kritik – Emotionale Reaktivität 36: Designbewertungen können unverblümt sein, und Sie nehmen es selten persönlich."
+          ],
+          "watch": [
+            "Verteidigen Sie Designentscheidungen mit Beweisen (Benutzerzitate, Testergebnisse), nicht mit Geschmack – eine hohe Offenheit kann Sie zu cleveren Ideen verleiten, die Benutzer noch nicht verstehen.",
+            "Möglicherweise sind Sie mit Ihrem Feedback zu zufrieden: Fragen Sie: „Was genau hat Sie verwirrt?“ anstatt die Dinge stillschweigend zu glätten."
+          ],
+          "plan": [
+            {
+              "title": "Monat 1 – Nehmen Sie die Dinge auseinander",
+              "text": "Wählen Sie zwei Apps aus, die Sie täglich verwenden, und schreiben Sie jeweils eine einseitige Zusammenfassung: Was der Benutzer versucht, wo es verwirrend wird und welche Änderung Sie vorschlagen würden. Etwa 3–4 Stunden pro Woche. Schließen Sie mit einem Figma-Drahtmodell eines Bildschirms ab."
+            },
+            {
+              "title": "Monat 2 – Testen Sie mit echten Menschen",
+              "text": "Gestalten Sie einen Bildschirm aus Ihrem Teardown neu und zeigen Sie ihn drei Personen außerhalb der Technik. Bitten Sie jeden, eine Aufgabe zu erledigen, während Sie zuschauen. Beheben Sie die beiden schlimmsten Stolperpunkte und behalten Sie Vorher-/Nachher-Screenshots bei."
+            },
+            {
+              "title": "Monat 3 – Beweis veröffentlichen",
+              "text": "Verwandeln Sie das Projekt in eine zweiseitige Fallstudie: das Problem, was Sie versucht haben, was die Benutzer gesagt haben, endgültige Bildschirme. Platzieren Sie es auf LinkedIn oder in einem einfachen Portfolio, bitten Sie 10 Designer um 20 Minuten Feedback und bewerben Sie sich auf 5 Junior- oder Vertragsstellen."
+            }
+          ]
+        },
+        {
+          "title": "Lehrer",
+          "why": "Der Unterricht nutzt dieselben Stärken aus einem anderen Blickwinkel. Mit der Stufe „Künstlerisch“ (85) können Sie Ideen klar und einprägsam formulieren. Mit „Sozial“ (78) können Sie den Moment genießen, in dem jemand sie endlich versteht, und mit der Stufe „Gewissenhaftigkeit (70)“ können Sie Unterrichtsstunden planen und trotzdem vorbereitet auftauchen. Emotionale Reaktionsfähigkeit 36 ​​ist wichtiger, als es sich anhört: Klassenzimmer sind unvorhersehbar und Sie bleiben ruhig, wenn eine Lektion schief geht.",
+          "bring": [
+            "Sie sorgen dafür, dass Ideen hängen bleiben – Artistic 85 hilft Ihnen, ein Konzept anhand einer Geschichte, eines Beispiels oder eines Bildes zu erklären, anstatt es nur zu erzählen.",
+            "Sie genießen den Fortschritt der Menschen – Soziales 78: Der Aha-Moment ist das, was Sie als lohnend empfinden, nicht nur das Thema selbst.",
+            "Zuverlässige Vorbereitung – Gewissenhaftigkeit 70 bedeutet, dass Unterrichtspläne, Korrekturen und Fristen eingehalten werden."
+          ],
+          "watch": [
+            "Der Unterricht erfordert viel Wiederholung und Unterrichtsmanagement, was sich langsam anfühlen kann, wenn Ihre Offenheit 80 auf der Suche nach Neuem ist – schauen Sie sich einen echten Kurs an, bevor Sie sich entscheiden.",
+            "Ihre Verträglichkeit 72 kann schwierige Gespräche mit Schülern oder Eltern zunächst unangenehm machen: Üben Sie, die klare Sache freundlich auszudrücken."
+          ],
+          "plan": [
+            {
+              "title": "Monat 1 – Probieren Sie es aus, bevor Sie sich verpflichten",
+              "text": "Begleiten Sie einen Lehrer einen Tag lang oder geben Sie ehrenamtlich eine Unterrichtsstunde in einem örtlichen Programmierclub, einer Sprachschule oder einem Gemeindezentrum. Schreiben Sie auf, was Ihnen Spaß gemacht hat und was Sie ausgelaugt hat."
+            },
+            {
+              "title": "Monat 2 – Unterrichten Sie einen kurzen Kurs",
+              "text": "Führen Sie einen dreiteiligen Minikurs (online oder persönlich) zu etwas durch, das Sie gut kennen, für 4–8 Personen. Fragen Sie jeden Teilnehmer nach einer Sache, die funktioniert hat, und einer, die nicht funktioniert hat."
+            },
+            {
+              "title": "Monat 3 – Überprüfen Sie die Route",
+              "text": "Vergleichen Sie die lokalen Anforderungen an den Unterricht (Qualifikation, Lizenz, Portfolio) und sprechen Sie mit zwei berufstätigen Lehrern. Bewerben Sie sich bei einem Assistenten, Tutor oder einer Schulungsstelle, um die Eignung zu testen."
+            }
+          ]
+        },
+        {
+          "title": "Grafikdesigner",
+          "why": "Grafikdesign konzentriert sich am stärksten auf das Handwerk Ihrer Top 3: Briefings in Layouts, Markenidentitäten, soziale Kampagnen und visuelle Elemente umwandeln. Artistic 85 ist der Motor – Sie bemerken Typografie, Farbe und Ausgewogenheit, ohne dass Sie es dazu sagen müssen. Ihre Sozialkompetenz 78 und Ihre Verträglichkeit 72 helfen Ihnen, zuzuhören, was ein Kunde tatsächlich braucht, anstatt nur für sich selbst zu entwerfen, und Gewissenhaftigkeit 70 bedeutet, dass Sie Dateien pünktlich liefern und Überarbeitungen durchführen können.",
+          "bring": [
+            "Ein starkes Auge – Künstlerisch 85: Farbe, Typ und Komposition sind Dinge, auf die Sie von Natur aus achten.",
+            "Kundensinn – Soziales 78 und Verträglichkeit 72 machen es einfacher, das eigentliche Ziel hinter einem Brief zu erkennen.",
+            "Termindisziplin – Gewissenhaftigkeit 70 sorgt für Ordnung in den Versionsdateien und sorgt dafür, dass die Arbeit geliefert wird."
+          ],
+          "watch": [
+            "Bei der Arbeit handelt es sich oft um visuelle Wiederholungen (Größenänderung, Variationen, Exporte) – wenn Ihr Openness 80 jede Woche nach neuen Problemen verlangt, zielen Sie eher auf Studios oder interne Markenteams als auf Produktionsagenturen ab.",
+            "Überarbeitungen können sich persönlich anfühlen: Nutzen Sie Ihre Ruhe (Emotionale Reaktivität 36), um zu fragen, welche einzelne Änderung am wichtigsten ist, anstatt alles noch einmal zu machen."
+          ],
+          "plan": [
+            {
+              "title": "Monat 1 – Bauen Sie drei echte Dinge wieder auf",
+              "text": "Wählen Sie drei echte Marken oder Poster aus, die Sie für schwach halten, und gestalten Sie jede einzelne neu. Schreiben Sie zwei Sätze pro Stück, in denen Sie das Ziel und die von Ihnen getroffene Entscheidung erläutern."
+            },
+            {
+              "title": "Monat 2 – Bauen Sie ein kleines visuelles System auf",
+              "text": "Erstellen Sie ein einfaches Markenkit für ein fiktives Café oder Nebenprojekt: Logo, Farbpalette, Typografie und drei Social-Media-Beiträge. Zeigen Sie es fünf Personen und fragen Sie, welches Stück sich am schwächsten anfühlt."
+            },
+            {
+              "title": "Monat 3 – Treten Sie vor Ihre Kunden",
+              "text": "Veröffentlichen Sie Ihre sechs besten Stücke auf Behance oder einer sauberen Portfolio-Seite. Bieten Sie einem lokalen Unternehmen einen kleinen bezahlten oder ehrenamtlichen Job an, bitten Sie dann um ein schriftliches Zeugnis und bewerben Sie sich auf fünf Junior-Designstellen."
+            }
+          ]
+        }
+      ],
+      "howTitle": "So lesen Sie diesen Bericht",
+      "howBody": "Die Bewertungen ergeben sich aus Ihren eigenen Antworten – sie beschreiben Vorlieben, keine Grenzen. Eine hohe Übereinstimmung bedeutet, dass die Arbeit tendenziell zu Personen mit Ihrem Profil passt. Es ist kein Erfolgsversprechen oder ein Urteil darüber, was man lernen kann. Nutzen Sie den Bericht, um auszuwählen, was zuerst in der realen Welt getestet werden soll, und lassen Sie dann die reale Erfahrung entscheiden.",
+      "disclaimer": "Dieser Bericht ist ein Selbstreflexionstool, das auf Ihren eigenen Antworten basiert. Es handelt sich nicht um eine psychologische Diagnose und ein Match-Score ist kein Versprechen auf beruflichen Erfolg."
+    }
   },
   "email": {
     "subject": "Ihr Elwyn-Bericht ist fertig",

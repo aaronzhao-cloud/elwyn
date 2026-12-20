@@ -129,7 +129,7 @@
       },
       {
         "q": "Pot primi o rambursare?",
-        "a": "Nu. Toate achizițiile sunt definitive și nu oferim rambursări. Dacă raportul nu se încarcă sau ceva este rupt, contactați support@elwyn.app și îl vom corecta. Consultați pagina Termeni pentru detalii."
+        "a": "Nu. Toate achizițiile sunt finale și nu oferim rambursări. Dacă raportul nu se încarcă sau ceva este rupt, contactați support@elwyn.app și îl vom repara. Consultați pagina Termeni pentru detalii."
       }
     ],
     "ctaTitle": "Sunteți gata să vă înțelegeți puțin mai bine?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Exemplu de raport — Elwyn Career Fit Test",
-    "metaDescription": "Vedeți cum arată un raport complet Elwyn Career Fit: top 3 potriviri de rol, de ce se potrivesc, punctele forte, lacune de eliminat și un plan de acțiune de 90 de zile.",
-    "eyebrow": "Exemplu de raport",
-    "title": "Cum arată un raport complet",
-    "intro": "Acesta este un exemplu real al raportului complet Career Fit, generat pentru un exemplu de profil. Propriul raport folosește răspunsurile tale și primele 3 roluri.",
-    "notice": "Numai un exemplu de profil. Raportul dumneavoastră este construit din propriile dumneavoastră răspunsuri.",
-    "ctaTitle": "Vrei să vezi propriile tale top 3 roluri?",
-    "ctaBtn": "Faceți gratuit testul Career Fit",
-    "ctaSub": "Rezultat gratuit in aproximativ 8 minute. Raportul complet este un {price} unic — fără cont, fără abonament.",
-    "sampleProfile": "Profilul eșantionului"
+    "metaTitle": "Exemplu de raport complet — Testul de adaptare a carierei Elwyn",
+    "metaDescription": "Citiți un eșantion complet de raport complet Elwyn Career Fit: scorurile dvs. explicate, primele 3 roluri, de ce se potrivesc, ce să urmăriți și un plan de acțiune de 90 de zile.",
+    "eyebrow": "Exemplu de raport complet",
+    "title": "Vezi exact ce primești",
+    "intro": "Un raport complet complet pentru un exemplu de profil fictiv: scoruri, primele 3 roluri, de ce ți se potrivesc, la ce să urmărești și primele 90 de zile.",
+    "notice": "Exemplu de profil — raportul tău este construit din propriile răspunsuri.",
+    "ctaTitle": "Ești gata pentru propriul tău raport?",
+    "ctaBtn": "Faceți testul Career Fit - gratuit",
+    "ctaSub": "Rezultat gratuit in aproximativ 8 minute. Raportul complet este un {price} unic: PDF trimis prin e-mail imediat după finalizare, fără cont, fără abonament.",
+    "sampleProfile": "Exemplu de profil",
+    "guide": {
+      "glanceTitle": "Dintr-o privire",
+      "glanceBody": "Cea mai puternică potrivire a ta este UX / UI Designer (90%), urmată de Teacher (82%) și Graphic Designer (74%). Combini o puternică tendință creativă (Artistic 85) cu un interes real pentru oameni (Social 78). Personalitatea ta este deschisă, de încredere, caldă și calmă sub presiune - o combinație care se potrivește cu munca în care proiectezi, predai sau explicați lucruri altor persoane.",
+      "topMatchLabel": "Cel mai puternic meci al tău",
+      "profileLabel": "Profilul exemplu",
+      "profileText": "Un coordonator de operațiuni în vârstă de 29 de ani care explorează o trecere într-un rol mai creativ, orientat spre oameni.",
+      "personalityTitle": "Personalitatea ta",
+      "personalityNote": "Scoruri de auto-raportare Big Five, 0–100. Pentru reactivitatea emoțională un scor mai mic înseamnă mai calm.",
+      "traits": {
+        "O": {
+          "read": "Curios și imaginativ - vă plac ideile noi și problemele deschise."
+        },
+        "C": {
+          "read": "Organizat și de încredere — terminați ceea ce începeți."
+        },
+        "E": {
+          "read": "Prezentarea confortabilă într-o cameră și la fel de fericit să lucrezi pe cont propriu."
+        },
+        "A": {
+          "read": "Cald și cooperant — oamenilor vă este ușor să lucrați."
+        },
+        "N": {
+          "read": "Stabil sub presiune — termenele limită și feedback-ul neclintit rareori te zguduie."
+        }
+      },
+      "interestsTitle": "Interesele tale",
+      "interestsNote": "Cod Olanda (RIASEC), 0–100 — ce fel de muncă vă place.",
+      "interestsRead": "Codul dumneavoastră Olanda este ASE — artistic, social, antreprenor. Sunteți atras de munca care vă permite să creați lucruri (Artistic 85), implică oameni (Social 78) și vă oferă spațiu pentru a prezenta sau conduce (Enterprising 60). Sarcinile practice și de rutină atrag mai puțin (Realistic 35, Convențional 48).",
+      "rolesTitle": "Unde vă potriviți - top 3",
+      "whyTitle": "De ce ți se potrivește",
+      "bringTitle": "Ce ai aduce",
+      "watchTitle": "Atenție la",
+      "planTitle": "Primele tale 90 de zile",
+      "alsoTitle": "De asemenea, merită o privire",
+      "roles": [
+        {
+          "title": "Designer UX/UI",
+          "why": "Designul UX / UI recompensează exact mixul pe care îl aveți: gândire creativă, interes pentru oameni și răbdarea de a perfecționa o soluție până când funcționează efectiv. V-ați petrece zilele descoperind unde utilizatorii rămân blocați, schițând fluxuri și ecrane și testând dacă ideile dvs. le fac viața mai ușoară. Cu Openness 80 vă veți bucura de problemele dezordonate în stadiu incipient; cu Constientiousness 70 vei termina detaliile in loc sa te opresti la prima idee.",
+          "bring": [
+            "Empatie pentru utilizatori — Acordabilitatea 72 și Social 78 înseamnă că îți place cu adevărat să auzi cum gândesc alții.",
+            "Imaginație vizuală — Artistic 85: vă place să modelați aspectul, culoarea și tonul în ceva care se simte corect.",
+            "Stabil sub critică — Reactivitate emoțională 36: recenziile de design pot fi directe și rareori o luați personal."
+          ],
+          "watch": [
+            "Apărați deciziile de proiectare cu dovezi (citatele utilizatorilor, rezultatele testelor), nu gust - Deschiderea ridicată vă poate trage spre idei inteligente pe care utilizatorii nu le înțeleg încă.",
+            "S-ar putea să fii prea agreabil în feedback: întreabă „ce anume te-a derutat?” în loc să netezi lucrurile în liniște."
+          ],
+          "plan": [
+            {
+              "title": "Luna 1 - Demontați lucrurile",
+              "text": "Alegeți două aplicații pe care le utilizați zilnic și scrieți un demontare de o pagină pentru fiecare: ce încearcă utilizatorul să facă, unde devine confuz și o schimbare pe care ați propune-o. Aproximativ 3-4 ore pe săptămână. Terminați cu un cadru Figma pentru un ecran."
+            },
+            {
+              "title": "Luna 2 — Testați cu oameni reali",
+              "text": "Reproiectează un ecran de la demontare și arată-l celor trei persoane din afara tehnologiei. Cereți fiecăruia să finalizeze o sarcină în timp ce vizionați. Remediați cele mai grave două puncte de poticnire și păstrați capturile de ecran înainte/după."
+            },
+            {
+              "title": "Luna 3 — Publicați dovada",
+              "text": "Transformați proiectul într-un studiu de caz de două pagini: problema, ce ați încercat, ce au spus utilizatorii, ecranele finale. Pune-l pe LinkedIn sau pe un portofoliu simplu, cere 10 designeri 20 de minute de feedback și aplică la 5 roluri junior sau contract."
+            }
+          ]
+        },
+        {
+          "title": "Profesor",
+          "why": "Predarea folosește aceleași puncte forte dintr-un unghi diferit. Artistic 85 vă ajută să faceți ideile clare și memorabile, Social 78 înseamnă că vă bucurați de momentul în care cineva îl primește în sfârșit, iar Conscientiousness 70 vă permite să planificați lecții și să veniți totuși pregătiți. Reactivitatea emoțională 36 contează mai mult decât pare: sălile de clasă sunt imprevizibile și rămâi neclintit atunci când o lecție merge în lateral.",
+          "bring": [
+            "Faceți ca ideile să rămână lipite — Artistic 85 vă ajută să explicați un concept prin poveste, exemplu sau imagine, în loc să îl spuneți.",
+            "Te bucuri de progresul oamenilor — Social 78: momentul becului este ceea ce găsești satisfăcător, nu doar subiectul în sine.",
+            "Pregătire de încredere — Conștiință 70 înseamnă că planurile de lecție, marcarea și termenele limită sunt îndeplinite."
+          ],
+          "watch": [
+            "Predarea implică multă repetare și gestionarea sălii de clasă, ceea ce poate fi lent dacă Openness 80 caută noutate - urmăriți o clasă adevărată înainte de a decide.",
+            "Amabilitatea ta 72 poate face conversațiile dificile cu elevii sau părinții să fie inconfortabile la început: exersează-te să spui cu amabilitate lucrul clar."
+          ],
+          "plan": [
+            {
+              "title": "Luna 1 — Încercați înainte de a vă angaja",
+              "text": "Umblă un profesor pentru o zi sau oferă-te voluntar pentru a preda o lecție la un club local de codificare, o școală de limbi străine sau un centru comunitar. Scrieți ce v-a plăcut și ce v-a epuizat."
+            },
+            {
+              "title": "Luna 2 — Predați un curs scurt",
+              "text": "Rulați un mini curs de 3 sesiuni (online sau personal) despre ceva pe care îl cunoașteți bine, pentru 4–8 persoane. Cereți fiecărui participant un lucru care a funcționat și unul care nu a funcționat."
+            },
+            {
+              "title": "Luna 3 — Verificați ruta",
+              "text": "Comparați cerințele locale pentru predare (calificare, licență, portofoliu) și discutați cu doi profesori care lucrează. Aplicați la un singur asistent, tutore sau rol de formare pentru a testa potrivirea."
+            }
+          ]
+        },
+        {
+          "title": "Designer grafic",
+          "why": "Designul grafic este cel mai axat pe artizanat dintre primele trei: transformarea brief-urilor în machete, identități de brand, campanii sociale și imagini. Artistic 85 este motorul — observi tipografia, culoarea și echilibrul fără să ți se spună. Social 78 și Agreeableness 72 vă ajută să ascultați ceea ce are nevoie de fapt un client, mai degrabă decât să proiectați numai pentru dvs., iar Conștientiousness 70 înseamnă că puteți livra fișierele la timp și puteți gestiona revizuirile.",
+          "bring": [
+            "Un ochi puternic — Artistic 85: culoarea, tipul și compoziția sunt lucruri la care acordați atenție în mod natural.",
+            "Sensul clientului — Social 78 și Agreeableness 72 fac mai ușor să auziți scopul real din spatele unui brief.",
+            "Disciplina termenului limită — Conscientiousness 70 menține fișierele de versiune ordonate și primește munca."
+          ],
+          "watch": [
+            "Lucrul este adesea repetiție vizuală (redimensionare, variații, exporturi) - dacă Openness 80 dorește noi probleme în fiecare săptămână, ținește-te spre studiouri sau echipe de marcă interne, mai degrabă decât agenții de producție.",
+            "Revizuirile pot fi personale: folosește-ți calmul (Reactivitatea emoțională 36) pentru a întreba care schimbare contează cel mai mult, în loc să refaci totul."
+          ],
+          "plan": [
+            {
+              "title": "Luna 1 – Reconstruiește trei lucruri reale",
+              "text": "Alege trei mărci sau postere reale pe care le consideri slabe și reproiectează-le pe fiecare. Scrieți două propoziții pe bucată, explicând scopul și alegerea pe care ați făcut-o."
+            },
+            {
+              "title": "Luna 2 — Construiți un mic sistem vizual",
+              "text": "Creați un set simplu de brand pentru o cafenea fictivă sau un proiect secundar: logo, paletă de culori, tipografie și trei postări sociale. Arată-l cinci persoane și întreabă care piesă se simte cel mai slab."
+            },
+            {
+              "title": "Luna 3 — Treci în fața clienților",
+              "text": "Postează cele mai bune șase piese ale tale pe Behance sau pe o pagină de portofoliu curată. Oferiți un loc de muncă mic plătit sau pro-bono unei afaceri locale, apoi cereți o mărturie scrisă și aplicați pentru 5 roluri de design junior."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Cum să citești acest raport",
+      "howBody": "Scorurile provin din propriile răspunsuri – ele descriu preferințele, nu limitele. O potrivire mare înseamnă că munca tinde să se potrivească persoanelor cu profilul tău; nu este o promisiune de succes sau un verdict asupra a ceea ce poți învăța. Utilizați raportul pentru a alege ce să testați mai întâi în lumea reală, apoi lăsați experiența reală să decidă.",
+      "disclaimer": "Acest raport este un instrument de auto-reflecție construit din propriile răspunsuri. Nu este un diagnostic psihologic, iar un scor de meci nu este o promisiune de succes la locul de muncă."
+    }
   },
   "email": {
     "subject": "Raportul tău Elwyn este gata",

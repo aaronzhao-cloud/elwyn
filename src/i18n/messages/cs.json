@@ -129,7 +129,7 @@
       },
       {
         "q": "Mohu získat náhradu?",
-        "a": "Ne. Všechny nákupy jsou konečné a neposkytujeme vrácení peněz. Pokud se sestava nenačte nebo je něco nefunkční, kontaktujte support@elwyn.app a my to napravíme. Podrobnosti najdete na stránce Podmínky."
+        "a": "Ne. Všechny nákupy jsou konečné a neposkytujeme vrácení peněz. Pokud se sestava nenačte nebo je něco nefunkční, kontaktujte support@elwyn.app a my to opravíme. Podrobnosti naleznete na stránce Podmínky."
       }
     ],
     "ctaTitle": "Jste připraveni trochu lépe porozumět sami sobě?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Ukázka zprávy — Elwyn Career Fit Test",
-    "metaDescription": "Podívejte se, jak vypadá kompletní zpráva Elwyn Career Fit: 3 nejlepší shody rolí, proč se hodí, silné stránky, mezery k odstranění a 90denní akční plán.",
-    "eyebrow": "Ukázka zprávy",
-    "title": "Jak vypadá úplná zpráva",
-    "intro": "Toto je skutečný příklad úplné zprávy Career Fit vytvořené pro vzorový profil. Vaše vlastní zpráva používá vaše odpovědi a vaše 3 hlavní role.",
-    "notice": "Pouze příklad profilu. Vaše zpráva je sestavena z vašich vlastních odpovědí.",
-    "ctaTitle": "Chcete vidět své vlastní top 3 role?",
-    "ctaBtn": "Udělejte si bezplatný test Career Fit",
-    "ctaSub": "Volný výsledek za cca 8 minut. Úplná zpráva je jednorázová {price} — žádný účet, žádné předplatné.",
-    "sampleProfile": "Ukázkový profil"
+    "metaTitle": "Ukázka úplné zprávy — Elwyn Career Fit Test",
+    "metaDescription": "Přečtěte si kompletní ukázku kompletní zprávy Elwyn Career Fit: vysvětlené vaše skóre, vaše 3 nejlepší role, proč se hodí, na co si dát pozor a 90denní akční plán.",
+    "eyebrow": "Ukázka úplné zprávy",
+    "title": "Podívejte se, co přesně dostanete",
+    "intro": "Kompletní úplná zpráva pro fiktivní příklad profilu: skóre, 3 nejlepší role, proč se vám hodí, na co si dát pozor a prvních 90 dní.",
+    "notice": "Příklad profilu – váš přehled je vytvořen z vašich vlastních odpovědí.",
+    "ctaTitle": "Jste připraveni na vlastní zprávu?",
+    "ctaBtn": "Udělejte si test Career Fit – zdarma",
+    "ctaSub": "Volný výsledek za cca 8 minut. Úplná zpráva je jednorázová {price}: PDF vám bude zasláno e-mailem ihned po zaplacení, žádný účet, žádné předplatné.",
+    "sampleProfile": "Příklad profilu",
+    "guide": {
+      "glanceTitle": "Na první pohled",
+      "glanceBody": "Vaše nejsilnější shoda je UX / UI Designer (90 %), následuje Učitel (82 %) a Grafický designér (74 %). Spojujete silný tvůrčí proud (Umělecké 85) se skutečným zájmem o lidi (Sociální 78). Vaše osobnost je otevřená, spolehlivá, vřelá a klidná pod tlakem – kombinace, která se hodí k práci, kde navrhujete, učíte nebo vysvětlujete věci jiným lidem.",
+      "topMatchLabel": "Váš nejsilnější zápas",
+      "profileLabel": "Příklad profilu",
+      "profileText": "29letý operační koordinátor, který zkoumá přechod do kreativnější role orientované na lidi.",
+      "personalityTitle": "Vaši osobnost",
+      "personalityNote": "Skóre sebehodnocení Velké pětky, 0–100. Pro emocionální reaktivitu znamená nižší skóre klidnější.",
+      "traits": {
+        "O": {
+          "read": "Zvědavý a nápaditý – baví vás nové nápady a otevřené problémy."
+        },
+        "C": {
+          "read": "Organizované a spolehlivé – dokončíte, co začnete."
+        },
+        "E": {
+          "read": "Pohodlná prezentace v místnosti a stejně radostná práce na vlastní pěst."
+        },
+        "A": {
+          "read": "Vstřícní a spolupracující – pro lidi je snadné s vámi pracovat."
+        },
+        "N": {
+          "read": "Stabilní pod tlakem – termíny a tupá zpětná vazba vás jen zřídkakdy otřesou."
+        }
+      },
+      "interestsTitle": "Vaše zájmy",
+      "interestsNote": "Holandský kód (RIASEC), 0–100 — jaký druh práce vás baví.",
+      "interestsRead": "Váš holandský kód je ASE — Umělecké, Společenské, Podnikavé. Láká vás práce, která vám umožňuje tvořit věci (Umělecké 85), zapojuje lidi (Sociální 78) a dává vám prostor propagovat nebo vést (Podnikavé 60). Praktické a rutinní úkoly lákají méně (realistické 35, běžné 48).",
+      "rolesTitle": "Kam se hodíte – vaše top 3",
+      "whyTitle": "Proč se vám to hodí",
+      "bringTitle": "Co bys přinesl",
+      "watchTitle": "Pozor na",
+      "planTitle": "Prvních 90 dní",
+      "alsoTitle": "Také stojí za shlédnutí",
+      "roles": [
+        {
+          "title": "UX / UI Designer",
+          "why": "UX / UI design odměňuje přesně ten mix, který máte: kreativní myšlení, zájem o lidi a trpělivost vylepšovat řešení, dokud nebude skutečně fungovat. Celé dny byste trávili zjišťováním, kde uživatelé uvízli, kreslením toků a obrazovek a testováním, zda jim vaše nápady usnadňují život. S Openness 80 si užijete chaotické problémy v rané fázi; se Svědomitostí 70 dokončíte detaily místo toho, abyste se zastavili u prvního nápadu.",
+          "bring": [
+            "Empatie pro uživatele — Agreeableness 72 a Social 78 znamenají, že opravdu rádi slyšíte, jak ostatní lidé myslí.",
+            "Vizuální představivost — Artistic 85: baví vás tvarování rozvržení, barvy a tónu do něčeho, co je správné.",
+            "Stabilní pod kritikou — Emocionální reaktivita 36: recenze designu mohou být neomalené a málokdy to berete osobně."
+          ],
+          "watch": [
+            "Obhajujte svá rozhodnutí o designu důkazy (uživatelské citáty, výsledky testů), nikoli vkusem – vysoká otevřenost vás může přitáhnout k chytrým nápadům, kterým uživatelé dosud nerozumí.",
+            "Možná budete ve zpětné vazbě příliš souhlasní: zeptejte se „co přesně vás zmátlo?“ místo tichého uhlazování věcí."
+          ],
+          "plan": [
+            {
+              "title": "Měsíc 1 – Rozdělte věci",
+              "text": "Vyberte dvě aplikace, které denně používáte, a napište jednostránkový rozpis každé z nich: co se uživatel snaží udělat, kde je to matoucí, a jednu změnu, kterou byste navrhli. Cca 3–4 hodiny týdně. Dokončete drátěným modelem Figma jedné obrazovky."
+            },
+            {
+              "title": "2. měsíc — Test se skutečnými lidmi",
+              "text": "Změňte design jedné obrazovky z vaší demolice a ukažte ji třem lidem mimo techniku. Požádejte každého, aby během sledování dokončil jeden úkol. Opravte dva nejhorší body úrazu a ponechte si snímky obrazovky před/po."
+            },
+            {
+              "title": "3. měsíc — Zveřejněte důkaz",
+              "text": "Udělejte z projektu dvoustránkovou případovou studii: problém, co jste zkoušeli, co říkali uživatelé, závěrečné obrazovky. Vložte to na LinkedIn nebo do jednoduchého portfolia, požádejte 10 designérů o 20 minut zpětné vazby a přihlaste se na 5 juniorských nebo smluvních rolí."
+            }
+          ]
+        },
+        {
+          "title": "Učitel",
+          "why": "Výuka využívá stejné silné stránky z jiného úhlu. Artistic 85 vám pomůže učinit myšlenky jasnými a zapamatovatelnými, Social 78 znamená, že si užijete okamžik, kdy to někdo konečně dostane, a Conscientiousness 70 vám umožní plánovat lekce a přitom přijít připraveni. Emocionální reaktivita 36 záleží víc, než to zní: třídy jsou nepředvídatelné, a když lekce jde stranou, zůstanete v klidu.",
+          "bring": [
+            "Udržíte nápady — Artistic 85 vám pomůže vysvětlit koncept prostřednictvím příběhu, příkladu nebo obrázku, místo toho, abyste jej jen vyprávěli.",
+            "Užíváte si pokrok lidí — Sociální 78: Za odměnu považujete okamžik žárovky, nejen samotný předmět.",
+            "Spolehlivá příprava — Svědomitost 70 znamená, že plány hodin, známkování a termíny jsou hotové."
+          ],
+          "watch": [
+            "Výuka zahrnuje spoustu opakování a vedení třídy, což může být pomalé, pokud vaše Openness 80 hledá novinku – než se rozhodnete, sledujte skutečnou třídu.",
+            "Vaše vstřícnost 72 může zpočátku znepříjemňovat obtížné rozhovory se studenty nebo rodiči: nacvičte si laskavě říkat jasnou věc."
+          ],
+          "plan": [
+            {
+              "title": "Měsíc 1 – Vyzkoušejte to, než se zavážete",
+              "text": "Zastínujte učitele na jeden den nebo dobrovolně vyučujte jednu lekci v místním kódovacím klubu, jazykové škole nebo komunitním centru. Napište, co vás bavilo a co vás vyčerpávalo."
+            },
+            {
+              "title": "2. měsíc — Vyučujte jeden krátký kurz",
+              "text": "Udělejte si 3-sekční mini kurz (online nebo osobně) na něco, co dobře znáte, pro 4–8 lidí. Požádejte každého účastníka o jednu věc, která fungovala a která ne."
+            },
+            {
+              "title": "3. měsíc — Zkontrolujte trasu",
+              "text": "Porovnejte místní požadavky na výuku (kvalifikace, licence, portfolio) a promluvte si se dvěma pracujícími učiteli. Přihlaste se na jednoho asistenta, tutora nebo tréninkovou roli, abyste otestovali, jak se hodí."
+            }
+          ]
+        },
+        {
+          "title": "Grafický designér",
+          "why": "Grafický design je nejvíce řemeslně zaměřený z vašich tří nejlepších: přeměna slipů na rozvržení, identitu značky, sociální kampaně a vizuály. Artistic 85 je motorem – všimnete si typografie, barev a vyvážení, aniž byste k tomu byli vyzváni. Your Social 78 a Agreeableness 72 vám pomohou naslouchat tomu, co klient skutečně potřebuje, než abyste navrhovali pouze pro sebe, a Conscientiousness 70 znamená, že můžete doručovat soubory včas a zpracovávat revize.",
+          "bring": [
+            "Silné oko — Artistic 85: barva, typ a kompozice jsou věci, kterým přirozeně věnujete pozornost.",
+            "Client-Sense — Social 78 a Agreeableness 72 usnadňují slyšet skutečný cíl za briefem.",
+            "Termínová disciplína — Svědomitost 70 udržuje soubory verzí uklizené a práci zajišťuje."
+          ],
+          "watch": [
+            "Práce je často vizuální opakování (změna velikosti, variace, exporty) — pokud vaše Openness 80 touží po nových problémech každý týden, zaměřte se spíše na studia nebo interní značkové týmy než na produkční agentury.",
+            "Revize mohou být osobní: použijte svůj klid (Emoční reaktivita 36) a zeptejte se, která jednotlivá změna je nejdůležitější, místo abyste vše opakovali."
+          ],
+          "plan": [
+            {
+              "title": "Měsíc 1 — Přestavte tři skutečné věci",
+              "text": "Vyberte si tři skutečné značky nebo plakáty, které považujete za slabé, a každou z nich předělejte. Napište dvě věty ke každému dílu vysvětlující cíl a vaši volbu."
+            },
+            {
+              "title": "2. měsíc — Vybudujte si malý vizuální systém",
+              "text": "Vytvořte jednoduchou sadu značky pro fiktivní kavárnu nebo vedlejší projekt: logo, barevnou paletu, typografii a tři sociální příspěvky. Ukaž to pěti lidem a zeptej se, který kousek se cítí nejslabší."
+            },
+            {
+              "title": "3. měsíc — Dostaňte se před klienty",
+              "text": "Zveřejněte svých šest nejlepších kousků na Behance nebo na čisté stránce portfolia. Nabídněte jednu malou placenou nebo pro-bono práci místnímu podniku, poté požádejte o písemný posudek a přihlaste se na 5 juniorských designérských rolí."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Jak číst tuto zprávu",
+      "howBody": "Skóre pochází z vašich vlastních odpovědí – popisují preference, nikoli limity. Vysoká shoda znamená, že práce obvykle vyhovuje lidem s vaším profilem; není to příslib úspěchu nebo verdikt o tom, co se můžete naučit. Použijte zprávu k výběru toho, co chcete nejprve otestovat v reálném světě, a poté nechte rozhodnout skutečnou zkušenost.",
+      "disclaimer": "Tato zpráva je nástroj pro sebereflexi vytvořený z vašich vlastních odpovědí. Není to psychologická diagnóza a výsledek zápasu není příslibem pracovního úspěchu."
+    }
   },
   "email": {
     "subject": "Vaše Elwynovo hlášení je připraveno",

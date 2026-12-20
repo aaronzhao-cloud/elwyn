@@ -129,7 +129,7 @@
       },
       {
         "q": "Kan ik een terugbetaling krijgen?",
-        "a": "Nee. Alle aankopen zijn definitief en we bieden geen restituties aan. Als het rapport niet laadt of er is iets kapot, neem dan contact op met support@elwyn.app en wij lossen het op. Zie de pagina Voorwaarden voor meer informatie."
+        "a": "Nee. Alle aankopen zijn definitief en we bieden geen restitutie aan. Als het rapport niet laadt of er iets kapot is, neem dan contact op met support@elwyn.app en we zullen het repareren. Zie de pagina Voorwaarden voor meer informatie."
       }
     ],
     "ctaTitle": "Klaar om jezelf een beetje beter te begrijpen?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Voorbeeldrapport — Elwyn Career Fit Test",
-    "metaDescription": "Bekijk hoe een volledig Elwyn Career Fit-rapport eruit ziet: top 3-rolmatches, waarom ze passen, sterke punten, gaten die moeten worden gedicht en een actieplan van 90 dagen.",
-    "eyebrow": "Voorbeeldrapport",
-    "title": "Hoe een volledig rapport eruit ziet",
-    "intro": "Dit is een echt voorbeeld van het volledige Career Fit-rapport, gegenereerd voor een voorbeeldprofiel. Uw eigen rapport gebruikt uw antwoorden en uw top 3 rollen.",
-    "notice": "Alleen voorbeeldprofiel. Uw rapport is opgebouwd uit uw eigen antwoorden.",
-    "ctaTitle": "Wil je je eigen top 3 rollen zien?",
-    "ctaBtn": "Doe gratis de Career Fit test",
-    "ctaSub": "Gratis resultaat in ongeveer 8 minuten. Het volledige rapport is eenmalig {price} — geen account, geen abonnement.",
-    "sampleProfile": "Voorbeeld profiel"
+    "metaTitle": "Voorbeeld van een volledig rapport — Elwyn Career Fit Test",
+    "metaDescription": "Lees een compleet voorbeeld van het volledige Elwyn Career Fit-rapport: uw scores uitgelegd, uw top 3-rollen, waarom ze passen, waar u op moet letten en een actieplan van 90 dagen.",
+    "eyebrow": "Voorbeeld van een volledig rapport",
+    "title": "Zie precies wat u krijgt",
+    "intro": "Een compleet volledig rapport voor een fictief voorbeeldprofiel: scores, top 3-rollen, waarom ze bij je passen, waar je op moet letten en je eerste 90 dagen.",
+    "notice": "Voorbeeldprofiel — uw rapport is opgebouwd uit uw eigen antwoorden.",
+    "ctaTitle": "Klaar voor je eigen rapport?",
+    "ctaBtn": "Doe de Career Fit-test – gratis",
+    "ctaSub": "Gratis resultaat in ongeveer 8 minuten. Het volledige rapport wordt eenmalig {price}: PDF naar u gemaild direct na het afrekenen, geen account, geen abonnement.",
+    "sampleProfile": "Voorbeeld profiel",
+    "guide": {
+      "glanceTitle": "In één oogopslag",
+      "glanceBody": "Jouw sterkste match is UX/UI Designer (90%), gevolgd door Teacher (82%) en Graphic Designer (74%). Je combineert een sterke creatieve inslag (Artistiek 85) met een echte interesse in mensen (Sociaal 78). Je persoonlijkheid is open, betrouwbaar, warm en kalm onder druk; een combinatie die past bij werk waarbij je dingen ontwerpt, lesgeeft of uitlegt aan andere mensen.",
+      "topMatchLabel": "Je sterkste match",
+      "profileLabel": "Het voorbeeldprofiel",
+      "profileText": "Een 29-jarige operationeel coördinator die een overstap naar een creatievere, mensgerichte rol onderzoekt.",
+      "personalityTitle": "Jouw persoonlijkheid",
+      "personalityNote": "Big Five-zelfrapportagescores, 0–100. Voor Emotionele reactiviteit betekent een lagere score rustiger.",
+      "traits": {
+        "O": {
+          "read": "Nieuwsgierig en fantasierijk: je houdt van nieuwe ideeën en open problemen."
+        },
+        "C": {
+          "read": "Georganiseerd en betrouwbaar: u maakt af waar u aan begint."
+        },
+        "E": {
+          "read": "Comfortabel presenteren in een ruimte en even graag alleen werken."
+        },
+        "A": {
+          "read": "Warm en meewerkend: mensen vinden het gemakkelijk om met je samen te werken."
+        },
+        "N": {
+          "read": "Stabiel onder druk: deadlines en botte feedback brengen je zelden in verwarring."
+        }
+      },
+      "interestsTitle": "Jouw interesses",
+      "interestsNote": "Holland code (RIASEC), 0–100 — wat voor soort werk je leuk vindt.",
+      "interestsRead": "Jouw Holland-code is ASE: Artistiek, Sociaal, Ondernemend. Je voelt je aangetrokken tot werk waarbij je dingen kunt creëren (Artistiek 85), mensen erbij betrekt (Sociaal 78) en je de ruimte geeft om te pitchen of leiding te geven (Ondernemend 60). Praktische en routinematige taken spreken minder aan (Realistisch 35, Conventioneel 48).",
+      "rolesTitle": "Waar jij past – jouw top 3",
+      "whyTitle": "Waarom het bij jou past",
+      "bringTitle": "Wat je zou meenemen",
+      "watchTitle": "Pas op voor",
+      "planTitle": "Je eerste 90 dagen",
+      "alsoTitle": "Ook een kijkje waard",
+      "roles": [
+        {
+          "title": "UX / UI-ontwerper",
+          "why": "UX/UI-design beloont precies de mix die je hebt: creatief denken, interesse in mensen en het geduld om een oplossing te verfijnen totdat deze daadwerkelijk werkt. Je besteedt je dagen aan het uitzoeken waar gebruikers vastlopen, het schetsen van stromen en schermen en het testen of jouw ideeën hun leven gemakkelijker maken. Met Openness 80 zul je genieten van de rommelige problemen in een vroeg stadium; met Consciëntieusheid 70 maak je de details af in plaats van te stoppen bij het eerste idee.",
+          "bring": [
+            "Empathie voor gebruikers — Vriendelijkheid 72 en Sociaal 78 betekenen dat je het echt leuk vindt om te horen hoe andere mensen denken.",
+            "Visuele verbeelding — Artistiek 85: je geniet ervan om lay-out, kleur en toon vorm te geven tot iets dat goed voelt.",
+            "Stabiel onder kritiek — Emotionele reactiviteit 36: ontwerprecensies kunnen bot zijn, en je vat het zelden persoonlijk op."
+          ],
+          "watch": [
+            "Verdedig ontwerpbeslissingen met bewijsmateriaal (citaten van gebruikers, testresultaten), niet met smaak. Hoge openheid kan je naar slimme ideeën lokken die gebruikers nog niet begrijpen.",
+            "Het kan zijn dat u te vriendelijk bent in uw feedback: vraag: \"Wat bracht u precies in de war?\" in plaats van de zaken stilletjes glad te strijken."
+          ],
+          "plan": [
+            {
+              "title": "Maand 1 – Haal dingen uit elkaar",
+              "text": "Kies twee apps die u dagelijks gebruikt en schrijf van elke app een demontage van één pagina: wat de gebruiker probeert te doen, waar het verwarrend wordt, en één wijziging die u zou voorstellen. Ongeveer 3-4 uur per week. Werk af met een Figma-draadframe van één scherm."
+            },
+            {
+              "title": "Maand 2 — Test met echte mensen",
+              "text": "Ontwerp één scherm uit je demontage opnieuw en laat het aan drie mensen buiten de technologie zien. Vraag iedereen om één taak uit te voeren terwijl je kijkt. Los de twee ergste struikelpunten op en bewaar screenshots voor/na."
+            },
+            {
+              "title": "Maand 3 — Publiceer bewijs",
+              "text": "Maak van het project een casestudy van twee pagina's: het probleem, wat u hebt geprobeerd, wat gebruikers zeiden, de uiteindelijke schermen. Zet het op LinkedIn of een eenvoudig portfolio, vraag 10 ontwerpers om 20 minuten feedback en solliciteer op 5 junior- of contractfuncties."
+            }
+          ]
+        },
+        {
+          "title": "Leraar",
+          "why": "Lesgeven gebruikt dezelfde sterke punten vanuit een andere invalshoek. Artistiek 85 helpt je ideeën duidelijk en gedenkwaardig te maken, Sociaal 78 betekent dat je geniet van het moment dat iemand het eindelijk begrijpt, en Met Consciëntieusheid 70 kun je lessen plannen en toch voorbereid opdagen. Emotionele reactiviteit is belangrijker dan het klinkt: klaslokalen zijn onvoorspelbaar en je blijft stabiel als een les verkeerd loopt.",
+          "bring": [
+            "Je zorgt ervoor dat ideeën blijven hangen — Artistic 85 helpt je een concept uit te leggen door middel van een verhaal, voorbeeld of afbeelding in plaats van het alleen maar te vertellen.",
+            "Je geniet van de vooruitgang van mensen — Sociaal 78: het gloeilampmoment is wat jij de moeite waard vindt, niet alleen het onderwerp zelf.",
+            "Betrouwbare voorbereiding — Consciëntieusheid 70 betekent dat de lesplannen, de puntentelling en de deadlines worden gedaan."
+          ],
+          "watch": [
+            "Lesgeven brengt veel herhaling en klasbeheer met zich mee, wat traag kan aanvoelen als uw Openness 80 op zoek is naar nieuwigheid - kijk naar een echte les voordat u beslist.",
+            "Uw vriendelijkheid 72 kan moeilijke gesprekken met leerlingen of ouders in het begin ongemakkelijk maken: oefen met het vriendelijk zeggen van de duidelijke dingen."
+          ],
+          "plan": [
+            {
+              "title": "Maand 1 — Probeer het voordat u zich vastlegt",
+              "text": "Loop een dag mee met een leraar of geef als vrijwilliger één les bij een plaatselijke codeerclub, taalschool of gemeenschapscentrum. Schrijf op wat je leuk vond en wat je leegmaakte."
+            },
+            {
+              "title": "Maand 2 — Geef één korte cursus",
+              "text": "Geef een minicursus van 3 sessies (online of persoonlijk) over iets dat je goed kent, voor 4 tot 8 personen. Vraag elke deelnemer naar één ding dat werkte en één dat niet werkte."
+            },
+            {
+              "title": "Maand 3 — Controleer de route",
+              "text": "Vergelijk de lokale vereisten voor lesgeven (kwalificatie, licentie, portfolio) en spreek met twee werkende docenten. Solliciteer op een assistent-, tutor- of trainingsrol om de pasvorm te testen."
+            }
+          ]
+        },
+        {
+          "title": "Grafisch ontwerper",
+          "why": "Grafisch ontwerp is het meest ambachtelijk gericht van uw top drie: opdrachten omzetten in lay-outs, merkidentiteiten, sociale campagnes en visuals. Artistiek 85 is de motor – je merkt typografie, kleur en balans op zonder dat je dat zegt. Jouw Sociale 78 en Vriendelijkheid 72 helpen je te luisteren naar wat een klant werkelijk nodig heeft, in plaats van alleen voor jezelf te ontwerpen, en Consciëntieusheid 70 betekent dat je bestanden op tijd kunt aanleveren en revisies kunt afhandelen.",
+          "bring": [
+            "Een sterk oog — Artistiek 85: kleur, type en compositie zijn zaken waar je van nature op let.",
+            "Klantgevoel – Sociaal 78 en Vriendelijkheid 72 maken het gemakkelijker om het echte doel achter een opdracht te horen.",
+            "Deadlinediscipline — Consciëntieusheid 70 houdt versiebestanden netjes en zorgt ervoor dat het werk wordt afgeleverd."
+          ],
+          "watch": [
+            "Het werk bestaat vaak uit visuele herhaling (formaat wijzigen, variaties, export) - als je Openness 80 elke week nieuwe problemen verlangt, richt je dan op studio's of interne merkteams in plaats van op productiebureaus.",
+            "Herzieningen kunnen persoonlijk aanvoelen: gebruik je kalmte (Emotionele reactiviteit 36) om te vragen welke verandering het belangrijkst is, in plaats van alles opnieuw te doen."
+          ],
+          "plan": [
+            {
+              "title": "Maand 1 — Herbouw drie echte dingen",
+              "text": "Kies drie echte merken of posters waarvan je denkt dat ze zwak zijn en ontwerp ze allemaal opnieuw. Schrijf per stuk twee zinnen waarin je het doel en de keuze die je hebt gemaakt uitlegt."
+            },
+            {
+              "title": "Maand 2 — Bouw een klein visueel systeem",
+              "text": "Creëer een eenvoudige merkkit voor een fictief café of bijproject: logo, kleurenpalet, typografie en drie sociale berichten. Laat het aan vijf mensen zien en vraag welk stuk het zwakst aanvoelt."
+            },
+            {
+              "title": "Maand 3 — Kom onder de aandacht van klanten",
+              "text": "Plaats uw zes beste stukken op Behance of een schone portfoliopagina. Bied een kleine betaalde of pro-bonobaan aan bij een lokaal bedrijf, vraag vervolgens om een ​​schriftelijke getuigenis en solliciteer op 5 junior ontwerprollen."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Hoe dit rapport te lezen",
+      "howBody": "Scores komen voort uit uw eigen antwoorden; ze beschrijven voorkeuren, geen grenzen. Een hoge match betekent dat het werk meestal past bij mensen met jouw profiel; het is geen belofte van succes of een oordeel over wat je kunt leren. Gebruik het rapport om te kiezen wat u eerst in de echte wereld wilt testen en laat vervolgens de echte ervaring beslissen.",
+      "disclaimer": "Dit rapport is een hulpmiddel voor zelfreflectie, opgebouwd op basis van uw eigen antwoorden. Het is geen psychologische diagnose, en een matchscore is geen belofte van succes op de baan."
+    }
   },
   "email": {
     "subject": "Uw Elwyn-rapport is klaar",

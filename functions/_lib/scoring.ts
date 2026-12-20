@@ -193,39 +193,44 @@ export function riasecCode(riasec: Record<RiasecCode, number>): string {
 }
 
 /**
- * Histogram overlap of two profiles: 1 = identical distribution, 0 = no overlap.
- * Unlike cosine similarity this stays honest for flat profiles (an all-50 answer
- * has zero lift over the baseline, not a 95% "match").
+ * Pearson correlation between two RIASEC profiles (clamped to 0..1).
+ * It measures how closely the *shape* of the user's interests matches the role's,
+ * so a flat / all-neutral answer (zero variance) scores 0 instead of a fake 95%+.
  */
-function overlap(a: Record<string, number>, b: Record<string, number>, keys: string[]): number {
-  let sa = 0;
-  let sb = 0;
+function profileCorrelation(a: Record<string, number>, b: Record<string, number>, keys: string[]): number {
+  const n = keys.length;
+  let meanA = 0;
+  let meanB = 0;
   for (const k of keys) {
-    sa += Math.max(0, a[k] || 0);
-    sb += Math.max(0, b[k] || 0);
+    meanA += a[k] || 0;
+    meanB += b[k] || 0;
   }
-  if (!sa || !sb) return 0;
-  let inter = 0;
+  meanA /= n;
+  meanB /= n;
+  let num = 0;
+  let da = 0;
+  let db = 0;
   for (const k of keys) {
-    inter += Math.min(Math.max(0, a[k] || 0) / sa, Math.max(0, b[k] || 0) / sb);
+    const x = (a[k] || 0) - meanA;
+    const y = (b[k] || 0) - meanB;
+    num += x * y;
+    da += x * x;
+    db += y * y;
   }
-  return inter;
+  if (da < 1e-9 || db < 1e-9) return 0;
+  return Math.max(0, Math.min(1, num / Math.sqrt(da * db)));
 }
-
-const FLAT_INTEREST: Record<RiasecCode, number> = { R: 1, I: 1, A: 1, S: 1, E: 1, C: 1 };
 
 const TRAIT_WEIGHT: Record<Trait, number> = { O: 0.15, C: 0.25, E: 0.15, A: 0.15, N: 0.3 };
 
 /**
  * Ranks every role from 0-100: 55% interest alignment (RIASEC) + 45% trait closeness.
- * Interest alignment is measured above a flat-profile baseline, so answering "neutral"
+ * Interest alignment is a correlation of profile shapes, so answering "neutral"
  * everywhere no longer produces 90%+ matches for every role.
  */
 export function rankRoles(scores: Scores): RankedRole[] {
   const ranked = roles.map((role) => {
-    const raw = overlap(scores.riasec, role.riasec, RIASEC_CODES);
-    const base = overlap(FLAT_INTEREST, role.riasec, RIASEC_CODES);
-    const riasecFit = Math.max(0, Math.min(1, (raw - base) / Math.max(1e-6, 1 - base)));
+    const riasecFit = profileCorrelation(scores.riasec, role.riasec, RIASEC_CODES);
     let traitFit = 0;
     for (const t of TRAITS) {
       const closeness = 1 - Math.abs(scores.bigfive[t] - role.bigfive[t]) / 100;

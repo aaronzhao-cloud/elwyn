@@ -129,7 +129,7 @@
       },
       {
         "q": "Bisakah saya mendapatkan pengembalian dana?",
-        "a": "Tidak. Semua pembelian bersifat final dan kami tidak menawarkan pengembalian dana. Jika laporan tidak dimuat atau ada yang rusak, hubungi support@elwyn.app dan kami akan memperbaikinya. Lihat halaman Ketentuan untuk detailnya."
+        "a": "Tidak. Semua pembelian bersifat final dan kami tidak menawarkan pengembalian uang. Jika laporan tidak dimuat atau ada yang rusak, hubungi support@elwyn.app dan kami akan memperbaikinya. Lihat halaman Persyaratan untuk detailnya."
       }
     ],
     "ctaTitle": "Siap untuk memahami diri Anda sedikit lebih baik?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Contoh Laporan - Tes Kesesuaian Karir Elwyn",
-    "metaDescription": "Lihat seperti apa laporan lengkap Elwyn Career Fit: 3 kecocokan peran teratas, mengapa cocok, kekuatan, kesenjangan yang harus diselesaikan, dan rencana tindakan 90 hari.",
-    "eyebrow": "Contoh laporan",
-    "title": "Seperti apa laporan lengkapnya",
-    "intro": "Ini adalah contoh nyata dari laporan lengkap Career Fit, yang dibuat untuk profil sampel. Laporan Anda sendiri menggunakan jawaban Anda dan 3 peran teratas Anda.",
-    "notice": "Contoh profil saja. Laporan Anda dibuat dari jawaban Anda sendiri.",
-    "ctaTitle": "Ingin melihat 3 peran teratas Anda sendiri?",
-    "ctaBtn": "Ikuti tes Career Fit gratis",
-    "ctaSub": "Hasil gratis dalam waktu sekitar 8 menit. Laporan lengkap hanya sekali {price} — tanpa akun, tanpa berlangganan.",
-    "sampleProfile": "Contoh profil"
+    "metaTitle": "Contoh Laporan Lengkap - Elwyn Career Fit Test",
+    "metaDescription": "Baca contoh lengkap laporan lengkap Elwyn Career Fit: penjelasan skor Anda, 3 peran teratas Anda, mengapa peran tersebut cocok, apa yang harus diperhatikan, dan rencana tindakan 90 hari.",
+    "eyebrow": "Contoh laporan lengkap",
+    "title": "Lihat dengan tepat apa yang Anda dapatkan",
+    "intro": "Laporan lengkap lengkap untuk contoh profil fiktif: skor, 3 peran teratas, mengapa peran tersebut cocok untuk Anda, apa yang harus diperhatikan, dan 90 hari pertama Anda.",
+    "notice": "Contoh profil — laporan Anda dibuat dari jawaban Anda sendiri.",
+    "ctaTitle": "Siap untuk laporan Anda sendiri?",
+    "ctaBtn": "Ikuti tes Career Fit — gratis",
+    "ctaSub": "Hasil gratis dalam waktu sekitar 8 menit. Laporan lengkap hanya sekali {price}: PDF dikirimkan kepada Anda melalui email segera setelah checkout, tanpa akun, tanpa berlangganan.",
+    "sampleProfile": "Contoh profil",
+    "guide": {
+      "glanceTitle": "Sekilas",
+      "glanceBody": "Pasangan terkuat Anda adalah Desainer UX/UI (90%), diikuti oleh Guru (82%) dan Desainer Grafis (74%). Anda menggabungkan sifat kreatif yang kuat (Artistik 85) dengan minat nyata pada orang (Sosial 78). Kepribadian Anda terbuka, dapat diandalkan, hangat dan tenang di bawah tekanan — kombinasi yang cocok dengan pekerjaan di mana Anda merancang, mengajar, atau menjelaskan berbagai hal kepada orang lain.",
+      "topMatchLabel": "Pertandingan terkuat Anda",
+      "profileLabel": "Contoh profil",
+      "profileText": "Koordinator operasi berusia 29 tahun sedang menjajaki perpindahan ke peran yang lebih kreatif dan lebih berhubungan dengan manusia.",
+      "personalityTitle": "Kepribadian Anda",
+      "personalityNote": "Skor laporan mandiri Lima Besar, 0–100. Untuk Reaktivitas emosional, skor yang lebih rendah berarti lebih tenang.",
+      "traits": {
+        "O": {
+          "read": "Penasaran dan imajinatif — Anda menyukai ide-ide baru dan masalah terbuka."
+        },
+        "C": {
+          "read": "Terorganisir dan dapat diandalkan — Anda menyelesaikan apa yang Anda mulai."
+        },
+        "E": {
+          "read": "Presentasi yang nyaman ke ruangan dan sama-sama senang bekerja sendiri."
+        },
+        "A": {
+          "read": "Hangat dan kooperatif — orang-orang menganggap Anda mudah diajak bekerja sama."
+        },
+        "N": {
+          "read": "Stabil di bawah tekanan — tenggat waktu dan masukan yang blak-blakan jarang membuat Anda bingung."
+        }
+      },
+      "interestsTitle": "Minat Anda",
+      "interestsNote": "Kode Holland (RIASEC), 0–100 — jenis pekerjaan apa yang Anda sukai.",
+      "interestsRead": "Kode Belanda Anda adalah ASE — Artistik, Sosial, Enterprising. Anda tertarik pada pekerjaan yang memungkinkan Anda menciptakan sesuatu (Artistik 85), melibatkan orang (Sosial 78) dan memberi Anda ruang untuk melakukan promosi atau memimpin (Enterprising 60). Tugas-tugas praktis dan rutin kurang menarik (Realistis 35, Konvensional 48).",
+      "rolesTitle": "Di mana Anda cocok - 3 teratas Anda",
+      "whyTitle": "Mengapa itu cocok untuk Anda",
+      "bringTitle": "Apa yang akan kamu bawa",
+      "watchTitle": "Hati-hati",
+      "planTitle": "90 hari pertama Anda",
+      "alsoTitle": "Juga layak untuk dilihat",
+      "roles": [
+        {
+          "title": "Desainer UX / UI",
+          "why": "Desain UX/UI menghargai perpaduan yang Anda miliki: pemikiran kreatif, minat pada orang lain, dan kesabaran untuk menyempurnakan solusi hingga benar-benar berhasil. Anda akan menghabiskan hari-hari Anda mencari tahu di mana pengguna mengalami kebuntuan, membuat sketsa alur dan layar, dan menguji apakah ide Anda membuat hidup mereka lebih mudah. Dengan Openness 80 Anda akan menikmati masalah tahap awal yang berantakan; dengan Conscientiousness 70 Anda akan menyelesaikan detailnya alih-alih berhenti pada ide pertama.",
+          "bring": [
+            "Empati untuk pengguna — Agreeableness 72 dan Social 78 berarti Anda benar-benar suka mendengarkan pendapat orang lain.",
+            "Imajinasi visual - Artistik 85: Anda senang membentuk tata letak, warna, dan nada menjadi sesuatu yang terasa pas.",
+            "Stabil di bawah kritik - Reaktivitas emosional 36: ulasan desain bisa saja blak-blakan, dan Anda jarang tersinggung."
+          ],
+          "watch": [
+            "Pertahankan keputusan desain dengan bukti (kutipan pengguna, hasil pengujian), bukan selera — Keterbukaan yang tinggi dapat menarik Anda ke arah ide-ide cerdas yang belum dipahami pengguna.",
+            "Anda mungkin terlalu setuju dalam memberikan masukan: tanyakan \"apa sebenarnya yang membuat Anda bingung?\" alih-alih diam-diam merapikan segalanya."
+          ],
+          "plan": [
+            {
+              "title": "Bulan 1 - Pisahkan semuanya",
+              "text": "Pilih dua aplikasi yang Anda gunakan setiap hari dan tulis satu halaman pembongkaran masing-masing aplikasi: apa yang coba dilakukan pengguna, bagian mana yang membingungkan, dan satu perubahan yang Anda usulkan. Sekitar 3–4 jam seminggu. Selesaikan dengan gambar rangka Figma dari satu layar."
+            },
+            {
+              "title": "Bulan 2 - Uji dengan orang sungguhan",
+              "text": "Desain ulang satu layar dari pembongkaran Anda dan tunjukkan kepada tiga orang di luar teknologi. Minta masing-masing untuk menyelesaikan satu tugas sambil menonton. Perbaiki dua titik sandungan terburuk dan simpan tangkapan layar sebelum/sesudah."
+            },
+            {
+              "title": "Bulan 3 — Publikasikan bukti",
+              "text": "Ubah proyek menjadi studi kasus dua halaman: masalahnya, apa yang Anda coba, apa yang dikatakan pengguna, layar akhir. Letakkan di LinkedIn atau portofolio sederhana, mintalah umpan balik dari 10 desainer selama 20 menit, dan lamar ke 5 peran junior atau kontrak."
+            }
+          ]
+        },
+        {
+          "title": "Guru",
+          "why": "Mengajar menggunakan kekuatan yang sama dari sudut yang berbeda. Artistic 85 membantu Anda membuat ide menjadi jelas dan berkesan, Social 78 berarti Anda menikmati saat seseorang akhirnya mendapatkannya, dan Conscientiousness 70 memungkinkan Anda merencanakan pelajaran dan tetap siap. Reaktivitas emosional lebih penting daripada yang terlihat: ruang kelas tidak dapat diprediksi, dan Anda tetap stabil ketika pelajaran tidak berjalan lancar.",
+          "bring": [
+            "Anda membuat ide melekat — Artistic 85 membantu Anda menjelaskan konsep melalui cerita, contoh, atau gambar, bukan sekadar menceritakannya.",
+            "Anda menikmati kemajuan orang lain - Sosial 78: momen bola lampu adalah apa yang Anda anggap bermanfaat, bukan hanya subjeknya saja.",
+            "Persiapan yang andal — Kehati-hatian 70 berarti rencana pelajaran, penilaian, dan tenggat waktu selesai."
+          ],
+          "watch": [
+            "Pengajaran melibatkan banyak pengulangan dan pengelolaan kelas, yang bisa terasa lambat jika Openness 80 Anda mencari hal baru — tontonlah kelas sebenarnya sebelum mengambil keputusan.",
+            "Kesesuaian Anda 72 mungkin membuat percakapan sulit dengan siswa atau orang tua menjadi tidak nyaman pada awalnya: berlatihlah mengatakan hal yang jelas dengan baik."
+          ],
+          "plan": [
+            {
+              "title": "Bulan 1 — Cobalah sebelum Anda berkomitmen",
+              "text": "Bayangkan seorang guru selama sehari atau menjadi sukarelawan untuk mengajar satu pelajaran di klub coding lokal, sekolah bahasa, atau pusat komunitas. Tuliskan apa yang Anda nikmati dan apa yang menguras tenaga Anda."
+            },
+            {
+              "title": "Bulan 2 - Mengajarkan satu kursus singkat",
+              "text": "Jalankan kursus mini 3 sesi (online atau tatap muka) tentang sesuatu yang Anda ketahui dengan baik, untuk 4–8 orang. Tanyakan kepada setiap peserta satu hal yang berhasil dan satu hal yang tidak berhasil."
+            },
+            {
+              "title": "Bulan 3 — Periksa rutenya",
+              "text": "Bandingkan persyaratan lokal untuk mengajar (kualifikasi, lisensi, portofolio) dan bicaralah dengan dua guru yang bekerja. Lamar ke satu asisten, tutor, atau peran pelatihan untuk menguji kecocokannya."
+            }
+          ]
+        },
+        {
+          "title": "Desainer Grafis",
+          "why": "Desain grafis adalah yang paling berfokus pada kerajinan dari tiga hal teratas: mengubah ringkasan menjadi tata letak, identitas merek, kampanye sosial, dan visual. Artistik 85 adalah mesinnya — Anda memperhatikan tipografi, warna, dan keseimbangan tanpa diminta. Social 78 dan Agreeableness 72 membantu Anda mendengarkan apa yang sebenarnya dibutuhkan klien daripada mendesain hanya untuk diri Anda sendiri, dan Conscientiousness 70 berarti Anda dapat mengirimkan file tepat waktu dan menangani revisi.",
+          "bring": [
+            "Mata yang kuat - Artistik 85: warna, jenis dan komposisi adalah hal-hal yang secara alami Anda perhatikan.",
+            "Perasaan klien — Sosial 78 dan Agreeableness 72 memudahkan untuk mendengarkan tujuan sebenarnya di balik ringkasan.",
+            "Disiplin tenggat waktu — Conscientiousness 70 menjaga file versi tetap rapi dan pekerjaan terkirim."
+          ],
+          "watch": [
+            "Pekerjaan sering kali berupa pengulangan visual (pengubahan ukuran, variasi, ekspor) — jika Openness 80 Anda membutuhkan masalah baru setiap minggunya, bidiklah studio atau tim merek internal daripada agensi produksi.",
+            "Revisi bisa bersifat pribadi: gunakan ketenangan Anda (Reaktivitas emosional 36) untuk menanyakan perubahan mana yang paling penting daripada mengulangi semuanya."
+          ],
+          "plan": [
+            {
+              "title": "Bulan 1 - Bangun kembali tiga hal nyata",
+              "text": "Pilih tiga merek atau poster asli yang menurut Anda lemah dan desain ulang masing-masing merek. Tulis dua kalimat per bagian yang menjelaskan tujuan dan pilihan yang Anda buat."
+            },
+            {
+              "title": "Bulan 2 — Bangun sistem visual kecil",
+              "text": "Buat kit merek sederhana untuk kafe fiksi atau proyek sampingan: logo, palet warna, tipografi, dan tiga postingan sosial. Tunjukkan pada lima orang dan tanyakan bagian mana yang dirasa paling lemah."
+            },
+            {
+              "title": "Bulan 3 — Tampil di hadapan klien",
+              "text": "Posting enam karya terbaik Anda di Behance atau halaman portofolio bersih. Tawarkan satu pekerjaan kecil berbayar atau pro-bono ke bisnis lokal, lalu mintalah kesaksian tertulis dan lamar ke 5 peran desain junior."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Cara membaca laporan ini",
+      "howBody": "Skor berasal dari jawaban Anda sendiri — skor tersebut menggambarkan preferensi, bukan batasan. Kecocokan yang tinggi berarti karya tersebut cenderung cocok dengan orang-orang yang memiliki profil Anda; ini bukanlah janji kesuksesan atau keputusan tentang apa yang dapat Anda pelajari. Gunakan laporan untuk memilih apa yang akan diuji terlebih dahulu di dunia nyata, lalu biarkan pengalaman nyata yang memutuskan.",
+      "disclaimer": "Laporan ini adalah alat refleksi diri yang dibangun dari jawaban Anda sendiri. Ini bukanlah diagnosis psikologis, dan skor pertandingan bukanlah jaminan kesuksesan dalam pekerjaan."
+    }
   },
   "email": {
     "subject": "Laporan Elwyn Anda sudah siap",

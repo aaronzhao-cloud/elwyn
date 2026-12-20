@@ -129,7 +129,7 @@
       },
       {
         "q": "Geri ödeme alabilir miyim?",
-        "a": "Hayır. Tüm satın almalar kesindir ve iade sunmuyoruz. Rapor yüklenmezse veya bir şey bozulursa support@elwyn.app ile iletişime geçin, biz de sorunu düzeltelim. Ayrıntılar için Koşullar sayfasına bakın."
+        "a": "Hayır. Tüm satın alma işlemleri nihaidir ve geri ödeme sunmuyoruz. Rapor yüklenmezse veya bir şey bozulursa support@elwyn.app ile iletişime geçin, biz de sorunu düzeltelim. Ayrıntılar için Şartlar sayfasına bakın."
       }
     ],
     "ctaTitle": "Kendinizi biraz daha iyi anlamaya hazır mısınız?",
@@ -311,16 +311,137 @@
     }
   },
   "sample": {
-    "metaTitle": "Örnek Rapor — Elwyn Kariyer Uyum Testi",
-    "metaDescription": "Elwyn Career Fit tam raporunun neye benzediğini görün: ilk 3 rol eşleşmesi, neden uygun oldukları, güçlü yönler, kapatılacak boşluklar ve 90 günlük eylem planı.",
-    "eyebrow": "Örnek rapor",
-    "title": "Tam bir rapor neye benziyor?",
-    "intro": "Bu, örnek bir profil için oluşturulan Kariyer Uygunluğu tam raporunun gerçek bir örneğidir. Kendi raporunuzda yanıtlarınız ve ilk 3 rolünüz kullanılır.",
-    "notice": "Yalnızca örnek profil. Raporunuz kendi cevaplarınızdan oluşturulmuştur.",
-    "ctaTitle": "Kendi ilk 3 rolünüzü görmek ister misiniz?",
-    "ctaBtn": "Kariyer Uyumluluğu testine ücretsiz katılın",
-    "ctaSub": "Yaklaşık 8 dakikada ücretsiz sonuç. Tam rapor tek seferlik {price} şeklindedir; hesap yok, abonelik yok.",
-    "sampleProfile": "Örnek profil"
+    "metaTitle": "Örnek Tam Rapor — Elwyn Kariyer Uyum Testi",
+    "metaDescription": "Elwyn Career Fit tam raporunun tam örneğini okuyun: puanlarınız açıklandı, en iyi 3 rolünüz, neden uygun oldukları, nelere dikkat etmeniz gerektiği ve 90 günlük bir eylem planı.",
+    "eyebrow": "Örnek tam rapor",
+    "title": "Tam olarak ne elde ettiğinizi görün",
+    "intro": "Kurgusal bir örnek profil için eksiksiz bir tam rapor: puanlar, en iyi 3 rol, size neden uydukları, nelere dikkat etmeniz gerektiği ve ilk 90 gününüz.",
+    "notice": "Örnek profil — raporunuz kendi cevaplarınızdan oluşturulmuştur.",
+    "ctaTitle": "Kendi raporunuza hazır mısınız?",
+    "ctaBtn": "Kariyer Uyumluluğu testine katılın - ücretsiz",
+    "ctaSub": "Yaklaşık 8 dakikada ücretsiz sonuç. Raporun tamamı tek seferliktir {price}: PDF, ödeme yapıldıktan hemen sonra size e-postayla gönderilir, hesap yok, abonelik yok.",
+    "sampleProfile": "Örnek profil",
+    "guide": {
+      "glanceTitle": "Bir bakışta",
+      "glanceBody": "En güçlü eşleşmeniz UX / UI Tasarımcısı (%90), ardından Öğretmen (%82) ve Grafik Tasarımcısı (%74) geliyor. Güçlü bir yaratıcı çizgiyi (Sanatsal 85) insanlara gerçek bir ilgiyle (Sosyal 78) birleştiriyorsunuz. Kişiliğiniz açık, güvenilir, baskı altında sıcak ve sakin; tasarladığınız, öğrettiğiniz veya başkalarına bir şeyler açıkladığınız işe uygun bir kombinasyon.",
+      "topMatchLabel": "En güçlü eşleşmeniz",
+      "profileLabel": "Örnek profil",
+      "profileText": "29 yaşında bir operasyon koordinatörü, daha yaratıcı, insanlarla yüz yüze bir göreve geçiş yapmayı araştırıyor.",
+      "personalityTitle": "Kişiliğiniz",
+      "personalityNote": "Büyük Beş öz-rapor puanları, 0-100. Duygusal tepkisellik için daha düşük bir puan daha sakin anlamına gelir.",
+      "traits": {
+        "O": {
+          "read": "Meraklı ve yaratıcı; yeni fikirlerden ve açık uçlu problemlerden hoşlanırsınız."
+        },
+        "C": {
+          "read": "Düzenli ve güvenilir; başladığınız işi bitirirsiniz."
+        },
+        "E": {
+          "read": "Bir odaya rahatça sunum yapın ve kendi başınıza çalışmaktan da aynı derecede mutlu olun."
+        },
+        "A": {
+          "read": "Sıcak ve işbirlikçi; insanlar sizinle çalışmayı kolay buluyor."
+        },
+        "N": {
+          "read": "Baskı altında kararlı olun; teslim tarihleri ​​ve açık geri bildirimler sizi nadiren rahatsız eder."
+        }
+      },
+      "interestsTitle": "İlgi alanlarınız",
+      "interestsNote": "Hollanda kodu (RIASEC), 0–100 — ne tür işten hoşlandığınızı.",
+      "interestsRead": "Hollanda kodunuz ASE: Sanatsal, Sosyal, Girişimci. Bir şeyler yaratmanıza olanak tanıyan (Sanatsal 85), insanları dahil eden (Sosyal 78) ve size satış konuşması veya liderlik etme alanı sağlayan (Girişimci 60) çalışmalara ilgi duyuyorsunuz. Uygulamalı ve rutin görevler daha az çekicidir (Gerçekçi 35, Geleneksel 48).",
+      "rolesTitle": "Nereye uyuyorsun — ilk 3'ün",
+      "whyTitle": "sana neden yakışıyor",
+      "bringTitle": "Ne getirirdin",
+      "watchTitle": "Dikkat edin",
+      "planTitle": "İlk 90 gününüz",
+      "alsoTitle": "Ayrıca göz atmaya değer",
+      "roles": [
+        {
+          "title": "UX / UI Tasarımcısı",
+          "why": "UX / UI tasarımı tam olarak sahip olduğunuz karışımı ödüllendirir: yaratıcı düşünme, insanlara ilgi ve bir çözümü gerçekten işe yarayana kadar iyileştirme sabrı. Günlerinizi kullanıcıların nerede takıldıklarını keşfederek, akışları ve ekranları çizerek ve fikirlerinizin onların hayatını kolaylaştırıp kolaylaştırmadığını test ederek geçirirsiniz. Openness 80 ile karmaşık, erken aşamadaki sorunların tadını çıkaracaksınız; Vicdanlılık 70 ile ilk fikirde durmak yerine detayları bitireceksiniz.",
+          "bring": [
+            "Kullanıcılar için empati — Uyumluluk 72 ve Sosyal 78, diğer insanların nasıl düşündüğünü duymaktan gerçekten hoşlandığınız anlamına gelir.",
+            "Görsel hayal gücü - Sanatsal 85: Düzeni, rengi ve tonu doğru hissettiren bir şeye dönüştürmekten keyif alırsınız.",
+            "Eleştiri altında kararlı olun - Duygusal tepkisellik 36: tasarım incelemeleri kör olabilir ve bunu nadiren kişisel olarak algılarsınız."
+          ],
+          "watch": [
+            "Tasarım kararlarını beğeniyle değil, kanıtlarla (kullanıcı alıntıları, test sonuçları) savunun — yüksek Açıklık sizi kullanıcıların henüz anlamadığı akıllı fikirlere doğru çekebilir.",
+            "Geri bildirimde fazla anlayışlı olabilirsiniz: \"Kafanızı tam olarak ne karıştırdı?\" diye sorun. sessizce işleri düzeltmek yerine."
+          ],
+          "plan": [
+            {
+              "title": "1. Ay – Her şeyi parçalara ayırın",
+              "text": "Her gün kullandığınız iki uygulamayı seçin ve her birinin bir sayfalık özetini yazın: kullanıcının ne yapmaya çalıştığını, nerede kafa karıştırıcı olduğunu ve önereceğiniz bir değişikliği. Haftada yaklaşık 3-4 saat. Tek ekranlı Figma tel çerçevesiyle bitirin."
+            },
+            {
+              "title": "2. Ay – Gerçek kişilerle test yapın",
+              "text": "Yıktığınız ekranlardan birini yeniden tasarlayın ve onu teknoloji dışındaki üç kişiye gösterin. Siz izlerken her birinden bir görevi tamamlamasını isteyin. En kötü iki noktayı düzeltin ve önceki/sonraki ekran görüntülerini saklayın."
+            },
+            {
+              "title": "3. Ay – Kanıtı yayınlayın",
+              "text": "Projeyi iki sayfalık bir vaka çalışmasına dönüştürün: sorun, denedikleriniz, kullanıcıların söyledikleri, son ekranlar. LinkedIn'e veya basit bir portföye koyun, 10 tasarımcıdan 20 dakikalık geri bildirim isteyin ve 5 asistan veya sözleşmeli pozisyona başvurun."
+            }
+          ]
+        },
+        {
+          "title": "Öğretmen",
+          "why": "Öğretim aynı güçlü yönleri farklı bir açıdan kullanır. Artistik 85, fikirlerinizi net ve akılda kalıcı hale getirmenize yardımcı olur, Sosyal 78, birisinin nihayet fikri anladığı anın tadını çıkarmanız anlamına gelir ve Vicdanlılık 70, dersleri planlamanıza rağmen hazırlıklı olmanızı sağlar. Duygusal tepkiler göründüğünden daha önemlidir: sınıflar öngörülemezdir ve ders ters gittiğinde sabit kalırsınız.",
+          "bring": [
+            "Fikirlerin kalıcı olmasını sağlarsınız — Artistic 85, bir kavramı sadece anlatmak yerine hikaye, örnek veya resim aracılığıyla açıklamanıza yardımcı olur.",
+            "İnsanların ilerlemesinden keyif alırsınız - Sosyal 78: ödüllendirici bulduğunuz şey ampul anı, yalnızca konunun kendisi değil.",
+            "Güvenilir hazırlık – Vicdanlılık 70, ders planlarının, notların ve son teslim tarihlerinin yerine getirilmesi anlamına gelir."
+          ],
+          "watch": [
+            "Öğretme çok fazla tekrar ve sınıf yönetimi gerektirir; Açıklık 80'iniz yenilik arıyorsa bu yavaş gelebilir; karar vermeden önce gerçek bir dersi izleyin.",
+            "Uyumluluğunuz 72, öğrencilerle veya velilerle zorlu konuşmaları ilk başta rahatsız edici hale getirebilir: açık olanı nazikçe söylemeyi deneyin."
+          ],
+          "plan": [
+            {
+              "title": "1. Ay — Taahhütte bulunmadan önce deneyin",
+              "text": "Bir gün boyunca bir öğretmenin gölgesinde kalın veya yerel bir kodlama kulübünde, dil okulunda veya toplum merkezinde bir ders vermek için gönüllü olun. Nelerden keyif aldığınızı ve sizi nelerin tükettiğini yazın."
+            },
+            {
+              "title": "2. Ay — Kısa bir kurs verin",
+              "text": "İyi bildiğiniz bir konu hakkında 4-8 kişi için 3 oturumluk bir mini kurs (çevrimiçi veya yüz yüze) düzenleyin. Her katılımcıya işe yarayan ve yaramayan bir şeyi sorun."
+            },
+            {
+              "title": "3. Ay — Rotayı kontrol edin",
+              "text": "Öğretmenlik için yerel gereklilikleri (nitelik, lisans, portföy) karşılaştırın ve çalışan iki öğretmenle konuşun. Uygunluğu test etmek için bir asistana, öğretmene veya eğitim rolüne başvurun."
+            }
+          ]
+        },
+        {
+          "title": "Grafik Tasarımcı",
+          "why": "Grafik tasarım, ilk üçünüz arasında en zanaat odaklı olanıdır: özetleri düzenlere, marka kimliklerine, sosyal kampanyalara ve görsellere dönüştürmek. Artistic 85 motordur; tipografiyi, rengi ve dengeyi size söylenmeden fark edersiniz. Sosyal 78 ve Uyumluluk 72, yalnızca kendiniz için tasarlamak yerine müşterinin gerçekte neye ihtiyacı olduğunu dinlemenize yardımcı olur ve Vicdanlılık 70, dosyaları zamanında teslim edebileceğiniz ve revizyonları halledebileceğiniz anlamına gelir.",
+          "bring": [
+            "Güçlü bir göz - Sanatsal 85: renk, tür ve kompozisyon doğal olarak dikkat ettiğiniz şeylerdir.",
+            "Müşteri duygusu — Sosyal 78 ve Uyumluluk 72, bir bilgilendirmenin ardındaki gerçek hedefi duymayı kolaylaştırır.",
+            "Son teslim tarihi disiplini - Vicdanlılık 70, sürüm dosyalarını düzenli tutar ve işin teslim edilmesini sağlar."
+          ],
+          "watch": [
+            "İş genellikle görsel tekrarlardan oluşur (yeniden boyutlandırma, varyasyonlar, dışa aktarmalar) - Openness 80'iniz her hafta yeni sorunlar istiyorsa, prodüksiyon ajansları yerine stüdyoları veya şirket içi marka ekiplerini hedefleyin.",
+            "Düzeltmeler kişisel gelebilir: her şeyi yeniden yapmak yerine, hangi tek değişikliğin en önemli olduğunu sormak için sakinliğinizi kullanın (Duygusal tepkisellik 36)."
+          ],
+          "plan": [
+            {
+              "title": "1. Ay — Üç gerçek şeyi yeniden inşa edin",
+              "text": "Zayıf olduğunu düşündüğünüz üç gerçek markayı veya posteri seçin ve her birini yeniden tasarlayın. Amacınızı ve yaptığınız seçimi açıklayan her parçaya iki cümle yazın."
+            },
+            {
+              "title": "2. Ay – Küçük bir görsel sistem oluşturun",
+              "text": "Kurgusal bir kafe veya yan proje için basit bir marka kiti oluşturun: logo, renk paleti, tipografi ve üç sosyal gönderi. Bunu beş kişiye gösterin ve hangi parçanın en zayıf olduğunu sorun."
+            },
+            {
+              "title": "3. Ay — Müşterilerin karşısına çıkın",
+              "text": "En iyi altı parçanızı Behance'te veya temiz bir portföy sayfasında yayınlayın. Yerel bir işletmeye küçük, ücretli veya hayırsever bir iş teklif edin, ardından yazılı bir referans isteyin ve 5 asistan tasarım rolüne başvurun."
+            }
+          ]
+        }
+      ],
+      "howTitle": "Bu rapor nasıl okunmalı?",
+      "howBody": "Puanlar kendi yanıtlarınızdan gelir; sınırları değil tercihleri tanımlar. Yüksek eşleşme, işin profilinize uygun kişilere uygun olduğu anlamına gelir; bu bir başarı vaadi ya da ne öğrenebileceğinize dair bir hüküm değildir. Gerçek dünyada ilk önce neyin test edileceğini seçmek için raporu kullanın, ardından kararı gerçek deneyime bırakın.",
+      "disclaimer": "Bu rapor, kendi cevaplarınızdan yola çıkarak oluşturulmuş bir öz değerlendirme aracıdır. Bu psikolojik bir teşhis değildir ve maç puanı iş başarısı vaadi değildir."
+    }
   },
   "email": {
     "subject": "Elwyn raporunuz hazır",
