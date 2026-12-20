@@ -1,5 +1,6 @@
 import { json, type PageContext } from '../../_lib/http';
 import { deliverReportEmail } from '../../_lib/deliver';
+import { notifyOwnerPayment, type CreemCheckoutObject } from '../../_lib/notify';
 
 async function verifyHmacHex(secret: string, body: string, provided: string): Promise<boolean> {
   if (!provided) return false;
@@ -18,15 +19,9 @@ async function verifyHmacHex(secret: string, body: string, provided: string): Pr
 interface CreemEvent {
   eventType?: string;
   type?: string;
-  object?: {
-    id?: string;
+  object?: CreemCheckoutObject & {
     request_id?: string;
-    order?: { id?: string };
     order_id?: string;
-    customer?: { email?: string };
-    email?: string;
-    customer_email?: string;
-    metadata?: { token?: string };
   };
 }
 
@@ -52,6 +47,7 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
 
   const type = evt.eventType || evt.type;
   let emailStatus: string | undefined;
+  let ownerNotify: string | undefined;
   if (type === 'checkout.completed') {
     const obj = evt.object || {};
     const token = obj.metadata?.token || obj.request_id || '';
@@ -80,7 +76,20 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
         emailStatus = 'failed';
       }
     }
+
+    // Tell the site owner about every completed payment. Never fail the webhook
+    // because of this (Creem would retry and could duplicate buyer emails).
+    try {
+      const r = await notifyOwnerPayment(env, obj);
+      ownerNotify = r.ok ? 'sent' : r.error || 'failed';
+    } catch {
+      ownerNotify = 'failed';
+    }
   }
 
-  return json({ received: true, ...(emailStatus ? { email: emailStatus } : {}) });
+  return json({
+    received: true,
+    ...(emailStatus ? { email: emailStatus } : {}),
+    ...(ownerNotify ? { owner_notify: ownerNotify } : {}),
+  });
 }

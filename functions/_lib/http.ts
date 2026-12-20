@@ -28,6 +28,8 @@ export interface Env {
   MAIL_FROM?: string;
   /** Optional override of https://api.resend.com (tests / staging). */
   RESEND_API_URL?: string;
+  /** Owner's inbox for "new payment" notification emails (empty = disabled). */
+  OWNER_NOTIFY_EMAIL?: string;
 }
 
 export interface PageContext {
