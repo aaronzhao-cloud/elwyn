@@ -2,8 +2,12 @@
 import { SITE } from 'astrowind:config';
 ---
 
-<span
-  class="self-center ml-2 rtl:ml-0 rtl:mr-2 text-2xl md:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white"
->
-  {SITE?.name}
+<span class="inline-flex items-center gap-2 self-center whitespace-nowrap">
+  <svg viewBox="0 0 32 32" class="h-7 w-7 shrink-0" aria-hidden="true">
+    <rect x="2" y="2" width="13" height="13" rx="4" fill="#6161FF"></rect>
+    <rect x="17" y="2" width="13" height="13" rx="6.5" fill="#FF3D7F"></rect>
+    <rect x="2" y="17" width="13" height="13" rx="6.5" fill="#FFCB00"></rect>
+    <rect x="17" y="17" width="13" height="13" rx="4" fill="#00CA72"></rect>
+  </svg>
+  <span class="text-2xl font-bold tracking-tight text-heading md:text-[22px]">{SITE?.name}</span>
 </span>

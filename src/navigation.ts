@@ -30,7 +30,7 @@ export function getHeaderData(lang: SiteLang = 'en') {
       { text: m.nav.howItWorks, href: localePath(lang, '/#how-it-works') },
       { text: m.nav.faq, href: localePath(lang, '/#faq') },
     ],
-    actions: [{ text: m.nav.cta, href: localePath(lang, '/tests/') }],
+    actions: [{ variant: 'primary' as const, text: m.nav.cta, href: localePath(lang, '/tests/') }],
   };
 }
 

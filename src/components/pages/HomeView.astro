@@ -1,18 +1,11 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
-import Hero from '~/components/widgets/Hero.astro';
-import Note from '~/components/widgets/Note.astro';
-import Features from '~/components/widgets/Features.astro';
-import Steps from '~/components/widgets/Steps.astro';
-import FAQs from '~/components/widgets/FAQs.astro';
-import CallToAction from '~/components/widgets/CallToAction.astro';
 import StructuredData from '~/components/common/StructuredData.astro';
-import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
 import TestCard from '~/components/common/TestCard.astro';
-import Image from '~/components/common/Image.astro';
-import heroIllustration from '~/assets/images/elwyn/hero-calm.png';
+import TestIcon from '~/components/common/TestIcon.astro';
+import { Icon } from 'astro-icon/components';
 import { TESTS } from '~/data/tests/index';
-import { getLocalizedTest } from '~/data/tests/localized';
+import { getLocalizedTest, getLocalizedJobs } from '~/data/tests/localized';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
 
@@ -24,6 +17,7 @@ const { lang = 'en' } = Astro.props;
 const m = getMessages(lang);
 const p = (path: string) => localePath(lang, path);
 const tests = TESTS.map((t) => getLocalizedTest(t.slug, lang) ?? t);
+const bySlug = new Map(tests.map((t) => [t.slug, t]));
 
 const metadata = {
   title: m.meta.siteTitle,
@@ -31,7 +25,31 @@ const metadata = {
   description: m.meta.siteDescription,
 };
 
+// Hero preview cards use real, localized data: the type-16 / attachment profiles
+// and the same example career matches as the sample report (UX / UI Designer 90% …).
+const type16 = bySlug.get('type-16');
+const type16Profile = type16?.profiles?.INFJ;
+const attachment = bySlug.get('attachment-style');
+const secureProfile = attachment?.profiles?.secure;
+
+const jobs = getLocalizedJobs(lang);
+const roleTitle = (id: string) => jobs.roles.find((r) => r.id === id)?.title ?? id;
+const topRoles = [
+  { id: 'ux-designer', match: 90, bar: '#6161FF' },
+  { id: 'teacher', match: 82, bar: '#00CA72' },
+  { id: 'graphic-designer', match: 74, bar: '#FFA600' },
+].map((r) => ({ ...r, title: roleTitle(r.id) }));
+
 const featureIcons = ['tabler:eye', 'tabler:message-circle', 'tabler:receipt', 'tabler:shield-check'];
+const featureTiles = ['bg-tint-purple', 'bg-tint-yellow', 'bg-tint-green', 'bg-tint-pink'];
+const featureDots = ['bg-[#6161FF]', 'bg-[#FFA600]', 'bg-[#00A25B]', 'bg-[#E0219B]'];
+const stepBars = ['bg-[#6161FF]', 'bg-[#FF3D7F]', 'bg-[#FFA600]', 'bg-[#00CA72]'];
+
+const stripHtml = (html = '') =>
+  html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 
 const homeSchema = [
   {
@@ -60,104 +78,289 @@ const homeSchema = [
       url: `https://elwyn.app${p(`/tests/${t.slug}/`)}`,
     })),
   },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: m.home.faq.map((f) => ({
+      '@type': 'Question',
+      name: stripHtml(f.q),
+      acceptedAnswer: { '@type': 'Answer', text: stripHtml(f.a) },
+    })),
+  },
 ];
 ---
 
 <PageLayout metadata={metadata} language={lang} path="/" alternates>
   <StructuredData slot="head" schema={homeSchema} />
 
-  <Hero
-    badge={m.home.heroBadge}
-    tagline={m.home.heroTagline}
-    actions={[
-      { variant: 'primary', text: m.home.browseAll, href: p('/tests/'), icon: 'tabler:arrow-right' },
-      { text: m.home.careerFit, href: p('/quiz/career-fit/') },
-    ]}
-  >
-    <Fragment slot="bg">
-      <AmbientBlobs bottom />
-    </Fragment>
-    <Fragment slot="title">
-      {m.home.heroTitleA}<br />
-      <span
-        class="bg-gradient-to-r from-primary via-violet-600 to-fuchsia-600 bg-clip-text text-transparent dark:from-sky-400 dark:via-indigo-400 dark:to-violet-400"
-      >
-        {m.home.heroTitleB}
-      </span>
-    </Fragment>
-    <Fragment slot="subtitle">{m.home.heroSubtitle}</Fragment>
-    <Fragment slot="content">
-      <div class="mt-10 flex justify-center">
-        <Image
-          src={heroIllustration}
-          alt=""
-          width={700}
-          height={467}
-          widths={[400, 700, 1000]}
-          sizes="(max-width: 640px) 90vw, 640px"
-          format="webp"
-          loading="eager"
-          fetchpriority="high"
-          class="mx-auto w-full max-w-xl drop-shadow-[0_20px_45px_rgba(99,102,241,0.25)]"
-        />
+  <!-- Hero: left-aligned headline + pill test chips + CTA, stacked result preview cards on the right -->
+  <section class="relative overflow-hidden bg-page" data-track-section="hero">
+    <div
+      class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-8 sm:px-6 md:pb-24 md:pt-14 lg:grid-cols-[1.05fr_0.95fr]"
+    >
+      <div class="max-w-2xl">
+        <h1
+          class="font-heading text-4xl font-bold leading-[1.08] tracking-tight text-heading sm:text-5xl lg:text-[56px]"
+        >
+          {m.home.heroTitleA}
+          <span class="block text-primary">{m.home.heroTitleB}</span>
+        </h1>
+        <p class="mt-5 text-lg leading-relaxed text-muted md:text-xl">{m.home.heroSubtitle}</p>
+
+        <div class="mt-7 flex flex-wrap gap-2">
+          {
+            tests.map((t, i) => (
+              <a
+                href={p(`/tests/${t.slug}/`)}
+                class:list={[
+                  'inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-medium transition',
+                  i === 0
+                    ? 'border-primary/30 bg-tint-purple text-primary'
+                    : 'border-line bg-page text-default hover:border-primary/40 hover:text-primary',
+                ]}
+              >
+                {i === 0 && <span class="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />}
+                {t.navTitle}
+              </a>
+            ))
+          }
+        </div>
+
+        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+          <a
+            href={p('/tests/')}
+            class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 text-base font-semibold text-white transition hover:bg-secondary"
+          >
+            {m.home.browseAll}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+          <a
+            href={p('/quiz/career-fit/')}
+            class="inline-flex items-center justify-center rounded-full border border-primary/40 bg-page px-7 py-3.5 text-base font-semibold text-primary transition hover:border-primary hover:bg-tint-purple"
+          >
+            {m.home.careerFit}
+          </a>
+        </div>
+
+        <p class="mt-5 flex items-start gap-2 text-sm leading-relaxed text-muted">
+          <Icon name="tabler:shield-check" class="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+          <span>
+            <strong class="font-semibold text-heading">{m.home.noteTitle}</strong>
+            {m.home.noteDesc}
+          </span>
+        </p>
       </div>
-    </Fragment>
-  </Hero>
 
-  <Note title={m.home.noteTitle} description={m.home.noteDesc} />
+      <!-- Preview collage (desktop) / single card (mobile) -->
+      <div class="relative mx-auto w-full max-w-[300px] md:h-[470px] md:max-w-[540px] lg:max-w-none" aria-hidden="true">
+        <!-- Career fit card (back left) -->
+        <div
+          class="absolute left-0 top-6 hidden w-[200px] -rotate-3 rounded-2xl border border-line bg-page p-4 shadow-[0_24px_50px_-24px_rgba(24,27,52,0.35)] md:block"
+        >
+          <div class="flex items-center gap-2.5">
+            <TestIcon slug="career-fit" size="sm" />
+            <span class="text-sm font-semibold text-heading">{bySlug.get('career-fit')?.navTitle}</span>
+          </div>
+          <p class="mt-4 text-xs font-medium text-muted">{bySlug.get('career-fit')?.resultLabel}</p>
+          <p class="text-4xl font-bold tracking-tight text-primary">90%</p>
+          <ul class="mt-3 space-y-2.5">
+            {
+              topRoles.map((r) => (
+                <li>
+                  <div class="flex items-center justify-between gap-2 text-xs font-medium text-default">
+                    <span class="truncate">{r.title}</span>
+                    <span class="shrink-0 tabular-nums">{r.match}%</span>
+                  </div>
+                  <div class="mt-1 h-1.5 overflow-hidden rounded-full bg-surface">
+                    <div class="h-1.5 rounded-full" style={`width:${r.match}%;background:${r.bar}`} />
+                  </div>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
 
-  <div class="relative isolate overflow-hidden">
-    <AmbientBlobs class="opacity-60" />
-    <section id="tests" class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-      <div class="mb-8 max-w-2xl">
-        <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">{m.home.testsEyebrow}</p>
-        <h2 class="mb-3 text-3xl font-bold font-heading md:text-4xl">{m.home.testsHeading}</h2>
-        <p class="text-lg text-muted">{m.home.testsIntro}</p>
+        <!-- Attachment style card (back right) -->
+        <div
+          class="absolute right-0 top-10 hidden w-[200px] rotate-3 rounded-2xl border border-line bg-page p-4 shadow-[0_24px_50px_-24px_rgba(24,27,52,0.35)] md:block"
+        >
+          <div class="flex items-center gap-2.5">
+            <TestIcon slug="attachment-style" size="sm" />
+            <span class="text-sm font-semibold text-heading">{attachment?.navTitle}</span>
+          </div>
+          <p class="mt-4 text-2xl font-bold tracking-tight text-[#FF3D7F]">{secureProfile?.name}</p>
+          <p class="mt-1.5 text-xs leading-relaxed text-muted">{secureProfile?.tagline}</p>
+          <div class="mt-4 flex gap-1.5">
+            <span class="h-2 w-8 rounded-full bg-[#FF3D7F]"></span>
+            <span class="h-2 w-4 rounded-full bg-[#FFCB00]"></span>
+            <span class="h-2 w-2 rounded-full bg-[#00CA72]"></span>
+          </div>
+        </div>
+
+        <!-- 16 types card (front) -->
+        <div
+          class="relative mx-auto w-full max-w-[300px] rounded-2xl border border-line bg-page p-6 shadow-[0_28px_60px_-24px_rgba(24,27,52,0.45)] md:absolute md:left-1/2 md:top-[190px] md:w-[260px] md:-translate-x-1/2"
+        >
+          <div class="flex items-center gap-2.5">
+            <TestIcon slug="type-16" />
+            <div class="min-w-0">
+              <p class="truncate text-xs font-medium text-muted">{type16?.resultLabel}</p>
+              <p class="truncate text-sm font-semibold text-heading">{type16?.navTitle}</p>
+            </div>
+          </div>
+          <p class="mt-5 text-5xl font-bold tracking-tight text-heading">INFJ</p>
+          <p class="mt-1 text-base font-semibold text-primary">{type16Profile?.name}</p>
+          <p class="mt-1.5 text-xs leading-relaxed text-muted">{type16Profile?.tagline}</p>
+        </div>
       </div>
-      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {tests.map((t) => <TestCard test={t} lang={lang} />)}
+    </div>
+  </section>
+
+  <!-- Tests grid -->
+  <section id="tests" class="bg-page" data-track-section="tests">
+    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="mx-auto mb-10 max-w-2xl text-center">
+        <h2 class="font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
+          {m.home.testsHeading}
+        </h2>
+        <p class="mt-3 text-lg text-muted">{m.home.testsIntro}</p>
       </div>
-    </section>
-  </div>
+      <div class="rounded-[32px] bg-surface p-3 sm:p-6 md:p-8">
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {tests.map((t) => <TestCard test={t} lang={lang} />)}
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <Features
-    id="what-you-get"
-    tagline={m.home.whyTagline}
-    title={m.home.whyTitle}
-    subtitle={m.home.whySubtitle}
-    columns={2}
-    items={m.home.features.map((f, i) => ({
-      title: f.title,
-      description: f.description,
-      icon: featureIcons[i] ?? 'tabler:check',
-    }))}
-  />
+  <!-- Why Elwyn -->
+  <section id="what-you-get" class="bg-page" data-track-section="what-you-get">
+    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="mx-auto mb-10 max-w-3xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wide text-primary">{m.home.whyTagline}</p>
+        <h2 class="mt-2 font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
+          {m.home.whyTitle}
+        </h2>
+        <p class="mt-3 text-lg text-muted">{m.home.whySubtitle}</p>
+      </div>
+      <div class="grid gap-5 md:grid-cols-2">
+        {
+          m.home.features.map((f, i) => (
+            <div class:list={['rounded-3xl p-7 md:p-8', featureTiles[i] ?? 'bg-surface']}>
+              <span
+                class:list={[
+                  'inline-flex h-12 w-12 items-center justify-center rounded-2xl text-white',
+                  featureDots[i] ?? 'bg-primary',
+                ]}
+              >
+                <Icon name={featureIcons[i] ?? 'tabler:check'} class="h-6 w-6" />
+              </span>
+              <h3 class="mt-5 text-xl font-bold text-heading">{f.title}</h3>
+              <p class="mt-2 leading-relaxed text-muted">{f.description}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
 
-  <Steps
-    id="how-it-works"
-    tagline={m.home.stepsTagline}
-    title={m.home.stepsTitle}
-    subtitle={m.home.stepsSubtitle}
-    items={m.home.steps.map((s) => ({ title: s.title, description: s.description }))}
-    callToAction={{ text: m.home.stepsCta, href: p('/tests/'), variant: 'primary' }}
-  />
+  <!-- How it works -->
+  <section id="how-it-works" class="bg-page" data-track-section="how-it-works">
+    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="rounded-[32px] bg-surface px-5 py-12 sm:px-8 md:px-12 md:py-16">
+        <div class="mx-auto mb-10 max-w-2xl text-center">
+          <p class="text-sm font-semibold uppercase tracking-wide text-primary">{m.home.stepsTagline}</p>
+          <h2 class="mt-2 font-heading text-3xl font-bold tracking-tight text-heading md:text-[40px] md:leading-tight">
+            {m.home.stepsTitle}
+          </h2>
+          <p class="mt-3 text-lg text-muted">{m.home.stepsSubtitle}</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          {
+            m.home.steps.map((s, i) => (
+              <div class="flex flex-col overflow-hidden rounded-2xl border border-line bg-page">
+                <div class:list={['h-2', stepBars[i] ?? 'bg-primary']} />
+                <div class="flex flex-1 flex-col p-6">
+                  <span
+                    class:list={[
+                      'flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold text-white',
+                      stepBars[i] ?? 'bg-primary',
+                    ]}
+                  >
+                    {i + 1}
+                  </span>
+                  <h3 class="mt-4 text-lg font-bold leading-snug text-heading">{s.title}</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-muted">{s.description}</p>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+        <div class="mt-10 text-center">
+          <a
+            href={p('/tests/')}
+            class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 text-base font-semibold text-white transition hover:bg-secondary"
+          >
+            {m.home.stepsCta}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <FAQs
-    id="faq"
-    tagline={m.home.faqTagline}
-    title={m.home.faqTitle}
-    columns={2}
-    items={m.home.faq.map((f) => ({ title: f.q, description: f.a }))}
-    schema
-  />
+  <!-- FAQ -->
+  <section id="faq" class="bg-page" data-track-section="faq">
+    <div class="mx-auto max-w-4xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="mb-8 text-center">
+        <p class="text-sm font-semibold uppercase tracking-wide text-primary">{m.home.faqTagline}</p>
+        <h2 class="mt-2 font-heading text-3xl font-bold tracking-tight text-heading md:text-[40px] md:leading-tight">
+          {m.home.faqTitle}
+        </h2>
+      </div>
+      <div class="space-y-3">
+        {
+          m.home.faq.map((f, i) => (
+            <details name="home-faq" open={i === 0} class="group rounded-2xl border border-line bg-page px-5 md:px-6">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 outline-offset-4 [&::-webkit-details-marker]:hidden">
+                <h3 class="text-base font-semibold text-heading md:text-lg">{f.q}</h3>
+                <Icon
+                  name="tabler:plus"
+                  class="h-5 w-5 shrink-0 text-primary transition-transform duration-200 group-open:rotate-45"
+                />
+              </summary>
+              <p class="pb-5 pr-8 leading-relaxed text-muted rtl:pr-0 rtl:pl-8" set:html={f.a} />
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
 
-  <CallToAction
-    layout="banner"
-    title={m.home.ctaTitle}
-    subtitle={m.home.ctaSubtitle}
-    actions={[
-      { variant: 'primary', text: m.home.ctaBrowse, href: p('/tests/') },
-      { text: m.home.ctaHow, href: '#how-it-works' },
-    ]}
-  />
+  <!-- CTA banner -->
+  <section class="bg-page" data-track-section="cta">
+    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="overflow-hidden rounded-[32px] bg-primary px-6 py-14 text-center text-white md:px-12 md:py-20">
+        <h2 class="mx-auto max-w-2xl font-heading text-3xl font-bold tracking-tight md:text-[44px] md:leading-tight">
+          {m.home.ctaTitle}
+        </h2>
+        <p class="mx-auto mt-4 max-w-xl text-lg text-white/85">{m.home.ctaSubtitle}</p>
+        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a
+            href={p('/tests/')}
+            class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-semibold text-primary transition hover:bg-tint-purple"
+          >
+            {m.home.ctaBrowse}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+          <a
+            href="#how-it-works"
+            class="inline-flex items-center justify-center rounded-full border border-white/60 px-7 py-3.5 text-base font-semibold text-white transition hover:border-white hover:bg-white/10"
+          >
+            {m.home.ctaHow}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 </PageLayout>

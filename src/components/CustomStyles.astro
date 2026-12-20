@@ -1,48 +1,68 @@
 ---
 // Font family is provided by Astro's native Fonts API (see `fonts` in
-// astro.config.ts and <Font /> in Layout.astro), exposed as `--font-inter`.
-// To switch typefaces, change the `fonts` entry and repoint `--aw-font-*` below.
+// astro.config.ts and <Font /> in Layout.astro), exposed as `--font-poppins`.
+// Palette follows monday.com: violet primary (#6161FF), near-black headings,
+// light grey section surfaces, and soft pastel tints for cards/tiles.
 ---
 
 <style is:inline>
   :root {
-    --aw-font-sans: var(--font-inter);
-    --aw-font-serif: var(--font-inter);
-    --aw-font-heading: var(--font-inter);
+    --aw-font-sans: var(--font-poppins);
+    --aw-font-serif: var(--font-poppins);
+    --aw-font-heading: var(--font-poppins);
 
-    --aw-color-primary: rgb(1 97 239);
-    --aw-color-secondary: rgb(1 84 207);
-    --aw-color-accent: rgb(109 40 217);
+    --aw-color-primary: rgb(97 97 255); /* #6161FF */
+    --aw-color-secondary: rgb(69 42 234); /* #452AEA hover */
+    --aw-color-accent: rgb(255 0 217); /* #FF00D9 */
 
-    --aw-color-text-heading: rgb(0 0 0);
-    --aw-color-text-default: rgb(16 16 16);
-    --aw-color-text-muted: rgb(16 16 16 / 66%);
+    --aw-color-text-heading: rgb(24 27 52); /* #181B34 */
+    --aw-color-text-default: rgb(51 51 51); /* #333333 */
+    --aw-color-text-muted: rgb(103 104 121); /* #676879 */
     --aw-color-bg-page: rgb(255 255 255);
 
-    --aw-color-bg-page-dark: rgb(8 9 10);
+    --aw-color-surface: rgb(245 246 248); /* #F5F6F8 light section blocks */
+    --aw-color-line: rgb(230 233 239); /* #E6E9EF hairlines */
+    --aw-color-tint-purple: rgb(237 237 255); /* #EDEDFF */
+    --aw-color-tint-yellow: rgb(255 244 214); /* #FFF4D6 */
+    --aw-color-tint-green: rgb(221 247 236); /* #DDF7EC */
+    --aw-color-tint-pink: rgb(255 231 243); /* #FFE7F3 */
+    --aw-color-tint-blue: rgb(229 241 255); /* #E5F1FF */
+    --aw-color-tint-orange: rgb(255 235 214); /* #FFEBD6 */
+
+    --aw-color-bg-page-dark: rgb(18 20 45);
 
     ::selection {
-      background-color: lavender;
+      background-color: rgb(237 237 255);
+      color: rgb(24 27 52);
     }
   }
 
   .dark {
-    --aw-font-sans: var(--font-inter);
-    --aw-font-serif: var(--font-inter);
-    --aw-font-heading: var(--font-inter);
+    --aw-font-sans: var(--font-poppins);
+    --aw-font-serif: var(--font-poppins);
+    --aw-font-heading: var(--font-poppins);
 
-    --aw-color-primary: rgb(1 97 239);
-    --aw-color-secondary: rgb(1 84 207);
-    --aw-color-accent: rgb(109 40 217);
+    --aw-color-primary: rgb(97 97 255);
+    --aw-color-secondary: rgb(124 124 255);
+    --aw-color-accent: rgb(255 0 217);
 
-    --aw-color-text-heading: rgb(247, 248, 248);
+    --aw-color-text-heading: rgb(247 248 248);
     --aw-color-text-default: rgb(229 236 246);
-    --aw-color-text-muted: rgb(229 236 246 / 66%);
-    --aw-color-bg-page: rgb(8 9 10);
+    --aw-color-text-muted: rgb(160 166 190);
+    --aw-color-bg-page: rgb(18 20 45);
+
+    --aw-color-surface: rgb(28 31 62);
+    --aw-color-line: rgb(51 55 98);
+    --aw-color-tint-purple: rgb(40 42 92);
+    --aw-color-tint-yellow: rgb(62 51 20);
+    --aw-color-tint-green: rgb(18 58 45);
+    --aw-color-tint-pink: rgb(66 28 55);
+    --aw-color-tint-blue: rgb(22 45 82);
+    --aw-color-tint-orange: rgb(68 42 18);
 
     ::selection {
-      background-color: black;
-      color: snow;
+      background-color: rgb(40 42 92);
+      color: rgb(247 248 248);
     }
   }
 </style>

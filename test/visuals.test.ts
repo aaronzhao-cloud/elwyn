@@ -81,7 +81,6 @@ test('score ring: html contains the gradient arc and the rounded percentage', ()
 
 test('visuals: key pages use the shared visual components', () => {
   for (const f of [
-    'src/components/pages/HomeView.astro',
     'src/components/pages/TestsIndexView.astro',
     'src/components/pages/ReportView.astro',
     'src/components/pages/SampleReportView.astro',
@@ -97,6 +96,39 @@ test('visuals: key pages use the shared visual components', () => {
     assert.match(read(f), /TestIcon|TestCard/, `${f} should use TestIcon or TestCard`);
   }
   assert.match(read('src/components/pages/ReportView.astro'), /scoreRingHtml/);
-  assert.match(read('src/components/pages/HomeView.astro'), /hero-calm\.png/);
   assert.match(read('src/components/pages/QuizView.astro'), /quiz-calm\.png/);
+});
+
+test('home (monday-style): hero preview uses real, localized test data', () => {
+  const home = read('src/components/pages/HomeView.astro');
+  // No cartoon hero illustration or neon gradient headline any more.
+  assert.doesNotMatch(home, /hero-calm\.png/);
+  assert.doesNotMatch(home, /heroBadge/);
+  // Preview collage reads localized profiles + localized career role titles.
+  assert.match(home, /getLocalizedJobs\(lang\)/);
+  assert.match(home, /profiles\?\.INFJ/);
+  assert.match(home, /profiles\?\.secure/);
+  assert.match(home, /topRoles/);
+  // FAQPage structured data stays on the homepage.
+  assert.match(home, /'@type': 'FAQPage'/);
+  // Every section still carries a tracking bucket for link_click.
+  for (const id of ['tests', 'what-you-get', 'how-it-works', 'faq']) {
+    assert.ok(home.includes(`id="${id}"`), `homepage section #${id} missing`);
+  }
+});
+
+test('theme (monday-style): Poppins font, violet #6161FF primary and surface tokens', () => {
+  const config = read('astro.config.ts');
+  assert.match(config, /name: 'Poppins'/);
+  assert.match(config, /cssVariable: '--font-poppins'/);
+  assert.match(read('src/layouts/Layout.astro'), /cssVariable="--font-poppins"/);
+  const styles = read('src/components/CustomStyles.astro');
+  assert.match(styles, /--aw-font-sans: var\(--font-poppins\)/);
+  assert.match(styles, /--aw-color-primary: rgb\(97 97 255\)/);
+  assert.match(styles, /--aw-color-secondary: rgb\(69 42 234\)/);
+  for (const token of ['surface', 'line', 'tint-purple', 'tint-yellow', 'tint-green', 'tint-pink']) {
+    assert.ok(styles.includes(`--aw-color-${token}:`), `missing light token ${token}`);
+    assert.ok(styles.split('.dark {')[1].includes(`--aw-color-${token}:`), `missing dark token ${token}`);
+    assert.ok(read('src/assets/styles/tailwind.css').includes(`--color-${token}: var(--aw-color-${token})`));
+  }
 });
