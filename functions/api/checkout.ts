@@ -76,7 +76,7 @@ async function handleCheckout({ request, env }: PageContext): Promise<Response> 
     });
   } catch (err) {
     const detail = err instanceof Error ? `${err.name}: ${err.message}` : 'unknown';
-    return json({ error: 'checkout_unreachable', detail }, 502);
+    return json({ error: 'checkout_unreachable', detail }, 503);
   } finally {
     clearTimeout(timer);
   }
@@ -88,11 +88,11 @@ async function handleCheckout({ request, env }: PageContext): Promise<Response> 
         : res.status === 404
           ? 'creem_product_not_found'
           : 'checkout_failed';
-    return json({ error, status: res.status }, 502);
+    return json({ error, status: res.status }, 503);
   }
 
   const data = (await res.json().catch(() => null)) as { checkout_url?: string } | null;
-  if (!data?.checkout_url) return json({ error: 'checkout_failed' }, 502);
+  if (!data?.checkout_url) return json({ error: 'checkout_failed' }, 503);
 
   return json({ checkout_url: data.checkout_url });
 }
