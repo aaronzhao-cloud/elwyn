@@ -35,7 +35,7 @@ export interface Report {
   disclaimer: string;
 }
 
-export const REPORT_VERSION = 2;
+export const REPORT_VERSION = 3;
 
 const DISCLAIMER =
   'This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.';
