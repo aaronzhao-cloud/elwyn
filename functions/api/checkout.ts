@@ -14,7 +14,16 @@ interface SessionLite {
  * Creates a Creem one-time checkout for the full report of the session's test and returns { checkout_url }.
  * The test's own price is sent as `custom_price` when the shared CREEM_PRODUCT_ID product is used.
  */
-export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
+export async function onRequestPost(ctx: PageContext): Promise<Response> {
+  try {
+    return await handleCheckout(ctx);
+  } catch (err) {
+    const detail = err instanceof Error ? `${err.name}: ${err.message}` : String(err);
+    return json({ error: 'checkout_exception', detail }, 500);
+  }
+}
+
+async function handleCheckout({ request, env }: PageContext): Promise<Response> {
   if (!env.DB) return json({ error: 'db_not_configured' }, 500);
 
   const body = (await request.json().catch(() => null)) as { token?: unknown } | null;
