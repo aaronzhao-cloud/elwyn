@@ -141,7 +141,9 @@
     "eyebrow": "Essais",
     "h1": "Auto-évaluations gratuites",
     "intro": "Choisissez un test, répondez honnêtement et consultez votre résultat gratuitement. Chaque test est un outil d'auto-réflexion : pas de compte, pas d'abonnement, et le rapport complet est un paiement unique uniquement si vous souhaitez plus de détails.",
-    "disclaimer": "Tous les tests sont uniquement à titre de réflexion. Il ne s’agit pas de conseils médicaux, psychologiques, financiers ou juridiques. Une évaluation d'équipe pour les petites équipes est prévue ultérieurement."
+    "disclaimer": "Tous les tests sont uniquement à titre de réflexion. Il ne s’agit pas de conseils médicaux, psychologiques, financiers ou juridiques. Une évaluation d'équipe pour les petites équipes est prévue ultérieurement.",
+    "searchPlaceholder": "Rechercher un test…",
+    "searchEmpty": "Aucun test ne correspond à votre recherche."
   },
   "testDetail": {
     "breadcrumbHome": "Essais",

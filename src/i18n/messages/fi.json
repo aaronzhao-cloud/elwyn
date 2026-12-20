@@ -141,7 +141,9 @@
     "eyebrow": "Testit",
     "h1": "Ilmaiset itsearvioinnit",
     "intro": "Valitse testi, vastaa rehellisesti ja näet tuloksesi ilmaiseksi. Jokainen testi on itsetutkiskelutyökalu – ei tiliä, ei tilausta, ja koko raportti on kertamaksu vain, jos haluat lisätietoja.",
-    "disclaimer": "Kaikki testit ovat vain pohdintaa varten. Ne eivät ole lääketieteellisiä, psykologisia, taloudellisia tai oikeudellisia neuvoja. Pienten ryhmien ryhmäarviointi on suunniteltu myöhemmin."
+    "disclaimer": "Kaikki testit ovat vain pohdintaa varten. Ne eivät ole lääketieteellisiä, psykologisia, taloudellisia tai oikeudellisia neuvoja. Pienten ryhmien ryhmäarviointi on suunniteltu myöhemmin.",
+    "searchPlaceholder": "Hae testejä…",
+    "searchEmpty": "Yksikään testi ei vastaa hakuasi."
   },
   "testDetail": {
     "breadcrumbHome": "Testit",

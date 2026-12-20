@@ -141,7 +141,9 @@
     "eyebrow": "Testy",
     "h1": "Bezplatné sebehodnocení",
     "intro": "Vyberte si test, upřímně odpovězte a uvidíte svůj výsledek zdarma. Každý test je nástrojem sebereflexe – žádný účet, žádné předplatné a úplný přehled je jednorázová platba, pouze pokud chcete více podrobností.",
-    "disclaimer": "Všechny testy jsou pouze pro reflexi. Nejedná se o lékařské, psychologické, finanční nebo právní poradenství. Týmové hodnocení pro malé týmy je plánováno později."
+    "disclaimer": "Všechny testy jsou pouze pro reflexi. Nejedná se o lékařské, psychologické, finanční nebo právní poradenství. Týmové hodnocení pro malé týmy je plánováno později.",
+    "searchPlaceholder": "Hledat testy…",
+    "searchEmpty": "Žádný test neodpovídá vašemu hledání."
   },
   "testDetail": {
     "breadcrumbHome": "Testy",

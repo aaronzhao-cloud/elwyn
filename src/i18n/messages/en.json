@@ -141,7 +141,9 @@
     "eyebrow": "Tests",
     "h1": "Free self-assessments",
     "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account, no subscription, and the full report is a one-time payment only if you want more detail.",
-    "disclaimer": "All tests are for reflection only. They are not medical, psychological, financial or legal advice. A team assessment for small teams is planned for later."
+    "disclaimer": "All tests are for reflection only. They are not medical, psychological, financial or legal advice. A team assessment for small teams is planned for later.",
+    "searchPlaceholder": "Search tests…",
+    "searchEmpty": "No tests match your search."
   },
   "testDetail": {
     "breadcrumbHome": "Tests",

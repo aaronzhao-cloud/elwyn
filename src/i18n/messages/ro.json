@@ -141,7 +141,9 @@
     "eyebrow": "Teste",
     "h1": "Autoevaluări gratuite",
     "intro": "Alegeți un test, răspundeți sincer și vedeți rezultatul gratuit. Fiecare test este un instrument de auto-reflecție — fără cont, fără abonament, iar raportul complet este o plată unică doar dacă doriți mai multe detalii.",
-    "disclaimer": "Toate testele sunt doar pentru reflecție. Nu sunt sfaturi medicale, psihologice, financiare sau juridice. O evaluare a echipei pentru echipele mici este planificată pentru mai târziu."
+    "disclaimer": "Toate testele sunt doar pentru reflecție. Nu sunt sfaturi medicale, psihologice, financiare sau juridice. O evaluare a echipei pentru echipele mici este planificată pentru mai târziu.",
+    "searchPlaceholder": "Căutați teste…",
+    "searchEmpty": "Niciun test nu corespunde căutării."
   },
   "testDetail": {
     "breadcrumbHome": "Teste",

@@ -141,7 +141,9 @@
     "eyebrow": "Test",
     "h1": "Autovalutazioni gratuite",
     "intro": "Scegli un test, rispondi onestamente e guarda il tuo risultato gratuitamente. Ogni test è uno strumento di auto-riflessione: nessun account, nessun abbonamento e il rapporto completo prevede un pagamento una tantum solo se desideri maggiori dettagli.",
-    "disclaimer": "Tutti i test servono solo per riflettere. Non costituiscono consulenza medica, psicologica, finanziaria o legale. Una valutazione di gruppo per piccoli team è prevista in seguito."
+    "disclaimer": "Tutti i test servono solo per riflettere. Non costituiscono consulenza medica, psicologica, finanziaria o legale. Una valutazione di gruppo per piccoli team è prevista in seguito.",
+    "searchPlaceholder": "Cerca test…",
+    "searchEmpty": "Nessun test corrisponde alla tua ricerca."
   },
   "testDetail": {
     "breadcrumbHome": "Test",

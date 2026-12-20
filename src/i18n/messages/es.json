@@ -141,7 +141,9 @@
     "eyebrow": "Pruebas",
     "h1": "Autoevaluaciones gratuitas",
     "intro": "Elija una prueba, responda honestamente y vea su resultado gratis. Cada prueba es una herramienta de autorreflexión: sin cuenta, sin suscripción, y el informe completo es un pago único si desea obtener más detalles.",
-    "disclaimer": "Todas las pruebas son sólo para reflexión. No son consejos médicos, psicológicos, financieros o legales. Está prevista una evaluación de equipo para equipos pequeños más adelante."
+    "disclaimer": "Todas las pruebas son sólo para reflexión. No son consejos médicos, psicológicos, financieros o legales. Está prevista una evaluación de equipo para equipos pequeños más adelante.",
+    "searchPlaceholder": "Buscar tests…",
+    "searchEmpty": "Ningún test coincide con tu búsqueda."
   },
   "testDetail": {
     "breadcrumbHome": "Pruebas",

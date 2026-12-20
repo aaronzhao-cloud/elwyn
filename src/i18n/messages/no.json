@@ -141,7 +141,9 @@
     "eyebrow": "Tester",
     "h1": "Gratis egenvurderinger",
     "intro": "Velg en test, svar ærlig, og se resultatet ditt gratis. Hver test er et selvrefleksjonsverktøy - ingen konto, ingen abonnement, og hele rapporten er en engangsbetaling bare hvis du ønsker mer detaljer.",
-    "disclaimer": "Alle tester er kun for refleksjon. De er ikke medisinske, psykologiske, økonomiske eller juridiske råd. Det planlegges en teamvurdering for små lag senere."
+    "disclaimer": "Alle tester er kun for refleksjon. De er ikke medisinske, psykologiske, økonomiske eller juridiske råd. Det planlegges en teamvurdering for små lag senere.",
+    "searchPlaceholder": "Søk etter tester…",
+    "searchEmpty": "Ingen tester samsvarer med søket ditt."
   },
   "testDetail": {
     "breadcrumbHome": "Tester",

@@ -141,7 +141,9 @@
     "eyebrow": "Tes",
     "h1": "Penilaian mandiri gratis",
     "intro": "Pilih tes, jawab dengan jujur, dan lihat hasilnya secara gratis. Setiap tes adalah alat refleksi diri — tanpa akun, tanpa berlangganan, dan laporan lengkap hanya dibayar satu kali jika Anda menginginkan detail lebih lanjut.",
-    "disclaimer": "Semua tes hanya untuk refleksi. Itu bukan nasihat medis, psikologis, keuangan atau hukum. Penilaian tim untuk tim kecil direncanakan nanti."
+    "disclaimer": "Semua tes hanya untuk refleksi. Itu bukan nasihat medis, psikologis, keuangan atau hukum. Penilaian tim untuk tim kecil direncanakan nanti.",
+    "searchPlaceholder": "Cari tes…",
+    "searchEmpty": "Tidak ada tes yang cocok dengan pencarian Anda."
   },
   "testDetail": {
     "breadcrumbHome": "Tes",

@@ -141,7 +141,9 @@
     "eyebrow": "Tests",
     "h1": "Gratis selvevaluering",
     "intro": "Vælg en test, svar ærligt, og se dit resultat gratis. Hver test er et selvreflekterende værktøj - ingen konto, intet abonnement, og hele rapporten er kun en engangsbetaling, hvis du ønsker flere detaljer.",
-    "disclaimer": "Alle tests er kun til refleksion. De er ikke medicinsk, psykologisk, økonomisk eller juridisk rådgivning. Der er planlagt en holdvurdering for små hold til senere."
+    "disclaimer": "Alle tests er kun til refleksion. De er ikke medicinsk, psykologisk, økonomisk eller juridisk rådgivning. Der er planlagt en holdvurdering for små hold til senere.",
+    "searchPlaceholder": "Søg efter tests…",
+    "searchEmpty": "Ingen tests matcher din søgning."
   },
   "testDetail": {
     "breadcrumbHome": "Tests",

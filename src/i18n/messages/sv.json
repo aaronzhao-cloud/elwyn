@@ -141,7 +141,9 @@
     "eyebrow": "Tester",
     "h1": "Gratis självutvärdering",
     "intro": "Välj ett test, svara ärligt och se ditt resultat gratis. Varje test är ett verktyg för självreflektion - inget konto, ingen prenumeration, och hela rapporten är en engångsbetalning endast om du vill ha mer information.",
-    "disclaimer": "Alla tester är endast för reflektion. De är inte medicinska, psykologiska, ekonomiska eller juridiska råd. En lagbedömning för små team planeras till senare."
+    "disclaimer": "Alla tester är endast för reflektion. De är inte medicinska, psykologiska, ekonomiska eller juridiska råd. En lagbedömning för små team planeras till senare.",
+    "searchPlaceholder": "Sök tester…",
+    "searchEmpty": "Inga tester matchar din sökning."
   },
   "testDetail": {
     "breadcrumbHome": "Tester",

@@ -141,7 +141,9 @@
     "eyebrow": "Testes",
     "h1": "Autoavaliações gratuitas",
     "intro": "Escolha um teste, responda honestamente e veja o resultado gratuitamente. Cada teste é uma ferramenta de autorreflexão – sem conta, sem assinatura, e o relatório completo é um pagamento único apenas se você quiser mais detalhes.",
-    "disclaimer": "Todos os testes são apenas para reflexão. Não são conselhos médicos, psicológicos, financeiros ou jurídicos. Uma avaliação de equipe para equipes pequenas está planejada para mais tarde."
+    "disclaimer": "Todos os testes são apenas para reflexão. Não são conselhos médicos, psicológicos, financeiros ou jurídicos. Uma avaliação de equipe para equipes pequenas está planejada para mais tarde.",
+    "searchPlaceholder": "Pesquisar testes…",
+    "searchEmpty": "Nenhum teste corresponde à sua pesquisa."
   },
   "testDetail": {
     "breadcrumbHome": "Testes",

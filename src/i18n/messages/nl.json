@@ -141,7 +141,9 @@
     "eyebrow": "Testen",
     "h1": "Gratis zelfevaluaties",
     "intro": "Kies een test, antwoord eerlijk en bekijk gratis uw resultaat. Elke test is een hulpmiddel voor zelfreflectie: geen account, geen abonnement, en het volledige rapport is een eenmalige betaling als u meer details wilt.",
-    "disclaimer": "Alle tests zijn alleen ter reflectie. Het is geen medisch, psychologisch, financieel of juridisch advies. Een teamassessment voor kleine teams staat later gepland."
+    "disclaimer": "Alle tests zijn alleen ter reflectie. Het is geen medisch, psychologisch, financieel of juridisch advies. Een teamassessment voor kleine teams staat later gepland.",
+    "searchPlaceholder": "Tests zoeken…",
+    "searchEmpty": "Geen tests gevonden voor je zoekopdracht."
   },
   "testDetail": {
     "breadcrumbHome": "Testen",

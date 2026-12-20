@@ -141,7 +141,9 @@
     "eyebrow": "Tests",
     "h1": "Kostenlose Selbsteinschätzungen",
     "intro": "Wählen Sie einen Test aus, antworten Sie ehrlich und sehen Sie Ihr Ergebnis kostenlos. Jeder Test ist ein Werkzeug zur Selbstreflexion – kein Konto, kein Abonnement und der vollständige Bericht ist eine einmalige Zahlung, nur wenn Sie mehr Details wünschen.",
-    "disclaimer": "Alle Tests dienen nur der Reflexion. Es handelt sich nicht um medizinische, psychologische, finanzielle oder rechtliche Beratung. Eine Teambewertung für kleine Teams ist für später geplant."
+    "disclaimer": "Alle Tests dienen nur der Reflexion. Es handelt sich nicht um medizinische, psychologische, finanzielle oder rechtliche Beratung. Eine Teambewertung für kleine Teams ist für später geplant.",
+    "searchPlaceholder": "Tests suchen…",
+    "searchEmpty": "Keine Tests passen zu Ihrer Suche."
   },
   "testDetail": {
     "breadcrumbHome": "Tests",

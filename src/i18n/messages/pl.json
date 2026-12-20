@@ -141,7 +141,9 @@
     "eyebrow": "Testy",
     "h1": "Bezpłatna samoocena",
     "intro": "Wybierz test, odpowiedz szczerze i zobacz swój wynik za darmo. Każdy test jest narzędziem do autorefleksji — nie ma konta, nie ma subskrypcji, a pełny raport to jednorazowa płatność tylko wtedy, gdy chcesz uzyskać więcej szczegółów.",
-    "disclaimer": "Wszystkie testy służą wyłącznie do refleksji. Nie stanowią one porady medycznej, psychologicznej, finansowej ani prawnej. Ocena zespołowa dla małych zespołów planowana jest na później."
+    "disclaimer": "Wszystkie testy służą wyłącznie do refleksji. Nie stanowią one porady medycznej, psychologicznej, finansowej ani prawnej. Ocena zespołowa dla małych zespołów planowana jest na później.",
+    "searchPlaceholder": "Szukaj testów…",
+    "searchEmpty": "Brak testów pasujących do wyszukiwania."
   },
   "testDetail": {
     "breadcrumbHome": "Testy",

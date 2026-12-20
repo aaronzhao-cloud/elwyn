@@ -141,7 +141,9 @@
     "eyebrow": "Tesztek",
     "h1": "Ingyenes önértékelések",
     "intro": "Válasszon egy tesztet, válaszoljon őszintén, és nézze meg az eredményt ingyenesen. Minden teszt önreflexiós eszköz – nincs számla, nincs előfizetés, és a teljes jelentés egyszeri kifizetés, csak ha további részletekre van szüksége.",
-    "disclaimer": "Valamennyi teszt csak áttekintésre szolgál. Ezek nem orvosi, pszichológiai, pénzügyi vagy jogi tanácsok. A későbbiekben tervezik a kis csapatok csapatértékelését."
+    "disclaimer": "Valamennyi teszt csak áttekintésre szolgál. Ezek nem orvosi, pszichológiai, pénzügyi vagy jogi tanácsok. A későbbiekben tervezik a kis csapatok csapatértékelését.",
+    "searchPlaceholder": "Tesztek keresése…",
+    "searchEmpty": "Nincs a keresésnek megfelelő teszt."
   },
   "testDetail": {
     "breadcrumbHome": "Tesztek",

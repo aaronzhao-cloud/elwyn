@@ -141,7 +141,9 @@
     "eyebrow": "Kiểm tra",
     "h1": "Tự đánh giá miễn phí",
     "intro": "Chọn một bài kiểm tra, trả lời trung thực và xem kết quả của bạn miễn phí. Mỗi bài kiểm tra là một công cụ tự phản ánh — không cần tài khoản, không đăng ký và báo cáo đầy đủ chỉ là khoản thanh toán một lần nếu bạn muốn biết thêm chi tiết.",
-    "disclaimer": "Tất cả các bài kiểm tra chỉ mang tính phản ánh. Chúng không phải là lời khuyên về y tế, tâm lý, tài chính hay pháp lý. Việc đánh giá nhóm dành cho các nhóm nhỏ sẽ được thực hiện sau này."
+    "disclaimer": "Tất cả các bài kiểm tra chỉ mang tính phản ánh. Chúng không phải là lời khuyên về y tế, tâm lý, tài chính hay pháp lý. Việc đánh giá nhóm dành cho các nhóm nhỏ sẽ được thực hiện sau này.",
+    "searchPlaceholder": "Tìm kiếm bài kiểm tra…",
+    "searchEmpty": "Không có bài kiểm tra nào phù hợp với tìm kiếm của bạn."
   },
   "testDetail": {
     "breadcrumbHome": "Kiểm tra",
