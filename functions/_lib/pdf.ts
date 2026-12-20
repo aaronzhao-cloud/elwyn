@@ -373,8 +373,17 @@ export async function renderReportPdf(
     y = Math.min(saved, top - boxH - 16);
   }
 
+  /** Minimum vertical space to keep a heading together with its opening lines. */
+  const keepHeight = (text: string, size: number, leading: number, body?: string) => {
+    const titleLines = Math.min(2, wrapText(clean(text), font, size, CONTENT_W).length);
+    const bodyLines = body ? Math.min(2, wrapText(clean(body), font, 10.5, CONTENT_W - 13).length) : 0;
+    return titleLines * leading + bodyLines * 15.5 + 10;
+  };
+
   for (const section of model.sections) {
-    ensure(30);
+    const openPara = (section.paragraphs ?? [])[0] || (section.bullets ?? [])[0] || '';
+    const minKeep = keepHeight(section.title, 14, 21, openPara) + (section.note ? 17 : 0);
+    if (minKeep < PAGE_H - MARGIN - BOTTOM) ensure(minKeep);
     sectionHeading(section.title, 14, INK);
     if (section.note) {
       for (const line of wrapText(clean(section.note), font, 10, CONTENT_W)) {
@@ -387,7 +396,9 @@ export async function renderReportPdf(
     renderSectionBody(section);
 
     for (const child of section.children ?? []) {
-      ensure(22);
+      const first = (child.paragraphs ?? [])[0] || (child.bullets ?? [])[0] || '';
+      const minChild = keepHeight(child.label, 11, 18, first);
+      if (minChild < PAGE_H - MARGIN - BOTTOM) ensure(minChild);
       sectionHeading(child.label, 11, ACCENT, MARGIN);
       y -= 1;
       renderSectionBody(child);

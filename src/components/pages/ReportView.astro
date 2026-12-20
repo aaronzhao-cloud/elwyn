@@ -412,20 +412,20 @@ const ui = {
             <div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
               <div class="bar-fill h-2 rounded-full bg-gradient-to-r from-sky-400 via-primary to-violet-500" style="--w:${Math.max(0, Math.min(100, Number(r.fit) || 0))}%"></div>
             </div>
-            <p class="mt-4 text-muted">${esc(r.why)}</p>
+            <p class="mt-4 text-gray-800 dark:text-slate-200">${esc(r.why)}</p>
             <div class="mt-5 grid gap-5 md:grid-cols-2">
               <div>
                 <h4 class="mb-2 font-bold">${esc(UI.strengths)}</h4>
-                <ul class="list-disc space-y-1 pl-5 text-sm text-muted">${(r.strengths || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+                <ul class="list-disc space-y-1 pl-5 text-sm text-gray-800 dark:text-slate-200">${(r.strengths || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
               </div>
               <div>
                 <h4 class="mb-2 font-bold">${esc(UI.gaps)}</h4>
-                <ul class="list-disc space-y-1 pl-5 text-sm text-muted">${(r.gaps || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+                <ul class="list-disc space-y-1 pl-5 text-sm text-gray-800 dark:text-slate-200">${(r.gaps || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
               </div>
             </div>
             <div class="mt-5">
               <h4 class="mb-2 font-bold">${esc(UI.plan)}</h4>
-              <ol class="space-y-2 text-sm text-muted">
+              <ol class="space-y-2 text-sm text-gray-800 dark:text-slate-200">
                 ${(r.plan || [])
                   .map(
                     (p) =>
@@ -448,7 +448,7 @@ const ui = {
         <div class="mb-8">
           <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.paidEyebrow)}</p>
           <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(report.headline)}</h1>
-          <p class="mt-4 text-lg text-muted">${esc(report.summary)}</p>
+          <p class="mt-4 text-lg text-gray-800 dark:text-slate-200">${esc(report.summary)}</p>
         </div>
 
         ${
@@ -475,7 +475,7 @@ const ui = {
           more?.length
             ? `<div class="mt-8 rounded-2xl border border-gray-200 bg-white p-6 text-sm dark:border-slate-700 dark:bg-slate-900">
                 <h2 class="mb-2 text-lg font-bold">${esc(UI.otherRoles)}</h2>
-                <p class="text-muted">${more.map((m) => `${esc(m.title)} (${esc(m.fit)}%)`).join(', ')}</p>
+                <p class="text-gray-800 dark:text-slate-200">${more.map((m) => `${esc(m.title)} (${esc(m.fit)}%)`).join(', ')}</p>
               </div>`
             : ''
         }
@@ -490,10 +490,7 @@ const ui = {
       bodyEl.classList.remove('hidden');
 
       for (const id of ['print-pdf', 'print-pdf-2']) {
-        document.getElementById(id)?.addEventListener('click', () => {
-          track('pdf_download_click', { test: slug, lang: UI.lang });
-          window.print();
-        });
+        document.getElementById(id)?.addEventListener('click', () => downloadReportPdf(slug));
       }
     }
 
@@ -507,10 +504,10 @@ const ui = {
           <section class="relative overflow-hidden rounded-3xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
             <div class="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-sky-400 via-primary to-violet-500" aria-hidden="true"></div>
             <h2 class="mb-3 text-xl font-bold font-heading">${esc(b.title)}</h2>
-            ${(b.paragraphs || []).map((p) => `<p class="mb-3 text-muted">${esc(p)}</p>`).join('')}
+            ${(b.paragraphs || []).map((p) => `<p class="mb-3 text-gray-800 dark:text-slate-200">${esc(p)}</p>`).join('')}
             ${
               b.bullets?.length
-                ? `<ul class="list-disc space-y-1 pl-5 text-muted">${b.bullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`
+                ? `<ul class="list-disc space-y-1 pl-5 text-gray-800 dark:text-slate-200">${b.bullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`
                 : ''
             }
           </section>`
@@ -527,7 +524,7 @@ const ui = {
         <div class="mb-8">
           <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.paidEyebrow)}</p>
           <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(report.headline)}</h1>
-          <p class="mt-4 text-lg text-muted">${esc(report.summary)}</p>
+          <p class="mt-4 text-lg text-gray-800 dark:text-slate-200">${esc(report.summary)}</p>
         </div>
 
         ${preview ? resultCardHtml(preview) : ''}
@@ -545,10 +542,26 @@ const ui = {
       bodyEl.classList.remove('hidden');
 
       for (const id of ['print-pdf', 'print-pdf-2']) {
-        document.getElementById(id)?.addEventListener('click', () => {
-          track('pdf_download_click', { test: slug, lang: UI.lang });
-          window.print();
-        });
+        document.getElementById(id)?.addEventListener('click', () => downloadReportPdf(slug));
+      }
+    }
+
+    async function downloadReportPdf(slug: string) {
+      track('pdf_download_click', { test: slug, lang: UI.lang });
+      try {
+        const res = await fetch(`/api/report-pdf?token=${encodeURIComponent(token)}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`pdf_${res.status}`);
+        const blob = await res.blob();
+        const href = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = href;
+        a.download = `elwyn-report-${slug || 'report'}-${UI.lang}.pdf`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(href), 4000);
+      } catch {
+        window.print();
       }
     }
 
@@ -750,16 +763,53 @@ const ui = {
       }
     }
     @media print {
+      @page {
+        margin: 14mm;
+      }
       header,
       footer,
       .no-print,
       .report-spinner {
         display: none !important;
       }
+      html,
       body {
         background: #fff !important;
+        color: #111827 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
       }
-      .score-ring-arc {
+      main,
+      section,
+      article,
+      h1,
+      h2,
+      h3,
+      h4,
+      p,
+      li,
+      ol,
+      ul {
+        color: #111827 !important;
+      }
+      article,
+      section,
+      li,
+      h2,
+      h3,
+      h4 {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .score-ring-arc,
+      .bar-fill {
         animation: none !important;
       }
     }

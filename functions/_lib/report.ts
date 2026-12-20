@@ -27,18 +27,33 @@ export interface ReportRole {
 }
 
 export interface Report {
+  /** Bump when the fallback wording/scoring rules change so stored reports get rebuilt. */
+  version?: number;
   headline: string;
   summary: string;
   roles: ReportRole[];
   disclaimer: string;
 }
 
+export const REPORT_VERSION = 2;
+
 const DISCLAIMER =
   'This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.';
 
-function traitPhrase(t: Trait, score: number, lang: SiteLang): string {
+/** Higher is better for these traits; for Emotional reactivity (N) lower is calmer. */
+const GOOD_DIR: Record<Trait, 1 | -1> = { O: 1, C: 1, E: 1, A: 1, N: -1 };
+/** Scores this close to the middle are treated as "balanced" — no high/low claim. */
+const NEUTRAL_BAND = 8;
+
+function capitalize(text: string): string {
+  return text ? text.charAt(0).toUpperCase() + text.slice(1) : text;
+}
+
+function traitPhrase(t: Trait, score: number, lang: SiteLang): string | null {
   const info = getMessages(lang).server.traitInfo[t];
-  return score >= 50 ? info.high : info.low;
+  if (score >= 50 + NEUTRAL_BAND) return info.high;
+  if (score <= 50 - NEUTRAL_BAND) return info.low;
+  return null;
 }
 
 export function buildFallbackReport(scores: Scores, ranked: RankedRole[], lang: SiteLang = 'en'): Report {
@@ -47,32 +62,41 @@ export function buildFallbackReport(scores: Scores, ranked: RankedRole[], lang: 
   const traitName = (t: Trait) => srv.traits[t] ?? t;
   const traitTip = (t: Trait) => srv.traitInfo[t].tip;
   const top = ranked.slice(0, 3);
-  const topTrait = [...TRAITS].sort((a, b) => scores.bigfive[b] - scores.bigfive[a])[0];
 
   const roles: ReportRole[] = top.map((role) => {
-    const diffs = TRAITS.map((t) => ({ t, diff: scores.bigfive[t] - role.bigfive[t] })).sort((a, b) => b.diff - a.diff);
-    const strengths = diffs.slice(0, 2).map(({ t, diff }) =>
-      fill(cf.strengthLine, {
-        name: traitName(t),
-        score: scores.bigfive[t],
-        phrase: traitPhrase(t, scores.bigfive[t], lang),
-        suffix: diff >= 0 ? cf.strengthAbove : cf.strengthClose,
-      })
-    );
-    const gaps = diffs
-      .filter((d) => d.diff < -8)
-      .slice(-2)
-      .map(({ t }) =>
-        fill(cf.gapLine, {
-          name: traitName(t),
-          need: role.bigfive[t],
-          you: scores.bigfive[t],
-          tip: traitTip(t),
+    // Advantage over what the role's typical profile looks like: positive = a strength.
+    const margins = TRAITS.map((t) => {
+      const need = role.bigfive[t];
+      const you = scores.bigfive[t];
+      const margin = GOOD_DIR[t] === 1 ? you - need : need - you;
+      return { t, need, you, margin, phrase: traitPhrase(t, you, lang) };
+    });
+    const strengths = margins
+      .filter((m) => m.phrase && m.margin >= -8)
+      .sort((a, b) => b.margin - a.margin)
+      .slice(0, 2)
+      .map((m) =>
+        fill(cf.strengthLine, {
+          name: traitName(m.t),
+          score: m.you,
+          phrase: m.phrase || '',
+          suffix: m.margin >= 0 ? (m.t === 'N' ? cf.strengthBelow : cf.strengthAbove) : cf.strengthClose,
         })
       );
-    if (!gaps.length) {
-      gaps.push(cf.noGaps);
-    }
+    if (!strengths.length) strengths.push(cf.noStrengths);
+
+    const gapCandidates = margins.filter((m) => m.margin < -NEUTRAL_BAND).sort((a, b) => a.margin - b.margin);
+    const gaps = gapCandidates.slice(0, 2).map((g) =>
+      fill(cf.gapLine, {
+        name: traitName(g.t),
+        need: g.need,
+        you: g.you,
+        tip: traitTip(g.t),
+      })
+    );
+    if (!gaps.length) gaps.push(cf.noGaps);
+
+    const firstGap = gapCandidates[0];
 
     return {
       title: role.title,
@@ -82,30 +106,48 @@ export function buildFallbackReport(scores: Scores, ranked: RankedRole[], lang: 
       gaps,
       plan: [
         { month: 1, focus: fill(cf.plan1, { watchOut: role.watchOut }) },
-        { month: 2, focus: fill(cf.plan2, { gap: gaps[0] }) },
+        {
+          month: 2,
+          focus: firstGap
+            ? fill(cf.plan2Gap, {
+                name: traitName(firstGap.t),
+                you: firstGap.you,
+                need: firstGap.need,
+                tip: capitalize(traitTip(firstGap.t)),
+              })
+            : cf.plan2,
+        },
         { month: 3, focus: cf.plan3 },
       ],
     };
   });
 
+  // Only name a "clearest trait" when one trait actually stands out from the middle.
+  const standing = [...TRAITS]
+    .map((t) => ({ t, dev: Math.abs(scores.bigfive[t] - 50), phrase: traitPhrase(t, scores.bigfive[t], lang) }))
+    .sort((a, b) => b.dev - a.dev);
+  const topTrait = standing[0];
+
   const others = ranked
     .slice(3, 5)
     .map((r) => fill(cf.othersItem, { name: r.title, fit: r.fit }))
     .join(cf.othersJoin);
+  const lead = {
+    first: top[0].title,
+    firstFit: top[0].fit,
+    second: top[1].title,
+    secondFit: top[1].fit,
+    third: top[2].title,
+    thirdFit: top[2].fit,
+    others: others || '—',
+  };
 
   return {
+    version: REPORT_VERSION,
     headline: fill(cf.headline, { name: top[0].title }),
-    summary: fill(cf.summary, {
-      first: top[0].title,
-      firstFit: top[0].fit,
-      second: top[1].title,
-      secondFit: top[1].fit,
-      third: top[2].title,
-      thirdFit: top[2].fit,
-      others: others || '—',
-      trait: traitName(topTrait),
-      phrase: traitPhrase(topTrait, scores.bigfive[topTrait], lang),
-    }),
+    summary: topTrait.phrase
+      ? fill(cf.summary, { ...lead, trait: traitName(topTrait.t), phrase: topTrait.phrase })
+      : fill(cf.summaryBalanced, lead),
     roles,
     disclaimer: cf.disclaimer || DISCLAIMER,
   };
@@ -153,6 +195,7 @@ function normalizeReport(input: unknown, fallback: Report): Report {
   });
 
   return {
+    version: REPORT_VERSION,
     headline: typeof obj.headline === 'string' && obj.headline.trim() ? obj.headline.trim() : fallback.headline,
     summary: typeof obj.summary === 'string' && obj.summary.trim() ? obj.summary.trim() : fallback.summary,
     roles,

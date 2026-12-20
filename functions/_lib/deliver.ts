@@ -1,6 +1,6 @@
 import type { Env, SessionRow } from './http.ts';
 import { rankRoles, type Scores } from './scoring.ts';
-import { generateGenericReport, generateReport, type Report } from './report.ts';
+import { generateGenericReport, generateReport, REPORT_VERSION, type Report } from './report.ts';
 import { resolveResult, type GenericReport, type GenericScores } from './engine.ts';
 import { localizeRankedRoles } from './preview.ts';
 import { getLocalizedTest } from '../../src/data/tests/localized.ts';
@@ -97,7 +97,7 @@ export async function ensurePaidReport(env: Env, row: SessionRow): Promise<PaidR
       }
     }
     let model = row.report_model || 'stored';
-    if (!report) {
+    if (!report || report.version !== REPORT_VERSION) {
       const gen = await generateReport(env, scores, ranked, lang);
       report = gen.report;
       model = gen.model;

@@ -1,6 +1,6 @@
 import { json, type PageContext, type SessionRow } from '../../_lib/http';
 import { rankRoles, type Scores } from '../../_lib/scoring';
-import { generateGenericReport, generateReport, type Report } from '../../_lib/report';
+import { generateGenericReport, generateReport, REPORT_VERSION, type Report } from '../../_lib/report';
 import { buildPreview, type GenericReport, type GenericScores } from '../../_lib/engine';
 import { buildCareerPreview, localizeRankedRoles, testInfo } from '../../_lib/preview';
 import { getLocalizedTest } from '../../../src/data/tests/localized';
@@ -48,7 +48,7 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
         report = null;
       }
     }
-    if (!report) {
+    if (!report || report.version !== REPORT_VERSION) {
       const gen = await generateReport(env, scores, ranked, lang);
       report = gen.report;
       await env.DB.prepare('UPDATE quiz_sessions SET report = ?, report_model = ? WHERE id = ?')
