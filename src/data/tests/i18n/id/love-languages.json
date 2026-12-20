@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tes Bahasa Cinta",
+  "navTitle": "Bahasa Cinta",
+  "tagline": "Temukan bagaimana Anda paling merasa dicintai dan diperhatikan",
+  "metaDescription": "Tes bahasa cinta 30 pertanyaan gratis untuk pasangan dan kencan. Temukan cara terbaik Anda untuk merasa dicintai, lalu buka panduan hubungan lengkap seharga $9,90.",
+  "resultLabel": "Cara terbaik Anda untuk merasa dicintai",
+  "resultMeta": "Salah satu dari enam preferensi cinta",
+  "barsTitle": "Enam preferensi Anda",
+  "disclaimer": "Laporan ini adalah panduan refleksi diri untuk memahami preferensi Anda dalam hubungan dekat. Ini bukanlah diagnosis atau keputusan hubungan.",
+  "locked": [
+    "Preferensi cinta primer dan sekunder Anda",
+    "Apa yang membuat Anda merasa dicintai - dan apa yang diam-diam menguras tenaga Anda",
+    "Bagaimana meminta apa yang Anda perlukan tanpa terdengar menuntut",
+    "Apa yang harus diberikan kepada pasangan dengan gaya berbeda",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Orang-orang merasa dicintai dengan cara yang berbeda-beda: ada yang butuh kata-kata, ada yang butuh waktu, ada yang butuh bantuan mencuci piring. Tes dengan 30 pertanyaan ini mengukur enam preferensi — mulai dari kata-kata yang menyemangati dan waktu yang terfokus hingga hadiah yang bijaksana, bantuan praktis, kedekatan yang hangat, dan pertumbuhan bersama.",
+    "Lihat gaya cinta utama Anda secara gratis. Buka panduan lengkap seharga $9,90 untuk memahami gaya sekunder Anda, apa yang menguras tenaga, dan cara meminta apa yang Anda butuhkan — apakah Anda sedang berkencan atau sudah menikah."
+  ],
+  "highlights": [
+    "Kata-kata yang menyemangati — pujian, penghargaan, dan pujian yang jujur",
+    "Waktu terfokus — perhatian penuh tanpa telepon di tangan",
+    "Token yang penuh perhatian — hadiah kecil yang menunjukkan bahwa seseorang mengingatnya",
+    "Bantuan langsung — seseorang yang membuat hari Anda lebih mudah",
+    "Kedekatan yang hangat - pelukan, genggaman tangan, kenyamanan fisik",
+    "Pertumbuhan bersama — mitra yang mendukung tujuan dan pertumbuhan Anda"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini '5 Bahasa Cinta'?",
+      "a": "Tidak. Ini adalah tes independen dengan enam area preferensi dan pertanyaan kami sendiri. Itu tidak berafiliasi dengan buku atau penilaian merek dagang apa pun."
+    },
+    {
+      "q": "Bisakah pasangan melakukannya bersama-sama?",
+      "a": "Ya — itu adalah salah satu cara terbaik untuk menggunakannya. Ambillah secara terpisah, lalu bandingkan gaya teratas Anda dan bicarakan apa yang lebih Anda butuhkan."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: gaya cinta teratas Anda dan enam bilah skor Anda. Dibayar ($9,90, satu kali): panduan lengkap dengan gaya sekunder Anda, apa yang menguras tenaga Anda, cara menanyakan kebutuhan Anda, dan tip kompatibilitas."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Kata-kata yang memberi semangat"
+    },
+    {
+      "key": "time",
+      "name": "Waktu terfokus"
+    },
+    {
+      "key": "tokens",
+      "name": "Token yang bijaksana"
+    },
+    {
+      "key": "help",
+      "name": "Bantuan langsung"
+    },
+    {
+      "key": "closeness",
+      "name": "Kedekatan yang hangat"
+    },
+    {
+      "key": "growth",
+      "name": "Pertumbuhan bersama"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Saya merasa paling diperhatikan ketika seseorang mengatakan kepada saya bahwa mereka bangga pada saya."
+    },
+    {
+      "id": "w2",
+      "text": "Pujian yang tulus dapat membuat hari saya menyenangkan."
+    },
+    {
+      "id": "w3",
+      "text": "Aku perlu mendengar 'Aku mencintaimu' atau 'Aku menghargaimu', bukan sekadar berasumsi."
+    },
+    {
+      "id": "w4",
+      "text": "Kata-kata yang menyakitkan tetap melekat dalam diriku untuk waktu yang lama."
+    },
+    {
+      "id": "w5",
+      "text": "Ketika seseorang mengucapkan terima kasih kepada saya untuk sesuatu yang kecil, saya merasa benar-benar diperhatikan."
+    },
+    {
+      "id": "t1",
+      "text": "Bagi saya, makan malam santai tanpa telepon lebih berarti daripada hadiah mahal."
+    },
+    {
+      "id": "t2",
+      "text": "Saya merasa dicintai ketika seseorang memberi saya perhatian penuhnya."
+    },
+    {
+      "id": "t3",
+      "text": "Saya mendapatkan hasil maksimal dari waktu bersama ketika hanya kami berdua."
+    },
+    {
+      "id": "t4",
+      "text": "Rencana yang dibatalkan menyakiti saya lebih dari yang mungkin disadari orang."
+    },
+    {
+      "id": "t5",
+      "text": "Jalan-jalan dan percakapan nyata adalah ide saya tentang malam yang sempurna."
+    },
+    {
+      "id": "g1",
+      "text": "Kejutan kecil yang menunjukkan seseorang mengingat sesuatu tentang saya sangat berarti."
+    },
+    {
+      "id": "g2",
+      "text": "Saya menyimpan hadiah, catatan, atau suvenir yang bermakna selama bertahun-tahun."
+    },
+    {
+      "id": "g3",
+      "text": "Ketika seseorang membawakan saya sesuatu dari perjalanan, saya merasa diperhatikan."
+    },
+    {
+      "id": "g4",
+      "text": "Hadiah yang bijaksana lebih mengatakan 'Aku mengenalmu' daripada hadiah yang mahal."
+    },
+    {
+      "id": "g5",
+      "text": "Melupakan tanggal penting lebih menyakitkan daripada biasanya."
+    },
+    {
+      "id": "h1",
+      "text": "Saya merasa dicintai ketika seseorang membantu saya mengerjakan tugas ketika saya lelah atau sibuk."
+    },
+    {
+      "id": "h2",
+      "text": "Bagi saya, tindakan lebih berarti daripada kata-kata."
+    },
+    {
+      "id": "h3",
+      "text": "Ketika pasangan saya menangani tugas yang tidak saya sukai, saya merasa diperhatikan."
+    },
+    {
+      "id": "h4",
+      "text": "Ini sangat berarti ketika seseorang menyadari saya membutuhkan bantuan dan langsung melakukannya."
+    },
+    {
+      "id": "h5",
+      "text": "Saya merasa didukung ketika seseorang membuat hari saya lebih mudah tanpa diminta."
+    },
+    {
+      "id": "c1",
+      "text": "Saya merasa aman dan dicintai ketika seseorang memegang tangan atau memeluk saya."
+    },
+    {
+      "id": "c2",
+      "text": "Kenyamanan fisik menenangkan saya lebih cepat daripada kata-kata."
+    },
+    {
+      "id": "c3",
+      "text": "Saya suka dekat dengan orang yang saya cintai sambil bersantai atau menonton sesuatu."
+    },
+    {
+      "id": "c4",
+      "text": "Pelukan hangat di penghujung hari yang melelahkan membuat perbedaan nyata bagi saya."
+    },
+    {
+      "id": "c5",
+      "text": "Duduk berdekatan membuat saya merasa terhubung bahkan tanpa berbicara."
+    },
+    {
+      "id": "d1",
+      "text": "Saya merasa paling dicintai ketika seseorang mendorong saya untuk berkembang."
+    },
+    {
+      "id": "d2",
+      "text": "Saya ingin pasangan yang mendukung tujuan saya dan merayakan kemajuan saya."
+    },
+    {
+      "id": "d3",
+      "text": "Seseorang yang mendengarkan ide-ide saya dan menantang saya untuk mencoba hal-hal baru membuat saya merasa dihargai."
+    },
+    {
+      "id": "d4",
+      "text": "Saya merasa diperhatikan ketika seseorang meluangkan waktu untuk mempelajari hal-hal yang penting bagi saya."
+    },
+    {
+      "id": "d5",
+      "text": "Hubungan terbaik membantu saya menjadi versi diri saya yang lebih baik."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Kata-kata yang Mendorong",
+      "tagline": "Anda merasa dicintai saat mendengarnya.",
+      "summary": "Pujian, penghargaan, dan dorongan jujur ​​sangat berarti bagi Anda. Anda mengulangi kata-kata baik selama bertahun-tahun - dan juga kata-kata yang menyakitkan.",
+      "strengths": [
+        "Anda memperhatikan usaha dan mengucapkan terima kasih",
+        "Anda pandai menyemangati orang",
+        "Anda berkomunikasi dengan hangat dan terbuka"
+      ],
+      "growth": [
+        "Kata-kata bisa bertahan lebih lama dari yang Anda inginkan",
+        "Diam bisa terasa seperti ketidaksetujuan bagi Anda",
+        "Cobalah untuk tidak mengukur cinta hanya dengan apa yang diucapkan dengan lantang"
+      ],
+      "relationships": "Katakan pada pasangan Anda dengan jelas: 'Saya ingin mendengar bahwa Anda menghargai saya.' Mintalah mereka untuk lebih spesifik — apa yang mereka perhatikan, bukan sekadar 'pekerjaan bagus'.",
+      "tips": [
+        "Mintalah satu pujian spesifik dalam seminggu",
+        "Perhatikan ketika tindakan menunjukkan kasih meskipun kata-katanya pelan",
+        "Mulailah satu percakapan dengan ucapan terima kasih yang tulus"
+      ]
+    },
+    "time": {
+      "name": "Waktu Terfokus",
+      "tagline": "Anda merasa dicintai ketika seseorang memberi Anda perhatian penuhnya.",
+      "summary": "Makan malam tanpa telepon, berjalan-jalan, percakapan nyata - di situlah Anda merasa paling dihargai. Rencana yang dibatalkan dan setengah mendengarkan lebih menyakitkan daripada yang disadari orang.",
+      "strengths": [
+        "Anda hadir sepenuhnya bersama orang-orang",
+        "Anda menciptakan ritual bersama yang bermakna",
+        "Anda mendengarkan secara mendalam"
+      ],
+      "growth": [
+        "Anda bisa merasa tidak dicintai bahkan ketika seseorang mencoba dengan cara lain",
+        "Minggu-minggu yang sibuk bisa membuat Anda merasa diabaikan",
+        "Anda mungkin menjadwalkan kompensasi secara berlebihan"
+      ],
+      "relationships": "Mintalah waktu yang dilindungi — tanggal mingguan, jam bebas telepon — dan lindungi keduanya.",
+      "tips": [
+        "Tetapkan satu jam bebas telepon berulang kali dengan seseorang yang Anda sayangi",
+        "Katakan 'Aku merindukanmu, bisakah kita punya waktu segera?' daripada menunggu",
+        "Cobalah jalan kaki bersama selama 20 menit seminggu sekali"
+      ]
+    },
+    "tokens": {
+      "name": "Token yang Bijaksana",
+      "tagline": "Anda merasa dicintai ketika seseorang mengingat Anda dengan cara yang kecil.",
+      "summary": "Kejutan kecil, catatan, kenang-kenangan dari perjalanan — ini bukan tentang uang. Itu adalah bukti bahwa seseorang sedang memikirkanmu saat kamu tidak ada.",
+      "strengths": [
+        "Anda hebat dalam mengingat apa yang disukai orang",
+        "Anda bijaksana dengan gerakan kecil",
+        "Anda memperhatikan detail tentang orang yang Anda cintai"
+      ],
+      "growth": [
+        "Anda mungkin membaca terlalu banyak tentang tanggal yang terlupakan",
+        "Anda mungkin menyamakan pengeluaran dengan kepedulian",
+        "Tidak apa-apa untuk mengatakan apa yang Anda suka daripada memberi isyarat"
+      ],
+      "relationships": "Beri tahu pasangan Anda apa arti isyarat itu bagi Anda: 'Ini bukan soal harganya, tapi karena Anda memikirkan saya.'",
+      "tips": [
+        "Buatlah daftar singkat hal-hal kecil yang membuat Anda bahagia",
+        "Mintalah catatan atau kejutan kecil daripada memberikan petunjuk",
+        "Buatlah daftar hadiah gratis yang diberikan orang kepada Anda juga"
+      ]
+    },
+    "help": {
+      "name": "Bantuan Langsung",
+      "tagline": "Anda merasa dicintai ketika seseorang membuat hari Anda lebih mudah.",
+      "summary": "Anda memperhatikan usaha. Seseorang yang mengambil alih pekerjaan rumah Anda, membantu ketika Anda lelah atau memperbaiki sesuatu tanpa diminta berarti lebih dari sekedar bunga.",
+      "strengths": [
+        "Anda dapat diandalkan dan praktis",
+        "Anda menunjukkan cinta melalui tindakan",
+        "Anda menghargai usaha dan tindak lanjut"
+      ],
+      "growth": [
+        "Anda mungkin tidak memperhatikan kata-kata manis saat menunggu tindakan",
+        "Anda bisa merasa diremehkan jika bantuan hanya diberikan secara sepihak",
+        "Mintalah bantuan sebelum Anda kehabisan tenaga"
+      ],
+      "relationships": "Buatlah permintaan yang spesifik dan baik: 'Bisakah Anda mengambil alih makan malam pada hari Selasa?' bekerja lebih baik daripada 'Kamu tidak pernah membantu'.",
+      "tips": [
+        "Mintalah satu tugas konkret minggu ini",
+        "Ucapkan terima kasih kepada orang-orang atas upaya yang Anda lihat",
+        "Katakan dengan lantang bahwa Anda menginginkan dukungan sebelum Anda kelelahan"
+      ]
+    },
+    "closeness": {
+      "name": "Kedekatan yang Hangat",
+      "tagline": "Anda merasa dicintai melalui sentuhan dan kehadiran fisik.",
+      "summary": "Pelukan, berpegangan tangan, duduk berdekatan di sofa — kedekatan fisik menenangkan Anda dan membuat Anda merasa aman. Jarak, meski dalam dosis kecil, bisa terasa seperti penolakan.",
+      "strengths": [
+        "Anda memberi kenyamanan secara alami",
+        "Anda penuh kasih sayang dan hadir",
+        "Anda menenangkan orang-orang di sekitar Anda"
+      ],
+      "growth": [
+        "Anda bisa merasa ditolak ketika suasana hati seseorang sedang tidak sensitif",
+        "Jarak fisik bisa terasa lebih besar dari sebelumnya",
+        "Bicarakan tentang preferensi sentuhan secara terbuka"
+      ],
+      "relationships": "Bagikan apa yang Anda suka: pelukan saat sampai di rumah, berpegangan tangan saat berjalan-jalan. Tanyakan juga bagaimana pasangan Anda suka disentuh.",
+      "tips": [
+        "Mulailah hari dengan pelukan yang nyata",
+        "Mintalah kenyamanan saat Anda membutuhkannya alih-alih merasa sedih",
+        "Periksa preferensi pasangan Anda — sentuhan seharusnya terasa nyaman bagi keduanya"
+      ]
+    },
+    "growth": {
+      "name": "Pertumbuhan Bersama",
+      "tagline": "Anda merasa dicintai ketika seseorang ingin Anda menjadi diri Anda yang terbaik.",
+      "summary": "Dukungan terhadap tujuan Anda, rasa ingin tahu tentang ide-ide Anda, dan mitra yang tumbuh bersama Anda — itulah yang membuat Anda merasa dihargai.",
+      "strengths": [
+        "Anda penasaran dan terbuka terhadap ide-ide baru",
+        "Anda mendukung tujuan orang-orang",
+        "Anda membawa momentum dalam hubungan"
+      ],
+      "growth": [
+        "Anda mungkin merasa mandek jika pasangan tidak ambisius",
+        "Cobalah untuk tidak mengubah cinta menjadi sebuah proyek",
+        "Berikan hari istirahat untuk diri sendiri dan orang lain"
+      ],
+      "relationships": "Bicarakan tentang tujuan dan impian secara teratur — dan sediakan ruang untuk merayakan kemajuan kecil serta kemenangan besar.",
+      "tips": [
+        "Bagikan satu tujuan yang membuat Anda bersemangat minggu ini",
+        "Tanyakan kepada pasangan apa yang sedang mereka upayakan",
+        "Rayakan kemenangan kecil dengan lantang"
+      ]
+    }
+  }
+}

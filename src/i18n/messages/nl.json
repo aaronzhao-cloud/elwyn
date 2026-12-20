@@ -34,7 +34,7 @@
     "about": "Over",
     "privacy": "Privacybeleid",
     "terms": "Servicevoorwaarden",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Alle rechten voorbehouden."
   },
   "common": {
     "startFree": "Begin gratis",
@@ -161,7 +161,7 @@
     "barsFreeItem": "Uw scorebalken voor elk gebied"
   },
   "quiz": {
-    "questionOf": "Question {n} of {total}",
+    "questionOf": "Vraag {n} van {total}",
     "likertHint": "Hoe nauwkeurig beschrijft dit jou?",
     "choiceHint": "Kies de optie die het beste bij u past",
     "back": "Terug",
@@ -224,8 +224,8 @@
     "blockWork": "Op het werk",
     "blockRelationships": "In hechte relaties",
     "blockTips": "Praktische vervolgstappen",
-    "highestScore": " Your highest score is {name} ({score}%).",
-    "lowestScore": " Your lowest score is {name} ({score}%).",
+    "highestScore": "Je hoogste score is {name} ({score}%).",
+    "lowestScore": "Je laagste score is {name} ({score}%).",
     "defaultDisclaimer": "Dit rapport is een hulpmiddel voor zelfreflectie, opgebouwd op basis van uw eigen antwoorden. Het is geen psychologische of medische diagnose.",
     "careerResultLabel": "Jouw beste carrièrematch",
     "careerResultMeta": "Holland code (belangen)",
@@ -253,7 +253,7 @@
       "summary": "Uw antwoorden wijzen het sterkst naar {first} ({firstFit}% match), gevolgd door {second} ({secondFit}%) en {third} ({thirdFit}%). Andere nauwe rollen: {others}. Je duidelijkste eigenschap is {trait}: {phrase}.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
-      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthLine": "{name} ({score}/100): jij bent {phrase}{suffix}",
       "strengthAbove": "– boven wat deze rol gewoonlijk nodig heeft.",
       "strengthClose": "– dicht bij wat deze rol gewoonlijk nodig heeft.",
       "gapLine": "{name}: de rol heeft meestal ongeveer {need} nodig, uw antwoorden suggereren {you}. Om het gat te dichten: {tip}",

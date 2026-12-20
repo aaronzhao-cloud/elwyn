@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test stylu učení",
+  "navTitle": "Styl učení",
+  "tagline": "Podívejte se, jak nejsnáze přijímáte nové informace",
+  "metaDescription": "Zdarma 20otázkový test učebního stylu pro studenty a rodiče. Najděte svůj preferovaný způsob studia a poté odemkněte tipy a studijní strategie za 7,90 $.",
+  "resultLabel": "Vaše preference při učení",
+  "resultMeta": "Jedna ze čtyř studijních preferencí",
+  "barsTitle": "Vaše čtyři preference",
+  "disclaimer": "Tato zpráva popisuje studijní preference, nikoli schopnosti. Výzkum neprokazuje, že přizpůsobení výuky stylu zvyšuje známky – použijte to jako jeden způsob, jak změnit způsob studia, ne jako limit.",
+  "locked": [
+    "Vaše hlavní preference pro učení a jak se to projevuje ve třídě",
+    "Studujte techniky, které odpovídají tomu, jak se učíte",
+    "Jak revidovat bez ztráty času na metodách, které vám nevyhovují",
+    "Co zkusit, když váš obvyklý přístup přestane fungovat",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Někdo si pamatuje diagram, jiný podcast, jiný stránku poznámek nebo dělá danou věc sám. Tento test s 20 otázkami ukazuje, které způsoby přijímání informací jsou pro vás nejpřirozenější – vizuální, poslechové, čtení nebo praktické.",
+    "Je napsána pro studenty a rodiče, kteří chtějí efektivnější studijní návyky. Zobrazit své hlavní preference zdarma; odemkněte kompletního průvodce se studijními technikami za 7,90 $."
+  ],
+  "highlights": [
+    "Vizuální — diagramy, grafy, barvy a vizuální detaily",
+    "Poslech — přednášky, diskuse a vysvětlování nahlas",
+    "Čtení a psaní — poznámky, shrnutí a písemné průvodce",
+    "Praktické – dělat to, cvičit a učit se zkoušením"
+  ],
+  "faq": [
+    {
+      "q": "Je vědecky prokázáno, že to zlepšuje známky?",
+      "a": "Ne. Výzkum neukazuje, že výuka lidí v jejich preferovaném stylu přináší výsledky. Co pomáhá, je aktivní cvičení a přizpůsobení každého úkolu správné metodě – tento test je výchozím bodem k prozkoumání toho, co je pro vás jednodušší."
+    },
+    {
+      "q": "Je to pro děti nebo dospělé?",
+      "a": "Výroky jsou psány srozumitelnou angličtinou a nejlépe vyhovují starším studentům a dospělým. Mladší žáci na ně mohou odpovědět s pomocí rodičů."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše hlavní preference pro učení a vaše čtyři skóre. Placené (7,90 $, jednorázově): prostudujte si techniky podle svých preferencí, jak kombinovat styly a co vyzkoušet, když metoda přestane fungovat."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Vizuální"
+    },
+    {
+      "key": "listening",
+      "name": "Poslouchání"
+    },
+    {
+      "key": "reading",
+      "name": "Čtení a psaní"
+    },
+    {
+      "key": "handson",
+      "name": "Hands-on"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Pamatuji si věci lépe, když je vidím v diagramu nebo grafu."
+    },
+    {
+      "id": "v2",
+      "text": "Představuji si věci v hlavě, když je někdo vysvětluje."
+    },
+    {
+      "id": "v3",
+      "text": "Preferuji návod s obrázky nebo screenshoty."
+    },
+    {
+      "id": "v4",
+      "text": "Barevná myšlenková mapa mi pomáhá organizovat nápady."
+    },
+    {
+      "id": "v5",
+      "text": "Rozvržení a vizuální detaily si všimnu rychle."
+    },
+    {
+      "id": "l1",
+      "text": "To, co jsem slyšel na přednášce nebo podcastu, si pamatuji lépe než to, co jsem četl."
+    },
+    {
+      "id": "l2",
+      "text": "Novým myšlenkám rozumím lépe, když je někdo vysvětlí nahlas."
+    },
+    {
+      "id": "l3",
+      "text": "Rád si o problému promluvím, abych na to přišel."
+    },
+    {
+      "id": "l4",
+      "text": "Snadno si pamatuji texty písní nebo znělky."
+    },
+    {
+      "id": "l5",
+      "text": "Čtení nahlas mi pomáhá zapamatovat si, co studuji."
+    },
+    {
+      "id": "r1",
+      "text": "Nejlépe se učím čtením srozumitelných poznámek nebo dobře napsaného průvodce."
+    },
+    {
+      "id": "r2",
+      "text": "Při studiu ráda píšu shrnutí vlastními slovy."
+    },
+    {
+      "id": "r3",
+      "text": "Po zapsání si informace lépe pamatuji."
+    },
+    {
+      "id": "r4",
+      "text": "Dávám přednost písemnému návodu před videem."
+    },
+    {
+      "id": "r5",
+      "text": "Poznámky si dělám spíše celými větami než kresbami."
+    },
+    {
+      "id": "k1",
+      "text": "Nejlépe se učím, když si věci sám zkouším."
+    },
+    {
+      "id": "k2",
+      "text": "Něco pochopím, jakmile jsem to jednou postavil nebo udělal."
+    },
+    {
+      "id": "k3",
+      "text": "Dávám přednost praktické ukázce před dlouhým vysvětlováním."
+    },
+    {
+      "id": "k4",
+      "text": "Rád se při přemýšlení hýbu nebo s něčím hrabu."
+    },
+    {
+      "id": "k5",
+      "text": "Kroky si pamatuji lépe po jejich procvičení než po přečtení o nich."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Vizuální",
+      "tagline": "Učíte se tím, že vidíte, jak věci do sebe zapadají.",
+      "summary": "Diagramy, grafy, barvy a rozvržení vám utkví v paměti. Často pochopíte téma rychleji, jakmile si ho dokážete představit.",
+      "strengths": [
+        "Rychle rozpozná vzory a strukturu",
+        "Dobrý ve vizualizaci procesů",
+        "Dobře se učí z ukázek a videí"
+      ],
+      "growth": [
+        "Dodržování čistě verbálních lekcí může být těžší",
+        "Možná strávíte příliš dlouho vytvářením poznámek, které vypadají pěkně",
+        "Zkuste zamíchat do cvičení, ne jen znovu číst diagramy"
+      ],
+      "work": "Proměňte své poznámky na jednostránkové diagramy a naučte diagram někoho jiného. Než se ponoříte do detailů, načrtněte si celkový obrázek.",
+      "tips": [
+        "Překreslete kapitolu jako jednostránkovou myšlenkovou mapu zpaměti",
+        "Používejte barvu pouze pro klíčové výrazy",
+        "Po zhlédnutí videa je zavřete a načrtněte, co si pamatujete"
+      ]
+    },
+    "listening": {
+      "name": "Poslouchání",
+      "tagline": "Učíte se tím, že to slyšíte, říkáte a diskutujete o tom.",
+      "summary": "Přednášky, podcasty a konverzace s vámi zůstanou. Vysvětlení myšlenky nahlas vám pomůže ji pochopit a zapamatovat si ji.",
+      "strengths": [
+        "Dobře naslouchat a zachytit klíčové body",
+        "Dobře se učí v diskusních a studijních skupinách",
+        "Silná verbální paměť"
+      ],
+      "growth": [
+        "Tiché čtení se může zdát pomalé",
+        "Možná si myslíte, že něco víte, než to skutečně otestujete",
+        "Hlučné prostředí ztěžuje zaostření"
+      ],
+      "work": "Studujte vysvětlováním pojmů nahlas, jako byste je učili, a používejte zvuk, kde můžete. Spárujte jej s rychlými psanými poznámkami, abyste je mohli kontrolovat.",
+      "tips": [
+        "Vysvětlujte dnešní téma nahlas dvě minuty bez poznámek",
+        "Nahrajte krátké hlasové shrnutí a poslechněte si jej později",
+        "Studujte s partnerem a střídejte se ve výuce každé sekce"
+      ]
+    },
+    "reading": {
+      "name": "Čtení a psaní",
+      "tagline": "Učíte se čtením, psaním a pokládáním vlastních slov.",
+      "summary": "Jasná písemná vysvětlení, shrnutí a poznámky pomáhají udržet nápady. Zapisování věcí je to, co myslíte.",
+      "strengths": [
+        "Dobře organizovat informace písemně",
+        "Dobře se učí z učebnic a průvodců",
+        "Silné návyky na psaní poznámek"
+      ],
+      "growth": [
+        "Dlouhé čtení může přejít v pasivní skimming",
+        "Můžete se přehnaně spoléhat na opakované čtení místo sebetestování",
+        "Dávejte pozor na kopírování poznámek bez porozumění"
+      ],
+      "work": "Čtěte aktivně: před čtením se ptejte, pak každou část shrňte vlastními slovy a otestujte se.",
+      "tips": [
+        "Po každé stránce knihu zavřete a napište tři klíčové body",
+        "Proměňte nadpisy na otázky a odpovězte na ně",
+        "Přepište poznámky jako krátký návod pro někoho jiného"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "Učíte se tím, že to děláte sami.",
+      "summary": "Zkoušením věcí, cvičením a budováním pro vás budou nápady reálné. Dlouhá teorie bez praktického úkolu rychle omrzí.",
+      "strengths": [
+        "Cvičením se rychle učí",
+        "Dobrý v aplikaci nápadů na skutečné problémy",
+        "Pamatuje si kroky poté, co je jednou provedete"
+      ],
+      "growth": [
+        "Můžete přeskočit základy a uniknout, proč něco funguje",
+        "Sedět v klidu dlouhé lekce je těžké",
+        "Některé předměty potřebují více teorie než praxe"
+      ],
+      "work": "Udělejte z toho, co studujete, malý úkol, stavte, kvíz nebo experimentujte. Pozastavte se, abyste vysvětlili kroky, aby se znalosti držely.",
+      "tips": [
+        "Po přečtení teorie si hned vyzkoušejte jedno malé cvičení",
+        "Místo opakovaného čtení používejte kartičky nebo procvičujte otázky",
+        "Naučte někoho, jak to udělat krok za krokem"
+      ]
+    }
+  }
+}

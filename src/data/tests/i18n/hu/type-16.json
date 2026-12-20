@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 személyiségtípus teszt",
+  "navTitle": "16 Típusok",
+  "tagline": "Keresse meg 16 típusú személyiségprofilját",
+  "metaDescription": "Ingyenes 16 személyiségtípus teszt: 32 gyors állítás négybetűs típust ad. Ismerje meg erősségeit, karrierjét és kapcsolatait 9,90 dollárért.",
+  "resultLabel": "A te típusod",
+  "resultMeta": "16 típusú kód",
+  "barsTitle": "A preferencia pontszámai",
+  "disclaimer": "Ez a jelentés önreflexiós eszköz. A személyiségtípusok az Ön preferenciáinak pillanatképei, nem pedig diagnózisok vagy korlátozások arra vonatkozóan, hogy mit tehet.",
+  "locked": [
+    "Az Ön teljes profilja: erősségek és vakfoltok",
+    "A megfelelő munkastílus és karrier irányok",
+    "Hogyan jelenik meg a kapcsolatokban",
+    "Gyakorlati tanácsok a növekedéshez",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "A 16 személyiségtípus teszt négy mindennapi preferenciapárt vizsgál – hogyan töltődik fel, hogyan vesz fel információkat, hogyan hoz döntéseket és szervezi meg életét. Válaszoljon 32 rövid állításra, és kapjon egy négybetűs típust, amellyel megértheti szokásait és munkastílusát.",
+    "A típusod ingyenes. Nyissa meg a teljes jelentést 9,90 USD-ért, hogy megszerezze az erősségeit, a vakfoltokat, a munkastílust, a kapcsolatokat és a következő gyakorlati lépéseket."
+  ],
+  "highlights": [
+    "Extraverzió kontra introverzió – ahol energiát nyer",
+    "Érzékelés és intuíció – hogyan fogadja be az információkat",
+    "Gondolkodás kontra érzés – hogyan hozol döntéseket",
+    "Ítélkezés vs észlelés – hogyan tervezed a napodat"
+  ],
+  "faq": [
+    {
+      "q": "Ez a hivatalos MBTI teszt?",
+      "a": "Nem. Ez egy független, 16 típusú teszt, amelyet ugyanaz a négy preferenciapár ihletett. A kérdések sajátjaink, és ez a webhely nem kapcsolódik semmilyen védjegyes értékeléshez."
+    },
+    {
+      "q": "Hogyan számítják ki a típusomat?",
+      "a": "Minden állítást ötfokú egyetértési skálán értékelnek. Mind a négy pár esetében a magasabb pontszámmal rendelkező oldal egy betűt ad – például E vagy I –, és a négy betű határozza meg a típusát."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: az Ön négybetűs típusa és annak neve. Fizetett (9,90 USD, egyszer): a teljes profil erősségekkel, vakfoltokkal, munkastílussal, kapcsolatokkal és tippekkel."
+    },
+    {
+      "q": "Változhat a típusom?",
+      "a": "A preferenciapontszámok gyakran kissé eltolódnak a hangulat, az életkor és a helyzet függvényében. Kezelje típusát hasznos pillanatképként, ne rögzített dobozként."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Extraverzió"
+    },
+    {
+      "key": "I",
+      "name": "Introverzió"
+    },
+    {
+      "key": "S",
+      "name": "Érzékelés"
+    },
+    {
+      "key": "N",
+      "name": "Intuíció"
+    },
+    {
+      "key": "T",
+      "name": "Gondolkodás"
+    },
+    {
+      "key": "F",
+      "name": "Érzés"
+    },
+    {
+      "key": "J",
+      "name": "Ítélkező"
+    },
+    {
+      "key": "P",
+      "name": "Érzékelés"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Energikusnak érzem magam, miután egy csoporttal töltöttem az időt."
+    },
+    {
+      "id": "e2",
+      "text": "Különösebb habozás nélkül kezdek beszélgetéseket idegenekkel."
+    },
+    {
+      "id": "e3",
+      "text": "Az értekezleteken általában én szólalok meg az elsők között."
+    },
+    {
+      "id": "e4",
+      "text": "Szeretek a figyelem középpontjában lenni egy partin vagy rendezvényen."
+    },
+    {
+      "id": "e5",
+      "text": "A szocializáció hosszú szakaszai jobban kimerítenek, mint energiával töltenek fel."
+    },
+    {
+      "id": "i1",
+      "text": "Inkább csendesen átgondolom a dolgokat, mielőtt megosztanám őket."
+    },
+    {
+      "id": "i2",
+      "text": "Jobban szeretem a személyes beszélgetéseket, mint a nagy csoportos összejöveteleket."
+    },
+    {
+      "id": "i3",
+      "text": "Sok egyedüllétre van szükségem, hogy feltöltődjek egy fárasztó nap után."
+    },
+    {
+      "id": "i4",
+      "text": "Gyakran újrajátszom a fejemben zajló beszélgetéseket, miután megtörténtek."
+    },
+    {
+      "id": "i5",
+      "text": "Hamar unatkozom, ha nem vagyok mások közelében."
+    },
+    {
+      "id": "s1",
+      "text": "Jobban bízom a tényekben és a gyakorlati tapasztalatokban, mint az elméletekben."
+    },
+    {
+      "id": "s2",
+      "text": "Olyan apró részleteket veszek észre a környezetemben, amelyek másoknak hiányoznak."
+    },
+    {
+      "id": "s3",
+      "text": "Jobban szeretem a bevált, gyakorlatias módszereket a kísérletekkel szemben."
+    },
+    {
+      "id": "s4",
+      "text": "Szeretem az egyértelmű, lépésről lépésre szóló utasításokat."
+    },
+    {
+      "id": "s5",
+      "text": "Gyakran elveszek olyan elvont gondolatokban, amelyeknek még nincs nyilvánvaló haszna."
+    },
+    {
+      "id": "n1",
+      "text": "Gyakran gondolok arra, hogy a jövőben a dolgok másként alakulhatnak."
+    },
+    {
+      "id": "n2",
+      "text": "Szeretek elvont ötleteket és lehetőségeket megvitatni."
+    },
+    {
+      "id": "n3",
+      "text": "Gyorsan látok mintákat és összefüggéseket a nem kapcsolódó dolgok között."
+    },
+    {
+      "id": "n4",
+      "text": "Unom a rutint, és új módszereket keresek a dolgokhoz."
+    },
+    {
+      "id": "n5",
+      "text": "Inkább arra koncentrálok, ami most történik, mint arra, ami megtörténhet."
+    },
+    {
+      "id": "t1",
+      "text": "Inkább logika, mint érzések alapján döntök."
+    },
+    {
+      "id": "t2",
+      "text": "Ha valaki nem ért egyet velem, akkor a tényekre koncentrálok, nem arra, hogy kellemes hangulatot tartsak."
+    },
+    {
+      "id": "t3",
+      "text": "Kritikus visszajelzést tudok adni különösebb kellemetlenség nélkül."
+    },
+    {
+      "id": "t4",
+      "text": "Többre értékelem a méltányosságot, mint a harmóniát, amikor választanom kell."
+    },
+    {
+      "id": "t5",
+      "text": "Gyakran mások helyébe helyezem magam, mielőtt elbírálok egy döntést."
+    },
+    {
+      "id": "f1",
+      "text": "Hamar észreveszem, ha valaki kényelmetlenül érzi magát a szobában."
+    },
+    {
+      "id": "f2",
+      "text": "A számok mérlegelése előtt mérlegelem, hogy egy döntés milyen hatással lesz az emberekre."
+    },
+    {
+      "id": "f3",
+      "text": "Zavar, ha az emberek vitatkoznak, még akkor is, ha nem veszek részt."
+    },
+    {
+      "id": "f4",
+      "text": "Gyakran dicsérek másokat, és igyekszem melegen tartani a hangulatot."
+    },
+    {
+      "id": "f5",
+      "text": "Előre tudok vinni egy döntést, még akkor is, ha ez felzaklatja azokat, akiket érdekel."
+    },
+    {
+      "id": "j1",
+      "text": "Szeretek tervet készíteni, mielőtt elkezdek egy feladatot."
+    },
+    {
+      "id": "j2",
+      "text": "Nyugtalanul érzem magam, amikor a dolgok az utolsó pillanatig nyitva maradnak."
+    },
+    {
+      "id": "j3",
+      "text": "Teendőlistákat készítek, és többnyire követem is azokat."
+    },
+    {
+      "id": "j4",
+      "text": "A feladatokat a határidő előtt végzem, így semmi sem lóg le rólam."
+    },
+    {
+      "id": "j5",
+      "text": "Inkább nyitva tartom a lehetőségeimet, és később döntök."
+    },
+    {
+      "id": "p1",
+      "text": "Inkább alkalmazkodok menet közben, mintsem egy rögzített tervet követek."
+    },
+    {
+      "id": "p2",
+      "text": "A legjobb munkám egy részét a határidőhöz közel végzem."
+    },
+    {
+      "id": "p3",
+      "text": "Élvezem, ha az utolsó pillanatban megváltoztatom a terveimet."
+    },
+    {
+      "id": "p4",
+      "text": "Feszültnek érzem magam, ha mindent jó előre megterveztek."
+    },
+    {
+      "id": "p5",
+      "text": "Inkább rugalmasan tartom a munkahelyemet, mintsem szépen rendezem."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Az állandó szervező",
+      "tagline": "Megbízható, módszeres és csendesen megbízható.",
+      "summary": "Úgy intézed a dolgokat, ahogyan azt mondtad. Bízol a tényekben, a világos szabályokban és a kitartó erőfeszítésekben, és az emberek gyorsan megtanulják, hogy számíthatnak rád.",
+      "strengths": [
+        "Megbízható – befejezi, amit elkezdett",
+        "Szervezett és részletközpontú",
+        "Nyugodj meg nyomás alatt, amikor a tervek összeomlanak"
+      ],
+      "growth": [
+        "Képes ellenállni az új módszereknek, még akkor is, ha azok segítenek",
+        "Lehet, hogy túl sokat vállal a delegálás helyett",
+        "Nyíltan megoszthatja érvelését másokkal"
+      ],
+      "work": "Ott jársz a legjobban, ahol az elvárások egyértelműek, a minőség számít, és a követés értékes.",
+      "relationships": "A törődést inkább tettekkel és hűséggel, mint szavakkal mutatod meg – megbízhatónak lenni az, ahogyan azt mondod, hogy „ érdekel”.",
+      "tips": [
+        "Válasszon egy folyamatot, amelyet egyszerűsíthet az ismétlés helyett",
+        "Ezen a héten delegáljon egy feladatot, és összpontosítson az eredményre",
+        "Hetente egyszer mondd ki hangosan, mit értékelsz az emberekben"
+      ]
+    },
+    "ISFJ": {
+      "name": "A csendes őrző",
+      "tagline": "Meleg, óvatos és hűséges.",
+      "summary": "Észreveszi, mire van szüksége az embereknek, és csendben gondoskodik arról, hogy ez megvalósuljon. Értékeli a stabilitást, a tiszta elvárásokat és egy szűk kört, amelyben mélyen megbízik.",
+      "strengths": [
+        "Átgondolt és figyelmes mások igényeire",
+        "Óvatosan a részletekkel és a kötelezettségvállalásokkal",
+        "Türelmes és kitartó, ha a dolgok rosszul mennek"
+      ],
+      "growth": [
+        "Nehéz nemet mondani vagy segítséget kérni",
+        "Személyesen tudja fogadni a kritikát",
+        "Még akkor is elkerülheti a változást, ha az segítene"
+      ],
+      "work": "Ott boldogul, ahol támogathatja az embereket, vagy a fontos rendszereket megbízhatóan működtetheti.",
+      "relationships": "A szeretetet apró, következetes törődéssel mutatod ki, és emlékszel olyan részletekre, amelyeket mások elfelejtenek.",
+      "tips": [
+        "Nevezzen meg egy dolgot, amire szüksége van, ahelyett, hogy azt remélné, hogy mások észreveszik",
+        "Próbáljon ki egy kis új megközelítést ebben a hónapban anélkül, hogy korán elbírálná",
+        "Kérjen segítséget egy olyan feladathoz, amelyet általában egyedül végez"
+      ]
+    },
+    "INFJ": {
+      "name": "A privát idealista",
+      "tagline": "Éleslátó, elvszerű és csendesen határozott.",
+      "summary": "Gyorsan elolvasod az embereket és a helyzeteket, és törődsz a jelentéssel, a tisztességgel és a dolgok helyes megtételével. Legmélyebb gondolatait csak kevesekkel osztja meg.",
+      "strengths": [
+        "Mély betekintés az emberekbe és az indítékokba",
+        "A hosszú távú jelentésre és értékekre összpontosít",
+        "Kreatív, eredeti gondolkodás"
+      ],
+      "growth": [
+        "Lehet perfekcionista és csendesen kiég",
+        "Visszatarthatja a kritikát, amíg vissza nem vonja magát",
+        "Nehéz lehet delegálni"
+      ],
+      "work": "Ön a legjobban a fontos problémákon dolgozol, autonómiával és idővel a mélyreható gondolkodásra.",
+      "relationships": "Szoros, őszinte kapcsolatokra vágysz, és sokat adsz, ha megbízol valakiben.",
+      "tips": [
+        "Ossz meg egy félig kidolgozott ötletet, mielőtt tökéletesnek éreznéd",
+        "Határozzon meg egy világos határt ezen a héten",
+        "Tesztelje egy aggodalmát valakivel, akiben megbízik, ahelyett, hogy egyedül oldja meg"
+      ]
+    },
+    "INTJ": {
+      "name": "A független építész",
+      "tagline": "Stratégiai, kíváncsi és öntörvényű.",
+      "summary": "Rendszerekben és tervekben gondolkodik, és szereti a nehéz problémákat a maga módján megoldani. A hozzáértést és az eredményeket többre értékeled, mint a kis beszéddel.",
+      "strengths": [
+        "Látja a nagy képet és a hozzá vezető utat",
+        "Független és határozott nyomás alatt",
+        "Gyorsan tanulhat összetett témákat"
+      ],
+      "growth": [
+        "Lehet tompa vagy türelmetlen",
+        "Elutasíthatja az érzéseket zajként",
+        "Túltervezheti a cselekvés helyett"
+      ],
+      "work": "Összetett problémákkal, autonómiával és magas követelményekkel boldogulsz a legjobban.",
+      "relationships": "Gondosságot tanúsítasz azzal, hogy megoldod a problémákat és megbízható vagy; térre és tiszteletre van szüksége.",
+      "tips": [
+        "Mielőtt bejelentené, kérdezze meg, hogyan fog egy döntés megérkezni az emberekhez",
+        "Szállítson egy durva változatot korábban, mint ahogy kényelmesnek érzi magát",
+        "Minden nap mondj ki egy hálás dolgot hangosan"
+      ]
+    },
+    "ISTP": {
+      "name": "A gyakorlati problémamegoldó",
+      "tagline": "Praktikus, nyugodt és gyors a lábon.",
+      "summary": "Szereted megérteni a dolgok működését úgy, hogy szétszeded őket, és nyugodt maradsz, ha valami elromlik. Inkább csinálsz, mint beszélgetsz.",
+      "strengths": [
+        "Gyakorlati problémamegoldás",
+        "Nyugodt és találékony a válságban",
+        "Cselekvéssel gyorsan tanul"
+      ],
+      "growth": [
+        "Elveszítheti az érdeklődését, ha a kihívás megszűnt",
+        "Elkerülheti a hosszú távú terveket és kötelezettségeket",
+        "Távolinak tűnhet azoknak, akik beszélni akarnak"
+      ],
+      "work": "Gyarapodni fog a gyakorlatias, változatos munkával, ahol javíthat, építhet vagy elháríthat hibákat.",
+      "relationships": "Cselekedetek és közös tevékenységek törődnek veled, nem pedig hosszú érzelmes beszélgetések.",
+      "tips": [
+        "Írj egy egyszerű három hónapos célt, hogy ne sodródj el",
+        "Mondd el egy fontos személynek, mit értékelsz egyszerű szavakkal",
+        "Fejezzen be egy feladatot, mielőtt valami újba kezdene"
+      ]
+    },
+    "ISFP": {
+      "name": "A szelíd készítő",
+      "tagline": "Meleg, figyelmes és csendesen kreatív.",
+      "summary": "Észreveszed a szépséget az emberekben és a pillanatokban, és jobban a saját értékeid szerint élsz, mint bárki más szabályai. Jobban szereti, ha tettekkel mutat törődést.",
+      "strengths": [
+        "Érzékeny az emberek hangulatára és környezetére",
+        "Kreatív, erős egyéni ízléssel",
+        "Alkalmazkodó és könnyen elérhető"
+      ],
+      "growth": [
+        "El tudja kerülni a konfliktust, amíg fel nem épül",
+        "Küzdhet a hosszú távú tervezéssel",
+        "A munkájával kapcsolatos kritikát túlságosan személyesen tudja fogadni"
+      ],
+      "work": "A legjobb munkát egy olyan támogató környezetben végzi, ahol létrehozhat és láthatja az emberekre gyakorolt hatást.",
+      "relationships": "Hűséges és gyengéd vagy, és észreveszed azokat az apró gesztusokat, amelyeket mások hiányolnak.",
+      "tips": [
+        "Emelje fel korán egy kis aggodalmát, ahelyett, hogy hagyná csúszni",
+        "Tervezz meg egy dolgot, ami érdekel ebben a hónapban, és zárj rá időt",
+        "Kérjen visszajelzést a tervezetről, nem pedig a kész darabról"
+      ]
+    },
+    "INFP": {
+      "name": "A belső világ álmodója",
+      "tagline": "Fantáziadús, idealista és mélyen gondoskodó.",
+      "summary": "Gazdag belső világod és erős értékrended van, és szeretnéd, hogy a munkád jelentsen valamit. Gyengéd vagy másokkal, de gyakran kemény magaddal szemben.",
+      "strengths": [
+        "Kreatív és nyitott",
+        "Mélyen empatikus és elfogadó",
+        "Erős személyes értékek vezérlik"
+      ],
+      "growth": [
+        "Küzdhet egy tökéletlen ötlet befejezéséért",
+        "A kritikát túlságosan személyesen fogadhatja",
+        "Képes túlgondolni a kis döntéseket"
+      ],
+      "work": "Az értelmes, kreatív munkában boldogulsz, fókuszálható térrel és támogató csapattal.",
+      "relationships": "Hitelességre és mély kapcsolatra vágysz, és sokat adsz azoknak, akikben megbízol.",
+      "tips": [
+        "Válasszon ki egy ötletet, és küldje el egy kis változatát ezen a héten",
+        "Írd le, mit mondanál egy barátodnak a te helyzetedben",
+        "Mondjon nemet egyetlen olyan kérésre, amely nem felel meg a prioritásainak"
+      ]
+    },
+    "INTP": {
+      "name": "A kíváncsi elemző",
+      "tagline": "Logikus, ötletes és végtelenül kíváncsi.",
+      "summary": "Szereted megérteni, miért működnek a dolgok, és mélyrehatóan megvizsgálod az ötleteket. Nyílt problémákkal és a rutintól untatva vagy a legjobbban.",
+      "strengths": [
+        "Éles analitikus gondolkodás",
+        "Eredeti ötletek és egészséges szkepticizmus",
+        "Független tanuló"
+      ],
+      "growth": [
+        "Képes túlgondolni és folyamatosan halogatni a cselekvést",
+        "Elszakadtnak tűnhet",
+        "Elveszítheti a határidőket és az adminisztrációt"
+      ],
+      "work": "Az összetett, nyílt végű problémákkal és azok feltárásának szabadságával jársz a legjobban.",
+      "relationships": "Az ötletek megosztásával és a függetlenség tiszteletben tartásával törődsz; ne felejtse el kifejezni az érzéseit is.",
+      "tips": [
+        "Határozzon meg határidőt és egy hozzávetőleges első verziót a következő ötletéhez",
+        "Kérdezz meg valakit, hogyan telt a napja, és csak hallgass",
+        "Automatizálja vagy ütemezze be az adminisztrátort, amelyet mindig elfelejt"
+      ]
+    },
+    "ESTP": {
+      "name": "A gyorsan mozgó cselekvő",
+      "tagline": "Energikus, közvetlen és cselekvés-első.",
+      "summary": "Te cselekszel először, és menet közben alkalmazkodsz, és jól tudsz olvasni egy szobát, és megragadni a lehetőségeket. Unod a hosszú találkozókat és az elméletet.",
+      "strengths": [
+        "Határozott és gyorsan cselekvő",
+        "Nyugodt a gyorsan változó helyzetekben",
+        "Meggyőző és könnyű beszélgetni"
+      ],
+      "growth": [
+        "Elsietheti a részleteket és a hosszú távú következményeket",
+        "Nyugtalanná válhat a rutinoktól",
+        "Türelmetlen tud lenni a lassabb emberekkel"
+      ],
+      "work": "Ott boldogulsz, ahol akció van, változatosság és azonnali visszajelzés.",
+      "relationships": "Szórakoztató, nagylelkű és bármire kész vagy; lassíts a mélyebb beszélgetésekhez is.",
+      "tips": [
+        "Álljon meg egy napra a nagy impulzív döntések előtt",
+        "Fejezze be az egyik elkezdett dolgot, mielőtt a következőre ugorna",
+        "Mielőtt döntene, kérdezzen meg egy csendesebb embert, mit gondol"
+      ]
+    },
+    "ESFP": {
+      "name": "A Fényes Szikra",
+      "tagline": "Spontán, meleg és a pillanatban él.",
+      "summary": "Energiát és meleget visz a szobába, és segít az embereknek jól érezni magukat. Úgy tanulsz a legjobban, ha kipróbálsz dolgokat, és előnyben részesíted a tapasztalatokat az elméletekkel szemben.",
+      "strengths": [
+        "Lelkes és biztató",
+        "Gyakorlatilag hasznos a körülötted lévő emberek számára",
+        "Gyorsan alkalmazkodik a változásokhoz"
+      ],
+      "growth": [
+        "A béke megőrzése érdekében elkerülheti a konfliktust",
+        "Küzdhet a hosszú távú tervezéssel",
+        "Túl sok időt fordíthat másokra"
+      ],
+      "work": "Az emberekkel foglalkozó, aktív munkában teljesít a legjobban, ahol azonnal látja az eredményt.",
+      "relationships": "Ragaszkodó és jelenlévő vagy – a hétköznapokat jó érzéssel töltöd el.",
+      "tips": [
+        "Mentse el vagy tervezzen egy olyan dolgot, amit valójában szeretne",
+        "Tegyen fel egy kis problémát, amíg az még kicsi",
+        "Heti egy órát tartson csak magának"
+      ]
+    },
+    "ENFP": {
+      "name": "Az Ötletindító",
+      "tagline": "Kíváncsi, meleg és lehetőségekkel teli.",
+      "summary": "Mindenütt látsz mintákat és lehetőségeket, és szikrát hozol az emberekbe és a projektekbe. Szereted elkezdeni a dolgokat, és segítségre van szükséged a befejezéshez.",
+      "strengths": [
+        "Kreatív és állandóan kíváncsi",
+        "Meleg és gyors kapcsolatteremtés az emberekkel",
+        "Meglátja a lehetőségeket, amelyeket mások hiányolnak"
+      ],
+      "growth": [
+        "Többet lehet kezdeni, mint befejezni",
+        "Személyesen elviselheti a kudarcokat",
+        "Elveszítheti érdeklődését, ha az újdonság elhalványul"
+      ],
+      "work": "Változatossággal, emberekkel és kreatív problémamegoldással virágzol; a rutin gyorsan kimerít.",
+      "relationships": "Mély, őszinte kapcsolatra vágysz, és ragaszkodó és figyelmes vagy – hagyj teret saját igényeidnek is.",
+      "tips": [
+        "Egyszerre legfeljebb két aktív projektet tartson fenn",
+        "Fejezze be egy apró dolgot, mielőtt elkezdi a következőt",
+        "Állítson be heti 20 percet, hogy áttekintse, mi számít"
+      ]
+    },
+    "ENTP": {
+      "name": "Az éles vitázó",
+      "tagline": "Találékony, gyors felfogású és szereti a kihívásokat.",
+      "summary": "Szereted tesztelni az ötleteket, vitatkozni mindkét oldalon, és okosabb módszereket találni a dolgokra. Gyorsan észreveszi a problémákat, és élvezi a gondolkodás játékát.",
+      "strengths": [
+        "Gyors, eredeti gondolkodó",
+        "Magabiztos a vitákban és az ötletelésben",
+        "Jól észreveszi a hibákat a tervekben"
+      ],
+      "growth": [
+        "Lehet vitatkozni a győzelemért",
+        "Eldobhatják a projekteket, amint rutinszerűvé válnak",
+        "Érzéketlennek tűnhet"
+      ],
+      "work": "Ott boldogulsz, ahol kihívás, változás és lehetőség van a kísérletezésre.",
+      "relationships": "Elköteleződést mutatsz a beszélgetésen keresztül; olyan emberekre van szükséged, akik vissza tudnak szorítani és nevetnek rajta.",
+      "tips": [
+        "Kérdezd meg, hogy ez most hasznos? mielőtt kritikát mondana",
+        "Vegyünk egy ötletet egészen a célig",
+        "Nézze meg, hogyan találkozik a hangnem a csendesebb emberekkel"
+      ]
+    },
+    "ESTJ": {
+      "name": "A felelősségvállalási menedzser",
+      "tagline": "Szervezett, közvetlen és elvégzi a dolgokat.",
+      "summary": "Szereted a világos célokat, a világos szerepeket és a dolgokat előrevivő döntéseket. Megbízható vagy, és nem félsz vezetni, amikor mások haboznak.",
+      "strengths": [
+        "Szervezett és határozott",
+        "Erős felelősségérzet",
+        "Jó a normák felállításában és azok teljesítésében"
+      ],
+      "growth": [
+        "Rugalmatlan lehet a „helyes út” tekintetében",
+        "Lehet, hogy elfelejti megkérdezni, hogyan vélekednek az emberek a változásokról",
+        "Túl sok irányítást vehet át"
+      ],
+      "work": "Ott jársz a legjobban, ahol világos célok, tekintély és mérhető eredmények vannak.",
+      "relationships": "Gondosságot tanúsítasz azzal, hogy felbukkansz és rendezed a dolgokat; néha az emberek hallgatásra vágynak, nem megoldásokra.",
+      "tips": [
+        "Kérjen egy alternatívát, mielőtt döntene",
+        "Hallgass az érzésekre és a tényekre egy nézeteltérés esetén",
+        "Teljesen delegáljon egy feladatot, és ne ellenőrizze minden részletét"
+      ]
+    },
+    "ESFJ": {
+      "name": "A meleg házigazda",
+      "tagline": "Gondoskodó, társaságkedvelő és megbízható.",
+      "summary": "Ráhangolódsz másokra, szeretsz hasznos lenni, és szereted az olyan terveket, amelyek mindenkit boldoggá tesznek. Értékeled az összetartozást és a harmóniát.",
+      "strengths": [
+        "Meleg, barátságos és könnyen megbízható",
+        "Szervezett és megbízható",
+        "Jó összehozni az embereket"
+      ],
+      "growth": [
+        "Túlságosan érdekelheti, hogy mások mit gondolnak",
+        "El tudja kerülni a konfliktust, amíg nem fáj",
+        "Túlzottan elkötelezheti magát mások segítése mellett"
+      ],
+      "work": "Jól boldogulsz az emberekkel szembesülő, szervezett környezetben, ahol nagyra értékelik a gondoskodásodat.",
+      "relationships": "Ön nagylelkű és figyelmes, és gyakran az, aki mindenkivel kapcsolatot tart.",
+      "tips": [
+        "Mondjon nemet hetente egyetlen kérésre, hogy megóvja idejét",
+        "Kérdezd meg, mit akarsz, mielőtt megkérdezed, mit gondolnak majd mások",
+        "Hagyd, hogy valaki segítsen neked a változásért"
+      ]
+    },
+    "ENFJ": {
+      "name": "A bátorító útmutató",
+      "tagline": "Meleg, lendületes és emberközpontú.",
+      "summary": "Észreveszi az emberekben rejlő lehetőségeket, és természetesen fellép, hogy irányítsa és bátorítsa őket. Törődsz a harmóniával és azzal, hogy valami értelmes dolgot csinálj együtt.",
+      "strengths": [
+        "Empatikus és inspiráló",
+        "Az emberek és a tervek természetes szervezője",
+        "Jó visszajelzést adni, ami segít"
+      ],
+      "growth": [
+        "Mások problémáit sajátjaként veheti fel",
+        "Sérülhet a kritika vagy a konfliktus",
+        "Elkerülheti azokat a döntéseket, amelyek csalódást okoznak az embereknek"
+      ],
+      "work": "Ott boldogulsz, ahol embereket növesztesz, és egy csapatot valami értelmes dolog felé mozgatsz.",
+      "relationships": "Nagylelkűen adsz és mély hűséget akarsz; engedd, hogy mások is megjelenjenek neked.",
+      "tips": [
+        "Ellenőrizd a saját energiádat, mielőtt megjavítanád valaki másét",
+        "Mondd ki kedvesen a nehéz dolgot ahelyett, hogy halogatnád",
+        "Fogadd el a segítséget anélkül, hogy úgy éreznéd, hogy tartozol valamivel"
+      ]
+    },
+    "ENTJ": {
+      "name": "A Döntő Vezető",
+      "tagline": "Merész, stratégiai és céltudatos.",
+      "summary": "Látod, hogy minek kell történnie, és szereted, ha másokat akarsz veled mozgatni. Magabiztos a döntésekben, és türelmetlen az elvesztegetett idővel szemben.",
+      "strengths": [
+        "Stratégiai és határozott",
+        "Magabiztos nyomás alatt",
+        "Jól tudja a terveket eredményekké változtatni"
+      ],
+      "growth": [
+        "Uralkodónak tűnhet",
+        "Figyelmen kívül hagyhatja az érzéseket és a kiégést – a tiédet és másokét",
+        "Türelmetlen lehet a lassabb folyamatokkal"
+      ],
+      "work": "Ott jársz a legjobban, ahol vezethetsz, ambiciózus célokat tűzhetsz ki, és az eredményeken mérnek.",
+      "relationships": "Gondosságot tanúsítasz azzal, hogy átvállalod és megoldod a dolgokat; hagyjon teret olyan beszélgetéseknek, amelyek nem az eredményekről szólnak.",
+      "tips": [
+        "Kérdezd meg: \"Mit hiányolok?\" mielőtt eltolná a tervét",
+        "Ütemezze be az állásidőt, amelyet nem fog lemondani",
+        "Adjon visszajelzést a személy növekedésére összpontosítva, ne a hibájára"
+      ]
+    }
+  }
+}

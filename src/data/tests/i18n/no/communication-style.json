@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kommunikasjonsstiltest",
+  "navTitle": "Kommunikasjonsstil",
+  "tagline": "Se hvordan du opplever det på jobb og hjemme",
+  "metaDescription": "Gratis kommunikasjonsstil med 24 spørsmål. Finn ut om du er direkte, energisk, støttende eller analytisk, og lås opp hele guiden for $9,90.",
+  "resultLabel": "Din kommunikasjonsstil",
+  "resultMeta": "En av fire stiler",
+  "barsTitle": "Dine fire stiler",
+  "disclaimer": "Denne rapporten er en selvrefleksjonsguide om kommunikasjonspreferanser. Folk tilpasser seg konteksten, så betrakt stilen din som en standard, ikke en etikett.",
+  "locked": [
+    "Din fulle stilprofil: styrker og blindsoner",
+    "Hvordan andre stiler opplever deg på jobb",
+    "Hvordan håndtere konflikter med hver stil",
+    "Hva du trenger i en partner eller lagkamerat med en annen stil",
+    "En ren PDF du kan beholde"
+  ],
+  "intro": [
+    "Alle har en standard måte å snakke, lytte og håndtere uenighet på. Denne 24-spørsmålstesten viser om du lener deg direkte, energisk, støttende eller analytisk – og hva det betyr i møter, hjemme og i konflikt.",
+    "Du får din primære stil gratis. Lås opp hele guiden for $9,90 for å se hvordan andre opplever deg, hvordan du snakker med forskjellige stiler og praktiske manus for tøffe samtaler."
+  ],
+  "highlights": [
+    "Direkte — resultater først, raske avgjørelser, korte setninger",
+    "Energisk - entusiasme, historier, ideer og menneskers energi",
+    "Støttende - lytting, harmoni, tålmodighet og omsorg",
+    "Analytisk - fakta, detaljer, bevis og nøye ettertanke"
+  ],
+  "faq": [
+    {
+      "q": "Er dette DISC-testen?",
+      "a": "Nei. Dette er en uavhengig kommunikasjonstest i fire stiler med våre egne spørsmål. Det er ikke tilknyttet noen varemerkebeskyttet vurdering."
+    },
+    {
+      "q": "Er denne testen kun for jobb?",
+      "a": "Nei. Det er nyttig for team og ledere, men den samme stilen viser seg i vennskap og relasjoner. Rapporten dekker begge deler."
+    },
+    {
+      "q": "Hva er gratis og hva betales?",
+      "a": "Gratis: din primære kommunikasjonsstil og dine fire poengstreker. Betalt ($9,90, én gang): den fullstendige guiden med blindsoner, konfliktmanus og stiltilpasningstips."
+    },
+    {
+      "q": "Trenger jeg en konto eller e-post?",
+      "a": "Ingen konto nødvendig. Svarene dine er knyttet til en privat rapportlenke, og betalingen håndteres av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Direkte"
+    },
+    {
+      "key": "energetic",
+      "name": "Energisk"
+    },
+    {
+      "key": "supportive",
+      "name": "Støttende"
+    },
+    {
+      "key": "analytical",
+      "name": "Analytisk"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Jeg kommer rett på sak i samtaler."
+    },
+    {
+      "id": "d2",
+      "text": "Jeg bryr meg mer om avgjørelsen enn om at alle føler seg komfortable."
+    },
+    {
+      "id": "d3",
+      "text": "I møter presser jeg på for et klart resultat og neste steg."
+    },
+    {
+      "id": "d4",
+      "text": "Jeg kan høres sløv ut selv når jeg ikke mener det."
+    },
+    {
+      "id": "d5",
+      "text": "Jeg vil heller ta en rask avgjørelse enn å vente på mer informasjon."
+    },
+    {
+      "id": "d6",
+      "text": "Jeg liker å være den som setter retningen."
+    },
+    {
+      "id": "e1",
+      "text": "Jeg bringer energi og entusiasme inn i samtaler."
+    },
+    {
+      "id": "e2",
+      "text": "Jeg tenker høyt og blir begeistret når ideene flyr."
+    },
+    {
+      "id": "e3",
+      "text": "Jeg liker å fortelle historier og få folk til å le."
+    },
+    {
+      "id": "e4",
+      "text": "Jeg foretrekker store, raske samtaler fremfor detaljerte."
+    },
+    {
+      "id": "e5",
+      "text": "Jeg vinner ofte folk med entusiasme."
+    },
+    {
+      "id": "e6",
+      "text": "Jeg kjeder meg i samtaler som blir for alvorlige lenge."
+    },
+    {
+      "id": "s1",
+      "text": "Jeg lytter mer enn jeg snakker i en samtale."
+    },
+    {
+      "id": "s2",
+      "text": "Jeg merker når noen på laget er opprørt før andre gjør det."
+    },
+    {
+      "id": "s3",
+      "text": "Jeg prøver å unngå konflikt og ser etter et kompromiss."
+    },
+    {
+      "id": "s4",
+      "text": "Jeg spør hvordan folk har det før jeg går videre til neste emne."
+    },
+    {
+      "id": "s5",
+      "text": "Folk kommer til meg når de trenger å lufte seg."
+    },
+    {
+      "id": "s6",
+      "text": "Jeg foretrekker et jevnt, rolig tempo i samtaler."
+    },
+    {
+      "id": "a1",
+      "text": "Jeg ber om fakta og data før jeg danner meg en mening."
+    },
+    {
+      "id": "a2",
+      "text": "Jeg liker å tenke gjennom ting før jeg svarer."
+    },
+    {
+      "id": "a3",
+      "text": "Jeg merker feil og inkonsekvenser i hva folk sier."
+    },
+    {
+      "id": "a4",
+      "text": "Jeg foretrekker skriftlig, detaljert kommunikasjon fremfor raske chatter."
+    },
+    {
+      "id": "a5",
+      "text": "Jeg vil se bevisene før jeg blir overbevist."
+    },
+    {
+      "id": "a6",
+      "text": "Jeg holder følelser unna avgjørelser når jeg kan."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Direkte",
+      "tagline": "Resultater først. Si det du mener, men det du sier.",
+      "summary": "Du verdsetter klarhet og fremdrift. Du kommer til poenget, presser på for avgjørelser og foretrekker et rett svar fremfor en lang historie.",
+      "strengths": [
+        "Tydelig og avgjørende under press",
+        "God til å kutte gjennom vag prat",
+        "Folk vet hvor de står med deg"
+      ],
+      "growth": [
+        "Hastigheten din kan føles som press til langsommere stiler",
+        "Du kan hoppe over \"hvorfor\" og miste buy-in",
+        "Avstumpethet kan lande hardere enn du har tenkt"
+      ],
+      "work": "Du er på ditt beste når beslutninger må tas og noen må flytte ting fremover. Gi folk overskriften først, deretter detaljene.",
+      "relationships": "Du viser omsorg ved å fikse ting og ta ansvar. Ta en pause for å spørre hvordan den andre personen føler før du tilbyr en løsning.",
+      "tips": [
+        "Bly med overskriften, og spør deretter \"hva synes du?\"",
+        "Legg til en én-linje 'hvorfor' i forespørslene dine",
+        "I en spent prat, si først det du forstår, deretter poenget ditt"
+      ]
+    },
+    "energetic": {
+      "name": "Energisk",
+      "tagline": "Ideer, historier og mennesker. Du løfter rommet.",
+      "summary": "Du tenker høyt, smitter folk med din entusiasme og kobler raskt opp. Stort bilde og variasjon holder deg engasjert; tørre detaljer drenerer deg.",
+      "strengths": [
+        "Overbevisende og lett å snakke med",
+        "Tilfører energi og optimisme til teamene",
+        "God til idédugnad og nettverksbygging"
+      ],
+      "growth": [
+        "Du kan hoppe foran før du sjekker detaljer",
+        "Lange skrevne meldinger kan bli ubesvart",
+        "Du kan over-love i øyeblikket"
+      ],
+      "work": "Du skinner på plasser, kickoffs og får folk i bevegelse. Følg opp store samtaler med en kort skriftlig oppsummering så ingenting går tapt.",
+      "relationships": "Du bringer moro og kjærlighet. Gjør også plass til roligere samtaler – ikke alt trenger en punchline.",
+      "tips": [
+        "Avslutt hver tonehøyde med et neste trinn på én linje",
+        "Skriv ned løfter du gir i øyeblikket",
+        "Be en detaljsinnet person sjekke planen din"
+      ]
+    },
+    "supportive": {
+      "name": "Støttende",
+      "tagline": "Du lytter først og holder teamet samlet.",
+      "summary": "Du legger merke til hvordan folk har det, du lytter dypt og du foretrekker jevne, respektfulle samtaler. Harmoni er viktig for deg, og det gjør det å være der når det gjelder.",
+      "strengths": [
+        "Empatiske lyttere folk stoler på",
+        "Pasient med ulike synspunkter",
+        "Rolig tilstedeværelse i et spent rom"
+      ],
+      "growth": [
+        "Du kan holde tilbake din egen mening for å bevare freden",
+        "Store endringer kan føles overveldende",
+        "Konfliktunngåelse lar problemer vokse"
+      ],
+      "work": "Du er limet i et team: onboarding, kundebehandling, lytting og utjevning av konflikter. Si din mening tidlig i møter i stedet for å vente på å bli spurt.",
+      "relationships": "Du er varm og lojal. Husk at dine behov teller også - å si nei er en del av omsorgen for forholdet.",
+      "tips": [
+        "Si din mening i de første fem minuttene av et møte",
+        "Be om en kort pause før store avgjørelser",
+        "Prøv et direkte, snille \"nei\" denne uken"
+      ]
+    },
+    "analytical": {
+      "name": "Analytisk",
+      "tagline": "Fakta, logikk og nøye tenkning.",
+      "summary": "Du vil ha bevis før du forplikter deg. Du oppdager feil andre savner, stiller gode spørsmål og foretrekker tid til å tenke før du svarer.",
+      "strengths": [
+        "Forsiktig og nøyaktig",
+        "Spørsmål som forbedrer beslutninger",
+        "Rolig og objektiv når andre reagerer"
+      ],
+      "growth": [
+        "Du kan fremstå som skeptisk eller fjern",
+        "Analyse kan forsinke handling",
+        "Folk kan dele ideer mindre hvis de forventer kritikk"
+      ],
+      "work": "Du gjør det best der kvalitet og nøyaktighet betyr noe. Del tankene dine tidlig i grov form, slik at andre ikke forveksler stillhet med uenighet.",
+      "relationships": "Du viser omsorg ved å være pålitelig og gjennomtenkt. Tilby varme også - noen ganger trenger folk \"Jeg hører deg\" før en løsning.",
+      "tips": [
+        "Del utkastet ditt til begrunnelse, ikke bare den endelige dommen",
+        "Spør 'har vi nok til å bestemme oss nå?'",
+        "Start tilbakemelding med det som er bra før det som mangler"
+      ]
+    }
+  }
+}

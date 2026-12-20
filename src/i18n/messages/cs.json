@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Poctivé autotesty s bezplatnými výsledky",
+    "siteDescription": "Bezplatné sebehodnocení: kariéra fit, 16 typů osobnosti, styl připoutanosti, jazyky lásky, komunikační styl, styl učení, kontrola vyhoření, přizpůsobení se zámoří a osobnost s penězi. Podívejte se na svůj výsledek zdarma; úplné zprávy jsou jednorázové platby.",
+    "testsIndexTitle": "Všechny testy — bezplatné sebehodnocení",
+    "testsIndexDescription": "Bezplatné sebehodnocení s poctivými výsledky: kariéra fit, 16 typů osobnosti, styl připoutanosti, jazyky lásky, styl komunikace, styl učení, kontrola vyhoření, přizpůsobení se zámoří a osobnost s penězi.",
+    "testTitle": "{title} — Zdarma, čestný, bez registrace",
+    "quizTitle": "{title} — Test zdarma",
+    "reportTitle": "Vaše zpráva",
+    "reportDescription": "Vaše personalizovaná Elwynova zpráva."
+  },
+  "nav": {
+    "home": "Domů",
+    "tests": "Testy",
+    "howItWorks": "Jak to funguje",
+    "faq": "FAQ",
+    "cta": "Udělejte si bezplatný test",
+    "language": "Jazyk"
+  },
+  "footer": {
+    "tests": "Testy",
+    "elwyn": "Elwyn",
+    "company": "Společnost",
+    "allTests": "Všechny testy",
+    "careerFit": "Test kariéry",
+    "type16": "16 typů osobnosti",
+    "attachment": "Styl přílohy",
+    "money": "Osobnost peněz",
+    "howItWorks": "Jak to funguje",
+    "faq": "FAQ",
+    "guides": "Průvodci",
+    "shouldIChangeJobs": "Mám změnit práci?",
+    "whatCareerFitsMe": "Jaká kariéra mi vyhovuje?",
+    "about": "O",
+    "privacy": "Zásady ochrany osobních údajů",
+    "terms": "Podmínky služby",
+    "rights": "© {year} Elwyn. Všechna práva vyhrazena."
+  },
+  "common": {
+    "startFree": "Začněte zdarma",
+    "details": "Podrobnosti",
+    "allTests": "Všechny testy",
+    "retake": "Zopakujte test",
+    "downloadPdf": "Stáhnout PDF",
+    "aboutTest": "← O tomto testu",
+    "questionsLine": "{n} dotazy · {min} min · {price} celá zpráva",
+    "testsIndexQuestionsLine": "{n} otázky · {min} min · volný výsledek · {price} celá zpráva",
+    "questionCount": "{n} otázky",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Bezplatné výsledky · Žádná registrace",
+    "heroTagline": "Sebehodnocení",
+    "heroTitleA": "Poznejte se trochu lépe.",
+    "heroTitleB": "Podívejte se na svůj výsledek zdarma.",
+    "heroSubtitle": "Devět rychlých sebehodnocení – od kariérního přizpůsobení a typu osobnosti po styl vazby, komunikaci, peněžní návyky a syndrom vyhoření. Odpovězte upřímně, prohlédněte si svůj výsledek zdarma a odemkněte celou zprávu pouze v případě, že chcete podrobnosti.",
+    "browseAll": "Procházet všechny testy",
+    "careerFit": "Test kariéry",
+    "noteTitle": "Designově poctivý:",
+    "noteDesc": "Není potřeba žádný účet. Každý test trvá 3–8 minut. Jedná se o nástroje sebereflexe, nikoli lékařské, psychologické nebo finanční poradenství.",
+    "testsEyebrow": "Testy",
+    "testsHeading": "Vyberte si test",
+    "testsIntro": "Každý test vám poskytne bezplatný výsledek. Celý přehled je jednorázová platba – žádné předplatné.",
+    "whyTagline": "Proč Elwyn",
+    "whyTitle": "Výsledky, které můžete skutečně použít",
+    "whySubtitle": "Žádné řeči o čtyřpísmenném horoskopu. Jednoduché odpovědi, poctivé limity a něco, co můžete tento týden vyzkoušet.",
+    "features": [
+      {
+        "title": "Nejprve volný výsledek",
+        "description": "Než cokoli zaplatíte, uvidíte svůj typ, úroveň nebo hlavní shodu. Žádná e-mailová brána pro zobrazení bezplatné části."
+      },
+      {
+        "title": "Jednoduchý jazyk, žádný žargon",
+        "description": "Skóre jsou vysvětlovány běžnými slovy, s praktickými dalšími kroky – nikoli stěnami psychologických termínů."
+      },
+      {
+        "title": "Jednorázová cena, bez předplatného",
+        "description": "Úplné zprávy stojí jednou $ 5,90–9,90 $. Žádný účet, žádné opakované poplatky, ponechejte si to jako PDF."
+      },
+      {
+        "title": "Upřímně o limitech",
+        "description": "Jasně říkáme, co každý výsledek je a co není. Žádné klinické diagnózy, žádné investiční poradenství, žádné přehánění."
+      }
+    ],
+    "stepsTagline": "Jak to funguje",
+    "stepsTitle": "Od otázek k užitečným informacím za pár minut",
+    "stepsSubtitle": "Jedna otázka na obrazovku. Vraťte se kdykoli.",
+    "steps": [
+      {
+        "title": "1. Vyberte test",
+        "description": "Devět testů zahrnujících práci, osobnost, vztahy, učení, peníze a stres."
+      },
+      {
+        "title": "2. Odpovězte upřímně",
+        "description": "3–8 minut. Otázky se střídají při každé návštěvě, takže opakování působí svěžím dojmem."
+      },
+      {
+        "title": "3. Podívejte se na svůj výsledek zdarma",
+        "description": "Váš typ, kód nebo úroveň – plus ukazatele skóre, kde pomáhají."
+      },
+      {
+        "title": "4. Pokud chcete, odemkněte celý přehled",
+        "description": "Jednorázová platba. Přednosti, slepá místa, praktické tipy a PDF, které si můžete vytisknout."
+      }
+    ],
+    "stepsCta": "Procházet všechny testy",
+    "faqTagline": "FAQ",
+    "faqTitle": "Otázky, zodpovězeno",
+    "faq": [
+      {
+        "q": "Jaké testy mohu absolvovat?",
+        "a": "Kariérní fit, 16 typů osobnosti, styl připoutanosti, jazyky lásky, styl komunikace, styl učení, sebekontrola vyhoření, přizpůsobení se zámoří a osobnost s penězi."
+      },
+      {
+        "q": "Je to psychologická diagnóza?",
+        "a": "Ne. Každý test je nástroj sebereflexe vytvořený z vašich vlastních odpovědí. Nediagnostikuje žádný stav – pokud máte potíže, promluvte si s kvalifikovaným odborníkem."
+      },
+      {
+        "q": "Co je zdarma a co je placené?",
+        "a": "Zdarma: váš hlavní výsledek a ukazatele skóre tam, kde je to relevantní. Placeno: celá zpráva s podrobnými sekcemi a praktickými tipy. Každý test uvádí jeho cenu, než zaplatíte."
+      },
+      {
+        "q": "Potřebuji účet nebo e-mail?",
+        "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromý přehled. Platbu zajišťuje Creem."
+      },
+      {
+        "q": "Jsou kladeny stejné otázky pokaždé?",
+        "a": "Ne. Každá návštěva si vylosuje novou vyváženou sadu otázek a zamíchá pořadí, takže opakování testu je svěží."
+      },
+      {
+        "q": "Mohu získat náhradu?",
+        "a": "Pokud se sestava nenačte nebo je něco nefunkční, kontaktujte support@elwyn.app a my to napravíme. Podrobnosti naleznete na stránce Podmínky."
+      }
+    ],
+    "ctaTitle": "Jste připraveni trochu lépe porozumět sami sobě?",
+    "ctaSubtitle": "Výsledky každého testu zdarma. Kompletní přehledy jsou jednorázové platby – žádné předplatné.",
+    "ctaBrowse": "Procházet všechny testy",
+    "ctaHow": "Jak to funguje"
+  },
+  "tests": {
+    "eyebrow": "Testy",
+    "h1": "Bezplatné sebehodnocení",
+    "intro": "Vyberte si test, upřímně odpovězte a uvidíte svůj výsledek zdarma. Každý test je nástrojem sebereflexe – žádný účet, žádné předplatné a úplný přehled je jednorázová platba, pouze pokud chcete více podrobností.",
+    "disclaimer": "Všechny testy jsou pouze pro reflexi. Nejedná se o lékařské, psychologické, finanční nebo právní poradenství. Týmové hodnocení pro malé týmy je plánováno později."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Testy",
+    "startTest": "Spusťte bezplatný test",
+    "questionsLine": "{n} dotazy · o {min} min · není potřeba žádný účet",
+    "looksAt": "Na co se tento test dívá",
+    "freeVsPaid": "Bezplatné náhledy versus úplná zpráva",
+    "free": "Zdarma",
+    "fullReport": "Celá zpráva — {price} jednou",
+    "oneTimeNote": "Jednorázová platba. Žádné předplatné. Pokladna je zabezpečena společností Creem. Zprávu můžete uložit jako PDF z vašeho prohlížeče.",
+    "pleaseNote": "Poznámka:",
+    "faq": "FAQ",
+    "tryFree": "Zkuste to zdarma",
+    "tryFreeText": "{n} otázky, asi {min} minut. Než se rozhodnete pro celou zprávu, podívejte se na svůj výsledek.",
+    "otherTests": "Další testy:",
+    "seeAll": "Podívejte se na všechny testy",
+    "barsFreeItem": "Vaše skóre pro každou oblast"
+  },
+  "quiz": {
+    "questionOf": "Otázka {n} z {total}",
+    "likertHint": "Jak přesně vás to vystihuje?",
+    "choiceHint": "Vyberte možnost, která vám nejlépe vyhovuje",
+    "back": "Zpět",
+    "startOver": "Začněte znovu",
+    "scoringTitle": "Hodnocení vašich odpovědí…",
+    "scoringDesc": "To trvá několik sekund.",
+    "saveError": "Vaše odpovědi se nepodařilo uložit ({err}). Zkontrolujte prosím své připojení a znovu vyberte poslední možnost.",
+    "scale": [
+      "Rozhodně nesouhlasím",
+      "Nesouhlasím",
+      "Neutrální",
+      "souhlas",
+      "Rozhodně souhlasím"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Načítání přehledu…",
+    "loadingDesc": "Pokud jste právě zaplatili, může se tato stránka na několik sekund obnovit.",
+    "errorTitle": "Zpráva nenalezena",
+    "errorCta": "Udělejte si bezplatný test",
+    "notFound": "Tento odkaz na přehled neexistuje. Zkontrolujte odkaz nebo proveďte test a vytvořte nový.",
+    "buildFail": "Při vytváření přehledu se něco pokazilo. Obnovte prosím stránku.",
+    "loadFail": "Nelze načíst váš přehled ({err}). Obnovte prosím stránku.",
+    "missingLink": "Chybí odkaz na přehled. Udělejte si test a získejte vlastní zprávu.",
+    "confirming": "Potvrzení platby…",
+    "confirmingDesc": "Počkejte – obvykle to trvá několik sekund.",
+    "freePreview": "Náhled zdarma",
+    "previewIntro": "Zde je to, co ukazují vaše odpovědi. Chcete-li zobrazit podrobnosti, odemkněte celý přehled.",
+    "unlockTitle": "Odemkněte celý přehled",
+    "unlockBtn": "Odemkněte celou zprávu — {price}",
+    "unlockSub": "Jednorázová platba. Žádné předplatné. Pokladna od Creem.",
+    "lockedFallback": [
+      "Úplné podrobnosti zprávy",
+      "Praktické další kroky",
+      "Čisté PDF, které si můžete ponechat"
+    ],
+    "yourResult": "Váš výsledek",
+    "yourScores": "Vaše skóre",
+    "moreScores": "Více skóre",
+    "codeLabel": "kód",
+    "paidEyebrow": "Vaše úplná zpráva",
+    "match": "{fit}% shoda",
+    "strengths": "Silné stránky",
+    "gaps": "Mezery k uzavření",
+    "plan": "90denní plán",
+    "month": "Měsíc {n}",
+    "top3": "Vaše 3 nejlepší zápasy",
+    "otherRoles": "Další blízké role",
+    "openingCheckout": "Otevírání zabezpečené pokladny…",
+    "paymentsNotOpen": "Platby za tento přehled zatím nejsou otevřeny. Vraťte se prosím brzy.",
+    "checkoutUnavailable": "Pokladna je dočasně nedostupná. Zkuste to prosím znovu za minutu.",
+    "networkError": "chyba sítě",
+    "downloadPdf": "Stáhnout PDF",
+    "retake": "Zopakujte test",
+    "allTests": "Všechny testy"
+  },
+  "server": {
+    "blockStrengths": "Vaše silné stránky",
+    "blockGrowth": "Kde můžete růst",
+    "blockWork": "V práci",
+    "blockRelationships": "V blízkých vztazích",
+    "blockTips": "Praktické další kroky",
+    "highestScore": "Vaše nejvyšší skóre je {name} ({score}%).",
+    "lowestScore": "Vaše nejnižší skóre je {name} ({score}%).",
+    "defaultDisclaimer": "Tato zpráva je nástroj pro sebereflexi vytvořený z vašich vlastních odpovědí. Není to psychologická ani lékařská diagnóza.",
+    "careerResultLabel": "Váš nejlepší zápas kariéry",
+    "careerResultMeta": "Holandský kód (zájmy)",
+    "careerResultTagline": "Skóre 0–100 na základě vašich odpovědí podle zájmu a osobnosti.",
+    "careerBarsTitle": "Váš osobnostní profil",
+    "careerExtraBarsTitle": "Váš zájmový profil (RIASEC)",
+    "traits": {
+      "O": "Otevřenost",
+      "C": "Svědomitost",
+      "E": "Extraverze",
+      "A": "Přívětivost",
+      "N": "Emocionální reaktivita"
+    },
+    "riasec": {
+      "R": "Realistické",
+      "I": "Investigativní",
+      "A": "Umělecké",
+      "S": "Sociální",
+      "E": "Podnikavý",
+      "C": "Konvenční"
+    },
+    "careerFallback": {
+      "disclaimer": "Tato zpráva je nástroj pro sebereflexi vytvořený z vašich vlastních odpovědí. Není to psychologická diagnóza a výsledek zápasu není příslibem pracovního úspěchu.",
+      "headline": "Vaše nejsilnější shoda: {name}",
+      "summary": "Vaše odpovědi nejvíce ukazují na {first} ({firstFit}% shoda), následuje {second} ({secondFit}%) a {third} ({thirdFit}%). Další blízké role: {others}. Vaše nejjasnější vlastnost je {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): jste {phrase}{suffix}",
+      "strengthAbove": "— nad rámec toho, co tato role obvykle potřebuje.",
+      "strengthClose": "— blízko tomu, co tato role obvykle potřebuje.",
+      "gapLine": "{name}: role obvykle potřebuje kolem {need}, vaše odpovědi naznačují {you}. Pro uzavření mezery: {tip}",
+      "noGaps": "Žádná velká slepá místa ve vlastnostech, na kterých tato role záleží – dokazujte to na skutečných projektech.",
+      "why": "{work} Váš profil zájmů odpovídá {riasecFit}% tomu, co lidé v této roli rádi dělají, a vaše osobní odpovědi se {traitFit}% blíží typickému profilu role.",
+      "plan1": "Začněte s jedním malým, skutečným úkolem v této oblasti (3–4 hodiny týdně) a dokončete něco, co můžete ukázat. {watchOut}",
+      "plan2": "Nejprve zapracujte na největší mezeře. {gap} Požádejte někoho, kdo je již v roli, o 20 minut zpětné vazby na vaši práci.",
+      "plan3": "Zabalte svou práci do krátké případové studie a vložte ji do svého životopisu nebo portfolia. Přihlaste se na 5 rolí nebo se pusťte do souvisejícího projektu ve své současné práci."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "zvědavý, nápaditý a otevřený novým nápadům",
+        "low": "praktické, uzemněné a preferuje osvědčené způsoby",
+        "tip": "vyberte jeden malý boční projekt v nové oblasti a dokončete jej."
+      },
+      "C": {
+        "high": "organizované, spolehlivé a dodržované",
+        "low": "flexibilní a spontánní, méně svázaný rutinou",
+        "tip": "použijte jednoduchý týdenní plán a sledujte termíny, dokud se plnění nestane automatickým."
+      },
+      "E": {
+        "high": "nabitá lidmi a konverzací",
+        "low": "pohodlná tiše a samostatná práce",
+        "tip": "mluvte jednou na každé schůzce a každý týden poskytněte svému týmu krátké aktualizace."
+      },
+      "A": {
+        "high": "kooperativní, empatický a týmově orientovaný",
+        "low": "přímý, tvrdohlavý a ochotný vyzvat ostatní",
+        "tip": "cvičte aktivní naslouchání a požádejte spoluhráče o zpětnou vazbu, jak řešíte nesouhlas."
+      },
+      "N": {
+        "high": "rychle pocítí tlak a upozorní na rizika",
+        "low": "klidný a vyrovnaný pod tlakem",
+        "tip": "chránit spánek a cvičení a rozdělovat velké úkoly na malé kroky, abyste udrželi stres zvládnutelný."
+      }
+    }
+  }
+}

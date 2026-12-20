@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Testul stilului de comunicare",
+  "navTitle": "Stilul de comunicare",
+  "tagline": "Vezi cum te simți la serviciu și acasă",
+  "metaDescription": "Test gratuit de stil de comunicare cu 24 de întrebări. Aflați dacă sunteți direct, energic, susținător sau analitic, apoi deblocați ghidul complet pentru 9,90 USD.",
+  "resultLabel": "Stilul tău de comunicare",
+  "resultMeta": "Unul din cele patru stiluri",
+  "barsTitle": "Cele patru stiluri ale tale",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție despre preferințele de comunicare. Oamenii se adaptează contextului, așa că tratează-ți stilul ca implicit, nu ca pe o etichetă.",
+  "locked": [
+    "Profilul dvs. complet de stil: puncte forte și puncte moarte",
+    "Cum te experimentează alte stiluri la locul de muncă",
+    "Cum să gestionați conflictul cu fiecare stil",
+    "Ce ai nevoie la un partener sau coechipier cu un stil diferit",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Toată lumea are un mod implicit de a vorbi, de a asculta și de a gestiona dezacordul. Acest test de 24 de întrebări arată dacă înclinați direct, energic, susținător sau analitic - și ce înseamnă asta în întâlniri, acasă și în conflict.",
+    "Primești stilul tău principal gratuit. Deblocați ghidul complet pentru 9,90 USD pentru a vedea cum vă trăiesc alții, cum să vorbiți cu diferite stiluri și scripturi practice pentru conversații dificile."
+  ],
+  "highlights": [
+    "Direct — rezultatele în primul rând, decizii rapide, propoziții scurte",
+    "Energetic — entuziasm, povești, idei și energie oamenilor",
+    "Susținere - ascultare, armonie, răbdare și grijă",
+    "Analitic - fapte, detalii, dovezi și gândire atentă"
+  ],
+  "faq": [
+    {
+      "q": "Acesta este testul DISC?",
+      "a": "Nu. Acesta este un test de comunicare independent în patru stiluri, cu propriile noastre întrebări. Nu este afiliat cu nicio evaluare de marcă comercială."
+    },
+    {
+      "q": "Acest test este doar pentru muncă?",
+      "a": "Nu. Este util pentru echipe și manageri, dar același stil apare în prietenii și relații. Raportul acoperă ambele."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: stilul tău de comunicare principal și cele patru bare de scor. Plătit (9,90 USD, o singură dată): ghidul complet cu puncte moarte, scenarii conflictuale și sfaturi de potrivire a stilului."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Direct"
+    },
+    {
+      "key": "energetic",
+      "name": "Energetic"
+    },
+    {
+      "key": "supportive",
+      "name": "de susținere"
+    },
+    {
+      "key": "analytical",
+      "name": "Analitic"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Ajung direct la subiect în conversații."
+    },
+    {
+      "id": "d2",
+      "text": "Îmi pasă mai mult de decizie decât de faptul că toată lumea se simte confortabil."
+    },
+    {
+      "id": "d3",
+      "text": "În întâlniri, fac eforturi pentru un rezultat clar și pașii următori."
+    },
+    {
+      "id": "d4",
+      "text": "Pot să sune clar chiar și atunci când nu vreau."
+    },
+    {
+      "id": "d5",
+      "text": "Prefer să iau o decizie rapidă decât să aștept mai multe informații."
+    },
+    {
+      "id": "d6",
+      "text": "Îmi place să fiu cea care stabilește direcția."
+    },
+    {
+      "id": "e1",
+      "text": "Aduc energie și entuziasm în conversații."
+    },
+    {
+      "id": "e2",
+      "text": "Gândesc cu voce tare și mă entuziasmez când ideile zboară."
+    },
+    {
+      "id": "e3",
+      "text": "Îmi place să spun povești și să fac oamenii să râdă."
+    },
+    {
+      "id": "e4",
+      "text": "Prefer conversațiile de ansamblu, cu ritm rapid, decât cele detaliate."
+    },
+    {
+      "id": "e5",
+      "text": "De multe ori cuceresc oamenii cu entuziasm."
+    },
+    {
+      "id": "e6",
+      "text": "Mă plictisesc în conversații care rămân prea serioase pentru mult timp."
+    },
+    {
+      "id": "s1",
+      "text": "Ascult mai mult decât vorbesc într-o conversație."
+    },
+    {
+      "id": "s2",
+      "text": "Observ când cineva din echipă este supărat înaintea altora."
+    },
+    {
+      "id": "s3",
+      "text": "Încerc să evit conflictul și să caut un compromis."
+    },
+    {
+      "id": "s4",
+      "text": "Întreb cum se simt oamenii înainte de a trece la următorul subiect."
+    },
+    {
+      "id": "s5",
+      "text": "Oamenii vin la mine când au nevoie să se evacueze."
+    },
+    {
+      "id": "s6",
+      "text": "Prefer un ritm constant, calm în conversații."
+    },
+    {
+      "id": "a1",
+      "text": "Cer fapte și date înainte de a-mi forma o opinie."
+    },
+    {
+      "id": "a2",
+      "text": "Îmi place să mă gândesc bine înainte să răspund."
+    },
+    {
+      "id": "a3",
+      "text": "Observ greșeli și inconsecvențe în ceea ce spun oamenii."
+    },
+    {
+      "id": "a4",
+      "text": "Prefer comunicarea scrisă și detaliată decât chat-urile rapide."
+    },
+    {
+      "id": "a5",
+      "text": "Vreau să văd dovezile înainte de a fi convins."
+    },
+    {
+      "id": "a6",
+      "text": "Țin emoțiile departe de decizii când pot."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Direct",
+      "tagline": "Rezultatele mai întâi. Spune ce vrei să spui, spune ce spui.",
+      "summary": "Apreciezi claritatea și impulsul. Ajungi la obiect, împingi pentru decizii și preferi un răspuns direct decât o poveste lungă.",
+      "strengths": [
+        "Clar și hotărâtor sub presiune",
+        "Se pricepe să treacă prin vorbele vagi",
+        "Oamenii știu unde stau cu tine"
+      ],
+      "growth": [
+        "Viteza ta se poate simți ca o presiune către stiluri mai lente",
+        "Puteți sări peste „de ce” și să pierdeți acceptarea",
+        "Contonația poate ateriza mai greu decât ți-ai dori"
+      ],
+      "work": "Ești cel mai bun atunci când trebuie luate decizii și cineva trebuie să avanseze lucrurile. Oferă oamenilor mai întâi titlul, apoi detaliile.",
+      "relationships": "Dați dovadă de grijă reparând lucrurile și preluând controlul. Faceți o pauză pentru a întreba cum se simte cealaltă persoană înainte de a oferi o soluție.",
+      "tips": [
+        "Conduceți cu titlul, apoi întrebați „Ce părere aveți?”",
+        "Adăugați un „de ce” într-un rând la solicitările dvs",
+        "Într-o discuție tensionată, spuneți mai întâi ceea ce înțelegeți, apoi punctul dvs"
+      ]
+    },
+    "energetic": {
+      "name": "Energetic",
+      "tagline": "Idei, povești și oameni. Tu ridici camera.",
+      "summary": "Gândești cu voce tare, infectezi oamenii cu entuziasmul tău și te conectezi rapid. Imaginea de ansamblu și varietatea vă țin angajat; detaliul uscat te epuizează.",
+      "strengths": [
+        "Persuasiv și ușor de vorbit",
+        "Aduce energie și optimism echipelor",
+        "Excelent la brainstorming și rețele"
+      ],
+      "growth": [
+        "Puteți sări înainte înainte de a verifica detaliile",
+        "Mesajele scrise lungi pot rămâne fără răspuns",
+        "Poți să promiți prea mult pe moment"
+      ],
+      "work": "Străluciți în pitch-uri, lovituri de start și faceți oamenii să se miște. Urmăriți conversațiile mari cu un scurt rezumat scris, astfel încât nimic să nu se piardă.",
+      "relationships": "Aduci distracție și afecțiune. Faceți spațiu și pentru conversații mai liniștite - nu totul are nevoie de un punct de referință.",
+      "tips": [
+        "Încheiați fiecare lansare cu un pas următor pe o singură linie",
+        "Notează promisiunile pe care le faci în acest moment",
+        "Cereți unei persoane care știe detaliile să vă verifice planul"
+      ]
+    },
+    "supportive": {
+      "name": "de susținere",
+      "tagline": "Tu asculți mai întâi și ții echipa unită.",
+      "summary": "Observați ce simt oamenii, asculți profund și preferați conversații constante și respectuoase. Armonia contează pentru tine, la fel și a fi acolo când contează.",
+      "strengths": [
+        "Oamenii ascultători empatici au încredere",
+        "Pacient cu puncte de vedere diferite",
+        "Prezență calmă într-o cameră tensionată"
+      ],
+      "growth": [
+        "Puteți să vă rețineți propria părere pentru a păstra pacea",
+        "Schimbările mari se pot simți copleșitoare",
+        "Evitarea conflictelor lasă problemele să crească"
+      ],
+      "work": "Sunteți lipiciul unei echipe: onboarding, customer care, ascultare și atenuarea conflictelor. Spuneți-vă punctul de vedere mai devreme în timpul întâlnirilor, în loc să așteptați să fiți întrebat.",
+      "relationships": "Ești cald și loial. Amintește-ți că și nevoile tale contează - a spune nu face parte din îngrijirea relației.",
+      "tips": [
+        "Spune-ți părerea în primele cinci minute ale unei întâlniri",
+        "Cereți o scurtă pauză înainte de deciziile mari",
+        "Încercați un direct, tip „nu” săptămâna aceasta"
+      ]
+    },
+    "analytical": {
+      "name": "Analitic",
+      "tagline": "Fapte, logică și gândire atentă.",
+      "summary": "Vrei dovezi înainte să comiți. Obțineți defecte pe care alții le scapă, puneți întrebări bune și preferați timp pentru a gândi înainte de a răspunde.",
+      "strengths": [
+        "Atent și precis",
+        "Întrebări care îmbunătățesc deciziile",
+        "Calm și obiectiv atunci când alții reacționează"
+      ],
+      "growth": [
+        "S-ar putea să pari sceptic sau distant",
+        "Analiza poate întârzia acțiunea",
+        "Oamenii pot împărtăși mai puțin idei dacă se așteaptă la o critică"
+      ],
+      "work": "Te descurci cel mai bine acolo unde calitatea și acuratețea contează. Împărtășește-ți gândurile devreme în formă brută, astfel încât alții să nu confunde tăcerea cu dezacord.",
+      "relationships": "Dați dovadă de grijă fiind de încredere și atent. Oferă și căldură – uneori oamenii au nevoie de „te aud” înainte de o soluție.",
+      "tips": [
+        "Împărtășește-ți proiectul de raționament, nu doar verdictul final",
+        "Întrebați „avem destui pentru a decide acum?”",
+        "Începeți feedback-ul cu ceea ce este bun înainte de ceea ce lipsește"
+      ]
+    }
+  }
+}

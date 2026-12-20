@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Ulkomaan säätötesti",
+  "navTitle": "Ulkomaan säätö",
+  "tagline": "Katso kuinka hyvin olet sopeutunut elämään ulkomailla",
+  "metaDescription": "Ilmainen 30 kysymyksen ulkomaan sopeutumiskoe opiskelijoille, ulkomaille ja uusille maahanmuuttajille. Tarkista sosiaalinen, käytännöllinen ja emotionaalinen sopisi ja hanki sitten neuvoja 7,90 dollarilla.",
+  "resultLabel": "Säätötasosi",
+  "resultMeta": "Perustuu kuulumiseen, jokapäiväiseen luottamukseen ja emotionaaliseen tasapainoon",
+  "barsTitle": "Kolme tulostasi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas ulkomailla asuville, opiskeleville tai työskenteleville. Se ei ole mielenterveysdiagnoosi. Jos tunnet itsesi jatkuvasti huonovointiseksi, ahdistuneeksi tai turvattomaksi, ota yhteyttä pätevään ammattilaiseen tai paikalliseen tukipalveluun.",
+  "locked": [
+    "Missä olet asettumassa – ja missä on kitkaa",
+    "Mitä kolme pistemäärääsi tarkoittavat jokapäiväisessä elämässäsi ulkomailla",
+    "Käytännön askeleita ystäville, kielelle ja arjen itseluottamukselle",
+    "Kuinka selviytyä koti-ikävästä ja yksinäisistä viikoista",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Ulkomailla asuminen on yhtä aikaa jännittävää ja uuvuttavaa. Tämä 30 kysymyksestä koostuva testi tarkastelee kolmea sopeutumisen osaa: kuinka yhteneväinen tunnet ihmisiin täällä, kuinka luottavainen olet jokapäiväisessä elämässä ja kuinka tasapainoiset tunteesi ovat.",
+    "Saat yleisen säätötason ilmaiseksi. Avaa koko opas hintaan 7,90 dollaria nähdäksesi missä kitka on ja mitä tehdä asialle – oletko kansainvälinen opiskelija, ulkomaalainen tai uusi maahanmuuttaja."
+  ],
+  "highlights": [
+    "Sosiaalinen kuuluminen – ystävät, yhteisö ja kotoisa olo ihmisten kanssa",
+    "Jokapäiväinen luottamus – kieli, tehtävät, järjestelmät ja päivittäiset rutiinit",
+    "Tunnetasapaino – mieliala, koti-ikävä, jaksaminen ja toivo",
+    "Yleinen säätötaso \"löydän edelleen jalkojasi\" tasolle \"vakautunut\""
+  ],
+  "faq": [
+    {
+      "q": "Kenelle tämä testi on tarkoitettu?",
+      "a": "Kansainväliset opiskelijat, työtehtävissä olevat, uudet maahanmuuttajat ja kaikki, jotka ovat muuttaneet uuteen maahan viime vuosina."
+    },
+    {
+      "q": "Onko yksinäisyyden tunne ulkomailla normaalia?",
+      "a": "Erittäin. Useimmilla ihmisillä on yksinäisiä tai turhauttavia viikkoja, kun he muuttavat ulkomaille. Matala pistemäärä ei ole epäonnistuminen – se osoittaa, missä tuki tai uusi lähestymistapa auttaisi eniten."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: yleinen säätötasosi ja kolme tulospalkkia. Maksettu (7,90 dollaria, kerta): täydellinen opas, joka sisältää pisteesi merkityksen, käytännön vaiheita ja selviytymisvinkkejä."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Sosiaalinen kuuluminen"
+    },
+    {
+      "key": "practical",
+      "name": "Jokapäiväinen luottamus"
+    },
+    {
+      "key": "emotional",
+      "name": "Emotionaalinen tasapaino"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Minulla on täällä ainakin yksi henkilö, jolle voin soittaa, jos tarvitsisin apua."
+    },
+    {
+      "id": "b2",
+      "text": "Tiedän kuinka liittyä sosiaalisiin kokoontumisiin täällä tuntematta oloani vääräksi."
+    },
+    {
+      "id": "b3",
+      "text": "Tunnen olevani osa yhteisöä nykyisessä kaupungissani."
+    },
+    {
+      "id": "b4",
+      "text": "Minusta on helppo aloittaa keskusteluja paikallisten ihmisten kanssa."
+    },
+    {
+      "id": "b5",
+      "text": "Minusta tuntuu mukavalta kutsua joku ulos kahville tai aterialle."
+    },
+    {
+      "id": "b6",
+      "text": "Minulla on ihmisiä, joiden kanssa voin juhlia hyviä uutisia."
+    },
+    {
+      "id": "b7",
+      "text": "Tunnen oloni sopimattomaksi sosiaalisissa tilanteissa."
+    },
+    {
+      "id": "b8",
+      "text": "Tunnen usein olevani ulkopuolinen katsomassa sisään."
+    },
+    {
+      "id": "b9",
+      "text": "Tiedän, missä tapaan ihmisiä, jotka jakavat kiinnostuksen kohteitani täällä."
+    },
+    {
+      "id": "b10",
+      "text": "Voin olla oma itseni ihmisten seurassa."
+    },
+    {
+      "id": "p1",
+      "text": "Pystyn hoitamaan arkiasioita täällä ilman, että olen eksyksissä."
+    },
+    {
+      "id": "p2",
+      "text": "Ymmärrän kuinka paikalliset järjestelmät toimivat – liikenne, pankkitoiminta, terveydenhuolto, asuminen."
+    },
+    {
+      "id": "p3",
+      "text": "Tunnen oloni varmaksi paikallisen kielen käyttämisestä päivittäisissä tilanteissa."
+    },
+    {
+      "id": "p4",
+      "text": "Kun jokin menee pieleen – lasku, tapaaminen, lomake – tiedän keneltä kysyä tai minne mennä."
+    },
+    {
+      "id": "p5",
+      "text": "Minulla on täällä perusrutiinit järjestetty: päivittäistavarat, kuljetus ja koti."
+    },
+    {
+      "id": "p6",
+      "text": "Löydän tarvitsemani tiedot paikallisella kielellä ilman suurta stressiä."
+    },
+    {
+      "id": "p7",
+      "text": "Jokapäiväinen paperityö saa minut tuntemaan oloni avuttomaksi."
+    },
+    {
+      "id": "p8",
+      "text": "Vältän tilanteita, joissa minun on puhuttava paikallista kieltä."
+    },
+    {
+      "id": "p9",
+      "text": "Tiedän, mitkä kaupat, palvelut ja sovellukset sopivat parhaiten jokapäiväiseen elämään täällä."
+    },
+    {
+      "id": "p10",
+      "text": "Tunnen, että hallitsen jokapäiväistä elämääni täällä."
+    },
+    {
+      "id": "e1",
+      "text": "Tunnen olevani asettunut uuteen elämääni täällä."
+    },
+    {
+      "id": "e2",
+      "text": "Voin nauttia elämästäni täällä, vaikka kaipaan kotia."
+    },
+    {
+      "id": "e3",
+      "text": "Mielialani on pääosin vakaa viikosta toiseen."
+    },
+    {
+      "id": "e4",
+      "text": "Minulla on terveellisiä tapoja selviytyä koti-ikävästä."
+    },
+    {
+      "id": "e5",
+      "text": "Tunnen oloni yksinäiseksi suurimman osan ajasta täällä."
+    },
+    {
+      "id": "e6",
+      "text": "Vanhojen ystävieni ja perheeni ikävä estää minua rakentamasta elämää täällä."
+    },
+    {
+      "id": "e7",
+      "text": "Olen usein huolissani siitä, etten koskaan sovi tänne."
+    },
+    {
+      "id": "e8",
+      "text": "Voin puhua jonkun kanssa, kun asiat tuntuvat vaikealta."
+    },
+    {
+      "id": "e9",
+      "text": "Nukun ja levän hyvin useimmat viikot."
+    },
+    {
+      "id": "e10",
+      "text": "Tunnen toiveikasta elämääni täällä."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Rajattu",
+      "tagline": "Olet rakentanut tänne elämän, joka enimmäkseen toimii.",
+      "summary": "Tunnet olosi kotoisaksi päivittäisessä rutiinissasi, sinulla on ihmisiä, joihin voit luottaa ja selviät vaikeammista viikoista menettämättä jalansijaa.",
+      "strengths": [
+        "Vahvat arkirutiinit ja paikallinen osaaminen",
+        "Tukiverkosto, johon voit turvautua",
+        "Terveellisiä tapoja selviytyä koti-ikävästä"
+      ],
+      "growth": [
+        "Jatka sijoittamista ystävyyssuhteisiin – ne tarvitsevat edelleen ylläpitoa",
+        "Tarkkaile \"toista laskua\", kun uutuus loppuu",
+        "Tee tilaa sinua uudemmille ihmisille"
+      ],
+      "relationships": "Olet hyvässä paikassa rakentaa syvempiä paikallisia ystävyyssuhteita. Sano kutsuille kyllä ​​ja tee myös ensimmäinen askel.",
+      "tips": [
+        "Varaa yksi sosiaalinen suunnitelma viikossa",
+        "Pidä yksi paikallinen perinne ja yksi kotoa käsin",
+        "Tarkista joku, joka on muuttanut tänne äskettäin kuin sinä"
+      ]
+    },
+    "moderate": {
+      "name": "Asetuminen sisään",
+      "tagline": "Löydät jalkojasi – jotkut osat tuntuvat helpoilta, toiset vaativat silti vaivaa.",
+      "summary": "Sinulla on hyviä päiviä ja vaikeita päiviä. Osa elämää täällä tuntuu jo normaalilta, kun taas toiset alueet – ystävät, kieli tai paperityöt – tuntuvat edelleen työltä.",
+      "strengths": [
+        "Sopeudut ja näytät jatkuvasti",
+        "Tiedät jo mikä on vaikeaa ja mikä toimii",
+        "Olet edistynyt saapumisen jälkeen"
+      ],
+      "growth": [
+        "Yksinäiset tai turhauttavat viikot ovat normaaleja – ne eivät ole todiste siitä, että epäonnistut",
+        "Kohdista alue, joka vie eniten sinua",
+        "Älä odota, kunnes tunnet olevansa valmis ojentamaan kätesi"
+      ],
+      "relationships": "Sinulla saattaa olla jo pieni ympyrä. Kokeile yhtä matalapaineista toimintaa tässä kuussa (luokka, harrastusryhmä, vapaaehtoistyövuoro) tavataksesi ihmisiä, joilla on yhteisiä kiinnostuksen kohteita.",
+      "tips": [
+        "Valitse kolmesta tuloksestasi pienin ja tee yksi pieni toimenpide tällä viikolla",
+        "Varaa kalenterista yksi asia, jota odotat",
+        "Kerro yhdelle henkilölle kotona, kuinka sinulla todella menee"
+      ]
+    },
+    "low": {
+      "name": "Jalkojasi löytyy edelleen",
+      "tagline": "Elämä täällä tuntuu tällä hetkellä vaikealta - ja se on yleisempää kuin ihmiset myöntävät.",
+      "summary": "Arjen tehtävät, ystävien saaminen tai mieliala voi tuntua tällä hetkellä kamppailulta. Monet ihmiset joutuvat tähän vaiheeseen muutettuaan ulkomaille – se ei tarkoita, että teit väärän liikkeen.",
+      "strengths": [
+        "Olet rehellinen asioiden suhteen",
+        "Kannat paljon kerralla ja jatkat edelleen",
+        "Pienillä muutoksilla voi olla suurempi ero kuin uskotkaan"
+      ],
+      "growth": [
+        "Eristäminen saa kaiken tuntumaan pahemmalta – yhteys on ensimmäinen prioriteetti",
+        "Jaa suuret ongelmat yhdeksi pieneksi askeleeksi kerrallaan",
+        "Harkitse ammatillista tai yhteisön tukea ajoissa, ei vain asioiden pahentuessa"
+      ],
+      "relationships": "Aloita yhdestä henkilöstä: luokkatoverista, kollegasta, naapurista tai verkkoyhteisöstä kotimaastasi. Yksi keskustelu viikossa riittää aloittamiseen.",
+      "tips": [
+        "Valitse pienin mahdollinen vaihe: yksi viesti, yksi kävely, yksi tapaaminen",
+        "Pyydä apua opiskelijapalvelusta, yhteisökeskuksesta tai paikallisesta neuvontapuhelimesta",
+        "Jos tunnet itsesi jatkuvasti huonokuntoiseksi tai turvattomaksi, ota yhteys lääkäriin tai mielenterveysalan ammattilaiseen"
+      ]
+    }
+  }
+}

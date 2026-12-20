@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Para Kişilik Testi",
+  "navTitle": "Para Kişilik",
+  "tagline": "Harcama kararlarını gerçekte nasıl verdiğinizi anlayın",
+  "metaDescription": "Ücretsiz 20 soruluk para kişilik testi. Tasarruf eden, harcayan, planlayan veya veren biri olup olmadığınızı öğrenin ve ardından 5,90 $ karşılığında tam para alışkanlıkları rehberinizin kilidini açın.",
+  "resultLabel": "Para kişiliğiniz",
+  "resultMeta": "Dört para alışkanlığından biri",
+  "barsTitle": "Dört para alışkanlığınız",
+  "disclaimer": "Bu rapor, para alışkanlıkları ve kişilik hakkında bir öz değerlendirme rehberidir. Finansal, vergi veya yatırım tavsiyesi değildir. Önemli finansal kararlar için kalifiye bir profesyonelle görüşün.",
+  "locked": [
+    "Ana para kişiliğiniz ve onu yönlendiren şey",
+    "Kandırılma olasılığınızın yüksek olduğu harcama tetikleyicileri",
+    "Tarzınıza uygun basit bir alışkanlık (bütçeleme dersi değil)",
+    "Tarzınız bir partner veya ailenizle nasıl ortaya çıkıyor?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Neden bazı insanlar birikim hesapları dolmadığı için tedirgin olurken, bazıları mutlu bir şekilde etrafındaki insanlara harcama yapıyor? Bu 20 soruluk test dört para alışkanlığını inceliyor: ihtiyatlı tasarruf, spontan harcama, planlama ve verme.",
+    "Birincil para kişiliğinizi ücretsiz görün. Tetikleyicilerinizi, tarzınıza uyan bir alışkanlığı ve alışkanlıklarınızın ilişkilerde nasıl ortaya çıktığını anlamak için 5,90 $ karşılığında tam kılavuzunuzun kilidini açın."
+  ],
+  "highlights": [
+    "Dikkatli Tasarruf — güvenlik, yastıklama ve her çıkışın izlenmesi",
+    "Kendiliğinden Harcama Yapan — şimdinin tadını çıkarıyor ve hemen satın alıyor",
+    "Planlayıcı — bütçeler, hedefler ve paranın nereye gittiğini bilmek",
+    "Cömert Verici — arkadaşlarınıza davranmak ve sevdiğiniz insanlara yardım etmek"
+  ],
+  "faq": [
+    {
+      "q": "Bu yatırım tavsiyesi veriyor mu?",
+      "a": "Hayır. Yalnızca para alışkanlıklarını ve kişiliği tanımlar. Finansal, vergi veya yatırım tavsiyesi değildir."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: ana para kişiliğiniz ve dört puan çubuğu. Ücretli (bir defalık 5,90 ABD doları): Tetikleyicilerinizi içeren tam kılavuz, tarzınıza uygun bir alışkanlık ve ilişki ipuçları."
+    },
+    {
+      "q": "Çiftler birlikte alabilir mi?",
+      "a": "Evet, para kişiliklerini karşılaştırmak bu testi kullanmanın en yararlı yollarından biridir. Ayrı olarak alın ve notları karşılaştırın."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Dikkatli Tasarruf"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Kendiliğinden Harcama Yapan"
+    },
+    {
+      "key": "planner",
+      "name": "Planlayıcı"
+    },
+    {
+      "key": "giver",
+      "name": "Cömert Verici"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Tasarruf hesabım normalden düşük olduğunda kaygılanırım."
+    },
+    {
+      "id": "s2",
+      "text": "Acil durumlar için bir miktar paraya sahip olmayı seviyorum."
+    },
+    {
+      "id": "s3",
+      "text": "Bir şey satın almadan önce fiyatları dikkatlice karşılaştırırım."
+    },
+    {
+      "id": "s4",
+      "text": "Şimdi harcamak yerine gelecek için biriktirmeyi tercih ederim."
+    },
+    {
+      "id": "s5",
+      "text": "Her ay banka hesabımdan nelerin çıktığını yakından takip ediyorum."
+    },
+    {
+      "id": "p1",
+      "text": "Çoğu zaman bir şeyi sırf iyi hissettirdiği için dürtüyle satın alırım."
+    },
+    {
+      "id": "p2",
+      "text": "İleriye yönelik planlama yapmadan kendime davranmayı seviyorum."
+    },
+    {
+      "id": "p3",
+      "text": "Daha sonraya biriktirmek yerine şimdi deneyimlere harcamayı tercih ederim."
+    },
+    {
+      "id": "p4",
+      "text": "Satışlara ve sınırlı tekliflere direnmek benim için zor."
+    },
+    {
+      "id": "p5",
+      "text": "Bazen dışarıda geçireceğim bir geceye ya da seyahate planladığımdan daha fazlasını harcıyorum."
+    },
+    {
+      "id": "l1",
+      "text": "Paramın her ay nereye gittiğini kabaca biliyorum."
+    },
+    {
+      "id": "l2",
+      "text": "Tasarruf hedefleri belirliyorum ve ilerlememi takip ediyorum."
+    },
+    {
+      "id": "l3",
+      "text": "Büyük satın alımları önceden planlıyorum."
+    },
+    {
+      "id": "l4",
+      "text": "Bütçenin yazılı olmasını seviyorum."
+    },
+    {
+      "id": "l5",
+      "text": "Harcamalarımı en az ayda bir kez gözden geçiririm."
+    },
+    {
+      "id": "g1",
+      "text": "Fırsat buldukça arkadaşlarıma veya aileme para ödemeyi seviyorum."
+    },
+    {
+      "id": "g2",
+      "text": "Sık sık bu durum için biraz pahalı olan hediyeler veririm."
+    },
+    {
+      "id": "g3",
+      "text": "Değer verdiğim birinin paraya ihtiyacı olduğunda yardım etmemek bana zor geliyor."
+    },
+    {
+      "id": "g4",
+      "text": "Çevremdeki insanlara iyi davranabildiğimde kendimi iyi hissediyorum."
+    },
+    {
+      "id": "g5",
+      "text": "Bazen tanıdığım insanlara borç veririm."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Dikkatli Tasarruf",
+      "tagline": "Güvenlik ağı dolduğunda daha iyi uyursunuz.",
+      "summary": "Tampon zayıflayınca tedirgin oluyorsunuz, tasarruflar arttığında ise rahatlıyorsunuz. Fiyatları kontrol edersiniz, satın alımlarınızı tartarsınız ve yarının karşılandığını bilmek istersiniz.",
+      "strengths": [
+        "Günlük harcamalarda disiplinli",
+        "Sürprizlere hazırlık konusunda iyi",
+        "Ani satın alımlardan nadiren etkilenir"
+      ],
+      "growth": [
+        "Küçük ikramlardan dolayı bile kendinizi suçlu hissedebilirsiniz",
+        "Kaygı çok sıkı tutunmanıza neden olabilir",
+        "Zevk alma izni olmadan tasarruf etmek keyifsiz gelebilir"
+      ],
+      "relationships": "Sorumluluk alarak özen gösterirsiniz. Partnerinizin bunu kontrolcü olarak algılamaması için endişeniz hakkında açıkça konuşun.",
+      "tips": [
+        "Her ay küçük bir 'suçsuz' harcama tutarı ayırın",
+        "Uğruna biriktirdiğiniz bir şeyi ve nedenini yazın",
+        "Tamponunuzu aylık olarak kontrol edin, böylece günlük kontrol etmeyi bırakabilirsiniz"
+      ]
+    },
+    "spontaneous": {
+      "name": "Kendiliğinden Harcama Yapan",
+      "tagline": "Hayatın yaşamak için olduğuna inanıyorsun - şu anda.",
+      "summary": "Deneyimlere, ikramlara ve sevdiğiniz insanlara harcama yapmaktan keyif alırsınız. Teklifler ve dürtüler sizi kolayca yakalar ve pişmanlık bazen banka ekstresiyle birlikte gelir.",
+      "strengths": [
+        "Deneyimler ve iyi zamanlar konusunda cömert",
+        "Fırsatlara hızlı evet demek",
+        "Anın tadını çıkarırsın"
+      ],
+      "growth": [
+        "Plansız satın alımlar beklediğinizden daha hızlı artıyor",
+        "Gelecek-sen de oy istersin",
+        "Duygular fark ettiğinizden daha fazla karar almanıza neden olabilir"
+      ],
+      "relationships": "Eğlence ve kendiliğindenlik getiriyorsunuz. Her ikinizin de saygı duyulduğunu hissetmesi için küçük bir 'soru sorulmayan' miktarı üzerinde anlaşın.",
+      "tips": [
+        "Belirli bir tutarın üzerinde zorunlu olmayan herhangi bir satın alma işleminden önce 48 saat bekleyin",
+        "Maaş gününde küçük bir otomatik tutarı tasarrufa aktarın",
+        "Son satın alma işleminizden önce ne hissettiğinizi not edin"
+      ]
+    },
+    "planner": {
+      "name": "Planlayıcı",
+      "tagline": "Her doların nereye gittiğini bilmek istersiniz.",
+      "summary": "Hedefler belirliyorsunuz, harcamaları takip ediyorsunuz ve ilerideki büyük satın alımları planlıyorsunuz. Rakamlar net olduğunda kendinizi sakin, belirsiz olduğunda ise huzursuz hissedersiniz.",
+      "strengths": [
+        "Organize ve hedefe yönelik",
+        "Uzun vadeli düşünmede iyi",
+        "Finansal kararlarda sakinlik"
+      ],
+      "growth": [
+        "Küçük şeyleri aşırı optimize edebilirsiniz",
+        "Sürprizler sizi kaygılandırabilir",
+        "Çok sıkı bir plana bağlı kalmak zordur"
+      ],
+      "relationships": "Sen istikrarlı bir ortaksın. Yalnızca kendi planınız yerine ortak hedeflere yer açın.",
+      "tips": [
+        "Sürprizler için bütçenizde küçük bir 'esnek' çizgi bırakın",
+        "Planınızı günlük yerine aylık olarak gözden geçirin",
+        "Bir finansal hedefinizi yakınınızdaki biriyle paylaşın"
+      ]
+    },
+    "giver": {
+      "name": "Cömert Verici",
+      "tagline": "Etrafınızdaki insanlara bakıldığında kendinizi daha iyi hissedersiniz.",
+      "summary": "Başkaları için ödeme yapmaktan, düşünceli hediyeler vermekten ve ihtiyacı olan arkadaşlarınıza yardım etmekten hoşlanıyorsunuz. Bazen cömertliğiniz cüzdanınızın amaçladığından daha ileri gider.",
+      "strengths": [
+        "Cömert ve düşünceli",
+        "İnsanlar etrafınızda kendilerine bakıldığını hissediyor",
+        "İlişkilere eşyalardan daha çok değer veriyorsunuz"
+      ],
+      "growth": [
+        "Herkese evet demek paradan daha pahalıya mal olur",
+        "İhtiyacınız olan paradan kendiniz verebilirsiniz",
+        "Verdiğin nezaketin aynısını hak ediyorsun"
+      ],
+      "relationships": "Sen sıcak bir ortaksın. Cömertliğin hiçbir zaman kırgınlığa dönüşmemesi için bütçeleri erken vermekten bahsedin.",
+      "tips": [
+        "Aylık bir bağış miktarı belirleyin ve bu tutarın içinde kalın",
+        "Bütçe kısıtlı olduğunda para yerine zaman verin",
+        "Arada bir birinin sana davranmasına izin ver"
+      ]
+    }
+  }
+}

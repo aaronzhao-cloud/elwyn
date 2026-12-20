@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Sopivuustesti uralle",
+  "navTitle": "Ura Fit",
+  "tagline": "Löydä ammatti, joka todella sopii sinulle",
+  "metaDescription": "Ilmainen 56 kysymyksen uratesti Big Five -persoonallisuuden ja RIASEC-kiinnostuksen perusteella. Katso urasi huippuottelu ilmaiseksi; avaa koko raportti 9,90 dollarilla.",
+  "resultLabel": "Paras ottelusi",
+  "resultMeta": "Hollannin koodi (kiinnostuksen kohteet)",
+  "barsTitle": "Sinun pisteesi",
+  "disclaimer": "Tämä raportti on itsetutkiskelutyökalu, joka on rakennettu omista vastauksistasi. Se ei ole psykologinen diagnoosi, eikä ottelutulos ole lupaus työn menestyksestä.",
+  "locked": [
+    "3 parasta rooliottelua yksityiskohtaisesti",
+    "Vahvuutesi ja puutteesi jokaisessa roolissa",
+    "90 päivän toimintasuunnitelma",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Pitäisikö sinun vaihtaa työpaikkaa vai jäädä? Career Fit Test yhdistää Big Five -persoonallisuusprofiilin ja RIASEC-kiinnostuksen arvioinnin osoittaakseen, minkä tyyppiset työt sopivat siihen, miten haluat ajatella ja työskennellä.",
+    "Vastaat 56 nopeaan kysymykseen, näet urasi huippuottelun ilmaiseksi ja voit avata koko raportin, jossa on kolme parasta rooliasi, korjattavat aukot ja 90 päivän toimintasuunnitelma hintaan 9,90 dollaria – kerran, ilman tilausta."
+  ],
+  "highlights": [
+    "Persoonallisuus: avoimuus, tunnollisuus, ekstraversio, miellyttävä ja emotionaalinen reaktiivisuus julkisista IPIP Big Five -kohteista",
+    "Kiinnostuksen kohteet: kuusi RIASEC-aluetta – realistinen, tutkiva, taiteellinen, sosiaalinen, yrittäjyys ja perinteinen",
+    "Vastaa pisteet 26 rooliin tekniikan, terveydenhuollon, koulutuksen, liiketoiminnan, lakiasioiden ja luovan työn alalla",
+    "Holland-koodi (kolme kirjainta) ja huippuroolisi ilmaiseksi"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä todellinen psykologinen testi?",
+      "a": "Se käyttää julkisen verkkotunnuksen IPIP Big Five -kohteita ja yksinkertaista sovitusmallia, joka on saanut inspiraationsa RIASEC-kehyksestä. Se on itsetutkiskelutyökalu, ei kliininen arviointi tai työtakuu."
+    },
+    {
+      "q": "Kauanko se kestää?",
+      "a": "Noin 8 minuuttia. 56 kysymystä, yksi per näyttö, ja voit palata takaisin milloin tahansa."
+    },
+    {
+      "q": "Kysytäänkö samoja kysymyksiä joka kerta?",
+      "a": "Ei. Jokainen käynti luo uusia persoonallisia ja kiinnostavia kohteita ja sekoittaa tilauksen, joten testi pysyy tuoreena, jos teet sen uudelleen."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: tulospalkkisi, Holland-koodisi ja huippuurasi vastaavat. Maksettu (9,90 dollaria, kerta): 3 parasta roolia yksityiskohtaisesti, aukot ja 90 päivän suunnitelma."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin. Maksun hoitaa Creem."
+    },
+    {
+      "q": "Voinko saada hyvityksen?",
+      "a": "Jos raportti ei lataudu tai jokin on rikki, ota yhteyttä support@elwyn.app niin korjaamme asian. Katso lisätiedot Ehdot-sivulta."
+    }
+  ]
+}

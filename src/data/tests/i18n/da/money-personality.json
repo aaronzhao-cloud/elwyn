@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Penge personlighedstest",
+  "navTitle": "Penge personlighed",
+  "tagline": "Forstå, hvordan du virkelig træffer forbrugsbeslutninger",
+  "metaDescription": "Gratis personlighedstest med 20 spørgsmål. Find ud af, om du er en opsparer, bruger, planlægger eller giver, og lås derefter op for din guide til fulde pengevaner for 5,90 USD.",
+  "resultLabel": "Din penge personlighed",
+  "resultMeta": "En af fire pengevaner",
+  "barsTitle": "Dine fire pengevaner",
+  "disclaimer": "Denne rapport er en selvreflekterende guide om pengevaner og personlighed. Det er ikke finansiel, skattemæssig eller investeringsrådgivning. For større økonomiske beslutninger, tal med en kvalificeret professionel.",
+  "locked": [
+    "Din vigtigste pengepersonlighed og hvad der driver den",
+    "De forbrugsudløser, du med stor sandsynlighed falder for",
+    "En simpel vane, der passer til din stil (ikke et budgetteringsforedrag)",
+    "Hvordan din stil viser sig med en partner eller familie",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "Hvorfor føler nogle mennesker utryg, medmindre opsparingskontoen er fuld, mens andre gladeligt bruger på folk omkring dem? Denne test med 20 spørgsmål ser på fire pengevaner: forsigtig opsparing, spontant forbrug, planlægning og at give.",
+    "Se din primære penge personlighed gratis. Lås op for din fulde guide for $5,90 for at forstå dine triggere, en vane, der passer til din stil, og hvordan dine vaner dukker op i forhold."
+  ],
+  "highlights": [
+    "Forsigtig Saver — sikkerhed, dæmpning og hold øje med hver udstrømning",
+    "Spontane Spender — nyder nu og køber på impuls",
+    "Planlægger — budgetter, mål og at vide, hvor pengene går",
+    "Generøs giver - behandler venner og hjælper mennesker, du elsker"
+  ],
+  "faq": [
+    {
+      "q": "Giver dette investeringsråd?",
+      "a": "Nej. Det beskriver kun pengevaner og personlighed. Det er ikke finansiel, skattemæssig eller investeringsrådgivning."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: din primære pengepersonlighed og fire scorebjælker. Betalt ($5,90, én gang): den fulde guide med dine triggere, en vane, der passer til din stil og forholdstips."
+    },
+    {
+      "q": "Kan par tage det sammen?",
+      "a": "Ja - at sammenligne pengepersonligheder er en af ​​de mest nyttige måder at bruge denne test på. Tag det separat og sammenlign noter."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Forsigtig Saver"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontan Spender"
+    },
+    {
+      "key": "planner",
+      "name": "Planlægger"
+    },
+    {
+      "key": "giver",
+      "name": "Generøs giver"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Jeg føler mig ængstelig, når min opsparingskonto er lavere end normalt."
+    },
+    {
+      "id": "s2",
+      "text": "Jeg kan godt lide at have en pude af penge til nødsituationer."
+    },
+    {
+      "id": "s3",
+      "text": "Jeg sammenligner priser omhyggeligt, før jeg køber noget."
+    },
+    {
+      "id": "s4",
+      "text": "Jeg vil hellere spare til fremtiden end at bruge nu."
+    },
+    {
+      "id": "s5",
+      "text": "Jeg holder nøje øje med, hvad der forlader min bankkonto hver måned."
+    },
+    {
+      "id": "p1",
+      "text": "Jeg køber ofte noget på impuls, bare fordi det føles godt."
+    },
+    {
+      "id": "p2",
+      "text": "Jeg nyder at forkæle mig selv uden at planlægge forud."
+    },
+    {
+      "id": "p3",
+      "text": "Jeg vil hellere bruge på oplevelser nu end at gemme til senere."
+    },
+    {
+      "id": "p4",
+      "text": "Udsalg og begrænsede tilbud er svære for mig at modstå."
+    },
+    {
+      "id": "p5",
+      "text": "Nogle gange bruger jeg mere, end jeg havde tænkt mig på en aften i byen eller en tur."
+    },
+    {
+      "id": "l1",
+      "text": "Jeg ved nogenlunde, hvor mine penge bliver af hver måned."
+    },
+    {
+      "id": "l2",
+      "text": "Jeg sætter sparemål og sporer mine fremskridt."
+    },
+    {
+      "id": "l3",
+      "text": "Jeg planlægger store indkøb på forhånd."
+    },
+    {
+      "id": "l4",
+      "text": "Jeg kan godt lide at have et budget nedskrevet."
+    },
+    {
+      "id": "l5",
+      "text": "Jeg gennemgår mit forbrug mindst en gang om måneden."
+    },
+    {
+      "id": "g1",
+      "text": "Jeg nyder at betale for venner eller familie, når jeg kan."
+    },
+    {
+      "id": "g2",
+      "text": "Jeg giver ofte gaver, der er lidt dyre til lejligheden."
+    },
+    {
+      "id": "g3",
+      "text": "Jeg har svært ved ikke at hjælpe, når nogen, jeg holder af, har brug for penge."
+    },
+    {
+      "id": "g4",
+      "text": "Jeg har det godt, når jeg kan behandle mennesker omkring mig."
+    },
+    {
+      "id": "g5",
+      "text": "Jeg låner nogle gange penge til folk, jeg kender."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Forsigtig Saver",
+      "tagline": "Du sover bedre, når sikkerhedsnettet er fyldt.",
+      "summary": "Du føler dig utryg, når bufferen er tynd og lettelse, når besparelsen vokser. Du tjekker priser, vejer indkøb og vil gerne vide, at morgendagen er dækket.",
+      "strengths": [
+        "Disciplineret med hverdagsforbrug",
+        "God til at forberede sig på overraskelser",
+        "Sjældent påvirket af impulskøb"
+      ],
+      "growth": [
+        "Du kan føle skyld selv for små godbidder",
+        "Angst kan få dig til at holde for hårdt fast",
+        "At gemme uden tilladelse til at nyde kan føles glædesløst"
+      ],
+      "relationships": "Du viser omsorg ved at være ansvarlig. Tal åbent om din bekymring, så en partner ikke læser det som kontrollerende.",
+      "tips": [
+        "Sæt et lille 'skyldfrit' forbrug til side hver måned",
+        "Skriv én ting ned, du sparer til, og hvorfor",
+        "Tjek din buffer månedligt, så du kan stoppe med at tjekke dagligt"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontan Spender",
+      "tagline": "Du tror, livet er til at leve - lige nu.",
+      "summary": "Du nyder at bruge på oplevelser, godbidder og de mennesker, du elsker. Tilbud og impulser fanger dig nemt, og nogle gange kommer fortrydelsen med kontoudtoget.",
+      "strengths": [
+        "Gavmild med oplevelser og gode stunder",
+        "Hurtig til at sige ja til muligheder",
+        "Du nyder livet i nuet"
+      ],
+      "growth": [
+        "Impulskøb stiger hurtigere, end du forventer",
+        "Fremtiden-du vil også gerne have en stemme",
+        "Følelser kan drive flere beslutninger, end du lægger mærke til"
+      ],
+      "relationships": "Du bringer sjov og spontanitet. Aftal et lille beløb for 'ingen stillede spørgsmål', så I begge føler jer respekteret.",
+      "tips": [
+        "Vent 48 timer før ethvert ikke-nødvendigt køb over et fastsat beløb",
+        "Flyt et lille automatisk beløb til opsparing på lønningsdagen",
+        "Bemærk, hvad du følte før dit sidste impulskøb"
+      ]
+    },
+    "planner": {
+      "name": "Planlæggeren",
+      "tagline": "Du kan lide at vide, hvor hver dollar går hen.",
+      "summary": "Du sætter mål, sporer forbrug og planlægger store indkøb forude. Du føler dig rolig, når tallene er klare - og utryg, når tingene er vage.",
+      "strengths": [
+        "Organiseret og målrettet",
+        "God til at tænke langsigtet",
+        "Ro i økonomiske beslutninger"
+      ],
+      "growth": [
+        "Du kan overoptimere små ting",
+        "Overraskelser kan gøre dig angst",
+        "En plan, der er for stram, er svær at holde sig til"
+      ],
+      "relationships": "Du er en fast partner. Giv plads til fælles mål frem for kun din egen plan.",
+      "tips": [
+        "Efterlad en lille 'flex' linje i dit budget for overraskelser",
+        "Gennemgå din plan månedligt i stedet for dagligt",
+        "Del et økonomisk mål med nogen tæt på dig"
+      ]
+    },
+    "giver": {
+      "name": "Generøs giver",
+      "tagline": "Du har det bedst, når der bliver passet på folk omkring dig.",
+      "summary": "Du nyder at betale for andre, give tankevækkende gaver og hjælpe venner i nød. Nogle gange går din generøsitet længere, end din tegnebog havde til hensigt.",
+      "strengths": [
+        "Generøs og betænksom",
+        "Folk føler sig passet omkring dig",
+        "Du værdsætter relationer frem for ting"
+      ],
+      "growth": [
+        "At sige ja til alle koster mere end penge",
+        "Du kan give af penge, du selv havde brug for",
+        "Du fortjener den samme venlighed, du giver"
+      ],
+      "relationships": "You are a warm partner. Tal om at give budgetter tidligt, så generøsitet aldrig bliver til vrede.",
+      "tips": [
+        "Indstil et månedligt beløb, og bliv inde i det",
+        "Giv tid i stedet for penge, når budgettet er stramt",
+        "Lad nogen behandle dig en gang imellem"
+      ]
+    }
+  }
+}

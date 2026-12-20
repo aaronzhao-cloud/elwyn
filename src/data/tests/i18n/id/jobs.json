@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistis - praktik langsung, peralatan, benda",
+    "I": "Investigasi — analisis, ide, pemecahan masalah",
+    "A": "Artistik — kreativitas, desain, ekspresi",
+    "S": "Sosial - membantu, mengajar, orang",
+    "E": "Enterprising — memimpin, membujuk, menjual",
+    "C": "Konvensional — tatanan, data, proses"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Pengembang Bagian Belakang",
+      "work": "Membangun API, layanan, dan model data yang mendukung produk.",
+      "watchOut": "Sesi debugging solo yang panjang — fokus yang stabil dan kesabaran untuk masalah detail."
+    },
+    "frontend-developer": {
+      "title": "Pengembang Frontend",
+      "work": "Mengubah desain menjadi antarmuka yang cepat dan mudah diakses yang digunakan orang setiap hari.",
+      "watchOut": "Peralihan konteks yang sering terjadi antara desain, kode, dan umpan balik."
+    },
+    "data-analyst": {
+      "title": "Analis Data",
+      "work": "Mengubah angka mentah menjadi jawaban dan dasbor yang jelas untuk mengambil keputusan.",
+      "watchOut": "Banyak pembersihan data dan pertanyaan pemangku kepentingan — presisi itu penting."
+    },
+    "data-scientist": {
+      "title": "Ilmuwan Data / Insinyur ML",
+      "work": "Membangun model dan eksperimen untuk memprediksi, mengklasifikasikan, dan menjelaskan.",
+      "watchOut": "Hasil yang tidak pasti dan banyak perhitungan — diperlukan kenyamanan dengan ambiguitas."
+    },
+    "devops-engineer": {
+      "title": "Insinyur DevOps / SRE",
+      "work": "Menjaga sistem tetap andal dengan otomatisasi, pemantauan, dan perbaikan insiden.",
+      "watchOut": "Tekanan saat panggilan dan respons insiden yang cepat."
+    },
+    "qa-engineer": {
+      "title": "QA / Insinyur Uji",
+      "work": "Menemukan kerusakan sebelum pengguna melakukannya dan menjaga kualitas tetap dapat diprediksi.",
+      "watchOut": "Pemeriksaan berulang – kesabaran dan kebiasaan sistematis itu penting."
+    },
+    "product-manager": {
+      "title": "Manajer Produk",
+      "work": "Memutuskan apa yang akan dibangun selanjutnya dan menyelaraskan desain, teknologi, dan bisnis.",
+      "watchOut": "Pertemuan yang terus-menerus dan prioritas yang bersaing — Anda memerlukan sikap yang tegas."
+    },
+    "ux-designer": {
+      "title": "Desainer UX / UI",
+      "work": "Meneliti kebutuhan pengguna dan merancang alur dan antarmuka yang terasa mudah.",
+      "watchOut": "Putaran umpan balik subyektif — Anda perlu mempertahankan dan merevisi ide."
+    },
+    "tech-support": {
+      "title": "Dukungan Teknis / Insinyur Kesuksesan Pelanggan",
+      "work": "Membantu pelanggan memecahkan masalah teknis dan mendapatkan nilai dari produk.",
+      "watchOut": "Tiket yang berulang-ulang dan percakapan emosional — kesabaran adalah kuncinya."
+    },
+    "security-engineer": {
+      "title": "Insinyur Keamanan",
+      "work": "Menemukan dan menutup kelemahan sebelum penyerang melakukannya.",
+      "watchOut": "Harus tetap terkini — perhatian terhadap detail tidak dapat dinegosiasikan."
+    },
+    "engineering-manager": {
+      "title": "Manajer Teknik",
+      "work": "Mengembangkan tim insinyur dan menjaga pengiriman tetap sehat.",
+      "watchOut": "Lebih sedikit waktu untuk menulis kode — banyak masalah orang."
+    },
+    "marketing-manager": {
+      "title": "Manajer Pemasaran",
+      "work": "Rencanakan kampanye dan pesan yang menjangkau dan meyakinkan audiens yang tepat.",
+      "watchOut": "Tekanan terus-menerus untuk mencapai angka – ketahanan dan toleransi terhadap ambiguitas adalah hal yang penting."
+    },
+    "sales-manager": {
+      "title": "Eksekutif Akun / Manajer Penjualan",
+      "work": "Membangun hubungan dengan klien dan mencapai kesepakatan yang memenuhi target pendapatan.",
+      "watchOut": "Penolakan terjadi setiap minggu - Anda membutuhkan kulit yang tebal dan tindak lanjut yang mantap."
+    },
+    "accountant": {
+      "title": "Akuntan",
+      "work": "Menjaga keakuratan catatan keuangan dan menyiapkan laporan dan pengajuan pajak.",
+      "watchOut": "Pekerjaan detail yang berulang dan tenggat waktu yang sulit — kesalahan membutuhkan waktu untuk memperbaikinya."
+    },
+    "financial-analyst": {
+      "title": "Analis Keuangan",
+      "work": "Membangun model dan analisis untuk memandu anggaran dan keputusan investasi.",
+      "watchOut": "Taruhan tinggi pada setiap angka — kesalahan terlihat jelas dan tenggat waktu sangat ketat."
+    },
+    "teacher": {
+      "title": "Guru",
+      "work": "Merencanakan pelajaran dan membantu siswa memahami, berlatih, dan berkembang.",
+      "watchOut": "Persalinan emosional bersifat konstan - kesabaran dan batasan yang jelas membuat Anda terus maju."
+    },
+    "nurse": {
+      "title": "Perawat Terdaftar",
+      "work": "Merawat pasien, memantau kondisinya dan berkoordinasi dengan dokter.",
+      "watchOut": "Pergeseran panjang dan stres tinggi - stamina fisik dan ketenangan emosional penting."
+    },
+    "doctor": {
+      "title": "Dokter",
+      "work": "Mendiagnosis kondisi dan memutuskan pengobatan dengan pasien dan kolega.",
+      "watchOut": "Studi bertahun-tahun dan keputusan hidup atau mati — fokus dan tanggung jawab yang berkelanjutan."
+    },
+    "lawyer": {
+      "title": "Pengacara",
+      "work": "Meneliti aturan, membangun argumen dan mewakili klien dalam perselisihan.",
+      "watchOut": "Jam kerja yang panjang dan kerja keras — presisi dan ketahanan sangat penting."
+    },
+    "graphic-designer": {
+      "title": "Desainer Grafis",
+      "work": "Menciptakan visual, tata letak, dan merek yang mengomunikasikan pesan.",
+      "watchOut": "Masukan klien dapat berarti banyak revisi — Anda memerlukan penjelasan yang tebal dan jelas."
+    },
+    "mechanical-engineer": {
+      "title": "Insinyur Mekanik",
+      "work": "Merancang, menguji, dan meningkatkan mesin, produk, dan proses manufaktur.",
+      "watchOut": "Desain harus bertahan dalam pengujian dunia nyata — kesabaran untuk iterasi dan detail."
+    },
+    "civil-engineer": {
+      "title": "Insinyur Sipil",
+      "work": "Merencanakan dan mengawasi pembangunan jalan, jembatan dan bangunan.",
+      "watchOut": "Keamanan dan anggaran bergantung pada pemeriksaan Anda — ketelitian dan keberadaan lokasi sangatlah penting."
+    },
+    "social-worker": {
+      "title": "Pekerja Sosial",
+      "work": "Mendukung orang-orang yang menghadapi kesulitan dan menghubungkan mereka dengan layanan.",
+      "watchOut": "Kasus emosional yang berat - batasan dan perawatan diri bukanlah pilihan."
+    },
+    "operations-manager": {
+      "title": "Manajer Operasi",
+      "work": "Menjaga proses sehari-hari berjalan lancar dan tim terkoordinasi.",
+      "watchOut": "Pemadaman kebakaran terus-menerus di banyak detail — Anda memerlukan ketenangan dan prioritas."
+    },
+    "research-scientist": {
+      "title": "Ilmuwan Riset",
+      "work": "Merancang studi, menjalankan eksperimen, dan mempublikasikan apa yang ditunjukkan oleh bukti.",
+      "watchOut": "Pendanaan dan jangka waktu yang panjang — ketekunan dalam menghadapi kegagalan adalah bagian dari pekerjaan."
+    },
+    "hr-specialist": {
+      "title": "Spesialis SDM / Manusia",
+      "work": "Merekrut, mendukung dan mengembangkan orang, dan menangani kebijakan tempat kerja.",
+      "watchOut": "Menyeimbangkan kebutuhan karyawan dan peraturan perusahaan — keadilan dan kerahasiaan penting."
+    }
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "Testul 16 tipuri de personalitate",
+  "navTitle": "16 tipuri",
+  "tagline": "Găsiți profilul dvs. de personalitate de tip 16",
+  "metaDescription": "Test gratuit pentru 16 tipuri de personalitate: 32 de afirmații rapide vă oferă un tip de patru litere. Deblocați punctele forte, carierele și informații despre relații pentru 9,90 USD.",
+  "resultLabel": "Tipul tău",
+  "resultMeta": "Cod de 16 tipuri",
+  "barsTitle": "Preferințele dvs. au scoruri",
+  "disclaimer": "Acest raport este un instrument de auto-reflecție. Tipurile de personalitate sunt un instantaneu al preferințelor tale, nu un diagnostic sau o limită a ceea ce poți face.",
+  "locked": [
+    "Profilul dvs. complet: puncte forte și puncte moarte",
+    "Stilul de lucru și direcțiile de carieră care se potrivesc",
+    "Cum apari în relații",
+    "Sfaturi practice de creștere",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Testul celor 16 tipuri de personalitate analizează patru perechi de preferințe de zi cu zi — cum vă reîncărcați, primiți informații, luați decizii și vă organizați viața. Răspunde la 32 de afirmații scurte și obține un tip de patru litere pe care îl poți folosi pentru a-ți înțelege obiceiurile și stilul de lucru.",
+    "Tipul tău este gratuit. Deblocați raportul complet pentru 9,90 USD pentru a vă obține punctele forte, punctele moarte, stilul de lucru, relațiile și următorii pași practici."
+  ],
+  "highlights": [
+    "Extraversie vs Introversie - de unde îți obții energia",
+    "Sensing vs Intuition — modul în care preluați informațiile",
+    "Gândire vs simțire — cum iei decizii",
+    "A judeca vs a percepe — cum vă planificați ziua"
+  ],
+  "faq": [
+    {
+      "q": "Acesta este testul oficial MBTI?",
+      "a": "Nu. Acesta este un test independent de 16 tipuri inspirat de aceleași patru perechi de preferințe. Întrebările sunt ale noastre și acest site nu este afiliat cu nicio evaluare înregistrată."
+    },
+    {
+      "q": "Cum se calculează tipul meu?",
+      "a": "Fiecare afirmație este punctată pe o scală de acord de cinci puncte. Pentru fiecare dintre cele patru perechi, partea cu scorul mai mare dă o literă - de exemplu E sau I - și cele patru litere vă fac tipul."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: tipul dvs. de patru litere și numele acestuia. Plătit (9,90 USD, o singură dată): profilul complet cu puncte forte, puncte moarte, stil de lucru, relații și sfaturi."
+    },
+    {
+      "q": "Se poate schimba tipul meu?",
+      "a": "Scorurile preferințelor variază adesea puțin cu starea de spirit, vârsta și situația. Tratează-ți tipul ca pe un instantaneu util, nu ca pe o casetă fixă."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Extraversie"
+    },
+    {
+      "key": "I",
+      "name": "Introversie"
+    },
+    {
+      "key": "S",
+      "name": "Sentire"
+    },
+    {
+      "key": "N",
+      "name": "Intuiția"
+    },
+    {
+      "key": "T",
+      "name": "Gândirea"
+    },
+    {
+      "key": "F",
+      "name": "Sentiment"
+    },
+    {
+      "key": "J",
+      "name": "Judecând"
+    },
+    {
+      "key": "P",
+      "name": "Percepind"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Mă simt plin de energie după ce am petrecut timp cu un grup de oameni."
+    },
+    {
+      "id": "e2",
+      "text": "Încep conversații cu străini fără prea multă ezitare."
+    },
+    {
+      "id": "e3",
+      "text": "La întâlniri, de obicei sunt unul dintre primii care vorbesc."
+    },
+    {
+      "id": "e4",
+      "text": "Îmi place să fiu în centrul atenției la o petrecere sau eveniment."
+    },
+    {
+      "id": "e5",
+      "text": "Perioadele lungi de socializare mă consumă mai mult decât mă energizează."
+    },
+    {
+      "id": "i1",
+      "text": "Prefer să mă gândesc la lucruri în liniște înainte de a le împărtăși."
+    },
+    {
+      "id": "i2",
+      "text": "Prefer conversațiile unu-la-unu decât întâlnirile de grup mari."
+    },
+    {
+      "id": "i3",
+      "text": "Am nevoie de mult timp singură pentru a mă reîncărca după o zi plină."
+    },
+    {
+      "id": "i4",
+      "text": "Adesea îmi reiau conversațiile în cap după ce se întâmplă."
+    },
+    {
+      "id": "i5",
+      "text": "Mă plictisesc repede când nu sunt în preajma altor persoane."
+    },
+    {
+      "id": "s1",
+      "text": "Am încredere mai mult în fapte și experiențe practice decât în ​​teorii."
+    },
+    {
+      "id": "s2",
+      "text": "Observ mici detalii în jurul meu pe care altora le dor."
+    },
+    {
+      "id": "s3",
+      "text": "Prefer metodele practice dovedite decât experimentele."
+    },
+    {
+      "id": "s4",
+      "text": "Îmi plac instrucțiunile clare, pas cu pas."
+    },
+    {
+      "id": "s5",
+      "text": "Adesea mă pierd în idei abstracte care nu au încă o utilizare evidentă."
+    },
+    {
+      "id": "n1",
+      "text": "Mă gândesc adesea la modul în care lucrurile ar putea fi diferite în viitor."
+    },
+    {
+      "id": "n2",
+      "text": "Îmi place să discut despre idei și posibilități abstracte."
+    },
+    {
+      "id": "n3",
+      "text": "Văd rapid tipare și conexiuni între lucruri care nu au legătură."
+    },
+    {
+      "id": "n4",
+      "text": "Mă plictisesc de rutină și caut noi moduri de a face lucrurile."
+    },
+    {
+      "id": "n5",
+      "text": "Prefer să mă concentrez pe ceea ce se întâmplă acum decât pe ceea ce s-ar putea întâmpla."
+    },
+    {
+      "id": "t1",
+      "text": "Iau decizii mai mult bazate pe logică decât pe sentimente."
+    },
+    {
+      "id": "t2",
+      "text": "Când cineva nu este de acord cu mine, mă concentrez pe fapte, nu pe menținerea dispoziției plăcute."
+    },
+    {
+      "id": "t3",
+      "text": "Pot oferi feedback critic fără prea multă disconfort."
+    },
+    {
+      "id": "t4",
+      "text": "Apreciez corectitudinea mai mult decât armonia atunci când trebuie să aleg."
+    },
+    {
+      "id": "t5",
+      "text": "De multe ori mă pun în pielea altora înainte de a judeca o decizie."
+    },
+    {
+      "id": "f1",
+      "text": "Observ repede când cineva din cameră se simte inconfortabil."
+    },
+    {
+      "id": "f2",
+      "text": "Cântăresc modul în care o decizie îi va afecta pe oameni înainte de a cântări cifrele."
+    },
+    {
+      "id": "f3",
+      "text": "Mă deranjează când oamenii se ceartă, chiar dacă nu sunt implicat."
+    },
+    {
+      "id": "f4",
+      "text": "Adesea îi laud pe ceilalți și încerc să păstrez starea de spirit caldă."
+    },
+    {
+      "id": "f5",
+      "text": "Pot să merg înainte cu o decizie, chiar dacă îi supără pe oamenii la care țin."
+    },
+    {
+      "id": "j1",
+      "text": "Îmi place să am un plan înainte de a începe o sarcină."
+    },
+    {
+      "id": "j2",
+      "text": "Mă simt neliniştit când lucrurile sunt lăsate deschise până în ultimul moment."
+    },
+    {
+      "id": "j3",
+      "text": "Fac liste de lucruri de făcut și în mare parte le urmez."
+    },
+    {
+      "id": "j4",
+      "text": "Termin sarcinile înainte de termenul limită, așa că nimic nu atârnă peste mine."
+    },
+    {
+      "id": "j5",
+      "text": "Prefer să-mi păstrez opțiunile deschise și să decid mai târziu."
+    },
+    {
+      "id": "p1",
+      "text": "Prefer să mă adaptez pe măsură ce merg decât să urmez un plan fix."
+    },
+    {
+      "id": "p2",
+      "text": "Fac unele dintre cele mai bune lucrări ale mele aproape de termenul limită."
+    },
+    {
+      "id": "p3",
+      "text": "Îmi place să schimb planurile în ultimul moment."
+    },
+    {
+      "id": "p4",
+      "text": "Mă simt stresat când totul este planificat cu mult înainte."
+    },
+    {
+      "id": "p5",
+      "text": "Îmi mențin spațiul de lucru flexibil și nu bine organizat."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Organizatorul constant",
+      "tagline": "Fiabil, metodic și de încredere.",
+      "summary": "Poți face lucrurile așa cum ai spus că o faci. Ai încredere în fapte, reguli clare și efort constant, iar oamenii învață rapid că pot conta pe tine.",
+      "strengths": [
+        "Fiabil - terminați ceea ce începeți",
+        "Organizat și concentrat pe detalii",
+        "Calmează-te sub presiune când planurile se destramă"
+      ],
+      "growth": [
+        "Poate rezista noilor metode chiar și atunci când acestea ar ajuta",
+        "Poate umăr prea mult în loc să delege",
+        "Ați putea să vă împărtășiți raționamentul mai deschis altora"
+      ],
+      "work": "Te descurci cel mai bine acolo unde așteptările sunt clare, calitatea contează și urmărirea este apreciată.",
+      "relationships": "Îți dai dovadă de grijă prin acțiuni și loialitate mai mult decât prin cuvinte - a fi de încredere este modul în care spui „mi pasă”.",
+      "tips": [
+        "Alegeți un proces pe care l-ați putea simplifica în loc să îl repetați",
+        "Delegați o sarcină în această săptămână și concentrați-vă pe rezultat",
+        "Spune cu voce tare ceea ce apreciezi la oameni o dată pe săptămână"
+      ]
+    },
+    "ISFJ": {
+      "name": "The Quiet Guardian",
+      "tagline": "Cald, atent și loial.",
+      "summary": "Observați de ce au nevoie oamenii și vă asigurați în liniște că se face. Apreciezi stabilitatea, așteptările clare și un cerc restrâns în care ai profundă încredere.",
+      "strengths": [
+        "Chibzuit și atent la nevoile celorlalți",
+        "Atenție la detalii și angajamente",
+        "Răbdător și constant când lucrurile merg prost"
+      ],
+      "growth": [
+        "Îți este greu să spui nu sau să ceri ajutor",
+        "Poate să ia criticile personal",
+        "Poate evita schimbarea chiar și atunci când ar ajuta"
+      ],
+      "work": "Te descurci acolo unde poți sprijini oamenii sau menține sistemele importante să funcționeze în mod fiabil.",
+      "relationships": "Îți arăți dragoste prin acte mici și consecvente de îngrijire și îți amintești detaliile pe care ceilalți le uită.",
+      "tips": [
+        "Numiți un lucru de care aveți nevoie în loc să sperați că alții îl vor observa",
+        "Încercați o mică abordare nouă luna aceasta, fără a o judeca din timp",
+        "Cereți ajutor pentru o sarcină pe care de obicei v-ați ocupa singur"
+      ]
+    },
+    "INFJ": {
+      "name": "Idealistul Privat",
+      "tagline": "Perspicac, principial și hotărât în liniște.",
+      "summary": "Citiți rapid oamenii și situațiile și vă pasă de sens, corectitudine și de a face lucrurile corect. Împărtășești gândurile tale cele mai profunde doar cu câțiva.",
+      "strengths": [
+        "O perspectivă profundă asupra oamenilor și motivelor",
+        "Concentrat pe semnificația și valorile pe termen lung",
+        "Gândire creativă, originală"
+      ],
+      "growth": [
+        "Poate fi un perfecționist și să se epuizeze în liniște",
+        "Poate reține criticile până când te retragi",
+        "Îi este greu să delege"
+      ],
+      "work": "Lucrezi cel mai bine la problemele care contează, cu autonomie și timp pentru a gândi profund.",
+      "relationships": "Vrei conexiuni strânse, sincere și dăruiești mult odată ce ai încredere în cineva.",
+      "tips": [
+        "Împărtășește o idee pe jumătate formată înainte de a se simți perfect",
+        "Stabiliți o limită clară în această săptămână",
+        "Testează o îngrijorare cu cineva în care ai încredere, în loc să o rezolvi singur"
+      ]
+    },
+    "INTJ": {
+      "name": "Arhitectul Independent",
+      "tagline": "Strategic, curios și autodirigit.",
+      "summary": "Gândești în sisteme și planuri și îți place să rezolvi problemele grele în felul tău. Apreciezi competența și rezultatele în detrimentul discuțiilor mici.",
+      "strengths": [
+        "Vede imaginea de ansamblu și calea către ea",
+        "Independent și hotărâtor sub presiune",
+        "Învățați rapid subiecte complexe"
+      ],
+      "growth": [
+        "Poate apărea ca nerăbdător sau nerăbdător",
+        "Poate respinge sentimentele drept zgomot",
+        "Poate supra-planifica în loc să acționeze"
+      ],
+      "work": "Te descurci cel mai bine cu probleme complexe, autonomie și standarde înalte.",
+      "relationships": "Dați dovadă de grijă rezolvând probleme și fiind de încredere; ai nevoie de spatiu si respect.",
+      "tips": [
+        "Întrebați cum va ajunge o decizie pentru oameni înainte de a o anunța",
+        "Trimiteți o versiune brută mai devreme decât vă simțiți confortabil",
+        "Spune cu voce tare un lucru apreciativ în fiecare zi"
+      ]
+    },
+    "ISTP": {
+      "name": "Soluția practică a problemelor",
+      "tagline": "Practic, calm și rapid pe picioare.",
+      "summary": "Îți place să înțelegi cum funcționează lucrurile demontându-le și rămâi calm când ceva se sparge. Preferi să faci decât să discuti.",
+      "strengths": [
+        "Rezolvarea practică a problemelor",
+        "Calm și plin de resurse într-o criză",
+        "Învață rapid făcând"
+      ],
+      "growth": [
+        "Poate pierde interesul odată ce provocarea dispare",
+        "Poate evita planurile și angajamentele pe termen lung",
+        "Poate părea îndepărtat pentru cei care vor să vorbească"
+      ],
+      "work": "Te descurci cu lucrări practice, variate, în care poți remedia, construi sau depana.",
+      "relationships": "Îți pasă prin acțiuni și activități comune, mai degrabă decât discuții emoționale lungi.",
+      "tips": [
+        "Scrieți un obiectiv simplu de trei luni, astfel încât să nu vă deplasați",
+        "Spune cuiva important ceea ce apreciezi în cuvinte simple",
+        "Termină o sarcină înainte de a începe ceva nou"
+      ]
+    },
+    "ISFP": {
+      "name": "Creatorul Bland",
+      "tagline": "Cald, observator și liniștit creativ.",
+      "summary": "Observi frumusețea în oameni și momente și trăiești după propriile tale valori mai mult decât după regulile oricui altcuiva. Preferi să arăți grijă prin acțiuni.",
+      "strengths": [
+        "Sensibilă la dispozițiile și împrejurimile oamenilor",
+        "Creativ cu un gust personal puternic",
+        "Adaptabil și ușor de găsit"
+      ],
+      "growth": [
+        "Poate evita conflictul până când acesta se acumulează",
+        "Poate avea probleme cu planificarea pe termen lung",
+        "Poate să iei criticile la adresa muncii tale prea personal"
+      ],
+      "work": "Îți faci cel mai bun lucru într-un cadru de susținere în care poți crea și vedea impactul asupra oamenilor.",
+      "relationships": "Ești loial și blând și observi gesturile mici pe care altora le dor.",
+      "tips": [
+        "Ridicați o mică îngrijorare devreme în loc să o lăsați să alunece",
+        "Planificați un lucru la care vă interesează luna aceasta și blocați timpul pentru el",
+        "Solicitați feedback cu privire la o schiță, mai degrabă decât la piesa finită"
+      ]
+    },
+    "INFP": {
+      "name": "Visătorul din lumea interioară",
+      "tagline": "Imaginativ, idealist și profund grijuliu.",
+      "summary": "Ai o lume interioară bogată și valori puternice și vrei ca munca ta să însemne ceva. Ești blând cu ceilalți, dar adesea dur cu tine însuți.",
+      "strengths": [
+        "Creativ și deschis la minte",
+        "Profund empatic și acceptator",
+        "Condus de valori personale puternice"
+      ],
+      "growth": [
+        "Se poate lupta pentru a termina o idee imperfectă",
+        "Poate să ia criticile prea personal",
+        "Poate să gândească prea mult la deciziile mici"
+      ],
+      "work": "Te bucuri de o muncă semnificativă, creativă, cu spațiu pentru a te concentra și o echipă de susținere.",
+      "relationships": "Vrei autenticitate și conexiune profundă și oferi multe oamenilor în care ai încredere.",
+      "tips": [
+        "Alegeți o idee și trimiteți o versiune mică săptămâna aceasta",
+        "Notează ce i-ai spune unui prieten în situația ta",
+        "Spune nu unei cereri care nu se potrivește cu prioritățile tale"
+      ]
+    },
+    "INTP": {
+      "name": "Analistul Curios",
+      "tagline": "Logic, inventiv și nesfârșit de curios.",
+      "summary": "Îți place să înțelegi de ce funcționează lucrurile și să explorezi ideile în profunzime. Ești cel mai bun cu probleme deschise și plictisit de rutină.",
+      "strengths": [
+        "Gândire analitică ascuțită",
+        "Idei originale și scepticism sănătos",
+        "Student independent"
+      ],
+      "growth": [
+        "Poate să se gândească prea mult și să continue să amâne acțiunea",
+        "Poate părea detașat",
+        "Poate pierde evidența termenelor limită și a administratorului"
+      ],
+      "work": "Te descurci cel mai bine cu probleme complexe, deschise și cu libertatea de a le explora.",
+      "relationships": "Dați dovadă de grijă împărtășind idei și respectând independența; amintiți-vă să exprimați și sentimentele.",
+      "tips": [
+        "Stabiliți un termen limită și o primă versiune aproximativă pentru următoarea idee",
+        "Întrebați pe cineva cum a decurs ziua și doar ascultați",
+        "Automatizați sau programați administratorul pe care îl uitați mereu"
+      ]
+    },
+    "ESTP": {
+      "name": "Factorul rapid",
+      "tagline": "Energic, direct și acțiune pe primul loc.",
+      "summary": "Tu acționezi primul și te adaptezi pe măsură ce mergi și te pricepi să citești o cameră și să profiti de șanse. Te plictisești de întâlniri lungi și de teorie.",
+      "strengths": [
+        "Decisiv și rapid să acționeze",
+        "Calm în situații care se schimbă rapid",
+        "Persuasiv și ușor de vorbit"
+      ],
+      "growth": [
+        "Poate trece în grabă detaliile și consecințele pe termen lung",
+        "Poate deveni agitat cu rutinele",
+        "Poate fi nerăbdător cu persoanele mai lente"
+      ],
+      "work": "Te descurci acolo unde există acțiune, varietate și feedback imediat.",
+      "relationships": "Ești distractiv, generos și pregătit pentru orice; încetinește și pentru conversațiile mai profunde.",
+      "tips": [
+        "Faceți o pauză de o zi înainte de deciziile impulsive mari",
+        "Termină un lucru pe care l-ai început înainte de a sări la următorul",
+        "Întrebați o persoană mai liniștită ce crede înainte de a decide"
+      ]
+    },
+    "ESFP": {
+      "name": "Scânteia strălucitoare",
+      "tagline": "Spontan, cald și trăiește în momentul de față.",
+      "summary": "Aduci energie și căldură în cameră și îi ajuți pe oameni să se simtă în largul tău. Învățați cel mai bine încercând lucruri și preferați experiențele decât teoriile.",
+      "strengths": [
+        "Entuziast și încurajator",
+        "Practic util pentru oamenii din jurul tău",
+        "Se adaptează rapid la schimbare"
+      ],
+      "growth": [
+        "Poate evita conflictul pentru a menține pacea",
+        "Se poate lupta cu planificarea pe termen lung",
+        "Poate oferi prea mult din timpul tău altora"
+      ],
+      "work": "Te descurci cel mai bine în munca activă, orientată spre oameni, unde vezi rezultate imediat.",
+      "relationships": "Ești afectuos și prezent - faci ca zilele obișnuite să se simtă bine.",
+      "tips": [
+        "Salvați sau planificați pentru un lucru pe care îl doriți cu adevărat",
+        "Ridicați o mică problemă cât timp este încă mică",
+        "Păstrează o oră pe săptămână doar pentru tine"
+      ]
+    },
+    "ENFP": {
+      "name": "Starterul ideii",
+      "tagline": "Curios, cald și plin de posibilități.",
+      "summary": "Vedeți tipare și potențial peste tot și aduceți o scânteie oamenilor și proiectelor. Îți place să începi lucrurile și ai nevoie de ajutor pentru a le termina.",
+      "strengths": [
+        "Creativ și constant curios",
+        "Cald și rapid în legătură cu oamenii",
+        "Vede posibilități ratate de alții"
+      ],
+      "growth": [
+        "Poate începe mai mult decât termini",
+        "Poate lua eșecuri personal",
+        "Poate pierde interesul odată ce noutatea dispare"
+      ],
+      "work": "Înflorești cu varietate, oameni și soluții creative de rezolvare a problemelor; rutina te epuizează repede.",
+      "relationships": "Vrei o conexiune profundă, autentică și ești afectuos și atent – ​​lasă loc și pentru propriile tale nevoi.",
+      "tips": [
+        "Păstrați cel mult două proiecte active simultan",
+        "Termină un lucru mic înainte de a începe următorul",
+        "Blocați 20 de minute pe săptămână pentru a revizui ceea ce contează"
+      ]
+    },
+    "ENTP": {
+      "name": "Dezbatetorul Ascuțit",
+      "tagline": "Inventiv, iute la minte și iubește provocările.",
+      "summary": "Vă place să testați idei, să vă certați ambele părți și să găsiți modalități mai inteligente de a face lucrurile. Obțineți rapid problemele și vă bucurați de jocul gândirii.",
+      "strengths": [
+        "Gânditor rapid, original",
+        "Încrezător în dezbateri și brainstorming",
+        "Se pricepe la identificarea defectelor în planuri"
+      ],
+      "growth": [
+        "Poate argumenta de dragul de a câștiga",
+        "Poate renunța la proiecte odată ce devin rutina",
+        "Poate părea insensibil"
+      ],
+      "work": "Te descurci acolo unde există provocare, schimbare și loc de experimentare.",
+      "relationships": "Dați dovadă de implicare prin discuție; ai nevoie de oameni care să se îndepărteze și să râdă despre asta.",
+      "tips": [
+        "Întrebați „este util acum?” înainte de a oferi o critică",
+        "Luați o idee până la final",
+        "Verificați cum aterizează tonul cu oameni mai liniștiți"
+      ]
+    },
+    "ESTJ": {
+      "name": "Managerul de preluare a sarcinilor",
+      "tagline": "Organizat, direcționează și duce lucrurile la bun sfârșit.",
+      "summary": "Îți plac obiectivele clare, rolurile clare și deciziile care duc lucrurile înainte. Ești de încredere și nu te temi să conduci atunci când alții ezită.",
+      "strengths": [
+        "Organizat și hotărât",
+        "Simț puternic de responsabilitate",
+        "Bun la stabilirea standardelor și la îndeplinirea lor"
+      ],
+      "growth": [
+        "Poate fi inflexibil în ceea ce privește „modul corect”",
+        "Poate uita să întrebe ce simt oamenii despre schimbări",
+        "Poate prelua prea mult control"
+      ],
+      "work": "Te descurci cel mai bine acolo unde există obiective clare, autoritate și rezultate măsurabile.",
+      "relationships": "Dați dovadă de grijă prezentând și rezolvând lucrurile; uneori oamenii vor asculta, nu soluții.",
+      "tips": [
+        "Cere o alternativă înainte de a te decide",
+        "Ascultați atât sentimentele, cât și faptele într-un dezacord",
+        "Delegați o sarcină complet și rezistați la verificarea fiecărui detaliu"
+      ]
+    },
+    "ESFJ": {
+      "name": "Gazda Calda",
+      "tagline": "Grijuliu, sociabil și de încredere.",
+      "summary": "Ești în acord cu alți oameni, îți place să fii util și îți plac planurile care îi mulțumesc pe toți. Apreciezi apartenența și armonia.",
+      "strengths": [
+        "Cald, primitor și ușor de încredere",
+        "Organizat și de încredere",
+        "Bun în a aduce oamenii împreună"
+      ],
+      "growth": [
+        "Poate le pasă prea mult ce cred alții",
+        "Poate evita conflictul până când doare",
+        "Poate să se angajeze exagerat să-i ajute pe alții"
+      ],
+      "work": "Te descurci bine în medii organizate, orientate spre oameni, în care grija ta este apreciată.",
+      "relationships": "Ești generos și atent și, adesea, cel care ține pe toți în legătură.",
+      "tips": [
+        "Spune nu unei cereri pe săptămână pentru a-ți proteja timpul",
+        "Întreabă ce vrei înainte de a întreba ce vor crede alții",
+        "Lasă pe cineva să te ajute pentru o schimbare"
+      ]
+    },
+    "ENFJ": {
+      "name": "Ghidul încurajator",
+      "tagline": "Cald, condus și centrat pe oameni.",
+      "summary": "Observați potențialul oamenilor și, în mod natural, faceți un pas pentru a-i ghida și încuraja. Îți pasă de armonie și de a face ceva semnificativ împreună.",
+      "strengths": [
+        "Empatic și inspirator",
+        "Organizator natural de oameni și planuri",
+        "Bun în a oferi feedback care ajută"
+      ],
+      "growth": [
+        "Poate accepta problemele altora ca pe ale tale",
+        "Poate fi rănit de critici sau conflicte",
+        "Poate evita deciziile care dezamăgesc oamenii"
+      ],
+      "work": "Înfloriți acolo unde creșteți oameni și mutați o echipă către ceva semnificativ.",
+      "relationships": "Dăruiești cu generozitate și vrei loialitate profundă; lasă-i și pe alții să apară pentru tine.",
+      "tips": [
+        "Verifică-ți propria energie înainte de a o repara pe a altcuiva",
+        "Spune lucrul greu cu amabilitate în loc să-l amâni",
+        "Acceptă ajutorul fără să simți că datorezi ceva înapoi"
+      ]
+    },
+    "ENTJ": {
+      "name": "Liderul decisiv",
+      "tagline": "Îndrăzneț, strategic și orientat spre obiective.",
+      "summary": "Vezi ce trebuie să se întâmple și îți place să-i faci pe alții să se miște cu tine. Ești încrezător în decizii și nerăbdător cu timpul pierdut.",
+      "strengths": [
+        "Strategic și decisiv",
+        "Încrezător sub presiune",
+        "Bun la transformarea planurilor în rezultate"
+      ],
+      "growth": [
+        "Poate părea dominator",
+        "Poate trece cu vederea sentimentele și epuizarea — ale tale și ale altora",
+        "Poate fi nerăbdător cu procese mai lente"
+      ],
+      "work": "Te descurci cel mai bine acolo unde poți conduce, stabilește obiective ambițioase și fii măsurat în funcție de rezultate.",
+      "relationships": "Dați dovadă de grijă preluând controlul și rezolvând lucrurile; lăsați loc pentru conversații care nu sunt despre rezultate.",
+      "tips": [
+        "Întrebați „ce îmi lipsește?” înainte de a-ți împinge planul",
+        "Programați timpi de nefuncționare pe care nu le veți anula",
+        "Oferă feedback axat pe creșterea persoanei, nu pe greșeala acesteia"
+      ]
+    }
+  }
+}

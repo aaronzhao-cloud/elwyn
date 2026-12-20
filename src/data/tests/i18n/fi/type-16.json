@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 Persoonallisuustyyppitesti",
+  "navTitle": "16 tyyppiä",
+  "tagline": "Etsi 16-tyypin persoonallisuusprofiilisi",
+  "metaDescription": "Ilmainen 16 persoonallisuustyypin testi: 32 nopeaa lausuntoa antavat sinulle nelikirjaimisen tyypin. Avaa vahvuuksia, uraa ja suhdetietoja 9,90 dollarilla.",
+  "resultLabel": "Sinun tyyppisi",
+  "resultMeta": "16-tyyppinen koodi",
+  "barsTitle": "Toiveesi pisteet",
+  "disclaimer": "Tämä raportti on itsetutkiskelutyökalu. Persoonallisuustyypit ovat tilannekuva mieltymyksistäsi, eivät diagnoosi tai rajoitus sille, mitä voit tehdä.",
+  "locked": [
+    "Koko profiilisi: vahvuudet ja kuolleet pisteet",
+    "Sopiva työtyyli ja urasuunnat",
+    "Kuinka näytät ihmissuhteissa",
+    "Käytännön vinkkejä kasvuun",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "16 persoonallisuustyypin testi tarkastelee neljää jokapäiväistä mieltymysparia – kuinka lataudut, vastaanotat tietoa, teet päätöksiä ja organisoit elämäsi. Vastaa 32 lyhyeen väitteeseen ja hanki nelikirjaiminen, jonka avulla voit ymmärtää tottumuksiasi ja työtyyliäsi.",
+    "Tyyppisi on ilmainen. Avaa koko raportti 9,90 dollarilla saadaksesi vahvuutesi, kuolleet kulmat, työtyylisi, ihmissuhteet ja käytännölliset seuraavat askeleet."
+  ],
+  "highlights": [
+    "Ekstraversio vs introversio – mistä saat energiasi",
+    "Sensing vs intuitio – kuinka otat vastaan tietoa",
+    "Ajatteleminen vs tunne – miten teet päätöksiä",
+    "Tuomitseminen vs havaitseminen – miten suunnittelet päiväsi"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä virallinen MBTI-testi?",
+      "a": "Ei. Tämä on itsenäinen 16-tyypin testi, joka on saanut inspiraationsa samoista neljästä preferenssiparista. Kysymykset ovat omiamme, eikä tämä sivusto ole sidoksissa mihinkään tavaramerkkiarviointiin."
+    },
+    {
+      "q": "Miten tyyppini lasketaan?",
+      "a": "Jokainen väite pisteytetään viiden pisteen hyväksymisasteikolla. Jokaiselle neljälle parille se puoli, jolla on korkeampi pistemäärä, antaa yhden kirjaimen - esimerkiksi E tai I - ja neljä kirjainta muodostavat tyyppisi."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: nelikirjaiminen tyyppisi ja sen nimi. Maksullinen (9,90 dollaria, kerta): koko profiili vahvuuksilla, kuolleilla kulmilla, työtyylillä, ihmissuhteilla ja vinkeillä."
+    },
+    {
+      "q": "Voiko tyyppini muuttua?",
+      "a": "Suosituspisteet vaihtelevat usein hieman mielialan, iän ja tilanteen mukaan. Käsittele tyyppiäsi hyödyllisenä tilannekuvana, älä kiinteänä laatikkona."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Ekstraversio"
+    },
+    {
+      "key": "I",
+      "name": "Introversio"
+    },
+    {
+      "key": "S",
+      "name": "Sensing"
+    },
+    {
+      "key": "N",
+      "name": "Intuitio"
+    },
+    {
+      "key": "T",
+      "name": "Ajatteleminen"
+    },
+    {
+      "key": "F",
+      "name": "Tunne"
+    },
+    {
+      "key": "J",
+      "name": "Tuomitseminen"
+    },
+    {
+      "key": "P",
+      "name": "Havaitseminen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Tunnen oloni energiseksi vietettyään aikaa ryhmän kanssa."
+    },
+    {
+      "id": "e2",
+      "text": "Aloitan keskustelut tuntemattomien kanssa epäröimättä."
+    },
+    {
+      "id": "e3",
+      "text": "Kokouksissa puhun yleensä ensimmäisten joukossa."
+    },
+    {
+      "id": "e4",
+      "text": "Nautin siitä, että olen huomion keskipisteenä juhlissa tai tapahtumassa."
+    },
+    {
+      "id": "e5",
+      "text": "Pitkät seurustelujaksot kuluttavat minua enemmän kuin antavat minulle energiaa."
+    },
+    {
+      "id": "i1",
+      "text": "Mieluummin mietin asioita hiljaa ennen kuin jaan ne."
+    },
+    {
+      "id": "i2",
+      "text": "Pidän enemmän kahdenkeskisistä keskusteluista kuin isoista ryhmätapaamisista."
+    },
+    {
+      "id": "i3",
+      "text": "Tarvitsen paljon aikaa yksin latautuakseni kiireisen päivän jälkeen."
+    },
+    {
+      "id": "i4",
+      "text": "Toistan usein keskusteluja päässäni niiden tapahtumisen jälkeen."
+    },
+    {
+      "id": "i5",
+      "text": "Kyllästyn nopeasti, kun en ole muiden ihmisten seurassa."
+    },
+    {
+      "id": "s1",
+      "text": "Luotan tosiasioihin ja käytännön kokemuksiin enemmän kuin teorioihin."
+    },
+    {
+      "id": "s2",
+      "text": "Huomaan ympäristössäni pieniä yksityiskohtia, joita muut kaipaavat."
+    },
+    {
+      "id": "s3",
+      "text": "Pidän parempana todistettuja, käytännöllisiä menetelmiä kuin kokeita."
+    },
+    {
+      "id": "s4",
+      "text": "Pidän selkeistä, vaiheittaisista ohjeista."
+    },
+    {
+      "id": "s5",
+      "text": "Usein eksyn abstrakteihin ajatuksiin, joille ei ole vielä selvää käyttöä."
+    },
+    {
+      "id": "n1",
+      "text": "Mietin usein, kuinka asiat voisivat olla toisin tulevaisuudessa."
+    },
+    {
+      "id": "n2",
+      "text": "Nautin abstrakteista ideoista ja mahdollisuuksista keskustelemisesta."
+    },
+    {
+      "id": "n3",
+      "text": "Näen nopeasti kuvioita ja yhteyksiä toisiinsa liittymättömien asioiden välillä."
+    },
+    {
+      "id": "n4",
+      "text": "Kyllästyn rutiineihin ja etsin uusia tapoja tehdä asioita."
+    },
+    {
+      "id": "n5",
+      "text": "Keskityn mieluummin siihen, mitä nyt tapahtuu, kuin siihen, mitä voi tapahtua."
+    },
+    {
+      "id": "t1",
+      "text": "Teen päätöksiä enemmän logiikalla kuin tunteilla."
+    },
+    {
+      "id": "t2",
+      "text": "Kun joku on kanssani eri mieltä, keskityn faktoihin, en pidä mielialan miellyttävänä."
+    },
+    {
+      "id": "t3",
+      "text": "Pystyn antamaan kriittistä palautetta ilman suurta epämukavuutta."
+    },
+    {
+      "id": "t4",
+      "text": "Arvostan oikeudenmukaisuutta enemmän kuin harmoniaa, kun minun on valittava."
+    },
+    {
+      "id": "t5",
+      "text": "Asetan itseni usein muiden asemaan ennen kuin tuomitsen päätöksen."
+    },
+    {
+      "id": "f1",
+      "text": "Huomaan nopeasti, kun joku huoneessa tuntee olonsa epämukavaksi."
+    },
+    {
+      "id": "f2",
+      "text": "Punnitsen, kuinka päätös vaikuttaa ihmisiin, ennen kuin punnitsen numeroita."
+    },
+    {
+      "id": "f3",
+      "text": "Minua häiritsee, kun ihmiset riitelevät, vaikka en olisikaan mukana."
+    },
+    {
+      "id": "f4",
+      "text": "Kiitän usein muita ja yritän pitää tunnelman lämpimänä."
+    },
+    {
+      "id": "f5",
+      "text": "Voin viedä päätöksen eteenpäin, vaikka se järkyttäisi ihmisiä, joista välitän."
+    },
+    {
+      "id": "j1",
+      "text": "Haluan tehdä suunnitelman ennen kuin aloitan tehtävän."
+    },
+    {
+      "id": "j2",
+      "text": "Tunnen oloni epämukavaksi, kun asiat jätetään avoimeksi viime hetkellä."
+    },
+    {
+      "id": "j3",
+      "text": "Teen tehtävälistoja ja enimmäkseen seuraan niitä."
+    },
+    {
+      "id": "j4",
+      "text": "Saan tehtävät valmiiksi ennen määräaikaa, joten mikään ei roiku päälleni."
+    },
+    {
+      "id": "j5",
+      "text": "Pidän vaihtoehtoni avoimina ja päätän myöhemmin."
+    },
+    {
+      "id": "p1",
+      "text": "Sopeudun mieluummin edetessäni kuin noudattaisin kiinteää suunnitelmaa."
+    },
+    {
+      "id": "p2",
+      "text": "Teen joitakin parhaista töistäni lähellä määräaikaa."
+    },
+    {
+      "id": "p3",
+      "text": "Nautin suunnitelmien muuttamisesta viime hetkellä."
+    },
+    {
+      "id": "p4",
+      "text": "Tunnen oloni stressaantuneeksi, kun kaikki on suunniteltu hyvissä ajoin."
+    },
+    {
+      "id": "p5",
+      "text": "Pidän työtilani joustavana enkä siististi järjestettynä."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Vakaa järjestäjä",
+      "tagline": "Luotettava, järjestelmällinen ja hiljaa luotettava.",
+      "summary": "Teet asiat niin kuin lupasit tekeväsi. Luotat tosiasioihin, selkeisiin sääntöihin ja tasaiseen pyrkimykseen, ja ihmiset oppivat nopeasti, että he voivat luottaa sinuun.",
+      "strengths": [
+        "Luotettava – saat päätökseen sen, minkä aloitit",
+        "Järjestetty ja yksityiskohtiin keskittynyt",
+        "Rauhoitu paineen alla, kun suunnitelmat hajoavat"
+      ],
+      "growth": [
+        "Pystyy vastustamaan uusia menetelmiä, vaikka niistä olisi apua",
+        "Saattaa ottaa liikaa harteille delegoinnin sijaan",
+        "Voisit jakaa ajatuksesi avoimemmin muille"
+      ],
+      "work": "Parhaiten pärjäät siellä, missä odotukset ovat selkeät, laatu ratkaisee ja seurantaa arvostetaan.",
+      "relationships": "Osoitat välittämistä teoilla ja uskollisuudella enemmän kuin sanoilla – luotettavuus on tapa, jolla sanot \"välitän\".",
+      "tips": [
+        "Valitse yksi prosessi, jonka voit yksinkertaistaa sen toistamisen sijaan",
+        "Delegoi yksi tehtävä tällä viikolla ja keskity tulokseen",
+        "Sano kerran viikossa ääneen, mitä arvostat ihmisissä"
+      ]
+    },
+    "ISFJ": {
+      "name": "Hiljainen Guardian",
+      "tagline": "Lämmin, huolellinen ja uskollinen.",
+      "summary": "Huomaat, mitä ihmiset tarvitsevat, ja varmistat hiljaa, että se tehdään. Arvostat vakautta, selkeitä odotuksia ja pientä piiriä, johon syvästi luotat.",
+      "strengths": [
+        "Huomaavainen ja huomioiva muiden tarpeet",
+        "Varovainen yksityiskohtien ja sitoumusten kanssa",
+        "Kärsivällinen ja vakaa, kun asiat menevät pieleen"
+      ],
+      "growth": [
+        "On vaikea sanoa ei tai pyytää apua",
+        "Osaa ottaa kritiikin henkilökohtaisesti",
+        "Voi välttää muutoksen, vaikka se auttaisi"
+      ],
+      "work": "Voit menestyä siellä, missä voit tukea ihmisiä tai pitää tärkeät järjestelmät toiminnassa luotettavasti.",
+      "relationships": "Osoitat rakkautta pienillä, johdonmukaisilla hoitotoimilla ja muistat yksityiskohdat, jotka muut unohtavat.",
+      "tips": [
+        "Nimeä yksi asia, jota tarvitset sen sijaan, että toivoisit muiden huomaavan",
+        "Kokeile yhtä pientä uutta lähestymistapaa tässä kuussa arvioimatta sitä aikaisin",
+        "Pyydä apua yhteen tehtävään, jonka tavallisesti hoitaisit yksin"
+      ]
+    },
+    "INFJ": {
+      "name": "Yksityinen idealisti",
+      "tagline": "Oivaltava, periaatteellinen ja hiljaa päättäväinen.",
+      "summary": "Luet ihmiset ja tilanteet nopeasti ja välität merkityksestä, oikeudenmukaisuudesta ja asioiden oikeasta tekemisestä. Jaat syvimmät ajatuksesi vain muutaman kanssa.",
+      "strengths": [
+        "Syvä näkemys ihmisistä ja motiiveista",
+        "Keskittyy pitkän aikavälin merkitykseen ja arvoihin",
+        "Luovaa, omaperäistä ajattelua"
+      ],
+      "growth": [
+        "Voi olla perfektionisti ja palaa hiljaa",
+        "Saattaa pidätellä kritiikkiä, kunnes vetäydyt",
+        "Voi olla vaikea delegoida"
+      ],
+      "work": "Työskentelet parhaiten tärkeiden ongelmien parissa, kun sinulla on autonomiaa ja aikaa ajatella syvällisesti.",
+      "relationships": "Haluat läheisiä, rehellisiä yhteyksiä ja annat paljon, kun luotat johonkin.",
+      "tips": [
+        "Jaa puoliksi muodostunut idea, ennen kuin se tuntuu täydelliseltä",
+        "Aseta yksi selkeä raja tälle viikolle",
+        "Testaa huolta jonkun kanssa, johon luotat sen sijaan, että ratkaisisit sen yksin"
+      ]
+    },
+    "INTJ": {
+      "name": "Itsenäinen arkkitehti",
+      "tagline": "Strateginen, utelias ja itseohjautuva.",
+      "summary": "Ajattelet järjestelmissä ja suunnitelmissa ja haluat ratkaista vaikeita ongelmia omalla tavallasi. Arvostat pätevyyttä ja tuloksia pienten puheiden sijaan.",
+      "strengths": [
+        "Näkee ison kuvan ja polun siihen",
+        "Itsenäinen ja päättäväinen paineen alla",
+        "Monimutkaisten aiheiden nopea oppiminen"
+      ],
+      "growth": [
+        "Voi tuntua tylsältä tai kärsimättömältä",
+        "Saattaa hylätä tunteet meluna",
+        "Voi suunnitella liikaa toimimisen sijaan"
+      ],
+      "work": "Pärjäät parhaiten monimutkaisissa ongelmissa, itsenäisyydessä ja korkeissa standardeissa.",
+      "relationships": "Osoitat huolenpitoa ratkaisemalla ongelmia ja olemalla luotettava; tarvitset tilaa ja kunnioitusta.",
+      "tips": [
+        "Kysy, miten päätös vaikuttaa ihmisille, ennen kuin ilmoitat siitä",
+        "Lähetä karkea versio aikaisemmin kuin tuntuu mukavalta",
+        "Sano yksi kiitollinen asia ääneen joka päivä"
+      ]
+    },
+    "ISTP": {
+      "name": "Käytännön ongelmanratkaisija",
+      "tagline": "Käytännöllinen, rauhallinen ja nopea jalassa.",
+      "summary": "Tykkäät ymmärtää asioiden toimintaa irrottamalla ne ja pysyt rauhallisena, kun jokin menee rikki. Teet mieluummin kuin keskustelet.",
+      "strengths": [
+        "Käytännön ongelmanratkaisua",
+        "Rauhallinen ja kekseliäs kriisissä",
+        "Tekemällä oppii nopeasti"
+      ],
+      "growth": [
+        "Voi menettää kiinnostuksensa, kun haaste on poissa",
+        "Voi välttää pitkän aikavälin suunnitelmia ja sitoumuksia",
+        "Voi vaikuttaa etäiseltä ihmisille, jotka haluavat puhua"
+      ],
+      "work": "Voit menestyä käytännönläheisellä, monipuolisella työllä, jossa voit korjata, rakentaa tai tehdä vianmäärityksen.",
+      "relationships": "Välität toimien ja yhteisten toimien kautta pitkien tunnekeskustelun sijaan.",
+      "tips": [
+        "Kirjoita yksinkertainen kolmen kuukauden tavoite, jotta et ajautuisi",
+        "Kerro jollekulle tärkeälle, mitä arvostat selkein sanoin",
+        "Suorita yksi tehtävä loppuun ennen kuin aloitat jotain uutta"
+      ]
+    },
+    "ISFP": {
+      "name": "Hellävarainen tekijä",
+      "tagline": "Lämmin, tarkkaavainen ja hiljaa luova.",
+      "summary": "Huomaat kauneuden ihmisissä ja hetkissä ja elät omien arvojesi mukaan enemmän kuin kenenkään muun sääntöjen mukaan. Näytät mieluummin välittämistä teoin.",
+      "strengths": [
+        "Herkkä ihmisten tunnelmille ja ympäristölle",
+        "Luova, vahva henkilökohtainen maku",
+        "Mukautuva ja helppo olla lähellä"
+      ],
+      "growth": [
+        "Pystyy välttämään konflikteja, kunnes niitä syntyy",
+        "Voi kamppailla pitkän aikavälin suunnittelun kanssa",
+        "Osaat ottaa työsi kritiikin liian henkilökohtaisesti"
+      ],
+      "work": "Teet parhaasi tukevassa ympäristössä, jossa voit luoda ja nähdä vaikutuksen ihmisiin.",
+      "relationships": "Olet uskollinen ja lempeä, ja huomaat pienet eleet, joita muut kaipaavat.",
+      "tips": [
+        "Esitä pieni huoli ajoissa sen sijaan, että annat sen liukua",
+        "Suunnittele yksi asia, josta välität tässä kuussa ja varaa sille aika",
+        "Pyydä palautetta luonnoksesta valmiin kappaleen sijaan"
+      ]
+    },
+    "INFP": {
+      "name": "Sisämaailman unelmoija",
+      "tagline": "Mielikuvituksellinen, idealistinen ja syvästi välittävä.",
+      "summary": "Sinulla on rikas sisäinen maailma ja vahvat arvot, ja haluat työsi merkitsevän jotain. Olet lempeä muita kohtaan, mutta usein ankara itseäsi kohtaan.",
+      "strengths": [
+        "Luova ja ennakkoluuloton",
+        "Syvästi empaattinen ja hyväksyvä",
+        "Vahvojen henkilökohtaisten arvojen ohjaamana"
+      ],
+      "growth": [
+        "Voi kamppailla epätäydellisen idean viimeistelemiseksi",
+        "Saattaa ottaa kritiikin liian henkilökohtaisesti",
+        "Voi ajatella liikaa pieniä päätöksiä"
+      ],
+      "work": "Viihdyt mielekkäässä, luovassa työssä, jossa on tilaa keskittyä ja tukeva tiimi.",
+      "relationships": "Haluat aitoutta ja syvää yhteyttä ja annat paljon ihmisille, joihin luotat.",
+      "tips": [
+        "Valitse yksi idea ja lähetä pieni versio tällä viikolla",
+        "Kirjoita ylös, mitä sanoisit ystävällesi tilanteessasi",
+        "Sano ei pyynnölle, joka ei vastaa prioriteettejasi"
+      ]
+    },
+    "INTP": {
+      "name": "Utelias analyytikko",
+      "tagline": "Looginen, kekseliäs ja loputtoman utelias.",
+      "summary": "Pidät siitä, että ymmärrät, miksi asiat toimivat, ja tutkit ideoita perusteellisesti. Olet parhaimmillasi avoimissa ongelmissa ja rutiineihin kyllästynyt.",
+      "strengths": [
+        "Terävä analyyttinen ajattelu",
+        "Alkuperäisiä ideoita ja tervettä skeptisyyttä",
+        "Itsenäinen oppija"
+      ],
+      "growth": [
+        "Voi ajatella liikaa ja lykätä toimia",
+        "Saattaa näkyä irrallisena",
+        "Voi menettää määräaikojen ja järjestelmänvalvojan huomion"
+      ],
+      "work": "Pärjäät parhaiten monimutkaisissa, avoimissa ongelmissa ja vapauden tutkia niitä.",
+      "relationships": "Osoitat huolenpitoa jakamalla ideoita ja kunnioittamalla itsenäisyyttä; muista myös ilmaista tunteita.",
+      "tips": [
+        "Aseta seuraavalle ideallesi määräaika ja karkea ensimmäinen versio",
+        "Kysy joltakin, kuinka hänen päivänsä meni ja kuuntele",
+        "Automatisoi tai ajoita järjestelmänvalvoja, jonka unohdat aina"
+      ]
+    },
+    "ESTP": {
+      "name": "Nopeasti liikkuva tekijä",
+      "tagline": "Energinen, suora ja toiminnan ensimmäinen.",
+      "summary": "Toimit ensin ja sopeudut edetessäsi, ja olet hyvä lukemaan huonetta ja tarttumaan mahdollisuuksiin. Kyllästyt pitkiin kokouksiin ja teoriaan.",
+      "strengths": [
+        "Päättäväinen ja nopea toiminta",
+        "Rauhallinen nopeasti muuttuvissa tilanteissa",
+        "Vakuuttava ja helppo puhua"
+      ],
+      "growth": [
+        "Voi kiirehtiä yksityiskohtien ja pitkän aikavälin seurausten ohi",
+        "Saattaa tulla levottomaksi rutiinien kanssa",
+        "Voi olla kärsimätön hitaampien ihmisten kanssa"
+      ],
+      "work": "Viihdyt siellä, missä on toimintaa, vaihtelua ja välitöntä palautetta.",
+      "relationships": "Olet hauska, antelias ja valmis kaikkeen; hidasta myös syvempiä keskusteluja varten.",
+      "tips": [
+        "Pysähdy päiväksi ennen suuria impulsiivisia päätöksiä",
+        "Tee yksi aloittamasi asia loppuun ennen kuin siirryt seuraavaan",
+        "Kysy hiljaisemmalta ihmiseltä, mitä hän ajattelee ennen päätöksen tekemistä"
+      ]
+    },
+    "ESFP": {
+      "name": "Kirkas kipinä",
+      "tagline": "Spontaani, lämmin ja elää hetkessä.",
+      "summary": "Tuot energiaa ja lämpöä huoneeseen ja autat ihmisiä tuntemaan olonsa kotoisaksi. Parhaiten opit kokeilemalla asioita ja pidät kokemuksista teorioiden sijaan.",
+      "strengths": [
+        "Innostunut ja kannustava",
+        "Käytännössä hyödyllinen ympärilläsi oleville ihmisille",
+        "Sopeutuu nopeasti muutoksiin"
+      ],
+      "growth": [
+        "Voi välttää konflikteja säilyttääkseen rauhan",
+        "Voi kamppailla pitkän aikavälin suunnittelun kanssa",
+        "Voit antaa liikaa aikaasi muille"
+      ],
+      "work": "Parhaiten pärjäät ihmisläheisessä, aktiivisessa työssä, jossa näet tulokset heti.",
+      "relationships": "Olet hellä ja läsnä – saat tavallisista päivistä hyvän mielen.",
+      "tips": [
+        "Säästä tai suunnittele yksi asia, jonka todella haluat",
+        "Ota esille pieni ongelma, kun se on vielä pieni",
+        "Pidä yksi tunti viikossa vain itsellesi"
+      ]
+    },
+    "ENFP": {
+      "name": "Idean aloittaja",
+      "tagline": "Utelias, lämmin ja täynnä mahdollisuuksia.",
+      "summary": "Näet kuvioita ja potentiaalia kaikkialla, ja tuot kipinän ihmisiin ja projekteihin. Rakastat asioiden aloittamista ja tarvitset apua niiden viimeistelemiseen.",
+      "strengths": [
+        "Luova ja jatkuvasti utelias",
+        "Lämmin ja nopea yhteydenpito ihmisten kanssa",
+        "Näkee mahdollisuudet, joita muut kaipaavat"
+      ],
+      "growth": [
+        "Voit aloittaa enemmän kuin lopettaa",
+        "Saattaa ottaa vastoinkäymisiä henkilökohtaisesti",
+        "Voi menettää kiinnostuksen, kun uutuus hiipuu"
+      ],
+      "work": "Kukoilet monipuolisuudella, ihmisillä ja luovalla ongelmanratkaisulla; rutiini tyhjentää sinut nopeasti.",
+      "relationships": "Haluat syvän, aidon yhteyden ja olet hellä ja tarkkaavainen – jätä tilaa myös omille tarpeillesi.",
+      "tips": [
+        "Pidä enintään kaksi aktiivista projektia kerrallaan",
+        "Tee yksi pieni asia loppuun ennen kuin aloitat seuraavan",
+        "Varaa 20 minuuttia viikossa tarkistaaksesi, mikä on tärkeää"
+      ]
+    },
+    "ENTP": {
+      "name": "Terävä väittelijä",
+      "tagline": "Kekseliäs, älykäs ja rakastaa haasteita.",
+      "summary": "Nautit ideoiden testaamisesta, molempien osapuolten väittelemisestä ja älykkäämpien tapojen löytämisestä. Huomaat ongelmat nopeasti ja nautit ajattelupelistä.",
+      "strengths": [
+        "Nopea, omaperäinen ajattelija",
+        "Luottavainen keskusteluihin ja aivoriihiin",
+        "Hyvä havaitsemaan puutteita suunnitelmissa"
+      ],
+      "growth": [
+        "Voi väittää voiton puolesta",
+        "Projektit voivat hylätä, kun ne rutiini tulevat",
+        "Voi tulla tunteeton"
+      ],
+      "work": "Viihdyt siellä, missä on haastetta, muutosta ja tilaa kokeilla.",
+      "relationships": "Näytät sitoutumista keskustelun kautta; tarvitset ihmisiä, jotka voivat työntää takaisin ja nauraa sille.",
+      "tips": [
+        "Kysy \"onko tästä nyt hyötyä?\" ennen kuin esität kritiikin",
+        "Vie yksi idea loppuun asti",
+        "Tarkista, kuinka äänesi osuu hiljaisempien ihmisten pariin"
+      ]
+    },
+    "ESTJ": {
+      "name": "Vastaanottopäällikkö",
+      "tagline": "Organisoitu, suora ja saa asiat tehtyä.",
+      "summary": "Pidät selkeistä tavoitteista, selkeistä rooleista ja päätöksistä, jotka vievät asioita eteenpäin. Olet luotettava etkä pelkää johtaa, kun muut epäröivät.",
+      "strengths": [
+        "Järjestäytynyt ja päättäväinen",
+        "Vahva vastuuntunto",
+        "Hyvä asettamaan standardeja ja täyttämään ne"
+      ],
+      "growth": [
+        "Voi olla joustamaton \"oikean tavan\" suhteen",
+        "Saattaa unohtaa kysyä, mitä ihmiset ajattelevat muutoksista",
+        "Voi ottaa liikaa kontrollia"
+      ],
+      "work": "Parhaiten pärjäät siellä, missä on selkeät tavoitteet, auktoriteetti ja mitattavissa olevat tulokset.",
+      "relationships": "Osoitat huolenpitoa näyttämällä ja järjestämällä asiat; joskus ihmiset haluavat kuunnella, eivät ratkaisuja.",
+      "tips": [
+        "Kysy yksi vaihtoehto ennen päätöksen tekemistä",
+        "Kuuntele tunteita ja tosiasioita erimielisyydessä",
+        "Delegoi yksi tehtävä kokonaan ja älä tarkista jokaista yksityiskohtaa"
+      ]
+    },
+    "ESFJ": {
+      "name": "Lämmin isäntä",
+      "tagline": "Välittävä, seurallinen ja luotettava.",
+      "summary": "Olet virittynyt muihin ihmisiin, nautit hyödyllisyydestä ja pidät suunnitelmista, jotka pitävät kaikki tyytyväisinä. Arvostat kuulumista ja harmoniaa.",
+      "strengths": [
+        "Lämmin, vieraanvarainen ja helppo luottaa",
+        "Järjestetty ja luotettava",
+        "Hyvä tuomaan ihmisiä yhteen"
+      ],
+      "growth": [
+        "Saattaa välittää liikaa siitä, mitä muut ajattelevat",
+        "Voi välttää konflikteja, kunnes se sattuu",
+        "Voi sitoutua liikaa auttamaan muita"
+      ],
+      "work": "Pärjäät hyvin ihmisten edessä, järjestäytyneissä ympäristöissä, joissa huolenpitoasi arvostetaan.",
+      "relationships": "Olet antelias ja huomaavainen, ja usein se, joka pitää yhteyttä kaikkiin.",
+      "tips": [
+        "Sano ei yhdelle pyynnölle viikossa suojellaksesi aikaasi",
+        "Kysy mitä haluat ennen kuin kysyt mitä muut ajattelevat",
+        "Anna jonkun auttaa sinua vaihteeksi"
+      ]
+    },
+    "ENFJ": {
+      "name": "Kannustava opas",
+      "tagline": "Lämmin, ajettu ja ihmiskeskeinen.",
+      "summary": "Huomaat ihmisten potentiaalin ja pyrit luonnollisesti ohjaamaan ja rohkaisemaan heitä. Välität harmoniasta ja yhdessä tekemisestä.",
+      "strengths": [
+        "Empaattinen ja inspiroiva",
+        "Luonnollinen ihmisten ja suunnitelmien järjestäjä",
+        "Hyvä antaa palautetta, joka auttaa"
+      ],
+      "growth": [
+        "Saatat ottaa muiden ihmisten ongelmat omaksesi",
+        "Saattaa loukkaantua kritiikistä tai konfliktista",
+        "Voi välttää päätöksiä, jotka pettävät ihmisiä"
+      ],
+      "work": "Viihdyt siellä, missä kasvatat ihmisiä ja siirrät tiimiä kohti jotain merkityksellistä.",
+      "relationships": "Annat avokätisesti ja haluat syvää uskollisuutta; anna muidenkin ilmestyä sinulle.",
+      "tips": [
+        "Tarkista oma energiasi ennen kuin korjaat jonkun muun",
+        "Sano vaikea asia ystävällisesti sen sijaan, että lykkäät sitä",
+        "Ota apua vastaan tuntematta olevasi velkaa takaisin"
+      ]
+    },
+    "ENTJ": {
+      "name": "Ratkaiseva johtaja",
+      "tagline": "Rohkea, strateginen ja tavoitteellinen.",
+      "summary": "Näet, mitä pitää tapahtua, ja haluat saada muut liikkumaan kanssasi. Olet itsevarma päätöksissä ja kärsimätön hukkaan heitetyn ajan suhteen.",
+      "strengths": [
+        "Strateginen ja päättäväinen",
+        "Luottavainen paineen alla",
+        "Hyvä muuttaa suunnitelmat tuloksiksi"
+      ],
+      "growth": [
+        "Voi tuntua hallitsevalta",
+        "Saattaa jättää huomiotta tunteet ja työuupumus – sinun ja muiden",
+        "Voi olla kärsimätön hitaampien prosessien kanssa"
+      ],
+      "work": "Teet parhaiten siellä, missä voit johtaa, asetat kunnianhimoisia tavoitteita ja sinua mitataan tuloksissa.",
+      "relationships": "Osoitat huolenpitoa ottamalla vastuun ja ratkaisemalla asioita; Jätä tilaa keskusteluille, joissa ei ole kyse tuloksista.",
+      "tips": [
+        "Kysy \"mitä minä kaipaan?\" ennen kuin jatkat suunnitelmaasi",
+        "Ajoita seisokkeja, joita et peruuta",
+        "Anna palautetta keskittyen henkilön kasvuun, ei hänen virheensä"
+      ]
+    }
+  }
+}

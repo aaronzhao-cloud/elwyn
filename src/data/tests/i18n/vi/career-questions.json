@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Tôi là sinh mệnh của bữa tiệc."
+    },
+    {
+      "id": "a1",
+      "text": "Tôi cảm thấy ít quan tâm đến người khác."
+    },
+    {
+      "id": "c1",
+      "text": "Tôi luôn sẵn sàng."
+    },
+    {
+      "id": "n1",
+      "text": "Tôi dễ bị căng thẳng."
+    },
+    {
+      "id": "o1",
+      "text": "Tôi có vốn từ vựng phong phú."
+    },
+    {
+      "id": "e2",
+      "text": "Tôi không nói nhiều."
+    },
+    {
+      "id": "a2",
+      "text": "Tôi quan tâm đến mọi người."
+    },
+    {
+      "id": "c2",
+      "text": "Tôi để lại đồ đạc của mình xung quanh."
+    },
+    {
+      "id": "n2",
+      "text": "Tôi cảm thấy thư giãn hầu hết thời gian."
+    },
+    {
+      "id": "o2",
+      "text": "Tôi gặp khó khăn trong việc hiểu những ý tưởng trừu tượng."
+    },
+    {
+      "id": "e3",
+      "text": "Tôi cảm thấy thoải mái khi ở cạnh mọi người."
+    },
+    {
+      "id": "a3",
+      "text": "Tôi xúc phạm mọi người."
+    },
+    {
+      "id": "c3",
+      "text": "Tôi chú ý đến chi tiết."
+    },
+    {
+      "id": "n3",
+      "text": "Tôi lo lắng về mọi thứ."
+    },
+    {
+      "id": "o3",
+      "text": "Tôi có một trí tưởng tượng sống động."
+    },
+    {
+      "id": "e4",
+      "text": "Tôi giữ ở chế độ nền."
+    },
+    {
+      "id": "a4",
+      "text": "Tôi đồng cảm với cảm xúc của người khác."
+    },
+    {
+      "id": "c4",
+      "text": "Tôi làm mọi thứ rối tung lên."
+    },
+    {
+      "id": "n4",
+      "text": "Tôi hiếm khi cảm thấy buồn."
+    },
+    {
+      "id": "o4",
+      "text": "Tôi không quan tâm đến những ý tưởng trừu tượng."
+    },
+    {
+      "id": "e5",
+      "text": "Tôi bắt đầu cuộc trò chuyện."
+    },
+    {
+      "id": "a5",
+      "text": "Tôi không quan tâm đến vấn đề của người khác."
+    },
+    {
+      "id": "c5",
+      "text": "Tôi hoàn thành công việc ngay lập tức."
+    },
+    {
+      "id": "n5",
+      "text": "Tôi dễ bị bối rối."
+    },
+    {
+      "id": "o5",
+      "text": "Tôi có những ý tưởng tuyệt vời."
+    },
+    {
+      "id": "e6",
+      "text": "Tôi có rất ít điều để nói."
+    },
+    {
+      "id": "a6",
+      "text": "Tôi có một trái tim mềm mại."
+    },
+    {
+      "id": "c6",
+      "text": "Tôi thường quên đặt mọi thứ vào đúng vị trí của chúng."
+    },
+    {
+      "id": "n6",
+      "text": "Tôi dễ buồn bã."
+    },
+    {
+      "id": "o6",
+      "text": "Tôi không có trí tưởng tượng tốt."
+    },
+    {
+      "id": "e7",
+      "text": "Tôi nói chuyện với rất nhiều người khác nhau tại các bữa tiệc."
+    },
+    {
+      "id": "a7",
+      "text": "Tôi không thực sự quan tâm đến người khác."
+    },
+    {
+      "id": "c7",
+      "text": "Tôi thích trật tự."
+    },
+    {
+      "id": "n7",
+      "text": "Tôi thay đổi tâm trạng rất nhiều."
+    },
+    {
+      "id": "o7",
+      "text": "Tôi nhanh chóng hiểu mọi thứ."
+    },
+    {
+      "id": "e8",
+      "text": "Tôi không thích thu hút sự chú ý vào bản thân mình."
+    },
+    {
+      "id": "a8",
+      "text": "Tôi dành thời gian cho người khác."
+    },
+    {
+      "id": "c8",
+      "text": "Tôi trốn tránh nhiệm vụ của mình."
+    },
+    {
+      "id": "n8",
+      "text": "Tôi thường xuyên thay đổi tâm trạng."
+    },
+    {
+      "id": "o8",
+      "text": "Tôi dùng từ khó."
+    },
+    {
+      "id": "e9",
+      "text": "Tôi không ngại việc trở thành trung tâm của sự chú ý."
+    },
+    {
+      "id": "a9",
+      "text": "Tôi cảm nhận được cảm xúc của người khác."
+    },
+    {
+      "id": "c9",
+      "text": "Tôi làm theo một lịch trình."
+    },
+    {
+      "id": "n9",
+      "text": "Tôi dễ bị kích thích."
+    },
+    {
+      "id": "o9",
+      "text": "Tôi dành thời gian để suy ngẫm về mọi thứ."
+    },
+    {
+      "id": "e10",
+      "text": "Tôi im lặng khi ở cạnh người lạ."
+    },
+    {
+      "id": "a10",
+      "text": "Tôi làm cho mọi người cảm thấy thoải mái."
+    },
+    {
+      "id": "c10",
+      "text": "Tôi đang chính xác trong công việc của tôi."
+    },
+    {
+      "id": "n10",
+      "text": "Tôi thường cảm thấy xanh xao."
+    },
+    {
+      "id": "o10",
+      "text": "Tôi tràn đầy ý tưởng."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Tôi thích làm việc bằng đôi tay của mình để xây dựng hoặc sửa chữa mọi thứ."
+    },
+    {
+      "id": "ir2",
+      "text": "Tôi thích ở ngoài trời hoặc di chuyển xung quanh hơn là ngồi ở bàn làm việc."
+    },
+    {
+      "id": "ir3",
+      "text": "Tôi thích vận hành máy móc, công cụ hoặc thiết bị."
+    },
+    {
+      "id": "ir4",
+      "text": "Tôi thích những nhiệm vụ mà tôi có thể nhìn thấy kết quả cụ thể ở cuối."
+    },
+    {
+      "id": "ir5",
+      "text": "Tôi thích tìm hiểu cách thức hoạt động của những thứ cơ khí hoặc kỹ thuật."
+    },
+    {
+      "id": "ir6",
+      "text": "Tôi thà ngồi vào bàn làm việc còn hơn làm việc với các dụng cụ hoặc vật liệu."
+    },
+    {
+      "id": "ii1",
+      "text": "Tôi thích đào sâu vào một vấn đề cho đến khi tôi hiểu được nguyên nhân gốc rễ."
+    },
+    {
+      "id": "ii2",
+      "text": "Tôi thích phân tích dữ liệu hoặc bằng chứng để tìm ra mô hình."
+    },
+    {
+      "id": "ii3",
+      "text": "Tôi thích đọc hoặc nghiên cứu sâu các chủ đề."
+    },
+    {
+      "id": "ii4",
+      "text": "Tôi thích hỏi tại sao và thử nghiệm những lời giải thích."
+    },
+    {
+      "id": "ii5",
+      "text": "Tôi rất thích thiết kế các thí nghiệm hoặc nghiên cứu."
+    },
+    {
+      "id": "ii6",
+      "text": "Tôi không muốn dành thời gian phân tích lý do tại sao điều gì đó lại xảy ra, miễn là nó có tác dụng."
+    },
+    {
+      "id": "ia1",
+      "text": "Tôi thích vẽ, viết, thiết kế hoặc chế tạo mọi thứ."
+    },
+    {
+      "id": "ia2",
+      "text": "Tôi thích nghĩ ra những ý tưởng độc đáo và cách thể hiện chúng."
+    },
+    {
+      "id": "ia3",
+      "text": "Tôi thích tạo ra hình ảnh, câu chuyện hoặc âm nhạc."
+    },
+    {
+      "id": "ia4",
+      "text": "Tôi thích những nhiệm vụ có kết thúc mở hơn, nơi tôi có thể ứng biến."
+    },
+    {
+      "id": "ia5",
+      "text": "Tôi nhận thấy vẻ đẹp và thiết kế trong những vật dụng hàng ngày."
+    },
+    {
+      "id": "ia6",
+      "text": "Tôi thích những thói quen rõ ràng hơn là những nhiệm vụ sáng tạo có kết thúc mở."
+    },
+    {
+      "id": "is1",
+      "text": "Tôi thích giúp đỡ mọi người học hỏi hoặc giải quyết vấn đề."
+    },
+    {
+      "id": "is2",
+      "text": "Tôi thích lắng nghe mọi người và ủng hộ họ."
+    },
+    {
+      "id": "is3",
+      "text": "Tôi thích giảng dạy, huấn luyện hoặc cố vấn cho người khác."
+    },
+    {
+      "id": "is4",
+      "text": "Tôi cảm thấy vui khi có thể làm một ngày của ai đó tốt hơn."
+    },
+    {
+      "id": "is5",
+      "text": "Tôi thích công việc mà tôi tương tác với mọi người hầu hết thời gian trong ngày."
+    },
+    {
+      "id": "is6",
+      "text": "Tôi thích làm việc một mình hơn là giúp đỡ mọi người cả ngày."
+    },
+    {
+      "id": "ie1",
+      "text": "Tôi thích thuyết phục mọi người và đưa ra ý tưởng."
+    },
+    {
+      "id": "ie2",
+      "text": "Tôi thích dẫn dắt một đội hướng tới một mục tiêu."
+    },
+    {
+      "id": "ie3",
+      "text": "Tôi thích bắt đầu một công việc kinh doanh hoặc một dự án kinh doanh mới."
+    },
+    {
+      "id": "ie4",
+      "text": "Tôi cảm thấy thoải mái khi chịu trách nhiệm trong một nhóm."
+    },
+    {
+      "id": "ie5",
+      "text": "Tôi thích đàm phán và chốt giao dịch."
+    },
+    {
+      "id": "ie6",
+      "text": "Tôi thà làm theo kế hoạch hơn là lãnh đạo hay thuyết phục người khác."
+    },
+    {
+      "id": "ic1",
+      "text": "Tôi thích sắp xếp thông tin, tập tin và lịch trình."
+    },
+    {
+      "id": "ic2",
+      "text": "Tôi thích tuân theo các quy trình và danh sách kiểm tra rõ ràng."
+    },
+    {
+      "id": "ic3",
+      "text": "Tôi giỏi giữ hồ sơ hoặc bảng tính chính xác."
+    },
+    {
+      "id": "ic4",
+      "text": "Tôi thích làm việc với các quy tắc rõ ràng và các bước có thể dự đoán được."
+    },
+    {
+      "id": "ic5",
+      "text": "Tôi thích kiểm tra chi tiết để đảm bảo không bỏ sót điều gì."
+    },
+    {
+      "id": "ic6",
+      "text": "Tôi không thích sắp xếp hồ sơ, lịch trình hoặc hồ sơ."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Nhiệm vụ nào bạn thích nhất trong một ngày làm việc điển hình?",
+      "options": [
+        {
+          "text": "Sửa chữa một hệ thống bị hỏng hoặc xây dựng một cái gì đó hoạt động được"
+        },
+        {
+          "text": "Đi sâu vào dữ liệu để tìm mẫu"
+        },
+        {
+          "text": "Thiết kế một cái gì đó nguyên bản, như giao diện hoặc hình ảnh"
+        },
+        {
+          "text": "Giúp ai đó hiểu và giải quyết vấn đề"
+        },
+        {
+          "text": "Đưa ra ý tưởng hoặc dẫn dắt một dự án"
+        },
+        {
+          "text": "Sắp xếp thông tin thành các bước và danh sách kiểm tra rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Kết quả nào khiến bạn cảm thấy tự hào nhất trong công việc?",
+      "options": [
+        {
+          "text": "Một vấn đề khó khăn đã được giải quyết"
+        },
+        {
+          "text": "Một cái gì đó mọi người thấy đẹp hoặc thú vị"
+        },
+        {
+          "text": "Người mà tôi đã giúp phát triển hoặc thành công"
+        },
+        {
+          "text": "Một giao dịch đã kết thúc hoặc một quyết định đã thắng"
+        },
+        {
+          "text": "Một dự án được bàn giao đúng thời hạn và không có kết thúc lỏng lẻo"
+        },
+        {
+          "text": "Thứ gì đó hoạt động trơn tru, được xây dựng bằng chính đôi tay của tôi"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Trong một nhóm, bạn thường đảm nhận vai trò nào?",
+      "options": [
+        {
+          "text": "Chuyên gia đi sâu vào phần khó"
+        },
+        {
+          "text": "Người lập kế hoạch luôn giữ mọi thứ đi đúng hướng"
+        },
+        {
+          "text": "Người thuyết phục đẩy các quyết định về phía trước"
+        },
+        {
+          "text": "Người lắng nghe giúp mọi người kết nối"
+        },
+        {
+          "text": "Người có ý tưởng mang đến góc nhìn mới mẻ"
+        },
+        {
+          "text": "Người thực hiện công việc thực tế"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Bạn thích làm việc ở môi trường nào hơn?",
+      "options": [
+        {
+          "text": "Một không gian yên tĩnh nơi tôi có thể tập trung trong thời gian dài"
+        },
+        {
+          "text": "Cài đặt thực hành với các công cụ và hệ thống"
+        },
+        {
+          "text": "Studio nơi ý tưởng được định hình một cách trực quan"
+        },
+        {
+          "text": "Một nhóm nơi tôi nói chuyện với mọi người cả ngày"
+        },
+        {
+          "text": "Một nơi có nhịp độ nhanh với các mục tiêu và sự cạnh tranh"
+        },
+        {
+          "text": "Một nơi có cấu trúc với các quy tắc và lịch trình rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Bạn thích hình thức học tập nào nhất?",
+      "options": [
+        {
+          "text": "Đi sâu vào một chủ đề kỹ thuật"
+        },
+        {
+          "text": "Thực hành một kỹ năng thực tế cho đến khi tôi thành thạo nó"
+        },
+        {
+          "text": "Khám phá ý tưởng sáng tạo và thiết kế"
+        },
+        {
+          "text": "Hiểu con người và điều gì khiến họ chú ý"
+        },
+        {
+          "text": "Dẫn dắt cuộc thảo luận và thuyết phục người khác"
+        },
+        {
+          "text": "Nắm vững các quy trình rõ ràng, đáng tin cậy"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Bạn sẽ đánh đổi mức lương cao hơn để lấy kết quả công việc nào?",
+      "options": [
+        {
+          "text": "Giải quyết các vấn đề khó khăn"
+        },
+        {
+          "text": "Xây dựng một cái gì đó hữu hình"
+        },
+        {
+          "text": "Tự do sáng tạo"
+        },
+        {
+          "text": "Giúp đỡ mọi người"
+        },
+        {
+          "text": "Ảnh hưởng và sự công nhận"
+        },
+        {
+          "text": "Sự ổn định và trật tự"
+        }
+      ]
+    }
+  ]
+}

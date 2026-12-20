@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Samokontrola vyhoření a stresu",
+  "navTitle": "Kontrola vyhoření",
+  "tagline": "Podívejte se, zda vás pracovní stres začíná unavovat",
+  "metaDescription": "Zdarma 24-otázkové vyhoření a stresová sebekontrola. Podívejte se zdarma na svou úroveň rizika a poté odemkněte praktické kroky k obnově a rady ohledně hranic za 6,90 $.",
+  "resultLabel": "Vaše úroveň rizika vyhoření",
+  "resultMeta": "Na základě vyčerpání, odpoutanosti a pocitu úspěchu",
+  "barsTitle": "Vaše tři skóre",
+  "disclaimer": "Jedná se o sebekontrolu, nikoli o lékařskou nebo psychologickou diagnózu. Pokud se cítíte trvale beznadějně, nedokážete se vyrovnat nebo máte myšlenky na sebepoškozování, kontaktujte ihned lékaře, kvalifikovaného odborníka na duševní zdraví nebo místní pohotovostní službu.",
+  "locked": [
+    "Která oblast vás vyčerpává: únava, odloučení nebo ztracená sebedůvěra",
+    "Co znamenají vaše skóre v jednoduché angličtině",
+    "Malé kroky na zotavení můžete začít tento týden",
+    "Jak nastavit hranice bez pálení mostů",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Pocit únavy je normální. Cítíte se unavení, vypnutí a jakoby na ničem, co děláte, nezáleží – celé týdny – je známkou toho, že se váš stres nezbavuje. Tato sebekontrola s 24 otázkami se zaměřuje na tři příznaky: vyčerpání, odpoutanost a nižší pocit úspěchu.",
+    "Vaše míra rizika je zdarma. Odemkněte úplného průvodce za 6,90 $, abyste získali jasnou představu o tom, která oblast vyžaduje pozornost jako první, a praktické kroky k obnovení."
+  ],
+  "highlights": [
+    "Vyčerpání – pocit vyčerpání a běhu naprázdno",
+    "Odpoutanost – rostoucí cynismus, odpojení nebo pohyb",
+    "Nízký pocit úspěchu – pochybování o své práci a pokroku",
+    "Úroveň rizika v otevřeném jazyce: nízká, střední nebo vysoká"
+  ],
+  "faq": [
+    {
+      "q": "Je to lékařská nebo psychologická diagnóza?",
+      "a": "Ne. Je to samokontrola pouze pro reflexi. Pokud máte potíže, kontaktujte lékaře nebo odborníka na duševní zdraví."
+    },
+    {
+      "q": "Je to založeno na stupnici vyhoření chráněné autorským právem?",
+      "a": "Ne. Všechna prohlášení jsou naše vlastní a napsaná pro tuto vlastní kontrolu. Tyto tři oblasti – vyčerpání, odloučení a dosažení – jsou běžně diskutovanými dimenzemi syndromu vyhoření."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše celková úroveň rizika a tři skóre. Placené (6,90 $, jednorázově): úplný průvodce s tím, co znamenají vaše skóre, a praktickými kroky obnovy."
+    },
+    {
+      "q": "Je vysoké skóre důvodem k panice?",
+      "a": "Ne. Je to výzva, abyste svůj stres brali vážně a provedli změny – často s podporou lidí kolem vás nebo profesionála."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Vyčerpání"
+    },
+    {
+      "key": "detachment",
+      "name": "Oddělení"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Ztracené sebevědomí"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Když skončím v práci, cítím se emocionálně vyčerpaný."
+    },
+    {
+      "id": "x2",
+      "text": "Budím se unavený i po probdělé noci."
+    },
+    {
+      "id": "x3",
+      "text": "Během volna je pro mě těžké získat zpět energii."
+    },
+    {
+      "id": "x4",
+      "text": "Cítím se vyčerpaný ještě před začátkem pracovního dne."
+    },
+    {
+      "id": "x5",
+      "text": "Malé úkoly jsou mnohem těžší než dříve."
+    },
+    {
+      "id": "x6",
+      "text": "Často se ke konci týdne cítím fyzicky vyčerpaný."
+    },
+    {
+      "id": "x7",
+      "text": "Mám méně trpělivosti s lidmi než dříve."
+    },
+    {
+      "id": "x8",
+      "text": "Mám pocit, že většinu dní běžím naprázdno."
+    },
+    {
+      "id": "d1",
+      "text": "Stal jsem se cyničtějším vůči své práci."
+    },
+    {
+      "id": "d2",
+      "text": "Na výsledku mé práce mi záleží méně než dříve."
+    },
+    {
+      "id": "d3",
+      "text": "Zjišťuji, že procházím pohyby."
+    },
+    {
+      "id": "d4",
+      "text": "Pochybuji, že moje práce má nějaký význam."
+    },
+    {
+      "id": "d5",
+      "text": "Vyhýbám se myšlenkám na práci, jak jen to jde."
+    },
+    {
+      "id": "d6",
+      "text": "Cítím se odpojený od lidí, se kterými pracuji."
+    },
+    {
+      "id": "d7",
+      "text": "Je pro mě těžké se o své úkoly zajímat."
+    },
+    {
+      "id": "d8",
+      "text": "Dělám minimum a vypínám, jakmile to jde."
+    },
+    {
+      "id": "i1",
+      "text": "Mám pocit, že nedělám nic smysluplného."
+    },
+    {
+      "id": "i2",
+      "text": "Bojuji, abych viděl svůj vlastní pokrok nebo úspěchy."
+    },
+    {
+      "id": "i3",
+      "text": "Cítím se neefektivní při řešení problémů, kterým čelím v práci."
+    },
+    {
+      "id": "i4",
+      "text": "Pochybuji o své schopnosti dělat svou práci dobře."
+    },
+    {
+      "id": "i5",
+      "text": "Mám pocit, že jsem ztratil důvěru v dovednosti, které jsem kdysi měl."
+    },
+    {
+      "id": "i6",
+      "text": "Cítím, že nic, co udělám, nezmění."
+    },
+    {
+      "id": "i7",
+      "text": "Problémy v práci zvládám hůř než dřív."
+    },
+    {
+      "id": "i8",
+      "text": "Cítím se zklamaný z toho, čeho jsem dosáhl."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Vyvážený",
+      "tagline": "Vaše úrovně stresu vypadají právě teď zvládnutelné.",
+      "summary": "Máte unavené dny jako každý, ale zotavujete se a stále se cítíte spojeni s tím, co děláte. Vaše riziko vyhoření se v tuto chvíli zdá nízké.",
+      "strengths": [
+        "Během volna se dobře zotavujete",
+        "Ve své práci stále nacházíte smysl",
+        "Máte energii na věci mimo práci"
+      ],
+      "growth": [
+        "Chraňte si návyky, které vás udržují stabilní",
+        "Sledujte první známky během rušných období",
+        "Obraťte se na kolegy, kteří se zdají být roztaženější než vy"
+      ],
+      "work": "Udržujte hranice svého času a pokračujte v tom, co funguje – spánek, cvičení, přestávky a skutečné volno.",
+      "tips": [
+        "Chraňte jeden NO-pracovní večer v týdnu",
+        "Zarezervujte si svou další skutečnou přestávku již nyní",
+        "Zeptejte se jednoho kolegy, jak se jim skutečně daří"
+      ]
+    },
+    "moderate": {
+      "name": "Napjatý",
+      "tagline": "Stres se začíná projevovat – jednejte dříve, než se stane normálním.",
+      "summary": "Jste častěji unavení a práce vám může připadat těžší nebo méně smysluplná než dříve. To je bod, kde mají malé změny největší efekt.",
+      "strengths": [
+        "Pořád si všimnete, že něco není v pořádku",
+        "Máte oblasti svého života, které vás stále dobíjejí",
+        "Můžete to zvrátit několika cílenými změnami"
+      ],
+      "growth": [
+        "Nečekejte na dovolenou, abyste to napravili",
+        "Najděte největší odtok a nastavte kolem něj jednu hranici",
+        "Promluvte si s někým, komu důvěřujete, o tom, jak se cítíte"
+      ],
+      "work": "Podívejte se na svůj týden: které úkoly, lidé nebo hodiny vás nejvíce vyčerpávají? Odřízněte, delegujte nebo znovu vyjednajte jednu z nich a chraňte skutečnou přestávku na oběd.",
+      "tips": [
+        "Vyberte jednu pracovní hranici a udržujte ji po dobu dvou týdnů",
+        "Pohybujte se nebo choďte 20 minut denně",
+        "Řekněte příteli nebo manažerovi jednu upřímnou větu o tom, jak se cítíte"
+      ]
+    },
+    "high": {
+      "name": "Běží na prázdné",
+      "tagline": "Vykazujete silné známky vyhoření – berte to prosím vážně.",
+      "summary": "Silně se u vás projevuje vyčerpání, odpoutanost nebo ztracená sebedůvěra. Toto není charakterová vada nebo známka toho, že jste slabí – to se stane, když stres trvá příliš dlouho bez dostatečného zotavení.",
+      "strengths": [
+        "Odpověděl jsi upřímně – to chce odvahu",
+        "Už jste si všimli, co je špatně",
+        "To se může zlepšit podporou a skutečnými změnami"
+      ],
+      "growth": [
+        "Nesnažte se to opravit sami nebo silnějším tlakem",
+        "Promluvte si tento týden s lékařem, odborníkem na duševní zdraví nebo důvěryhodnou osobou",
+        "Snižte nároky tam, kde můžete: volno, méně závazků, žádost o pomoc"
+      ],
+      "work": "Vyhoření se nevyřeší silou vůle. Udělejte si volno, pokud můžete, promluvte si se svým manažerem nebo HR o pracovní zátěži a vyhledejte odbornou podporu.",
+      "tips": [
+        "Objednejte se tento týden k lékaři nebo do poradny",
+        "Řekněte jedné osobě, které důvěřujete, jak se skutečně máte",
+        "Zrušte jeden závazek ze svého týdne – dnes"
+      ]
+    }
+  }
+}

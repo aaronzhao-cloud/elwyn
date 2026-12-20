@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Tes Penyesuaian Luar Negeri",
+  "navTitle": "Penyesuaian Luar Negeri",
+  "tagline": "Lihat seberapa baik Anda beradaptasi dengan kehidupan di luar negeri",
+  "metaDescription": "Tes penyesuaian luar negeri 30 pertanyaan gratis untuk pelajar, ekspatriat, dan imigran baru. Periksa kesesuaian sosial, praktis, dan emosional Anda, lalu dapatkan saran seharga $7,90.",
+  "resultLabel": "Tingkat penyesuaian Anda",
+  "resultMeta": "Berdasarkan rasa memiliki, kepercayaan diri sehari-hari, dan keseimbangan emosional",
+  "barsTitle": "Tiga skor Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri bagi masyarakat yang tinggal, belajar atau bekerja di luar negeri. Ini bukanlah diagnosis kesehatan mental. Jika Anda terus-menerus merasa sedih, cemas, atau tidak aman, harap hubungi profesional yang berkualifikasi atau layanan dukungan lokal.",
+  "locked": [
+    "Di mana Anda menetap — dan di mana gesekannya",
+    "Apa arti ketiga skor Anda bagi kehidupan sehari-hari Anda di luar negeri",
+    "Langkah-langkah praktis untuk teman, bahasa, dan kepercayaan diri sehari-hari",
+    "Cara mengatasi kerinduan dan minggu-minggu kesepian",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Tinggal di luar negeri menyenangkan sekaligus melelahkan. Tes berisi 30 pertanyaan ini membahas tiga bagian penyesuaian diri: seberapa terhubung perasaan Anda dengan orang-orang di sini, seberapa percaya diri Anda dengan kehidupan sehari-hari, dan seberapa seimbang emosi Anda.",
+    "Anda mendapatkan tingkat penyesuaian keseluruhan secara gratis. Buka panduan lengkap seharga $7,90 untuk mengetahui letak kendalanya dan apa yang harus dilakukan untuk mengatasinya — apakah Anda seorang pelajar internasional, ekspatriat, atau imigran baru."
+  ],
+  "highlights": [
+    "Kepemilikan sosial — teman, komunitas, dan perasaan betah bersama orang lain",
+    "Kepercayaan diri sehari-hari — bahasa, tugas, sistem, dan rutinitas sehari-hari",
+    "Keseimbangan emosional - suasana hati, kerinduan, penanggulangan dan harapan",
+    "Tingkat penyesuaian keseluruhan dari 'masih menemukan kaki Anda' hingga 'menetap'"
+  ],
+  "faq": [
+    {
+      "q": "Untuk siapa tes ini?",
+      "a": "Pelajar internasional, orang yang sedang bertugas, imigran baru, dan siapa saja yang pindah ke negara baru dalam beberapa tahun terakhir."
+    },
+    {
+      "q": "Apakah merasa kesepian di luar negeri itu normal?",
+      "a": "Sangat. Kebanyakan orang mengalami minggu-minggu yang sepi atau membuat frustrasi ketika mereka pindah ke luar negeri. Skor yang rendah bukanlah suatu kegagalan — ini menunjukkan di mana dukungan atau pendekatan baru akan sangat membantu."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: tingkat penyesuaian keseluruhan dan tiga bilah skor Anda. Dibayar ($7,90, satu kali): panduan lengkap tentang arti skor Anda, langkah praktis, dan tip mengatasi masalah."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Kepemilikan sosial"
+    },
+    {
+      "key": "practical",
+      "name": "Kepercayaan diri setiap hari"
+    },
+    {
+      "key": "emotional",
+      "name": "Keseimbangan emosional"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Saya memiliki setidaknya satu orang di sini yang dapat saya hubungi jika saya memerlukan bantuan."
+    },
+    {
+      "id": "b2",
+      "text": "Saya tahu cara mengikuti pertemuan sosial di sini tanpa merasa asing."
+    },
+    {
+      "id": "b3",
+      "text": "Saya merasa seperti bagian dari komunitas di kota saya saat ini."
+    },
+    {
+      "id": "b4",
+      "text": "Saya merasa mudah untuk memulai percakapan dengan masyarakat lokal."
+    },
+    {
+      "id": "b5",
+      "text": "Saya merasa nyaman mengundang seseorang keluar untuk minum kopi atau makan."
+    },
+    {
+      "id": "b6",
+      "text": "Saya memiliki orang-orang yang dapat saya ajak merayakan kabar baik."
+    },
+    {
+      "id": "b7",
+      "text": "Saya merasa tidak pada tempatnya dalam situasi sosial di sini."
+    },
+    {
+      "id": "b8",
+      "text": "Saya sering merasa seperti orang luar yang melihat ke dalam."
+    },
+    {
+      "id": "b9",
+      "text": "Saya tahu di mana saya bisa bertemu orang-orang yang mempunyai minat yang sama dengan saya di sini."
+    },
+    {
+      "id": "b10",
+      "text": "Saya bisa menjadi diri saya sendiri di sekitar orang-orang di sini."
+    },
+    {
+      "id": "p1",
+      "text": "Saya dapat menangani tugas sehari-hari di sini tanpa merasa tersesat."
+    },
+    {
+      "id": "p2",
+      "text": "Saya memahami cara kerja sistem lokal – transportasi, perbankan, layanan kesehatan, perumahan."
+    },
+    {
+      "id": "p3",
+      "text": "Saya merasa percaya diri menggunakan bahasa daerah dalam situasi sehari-hari."
+    },
+    {
+      "id": "p4",
+      "text": "Ketika terjadi masalah – tagihan, janji temu, formulir – saya tahu siapa yang harus saya tanyakan atau ke mana harus pergi."
+    },
+    {
+      "id": "p5",
+      "text": "Saya mengatur rutinitas dasar saya di sini: bahan makanan, transportasi, dan rumah."
+    },
+    {
+      "id": "p6",
+      "text": "Saya dapat menemukan informasi yang saya butuhkan dalam bahasa lokal tanpa banyak tekanan."
+    },
+    {
+      "id": "p7",
+      "text": "Dokumen sehari-hari di sini membuatku merasa tidak berdaya."
+    },
+    {
+      "id": "p8",
+      "text": "Saya menghindari situasi di mana saya harus berbicara bahasa lokal."
+    },
+    {
+      "id": "p9",
+      "text": "Saya tahu toko, layanan, dan aplikasi mana yang paling cocok untuk kehidupan sehari-hari di sini."
+    },
+    {
+      "id": "p10",
+      "text": "Saya merasa mengendalikan kehidupan saya sehari-hari di sini."
+    },
+    {
+      "id": "e1",
+      "text": "Aku merasa nyaman dengan kehidupan baruku di sini."
+    },
+    {
+      "id": "e2",
+      "text": "Saya bisa menikmati hidup saya di sini bahkan ketika saya rindu rumah."
+    },
+    {
+      "id": "e3",
+      "text": "Mood saya sebagian besar stabil dari minggu ke minggu."
+    },
+    {
+      "id": "e4",
+      "text": "Saya memiliki cara yang sehat untuk mengatasi ketika saya merasa rindu kampung halaman."
+    },
+    {
+      "id": "e5",
+      "text": "Saya merasa kesepian sebagian besar waktu di sini."
+    },
+    {
+      "id": "e6",
+      "text": "Merindukan teman-teman lama dan keluarga menghentikan saya membangun kehidupan di sini."
+    },
+    {
+      "id": "e7",
+      "text": "Saya sering khawatir bahwa saya tidak akan pernah cocok di sini."
+    },
+    {
+      "id": "e8",
+      "text": "Saya dapat berbicara dengan seseorang ketika keadaan terasa sulit."
+    },
+    {
+      "id": "e9",
+      "text": "Saya tidur dan beristirahat dengan baik hampir setiap minggu."
+    },
+    {
+      "id": "e10",
+      "text": "Saya merasa penuh harapan tentang hidup saya di sini."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Menetap",
+      "tagline": "Anda telah membangun kehidupan di sini yang sebagian besar berhasil.",
+      "summary": "Anda merasa betah dalam rutinitas sehari-hari, Anda memiliki orang-orang yang dapat Anda andalkan, dan Anda dapat menghadapi minggu-minggu yang lebih sulit tanpa kehilangan pijakan.",
+      "strengths": [
+        "Rutinitas sehari-hari yang kuat dan pengetahuan lokal",
+        "Jaringan dukungan yang dapat Anda andalkan",
+        "Cara sehat mengatasi kerinduan"
+      ],
+      "growth": [
+        "Teruslah berinvestasi dalam persahabatan — persahabatan masih membutuhkan pemeliharaan",
+        "Perhatikan 'penurunan kedua' ketika kebaruan memudar",
+        "Berikan ruang bagi orang-orang yang lebih baru dari Anda"
+      ],
+      "relationships": "Anda berada di tempat yang tepat untuk membangun persahabatan lokal yang lebih dalam. Terus katakan ya pada undangan dan lakukan langkah pertama juga.",
+      "tips": [
+        "Jadwalkan satu rencana sosial dalam seminggu",
+        "Pertahankan satu tradisi lokal dan satu lagi dari rumah",
+        "Periksa seseorang yang pindah ke sini lebih baru dari Anda"
+      ]
+    },
+    "moderate": {
+      "name": "Menetap",
+      "tagline": "Anda mulai menemukan langkah Anda - beberapa bagian terasa mudah, yang lain masih membutuhkan usaha.",
+      "summary": "Anda mengalami hari-hari baik dan hari-hari sulit. Sebagian kehidupan di sini sudah terasa normal, sementara bidang lainnya – teman, bahasa, atau urusan administrasi – masih terasa seperti pekerjaan.",
+      "strengths": [
+        "Anda beradaptasi dan terus tampil",
+        "Anda sudah tahu mana yang sulit dan mana yang berhasil",
+        "Anda telah membuat kemajuan sejak tiba"
+      ],
+      "growth": [
+        "Minggu-minggu yang sepi atau membuat frustrasi adalah hal yang normal — itu bukanlah bukti bahwa Anda gagal",
+        "Targetkan satu area yang paling menguras tenaga Anda",
+        "Jangan menunggu sampai Anda merasa siap untuk menghubungi"
+      ],
+      "relationships": "Anda mungkin sudah memiliki lingkaran kecil. Cobalah satu aktivitas ringan bulan ini (kelas, kelompok hobi, kerja sukarela) untuk bertemu orang-orang yang memiliki minat yang sama.",
+      "tips": [
+        "Pilih skor terendah dari tiga skor Anda dan ambil satu tindakan kecil minggu ini",
+        "Pesan satu hal yang Anda nantikan di kalender",
+        "Beri tahu satu orang di rumah bagaimana kabar Anda sebenarnya"
+      ]
+    },
+    "low": {
+      "name": "Masih Menemukan Kaki Anda",
+      "tagline": "Kehidupan di sini terasa sulit saat ini – dan hal ini lebih umum terjadi daripada yang diakui orang.",
+      "summary": "Tugas sehari-hari, mencari teman, atau suasana hati Anda mungkin terasa sulit saat ini. Banyak orang mencapai tahap ini setelah pindah ke luar negeri — bukan berarti Anda mengambil langkah yang salah.",
+      "strengths": [
+        "Anda jujur ​​tentang keadaannya",
+        "Anda membawa banyak barang sekaligus dan masih berjalan",
+        "Perubahan kecil bisa membuat perbedaan lebih besar dari yang Anda kira"
+      ],
+      "growth": [
+        "Isolasi membuat segalanya terasa lebih buruk – koneksi adalah prioritas utama",
+        "Pecahkan masalah besar menjadi satu langkah kecil dalam satu waktu",
+        "Pertimbangkan dukungan profesional atau komunitas sejak dini, tidak hanya ketika keadaan menjadi lebih buruk"
+      ],
+      "relationships": "Mulailah dengan satu orang: teman sekelas, kolega, tetangga, atau komunitas online dari negara asal Anda. Satu percakapan dalam seminggu sudah cukup untuk memulai.",
+      "tips": [
+        "Pilih langkah sekecil mungkin: satu pesan, satu jalan, satu janji temu",
+        "Mintalah bantuan dari layanan siswa, pusat komunitas, atau saluran bantuan lokal",
+        "Jika Anda terus-menerus merasa rendah diri atau tidak aman, hubungi dokter atau ahli kesehatan mental"
+      ]
+    }
+  }
+}

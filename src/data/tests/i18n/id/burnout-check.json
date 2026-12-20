@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Periksa Diri Kelelahan & Stres",
+  "navTitle": "Pemeriksaan Kelelahan",
+  "tagline": "Lihat apakah stres kerja mulai membuat Anda lelah",
+  "metaDescription": "Gratis 24 pertanyaan kelelahan dan pemeriksaan mandiri stres. Lihat tingkat risiko Anda bebas, lalu buka langkah-langkah pemulihan praktis dan saran batasan seharga $6,90.",
+  "resultLabel": "Tingkat risiko kelelahan Anda",
+  "resultMeta": "Berdasarkan kelelahan, ketidakterikatan, dan rasa pencapaian",
+  "barsTitle": "Tiga skor Anda",
+  "disclaimer": "Ini adalah pemeriksaan diri, bukan diagnosis medis atau psikologis. Jika Anda terus-menerus merasa putus asa, tidak mampu mengatasinya, atau memiliki pikiran untuk menyakiti diri sendiri, segera hubungi dokter, ahli kesehatan mental yang berkualifikasi, atau layanan darurat setempat.",
+  "locked": [
+    "Area mana yang membuat Anda lelah: kelelahan, keterpisahan, atau kehilangan kepercayaan diri",
+    "Apa arti skor Anda dalam bahasa Inggris sederhana",
+    "Langkah pemulihan kecil bisa Anda mulai minggu ini",
+    "Bagaimana menetapkan batasan tanpa merusak jembatan",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Merasa lelah adalah hal yang wajar. Merasa lelah, tidak fokus, dan tidak melakukan apa pun yang berarti - selama berminggu-minggu - adalah tanda bahwa stres Anda tidak kunjung hilang. Pemeriksaan mandiri yang terdiri dari 24 pertanyaan ini mengamati tiga tanda: kelelahan, ketidakterikatan, dan rendahnya rasa pencapaian.",
+    "Tingkat risiko Anda gratis. Buka panduan lengkap seharga $6,90 untuk gambaran yang jelas tentang area mana yang memerlukan perhatian terlebih dahulu dan langkah-langkah praktis untuk pulih."
+  ],
+  "highlights": [
+    "Kelelahan - merasa lelah dan kehabisan tenaga",
+    "Detasemen - menjadi sinis, terputus, atau terus-menerus",
+    "Rasa pencapaian yang rendah - meragukan pekerjaan dan kemajuan Anda",
+    "Tingkat risiko yang jelas: rendah, sedang, atau tinggi"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini diagnosis medis atau psikologis?",
+      "a": "Tidak. Ini adalah pemeriksaan diri untuk refleksi saja. Jika Anda mengalami kesulitan, hubungi dokter atau ahli kesehatan mental."
+    },
+    {
+      "q": "Apakah ini berdasarkan pada skala kelelahan yang dilindungi hak cipta?",
+      "a": "Tidak. Semua pernyataan adalah milik kami dan ditulis untuk pemeriksaan mandiri ini. Tiga bidang – kelelahan, keterpisahan, dan pencapaian – merupakan dimensi kelelahan yang sering dibicarakan."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: tingkat risiko Anda secara keseluruhan dan tiga bilah skor. Dibayar ($6,90, satu kali): panduan lengkap tentang arti skor Anda dan langkah-langkah pemulihan praktis."
+    },
+    {
+      "q": "Apakah skor tinggi menjadi alasan untuk panik?",
+      "a": "Tidak. Ini merupakan dorongan untuk menanggapi stres Anda dengan serius dan melakukan perubahan — sering kali dengan dukungan dari orang-orang di sekitar Anda atau seorang profesional."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Kelelahan"
+    },
+    {
+      "key": "detachment",
+      "name": "Detasemen"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Kehilangan kepercayaan diri"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Saya merasa terkuras secara emosional ketika saya menyelesaikan pekerjaan."
+    },
+    {
+      "id": "x2",
+      "text": "Saya bangun dengan rasa lelah bahkan setelah tidur malam yang nyenyak."
+    },
+    {
+      "id": "x3",
+      "text": "Saya merasa sulit untuk mendapatkan energi saya kembali selama waktu istirahat."
+    },
+    {
+      "id": "x4",
+      "text": "Saya merasa lelah bahkan sebelum hari kerja dimulai."
+    },
+    {
+      "id": "x5",
+      "text": "Tugas-tugas kecil terasa jauh lebih berat dibandingkan biasanya."
+    },
+    {
+      "id": "x6",
+      "text": "Saya sering merasa lelah secara fisik pada akhir minggu."
+    },
+    {
+      "id": "x7",
+      "text": "Saya kurang memiliki kesabaran terhadap orang lain dibandingkan sebelumnya."
+    },
+    {
+      "id": "x8",
+      "text": "Saya merasa seperti kehabisan tenaga hampir setiap hari."
+    },
+    {
+      "id": "d1",
+      "text": "Saya menjadi lebih sinis terhadap pekerjaan saya."
+    },
+    {
+      "id": "d2",
+      "text": "Saya tidak terlalu peduli dengan hasil pekerjaan saya dibandingkan sebelumnya."
+    },
+    {
+      "id": "d3",
+      "text": "Saya mendapati diri saya melakukan apa saja."
+    },
+    {
+      "id": "d4",
+      "text": "Saya ragu apakah pekerjaan saya membuat perbedaan."
+    },
+    {
+      "id": "d5",
+      "text": "Saya sebisa mungkin menghindari memikirkan pekerjaan."
+    },
+    {
+      "id": "d6",
+      "text": "Saya merasa terputus dari orang-orang yang bekerja dengan saya."
+    },
+    {
+      "id": "d7",
+      "text": "Saya merasa sulit untuk tertarik pada tugas saya."
+    },
+    {
+      "id": "d8",
+      "text": "Saya melakukan seminimal mungkin dan mematikannya sesegera mungkin."
+    },
+    {
+      "id": "i1",
+      "text": "Saya merasa tidak menyelesaikan sesuatu yang berarti."
+    },
+    {
+      "id": "i2",
+      "text": "Saya berjuang untuk melihat kemajuan atau pencapaian saya sendiri."
+    },
+    {
+      "id": "i3",
+      "text": "Saya merasa tidak efektif dalam menyelesaikan permasalahan yang saya hadapi di tempat kerja."
+    },
+    {
+      "id": "i4",
+      "text": "Saya meragukan kemampuan saya untuk melakukan pekerjaan saya dengan baik."
+    },
+    {
+      "id": "i5",
+      "text": "Saya merasa kehilangan kepercayaan terhadap keterampilan yang pernah saya miliki."
+    },
+    {
+      "id": "i6",
+      "text": "Saya merasa tidak ada yang saya lakukan yang akan membuat perbedaan."
+    },
+    {
+      "id": "i7",
+      "text": "Saya merasa lebih sulit menangani masalah di tempat kerja dibandingkan sebelumnya."
+    },
+    {
+      "id": "i8",
+      "text": "Saya merasa kecewa dengan apa yang saya capai."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Seimbang",
+      "tagline": "Tingkat stres Anda terlihat dapat dikendalikan saat ini.",
+      "summary": "Anda mengalami hari-hari yang melelahkan seperti orang lain, tetapi Anda pulih dan masih merasa terhubung dengan apa yang Anda lakukan. Risiko kelelahan Anda terlihat rendah saat ini.",
+      "strengths": [
+        "Anda pulih dengan baik selama waktu istirahat",
+        "Anda masih menemukan makna dalam pekerjaan Anda",
+        "Anda memiliki energi untuk hal-hal di luar pekerjaan"
+      ],
+      "growth": [
+        "Lindungi kebiasaan yang membuat Anda tetap stabil",
+        "Perhatikan tanda-tanda awal selama musim sibuk",
+        "Hubungi rekan kerja yang tampak lebih tegang daripada Anda"
+      ],
+      "work": "Pertahankan batasan waktu Anda dan terus lakukan apa pun yang berhasil — tidur, olahraga, istirahat, dan waktu istirahat sebenarnya.",
+      "tips": [
+        "Lindungi satu malam TIDAK ada kerja dalam seminggu",
+        "Pesan liburan nyata Anda berikutnya sekarang",
+        "Tanyakan kepada salah satu kolega bagaimana kabar mereka sebenarnya"
+      ]
+    },
+    "moderate": {
+      "name": "Tegang",
+      "tagline": "Stres mulai terlihat - bertindaklah sebelum menjadi normal.",
+      "summary": "Anda lebih sering merasa lelah, dan pekerjaan mungkin terasa lebih berat atau kurang bermakna dibandingkan sebelumnya. Ini adalah titik di mana perubahan kecil memiliki dampak terbesar.",
+      "strengths": [
+        "Anda masih menyadari ada sesuatu yang tidak beres",
+        "Anda memiliki area dalam hidup Anda yang masih menyegarkan Anda",
+        "Anda dapat membalikkan keadaan ini dengan beberapa perubahan terfokus"
+      ],
+      "growth": [
+        "Jangan menunggu hari libur untuk memperbaikinya",
+        "Temukan saluran air terbesar dan tetapkan satu batas di sekelilingnya",
+        "Bicaralah dengan seseorang yang Anda percayai tentang perasaan Anda"
+      ],
+      "work": "Lihatlah minggu Anda: tugas, orang, atau jam kerja apa yang paling menguras tenaga Anda? Potong, delegasikan, atau negosiasi ulang salah satunya, dan lindungi istirahat makan siang yang sebenarnya.",
+      "tips": [
+        "Pilih satu batasan pekerjaan dan pertahankan selama dua minggu",
+        "Bergerak atau berjalan 20 menit sehari",
+        "Beritahu teman atau manajer satu kalimat jujur ​​tentang perasaan Anda"
+      ]
+    },
+    "high": {
+      "name": "Berjalan dalam keadaan Kosong",
+      "tagline": "Anda menunjukkan tanda-tanda kelelahan yang kuat — harap tanggapi ini dengan serius.",
+      "summary": "Kelelahan, keterpisahan, atau kehilangan kepercayaan diri sangat terlihat pada diri Anda. Ini bukanlah kelemahan karakter atau tanda bahwa Anda lemah — ini adalah apa yang terjadi jika stres berlangsung terlalu lama tanpa pemulihan yang cukup.",
+      "strengths": [
+        "Anda menjawab dengan jujur — itu membutuhkan keberanian",
+        "Anda sudah melihat apa yang salah",
+        "Hal ini dapat ditingkatkan dengan dukungan dan perubahan nyata"
+      ],
+      "growth": [
+        "Jangan mencoba memperbaikinya sendirian atau dengan berusaha lebih keras",
+        "Bicaralah dengan dokter, ahli kesehatan mental, atau orang tepercaya minggu ini",
+        "Kurangi tuntutan sebisa Anda: waktu istirahat, lebih sedikit komitmen, minta bantuan"
+      ],
+      "work": "Kelelahan tidak dapat diperbaiki dengan kemauan keras. Ambil cuti nyata jika Anda bisa, bicarakan dengan manajer atau HR Anda tentang beban kerja, dan cari dukungan profesional.",
+      "tips": [
+        "Pesan janji temu dengan dokter atau konseling minggu ini",
+        "Beritahukan kepada seseorang yang Anda percayai bagaimana keadaan Anda sebenarnya",
+        "Kurangi satu komitmen dari minggu Anda — hari ini"
+      ]
+    }
+  }
+}

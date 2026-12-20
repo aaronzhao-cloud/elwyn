@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Rakkauskielen testi",
+  "navTitle": "Rakkauskielet",
+  "tagline": "Ota selvää, miltä sinusta tuntuu eniten rakastetulta ja välitetyltä",
+  "metaDescription": "Ilmainen 30 kysymyksen rakkauskielitesti pariskunnille ja treffeille. Löydä paras tapasi tuntea olosi rakastetuksi ja avaa sitten täydellinen suhdeopas hintaan 9,90 dollaria.",
+  "resultLabel": "Paras tapasi tuntea olosi rakastetuksi",
+  "resultMeta": "Yksi kuudesta rakkauden mieltymyksestä",
+  "barsTitle": "Kuusi valintaasi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas, jonka avulla voit ymmärtää mieltymyksiäsi lähisuhteissa. Se ei ole diagnoosi tai tuomio parisuhteesta.",
+  "locked": [
+    "Ensisijainen ja toissijainen rakkausmieltymyksesi",
+    "Mikä saa sinut tuntemaan olosi rakastetuksi – ja mikä vie sinut hiljaa",
+    "Kuinka pyytää tarvitsemaasi ilman, että se kuulostaa vaativalta",
+    "Mitä antaa kumppanille, jolla on erilainen tyyli",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Ihmiset tuntevat itsensä rakastetuiksi eri tavoin: toiset tarvitsevat sanoja, toiset aikaa, toiset apua astioiden kanssa. Tämä 30 kysymyksen testi mittaa kuutta mieltymystä – rohkaisevista sanoista ja keskittyneestä ajasta harkittuihin lahjoihin, käytännön apuun, lämpimään läheisyyteen ja yhteiseen kasvuun.",
+    "Katso ensisijainen rakkaustyylisi ilmaiseksi. Avaa koko opas hintaan 9,90 dollaria, jotta ymmärrät toissijaisen tyylisi, mikä vie sinut ja kuinka kysyä mitä tarvitset – oletko seurustelussa tai naimisissa."
+  ],
+  "highlights": [
+    "Rohkaisevia sanoja – kohteliaisuuksia, arvostusta ja rehellistä ylistystä",
+    "Keskitetty aika – jakamatonta huomiota ilman puhelinta kädessä",
+    "Huomaavaiset rahamerkit – pienet lahjat, jotka osoittavat jonkun muistavan",
+    "Käytännön apu – joku helpottaa päivääsi",
+    "Lämmin läheisyys – halaus, kädestä pitäminen, fyysinen mukavuus",
+    "Jaettu kasvu – kumppani, joka tukee tavoitteitasi ja kasvuasi"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä \"5 rakkauden kieltä\"?",
+      "a": "Ei. Tämä on itsenäinen testi, jossa on kuusi mieltymysaluetta ja omat kysymyksemme. Se ei ole sidoksissa mihinkään kirjaan tai tavaramerkkiarviointiin."
+    },
+    {
+      "q": "Voivatko parit ottaa sen yhdessä?",
+      "a": "Kyllä – se on yksi parhaista tavoista käyttää sitä. Ota se erikseen, vertaa sitten huipputyylejäsi ja keskustele siitä, mitä jokainen tarvitsee enemmän."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmaiseksi: paras rakkaustyylisi ja kuusi pistemäärääsi. Maksullinen (9,90 dollaria, kerta): täydellinen opas toissijaisella tyylilläsi, mikä vie sinut, kuinka kysyä tarpeitasi ja yhteensopivuusvinkkejä."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Rohkaisevia sanoja"
+    },
+    {
+      "key": "time",
+      "name": "Keskitetty aika"
+    },
+    {
+      "key": "tokens",
+      "name": "Ajattelevia merkkejä"
+    },
+    {
+      "key": "help",
+      "name": "Käytännön apua"
+    },
+    {
+      "key": "closeness",
+      "name": "Lämmin läheisyys"
+    },
+    {
+      "key": "growth",
+      "name": "Yhteistä kasvua"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Minusta pidetään eniten huolta, kun joku sanoo olevansa ylpeä minusta."
+    },
+    {
+      "id": "w2",
+      "text": "Vilpitön kohteliaisuus voi piristää koko päivääni."
+    },
+    {
+      "id": "w3",
+      "text": "Minun täytyy kuulla \"rakastan sinua\" tai \"arvostan sinua\", en vain olettaa sitä."
+    },
+    {
+      "id": "w4",
+      "text": "Loukkaavat sanat pysyvät mielessäni pitkään."
+    },
+    {
+      "id": "w5",
+      "text": "Kun joku kiittää minua jostain pienestä, tunnen olevani aidosti nähty."
+    },
+    {
+      "id": "t1",
+      "text": "Hidas, puhelinton illallinen merkitsee minulle enemmän kuin kallis lahja."
+    },
+    {
+      "id": "t2",
+      "text": "Tunnen olevani rakastettu, kun joku kiinnittää minuun täyden huomionsa."
+    },
+    {
+      "id": "t3",
+      "text": "Saan eniten yhteisestä ajasta, kun olemme vain me kaksi."
+    },
+    {
+      "id": "t4",
+      "text": "Peruutetut suunnitelmat satuttavat minua enemmän kuin ihmiset saattavat ymmärtää."
+    },
+    {
+      "id": "t5",
+      "text": "Kävely ja todellinen keskustelu on minun käsitykseni täydellisestä illasta."
+    },
+    {
+      "id": "g1",
+      "text": "Pieni yllätys, joka osoittaa, että joku muisti jotain minusta, merkitsee paljon."
+    },
+    {
+      "id": "g2",
+      "text": "Säilytän merkityksellisiä lahjoja, muistiinpanoja tai matkamuistoja vuosia."
+    },
+    {
+      "id": "g3",
+      "text": "Kun joku tuo minulle jotain takaisin matkalta, tunnen, että minusta välitetään."
+    },
+    {
+      "id": "g4",
+      "text": "Mietteliäs lahja sanoo 'Tiedän sinut' enemmän kuin kallis lahja."
+    },
+    {
+      "id": "g5",
+      "text": "Tärkeän päivämäärän unohtaminen kirvelee enemmän kuin yleensä annat ymmärtää."
+    },
+    {
+      "id": "h1",
+      "text": "Tunnen olevani rakastettu, kun joku auttaa minua jossain tehtävässä, kun olen väsynyt tai kiireinen."
+    },
+    {
+      "id": "h2",
+      "text": "Teot merkitsevät minulle enemmän kuin sanat."
+    },
+    {
+      "id": "h3",
+      "text": "Kun kumppanini hoitaa työn, josta en pidä, tunnen, että minusta välitetään."
+    },
+    {
+      "id": "h4",
+      "text": "Se merkitsee paljon, kun joku huomaa, että tarvitsen apua ja tekee sen."
+    },
+    {
+      "id": "h5",
+      "text": "Tunnen tukea, kun joku helpottaa päivääni pyytämättä."
+    },
+    {
+      "id": "c1",
+      "text": "Tunnen oloni turvalliseksi ja rakastetuksi, kun joku pitää kädestäni tai halaa minua."
+    },
+    {
+      "id": "c2",
+      "text": "Fyysinen mukavuus rauhoittaa minua nopeammin kuin sanat."
+    },
+    {
+      "id": "c3",
+      "text": "Haluan olla lähellä ihmistä, jota rakastan, kun rentoudun tai katson jotain."
+    },
+    {
+      "id": "c4",
+      "text": "Lämmin halaus raskaan päivän päätteeksi tekee minusta todellisen eron."
+    },
+    {
+      "id": "c5",
+      "text": "Lähellä toistensa kanssa istuminen saa minut tuntemaan oloni yhteydessä jopa puhumattakaan."
+    },
+    {
+      "id": "d1",
+      "text": "Tunnen itseni rakastetuksi, kun joku rohkaisee minua kasvamaan."
+    },
+    {
+      "id": "d2",
+      "text": "Haluan kumppanin, joka tukee tavoitteitani ja juhlii edistymistäni."
+    },
+    {
+      "id": "d3",
+      "text": "Joku, joka kuuntelee ideoitani ja haastaa minut kokeilemaan uusia asioita, saa minut tuntemaan oloni arvostetuksi."
+    },
+    {
+      "id": "d4",
+      "text": "Tunnen, että minusta välitetään, kun joku ottaa aikaa oppiakseen siitä, mikä minulle on tärkeää."
+    },
+    {
+      "id": "d5",
+      "text": "Parhaat ihmissuhteet auttavat minua tulemaan paremmaksi versioksi itsestäni."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Kannustavat sanat",
+      "tagline": "Tunnet olosi rakastetuksi, kun kuulet sen.",
+      "summary": "Onnittelut, arvostus ja rehellinen rohkaisu osuvat sinulle syvästi. Toistat ystävällisiä sanoja vuosia – ja myös loukkaavia.",
+      "strengths": [
+        "Huomaat ponnistuksen ja sanot kiitos",
+        "Olet hyvä kannustamaan ihmisiä",
+        "Kommunikoit lämpimästi ja avoimesti"
+      ],
+      "growth": [
+        "Sanat voivat jäädä kanssasi pidempään kuin on tarkoitettu",
+        "Hiljaisuus voi tuntua sinusta paheksunnalta",
+        "Yritä olla mittaamatta rakkautta vain sillä, mitä sanotaan ääneen"
+      ],
+      "relationships": "Kerro kumppanillesi selvästi: \"Minun täytyy kuulla, että arvostat minua.\" Pyydä heitä olemaan täsmällinen – mitä he huomasivat, ei vain \"hyvää työtä\".",
+      "tips": [
+        "Pyydä yksi erityinen kohteliaisuus viikossa",
+        "Huomaa, kun teot osoittavat rakkautta, vaikka sanat ovat hiljaisia",
+        "Aloita keskustelu vilpittömällä kiitoksella"
+      ]
+    },
+    "time": {
+      "name": "Keskittynyt aika",
+      "tagline": "Tunnet olosi rakastetuksi, kun joku antaa sinulle täyden huomionsa.",
+      "summary": "Illallinen ilman puhelinta, pitkä kävelymatka, todellinen keskustelu – siellä tunnet olevasi arvostetuin. Peruutetut suunnitelmat ja puoliksi kuunteleminen satuttaa enemmän kuin ihmiset ymmärtävät.",
+      "strengths": [
+        "Olet täysin läsnä ihmisten kanssa",
+        "Luot merkityksellisiä yhteisiä rituaaleja",
+        "Kuuntelet syvästi"
+      ],
+      "growth": [
+        "Voit tuntea olosi rakastetuksi, vaikka joku yrittää toisin",
+        "Kiireiset viikot voivat jättää sinut huomiotta",
+        "Voit ajoittaa korvauksen yli"
+      ],
+      "relationships": "Pyydä suojattua aikaa – viikoittainen päivämäärä, puhelinvapaa tunti – ja suojaa se molemmin puolin.",
+      "tips": [
+        "Aseta yksi toistuva puhelinvapaa tunti jonkun rakastamasi kanssa",
+        "Sano \"Kaipaan sinua, voimmeko saada reaaliaikaa pian?\" odottamisen sijaan",
+        "Kokeile 20 minuutin kävelyä yhdessä kerran viikossa"
+      ]
+    },
+    "tokens": {
+      "name": "Mietteliäs Tokens",
+      "tagline": "Tunnet olosi rakastetuksi, kun joku muistaa sinut pienillä tavoilla.",
+      "summary": "Pieni yllätys, muistiinpano, matkamuisto – kyse ei ole rahasta. Se on todiste siitä, että joku ajatteli sinua, kun et ollut paikalla.",
+      "strengths": [
+        "Olet hyvä muistamaan, mistä ihmiset pitävät",
+        "Olet huomaavainen pienillä eleillä",
+        "Huomaat yksityiskohtia rakastamistasi ihmisistä"
+      ],
+      "growth": [
+        "Saatat lukea liian paljon unohdetuista treffeistä",
+        "Voit rinnastaa kulutuksen välittämiseen",
+        "On okei sanoa mistä pidät vihjailun sijaan"
+      ],
+      "relationships": "Kerro kumppanillesi, mitä ele merkitsee sinulle: \"Se ei ole hinta, vaan se, että ajattelit minua.\"",
+      "tips": [
+        "Pidä lyhyt lista pienistä asioista, jotka tekevät sinut onnelliseksi",
+        "Pyydä muistiinpanoja tai pieniä yllätyksiä vihjeiden sijaan",
+        "Tee luettelo ilmaisista lahjoista, joita ihmiset myös sinulle antavat"
+      ]
+    },
+    "help": {
+      "name": "Käytännön apu",
+      "tagline": "Tunnet olosi rakastetuksi, kun joku helpottaa päivääsi.",
+      "summary": "Huomaat ponnistuksen. Joku, joka ottaa askareen lautaselta, auttaa väsyneenä tai korjaa jotain pyytämättä tarkoittaa enemmän kuin kukkia.",
+      "strengths": [
+        "Olet luotettava ja käytännöllinen",
+        "Osoitat rakkautta tekemällä",
+        "Arvostat vaivaa ja seuraamista"
+      ],
+      "growth": [
+        "Et ehkä huomaa makeita sanoja odottaessasi toimintaa",
+        "Voit tuntea olosi itsestään selväksi, jos apu on yksipuolista",
+        "Pyydä apua ennen kuin palat loppuun"
+      ],
+      "relationships": "Tee pyynnöt täsmällisesti ja ystävällisesti: \"Voisitko ottaa illallisen tiistaisin?\" toimii paremmin kuin \"Et koskaan auta\".",
+      "tips": [
+        "Pyydä yksi konkreettinen tehtävä tälle viikolle",
+        "Kiitos ihmisille vaivannäöstä, jonka näet",
+        "Sano ääneen, että haluat tukea, ennen kuin olet uupunut"
+      ]
+    },
+    "closeness": {
+      "name": "Lämmin läheisyys",
+      "tagline": "Tunnet olosi rakastetuksi kosketuksen ja fyysisen läsnäolon kautta.",
+      "summary": "Halaus, kädestä pitäminen, istuminen lähellä sohvalla – fyysinen läheisyys rauhoittaa ja saa sinut tuntemaan olosi turvalliseksi. Etäisyys, jopa pieninä annoksina, voi tuntua hylkäämiseltä.",
+      "strengths": [
+        "Annat mukavuutta luonnollisesti",
+        "Olet hellä ja läsnä",
+        "Rauhoitat ympärilläsi olevia ihmisiä"
+      ],
+      "growth": [
+        "Voit tuntea olosi hylätyksi, kun joku ei ole herkällä tuulella",
+        "Fyysinen etäisyys voi tuntua suuremmalta kuin se on",
+        "Puhu kosketusasetuksista avoimesti"
+      ],
+      "relationships": "Jaa mistä pidät: halaus, kun tulet kotiin, kädestä kävellen. Kysy myös, kuinka kumppanisi pitää siitä, että häntä kosketetaan.",
+      "tips": [
+        "Aloita päivä todellisella halauksella",
+        "Pyydä lohtua, kun tarvitset sitä sen sijaan, että tunnet olosi huonoksi",
+        "Tarkista kumppanisi mieltymykset – kosketuksen pitäisi tuntua hyvältä molemmille"
+      ]
+    },
+    "growth": {
+      "name": "Jaettu kasvu",
+      "tagline": "Tunnet olevasi rakastettu, kun joku haluaa sinusta olevan paras itsesi.",
+      "summary": "Tuki tavoitteillesi, uteliaisuus ideoitasi kohtaan ja kumppani, joka kasvaa rinnallasi – se saa sinut tuntemaan olosi arvostetuksi.",
+      "strengths": [
+        "Olet utelias ja avoin uusille ideoille",
+        "Tuet ihmisten tavoitteita",
+        "Tuot vauhtia suhteisiin"
+      ],
+      "growth": [
+        "Saatat tuntea olosi jumissa, kun kumppanisi ei ole kunnianhimoinen",
+        "Yritä olla tekemättä rakkautta projektiksi",
+        "Anna lepopäivät itsellesi ja muille"
+      ],
+      "relationships": "Keskustele tavoitteista ja unelmista säännöllisesti – ja tee tilaa juhliaksesi pientä edistystä ja suuria voittoja.",
+      "tips": [
+        "Jaa yksi tavoite, josta olet innostunut tällä viikolla",
+        "Kysy kumppanilta, mitä he työskentelevät",
+        "Juhli pientä voittoa ääneen"
+      ]
+    }
+  }
+}

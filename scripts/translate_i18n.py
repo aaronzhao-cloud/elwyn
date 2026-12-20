@@ -52,9 +52,12 @@ SKIP_KEYS = {"slug", "order", "engine", "id", "key", "dim", "trait", "code", "pa
 
 
 def load_locales() -> list[str]:
+    """Non-English locale codes, read from the LOCALE_DEFS table in src/i18n/config.ts."""
     src = open(os.path.join(ROOT, "src/i18n/config.ts"), encoding="utf-8").read()
-    m = re.search(r"LOCALES\s*=\s*\[([^\]]+)\]", src)
-    return re.findall(r"'([a-z-]+)'", m.group(1)) if m else []
+    m = re.search(r"LOCALE_DEFS\s*=\s*\[(.*?)\]\s*as const", src, re.S)
+    if not m:
+        return []
+    return [c for c in re.findall(r"code:\s*'([a-z-]+)'", m.group(1)) if c != "en"]
 
 
 def make_opener():
@@ -189,7 +192,7 @@ def restore_placeholders(dst: str, names: list[str], src: str) -> str:
         return dst
     out = dst
     for i, n in enumerate(names):
-        out = re.sub(r"<<\\s*%d\\s*>>" % i, "{" + n + "}", out)
+        out = re.sub(r"<<\s*%d\s*>>" % i, "{" + n + "}", out)
     if sorted(PLACEHOLDER_RE.findall(out)) != sorted(names):
         return src
     return out

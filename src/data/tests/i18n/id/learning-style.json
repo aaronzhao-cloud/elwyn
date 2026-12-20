@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tes Gaya Belajar",
+  "navTitle": "Gaya Belajar",
+  "tagline": "Lihat bagaimana Anda menerima informasi baru dengan paling mudah",
+  "metaDescription": "Tes gaya belajar 20 pertanyaan gratis untuk siswa dan orang tua. Temukan cara belajar pilihan Anda, lalu buka tips dan strategi belajar seharga $7,90.",
+  "resultLabel": "Preferensi belajar Anda",
+  "resultMeta": "Salah satu dari empat preferensi belajar",
+  "barsTitle": "Empat preferensi Anda",
+  "disclaimer": "Laporan ini menjelaskan preferensi belajar, bukan kemampuan. Penelitian tidak membuktikan bahwa mencocokkan pengajaran dengan suatu gaya akan meningkatkan nilai — gunakanlah hal ini sebagai salah satu cara untuk memvariasikan cara Anda belajar, bukan sebagai batasan.",
+  "locked": [
+    "Preferensi pembelajaran utama Anda dan tampilannya di kelas",
+    "Pelajari teknik yang sesuai dengan cara Anda belajar",
+    "Bagaimana merevisi tanpa membuang waktu pada metode yang tidak sesuai dengan Anda",
+    "Apa yang harus dicoba jika pendekatan yang biasa Anda lakukan tidak berhasil",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Beberapa orang mengingat diagram, yang lain podcast, yang lain halaman catatan, atau melakukan hal itu sendiri. Tes 20 pertanyaan ini menunjukkan cara mana dalam menerima informasi yang terasa paling alami bagi Anda — visual, mendengarkan, membaca, atau langsung.",
+    "Buku ini ditulis untuk siswa dan orang tua yang menginginkan kebiasaan belajar yang lebih efektif. Lihat preferensi utama Anda gratis; buka panduan lengkap dengan teknik belajar seharga $7,90."
+  ],
+  "highlights": [
+    "Visual — diagram, bagan, warna, dan detail visual",
+    "Mendengarkan - ceramah, diskusi dan penjelasan dengan suara keras",
+    "Membaca & Menulis — catatan, ringkasan dan panduan tertulis",
+    "Praktik langsung - melakukannya, berlatih, dan belajar sambil mencoba"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini terbukti secara ilmiah dapat meningkatkan nilai?",
+      "a": "Tidak. Penelitian tidak menunjukkan bahwa mengajar orang dengan gaya pilihan mereka akan memberikan hasil. Yang membantu adalah latihan aktif dan mencocokkan setiap tugas dengan metode yang tepat — tes ini adalah titik awal untuk mengeksplorasi apa yang terasa lebih mudah bagi Anda."
+    },
+    {
+      "q": "Apakah itu untuk anak-anak atau orang dewasa?",
+      "a": "Pernyataan tersebut ditulis dalam bahasa Inggris sederhana dan paling cocok untuk siswa yang lebih tua dan orang dewasa. Siswa yang lebih muda dapat menjawabnya dengan bantuan orang tua."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: preferensi pembelajaran utama Anda dan empat bilah skor Anda. Dibayar ($7,90, satu kali): pelajari teknik sesuai preferensi Anda, cara menggabungkan gaya, dan apa yang harus dicoba ketika suatu metode berhenti berfungsi."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visual"
+    },
+    {
+      "key": "listening",
+      "name": "Mendengarkan"
+    },
+    {
+      "key": "reading",
+      "name": "Membaca & Menulis"
+    },
+    {
+      "key": "handson",
+      "name": "Langsung"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Saya mengingat sesuatu dengan lebih baik ketika saya melihatnya dalam diagram atau bagan."
+    },
+    {
+      "id": "v2",
+      "text": "Saya membayangkan sesuatu di kepala saya ketika seseorang menjelaskannya."
+    },
+    {
+      "id": "v3",
+      "text": "Saya lebih suka instruksi dengan gambar atau tangkapan layar."
+    },
+    {
+      "id": "v4",
+      "text": "Peta pikiran yang penuh warna membantu saya mengatur ide."
+    },
+    {
+      "id": "v5",
+      "text": "Saya memperhatikan tata letak dan detail visual dengan cepat."
+    },
+    {
+      "id": "l1",
+      "text": "Saya mengingat apa yang saya dengar di ceramah atau podcast lebih baik daripada apa yang saya baca."
+    },
+    {
+      "id": "l2",
+      "text": "Saya memahami ide-ide baru dengan lebih baik ketika seseorang menjelaskannya dengan lantang."
+    },
+    {
+      "id": "l3",
+      "text": "Saya suka membicarakan masalah untuk mencari tahu."
+    },
+    {
+      "id": "l4",
+      "text": "Saya mudah mengingat lirik lagu atau jingle."
+    },
+    {
+      "id": "l5",
+      "text": "Membaca dengan suara keras membantu saya mengingat apa yang saya pelajari."
+    },
+    {
+      "id": "r1",
+      "text": "Saya belajar paling baik dengan membaca catatan yang jelas atau panduan yang ditulis dengan baik."
+    },
+    {
+      "id": "r2",
+      "text": "Saya suka menulis ringkasan dengan kata-kata saya sendiri ketika belajar."
+    },
+    {
+      "id": "r3",
+      "text": "Saya mengingat informasi lebih baik setelah menuliskannya."
+    },
+    {
+      "id": "r4",
+      "text": "Saya lebih suka instruksi tertulis daripada video."
+    },
+    {
+      "id": "r5",
+      "text": "Saya membuat catatan dalam kalimat lengkap, bukan gambar."
+    },
+    {
+      "id": "k1",
+      "text": "Saya belajar paling baik dengan mencoba berbagai hal sendiri."
+    },
+    {
+      "id": "k2",
+      "text": "Saya memahami sesuatu setelah saya membangun atau melakukannya sekali."
+    },
+    {
+      "id": "k3",
+      "text": "Saya lebih suka demo langsung daripada penjelasan panjang."
+    },
+    {
+      "id": "k4",
+      "text": "Saya suka bergerak atau mengutak-atik sesuatu sambil berpikir."
+    },
+    {
+      "id": "k5",
+      "text": "Saya mengingat langkah-langkah lebih baik setelah mempraktikkannya daripada setelah membacanya."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visual",
+      "tagline": "Anda belajar dengan melihat bagaimana segala sesuatunya cocok satu sama lain.",
+      "summary": "Diagram, bagan, warna, dan tata letak melekat dalam ingatan Anda. Anda sering kali memahami suatu topik lebih cepat setelah Anda dapat membayangkannya.",
+      "strengths": [
+        "Menemukan pola dan struktur dengan cepat",
+        "Pandai memvisualisasikan proses",
+        "Belajar dengan baik dari demo dan video"
+      ],
+      "growth": [
+        "Pelajaran yang murni verbal bisa jadi lebih sulit untuk diikuti",
+        "Anda mungkin menghabiskan waktu terlalu lama untuk membuat catatan terlihat cantik",
+        "Cobalah memadukannya dalam latihan mengingat, bukan hanya membaca ulang diagram"
+      ],
+      "work": "Ubah catatan Anda menjadi diagram satu halaman dan ajarkan diagram tersebut kepada orang lain. Buat sketsa gambaran besarnya sebelum menyelami detailnya.",
+      "tips": [
+        "Gambar ulang sebuah bab sebagai peta pikiran satu halaman dari ingatan",
+        "Gunakan warna untuk istilah-istilah penting saja",
+        "Setelah menonton video, tutup dan buat sketsa apa yang Anda ingat"
+      ]
+    },
+    "listening": {
+      "name": "Mendengarkan",
+      "tagline": "Anda belajar dengan mendengarnya, mengatakannya, dan mendiskusikannya.",
+      "summary": "Ceramah, podcast, dan percakapan selalu melekat pada Anda. Menjelaskan suatu ide dengan lantang membantu Anda memahami dan mengingatnya.",
+      "strengths": [
+        "Pandai mendengarkan dan menangkap poin-poin penting",
+        "Belajar dengan baik dalam diskusi dan kelompok belajar",
+        "Memori verbal yang kuat"
+      ],
+      "growth": [
+        "Sesi membaca dengan tenang bisa terasa lambat",
+        "Anda mungkin mengira Anda mengetahui sesuatu sebelum benar-benar mengujinya",
+        "Lingkungan yang bising membuat fokus menjadi lebih sulit"
+      ],
+      "work": "Belajarlah dengan menjelaskan konsep dengan lantang seolah-olah Anda sedang mengajarkannya, dan gunakan audio jika Anda bisa. Pasangkan dengan catatan tertulis singkat sehingga Anda dapat mengulasnya.",
+      "tips": [
+        "Jelaskan topik hari ini dengan lantang selama dua menit tanpa catatan",
+        "Rekam ringkasan suara singkat dan dengarkan nanti",
+        "Belajarlah dengan seorang rekan dan bergiliran mengajar setiap bagian"
+      ]
+    },
+    "reading": {
+      "name": "Membaca & Menulis",
+      "tagline": "Anda belajar dengan membaca, menulis, dan mengungkapkannya dengan kata-kata Anda sendiri.",
+      "summary": "Penjelasan tertulis yang jelas, ringkasan dan catatan membantu ide melekat. Menuliskan segala sesuatunya adalah cara Anda berpikir.",
+      "strengths": [
+        "Pandai mengatur informasi secara tertulis",
+        "Belajar dengan baik dari buku teks dan panduan",
+        "Kebiasaan mencatat yang kuat"
+      ],
+      "growth": [
+        "Membaca panjang bisa berubah menjadi skimming pasif",
+        "Anda mungkin terlalu mengandalkan membaca ulang daripada menguji diri sendiri",
+        "Perhatikan penyalinan catatan tanpa pemahaman"
+      ],
+      "work": "Membaca secara aktif: ajukan pertanyaan sebelum Anda membaca, lalu rangkum setiap bagian dengan kata-kata Anda sendiri dan ujilah diri Anda sendiri.",
+      "tips": [
+        "Setelah setiap halaman, tutup buku dan tulis tiga poin penting",
+        "Ubah judul menjadi pertanyaan dan jawablah",
+        "Tulis ulang catatan sebagai panduan singkat untuk orang lain"
+      ]
+    },
+    "handson": {
+      "name": "Praktis",
+      "tagline": "Anda belajar dengan melakukannya sendiri.",
+      "summary": "Mencoba berbagai hal, berlatih, dan membangun membuat ide menjadi nyata bagi Anda. Teori yang panjang tanpa tugas praktis akan cepat membosankan.",
+      "strengths": [
+        "Belajar cepat dengan berlatih",
+        "Pandai menerapkan ide pada masalah nyata",
+        "Mengingat langkah-langkah setelah melakukannya sekali"
+      ],
+      "growth": [
+        "Anda mungkin melewatkan dasar-dasarnya dan tidak mengetahui alasan mengapa sesuatu berhasil",
+        "Duduk diam selama pelajaran yang panjang itu sulit",
+        "Beberapa mata pelajaran membutuhkan lebih banyak teori daripada praktik"
+      ],
+      "work": "Ubah apa yang Anda pelajari menjadi tugas kecil, pembuatan, kuis, atau eksperimen. Berhenti sejenak untuk menjelaskan langkah-langkahnya agar ilmunya melekat.",
+      "tips": [
+        "Setelah membaca sebuah teori, segera cobalah satu latihan kecil",
+        "Gunakan kartu flash atau soal latihan alih-alih membaca ulang",
+        "Ajari seseorang cara melakukannya langkah demi langkah"
+      ]
+    }
+  }
+}

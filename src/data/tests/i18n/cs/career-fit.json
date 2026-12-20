@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Test kariéry",
+  "navTitle": "Kariéra Fit",
+  "tagline": "Najděte si kariéru, která vám skutečně vyhovuje",
+  "metaDescription": "Zdarma 56-otázkový kariérní test s využitím osobnosti Velké pětky a zájmů RIASEC. Podívejte se na svůj nejlepší zápas kariéry zdarma; odemkněte celý přehled za 9,90 $.",
+  "resultLabel": "Váš nejlepší zápas",
+  "resultMeta": "Holandský kód (zájmy)",
+  "barsTitle": "Vaše skóre",
+  "disclaimer": "Tato zpráva je nástroj pro sebereflexi vytvořený z vašich vlastních odpovědí. Není to psychologická diagnóza a výsledek zápasu není příslibem pracovního úspěchu.",
+  "locked": [
+    "Top 3 role se shodují v úplných detailech",
+    "Vaše silné stránky a mezery pro každou roli",
+    "90denní akční plán",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Měli byste změnit zaměstnání – nebo zůstat? Career Fit Test kombinuje profil osobnosti Big Five s hodnocením zájmu RIASEC, aby ukázal, jaké druhy práce se hodí k tomu, jak skutečně rádi přemýšlíte a pracujete.",
+    "Odpovíte na 56 rychlých otázek, uvidíte svůj nejlepší kariérní zápas zdarma a můžete odemknout celou zprávu se svými 3 nejlepšími rolemi, mezerami, které je třeba uzavřít, a 90denním akčním plánem za 9,90 $ – jednorázově, bez předplatného."
+  ],
+  "highlights": [
+    "Osobnost: otevřenost, svědomitost, extraverze, přívětivost a emocionální reaktivita, z veřejných položek IPIP Big Five",
+    "Zájmy: šest oblastí RIASEC — realistické, investigativní, umělecké, sociální, podnikavé a konvenční",
+    "Porovnejte skóre pro 26 rolí v oblasti technologií, zdravotnictví, vzdělávání, obchodu, práva a kreativní práce",
+    "Holandský kód (tři písmena) a vaše hlavní role zdarma"
+  ],
+  "faq": [
+    {
+      "q": "Je to skutečný psychologický test?",
+      "a": "Používá veřejné položky IPIP Big Five a jednoduchý model párování inspirovaný rámcem RIASEC. Je to nástroj sebereflexe, nikoli klinické hodnocení nebo záruka zaměstnání."
+    },
+    {
+      "q": "Jak dlouho to trvá?",
+      "a": "Asi 8 minut. 56 otázek, jedna na obrazovku, a kdykoli se můžete vrátit."
+    },
+    {
+      "q": "Jsou kladeny stejné otázky pokaždé?",
+      "a": "Ne. Každá návštěva si vylosuje novou sadu osobních a zájmových položek a zamíchá pořadí, takže test zůstane aktuální, pokud jej absolvujete znovu."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše skóre, váš holandský kód a váš nejlepší zápas kariéry. Placeno (9,90 $, jednorázově): 3 hlavní role podrobně, mezery a 90denní plán."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromý přehled. Platbu zajišťuje Creem."
+    },
+    {
+      "q": "Mohu získat náhradu?",
+      "a": "Pokud se sestava nenačte nebo je něco nefunkční, kontaktujte support@elwyn.app a my to napravíme. Podrobnosti naleznete na stránce Podmínky."
+    }
+  ]
+}

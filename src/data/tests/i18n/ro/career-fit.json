@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Test de adaptare la carieră",
+  "navTitle": "Potrivire în carieră",
+  "tagline": "Găsește cariera care ți se potrivește cu adevărat",
+  "metaDescription": "Test gratuit de adaptare în carieră cu 56 de întrebări folosind personalitatea Big Five și interesele RIASEC. Vezi gratuit meciul tău de top în carieră; deblocați raportul complet pentru 9,90 USD.",
+  "resultLabel": "Cel mai bun meci al tău",
+  "resultMeta": "Cod olandez (dobânzi)",
+  "barsTitle": "Scorurile tale",
+  "disclaimer": "Acest raport este un instrument de auto-reflecție construit din propriile răspunsuri. Nu este un diagnostic psihologic, iar un scor de meci nu este o promisiune de succes la locul de muncă.",
+  "locked": [
+    "Top 3 meciuri de rol în detaliu",
+    "Punctele forte și lacunele tale pentru fiecare rol",
+    "Un plan de acțiune de 90 de zile",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Ar trebui să schimbați locul de muncă - sau să rămâneți? Testul Career Fit combină un profil de personalitate Big Five cu o evaluare a interesului RIASEC pentru a arăta ce tipuri de muncă se potrivesc modului în care vă place să gândiți și să lucrați.",
+    "Răspunzi la 56 de întrebări rapide, vezi gratuit meciul tău de top în carieră și poți debloca raportul complet cu primele 3 roluri ale tale, lacune de eliminat și un plan de acțiune de 90 de zile pentru 9,90 USD — o singură dată, fără abonament."
+  ],
+  "highlights": [
+    "Personalitate: deschidere, conștiinciozitate, extraversie, agreabilitate și reactivitate emoțională, din domeniul public IPIP Big Five",
+    "Interese: șase domenii RIASEC — realiste, investigative, artistice, sociale, întreprinzătoare și convenționale",
+    "Scoruri de potrivire pentru 26 de roluri din domeniul tehnologiei, sănătății, educației, afacerilor, dreptului și creației",
+    "Un cod Holland (trei litere) și rolul dvs. de top gratuit"
+  ],
+  "faq": [
+    {
+      "q": "Este acesta un test psihologic real?",
+      "a": "Folosește articole IPIP Big Five din domeniul public și un model simplu de potrivire inspirat de cadrul RIASEC. Este un instrument de auto-reflecție, nu o evaluare clinică sau o garanție a locului de muncă."
+    },
+    {
+      "q": "Cât timp îi ia?",
+      "a": "Aproximativ 8 minute. 56 de întrebări, una pe ecran și puteți reveni oricând."
+    },
+    {
+      "q": "Sunt puse aceleași întrebări de fiecare dată?",
+      "a": "Nu. Fiecare vizită atrage un nou set de elemente de personalitate și de interes și amestecă comanda, astfel încât testul rămâne actual dacă îl reluați."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: barele tale de scor, codul tău Olanda și cel mai bun meci din carieră. Plătit (9,90 USD, o singură dată): primele 3 roluri în detaliu, lacune și un plan de 90 de zile."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat. Plata este gestionată de Creem."
+    },
+    {
+      "q": "Pot primi o rambursare?",
+      "a": "Dacă raportul nu se încarcă sau ceva este rupt, contactați support@elwyn.app și îl vom corecta. Consultați pagina Termeni pentru detalii."
+    }
+  ]
+}

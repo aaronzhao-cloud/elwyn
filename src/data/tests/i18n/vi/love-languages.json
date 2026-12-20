@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kiểm tra ngôn ngữ tình yêu",
+  "navTitle": "Ngôn ngữ tình yêu",
+  "tagline": "Khám phá cách bạn cảm thấy được yêu thương và chăm sóc nhất",
+  "metaDescription": "Bài kiểm tra ngôn ngữ tình yêu 30 câu hỏi miễn phí dành cho các cặp đôi và hẹn hò. Tìm cách tốt nhất để bạn cảm thấy được yêu thương, sau đó mở khóa hướng dẫn đầy đủ về mối quan hệ với giá 9,90 đô la.",
+  "resultLabel": "Cách hàng đầu để bạn cảm thấy được yêu thương",
+  "resultMeta": "Một trong sáu sở thích tình yêu",
+  "barsTitle": "Sáu sở thích của bạn",
+  "disclaimer": "Báo cáo này là hướng dẫn tự phản ánh để hiểu được sở thích của bạn trong các mối quan hệ thân thiết. Đó không phải là một chẩn đoán hay một phán quyết về mối quan hệ.",
+  "locked": [
+    "Sở thích tình yêu chính và phụ của bạn",
+    "Điều gì khiến bạn cảm thấy được yêu thương - và điều gì đang âm thầm làm bạn kiệt sức",
+    "Làm thế nào để yêu cầu những gì bạn cần mà không có vẻ khắt khe",
+    "Tặng gì cho đối tác có phong cách khác",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Mọi người cảm thấy được yêu thương theo những cách khác nhau: một số cần lời nói, một số cần thời gian, một số cần giúp đỡ trong việc rửa bát. Bài kiểm tra 30 câu hỏi này đo lường sáu sở thích — từ những lời khích lệ và thời gian tập trung đến những món quà chu đáo, sự giúp đỡ thiết thực, sự gần gũi nồng ấm và sự cùng phát triển.",
+    "Xem phong cách tình yêu chính của bạn miễn phí. Mở khóa hướng dẫn đầy đủ với giá 9,90 đô la để hiểu phong cách phụ của bạn, điều gì khiến bạn kiệt sức và cách yêu cầu những gì bạn cần — cho dù bạn đang hẹn hò hay đã kết hôn."
+  ],
+  "highlights": [
+    "Lời nói khích lệ - khen ngợi, đánh giá cao và khen ngợi trung thực",
+    "Thời gian tập trung - tập trung hoàn toàn khi không có điện thoại trên tay",
+    "Những món quà chu đáo — những món quà nhỏ thể hiện sự nhớ đến của ai đó",
+    "Trợ giúp trực tiếp — ai đó làm cho ngày của bạn trở nên dễ dàng hơn",
+    "Sự gần gũi ấm áp - một cái ôm, một cái nắm tay, sự thoải mái về thể xác",
+    "Chia sẻ tăng trưởng — một đối tác hỗ trợ các mục tiêu và sự phát triển của bạn"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là '5 ngôn ngữ tình yêu'?",
+      "a": "Không. Đây là một bài kiểm tra độc lập với sáu lĩnh vực ưu tiên và các câu hỏi của riêng chúng tôi. Nó không liên kết với bất kỳ cuốn sách hoặc đánh giá nhãn hiệu nào."
+    },
+    {
+      "q": "Các cặp đôi có thể mang nó cùng nhau?",
+      "a": "Có - đó là một trong những cách tốt nhất để sử dụng nó. Hãy tách riêng nó ra, sau đó so sánh những phong cách hàng đầu của bạn và nói về những gì mỗi người cần nhiều hơn."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: phong cách tình yêu hàng đầu của bạn và sáu thanh điểm của bạn. Được trả phí ($9,90, một lần): hướng dẫn đầy đủ về phong cách phụ của bạn, những gì khiến bạn kiệt sức, cách yêu cầu nhu cầu của bạn và các mẹo về khả năng tương thích."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Lời nói khích lệ"
+    },
+    {
+      "key": "time",
+      "name": "thời gian tập trung"
+    },
+    {
+      "key": "tokens",
+      "name": "Mã thông báo chu đáo"
+    },
+    {
+      "key": "help",
+      "name": "Trợ giúp thực hành"
+    },
+    {
+      "key": "closeness",
+      "name": "Sự gần gũi ấm áp"
+    },
+    {
+      "key": "growth",
+      "name": "Tăng trưởng chung"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Tôi cảm thấy được quan tâm nhất khi ai đó nói với tôi rằng họ tự hào về tôi."
+    },
+    {
+      "id": "w2",
+      "text": "Một lời khen chân thành có thể làm tôi vui cả ngày."
+    },
+    {
+      "id": "w3",
+      "text": "Tôi cần được nghe 'Anh yêu em' hay 'Anh đánh giá cao em', chứ không phải chỉ giả định điều đó."
+    },
+    {
+      "id": "w4",
+      "text": "Những lời nói tổn thương ở lại với tôi rất lâu."
+    },
+    {
+      "id": "w5",
+      "text": "Khi ai đó cảm ơn tôi vì điều gì đó nhỏ nhặt, tôi cảm thấy thực sự được nhìn nhận."
+    },
+    {
+      "id": "t1",
+      "text": "Đối với tôi, một bữa tối chậm rãi, không có điện thoại có ý nghĩa hơn một món quà đắt tiền."
+    },
+    {
+      "id": "t2",
+      "text": "Tôi cảm thấy được yêu thương khi ai đó dành cho tôi sự quan tâm trọn vẹn."
+    },
+    {
+      "id": "t3",
+      "text": "Tôi tận dụng tối đa thời gian bên nhau khi chỉ có hai chúng tôi."
+    },
+    {
+      "id": "t4",
+      "text": "Những kế hoạch bị hủy khiến tôi tổn thương nhiều hơn những gì mọi người có thể nhận ra."
+    },
+    {
+      "id": "t5",
+      "text": "Đi dạo và trò chuyện thực sự là ý tưởng của tôi về một buổi tối hoàn hảo."
+    },
+    {
+      "id": "g1",
+      "text": "Một sự ngạc nhiên nhỏ cho thấy ai đó nhớ điều gì đó về tôi có ý nghĩa rất lớn."
+    },
+    {
+      "id": "g2",
+      "text": "Tôi giữ những món quà, ghi chú hoặc đồ lưu niệm ý nghĩa trong nhiều năm."
+    },
+    {
+      "id": "g3",
+      "text": "Khi ai đó mang về cho tôi một chút gì đó sau chuyến đi, tôi cảm thấy được quan tâm."
+    },
+    {
+      "id": "g4",
+      "text": "Một món quà chu đáo mang ý nghĩa “Tôi biết bạn” hơn một món quà đắt tiền."
+    },
+    {
+      "id": "g5",
+      "text": "Việc quên đi một ngày quan trọng khiến tôi đau đớn hơn thường lệ."
+    },
+    {
+      "id": "h1",
+      "text": "Tôi cảm thấy được yêu thương khi ai đó giúp đỡ tôi một công việc khi tôi mệt mỏi hoặc bận rộn."
+    },
+    {
+      "id": "h2",
+      "text": "Đối với tôi hành động có ý nghĩa hơn lời nói."
+    },
+    {
+      "id": "h3",
+      "text": "Khi người bạn đời của tôi xử lý công việc mà tôi không thích, tôi cảm thấy được quan tâm."
+    },
+    {
+      "id": "h4",
+      "text": "Điều đó có ý nghĩa rất lớn khi ai đó nhận thấy tôi cần giúp đỡ và chỉ làm điều đó."
+    },
+    {
+      "id": "h5",
+      "text": "Tôi cảm thấy được hỗ trợ khi ai đó làm cho ngày của tôi dễ dàng hơn mà không cần yêu cầu."
+    },
+    {
+      "id": "c1",
+      "text": "Tôi cảm thấy an toàn và được yêu thương khi ai đó nắm tay hoặc ôm tôi."
+    },
+    {
+      "id": "c2",
+      "text": "Sự thoải mái về thể chất làm tôi bình tĩnh nhanh hơn lời nói."
+    },
+    {
+      "id": "c3",
+      "text": "Tôi thích ở gần người tôi yêu trong khi thư giãn hoặc xem thứ gì đó."
+    },
+    {
+      "id": "c4",
+      "text": "Một cái ôm ấm áp vào cuối một ngày vất vả thực sự tạo nên sự khác biệt đối với tôi."
+    },
+    {
+      "id": "c5",
+      "text": "Ngồi gần nhau khiến tôi cảm thấy được kết nối ngay cả khi không nói chuyện."
+    },
+    {
+      "id": "d1",
+      "text": "Tôi cảm thấy được yêu thương nhất khi có ai đó khuyến khích tôi phát triển."
+    },
+    {
+      "id": "d2",
+      "text": "Tôi muốn có một đối tác luôn ủng hộ các mục tiêu của tôi và tôn vinh sự tiến bộ của tôi."
+    },
+    {
+      "id": "d3",
+      "text": "Một người lắng nghe ý tưởng của tôi và thách thức tôi thử những điều mới khiến tôi cảm thấy được trân trọng."
+    },
+    {
+      "id": "d4",
+      "text": "Tôi cảm thấy được quan tâm khi ai đó dành thời gian để tìm hiểu những điều quan trọng đối với tôi."
+    },
+    {
+      "id": "d5",
+      "text": "Những mối quan hệ tốt nhất giúp tôi trở thành một phiên bản tốt hơn của chính mình."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Lời nói khích lệ",
+      "tagline": "Bạn cảm thấy được yêu thương khi nghe nó.",
+      "summary": "Những lời khen ngợi, đánh giá cao và những lời động viên chân thành sẽ tác động sâu sắc đến bạn. Bạn lặp lại những lời tử tế trong nhiều năm - và cả những lời gây tổn thương.",
+      "strengths": [
+        "Bạn nhận thấy nỗ lực và nói lời cảm ơn",
+        "Bạn rất giỏi trong việc cổ vũ mọi người",
+        "Bạn giao tiếp nồng nhiệt và cởi mở"
+      ],
+      "growth": [
+        "Lời nói có thể ở lại với bạn lâu hơn dự định",
+        "Sự im lặng có thể khiến bạn cảm thấy như không đồng tình",
+        "Cố gắng đừng đo lường tình yêu chỉ bằng những gì được nói ra"
+      ],
+      "relationships": "Nói với đối tác của bạn một cách rõ ràng: 'Tôi cần biết rằng bạn đánh giá cao tôi.' Yêu cầu họ nói cụ thể - những gì họ nhận thấy, không chỉ là 'làm tốt lắm'.",
+      "tips": [
+        "Yêu cầu một lời khen cụ thể mỗi tuần",
+        "Lưu ý khi hành động thể hiện tình yêu ngay cả khi lời nói im lặng",
+        "Bắt đầu cuộc trò chuyện bằng lời cảm ơn chân thành"
+      ]
+    },
+    "time": {
+      "name": "Thời gian tập trung",
+      "tagline": "Bạn cảm thấy được yêu thương khi ai đó dành cho bạn sự quan tâm trọn vẹn.",
+      "summary": "Một bữa tối không có điện thoại, một chuyến đi bộ dài, một cuộc trò chuyện thực sự - đó là nơi bạn cảm thấy có giá trị nhất. Kế hoạch bị hủy bỏ và việc nghe nửa vời gây tổn thương nhiều hơn những gì mọi người nhận ra.",
+      "strengths": [
+        "Bạn hiện diện trọn vẹn với mọi người",
+        "Bạn tạo ra những nghi thức chia sẻ có ý nghĩa",
+        "Bạn lắng nghe sâu sắc"
+      ],
+      "growth": [
+        "Bạn có thể cảm thấy không được yêu thương ngay cả khi ai đó đang cố gắng theo cách khác",
+        "Những tuần bận rộn có thể khiến bạn cảm thấy bị phớt lờ",
+        "Bạn có thể vượt quá lịch trình để bù đắp"
+      ],
+      "relationships": "Yêu cầu thời gian được bảo vệ - một cuộc hẹn hò hàng tuần, một giờ không có điện thoại - và bảo vệ nó theo cả hai cách.",
+      "tips": [
+        "Đặt ra một giờ không dùng điện thoại định kỳ với người bạn yêu thương",
+        "Hãy nói 'Anh nhớ em, chúng ta có thể sớm có thời gian thực được không?' thay vì chờ đợi",
+        "Hãy thử đi bộ 20 phút cùng nhau mỗi tuần một lần"
+      ]
+    },
+    "tokens": {
+      "name": "Mã thông báo chu đáo",
+      "tagline": "Bạn cảm thấy được yêu thương khi ai đó nhớ đến bạn theo những cách nhỏ nhặt.",
+      "summary": "Một chút ngạc nhiên, một lời nhắn, một món quà lưu niệm sau chuyến đi - không phải về tiền bạc. Đó là bằng chứng cho thấy ai đó đã nghĩ đến bạn khi bạn không ở đó.",
+      "strengths": [
+        "Bạn rất giỏi trong việc ghi nhớ những gì mọi người thích",
+        "Bạn chu đáo với những cử chỉ nhỏ",
+        "Bạn để ý chi tiết về những người bạn yêu thương"
+      ],
+      "growth": [
+        "Bạn có thể đọc quá nhiều vào một ngày bị lãng quên",
+        "Bạn có thể đánh đồng việc chi tiêu với việc quan tâm",
+        "Có thể nói những gì bạn thích thay vì bóng gió"
+      ],
+      "relationships": "Nói với đối tác của bạn rằng cử chỉ đó có ý nghĩa như thế nào đối với bạn: 'Đó không phải là cái giá, mà là bạn đã nghĩ đến tôi.'",
+      "tips": [
+        "Giữ một danh sách ngắn những điều nhỏ nhặt khiến bạn hạnh phúc",
+        "Yêu cầu ghi chú hoặc những điều ngạc nhiên nhỏ thay vì đưa ra gợi ý",
+        "Lập danh sách những món quà miễn phí mà mọi người cũng tặng bạn"
+      ]
+    },
+    "help": {
+      "name": "Trợ giúp thực hành",
+      "tagline": "Bạn cảm thấy được yêu thương khi ai đó làm cho ngày của bạn trở nên dễ dàng hơn.",
+      "summary": "Bạn nhận thấy nỗ lực. Ai đó giúp bạn làm việc nhà, giúp đỡ khi bạn mệt mỏi hoặc sửa chữa thứ gì đó mà không cần yêu cầu có ý nghĩa hơn cả những bông hoa.",
+      "strengths": [
+        "Bạn là người đáng tin cậy và thực tế",
+        "Bạn thể hiện tình yêu thông qua việc làm",
+        "Bạn đánh giá cao nỗ lực và sự theo đuổi"
+      ],
+      "growth": [
+        "Bạn có thể không nhận thấy những lời nói ngọt ngào trong khi chờ đợi hành động",
+        "Bạn có thể cảm thấy bị coi thường nếu sự giúp đỡ chỉ đến từ một phía",
+        "Yêu cầu giúp đỡ trước khi bạn kiệt sức"
+      ],
+      "relationships": "Đưa ra yêu cầu cụ thể và tử tế: 'Bạn có thể đảm nhận bữa tối vào các ngày thứ Ba không?' hoạt động tốt hơn 'Bạn không bao giờ giúp đỡ'.",
+      "tips": [
+        "Yêu cầu một nhiệm vụ cụ thể trong tuần này",
+        "Cảm ơn mọi người vì những nỗ lực mà bạn thấy",
+        "Hãy nói to rằng bạn muốn được hỗ trợ trước khi kiệt sức"
+      ]
+    },
+    "closeness": {
+      "name": "Sự gần gũi ấm áp",
+      "tagline": "Bạn cảm thấy được yêu thương thông qua sự tiếp xúc và sự hiện diện vật lý.",
+      "summary": "Một cái ôm, một cái nắm tay, ngồi sát vào ghế sofa - sự gần gũi về thể xác giúp bạn bình tĩnh và cảm thấy an toàn. Khoảng cách, ngay cả với liều lượng nhỏ, có thể mang lại cảm giác như bị từ chối.",
+      "strengths": [
+        "Bạn cho đi sự thoải mái một cách tự nhiên",
+        "Bạn là người tình cảm và hiện tại",
+        "Bạn xoa dịu những người xung quanh bạn"
+      ],
+      "growth": [
+        "Bạn có thể cảm thấy bị từ chối khi ai đó không có tâm trạng dễ xúc động",
+        "Khoảng cách vật lý có thể lớn hơn thực tế",
+        "Nói chuyện cởi mở về sở thích chạm"
+      ],
+      "relationships": "Chia sẻ những gì bạn thích: một cái ôm khi về nhà, nắm tay nhau đi dạo. Cũng hỏi xem đối tác của bạn thích được chạm vào như thế nào.",
+      "tips": [
+        "Bắt đầu ngày mới bằng một cái ôm thật sự",
+        "Yêu cầu sự thoải mái khi bạn cần thay vì cảm thấy chán nản",
+        "Kiểm tra sở thích của đối phương - việc chạm vào sẽ mang lại cảm giác dễ chịu cho cả hai"
+      ]
+    },
+    "growth": {
+      "name": "Tăng trưởng chung",
+      "tagline": "Bạn cảm thấy được yêu thương khi ai đó muốn bạn trở thành con người tốt nhất của mình.",
+      "summary": "Hỗ trợ cho mục tiêu của bạn, tò mò về ý tưởng của bạn và một đối tác cùng phát triển với bạn - đó là điều khiến bạn cảm thấy được trân trọng.",
+      "strengths": [
+        "Bạn tò mò và cởi mở với những ý tưởng mới",
+        "Bạn ủng hộ mục tiêu của mọi người",
+        "Bạn mang lại động lực cho các mối quan hệ"
+      ],
+      "growth": [
+        "Bạn có thể cảm thấy bế tắc khi đối phương không có tham vọng",
+        "Cố gắng đừng biến tình yêu thành một dự án",
+        "Dành những ngày nghỉ ngơi cho bản thân và người khác"
+      ],
+      "relationships": "Thường xuyên nói về các mục tiêu và ước mơ — đồng thời dành chỗ để ăn mừng những tiến bộ nhỏ cũng như những chiến thắng lớn.",
+      "tips": [
+        "Chia sẻ một mục tiêu mà bạn hào hứng trong tuần này",
+        "Hỏi đối tác xem họ đang hướng tới điều gì",
+        "Ăn mừng một chiến thắng nhỏ một cách ồn ào"
+      ]
+    }
+  }
+}

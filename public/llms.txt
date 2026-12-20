@@ -18,7 +18,7 @@ Elwyn is a self-reflection tool, not a clinical psychological assessment, medica
 
 ## Languages
 
-English lives at /; 10 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /ja/, /ko/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
+English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /da/, /no/, /fi/, /cs/, /hu/, /ro/, /el/, /tr/, /ja/, /ko/, /id/, /vi/, /th/, /hi/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
 
 ## Pages
 

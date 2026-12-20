@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Ücretsiz Sonuçlarla Dürüst Kendi Kendine Testler",
+    "siteDescription": "Ücretsiz kişisel değerlendirmeler: kariyer uyumu, 16 kişilik tipi, bağlanma stili, sevgi dilleri, iletişim stili, öğrenme stili, tükenmişlik kontrolü, yurtdışına uyum ve para kişiliği. Sonucunuzu ücretsiz görün; Tam raporlar tek seferlik ödemelerdir.",
+    "testsIndexTitle": "Tüm Testler — Ücretsiz Öz Değerlendirmeler",
+    "testsIndexDescription": "Dürüst sonuçlar veren ücretsiz öz değerlendirmeler: kariyer uyumu, 16 kişilik tipi, bağlanma stili, sevgi dilleri, iletişim stili, öğrenme stili, tükenmişlik kontrolü, yurtdışına uyum ve para kişiliği.",
+    "testTitle": "{title} — Ücretsiz, Dürüst, Kayıt Olmaya Gerek Yok",
+    "quizTitle": "{title} — Ücretsiz Test",
+    "reportTitle": "Raporunuz",
+    "reportDescription": "Kişiselleştirilmiş Elwyn raporunuz."
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "tests": "Testler",
+    "howItWorks": "Nasıl çalışır?",
+    "faq": "SSS",
+    "cta": "Ücretsiz teste katılın",
+    "language": "Dil"
+  },
+  "footer": {
+    "tests": "Testler",
+    "elwyn": "Elwyn",
+    "company": "Şirket",
+    "allTests": "Tüm testler",
+    "careerFit": "Kariyer uyumu testi",
+    "type16": "16 kişilik tipi",
+    "attachment": "Ek stili",
+    "money": "Para kişiliği",
+    "howItWorks": "Nasıl çalışır?",
+    "faq": "SSS",
+    "guides": "Kılavuzlar",
+    "shouldIChangeJobs": "İş değiştirmeli miyim?",
+    "whatCareerFitsMe": "Hangi kariyer bana uygun?",
+    "about": "Hakkında",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Hizmet Şartları",
+    "rights": "© {year} Elwyn. Her hakkı saklıdır."
+  },
+  "common": {
+    "startFree": "Ücretsiz başlayın",
+    "details": "Ayrıntılar",
+    "allTests": "Tüm testler",
+    "retake": "Testi tekrar yapın",
+    "downloadPdf": "PDF'yi indir",
+    "aboutTest": "← Bu test hakkında",
+    "questionsLine": "{n} soru · {min} dk. · {price} tam rapor",
+    "testsIndexQuestionsLine": "{n} sorular · {min} dk. · ücretsiz sonuç · {price} tam rapor",
+    "questionCount": "{n} sorular",
+    "minutesCount": "{min} dk"
+  },
+  "home": {
+    "heroBadge": "Ücretsiz sonuçlar · Kayıt yok",
+    "heroTagline": "Öz değerlendirmeler",
+    "heroTitleA": "Kendinizi biraz daha iyi tanıyın.",
+    "heroTitleB": "Sonucunuzu ücretsiz görün.",
+    "heroSubtitle": "Kariyer uyumu ve kişilik türünden bağlanma tarzı, iletişim, para alışkanlıkları ve tükenmişliğe kadar dokuz hızlı öz değerlendirme. Dürüstçe yanıt verin, sonucunuzu ücretsiz görün ve yalnızca ayrıntıyı istiyorsanız tam raporun kilidini açın.",
+    "browseAll": "Tüm testlere göz atın",
+    "careerFit": "Kariyer uyumu testi",
+    "noteTitle": "Tasarım gereği dürüst:",
+    "noteDesc": "Hesaba gerek yok. Her test 3-8 dakika sürer. Bunlar kişisel değerlendirme araçlarıdır; tıbbi, psikolojik veya finansal tavsiyeler değildir.",
+    "testsEyebrow": "Testler",
+    "testsHeading": "Bir test seçin",
+    "testsIntro": "Her test size ücretsiz bir sonuç verir. Raporun tamamı tek seferlik bir ödemedir; abonelik gerektirmez.",
+    "whyTagline": "Neden Elwyn",
+    "whyTitle": "Gerçekten kullanabileceğiniz sonuçlar",
+    "whySubtitle": "Dört harfli burç konuşması yok. Basit cevaplar, dürüst sınırlar ve bu hafta denenecek bir şey.",
+    "features": [
+      {
+        "title": "Önce ücretsiz sonuç",
+        "description": "Herhangi bir ödeme yapmadan önce türünüzü, seviyenizi veya ana eşleşmenizi görürsünüz. Ücretsiz kısmı görmek için e-posta kapısı yok."
+      },
+      {
+        "title": "Sade bir dil, jargon yok",
+        "description": "Puanlar, psikoloji terimlerinin duvarları değil, günlük kelimelerle ve sonraki pratik adımlarla açıklanmaktadır."
+      },
+      {
+        "title": "Tek seferlik fiyat, abonelik yok",
+        "description": "Tam raporların maliyeti bir kez 5,90 ila 9,90 ABD dolarıdır. Hesap yok, yinelenen ücret yok, PDF olarak saklayın."
+      },
+      {
+        "title": "Sınırlar konusunda dürüst",
+        "description": "Her sonucun ne olduğunu, ne olmadığını açıkça söylüyoruz. Klinik teşhis yok, yatırım tavsiyesi yok, aşırı iddia yok."
+      }
+    ],
+    "stepsTagline": "Nasıl çalışır?",
+    "stepsTitle": "Birkaç dakika içinde sorulardan faydalı bilgilere",
+    "stepsSubtitle": "Ekran başına bir soru. İstediğiniz zaman geri dönün.",
+    "steps": [
+      {
+        "title": "1. Bir test seçin",
+        "description": "İşi, kişiliği, ilişkileri, öğrenmeyi, parayı ve stresi kapsayan dokuz test."
+      },
+      {
+        "title": "2. Dürüstçe cevap verin",
+        "description": "3-8 dakika. Sorular her ziyarette dönüşümlü olarak tekrarlanır, böylece yeniden çekim taze hissettirir."
+      },
+      {
+        "title": "3. Sonucunuzu ücretsiz görün",
+        "description": "Türünüz, kodunuz veya seviyeniz artı yardımcı olacak puan çubukları."
+      },
+      {
+        "title": "4. İsterseniz tam raporun kilidini açın",
+        "description": "Bir kerelik ödeme. Güçlü yönler, kör noktalar, pratik ipuçları ve yazdırabileceğiniz bir PDF."
+      }
+    ],
+    "stepsCta": "Tüm testlere göz atın",
+    "faqTagline": "SSS",
+    "faqTitle": "Sorular, yanıtlandı",
+    "faq": [
+      {
+        "q": "Hangi testleri yapabilirim?",
+        "a": "Kariyer uyumu, 16 kişilik tipi, bağlanma stili, sevgi dilleri, iletişim stili, öğrenme stili, tükenmişlik öz kontrolü, yurtdışına uyum ve para kişiliği."
+      },
+      {
+        "q": "Bu psikolojik bir teşhis mi?",
+        "a": "Hayır. Her test, kendi cevaplarınızdan yola çıkarak oluşturulmuş bir öz değerlendirme aracıdır. Herhangi bir durumu teşhis etmez; eğer mücadele ediyorsanız kalifiye bir profesyonelle konuşun."
+      },
+      {
+        "q": "Ücretsiz olan ve ücretli olan nedir?",
+        "a": "Ücretsiz: ana sonucunuz ve ilgili yerlerde puan çubukları. Ücretli: Ayrıntılı bölümler ve pratik ipuçları içeren tam rapor. Her test, ödeme yapmadan önce fiyatını listeler."
+      },
+      {
+        "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+        "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlıdır. Ödeme Creem tarafından gerçekleştirilir."
+      },
+      {
+        "q": "Her seferinde aynı sorular mı soruluyor?",
+        "a": "Hayır. Her ziyarette yeni ve dengeli bir dizi soru ortaya çıkar ve sıra değişir, böylece testi yeniden yapmak yeni bir his verir."
+      },
+      {
+        "q": "Geri ödeme alabilir miyim?",
+        "a": "Rapor yüklenmezse veya bir şey bozulursa support@elwyn.app ile iletişime geçin, biz de sorunu düzeltelim. Ayrıntılar için Şartlar sayfasına bakın."
+      }
+    ],
+    "ctaTitle": "Kendinizi biraz daha iyi anlamaya hazır mısınız?",
+    "ctaSubtitle": "Her testte ücretsiz sonuçlar. Tam raporlar tek seferlik ödemelerdir; abonelik gerektirmez.",
+    "ctaBrowse": "Tüm testlere göz atın",
+    "ctaHow": "Nasıl çalışır?"
+  },
+  "tests": {
+    "eyebrow": "Testler",
+    "h1": "Ücretsiz öz değerlendirmeler",
+    "intro": "Bir test seçin, dürüstçe yanıtlayın ve sonucunuzu ücretsiz görün. Her test bir öz değerlendirme aracıdır; hesap yok, abonelik yok ve raporun tamamı yalnızca daha fazla ayrıntı istiyorsanız tek seferlik ödemedir.",
+    "disclaimer": "Tüm testler yalnızca yansıtma amaçlıdır. Bunlar tıbbi, psikolojik, mali veya hukuki tavsiye değildir. Küçük takımlar için bir takım değerlendirmesinin daha sonra yapılması planlanıyor."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Testler",
+    "startTest": "Ücretsiz testi başlatın",
+    "questionsLine": "{n} soru · yaklaşık {min} dk. · hesaba gerek yok",
+    "looksAt": "Bu test neye bakıyor?",
+    "freeVsPaid": "Ücretsiz önizleme ve tam rapor karşılaştırması",
+    "free": "Ücretsiz",
+    "fullReport": "Tam rapor — {price} bir kez",
+    "oneTimeNote": "Bir kerelik ödeme. Abonelik yok. Ödeme işlemi Creem tarafından güvenli bir şekilde gerçekleştirilir. Raporu tarayıcınızdan PDF olarak kaydedebilirsiniz.",
+    "pleaseNote": "Lütfen aklınızda bulundurun:",
+    "faq": "SSS",
+    "tryFree": "Ücretsiz deneyin",
+    "tryFreeText": "{n} soru, yaklaşık {min} dakika. Raporun tamamına karar vermeden önce sonucunuzu görün.",
+    "otherTests": "Diğer testler:",
+    "seeAll": "Tüm testleri görün",
+    "barsFreeItem": "Her alan için puan çubuklarınız"
+  },
+  "quiz": {
+    "questionOf": "{n} / {total} sorusu",
+    "likertHint": "Bu sizi ne kadar doğru tanımlıyor?",
+    "choiceHint": "Size en uygun seçeneği seçin",
+    "back": "Geri",
+    "startOver": "Yeniden başla",
+    "scoringTitle": "Cevaplarınız puanlanıyor…",
+    "scoringDesc": "Bu birkaç saniye sürer.",
+    "saveError": "Yanıtlarınız kaydedilemedi ({err}). Lütfen bağlantınızı kontrol edin ve son seçeneği tekrar seçin.",
+    "scale": [
+      "Kesinlikle katılmıyorum",
+      "Katılmıyorum",
+      "Nötr",
+      "Katılıyorum",
+      "Kesinlikle katılıyorum"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Raporunuz yükleniyor…",
+    "loadingDesc": "Ödemeyi yeni yaptıysanız bu sayfa birkaç saniyeliğine yenilenebilir.",
+    "errorTitle": "Rapor bulunamadı",
+    "errorCta": "Ücretsiz teste katılın",
+    "notFound": "Bu rapor bağlantısı mevcut değil. Bağlantıyı kontrol edin veya yeni bir tane oluşturmak için bir test yapın.",
+    "buildFail": "Raporunuzu oluştururken bir şeyler ters gitti. Lütfen sayfayı yenileyin.",
+    "loadFail": "Raporunuz yüklenemedi ({err}). Lütfen sayfayı yenileyin.",
+    "missingLink": "Rapor bağlantısı eksik. Kendi raporunuzu almak için bir test yapın.",
+    "confirming": "Ödemeniz onaylanıyor…",
+    "confirmingDesc": "Sıkı durun; bu genellikle birkaç saniye sürer.",
+    "freePreview": "Ücretsiz önizleme",
+    "previewIntro": "İşte cevaplarınız şunu gösteriyor. Ayrıntıları görmek için tam raporun kilidini açın.",
+    "unlockTitle": "Raporun tamamının kilidini açın",
+    "unlockBtn": "Raporun tamamının kilidini açın — {price}",
+    "unlockSub": "Bir kerelik ödeme. Abonelik yok. Creem tarafından ödeme.",
+    "lockedFallback": [
+      "Tam rapor ayrıntıları",
+      "Pratik sonraki adımlar",
+      "Saklayabileceğiniz temiz bir PDF"
+    ],
+    "yourResult": "Sonucunuz",
+    "yourScores": "Puanlarınız",
+    "moreScores": "Daha fazla puan",
+    "codeLabel": "Kod",
+    "paidEyebrow": "Tam raporunuz",
+    "match": "{fit}% eşleşme",
+    "strengths": "Güçlü yönler",
+    "gaps": "Kapatılacak boşluklar",
+    "plan": "90 günlük plan",
+    "month": "Ay {n}",
+    "top3": "İlk 3 maçınız",
+    "otherRoles": "Diğer yakın roller",
+    "openingCheckout": "Güvenli ödeme açılıyor…",
+    "paymentsNotOpen": "Bu rapora ilişkin ödemeler henüz açık değil. Lütfen kısa süre sonra tekrar kontrol edin.",
+    "checkoutUnavailable": "Ödeme geçici olarak kullanılamıyor. Lütfen bir dakika sonra tekrar deneyin.",
+    "networkError": "ağ hatası",
+    "downloadPdf": "PDF'yi indir",
+    "retake": "Testi tekrar yapın",
+    "allTests": "Tüm testler"
+  },
+  "server": {
+    "blockStrengths": "Güçlü yönleriniz",
+    "blockGrowth": "Nerede büyüyebilirsin",
+    "blockWork": "işte",
+    "blockRelationships": "Yakın ilişkilerde",
+    "blockTips": "Pratik sonraki adımlar",
+    "highestScore": "En yüksek puanınız {name} ({score}%).",
+    "lowestScore": "En düşük puanınız {name} ({score}%).",
+    "defaultDisclaimer": "Bu rapor, kendi cevaplarınızdan yola çıkarak oluşturulmuş bir öz değerlendirme aracıdır. Psikolojik veya tıbbi bir tanı değildir.",
+    "careerResultLabel": "En iyi kariyer maçınız",
+    "careerResultMeta": "Hollanda kodu (ilgi alanları)",
+    "careerResultTagline": "İlgi alanınıza ve kişiliğinize verilen yanıtlara göre 0-100 arası maç puanı.",
+    "careerBarsTitle": "Kişilik profiliniz",
+    "careerExtraBarsTitle": "İlgi profiliniz (RIASEC)",
+    "traits": {
+      "O": "Açıklık",
+      "C": "Vicdanlılık",
+      "E": "Dışadönüklük",
+      "A": "uyumluluk",
+      "N": "Duygusal tepkisellik"
+    },
+    "riasec": {
+      "R": "Gerçekçi",
+      "I": "Araştırmacı",
+      "A": "Sanatsal",
+      "S": "Sosyal",
+      "E": "Girişimci",
+      "C": "Geleneksel"
+    },
+    "careerFallback": {
+      "disclaimer": "Bu rapor, kendi cevaplarınızdan yola çıkarak oluşturulmuş bir öz değerlendirme aracıdır. Bu psikolojik bir teşhis değildir ve maç puanı iş başarısı vaadi değildir.",
+      "headline": "En güçlü eşiniz: {name}",
+      "summary": "Yanıtlarınız en güçlü şekilde {first} ({firstFit} eşleşme), ardından {second} (%{secondFit}) ve {third} (%{thirdFit})'ye işaret ediyor. Diğer yakın roller: {others}. En belirgin özelliğiniz {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): sen {phrase}{suffix}'sin",
+      "strengthAbove": "- bu rolün genellikle ihtiyaç duyduğunun üstünde.",
+      "strengthClose": "— bu rolün genellikle ihtiyaç duyduğu şeye yakın.",
+      "gapLine": "{name}: rolün genellikle {need} civarına ihtiyacı var, cevaplarınız {you} olduğunu gösteriyor. Boşluğu kapatmak için: {tip}",
+      "noGaps": "Bu rolün önemsediği özellikler konusunda büyük kör noktalar yok; bunu gerçek projelerde kanıtlamaya devam edin.",
+      "why": "{work} İlgi profiliniz, bu roldeki kişilerin yapmaktan hoşlandığı şeylerle %{riasecFit} örtüşüyor ve kişilik yanıtlarınız, rolün tipik profiline %{traitFit} yakın.",
+      "plan1": "Bu alanda küçük, gerçek bir görevle başlayın (haftada 3-4 saat) ve gösterebileceğiniz bir şeyi bitirin. {watchOut}",
+      "plan2": "Önce en büyük boşluk üzerinde çalışın. {gap} Zaten rolde olan birinden, çalışmanızla ilgili 20 dakikalık geri bildirim isteyin.",
+      "plan3": "Çalışmanızı kısa bir vaka çalışması halinde paketleyin ve CV'nize veya portföyünüze ekleyin. 5 role başvurun veya mevcut işinizle ilgili bir projeyi üstlenin."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "Meraklı, yaratıcı ve yeni fikirlere açık",
+        "low": "pratik, ayakları yere basan ve kanıtlanmış yolları tercih eder",
+        "tip": "yeni bir alanda küçük bir yan proje seçin ve bitirin."
+      },
+      "C": {
+        "high": "organize, güvenilir ve takip eden",
+        "low": "Esnek ve kendiliğinden, rutine daha az bağlı",
+        "tip": "Basit bir haftalık plan kullanın ve takip otomatik hale gelene kadar son teslim tarihlerini takip edin."
+      },
+      "E": {
+        "high": "insanlardan ve konuşmalardan güç alan",
+        "low": "sessiz ve bağımsız çalışma konusunda rahat",
+        "tip": "Her toplantıda bir kez konuşun ve her hafta ekibinize kısa bir güncelleme yapın."
+      },
+      "A": {
+        "high": "İşbirlikçi, empatik ve takım odaklı",
+        "low": "Doğrudan, sert fikirli ve başkalarına meydan okumaya istekli",
+        "tip": "Aktif dinleme alıştırması yapın ve bir takım arkadaşınızdan anlaşmazlıklarla nasıl başa çıkacağınız konusunda geri bildirim isteyin."
+      },
+      "N": {
+        "high": "Baskıyı hızlı hisseder ve risklere karşı tetikte olur",
+        "low": "Baskı altında sakin ve istikrarlı",
+        "tip": "uykuyu ve egzersizi koruyun ve stresi yönetilebilir tutmak için büyük görevleri küçük adımlara bölün."
+      }
+    }
+  }
+}

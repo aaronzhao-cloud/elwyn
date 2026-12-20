@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn - Rehelliset itsetestit ilmaisilla tuloksilla",
+    "siteDescription": "Ilmaiset itsearvioinnit: urasovitus, 16 persoonallisuustyyppiä, kiintymystyyli, rakkauskielet, kommunikointityyli, oppimistyyli, burnout check, ulkomaille sopeutuminen ja rahapersoonallisuus. Katso tuloksesi ilmaiseksi; täydelliset raportit ovat kertamaksuja.",
+    "testsIndexTitle": "Kaikki testit – ilmaiset itsearvioinnit",
+    "testsIndexDescription": "Ilmaiset itsearvioinnit rehellisillä tuloksilla: urasovitus, 16 persoonallisuustyyppiä, kiintymystyypit, rakkauskielet, kommunikointityyli, oppimistyyli, burnout check, ulkomailla sopeutuminen ja rahapersoonallisuus.",
+    "testTitle": "{title} — Ilmainen, rehellinen, ei kirjautumista",
+    "quizTitle": "{title} — Ilmainen testi",
+    "reportTitle": "Sinun raporttisi",
+    "reportDescription": "Henkilökohtainen Elwyn-raporttisi."
+  },
+  "nav": {
+    "home": "Kotiin",
+    "tests": "Testit",
+    "howItWorks": "Miten se toimii",
+    "faq": "FAQ",
+    "cta": "Tee ilmainen testi",
+    "language": "Kieli"
+  },
+  "footer": {
+    "tests": "Testit",
+    "elwyn": "Elwyn",
+    "company": "Yritys",
+    "allTests": "Kaikki testit",
+    "careerFit": "Sopivuustesti uralle",
+    "type16": "16 persoonallisuustyyppiä",
+    "attachment": "Kiinnitystyyli",
+    "money": "Raha persoonallisuus",
+    "howItWorks": "Miten se toimii",
+    "faq": "FAQ",
+    "guides": "Oppaat",
+    "shouldIChangeJobs": "Pitäisikö minun vaihtaa työpaikkaa?",
+    "whatCareerFitsMe": "Mikä ura sopii minulle?",
+    "about": "Tietoja",
+    "privacy": "Tietosuojakäytäntö",
+    "terms": "Palveluehdot",
+    "rights": "© {year} Elwyn. Kaikki oikeudet pidätetään."
+  },
+  "common": {
+    "startFree": "Aloita ilmaiseksi",
+    "details": "Yksityiskohdat",
+    "allTests": "Kaikki testit",
+    "retake": "Tee testi uudelleen",
+    "downloadPdf": "Lataa PDF",
+    "aboutTest": "← Tietoja tästä testistä",
+    "questionsLine": "{n} kysymykset · {min} min · {price} täydellinen raportti",
+    "testsIndexQuestionsLine": "{n} kysymykset · {min} min · ilmainen tulos · {price} täydellinen raportti",
+    "questionCount": "{n} kysymyksiä",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Ilmaiset tulokset · Ei ilmoittautumista",
+    "heroTagline": "Itsearvioinnit",
+    "heroTitleA": "Tunne itsesi hieman paremmin.",
+    "heroTitleB": "Katso tuloksesi ilmaiseksi.",
+    "heroSubtitle": "Yhdeksän nopeaa itsearviointia – uran sopivuudesta ja persoonallisuustyypistä kiintymystyyliin, viestintään, rahatottumuksiin ja loppuunpalamiseen. Vastaa rehellisesti, näet tuloksesi ilmaiseksi ja avaa koko raportti vain, jos haluat lisätietoja.",
+    "browseAll": "Selaa kaikkia testejä",
+    "careerFit": "Sopivuustesti uralle",
+    "noteTitle": "Suunnittelultaan rehellinen:",
+    "noteDesc": "Tiliä ei tarvita. Jokainen testi kestää 3–8 minuuttia. Nämä ovat itsetutkiskeluvälineitä, eivät lääketieteellisiä, psykologisia tai taloudellisia neuvoja.",
+    "testsEyebrow": "Testit",
+    "testsHeading": "Valitse testi",
+    "testsIntro": "Jokainen testi antaa sinulle ilmaisen tuloksen. Koko raportti on kertamaksu – ei tilausta.",
+    "whyTagline": "Miksi Elwyn",
+    "whyTitle": "Tuloksia, joita voit todella käyttää",
+    "whySubtitle": "Ei neljän kirjaimen horoskooppipuhetta. Selkeitä vastauksia, rehellisiä rajoja ja jotain kokeiltavaa tällä viikolla.",
+    "features": [
+      {
+        "title": "Ilmainen tulos ensin",
+        "description": "Näet tyyppisi, tasosi tai pääosumasi ennen kuin maksat mitään. Ei sähköpostiporttia ilmaisen osan näkemiseen."
+      },
+      {
+        "title": "Selkeää kieltä, ei ammattikieltä",
+        "description": "Pisteet selitetään jokapäiväisillä sanoilla, käytännöllisillä seuraavilla askeleilla – ei psykologian termien seinällä."
+      },
+      {
+        "title": "Kertahinta, ei tilausta",
+        "description": "Täydelliset raportit maksavat 5,90–9,90 dollaria kerran. Ei tiliä, ei toistuvaa maksua, säilytä se PDF-tiedostona."
+      },
+      {
+        "title": "Rehellinen rajoista",
+        "description": "Sanomme selkeästi, mikä kukin tulos on ja mikä ei. Ei kliinisiä diagnooseja, ei sijoitusneuvontaa, ei ylivaatimuksia."
+      }
+    ],
+    "stepsTagline": "Miten se toimii",
+    "stepsTitle": "Kysymyksistä hyödylliseen oivallukseen muutamassa minuutissa",
+    "stepsSubtitle": "Yksi kysymys per näyttö. Palaa milloin tahansa.",
+    "steps": [
+      {
+        "title": "1. Valitse testi",
+        "description": "Yhdeksän testiä, jotka kattavat työn, persoonallisuuden, ihmissuhteet, oppimisen, rahan ja stressin."
+      },
+      {
+        "title": "2. Vastaa rehellisesti",
+        "description": "3-8 minuuttia. Kysymykset vaihtuvat jokaisella käynnillä, joten uusintakerta tuntuu tuoreelta."
+      },
+      {
+        "title": "3. Katso tuloksesi ilmaiseksi",
+        "description": "Tyyppisi, koodisi tai tasosi – plus tulospalkit, joissa ne auttavat."
+      },
+      {
+        "title": "4. Avaa koko raportti, jos haluat sen",
+        "description": "Kertamaksu. Vahvuuksia, kuolleita kulmia, käytännön vinkkejä ja tulostettava PDF."
+      }
+    ],
+    "stepsCta": "Selaa kaikkia testejä",
+    "faqTagline": "FAQ",
+    "faqTitle": "Kysymyksiä, vastattu",
+    "faq": [
+      {
+        "q": "Mitä testejä voin tehdä?",
+        "a": "Urakuvio, 16 persoonallisuustyyppiä, kiintymystyyli, rakkauskielet, kommunikointityyli, oppimistyyli, burnout-itsetarkastus, ulkomailla sopeutuminen ja rahapersoonallisuus."
+      },
+      {
+        "q": "Onko tämä psykologinen diagnoosi?",
+        "a": "Ei. Jokainen testi on itsetutkiskelutyökalu, joka on rakennettu omista vastauksistasi. Se ei diagnosoi mitään tilaa - jos sinulla on vaikeuksia, keskustele pätevän ammattilaisen kanssa."
+      },
+      {
+        "q": "Mikä on ilmaista ja mikä maksullista?",
+        "a": "Ilmainen: päätulos ja pistepalkit tarvittaessa. Maksettu: koko raportti yksityiskohtaisilla osioilla ja käytännön vinkeillä. Jokainen testi listaa hintansa ennen kuin maksat."
+      },
+      {
+        "q": "Tarvitsenko tilin tai sähköpostin?",
+        "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin. Maksun hoitaa Creem."
+      },
+      {
+        "q": "Kysytäänkö samoja kysymyksiä joka kerta?",
+        "a": "Ei. Jokainen käynti kerää tasapainoisen joukon kysymyksiä ja sekoittaa järjestyksen, joten kokeen uusiminen tuntuu tuoreelta."
+      },
+      {
+        "q": "Voinko saada hyvityksen?",
+        "a": "Jos raportti ei lataudu tai jokin on rikki, ota yhteyttä support@elwyn.app niin korjaamme asian. Katso lisätiedot Ehdot-sivulta."
+      }
+    ],
+    "ctaTitle": "Oletko valmis ymmärtämään itseäsi hieman paremmin?",
+    "ctaSubtitle": "Ilmaiset tulokset jokaisesta testistä. Täydelliset raportit ovat kertamaksuja – ei tilausta.",
+    "ctaBrowse": "Selaa kaikkia testejä",
+    "ctaHow": "Miten se toimii"
+  },
+  "tests": {
+    "eyebrow": "Testit",
+    "h1": "Ilmaiset itsearvioinnit",
+    "intro": "Valitse testi, vastaa rehellisesti ja näet tuloksesi ilmaiseksi. Jokainen testi on itsetutkiskelutyökalu – ei tiliä, ei tilausta, ja koko raportti on kertamaksu vain, jos haluat lisätietoja.",
+    "disclaimer": "Kaikki testit ovat vain pohdintaa varten. Ne eivät ole lääketieteellisiä, psykologisia, taloudellisia tai oikeudellisia neuvoja. Pienten ryhmien ryhmäarviointi on suunniteltu myöhemmin."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Testit",
+    "startTest": "Aloita ilmainen testi",
+    "questionsLine": "{n} kysymyksiä · noin {min} min · tiliä ei tarvita",
+    "looksAt": "Mitä tämä testi näyttää",
+    "freeVsPaid": "Ilmainen esikatselu vs koko raportti",
+    "free": "Ilmainen",
+    "fullReport": "Koko raportti - {price} kerran",
+    "oneTimeNote": "Kertamaksu. Ei tilausta. Creem hoitaa kassan turvallisesti. Voit tallentaa raportin PDF-muodossa selaimestasi.",
+    "pleaseNote": "Huomaa:",
+    "faq": "FAQ",
+    "tryFree": "Kokeile ilmaiseksi",
+    "tryFreeText": "{n} kysymyksiä, noin {min} minuuttia. Katso tuloksesi ennen kuin päätät koko raportin.",
+    "otherTests": "Muut testit:",
+    "seeAll": "Katso kaikki testit",
+    "barsFreeItem": "Pistepalkkisi jokaiselle alueelle"
+  },
+  "quiz": {
+    "questionOf": "Kysymys {n} / {total}",
+    "likertHint": "Kuinka tarkasti tämä kuvaa sinua?",
+    "choiceHint": "Valitse sinulle parhaiten sopiva vaihtoehto",
+    "back": "Takaisin",
+    "startOver": "Aloita alusta",
+    "scoringTitle": "Pisteillä vastauksiasi…",
+    "scoringDesc": "Tämä kestää muutaman sekunnin.",
+    "saveError": "Vastauksiasi ei voitu tallentaa ({err}). Tarkista yhteytesi ja valitse viimeinen vaihtoehto uudelleen.",
+    "scale": [
+      "jyrkästi eri mieltä",
+      "eri mieltä",
+      "Neutraali",
+      "samaa mieltä",
+      "Vahvasti samaa mieltä"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Ladataan raporttiasi…",
+    "loadingDesc": "Jos maksoit juuri, tämä sivu saattaa päivittyä muutaman sekunnin ajan.",
+    "errorTitle": "Raporttia ei löydy",
+    "errorCta": "Tee ilmainen testi",
+    "notFound": "Tätä raporttilinkkiä ei ole olemassa. Tarkista linkki tai tee uusi testi.",
+    "buildFail": "Jotain meni pieleen raporttiasi laadittaessa. Päivitä sivu.",
+    "loadFail": "Raporttiasi ei voitu ladata ({err}). Päivitä sivu.",
+    "missingLink": "Raporttilinkki puuttuu. Tee testi saadaksesi oman raportin.",
+    "confirming": "Vahvistetaan maksua…",
+    "confirmingDesc": "Pidä kiinni – tämä kestää yleensä muutaman sekunnin.",
+    "freePreview": "Ilmainen esikatselu",
+    "previewIntro": "Tässä on mitä vastauksesi osoittavat. Avaa koko raportti nähdäksesi yksityiskohdat.",
+    "unlockTitle": "Avaa koko raportti",
+    "unlockBtn": "Avaa koko raportti — {price}",
+    "unlockSub": "Kertamaksu. Ei tilausta. Kassalle Creem.",
+    "lockedFallback": [
+      "Raportin täydelliset tiedot",
+      "Käytännön seuraavat vaiheet",
+      "Puhdas PDF, jonka voit säilyttää"
+    ],
+    "yourResult": "Sinun tuloksesi",
+    "yourScores": "Sinun pisteesi",
+    "moreScores": "Lisää pisteitä",
+    "codeLabel": "Koodi",
+    "paidEyebrow": "Koko raporttisi",
+    "match": "{fit}% vastaavuus",
+    "strengths": "Vahvuudet",
+    "gaps": "Tiivistettävät aukot",
+    "plan": "90 päivän suunnitelma",
+    "month": "Kuukausi {n}",
+    "top3": "3 parasta otteluasi",
+    "otherRoles": "Muut läheiset roolit",
+    "openingCheckout": "Avataan suojattua kassaa…",
+    "paymentsNotOpen": "Tämän raportin maksuja ei ole vielä avattu. Tarkista tilanne pian uudelleen.",
+    "checkoutUnavailable": "Checkout on tilapäisesti poissa käytöstä. Yritä uudelleen hetken kuluttua.",
+    "networkError": "verkkovirhe",
+    "downloadPdf": "Lataa PDF",
+    "retake": "Tee testi uudelleen",
+    "allTests": "Kaikki testit"
+  },
+  "server": {
+    "blockStrengths": "Sinun vahvuutesi",
+    "blockGrowth": "Missä voit kasvaa",
+    "blockWork": "töissä",
+    "blockRelationships": "Lähisuhteissa",
+    "blockTips": "Käytännön seuraavat vaiheet",
+    "highestScore": "Korkein pisteesi on {name} ({score}%).",
+    "lowestScore": "Alhaisin pisteesi on {name} ({score}%).",
+    "defaultDisclaimer": "Tämä raportti on itsetutkiskelutyökalu, joka on rakennettu omista vastauksistasi. Se ei ole psykologinen tai lääketieteellinen diagnoosi.",
+    "careerResultLabel": "Urallesi paras ottelu",
+    "careerResultMeta": "Hollannin koodi (kiinnostuksen kohteet)",
+    "careerResultTagline": "Vastaa pisteet 0–100 kiinnostuksesi ja persoonallisuutesi perusteella.",
+    "careerBarsTitle": "Persoonallisuusprofiilisi",
+    "careerExtraBarsTitle": "Kiinnostusprofiilisi (RIASEC)",
+    "traits": {
+      "O": "Avoimuus",
+      "C": "Tunnollisuus",
+      "E": "Ekstraversio",
+      "A": "Suvaitsevaisuus",
+      "N": "Emotionaalinen reaktiivisuus"
+    },
+    "riasec": {
+      "R": "Realistinen",
+      "I": "Tutkiva",
+      "A": "Taiteellinen",
+      "S": "Sosiaalinen",
+      "E": "Yrittelevä",
+      "C": "Perinteinen"
+    },
+    "careerFallback": {
+      "disclaimer": "Tämä raportti on itsetutkiskelutyökalu, joka on rakennettu omista vastauksistasi. Se ei ole psykologinen diagnoosi, eikä ottelutulos ole lupaus työn menestyksestä.",
+      "headline": "Vahvin ottelusi: {name}",
+      "summary": "Vastauksesi viittaa voimakkaimmin kohtaan {first} ({firstFit}% vastaavuus), jota seuraa {second} ({secondFit}%) ja {third} ({thirdFit}%). Muut läheiset roolit: {others}. Selkein ominaisuutesi on {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): olet {phrase}{suffix}",
+      "strengthAbove": "— enemmän kuin mitä tämä rooli yleensä tarvitsee.",
+      "strengthClose": "– lähellä sitä, mitä tämä rooli yleensä tarvitsee.",
+      "gapLine": "{name}: rooli tarvitsee yleensä noin {need}, vastauksesi viittaavat {you}. Tukeaksesi aukko: {tip}",
+      "noGaps": "Ei suuria sokeita pisteitä ominaisuuksissa, joista tämä rooli välittää – todista se jatkuvasti oikeissa projekteissa.",
+      "why": "{work} Kiinnostusprofiilisi vastaa {riasecFit}% sen kanssa, mitä tässä roolissa olevat ihmiset tekevät, ja persoonallisuutesi vastaukset ovat {traitFit}% lähellä roolin tyypillistä profiilia.",
+      "plan1": "Aloita yhdellä pienellä, todellisella tehtävällä tällä alalla (3–4 tuntia viikossa) ja tee jotain, jonka voit näyttää. {watchOut}",
+      "plan2": "Työskentele ensin suurimman aukon parissa. {gap} Pyydä joltakulta roolissa olevalta henkilöltä 20 minuuttia palautetta työstäsi.",
+      "plan3": "Pakkaa työsi lyhyeen tapaustutkimukseen ja liitä se CV:hen tai portfolioosi. Hae viiteen rooliin tai ota vastaan ​​vastaava projekti nykyisessä työssäsi."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "utelias, mielikuvituksellinen ja avoin uusille ideoille",
+        "low": "käytännöllinen, maadoitettu ja suosii hyväksi havaittuja tapoja",
+        "tip": "valitse yksi pieni sivuprojekti uudella alueella ja viimeistele se."
+      },
+      "C": {
+        "high": "organisoitu, luotettava ja läpikäyvä",
+        "low": "joustava ja spontaani, vähemmän rutiinin sidottu",
+        "tip": "käytä yksinkertaista viikkosuunnitelmaa ja seuraa määräaikoja, kunnes seuranta muuttuu automaattiseksi."
+      },
+      "E": {
+        "high": "energiaa ihmisistä ja keskustelusta",
+        "low": "mukava työskennellä hiljaa ja itsenäisesti",
+        "tip": "puhu kerran jokaisessa kokouksessa ja anna lyhyt päivitys tiimillesi joka viikko."
+      },
+      "A": {
+        "high": "yhteistyökykyinen, empaattinen ja tiimihenkinen",
+        "low": "suora, kovamielinen ja halukas haastamaan muut",
+        "tip": "harjoittele aktiivista kuuntelua ja pyydä tiimitoveriltasi palautetta siitä, miten käsittelet erimielisyyksiä."
+      },
+      "N": {
+        "high": "nopeasti tunteva paine ja valppaana riskeistä",
+        "low": "rauhallinen ja vakaa paineen alla",
+        "tip": "suojaa unta ja liikuntaa ja jaa suuret tehtävät pieniin osiin stressin hallintaan."
+      }
+    }
+  }
+}

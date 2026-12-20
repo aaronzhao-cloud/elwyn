@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistisk - praktisk, verktøy, ting",
+    "I": "Undersøkende — analyse, ideer, problemløsning",
+    "A": "Kunstnerisk — kreativitet, design, uttrykk",
+    "S": "Sosialt — hjelpe, undervise, mennesker",
+    "E": "Foretaksom - lede, overtale, selge",
+    "C": "Konvensjonell - rekkefølge, data, prosess"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Backend-utvikler",
+      "work": "Bygger APIer, tjenester og datamodeller som driver produkter.",
+      "watchOut": "Lange solo-feilsøkingsøkter – jevnt fokus og tålmodighet for detaljer."
+    },
+    "frontend-developer": {
+      "title": "Frontend utvikler",
+      "work": "Gjør design om til raske, tilgjengelige grensesnitt folk bruker hver dag.",
+      "watchOut": "Hyppig kontekstveksling mellom design, kode og tilbakemelding."
+    },
+    "data-analyst": {
+      "title": "Dataanalytiker",
+      "work": "Gjør rå tall til klare svar og dashboards for beslutninger.",
+      "watchOut": "Massevis av dataopprydding og interessentspørsmål – presisjon er viktig."
+    },
+    "data-scientist": {
+      "title": "Dataforsker / ML-ingeniør",
+      "work": "Bygger modeller og eksperimenter for å forutsi, klassifisere og forklare.",
+      "watchOut": "Usikre resultater og mye matematikk - komfort med tvetydighet kreves."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE-ingeniør",
+      "work": "Holder systemene pålitelige med automatisering, overvåking og feilrettinger.",
+      "watchOut": "Tilkallingspress og rask hendelsesrespons."
+    },
+    "qa-engineer": {
+      "title": "QA / Testingeniør",
+      "work": "Finner det som bryter før brukerne gjør det og holder kvaliteten forutsigbar.",
+      "watchOut": "Gjentatte kontroller - tålmodighet og systematiske vaner betyr noe."
+    },
+    "product-manager": {
+      "title": "Produktsjef",
+      "work": "Bestemmer hva som skal bygges videre og tilpasser design, teknologi og virksomhet.",
+      "watchOut": "Konstante møter og konkurrerende prioriteringer - du trenger en tykk hud."
+    },
+    "ux-designer": {
+      "title": "UX / UI designer",
+      "work": "Forsker på brukerbehov og designer flyter og grensesnitt som føles enkle.",
+      "watchOut": "Subjektive tilbakemeldingsrunder - du må forsvare og revidere ideer."
+    },
+    "tech-support": {
+      "title": "Teknisk støtte / kundesuksessingeniør",
+      "work": "Hjelper kunder med å løse tekniske problemer og få verdi ut av produktet.",
+      "watchOut": "Gjentatte billetter og emosjonelle samtaler - tålmodighet er nøkkelen."
+    },
+    "security-engineer": {
+      "title": "Sikkerhetsingeniør",
+      "work": "Finner og lukker svakheter før angripere gjør det.",
+      "watchOut": "Må holde seg oppdatert - oppmerksomhet på detaljer er ikke omsettelig."
+    },
+    "engineering-manager": {
+      "title": "Ingeniørsjef",
+      "work": "Utvider et team av ingeniører og holder leveringen sunn.",
+      "watchOut": "Mindre tid på å skrive kode - mange problemer med mennesker."
+    },
+    "marketing-manager": {
+      "title": "Markedssjef",
+      "work": "Planlegger kampanjer og budskap som når og overbeviser den rette målgruppen.",
+      "watchOut": "Konstant press for å treffe tall – motstandskraft og toleranse for tvetydighet betyr noe."
+    },
+    "sales-manager": {
+      "title": "Kontorsjef / Salgssjef",
+      "work": "Bygger relasjoner med kunder og inngår avtaler som oppfyller inntektsmålene.",
+      "watchOut": "Avvisning er en del av hver uke - du trenger tykk hud og jevn oppfølging."
+    },
+    "accountant": {
+      "title": "Regnskapsfører",
+      "work": "Holder økonomiske poster nøyaktige og utarbeider rapporter og skatteregistreringer.",
+      "watchOut": "Repeterende detaljarbeid og harde tidsfrister – en lapp koster tid å fikse."
+    },
+    "financial-analyst": {
+      "title": "Finansanalytiker",
+      "work": "Bygger modeller og analyser for å veilede budsjetter og investeringsbeslutninger.",
+      "watchOut": "Høy innsats på hvert tall – feil er synlige og tidsfrister er stramme."
+    },
+    "teacher": {
+      "title": "Lærer",
+      "work": "Planlegger leksjoner og hjelper elevene å forstå, øve og vokse.",
+      "watchOut": "Følelsesmessig arbeid er konstant - tålmodighet og klare grenser holder deg i gang."
+    },
+    "nurse": {
+      "title": "Registrert sykepleier",
+      "work": "Har omsorg for pasienter, overvåker deres tilstand og koordinerer med leger.",
+      "watchOut": "Lange skift og høyt stress – fysisk utholdenhet og følelsesmessig ro betyr noe."
+    },
+    "doctor": {
+      "title": "Lege",
+      "work": "Diagnostiserer tilstander og bestemmer behandling med pasienter og kollegaer.",
+      "watchOut": "År med studier og liv-eller-død beslutninger - vedvarende fokus og ansvar."
+    },
+    "lawyer": {
+      "title": "Advokat",
+      "work": "Forsker på regler, bygger argumenter og representerer klienter i tvister.",
+      "watchOut": "Lange timer og motstandsdyktig arbeid - presisjon og motstandskraft er avgjørende."
+    },
+    "graphic-designer": {
+      "title": "Grafisk designer",
+      "work": "Skaper visuals, layouter og merkevarer som kommuniserer et budskap.",
+      "watchOut": "Tilbakemeldinger fra kunder kan bety mange revisjoner – du trenger tykk hud og klare truser."
+    },
+    "mechanical-engineer": {
+      "title": "Maskiningeniør",
+      "work": "Designer, tester og forbedrer maskiner, produkter og produksjonsprosesser.",
+      "watchOut": "Design må overleve testing i den virkelige verden – tålmodighet for iterasjon og detaljer."
+    },
+    "civil-engineer": {
+      "title": "Sivilingeniør",
+      "work": "Planlegger og fører tilsyn med bygging av veier, broer og bygninger.",
+      "watchOut": "Sikkerhet og budsjetter avhenger begge av kontrollene dine – strenghet og tilstedeværelse på stedet er viktig."
+    },
+    "social-worker": {
+      "title": "Sosialarbeider",
+      "work": "Støtter mennesker som møter vanskeligheter og knytter dem til tjenester.",
+      "watchOut": "Tunge emosjonelle saker - grenser og egenomsorg er ikke valgfritt."
+    },
+    "operations-manager": {
+      "title": "Driftsleder",
+      "work": "Holder de daglige prosessene løpende og teamene koordinert.",
+      "watchOut": "Konstant brannslukking på tvers av mange detaljer – du trenger ro og prioritering."
+    },
+    "research-scientist": {
+      "title": "Forsker",
+      "work": "Designer studier, kjører eksperimenter og publiserer hva bevisene viser.",
+      "watchOut": "Finansiering og lange tidslinjer - utholdenhet gjennom fiasko er en del av jobben."
+    },
+    "hr-specialist": {
+      "title": "HR / People Specialist",
+      "work": "Rekrutterer, støtter og utvikler mennesker, og håndterer arbeidsplasspolitikk.",
+      "watchOut": "Balansering av ansattes behov og selskapets regler – rettferdighet og konfidensialitet er viktig."
+    }
+  }
+}

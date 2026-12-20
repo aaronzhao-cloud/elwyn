@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realist - hands-on, instrumente, lucruri",
+    "I": "Investigativ - analiză, idei, rezolvare de probleme",
+    "A": "Artistic - creativitate, design, expresie",
+    "S": "Social - ajutor, predare, oameni",
+    "E": "Întreprinzător — a conduce, a convinge, a vinde",
+    "C": "Convențional - comandă, date, proces"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Dezvoltator backend",
+      "work": "Creează API-uri, servicii și modele de date care alimentează produsele.",
+      "watchOut": "Sesiuni lungi de depanare solo — concentrare constantă și răbdare pentru detalii contează."
+    },
+    "frontend-developer": {
+      "title": "Dezvoltator Frontend",
+      "work": "Transformă design-urile în interfețe rapide și accesibile pe care oamenii le folosesc în fiecare zi.",
+      "watchOut": "Schimbarea frecventă a contextului între design, cod și feedback."
+    },
+    "data-analyst": {
+      "title": "Analist de date",
+      "work": "Transformă numerele brute în răspunsuri clare și tablouri de bord pentru decizii.",
+      "watchOut": "O mulțime de întrebări privind curățarea datelor și părțile interesate — precizia contează."
+    },
+    "data-scientist": {
+      "title": "Data Scientist / ML Engineer",
+      "work": "Construiește modele și experimente pentru a prezice, clasifica și explica.",
+      "watchOut": "Rezultate incerte și o mulțime de matematică - este necesar confortul cu ambiguitatea."
+    },
+    "devops-engineer": {
+      "title": "Inginer DevOps / SRE",
+      "work": "Menține sistemele fiabile cu automatizare, monitorizare și remedieri de incidente.",
+      "watchOut": "Presiune la apel și răspuns rapid la incident."
+    },
+    "qa-engineer": {
+      "title": "QA / Inginer de testare",
+      "work": "Găsește ceea ce se întrerupe înainte ca utilizatorii să o facă și menține calitatea previzibilă.",
+      "watchOut": "Verificări repetitive — răbdarea și obiceiurile sistematice contează."
+    },
+    "product-manager": {
+      "title": "Manager de produs",
+      "work": "Decide ce să construiască în continuare și aliniază designul, tehnologia și afacerile.",
+      "watchOut": "Întâlniri constante și priorități concurente — aveți nevoie de o piele groasă."
+    },
+    "ux-designer": {
+      "title": "Designer UX/UI",
+      "work": "Cercetează nevoile utilizatorilor și proiectează fluxuri și interfețe care par ușor.",
+      "watchOut": "Runde de feedback subiectiv — trebuie să aperi și să revizuiești ideile."
+    },
+    "tech-support": {
+      "title": "Suport tehnic / Inginer pentru succesul clienților",
+      "work": "Ajută clienții să rezolve probleme tehnice și să obțină valoare din produs.",
+      "watchOut": "Bilete repetitive și conversații emoționante — răbdarea este cheia."
+    },
+    "security-engineer": {
+      "title": "Inginer de securitate",
+      "work": "Găsește și închide punctele slabe înainte ca atacatorii să o facă.",
+      "watchOut": "Trebuie să rămână la curent – ​​atenția la detalii nu este negociabilă."
+    },
+    "engineering-manager": {
+      "title": "Manager de inginerie",
+      "work": "Crește o echipă de ingineri și menține livrarea sănătoasă.",
+      "watchOut": "Mai puțin timp pentru scrierea codului - probleme cu multe persoane."
+    },
+    "marketing-manager": {
+      "title": "Manager de marketing",
+      "work": "Planifică campanii și mesaje care ajung și convinge publicul potrivit.",
+      "watchOut": "Presiunea constantă pentru a atinge cifrele — reziliența și toleranța față de ambiguitate contează."
+    },
+    "sales-manager": {
+      "title": "Director de cont / Director de vanzari",
+      "work": "Construiește relații cu clienții și încheie tranzacții care îndeplinesc obiectivele de venituri.",
+      "watchOut": "Respingerea face parte din fiecare săptămână – aveți nevoie de piele groasă și de o continuare constantă."
+    },
+    "accountant": {
+      "title": "Contabil",
+      "work": "Păstrează înregistrările financiare exacte și pregătește rapoarte și dosare fiscale.",
+      "watchOut": "Lucru cu detalii repetitive și termene limită grele — un derapaj costă timp pentru a remedia."
+    },
+    "financial-analyst": {
+      "title": "Analist financiar",
+      "work": "Construiește modele și analize pentru a ghida bugetele și deciziile de investiții.",
+      "watchOut": "Mize mari pentru fiecare număr - greșelile sunt vizibile și termenele limită sunt strânse."
+    },
+    "teacher": {
+      "title": "Profesor",
+      "work": "Planifică lecțiile și îi ajută pe elevi să înțeleagă, să exerseze și să crească.",
+      "watchOut": "Munca emoțională este constantă – răbdarea și limitele clare te țin în continuare."
+    },
+    "nurse": {
+      "title": "Asistenta inregistrata",
+      "work": "Se îngrijește de pacienți, le monitorizează starea și se coordonează cu medicii.",
+      "watchOut": "Schimburile lungi și stresul ridicat — rezistența fizică și calmul emoțional contează."
+    },
+    "doctor": {
+      "title": "medic",
+      "work": "Diagnostică afecțiunile și decide tratamentul împreună cu pacienții și colegii.",
+      "watchOut": "Ani de studiu și decizii pe viață sau pe moarte — concentrare susținută și responsabilitate."
+    },
+    "lawyer": {
+      "title": "avocat",
+      "work": "Cercetează reguli, construiește argumente și reprezintă clienții în dispute.",
+      "watchOut": "Orele lungi și munca adversă — precizia și rezistența sunt esențiale."
+    },
+    "graphic-designer": {
+      "title": "Designer grafic",
+      "work": "Creează imagini, machete și mărci care comunică un mesaj.",
+      "watchOut": "Feedback-ul clienților poate însemna multe revizuiri — aveți nevoie de piele groasă și slipuri clare."
+    },
+    "mechanical-engineer": {
+      "title": "Inginer mecanic",
+      "work": "Proiectează, testează și îmbunătățește mașini, produse și procese de fabricație.",
+      "watchOut": "Design-urile trebuie să supraviețuiască testărilor din lumea reală - răbdare pentru iterare și detalii."
+    },
+    "civil-engineer": {
+      "title": "Inginer civil",
+      "work": "Planifică și supraveghează construirea de drumuri, poduri și clădiri.",
+      "watchOut": "Siguranța și bugetele depind ambele de verificările dvs. – rigoarea și prezența pe site contează."
+    },
+    "social-worker": {
+      "title": "Asistent social",
+      "work": "Sprijină persoanele care se confruntă cu dificultăți și îi conectează cu servicii.",
+      "watchOut": "Cazuri emoționale grele - limitele și îngrijirea de sine nu sunt opționale."
+    },
+    "operations-manager": {
+      "title": "Manager operațiuni",
+      "work": "Menține procesele de zi cu zi să funcționeze fără probleme și echipele coordonate.",
+      "watchOut": "Luptă constantă cu multe detalii - aveți nevoie de calm și de prioritizare."
+    },
+    "research-scientist": {
+      "title": "Cercetător de știință",
+      "work": "Proiectează studii, efectuează experimente și publică ceea ce arată dovezile.",
+      "watchOut": "Finanțare și termene lungi - persistența prin eșec face parte din muncă."
+    },
+    "hr-specialist": {
+      "title": "Specialist HR / Oameni",
+      "work": "Recrutează, sprijină și dezvoltă oamenii și gestionează politicile la locul de muncă.",
+      "watchOut": "Echilibrarea nevoilor angajaților și a regulilor companiei — corectitudinea și confidențialitatea contează."
+    }
+  }
+}

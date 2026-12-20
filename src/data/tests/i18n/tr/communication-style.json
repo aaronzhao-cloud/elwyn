@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "İletişim Tarzı Testi",
+  "navTitle": "İletişim Tarzı",
+  "tagline": "İş yerinde ve evde nasıl karşılaştığınızı görün",
+  "metaDescription": "Ücretsiz 24 soruluk iletişim tarzı testi. Direkt, enerjik, destekleyici veya analitik olup olmadığınızı öğrenin ve ardından 9,90 $ karşılığında tam kılavuzun kilidini açın.",
+  "resultLabel": "İletişim tarzınız",
+  "resultMeta": "Dört stilden biri",
+  "barsTitle": "Dört stiliniz",
+  "disclaimer": "Bu rapor, iletişim tercihleri ​​hakkında bir öz değerlendirme kılavuzudur. İnsanlar bağlama uyum sağlar; bu nedenle tarzınızı bir etiket olarak değil, varsayılan olarak değerlendirin.",
+  "locked": [
+    "Tam stil profiliniz: güçlü yönler ve kör noktalar",
+    "Diğer stiller sizi işyerinde nasıl deneyimliyor?",
+    "Her stille çatışma nasıl ele alınır?",
+    "Farklı bir tarza sahip bir partner veya takım arkadaşında ihtiyacınız olan şey",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Herkesin varsayılan bir konuşma, dinleme ve anlaşmazlıkları çözme yöntemi vardır. Bu 24 soruluk test, doğrudan mı, enerjik mi, destekleyici mi yoksa analitik mi eğildiğinizi ve bunun toplantılarda, evde ve anlaşmazlıklarda ne anlama geldiğini gösterir.",
+    "Ana stilinizi ücretsiz olarak alırsınız. Başkalarının sizi nasıl deneyimlediğini, farklı tarzlarla nasıl konuşulacağını ve zorlu konuşmalar için pratik senaryoları görmek için 9,90 $ karşılığında tam kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Doğrudan — önce sonuçlar, hızlı kararlar, kısa cümleler",
+    "Enerjik – coşku, hikayeler, fikirler ve insanların enerjisi",
+    "Destekleyici – dinleme, uyum, sabır ve özen",
+    "Analitik – gerçekler, ayrıntılar, kanıtlar ve dikkatli düşünme"
+  ],
+  "faq": [
+    {
+      "q": "Bu DISC testi mi?",
+      "a": "Hayır. Bu, kendi sorularımızın yer aldığı bağımsız, dört stilde bir iletişim testidir. Herhangi bir ticari markalı değerlendirme ile bağlantılı değildir."
+    },
+    {
+      "q": "Bu sınav sadece iş için mi geçerli?",
+      "a": "Hayır. Ekipler ve yöneticiler için faydalıdır ancak aynı tarz arkadaşlıklarda ve ilişkilerde de kendini gösterir. Rapor her ikisini de kapsıyor."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: birincil iletişim tarzınız ve dört puan çubuğunuz. Ücretli (bir defalık 9,90 ABD doları): Kör noktalar, çatışma senaryoları ve stil eşleştirme ipuçları içeren tam kılavuz."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Doğrudan"
+    },
+    {
+      "key": "energetic",
+      "name": "Enerjik"
+    },
+    {
+      "key": "supportive",
+      "name": "Destekleyici"
+    },
+    {
+      "key": "analytical",
+      "name": "Analitik"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Konuşmalarda doğrudan konuya giriyorum."
+    },
+    {
+      "id": "d2",
+      "text": "Kararı herkesin rahat hissetmesinden daha çok önemsiyorum."
+    },
+    {
+      "id": "d3",
+      "text": "Toplantılarda net bir sonuç ve sonraki adımlar için baskı yapıyorum."
+    },
+    {
+      "id": "d4",
+      "text": "İstemediğim halde bile açık sözlü konuşabiliyorum."
+    },
+    {
+      "id": "d5",
+      "text": "Daha fazla bilgi beklemek yerine hızlı karar vermeyi tercih ederim."
+    },
+    {
+      "id": "d6",
+      "text": "Yönü belirleyen kişi olmayı seviyorum."
+    },
+    {
+      "id": "e1",
+      "text": "Konuşmalara enerji ve coşku katıyorum."
+    },
+    {
+      "id": "e2",
+      "text": "Yüksek sesle düşünüyorum ve fikirler uçuşmaya başladığında heyecanlanıyorum."
+    },
+    {
+      "id": "e3",
+      "text": "Hikaye anlatmayı ve insanları güldürmeyi seviyorum."
+    },
+    {
+      "id": "e4",
+      "text": "Ayrıntılı konuşmalar yerine büyük resimli, hızlı tempolu konuşmaları tercih ederim."
+    },
+    {
+      "id": "e5",
+      "text": "Çoğu zaman insanları coşkuyla kazanırım."
+    },
+    {
+      "id": "e6",
+      "text": "Uzun süre çok ciddi kalan konuşmalardan sıkılıyorum."
+    },
+    {
+      "id": "s1",
+      "text": "Bir sohbette konuşmaktan çok dinliyorum."
+    },
+    {
+      "id": "s2",
+      "text": "Takımdan birisinin üzgün olduğunu diğerlerinden önce fark ederim."
+    },
+    {
+      "id": "s3",
+      "text": "Çatışmalardan kaçınmaya ve uzlaşma bulmaya çalışıyorum."
+    },
+    {
+      "id": "s4",
+      "text": "Bir sonraki konuya geçmeden önce insanların nasıl hissettiklerini soruyorum."
+    },
+    {
+      "id": "s5",
+      "text": "İnsanlar rahatlamaya ihtiyaç duyduklarında bana geliyorlar."
+    },
+    {
+      "id": "s6",
+      "text": "Konuşmalarda istikrarlı ve sakin bir tempoyu tercih ederim."
+    },
+    {
+      "id": "a1",
+      "text": "Bir fikir oluşturmadan önce gerçekleri ve verileri isterim."
+    },
+    {
+      "id": "a2",
+      "text": "Cevap vermeden önce her şeyi derinlemesine düşünmeyi severim."
+    },
+    {
+      "id": "a3",
+      "text": "İnsanların söylediklerindeki hataları ve tutarsızlıkları fark ederim."
+    },
+    {
+      "id": "a4",
+      "text": "Hızlı sohbetler yerine yazılı, ayrıntılı iletişimi tercih ederim."
+    },
+    {
+      "id": "a5",
+      "text": "İkna olmadan önce kanıtları görmek istiyorum."
+    },
+    {
+      "id": "a6",
+      "text": "Elimden geldiğince duyguları kararlarımın dışında tutuyorum."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Doğrudan",
+      "tagline": "Önce sonuçlar. Ne demek istediğini söyle, ne demek istediğini kastet.",
+      "summary": "Açıklığa ve ivmeye değer veriyorsunuz. Konuya gelirsiniz, kararlar almak için baskı yaparsınız ve uzun bir hikaye yerine doğrudan bir cevabı tercih edersiniz.",
+      "strengths": [
+        "Baskı altında net ve kararlı",
+        "Belirsiz konuşmayı kesme konusunda iyi",
+        "İnsanlar senin yanında nerede duracaklarını biliyorlar"
+      ],
+      "growth": [
+        "Hızınız daha yavaş stiller üzerinde baskı gibi hissedilebilir",
+        "'Neden' sorusunu atlayabilir ve katılım hakkını kaybedebilirsiniz",
+        "Açık sözlülük düşündüğünüzden daha sert bir şekilde inebilir"
+      ],
+      "work": "Kararların alınması gerektiğinde ve birisinin işleri ilerletmesi gerektiğinde elinizden gelenin en iyisini yaparsınız. İnsanlara önce başlığı, sonra ayrıntıyı verin.",
+      "relationships": "Bir şeyleri tamir ederek ve sorumluluğu üstlenerek özen gösteriyorsunuz. Bir çözüm sunmadan önce diğer kişinin nasıl hissettiğini sormak için durun.",
+      "tips": [
+        "Başlığa başlayın ve 'ne düşünüyorsunuz?' diye sorun.",
+        "İsteklerinize tek satırlık bir 'neden' ekleyin",
+        "Gergin bir konuşmada önce ne anladığınızı söyleyin, sonra ne demek istediğinizi söyleyin."
+      ]
+    },
+    "energetic": {
+      "name": "Enerjik",
+      "tagline": "Fikirler, hikayeler ve insanlar. Odayı kaldırıyorsun.",
+      "summary": "Yüksek sesle düşünürsünüz, coşkunuzla insanlara bulaşırsınız ve hızlı bir şekilde bağlantı kurarsınız. Büyük resim ve çeşitlilik sizi meşgul eder; kuru detaylar sizi tüketir.",
+      "strengths": [
+        "İkna edici ve konuşması kolay",
+        "Ekiplere enerji ve iyimserlik katar",
+        "Beyin fırtınası ve ağ oluşturma konusunda harika"
+      ],
+      "growth": [
+        "Ayrıntıları kontrol etmeden önce atlayabilirsiniz",
+        "Uzun yazılı mesajlar cevapsız kalabilir",
+        "Şu anda aşırı söz verebilirsiniz"
+      ],
+      "work": "Sahalarda, başlama vuruşlarında ve insanları harekete geçirmede parlıyorsunuz. Hiçbir şeyin kaybolmaması için büyük konuşmaları kısa bir yazılı özet ile takip edin.",
+      "relationships": "Eğlence ve sevgi getiriyorsun. Daha sessiz konuşmalar için de yer açın; her şeyin bir can alıcı noktaya ihtiyacı yoktur.",
+      "tips": [
+        "Her adımı tek satırlık bir sonraki adımla sonlandırın",
+        "Şu anda verdiğiniz sözleri yazın",
+        "Detaylara önem veren bir kişiden planınızı kontrol etmesini isteyin"
+      ]
+    },
+    "supportive": {
+      "name": "Destekleyici",
+      "tagline": "Önce siz dinleyin ve ekibi bir arada tutun.",
+      "summary": "İnsanların nasıl hissettiğini fark edersiniz, derinlemesine dinlersiniz ve istikrarlı, saygılı konuşmaları tercih edersiniz. Uyum sizin için önemlidir ve önemli olduğunda orada olmak da önemlidir.",
+      "strengths": [
+        "İnsanların güvendiği empatik dinleyici",
+        "Farklı bakış açılarına sahip hasta",
+        "Gergin bir odada sakin bir varlık"
+      ],
+      "growth": [
+        "Huzuru korumak için kendi fikrinizi saklı tutabilirsiniz",
+        "Büyük değişiklikler çok zorlayıcı olabilir",
+        "Çatışmadan kaçınma sorunların büyümesine neden olur"
+      ],
+      "work": "Siz bir ekibin birleştiricisisiniz: işe alım, müşteri hizmetleri, dinleme ve çatışmaları yumuşatma. Görüşünüzü sorulmasını beklemek yerine toplantıların başında söyleyin.",
+      "relationships": "Sıcak ve sadıksın. İhtiyaçlarınızın da önemli olduğunu unutmayın; hayır demek, ilişkiyi önemsemenin bir parçasıdır.",
+      "tips": [
+        "Toplantının ilk beş dakikasında fikrinizi belirtin",
+        "Büyük kararlardan önce kısa bir duraklama isteyin",
+        "Bu hafta doğrudan ve nazik bir 'hayır' demeyi deneyin"
+      ]
+    },
+    "analytical": {
+      "name": "Analitik",
+      "tagline": "Gerçekler, mantık ve dikkatli düşünme.",
+      "summary": "Taahhüt etmeden önce kanıt istiyorsunuz. Başkalarının gözden kaçırdığı kusurları fark edersiniz, iyi sorular sorarsınız ve yanıtlamadan önce düşünmek için zaman ayırmayı tercih edersiniz.",
+      "strengths": [
+        "Dikkatli ve doğru",
+        "Kararları geliştiren sorular",
+        "Başkaları tepki verdiğinde sakin ve objektif"
+      ],
+      "growth": [
+        "Şüpheci veya mesafeli görünebilirsiniz",
+        "Analiz eylemi geciktirebilir",
+        "İnsanlar eleştiri beklerlerse fikirlerini daha az paylaşabilirler"
+      ],
+      "work": "Kalite ve doğruluğun önemli olduğu yerde en iyisini yaparsınız. Başkalarının sessizliği anlaşmazlık olarak algılamaması için düşüncenizi kaba bir biçimde erkenden paylaşın.",
+      "relationships": "Güvenilir ve düşünceli davranarak özen gösterirsiniz. Sıcaklık da sunun; bazen insanlar bir çözümden önce 'seni duyuyorum'a ihtiyaç duyarlar.",
+      "tips": [
+        "Yalnızca nihai kararınızı değil taslak gerekçenizi de paylaşın",
+        "'Şimdi karar vermek için elimizde yeterli var mı?' diye sorun.",
+        "Geri bildirimi eksik olandan önce iyi olanla başlatın"
+      ]
+    }
+  }
+}

@@ -34,7 +34,7 @@
     "about": "O",
     "privacy": "Polityka prywatności",
     "terms": "Warunki świadczenia usług",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Wszelkie prawa zastrzeżone."
   },
   "common": {
     "startFree": "Zacznij bezpłatnie",
@@ -43,10 +43,10 @@
     "retake": "Powtórz test",
     "downloadPdf": "Pobierz PDF",
     "aboutTest": "← O tym teście",
-    "questionsLine": "{n} questions · {min} min · {price} full report",
-    "testsIndexQuestionsLine": "{n} questions · {min} min · free result · {price} full report",
+    "questionsLine": "{n} pytania · {min} min · {price} pełny raport",
+    "testsIndexQuestionsLine": "{n} pytania · {min} min · bezpłatny wynik · {price} pełny raport",
     "questionCount": "{n} pytań",
-    "minutesCount": "{min} min"
+    "minutesCount": "{min}min"
   },
   "home": {
     "heroBadge": "Darmowe wyniki · Brak rejestracji",
@@ -150,7 +150,7 @@
     "looksAt": "Na czym polega ten test",
     "freeVsPaid": "Bezpłatny podgląd vs pełny raport",
     "free": "Bezpłatny",
-    "fullReport": "Full report — {price} one time",
+    "fullReport": "Pełny raport — {price} jednorazowo",
     "oneTimeNote": "Płatność jednorazowa. Brak subskrypcji. Zamówienie jest obsługiwane bezpiecznie przez Creem. Możesz zapisać raport w formacie PDF w przeglądarce.",
     "pleaseNote": "Uwaga:",
     "faq": "Często zadawane pytania",
@@ -250,16 +250,16 @@
     "careerFallback": {
       "disclaimer": "Ten raport jest narzędziem do autorefleksji zbudowanym na podstawie Twoich własnych odpowiedzi. To nie jest diagnoza psychologiczna, a wynik dopasowania nie jest obietnicą sukcesu zawodowego.",
       "headline": "Twój najsilniejszy mecz: {name}",
-      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "summary": "Twoje odpowiedzi najbardziej wskazują na {first} ({firstFit}% dopasowania), następnie {second} ({secondFit}%) i {third} ({thirdFit}%). Inne bliskie role: {others}. Twoja najbardziej wyraźna cecha to {trait}: {phrase}.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): jesteś {phrase}{suffix}",
       "strengthAbove": "— ponad to, czego zwykle potrzebuje ta rola.",
       "strengthClose": "— blisko tego, czego zwykle potrzebuje ta rola.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "gapLine": "{name}: rola zwykle wymaga około {need}, Twoje odpowiedzi sugerują {you}. Aby zamknąć lukę: {tip}",
       "noGaps": "Nie ma żadnych większych martwych punktów w cechach, na których zależy tej roli — udowadniaj to w prawdziwych projektach.",
       "why": "{work} Twój profil zainteresowań pokrywa się w {riasecFit}% z tym, co lubią robić osoby na tym stanowisku, a Twoje odpowiedzi dotyczące osobowości są w {traitFit}% zbliżone do typowego profilu tej roli.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan1": "Zacznij od jednego małego, prawdziwego zadania w tej dziedzinie (3–4 godziny tygodniowo) i zakończ coś, co możesz pokazać. {watchOut}",
       "plan2": "Najpierw pracuj nad największą szczeliną. {gap} Poproś osobę już na tym stanowisku o 20 minut informacji zwrotnej na temat Twojej pracy.",
       "plan3": "Spakuj swoją pracę w krótkie studium przypadku i umieść je w swoim CV lub portfolio. Aplikuj na 5 stanowisk lub podejmij powiązany projekt w swojej obecnej pracy."
     },

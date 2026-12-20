@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test osobnosti peněz",
+  "navTitle": "Peníze Osobnost",
+  "tagline": "Uvědomte si, jak skutečně rozhodujete o výdajích",
+  "metaDescription": "Zdarma 20-otázkový peněžní test osobnosti. Zjistěte, zda spoříte, utrácíte, plánujete nebo dárce, a poté odemkněte kompletní průvodce peněžními návyky za 5,90 $.",
+  "resultLabel": "Vaše osobnost s penězi",
+  "resultMeta": "Jeden ze čtyř peněžních návyků",
+  "barsTitle": "Vaše čtyři peněžní návyky",
+  "disclaimer": "Tato zpráva je průvodcem sebereflexe o peněžních návycích a osobnosti. Nejedná se o finanční, daňové ani investiční poradenství. Při zásadních finančních rozhodnutích si promluvte s kvalifikovaným odborníkem.",
+  "locked": [
+    "Vaše hlavní peněžní osobnost a co ji řídí",
+    "Spouštěče utrácení, kterým s největší pravděpodobností propadnete",
+    "Jednoduchý zvyk, který se hodí k vašemu stylu (ne rozpočtová přednáška)",
+    "Jak se váš styl projevuje u partnera nebo rodiny",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Proč se někteří lidé cítí nesví, pokud není spořicí účet plný, zatímco jiní spokojeně utrácejí za lidi kolem sebe? Tento test s 20 otázkami se zaměřuje na čtyři peněžní návyky: opatrné spoření, spontánní utrácení, plánování a dávání.",
+    "Podívejte se na své primární peníze osobnost zdarma. Odemkněte si kompletního průvodce za 5,90 $, abyste pochopili své spouštěče, zvyk, který se hodí k vašemu stylu a jak se vaše návyky projevují ve vztazích."
+  ],
+  "highlights": [
+    "Cautious Saver — bezpečí, polštář a sledování každého odlivu",
+    "Spontánní utrácející — užívat si hned a nakupovat impulzivně",
+    "Plánovač — rozpočty, cíle a vědět, kam jdou peníze",
+    "Velkorysý dárce — zacházení s přáteli a pomoc lidem, které milujete"
+  ],
+  "faq": [
+    {
+      "q": "Poskytuje to investiční poradenství?",
+      "a": "Ne. Popisuje pouze peněžní návyky a osobnost. Nejedná se o finanční, daňové ani investiční poradenství."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše hlavní peněžní osobnost a čtyři skóre. Placené (5,90 $, jednorázově): úplný průvodce s vašimi spouštěči, zvyk, který se hodí k vašemu stylu a tipům na vztah."
+    },
+    {
+      "q": "Zvládnou to páry společně?",
+      "a": "Ano – porovnávání peněžních osobností je jedním z nejužitečnějších způsobů použití tohoto testu. Vezměte to samostatně a porovnejte poznámky."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Opatrný spořič"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontánní Spender"
+    },
+    {
+      "key": "planner",
+      "name": "Plánovač"
+    },
+    {
+      "key": "giver",
+      "name": "Štědrý dárce"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Cítím úzkost, když je můj spořicí účet nižší než obvykle."
+    },
+    {
+      "id": "s2",
+      "text": "Rád mám finanční polštář pro případ nouze."
+    },
+    {
+      "id": "s3",
+      "text": "Než něco koupím, pečlivě srovnávám ceny."
+    },
+    {
+      "id": "s4",
+      "text": "Raději šetřím na budoucnost, než utrácet teď."
+    },
+    {
+      "id": "s5",
+      "text": "Každý měsíc bedlivě sleduji, co odejde z mého bankovního účtu."
+    },
+    {
+      "id": "p1",
+      "text": "Často si něco koupím impulzivně jen proto, že se cítím dobře."
+    },
+    {
+      "id": "p2",
+      "text": "Baví mě léčit se bez plánování dopředu."
+    },
+    {
+      "id": "p3",
+      "text": "Raději utrácím za zážitky hned, než si šetřit na později."
+    },
+    {
+      "id": "p4",
+      "text": "Výprodejům a omezeným nabídkám se těžko odolává."
+    },
+    {
+      "id": "p5",
+      "text": "Někdy za noc nebo výlet utratím víc, než jsem chtěl."
+    },
+    {
+      "id": "l1",
+      "text": "Vím zhruba, kam jdou moje peníze každý měsíc."
+    },
+    {
+      "id": "l2",
+      "text": "Stanovuji si cíle ukládání a sleduji svůj pokrok."
+    },
+    {
+      "id": "l3",
+      "text": "Velké nákupy plánuji dopředu."
+    },
+    {
+      "id": "l4",
+      "text": "Líbí se mi mít sepsaný rozpočet."
+    },
+    {
+      "id": "l5",
+      "text": "Minimálně jednou měsíčně kontroluji své výdaje."
+    },
+    {
+      "id": "g1",
+      "text": "Baví mě platit za přátele nebo rodinu, když můžu."
+    },
+    {
+      "id": "g2",
+      "text": "Často dávám dárky, které jsou pro tuto příležitost trochu drahé."
+    },
+    {
+      "id": "g3",
+      "text": "Je pro mě těžké nepomáhat, když někdo, na kom mi záleží, potřebuje peníze."
+    },
+    {
+      "id": "g4",
+      "text": "Cítím se dobře, když se mohu chovat k lidem kolem sebe."
+    },
+    {
+      "id": "g5",
+      "text": "Občas půjčím peníze lidem, které znám."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Opatrný spořič",
+      "tagline": "Spíte lépe, když je ochranná síť plná.",
+      "summary": "Cítíte se nesví, když je vyrovnávací paměť tenká, a úleva, když úspory rostou. Kontrolujete ceny, vážíte nákupy a chcete vědět, zda je zítra pokryto.",
+      "strengths": [
+        "Disciplinovaný každodenním utrácením",
+        "Dobře se připravit na překvapení",
+        "Zřídka se nechá ovlivnit impulzivními nákupy"
+      ],
+      "growth": [
+        "Můžete se cítit provinile i za malé dobroty",
+        "Úzkost vás může přimět držet se příliš pevně",
+        "Ukládání bez dovolení užívat si může být neradostné"
+      ],
+      "relationships": "Dáváte najevo péči tím, že jste zodpovědní. Mluvte otevřeně o svých obavách, aby to partner nečetl jako ovládání.",
+      "tips": [
+        "Odložte si každý měsíc malou částku na útratu „bez viny“.",
+        "Napište jednu věc, na kterou šetříte a proč",
+        "Kontrolujte vyrovnávací paměť měsíčně, abyste mohli přestat kontrolovat denně"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontánní Spender",
+      "tagline": "Věříte, že život je pro život – právě teď.",
+      "summary": "Rádi utrácíte za zážitky, dobroty a lidi, které máte rádi. Nabídky a impulsy vás snadno chytnou a s výpisem z účtu se někdy dostaví lítost.",
+      "strengths": [
+        "Velkorysý na zážitky a dobré časy",
+        "Rychle říct ano příležitostem",
+        "Užíváte si život v daném okamžiku"
+      ],
+      "growth": [
+        "Impulzní nákupy se sčítají rychleji, než očekáváte",
+        "Budoucnost – taky byste chtěli hlasovat",
+        "Emoce mohou řídit více rozhodnutí, než si všimnete"
+      ],
+      "relationships": "Přinášíte zábavu a spontánnost. Dohodněte se na malé částce „bez otázek“, abyste se oba cítili respektováni.",
+      "tips": [
+        "Před jakýmkoli nepodstatným nákupem nad stanovenou částku počkejte 48 hodin",
+        "Přesuňte malou automatickou částku na úspory v den výplaty",
+        "Všimněte si, jak jste se cítili před posledním impulzním nákupem"
+      ]
+    },
+    "planner": {
+      "name": "Plánovač",
+      "tagline": "Chcete vědět, kam jdou každý dolar.",
+      "summary": "Stanovujete si cíle, sledujete výdaje a plánujete velké nákupy dopředu. Cítíte se klidně, když jsou čísla jasná – a neklidně, když jsou věci nejasné.",
+      "strengths": [
+        "Organizované a cílené",
+        "Dobré v dlouhodobém myšlení",
+        "Klid ve finančních rozhodnutích"
+      ],
+      "growth": [
+        "Můžete příliš optimalizovat malé věci",
+        "Překvapení vás mohou znepokojovat",
+        "Příliš těsný plán je těžké dodržet"
+      ],
+      "relationships": "Jste stálým partnerem. Udělejte místo pro sdílené cíle spíše než jen pro svůj vlastní plán.",
+      "tips": [
+        "Nechte ve svém rozpočtu malou 'flex' řádku pro překvapení",
+        "Kontrolujte svůj plán měsíčně místo denně",
+        "Sdílejte jeden finanční cíl s někým blízkým"
+      ]
+    },
+    "giver": {
+      "name": "Štědrý dárce",
+      "tagline": "Nejlépe se cítíte, když je o lidi kolem vás postaráno.",
+      "summary": "Rádi platíte za druhé, dáváte promyšlené dárky a pomáháte přátelům v nouzi. Někdy jde vaše štědrost dále, než zamýšlela vaše peněženka.",
+      "strengths": [
+        "Velkorysý a přemýšlivý",
+        "Lidé kolem vás mají pocit, že je o ně postaráno",
+        "Vážíte si vztahů před věcmi"
+      ],
+      "growth": [
+        "Říct ano všem stojí víc než peníze",
+        "Můžete dávat z peněz, které jste sami potřebovali",
+        "Zasloužíte si stejnou laskavost, jakou dáváte"
+      ],
+      "relationships": "Jste vřelým partnerem. Mluvte o předčasném poskytování rozpočtů, aby se štědrost nikdy nezměnila v zášť.",
+      "tips": [
+        "Stanovte si měsíční částku a zůstaňte v ní",
+        "Když je rozpočet napjatý, dejte místo peněz čas",
+        "Nechte se jednou za čas od někoho ošetřit"
+      ]
+    }
+  }
+}

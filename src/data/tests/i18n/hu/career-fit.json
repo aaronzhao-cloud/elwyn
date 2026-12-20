@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Career Fit Test",
+  "navTitle": "Career Fit",
+  "tagline": "Találja meg azt a szakmát, amely valóban megfelel Önnek",
+  "metaDescription": "Ingyenes, 56 kérdésből álló szakmai alkalmassági teszt a Big Five személyiség és a RIASEC érdeklődési körök alapján. Tekintse meg karrierje legjobb meccsét ingyen; kinyit a teljes jelentést 9,90 dollárért.",
+  "resultLabel": "A legjobb meccsed",
+  "resultMeta": "Holland kód (érdeklődés)",
+  "barsTitle": "A pontszámaid",
+  "disclaimer": "Ez a jelentés egy önreflexiós eszköz, amely saját válaszaiból épül fel. Ez nem pszichológiai diagnózis, és a mérkőzés pontszáma nem a munka sikerének ígérete.",
+  "locked": [
+    "A legjobb 3 szerepmeccs teljes részletességgel",
+    "Erősségei és hiányosságai minden szerephez",
+    "90 napos cselekvési terv",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Váltson munkahelyet – vagy maradjon? A Career Fit Test ötvözi a Big Five személyiségprofilt a RIASEC érdeklődési felmérésével, hogy megmutassa, mely munkatípusok illik ahhoz, ahogyan Ön valójában szeretne gondolkodni és dolgozni.",
+    "Válaszol 56 gyors kérdésre, ingyenesen megnézheti karrierje legjobb meccsét, és feloldhatja a teljes jelentést a 3 legfontosabb szerepkörrel, a bezárandó hiányosságokkal és egy 90 napos cselekvési tervvel 9,90 dollárért – egyszeri alkalommal, előfizetés nélkül."
+  ],
+  "highlights": [
+    "Személyiség: nyitottság, lelkiismeretesség, extraverzió, kedvesség és érzelmi reakciókészség a nyilvános IPIP Big Five tételekből",
+    "Érdeklődési körök: hat RIASEC terület – realista, nyomozó, művészi, szociális, vállalkozói és hagyományos",
+    "Találja meg a pontszámokat 26 szerepre a technológiai, egészségügyi, oktatási, üzleti, jogi és kreatív munkakörben",
+    "Egy holland kód (három betű) és a főszerep ingyenes"
+  ],
+  "faq": [
+    {
+      "q": "Ez egy igazi pszichológiai teszt?",
+      "a": "Nyilvános IPIP Big Five elemeket és a RIASEC keretrendszer által ihletett egyszerű illesztési modellt használ. Ez egy önreflexiós eszköz, nem klinikai értékelés vagy munkagarancia."
+    },
+    {
+      "q": "Mennyi ideig tart?",
+      "a": "Körülbelül 8 perc. 56 kérdés, képernyőnként egy, és bármikor visszatérhet."
+    },
+    {
+      "q": "Minden alkalommal ugyanazokat a kérdéseket teszik fel?",
+      "a": "Nem. Minden látogatás új személyiség- és érdeklődési tételeket hoz létre, és megkeveri a sorrendet, így a teszt friss marad, ha újra kitölti."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a pontszámok sávjai, a Holland kódja és a legjobb karrierje megegyezik. Fizetett (9,90 USD, egyszer): a legjobb 3 szerep részletesen, hiányosságok és 90 napos terv."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. A válaszaid egy privát jelentési linkre mutató linkre hivatkoznak. A fizetést a Creem kezeli."
+    },
+    {
+      "q": "Kaphatok visszatérítést?",
+      "a": "Ha a jelentés nem töltődik be, vagy valami elromlott, írjon a support@elwyn.app címre, és mi helyrehozzuk. A részletekért lásd a Feltételek oldalt."
+    }
+  ]
+}

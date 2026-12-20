@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Tükenmişlik ve Stres Kişisel Kontrolü",
+  "navTitle": "Tükenmişlik Kontrolü",
+  "tagline": "İş stresinin sizi yıpratmaya başlayıp başlamadığını görün",
+  "metaDescription": "Ücretsiz 24 soruluk tükenmişlik ve stres öz kontrolü. Risk düzeyinizi ücretsiz olarak görün, ardından 6,90 $ karşılığında pratik kurtarma adımlarının ve sınır önerilerinin kilidini açın.",
+  "resultLabel": "Tükenmişlik risk düzeyiniz",
+  "resultMeta": "Yorgunluk, kopukluk ve başarı duygusuna dayalı",
+  "barsTitle": "Üç puanınız",
+  "disclaimer": "Bu bir kendi kendine kontroldür, tıbbi veya psikolojik bir teşhis değildir. Sürekli olarak umutsuz hissediyorsanız, başa çıkamıyorsanız veya kendinize zarar verme düşünceleriniz varsa, derhal bir doktora, kalifiye bir ruh sağlığı uzmanına veya yerel acil servise başvurun.",
+  "locked": [
+    "Hangi alan sizi yıpratıyor: yorgunluk, kopukluk veya güven kaybı",
+    "Düz İngilizcede puanlarınız ne anlama geliyor?",
+    "Bu hafta başlayabileceğiniz küçük iyileşme adımları",
+    "Köprüleri yakmadan sınırlar nasıl belirlenir?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Yorgun hissetmek normaldir. Yorgun, kapalı ve haftalarca yaptığınız hiçbir şeyin önemi yokmuş gibi hissetmek, stresinizin azalmadığının bir işaretidir. Bu 24 soruluk kişisel kontrol üç işareti inceliyor: yorgunluk, kopukluk ve daha düşük başarı duygusu.",
+    "Risk düzeyiniz ücretsizdir. İlk önce hangi alana dikkat edilmesi gerektiğini ve iyileşme için pratik adımların net bir resmini görmek için 6,90 ABD Doları karşılığında tam kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Bitkinlik – bitkin hissetmek ve boşta koşmak",
+    "Ayrılma - alaycı bir şekilde büyümek, bağlantısız olmak veya hareketlerden geçmek",
+    "Düşük başarı duygusu – işinizden ve ilerlemenizden şüphe duymak",
+    "Sade bir dille risk düzeyi: düşük, orta veya yüksek"
+  ],
+  "faq": [
+    {
+      "q": "Bu tıbbi mi yoksa psikolojik bir teşhis mi?",
+      "a": "Hayır. Bu yalnızca yansıma amaçlı bir kendi kendini kontrol etme işlemidir. Eğer zorlanıyorsanız bir doktora veya ruh sağlığı uzmanına başvurun."
+    },
+    {
+      "q": "Bu, telif hakkıyla korunan tükenmişlik ölçeğine mi dayanıyor?",
+      "a": "Hayır. Tüm beyanlar bize aittir ve bu öz kontrol için yazılmıştır. Üç alan (tükenme, kopma ve başarı) tükenmişliğin yaygın olarak tartışılan boyutlarıdır."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: genel risk düzeyiniz ve üç puan çubuğu. Ücretli (bir defalık 6,90 ABD doları): puanlarınızın ne anlama geldiğini ve pratik kurtarma adımlarını içeren tam kılavuz."
+    },
+    {
+      "q": "Yüksek puan paniğe neden olur mu?",
+      "a": "Hayır. Bu, stresinizi ciddiye almanıza ve genellikle etrafınızdaki kişilerin veya bir profesyonelin desteğiyle değişiklikler yapmanıza yönelik bir teşviktir."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Bitkinlik"
+    },
+    {
+      "key": "detachment",
+      "name": "Ayrılma"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Güven kaybı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "İşimi bitirdiğimde duygusal olarak tükenmiş hissediyorum."
+    },
+    {
+      "id": "x2",
+      "text": "Tam bir gece uykusundan sonra bile yorgun uyanıyorum."
+    },
+    {
+      "id": "x3",
+      "text": "Boş zamanlarımda enerjimi geri kazanmakta zorlanıyorum."
+    },
+    {
+      "id": "x4",
+      "text": "Daha iş günü başlamadan kendimi bitkin hissediyorum."
+    },
+    {
+      "id": "x5",
+      "text": "Küçük görevler eskisinden çok daha ağır geliyor."
+    },
+    {
+      "id": "x6",
+      "text": "Hafta sonuna doğru çoğu zaman kendimi fiziksel olarak bitkin hissediyorum."
+    },
+    {
+      "id": "x7",
+      "text": "İnsanlara karşı eskisinden daha az sabrım var."
+    },
+    {
+      "id": "x8",
+      "text": "Çoğu gün boşta koşuyormuşum gibi hissediyorum."
+    },
+    {
+      "id": "d1",
+      "text": "İşim konusunda daha alaycı olmaya başladım."
+    },
+    {
+      "id": "d2",
+      "text": "İşimin sonucunu eskisinden daha az önemsiyorum."
+    },
+    {
+      "id": "d3",
+      "text": "Kendimi hareketler arasında buluyorum."
+    },
+    {
+      "id": "d4",
+      "text": "Çalışmamın bir fark yaratıp yaratmadığından şüpheliyim."
+    },
+    {
+      "id": "d5",
+      "text": "Mümkün olduğunca iş hakkında düşünmekten kaçınıyorum."
+    },
+    {
+      "id": "d6",
+      "text": "Birlikte çalıştığım insanlardan kopuk hissediyorum."
+    },
+    {
+      "id": "d7",
+      "text": "Görevlerime ilgi duymakta zorlanıyorum."
+    },
+    {
+      "id": "d8",
+      "text": "Asgarisini yapıyorum ve mümkün olan en kısa sürede kapatıyorum."
+    },
+    {
+      "id": "i1",
+      "text": "Anlamlı hiçbir şey yapamadığımı hissediyorum."
+    },
+    {
+      "id": "i2",
+      "text": "Kendi ilerlememi veya başarılarımı görmekte zorlanıyorum."
+    },
+    {
+      "id": "i3",
+      "text": "İşyerinde karşılaştığım sorunları çözmede kendimi yetersiz hissediyorum."
+    },
+    {
+      "id": "i4",
+      "text": "İşimi iyi yapma yeteneğimden şüphe duyuyorum."
+    },
+    {
+      "id": "i5",
+      "text": "Bir zamanlar sahip olduğum becerilere olan güvenimi kaybettiğimi hissediyorum."
+    },
+    {
+      "id": "i6",
+      "text": "Yaptığım hiçbir şeyin bir fark yaratmayacağını hissediyorum."
+    },
+    {
+      "id": "i7",
+      "text": "İş yerindeki sorunlarla başa çıkmayı eskisinden daha zor buluyorum."
+    },
+    {
+      "id": "i8",
+      "text": "Başardıklarımdan dolayı hayal kırıklığı yaşıyorum."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Dengeli",
+      "tagline": "Stres seviyeleriniz şu anda yönetilebilir görünüyor.",
+      "summary": "Herkes gibi sizin de yorgun günleriniz oluyor ama iyileşiyorsunuz ve yine de yaptığınız işe bağlı hissediyorsunuz. Tükenmişlik riskiniz şu anda düşük görünüyor.",
+      "strengths": [
+        "Boş zamanlarınızda iyi bir şekilde iyileşiyorsunuz",
+        "İşinde hâlâ anlam buluyorsun",
+        "İş dışındaki şeyler için enerjiniz var"
+      ],
+      "growth": [
+        "Sizi istikrarlı tutan alışkanlıklarınızı koruyun",
+        "Yoğun sezonlarda erken belirtilere dikkat edin",
+        "Sizden daha gergin görünen meslektaşlarınızla görüşün"
+      ],
+      "work": "Zamanınızın sınırlarını koruyun ve işe yarayan her şeyi yapmaya devam edin: uyku, egzersiz, molalar ve gerçek zamanlı izinler.",
+      "tips": [
+        "Haftada bir çalışma dışı akşamı koruyun",
+        "Bir sonraki gerçek tatilinizi şimdi ayırtın",
+        "Bir meslektaşınıza gerçekte nasıl olduklarını sorun"
+      ]
+    },
+    "moderate": {
+      "name": "gergin",
+      "tagline": "Stres kendini göstermeye başlıyor; normalleşmeden harekete geçin.",
+      "summary": "Çoğu zaman yoruluyorsunuz ve iş eskisinden daha ağır veya daha az anlamlı gelebilir. Küçük değişikliklerin en büyük etkiyi yarattığı nokta burasıdır.",
+      "strengths": [
+        "Hala bir şeylerin yolunda gitmediğini fark ediyorsunuz",
+        "Hayatınızda sizi hâlâ şarj eden alanlar var",
+        "Birkaç odaklı değişiklikle bu durumu tersine çevirebilirsiniz"
+      ],
+      "growth": [
+        "Bunu düzeltmek için tatili beklemeyin",
+        "En büyük drenajı bulun ve etrafına bir sınır koyun",
+        "Güvendiğiniz biriyle nasıl hissettiğiniz hakkında konuşun"
+      ],
+      "work": "Haftanıza bir bakın: Sizi en çok hangi görevler, insanlar veya saatler tüketiyor? Bunlardan birini kesin, devredin veya yeniden müzakere edin ve gerçek bir öğle yemeği molasını koruyun.",
+      "tips": [
+        "Bir çalışma sınırı seçin ve onu iki hafta boyunca koruyun",
+        "Günde 20 dakika hareket edin veya yürüyün",
+        "Bir arkadaşınıza veya yöneticinize nasıl hissettiğiniz hakkında dürüst bir cümle söyleyin"
+      ]
+    },
+    "high": {
+      "name": "Boşta Çalıştırılıyor",
+      "tagline": "Güçlü tükenmişlik belirtileri gösteriyorsunuz; lütfen bunu ciddiye alın.",
+      "summary": "Yorgunluk, kopukluk veya güven kaybı sizin için güçlü bir şekilde ortaya çıkıyor. Bu bir karakter kusuru ya da zayıf olduğunuzun bir işareti değildir; yeterince iyileşme olmadan stres çok uzun sürdüğünde meydana gelen durumdur.",
+      "strengths": [
+        "Dürüstçe cevap verdin; bu cesaret ister",
+        "Neyin yanlış olduğunu zaten fark ettin",
+        "Bu, destek ve gerçek değişikliklerle geliştirilebilir"
+      ],
+      "growth": [
+        "Bunu tek başınıza veya daha fazla zorlayarak düzeltmeye çalışmayın.",
+        "Bu hafta bir doktorla, bir akıl sağlığı uzmanıyla veya güvendiğiniz bir kişiyle konuşun",
+        "Mümkün olan her yerde talepleri azaltın: izin, daha az taahhüt, yardım istemek"
+      ],
+      "work": "Tükenmişlik iradeyle kendiliğinden düzelmez. İmkanınız varsa gerçek zamanlı izin alın, yöneticiniz veya İK ile iş yükü hakkında konuşun ve profesyonel destek isteyin.",
+      "tips": [
+        "Bu hafta bir doktor veya danışmanlık randevusu alın",
+        "Güvendiğiniz bir kişiye gerçekte nasıl olduğunuzu söyleyin",
+        "Haftanızdan bir taahhüdünüzü bugün kesin"
+      ]
+    }
+  }
+}

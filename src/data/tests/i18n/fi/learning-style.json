@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Oppimistyylitesti",
+  "navTitle": "Oppimistyyli",
+  "tagline": "Katso, kuinka otat uutta tietoa helpoimmin vastaan",
+  "metaDescription": "Ilmainen 20 kysymyksen oppimistyylitesti opiskelijoille ja vanhemmille. Löydä haluamasi tapa opiskella ja hyödynnä sitten vinkkejä ja opiskelustrategioita 7,90 dollarilla.",
+  "resultLabel": "Sinun oppimistoiveesi",
+  "resultMeta": "Yksi neljästä opiskeluasetuksesta",
+  "barsTitle": "Neljä valintaasi",
+  "disclaimer": "Tämä raportti kuvaa opiskelumieltymyksiä, ei kykyjä. Tutkimus ei todista, että opetuksen sovittaminen tyyliin nostaa arvosanoja – käytä sitä yhtenä tapana vaihdella opiskelutapaasi, ei rajana.",
+  "locked": [
+    "Pääasiallinen oppimisvalintasi ja miten se näkyy luokassa",
+    "Opiskele tekniikoita, jotka sopivat oppimiseen",
+    "Kuinka tarkistaa menettämättä aikaa menetelmiin, jotka eivät sovi sinulle",
+    "Mitä kokeilla, jos tavallinen lähestymistapasi lakkaa toimimasta",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Jotkut ihmiset muistavat kaavion, toiset podcastin, toiset muistiinpanosivun tai tekemänsä asian itse. Tämä 20 kysymyksen testi osoittaa, mitkä tavat vastaanottaa tietoa tuntuu sinulle luontevimmalta – visuaalinen, kuuntelu, lukeminen vai käytännönläheinen.",
+    "Se on kirjoitettu opiskelijoille ja vanhemmille, jotka haluavat tehokkaampia opiskelutottumuksia. Katso päävalintasi ilmaiseksi; avaa koko opas tutkimustekniikoiden kanssa hintaan 7,90 dollaria."
+  ],
+  "highlights": [
+    "Visuaalinen — kaaviot, kaaviot, värit ja visuaaliset yksityiskohdat",
+    "Kuunteleminen – luentoja, keskustelua ja ääneen selittämistä",
+    "Lukeminen ja kirjoittaminen — muistiinpanot, yhteenvedot ja kirjalliset oppaat",
+    "Käytännössä – tee se, harjoittele ja opi kokeilemalla"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämän tieteellisesti todistettu parantavan arvosanoja?",
+      "a": "Ei. Tutkimukset eivät osoita, että ihmisten opettaminen heidän haluamallaan tavalla parantaisi tuloksia. Auttaa aktiivinen harjoittelu ja jokaisen tehtävän sovittaminen oikeaan menetelmään – tämä testi on lähtökohta tutkia, mikä tuntuu sinulle helpommalta."
+    },
+    {
+      "q": "Onko se lapsille vai aikuisille?",
+      "a": "Lausunnot on kirjoitettu selkeällä englannin kielellä ja ne sopivat parhaiten vanhemmille opiskelijoille ja aikuisille. Nuoremmat opiskelijat voivat vastata niihin vanhemman avustuksella."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: tärkein oppimisvalintasi ja neljä pistemäärääsi. Maksullinen (7,90 dollaria, kerta): opiskele tekniikoita haluamallasi tavalla, kuinka yhdistää tyylejä ja mitä kokeilla, kun menetelmä lakkaa toimimasta."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visuaalinen"
+    },
+    {
+      "key": "listening",
+      "name": "Kuunteleminen"
+    },
+    {
+      "key": "reading",
+      "name": "Lukeminen & Kirjoittaminen"
+    },
+    {
+      "key": "handson",
+      "name": "Käytännössä"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Muistan asiat paremmin, kun näen ne kaaviossa tai kaaviossa."
+    },
+    {
+      "id": "v2",
+      "text": "Kuvittelen asioita päässäni, kun joku selittää ne."
+    },
+    {
+      "id": "v3",
+      "text": "Pidän enemmän ohjeista kuvilla tai kuvakaappauksilla."
+    },
+    {
+      "id": "v4",
+      "text": "Värikäs mielikartta auttaa minua järjestämään ideoita."
+    },
+    {
+      "id": "v5",
+      "text": "Huomaan ulkoasun ja visuaaliset yksityiskohdat nopeasti."
+    },
+    {
+      "id": "l1",
+      "text": "Muistan luennon tai podcastin kuulemani paremmin kuin sen, mitä luin."
+    },
+    {
+      "id": "l2",
+      "text": "Ymmärrän uusia ideoita paremmin, kun joku selittää ne ääneen."
+    },
+    {
+      "id": "l3",
+      "text": "Haluan puhua ongelmasta selvittääkseni sen."
+    },
+    {
+      "id": "l4",
+      "text": "Muistan helposti laulujen sanat tai jinglit."
+    },
+    {
+      "id": "l5",
+      "text": "Ääneen lukeminen auttaa minua muistamaan, mitä opiskelen."
+    },
+    {
+      "id": "r1",
+      "text": "Opin parhaiten lukemalla selkeitä muistiinpanoja tai hyvin kirjoitettua opasta."
+    },
+    {
+      "id": "r2",
+      "text": "Tykkään kirjoittaa yhteenvetoja omin sanoin opiskellessani."
+    },
+    {
+      "id": "r3",
+      "text": "Muistan tiedot paremmin kirjoittamisen jälkeen."
+    },
+    {
+      "id": "r4",
+      "text": "Pidän parempana kirjallisia ohjeita kuin videoita."
+    },
+    {
+      "id": "r5",
+      "text": "Teen muistiinpanoja kokonaisilla virkkeillä piirustusten sijaan."
+    },
+    {
+      "id": "k1",
+      "text": "Opin parhaiten kokeilemalla asioita itse."
+    },
+    {
+      "id": "k2",
+      "text": "Ymmärrän jotain, kun olen kerran rakentanut tai tehnyt sen."
+    },
+    {
+      "id": "k3",
+      "text": "Pidän parempana käytännön demoa pitkän selityksen sijaan."
+    },
+    {
+      "id": "k4",
+      "text": "Tykkään liikkua tai puuhailla jonkin asian kanssa samalla kun ajattelen."
+    },
+    {
+      "id": "k5",
+      "text": "Muistan askeleet paremmin niiden harjoittelun jälkeen kuin niistä lukemisen jälkeen."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visuaalinen",
+      "tagline": "Opit katsomalla, kuinka asiat sopivat yhteen.",
+      "summary": "Kaaviot, kaaviot, värit ja asettelut jäävät muistiin. Usein ymmärrät aiheen nopeammin, kun osaat kuvitella sen.",
+      "strengths": [
+        "Tunnistaa kuviot ja rakenteen nopeasti",
+        "Hyvä visualisoimaan prosesseja",
+        "Oppii hyvin demoista ja videoista"
+      ],
+      "growth": [
+        "Puhtaasti sanallisia oppitunteja voi olla vaikeampi seurata",
+        "Saatat viettää liian kauan muistiinpanojen tekemiseen kauniilta",
+        "Kokeile sekoittamista palautuskäytännössä, älä vain kaavioiden uudelleenlukemista"
+      ],
+      "work": "Muuta muistiinpanosi yksisivuisiksi kaavioiksi ja opeta kaavio jollekin muulle. Piirrä iso kuva ennen kuin sukellat yksityiskohtiin.",
+      "tips": [
+        "Piirrä luku uudelleen muistista yksisivuiseksi ajatuskartaksi",
+        "Käytä värejä vain avaintermeissä",
+        "Kun olet katsonut videon, sulje se ja piirrä, mitä muistat"
+      ]
+    },
+    "listening": {
+      "name": "Kuunteleminen",
+      "tagline": "Opit kuuntelemalla, sanomalla ja keskustelemalla.",
+      "summary": "Luennot, podcastit ja keskustelut pysyvät mukana. Ajatuksen ääneen selittäminen auttaa sinua ymmärtämään sen ja muistamaan sen.",
+      "strengths": [
+        "Hyvä kuuntelemaan ja poimimaan avainkohtia",
+        "Oppii hyvin keskustelu- ja opintoryhmissä",
+        "Vahva verbaalinen muisti"
+      ],
+      "growth": [
+        "Hiljaiset lukuistunnot voivat tuntua hitailta",
+        "Saatat luulla tietäväsi jotain ennen kuin testaat sen",
+        "Meluisat ympäristöt vaikeuttavat keskittymistä"
+      ],
+      "work": "Opiskele selittämällä käsitteet ääneen ikään kuin opettaisit niitä ja käytä ääntä siellä, missä voit. Yhdistä se nopeisiin kirjoitettuihin muistiinpanoihin, jotta voit tarkistaa.",
+      "tips": [
+        "Selitä päivän aihe ääneen kahden minuutin ajan ilman muistiinpanoja",
+        "Nauhoita lyhyt ääniyhteenveto ja kuuntele se myöhemmin",
+        "Opiskele kumppanin kanssa ja opeta vuorotellen jokaista osaa"
+      ]
+    },
+    "reading": {
+      "name": "Lukeminen & Kirjoittaminen",
+      "tagline": "Opit lukemalla, kirjoittamalla ja pukemalla sen omin sanoin.",
+      "summary": "Selkeät kirjalliset selitykset, yhteenvedot ja muistiinpanot auttavat ajatuksia pysymään. Asioiden kirjoittaminen on niin kuin ajattelet.",
+      "strengths": [
+        "Hyvä järjestämään tietoa kirjallisesti",
+        "Oppii hyvin oppikirjoista ja oppaista",
+        "Vahvat muistiinpanotottumukset"
+      ],
+      "growth": [
+        "Pitkä lukeminen voi ajautua passiiviseen selaamiseen",
+        "Voit luottaa liikaa uudelleenlukemiseen itsetestauksen sijaan",
+        "Varo kopioimasta muistiinpanoja ymmärtämättä"
+      ],
+      "work": "Lue aktiivisesti: esitä kysymyksiä ennen lukemista, tiivistä sitten jokainen osa omin sanoin ja testaa itsesi.",
+      "tips": [
+        "Sulje kirja jokaisen sivun jälkeen ja kirjoita kolme keskeistä kohtaa",
+        "Muuta otsikot kysymyksiksi ja vastaa niihin",
+        "Kirjoita muistiinpanot uudelleen lyhyeksi oppaaksi jollekin toiselle"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "Opit tekemällä sen itse.",
+      "summary": "Asioiden kokeileminen, harjoitteleminen ja rakentaminen tekee ideoista todellisia. Pitkä teoria ilman käytännön tehtävää kyllästyy nopeasti.",
+      "strengths": [
+        "Harjoittelemalla oppii nopeasti",
+        "Hyvä soveltamaan ideoita todellisiin ongelmiin",
+        "Muistaa vaiheet, kun olet tehnyt ne kerran"
+      ],
+      "growth": [
+        "Voit ohittaa perusasiat ja huomaamatta, miksi jokin toimii",
+        "On vaikeaa istua paikallaan pitkien oppituntien ajan",
+        "Jotkut aineet vaativat enemmän teoriaa kuin käytäntöä"
+      ],
+      "work": "Muuta opiskelustasi pieni tehtävä, rakenna, tietokilpailu tai kokeilu. Pysähdy vaiheiden selittämiseen, jotta tieto pysyy kiinni.",
+      "tips": [
+        "Kun olet lukenut teorian, kokeile yhtä pientä harjoitusta heti",
+        "Käytä muistikortteja tai harjoittele kysymyksiä uudelleenlukemisen sijaan",
+        "Opeta joku tekemään se askel askeleelta"
+      ]
+    }
+  }
+}

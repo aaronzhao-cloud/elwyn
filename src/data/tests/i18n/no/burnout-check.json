@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Selvsjekk av utbrenthet og stress",
+  "navTitle": "Utbrenthetssjekk",
+  "tagline": "Se om arbeidsstress begynner å slite på deg",
+  "metaDescription": "Gratis 24-spørsmål utbrenthet og stress selvsjekk. Se risikonivået ditt gratis, og lås opp praktiske gjenopprettingstrinn og grenseråd for $6,90.",
+  "resultLabel": "Ditt risikonivå for utbrenthet",
+  "resultMeta": "Basert på utmattelse, løsrivelse og følelse av prestasjon",
+  "barsTitle": "Dine tre poengsummer",
+  "disclaimer": "Dette er en egensjekk, ikke en medisinsk eller psykologisk diagnose. Hvis du føler deg vedvarende håpløs, ute av stand til å takle, eller har tanker om selvskading, kontakt en lege, en kvalifisert psykisk helsepersonell eller din lokale legevakt umiddelbart.",
+  "locked": [
+    "Hvilket område sliter deg ned: tretthet, løsrivelse eller mistet selvtillit",
+    "Hva poengsummene dine betyr på vanlig engelsk",
+    "Små gjenopprettingstrinn du kan starte denne uken",
+    "Hvordan sette grenser uten å brenne broer",
+    "En ren PDF du kan beholde"
+  ],
+  "intro": [
+    "Å føle seg trøtt er normalt. Å føle seg trøtt, slått av og som ingenting du gjør betyr noe – i flere uker – er et tegn på at stresset ditt ikke blir lettet. Denne selvsjekken med 24 spørsmål ser på tre tegn: utmattelse, løsrivelse og en lavere følelse av prestasjon.",
+    "Risikonivået ditt er gratis. Lås opp hele guiden for $6,90 for et klart bilde av hvilket område som trenger oppmerksomhet først og praktiske trinn for å gjenopprette."
+  ],
+  "highlights": [
+    "Utmattelse — føler meg utslitt og kjører på tom",
+    "Løsrivelse – blir kynisk, frakoblet eller går gjennom bevegelsene",
+    "Lav følelse av prestasjon - tviler på arbeidet ditt og fremgangen din",
+    "Et vanlig risikonivå: lavt, moderat eller høyt"
+  ],
+  "faq": [
+    {
+      "q": "Er dette en medisinsk eller psykologisk diagnose?",
+      "a": "Nei. Det er en egensjekk kun for refleksjon. Hvis du sliter, kontakt lege eller psykisk helsepersonell."
+    },
+    {
+      "q": "Er dette basert på en opphavsrettsbeskyttet utbrenthetsskala?",
+      "a": "Nei. Alle utsagn er våre egne og skrevet for denne egensjekken. De tre områdene - utmattelse, løsrivelse og gjennomføring - er ofte diskuterte dimensjoner av utbrenthet."
+    },
+    {
+      "q": "Hva er gratis og hva betales?",
+      "a": "Gratis: ditt generelle risikonivå og tre poengstreker. Betalt ($6,90, én gang): den fullstendige veiledningen med hva poengsummene dine betyr og praktiske gjenopprettingstrinn."
+    },
+    {
+      "q": "Er en høy score en grunn til panikk?",
+      "a": "Nei. Det er en oppfordring til å ta stresset ditt på alvor og gjøre endringer - ofte med støtte fra folk rundt deg eller en profesjonell."
+    },
+    {
+      "q": "Trenger jeg en konto eller e-post?",
+      "a": "Ingen konto nødvendig. Svarene dine er knyttet til en privat rapportlenke, og betalingen håndteres av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Utmattelse"
+    },
+    {
+      "key": "detachment",
+      "name": "Frigjøring"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Mistet selvtilliten"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Jeg føler meg følelsesmessig utmattet når jeg er ferdig med jobben."
+    },
+    {
+      "id": "x2",
+      "text": "Jeg våkner trøtt selv etter en hel natts søvn."
+    },
+    {
+      "id": "x3",
+      "text": "Jeg synes det er vanskelig å få tilbake energien i friminuttet."
+    },
+    {
+      "id": "x4",
+      "text": "Jeg føler meg utslitt før arbeidsdagen i det hele tatt starter."
+    },
+    {
+      "id": "x5",
+      "text": "Små oppgaver føles mye tyngre enn de pleide."
+    },
+    {
+      "id": "x6",
+      "text": "Jeg føler meg ofte fysisk utslitt mot slutten av uken."
+    },
+    {
+      "id": "x7",
+      "text": "Jeg har mindre tålmodighet med mennesker enn før."
+    },
+    {
+      "id": "x8",
+      "text": "Jeg føler at jeg går på tom de fleste dager."
+    },
+    {
+      "id": "d1",
+      "text": "Jeg har blitt mer kynisk til arbeidet mitt."
+    },
+    {
+      "id": "d2",
+      "text": "Jeg bryr meg mindre om resultatet av arbeidet mitt enn før."
+    },
+    {
+      "id": "d3",
+      "text": "Jeg finner meg selv gå gjennom bevegelsene."
+    },
+    {
+      "id": "d4",
+      "text": "Jeg tviler på om arbeidet mitt gjør en forskjell."
+    },
+    {
+      "id": "d5",
+      "text": "Jeg unngår å tenke på jobb så mye som mulig."
+    },
+    {
+      "id": "d6",
+      "text": "Jeg føler meg koblet fra menneskene jeg jobber med."
+    },
+    {
+      "id": "d7",
+      "text": "Jeg synes det er vanskelig å bli interessert i oppgavene mine."
+    },
+    {
+      "id": "d8",
+      "text": "Jeg gjør minimum og slår av så snart jeg kan."
+    },
+    {
+      "id": "i1",
+      "text": "Jeg føler at jeg ikke får gjort noe meningsfullt."
+    },
+    {
+      "id": "i2",
+      "text": "Jeg sliter med å se min egen fremgang eller prestasjoner."
+    },
+    {
+      "id": "i3",
+      "text": "Jeg føler meg ineffektiv til å løse problemene jeg møter på jobben."
+    },
+    {
+      "id": "i4",
+      "text": "Jeg tviler på min evne til å gjøre jobben min godt."
+    },
+    {
+      "id": "i5",
+      "text": "Jeg føler at jeg har mistet tilliten til ferdigheter jeg en gang hadde."
+    },
+    {
+      "id": "i6",
+      "text": "Jeg føler at ingenting jeg gjør vil gjøre en forskjell."
+    },
+    {
+      "id": "i7",
+      "text": "Jeg synes det er vanskeligere å håndtere problemer på jobben enn før."
+    },
+    {
+      "id": "i8",
+      "text": "Jeg føler meg skuffet over det jeg oppnår."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Balansert",
+      "tagline": "Stressnivået ditt ser håndterbart ut akkurat nå.",
+      "summary": "Du har slitne dager som alle andre, men du kommer deg og føler deg fortsatt knyttet til det du gjør. Risikoen for utbrenthet ser lav ut for øyeblikket.",
+      "strengths": [
+        "Du kommer deg godt i friminuttet",
+        "Du finner fortsatt mening i arbeidet ditt",
+        "Du har energi til ting utenfor jobben"
+      ],
+      "growth": [
+        "Beskytt vanene som holder deg stødig",
+        "Se etter tidlige tegn i travle sesonger",
+        "Sjekk med kolleger som virker mer strukket enn deg"
+      ],
+      "work": "Hold grenser rundt tiden din og fortsett å gjøre det som fungerer – søvn, trening, pauser og ekte fri.",
+      "tips": [
+        "Beskytt en NO-arbeidskveld i uken",
+        "Bestill din neste ekte ferie nå",
+        "Spør en kollega hvordan de egentlig har det"
+      ]
+    },
+    "moderate": {
+      "name": "Anstrengt",
+      "tagline": "Stress begynner å vise seg - handle før det blir normalt.",
+      "summary": "Du er oftere sliten enn ikke, og arbeidet kan føles tyngre eller mindre meningsfylt enn før. Dette er punktet hvor små endringer har størst effekt.",
+      "strengths": [
+        "Du merker fortsatt at noe er av",
+        "Du har områder av livet ditt som fortsatt lader deg opp",
+        "Du kan snu dette med noen få fokuserte endringer"
+      ],
+      "growth": [
+        "Ikke vent på ferie for å fikse dette",
+        "Finn det største avløpet og sett én grense rundt det",
+        "Snakk med noen du stoler på om hvordan du har det"
+      ],
+      "work": "Se på uken din: hvilke oppgaver, personer eller timer tapper deg mest? Kutt, deleger eller reforhandle en av dem, og bevar en ekte lunsjpause.",
+      "tips": [
+        "Velg én arbeidsgrense og behold den i to uker",
+        "Beveg deg eller gå 20 minutter om dagen",
+        "Fortell en venn eller leder en ærlig setning om hvordan du har det"
+      ]
+    },
+    "high": {
+      "name": "Kjører på tom",
+      "tagline": "Du viser sterke tegn på utbrenthet - vennligst ta dette på alvor.",
+      "summary": "Utmattelse, løsrivelse eller tapt selvtillit viser seg sterkt for deg. Dette er ikke en karakterfeil eller et tegn på at du er svak – det er det som skjer når stress varer for lenge uten nok restitusjon.",
+      "strengths": [
+        "Du svarte ærlig - det krever mot",
+        "Du har allerede oppdaget hva som er galt",
+        "Dette kan forbedres med støtte og reelle endringer"
+      ],
+      "growth": [
+        "Ikke prøv å fikse dette alene eller ved å presse hardere",
+        "Snakk med en lege, en psykisk helsepersonell eller en betrodd person denne uken",
+        "Reduser krav der du kan: fri, færre forpliktelser, be om hjelp"
+      ],
+      "work": "Utbrenthet fikser seg ikke med viljestyrke. Ta sanntidsfri hvis du kan, snakk med din leder eller HR om arbeidsbelastning, og søk profesjonell støtte.",
+      "tips": [
+        "Bestill lege- eller rådgivningstime denne uken",
+        "Fortell en person du stoler på hvordan du egentlig har det",
+        "Kutt en forpliktelse fra uken din – i dag"
+      ]
+    }
+  }
+}

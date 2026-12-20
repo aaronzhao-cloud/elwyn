@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de limbaj de dragoste",
+  "navTitle": "Limbi de dragoste",
+  "tagline": "Descoperă cum te simți cel mai mult iubit și îngrijit",
+  "metaDescription": "Test gratuit de limbaj de dragoste cu 30 de întrebări pentru cupluri și întâlniri. Găsiți cel mai bun mod de a vă simți iubit, apoi deblocați ghidul complet de relații pentru 9,90 USD.",
+  "resultLabel": "Cel mai bun mod de a te simți iubit",
+  "resultMeta": "Una dintre cele șase preferințe de dragoste",
+  "barsTitle": "Cele șase preferințe ale tale",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție pentru înțelegerea preferințelor dumneavoastră în relațiile apropiate. Nu este un diagnostic sau un verdict de relație.",
+  "locked": [
+    "Preferințele tale amoroase primare și secundare",
+    "Ceea ce te face să te simți iubit – și ceea ce te epuizează în liniște",
+    "Cum să ceri ceea ce ai nevoie fără a suna solicitant",
+    "Ce să-i oferi unui partener cu un stil diferit",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Oamenii se simt iubiți în moduri diferite: unii au nevoie de cuvinte, alții au nevoie de timp, alții au nevoie de ajutor cu bucatele. Acest test de 30 de întrebări măsoară șase preferințe — de la cuvinte încurajatoare și timp concentrat până la cadouri gânditoare, ajutor practic, apropiere caldă și creștere comună.",
+    "Vezi gratuit stilul tău de dragoste principal. Deblocați ghidul complet pentru 9,90 USD pentru a înțelege stilul dvs. secundar, ce vă epuizează și cum să cereți ceea ce aveți nevoie - indiferent dacă vă întâlniți sau căsătoriți."
+  ],
+  "highlights": [
+    "Cuvinte încurajatoare — complimente, apreciere și laudă sinceră",
+    "Timp concentrat - atenție nedivizată fără telefon în mână",
+    "Jetoane gânditoare — mici cadouri care arată că cineva își amintește",
+    "Ajutor practic — cineva care vă face ziua mai ușoară",
+    "Apropiere caldă — o îmbrățișare, o mână ținută, confort fizic",
+    "Creștere comună — un partener care vă sprijină obiectivele și creșterea"
+  ],
+  "faq": [
+    {
+      "q": "Acesta este „Cele 5 limbaje ale iubirii”?",
+      "a": "Nu. Acesta este un test independent cu șase domenii de preferință și propriile noastre întrebări. Nu este afiliat cu nicio carte sau evaluare de marcă înregistrată."
+    },
+    {
+      "q": "Pot cuplurile să o ia împreună?",
+      "a": "Da, aceasta este una dintre cele mai bune moduri de a-l folosi. Luați-o separat, apoi comparați stilurile dvs. de top și discutați despre ceea ce fiecare dintre voi are nevoie mai mult."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: stilul tău de dragoste de top și șase bare de scor. Plătit (9,90 USD, o singură dată): ghidul complet cu stilul tău secundar, ce te epuizează, cum să-ți ceri nevoile și sfaturi de compatibilitate."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Cuvinte încurajatoare"
+    },
+    {
+      "key": "time",
+      "name": "Timp concentrat"
+    },
+    {
+      "key": "tokens",
+      "name": "Jetoane gânditoare"
+    },
+    {
+      "key": "help",
+      "name": "Ajutor practic"
+    },
+    {
+      "key": "closeness",
+      "name": "Apropiere caldă"
+    },
+    {
+      "key": "growth",
+      "name": "Creștere comună"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Mă simt cel mai îngrijit atunci când cineva îmi spune că este mândru de mine."
+    },
+    {
+      "id": "w2",
+      "text": "Un compliment sincer îmi poate face toată ziua."
+    },
+    {
+      "id": "w3",
+      "text": "Trebuie să aud „te iubesc” sau „te apreciez”, nu doar să-mi asum."
+    },
+    {
+      "id": "w4",
+      "text": "Cuvintele dureroase rămân cu mine multă vreme."
+    },
+    {
+      "id": "w5",
+      "text": "Când cineva îmi mulțumește pentru ceva mic, mă simt cu adevărat văzută."
+    },
+    {
+      "id": "t1",
+      "text": "O cină lentă, fără telefon înseamnă mai mult pentru mine decât un cadou scump."
+    },
+    {
+      "id": "t2",
+      "text": "Mă simt iubit când cineva îmi acordă toată atenția."
+    },
+    {
+      "id": "t3",
+      "text": "Profit la maximum de timpul împreună când suntem doar noi doi."
+    },
+    {
+      "id": "t4",
+      "text": "Planurile anulate mă rănesc mai mult decât ar putea realiza oamenii."
+    },
+    {
+      "id": "t5",
+      "text": "O plimbare și o conversație adevărată este ideea mea despre o seară perfectă."
+    },
+    {
+      "id": "g1",
+      "text": "O mică surpriză care arată că cineva și-a amintit ceva despre mine înseamnă foarte mult."
+    },
+    {
+      "id": "g2",
+      "text": "Păstrez ani de zile cadouri, note sau suveniruri semnificative."
+    },
+    {
+      "id": "g3",
+      "text": "Când cineva îmi aduce ceva înapoi dintr-o călătorie, mă simt îngrijit."
+    },
+    {
+      "id": "g4",
+      "text": "Un cadou atent spune „Te cunosc” mai mult decât unul scump."
+    },
+    {
+      "id": "g5",
+      "text": "A uita o întâlnire importantă ustă mai mult decât las de obicei."
+    },
+    {
+      "id": "h1",
+      "text": "Mă simt iubit când cineva mă ajută cu o sarcină când sunt obosit sau ocupat."
+    },
+    {
+      "id": "h2",
+      "text": "Acțiunile înseamnă pentru mine mai mult decât cuvintele."
+    },
+    {
+      "id": "h3",
+      "text": "Când partenerul meu se ocupă de o treabă care nu-mi place, mă simt îngrijită."
+    },
+    {
+      "id": "h4",
+      "text": "Înseamnă foarte mult când cineva observă că am nevoie de ajutor și pur și simplu o face."
+    },
+    {
+      "id": "h5",
+      "text": "Mă simt sprijinit atunci când cineva îmi face ziua mai ușoară fără a fi întrebat."
+    },
+    {
+      "id": "c1",
+      "text": "Mă simt în siguranță și iubit când cineva mă ține de mână sau mă îmbrățișează."
+    },
+    {
+      "id": "c2",
+      "text": "Confortul fizic mă calmează mai repede decât cuvintele."
+    },
+    {
+      "id": "c3",
+      "text": "Îmi place să fiu aproape de persoana pe care o iubesc în timp ce mă relaxez sau mă uit la ceva."
+    },
+    {
+      "id": "c4",
+      "text": "O îmbrățișare caldă la sfârșitul unei zile grele face o adevărată diferență pentru mine."
+    },
+    {
+      "id": "c5",
+      "text": "Starea aproape împreună mă face să mă simt conectat chiar și fără să vorbesc."
+    },
+    {
+      "id": "d1",
+      "text": "Mă simt cel mai iubit când cineva mă încurajează să cresc."
+    },
+    {
+      "id": "d2",
+      "text": "Îmi doresc un partener care să-mi sprijine obiectivele și să-mi celebreze progresul."
+    },
+    {
+      "id": "d3",
+      "text": "Cineva care îmi ascultă ideile și mă provoacă să încerc lucruri noi mă face să mă simt apreciat."
+    },
+    {
+      "id": "d4",
+      "text": "Mă simt îngrijit atunci când cineva își ia timp să învețe despre ceea ce contează pentru mine."
+    },
+    {
+      "id": "d5",
+      "text": "Cele mai bune relații mă ajută să devin o versiune mai bună a mea."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Cuvinte încurajatoare",
+      "tagline": "Te simți iubit când o auzi.",
+      "summary": "Complimentele, aprecierea și încurajarea sinceră ajung profund pentru tine. Repeți cuvinte bune ani de zile – și, de asemenea, dureroase.",
+      "strengths": [
+        "Observi efort și mulțumești",
+        "Ești bun la încurajarea oamenilor",
+        "Comunicați cald și deschis"
+      ],
+      "growth": [
+        "Cuvintele pot rămâne cu tine mai mult decât intenționați",
+        "Tăcerea poate simți ca o dezaprobare pentru tine",
+        "Încearcă să nu măsori iubirea doar după ceea ce se spune cu voce tare"
+      ],
+      "relationships": "Spune-i partenerului tău clar: „Trebuie să aud că mă apreciezi”. Cereți-i să fie specifici - ce au observat, nu doar „treb bun”.",
+      "tips": [
+        "Cereți un compliment specific pe săptămână",
+        "Observați când acțiunile arată dragoste, chiar dacă cuvintele sunt tăcute",
+        "Începeți o conversație cu un sincer mulțumire"
+      ]
+    },
+    "time": {
+      "name": "Timp concentrat",
+      "tagline": "Te simți iubit când cineva îți acordă toată atenția.",
+      "summary": "O cină fără telefon, o plimbare lungă, o conversație adevărată - acolo te simți cel mai apreciat. Planurile anulate și ascultarea pe jumătate dură mai mult decât își dau seama oamenii.",
+      "strengths": [
+        "Ești pe deplin prezent cu oamenii",
+        "Creezi ritualuri comune semnificative",
+        "Asculti profund"
+      ],
+      "growth": [
+        "Te poți simți neiubit chiar și atunci când cineva încearcă în alte moduri",
+        "Săptămânile pline te pot lăsa să te simți ignorat",
+        "Este posibil să supraprogramați pentru a compensa"
+      ],
+      "relationships": "Solicitați oră protejată - o dată săptămânală, o oră fără telefon - și protejați-o în ambele sensuri.",
+      "tips": [
+        "Setează o oră recurentă fără telefon cu cineva drag",
+        "Spune „Mi-e dor de tine, putem avea timp real în curând?” în loc să aştepte",
+        "Încercați o plimbare de 20 de minute împreună o dată pe săptămână"
+      ]
+    },
+    "tokens": {
+      "name": "Jetoane gânditoare",
+      "tagline": "Te simți iubit când cineva își amintește de tine în moduri mici.",
+      "summary": "O mică surpriză, o notă, un suvenir dintr-o călătorie — nu este vorba despre bani. Este dovada că cineva se gândea la tine când tu nu erai acolo.",
+      "strengths": [
+        "Ești grozav să-ți amintești ce le place oamenilor",
+        "Esti grijuliu cu gesturi mici",
+        "Observi detalii despre oamenii pe care îi iubești"
+      ],
+      "growth": [
+        "S-ar putea să citești prea multe într-o întâlnire uitată",
+        "S-ar putea să echivalezi cheltuielile cu îngrijirea",
+        "Este în regulă să spui ce îți place în loc să faci aluzii"
+      ],
+      "relationships": "Spune-i partenerului tău ce înseamnă pentru tine gestul: „Nu este prețul, ci că te-ai gândit la mine”.",
+      "tips": [
+        "Păstrează o listă scurtă de lucruri mici care te fac fericit",
+        "Solicitați notițe sau mici surprize în loc să lăsați indicii",
+        "Faceți și o listă cu cadourile gratuite oferite de oameni"
+      ]
+    },
+    "help": {
+      "name": "Ajutor hands-on",
+      "tagline": "Te simți iubit când cineva îți face ziua mai ușoară.",
+      "summary": "Observi efort. Cineva să-ți ia o corvoadă din farfurie, să ajute când ești obosit sau să repare ceva fără a fi întrebat înseamnă mai mult decât flori.",
+      "strengths": [
+        "Ești de încredere și practic",
+        "Îți arăți dragoste prin acțiune",
+        "Apreciezi efortul și succesul"
+      ],
+      "growth": [
+        "Este posibil să nu observi cuvinte dulci în timp ce aștepți acțiunea",
+        "Te poți simți considerat de la sine înțeles dacă ajutorul este unilateral",
+        "Cere ajutor înainte de a te epuiza"
+      ],
+      "relationships": "Faceți cereri specifice și amabile: „Ați putea prelua cina de marți?” funcționează mai bine decât „Nu ajuți niciodată”.",
+      "tips": [
+        "Cereți o sarcină concretă în această săptămână",
+        "Mulțumește oamenilor pentru efortul pe care îl vezi",
+        "Spune cu voce tare că vrei sprijin înainte de a fi epuizat"
+      ]
+    },
+    "closeness": {
+      "name": "Apropiere caldă",
+      "tagline": "Te simți iubit prin atingere și prezență fizică.",
+      "summary": "O îmbrățișare, o mână ținută, stând aproape pe canapea — apropierea fizică te calmează și te face să te simți în siguranță. Distanța, chiar și în doze mici, poate simți ca o respingere.",
+      "strengths": [
+        "Oferi confort natural",
+        "Esti afectuos si prezent",
+        "Calmezi oamenii din jurul tău"
+      ],
+      "growth": [
+        "Te poți simți respins atunci când cineva nu este într-o dispoziție delicată",
+        "Distanța fizică se poate simți mai mare decât este",
+        "Vorbiți deschis despre preferințele de atingere"
+      ],
+      "relationships": "Împărtășește ceea ce îți place: o îmbrățișare când ajungi acasă, ținându-te de mână la plimbare. Întreabă, de asemenea, cum îi place partenerului tău să fie atins.",
+      "tips": [
+        "Începe ziua cu o îmbrățișare adevărată",
+        "Cereți confort atunci când aveți nevoie, în loc să vă simțiți dezamăgiți",
+        "Verificați preferințele partenerului dvs. - atingerea ar trebui să fie bine pentru ambele"
+      ]
+    },
+    "growth": {
+      "name": "Creștere comună",
+      "tagline": "Te simți iubit atunci când cineva vrea să devii cel mai bun sine al tău.",
+      "summary": "Sprijin pentru obiectivele tale, curiozitate față de ideile tale și un partener care crește alături de tine - asta te face să te simți apreciat.",
+      "strengths": [
+        "Ești curios și deschis la idei noi",
+        "Susțineți obiectivele oamenilor",
+        "Dai impuls relațiilor"
+      ],
+      "growth": [
+        "S-ar putea să te simți blocat atunci când un partener nu este ambițios",
+        "Încercați să nu transformați dragostea într-un proiect",
+        "Permite zile de odihnă pentru tine și pentru ceilalți"
+      ],
+      "relationships": "Vorbește despre obiective și vise în mod regulat - și fă loc pentru a sărbători progresele mici, precum și câștigurile mari.",
+      "tips": [
+        "Împărtășește un obiectiv de care ești încântat săptămâna aceasta",
+        "Întrebați un partener spre ce lucrează",
+        "Sărbătorește cu voce tare o mică victorie"
+      ]
+    }
+  }
+}

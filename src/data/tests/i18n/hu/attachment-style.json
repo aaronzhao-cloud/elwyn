@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Csatolási stílus teszt",
+  "navTitle": "Csatolási stílus",
+  "tagline": "Értsd meg, hogyan kötődsz szoros kapcsolatokban",
+  "metaDescription": "Ingyenes, 30 kérdésből álló kötődési stílusteszt pároknak, randevúknak és barátságoknak. Tekintse meg biztonságos, szorongó, elkerülő vagy félelmetes mintáját, majd 6,99 USD-ért nyissa meg a teljes útmutatót.",
+  "resultLabel": "A kötődési stílusod",
+  "resultMeta": "Közelségi szorongáson és elkerülésen alapul",
+  "barsTitle": "A két pontszámod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató, nem diagnózis vagy a terápia helyettesítője. Ha egy kapcsolat nem biztonságos, vagy túlterheltnek érzi magát, forduljon szakképzett szakemberhez.",
+  "locked": [
+    "Hogyan néz ki a kötődési stílusod a mindennapi pillanatokban",
+    "Mit csinálsz, ha a közelség vagy a távolság nehéznek érzi magát",
+    "Hogyan jelenik meg a randevúkban, párokban és szoros barátságokban",
+    "Gyakorlati lépések a nagyobb biztonság érdekében",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Az, hogy hogyan lépsz kapcsolatba a hozzád közel álló emberekkel, sokat meghatároz: hogyan reagálsz a késői válaszokra, milyen gyorsan bízol, és mit teszel, ha egy kapcsolat megnehezül. Ez a 30 kérdésből álló teszt két dolgot mér: mennyire aggódsz a közelség miatt, és mennyire kerülöd, hogy másokra támaszkodj.",
+    "A két pontszám együtt a négy kötődési minta egyikébe helyezi Önt – biztonságos, szorongó, elkerülő vagy félelmetes. Tekintse meg ingyenes mintáját, majd 6,99 USD-ért nyissa ki a teljes útmutatót."
+  ],
+  "highlights": [
+    "Kötődési szorongás: mennyire aggódik a közelség és a jóváhagyás elvesztése miatt",
+    "A kötődés elkerülése: mennyire érzi nehéznek másoktól függeni",
+    "Az Ön stílusa: Biztonságos, Szorongó, Kerülő vagy Félelmetes-kerülő",
+    "Hogyan alakítja a két pontszámod együtt a mindennapi szoros kapcsolatokat"
+  ],
+  "faq": [
+    {
+      "q": "Ez alkalmas pároknak?",
+      "a": "Igen. Általában közeli kapcsolatokra írták – randevúzásra, hosszú távú párokra és szoros barátságokra. Elviheti egyedül is; az eredmények összehasonlítása egy partnerrel nem kötelező."
+    },
+    {
+      "q": "Ez klinikai vizsgálat vagy diagnózis?",
+      "a": "Nem. A kötődéskutatás ihlette, és a mindennapi önreflexióra készült. Nem diagnosztizál semmit, és nem helyettesíti a terapeutát."
+    },
+    {
+      "q": "Változhat a kötődési stílusom?",
+      "a": "Igen. A kötődési minták megtanultak, és az új tapasztalatok, kapcsolatok és erőfeszítések hatására megváltozhatnak – az eredmény a jelen pillanatképe, nem pedig életfogytiglan."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a kötődési stílusod és a két pontsorod. Fizetett (6,99 USD, egyszer): a teljes útmutató mintákkal, kapcsolati hatásokkal és gyakorlati lépésekkel."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "A közelség miatti szorongás"
+    },
+    {
+      "key": "avoidance",
+      "name": "A közelség elkerülése"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Aggódom, hogy azok, akikkel törődöm, nem törődnek velem annyira, mint én velük."
+    },
+    {
+      "id": "a2",
+      "text": "Gyakran szükségem van megnyugtatásra, hogy a párom vagy a közeli barátaim továbbra is a közelemben akarnak lenni."
+    },
+    {
+      "id": "a3",
+      "text": "Aggódok, ha valakinek, akit szeretek, hosszú ideig tart a válasz."
+    },
+    {
+      "id": "a4",
+      "text": "Néha attól tartok, hogy a hozzám közel állók elmennek."
+    },
+    {
+      "id": "a5",
+      "text": "Kisebb változásokat veszek észre valaki hangjában, és aggódom, hogy valami nincs rendben."
+    },
+    {
+      "id": "a6",
+      "text": "Amikor a tervek rövid időn belül megváltoznak, attól tartok, hogy a másik személy elkerül engem."
+    },
+    {
+      "id": "a7",
+      "text": "Nehezen tudok megnyugodni egy közeli emberrel való nézeteltérés után."
+    },
+    {
+      "id": "a8",
+      "text": "Azon gondolkodom, hogyan tudnám megakadályozni az emberek érdeklődését irántam."
+    },
+    {
+      "id": "a9",
+      "text": "Különösen szükségtelennek érzem magam, ha stresszes vagyok."
+    },
+    {
+      "id": "a10",
+      "text": "Aggódom, hogy túl sok vagyok az emberek számára."
+    },
+    {
+      "id": "a11",
+      "text": "Ritkán aggódom amiatt, hogy a hozzám közel állókat valóban érdekelnek-e."
+    },
+    {
+      "id": "a12",
+      "text": "Ha valaki csendben van, általában azt feltételezem, hogy csak elfoglalt."
+    },
+    {
+      "id": "a13",
+      "text": "Nyugodt maradok, ha várnom kell egy ideig, amíg egy barátom vagy partnerem válaszol."
+    },
+    {
+      "id": "a14",
+      "text": "Gyakran szükségem van a szeretet jeleire, hogy biztonságban érezzem magam."
+    },
+    {
+      "id": "a15",
+      "text": "Néha úgy tesztelem, hogy valakit még mindig érdekel, visszavonulva vagy bizonyítékot kérve."
+    },
+    {
+      "id": "v1",
+      "text": "Inkább nem függök senkitől, még azoktól sem, akiket szeretek."
+    },
+    {
+      "id": "v2",
+      "text": "Amikor a dolgok túl közel kerülnek, késztetést érzek, hogy visszahúzzam."
+    },
+    {
+      "id": "v3",
+      "text": "Nehéz beszélnem az érzéseimről a hozzám közel álló emberekkel."
+    },
+    {
+      "id": "v4",
+      "text": "A személyes dolgaimat szeretem megtartani magamnak."
+    },
+    {
+      "id": "v5",
+      "text": "Ha valaki több közelséget kér, mint én, kényelmetlenül érzem magam."
+    },
+    {
+      "id": "v6",
+      "text": "Inkább egyedül kezelem a problémákat, mint másra támaszkodni."
+    },
+    {
+      "id": "v7",
+      "text": "Kerülöm, hogy elsőként mondjam ki, hogy „hiányzol” vagy „szükségem van rád”."
+    },
+    {
+      "id": "v8",
+      "text": "Nyugtalanul érzem magam, ha egy kapcsolat túl gyorsan túlságosan komolyra fordul."
+    },
+    {
+      "id": "v9",
+      "text": "Ha megsérülök, inkább elhúzódok, mintsem beszéljek róla."
+    },
+    {
+      "id": "v10",
+      "text": "Karnyújtásnyira tartom az embereket, hogy ne sérüljek meg."
+    },
+    {
+      "id": "v11",
+      "text": "Könnyen támaszkodom a hozzám közel álló emberekre."
+    },
+    {
+      "id": "v12",
+      "text": "Kényelmesen megosztom aggodalmaimat egy partnerrel vagy közeli barátommal."
+    },
+    {
+      "id": "v13",
+      "text": "Ha támogatásra van szükségem, különösebb habozás nélkül megkeresem."
+    },
+    {
+      "id": "v14",
+      "text": "Visszaléptem azoktól a kapcsolatoktól, amelyek több érzelmi közelséget igényeltek."
+    },
+    {
+      "id": "v15",
+      "text": "Biztonságban érzem magam, ha nyitott vagyok arra, hogy mit érzek azokkal az emberekkel, akiket szeretek."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Biztonságos",
+      "tagline": "Kényelmes a közelséggel és a térrel.",
+      "summary": "Meglehetősen könnyű megbízni az emberekben, és azt kérni, amire szüksége van. Közel lehetsz anélkül, hogy elveszítenéd önmagad, és időt tölthetsz külön anélkül, hogy attól félne, hogy a kapcsolat elhalványul.",
+      "strengths": [
+        "Az igényeket közvetlenül kommunikálja, ahelyett, hogy utalna rá",
+        "Pánik vagy leállás nélkül kezelheti a nézeteltéréseket",
+        "Támogatást ad és fogad el anélkül, hogy pontszámot tartana"
+      ],
+      "growth": [
+        "Ne feltételezd, hogy mindenki olyan könnyűnek találja a közelséget, mint te",
+        "Ügyeljen arra, hogy ne adjon túlzottan olyan partnereket, akik nem állnak készen arra, hogy félúton találkozzanak Önnel",
+        "Folyamatosan jelentkezzen be – a biztonság nem jelenti azt, hogy soha semminek nem kell dolgoznia"
+      ],
+      "relationships": "A következetesség és a konfliktusok utáni gyors helyreállítás révén bizalmat épít. Gyakran te vagy a nyugodt horgony egy kapcsolatban.",
+      "tips": [
+        "Találgatások helyett kérdezze meg partnerét, hogy mitől érzi magát biztonságban",
+        "Nevezz meg egy apró szükségletet ezen a héten, mielőtt az nagyobb panasszá válna",
+        "Tartsa életben saját barátságait és érdekeit a kapcsolata mellett"
+      ]
+    },
+    "anxious": {
+      "name": "Szorongó",
+      "tagline": "Mélyen törődsz vele, és aggódsz a közelség elvesztése miatt.",
+      "summary": "Erősen érzi a dolgokat szoros kapcsolatokban, és gyorsan észreveszi az apró elmozdulásokat. Amikor valaki elhúzódik vagy elhallgat, az elméd aggodalommal tölti be a rést – és előfordulhat, hogy többet nyújtasz, megnyugtatást kérhetsz, vagy nehezen tudsz megnyugodni.",
+      "strengths": [
+        "Mélyen befektetett és figyelmes a kapcsolat iránt",
+        "Gyorsan észreveszi, ha valami elromlik",
+        "Nagylelkű szeretettel és erőfeszítéssel"
+      ],
+      "growth": [
+        "A kis csend nem mindig figyelmeztető jel",
+        "A megnyugvás keresése eltántoríthatja az embereket, ha próbává válik",
+        "Az Ön értékét nem valaki más hangulata dönti el"
+      ],
+      "relationships": "Szeretnéd kiválasztottnak érezni magad, és teljes mértékben megjelensz, amikor így teszel. A szükségletekről szóló világos, rendszeres kommunikáció sokkal többet segít a megoldásban, mint a tippek vagy tesztek.",
+      "tips": [
+        "Mielőtt reagálna egy lassú válaszra, várjon 20 percet, és tegyen valamit, ami felkelti a figyelmét",
+        "A tesztelés helyett közvetlenül kérdezzen rá, amire szüksége van (\"Egy gyors szöveg segít rendezni\").",
+        "Amikor késztetést érzel a visszavonulásra vagy üldözésre, először írd le az érzést"
+      ]
+    },
+    "avoidant": {
+      "name": "Elkerülő",
+      "tagline": "Értékeled a függetlenséget, és a mellkasodban tartod az érzéseidet.",
+      "summary": "Megszoktad, hogy egyedül intézd a dolgokat, és akkor érzed a legkényelmesebben, ha van helyed lélegezni. Amikor egy kapcsolat több közelséget vagy érzelmet kíván, az ösztöne az, hogy inkább hátralépjen, mintsem belehajol.",
+      "strengths": [
+        "Nyugodt és nyomás alatt is képes",
+        "Más emberek függetlenségének tiszteletben tartása",
+        "Dráma létrehozása nélkül oldja meg a problémákat"
+      ],
+      "growth": [
+        "A félrehúzás úgy tűnhet, mintha nem érdekelne",
+        "Az érzések kifejezése készség – gyakorlással könnyebbé válik",
+        "A függetlenség nem egyenlő azzal, hogy soha senkinek nincs szüksége"
+      ],
+      "relationships": "Megbízhatósággal és gyakorlatias segítséggel törődsz. Ha egy kicsit beengeded az embereket – az apró érzésektől kezdve – megteremti azt a közelséget, amelyre csendben vágysz.",
+      "tips": [
+        "Oszd meg naponta egy őszinte érzést valakivel, akiben megbízol",
+        "Ha helyet akar, mondja azt, hogy \"egy órára van szükségem, nem vagyok ideges\" ahelyett, hogy elhallgatna",
+        "Vedd észre a késztetést, hogy visszahúzódj, és maradj a szobában még egy percig"
+      ]
+    },
+    "fearful": {
+      "name": "Félelmetes-kerülő",
+      "tagline": "Egyszerre vágysz közelségre, és késztetést érzel arra, hogy megvédd magad.",
+      "summary": "Mély kapcsolatra vágysz, de amikor közeledik, erős húzást érzel, hogy megvédd magad. Ez úgy tűnhet, mintha forrón jönne be, majd visszalépne – megnyugtatásra vágyik, majd nehezen bízik meg.",
+      "strengths": [
+        "Mélyen gondoskodó és érzékeny másokra",
+        "Erős tudat, hogy valami rosszul esik",
+        "Képes valódi növekedésre, ha biztonságban érzi magát"
+      ],
+      "growth": [
+        "A push-pull zavaró lehet neked és a hozzád közel állóknak",
+        "A gyors bizalom, majd a hirtelen távolságtartás érdemes lassítani",
+        "A régi sérelem hangosabban tud beszélni, mint a jelen pillanat"
+      ],
+      "relationships": "A legjobban a türelmes, kiszámítható emberekkel és egyértelmű megállapodásokkal jársz. Ha hangosan beszél a push-pull mintájáról, az egy fokkal lecsökkenti az erejét.",
+      "tips": [
+        "Mondd el valakinek, akiben megbízol: „Néha elhúzom magam, amikor valóban közel akarok lenni”",
+        "Ha késztetést érzel a visszavonulásra, mondd ki, és állapodj meg a bejelentkezés időpontjában",
+        "Kérjen segítséget egy terapeutától vagy tanácsadótól, ha a régi tapasztalatok ismétlődnek"
+      ]
+    }
+  }
+}

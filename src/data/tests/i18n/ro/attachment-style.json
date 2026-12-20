@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Testul stilului de atașament",
+  "navTitle": "Stil de atașament",
+  "tagline": "Înțelegeți cum vă legați în relațiile apropiate",
+  "metaDescription": "Test gratuit de stil de atașament cu 30 de întrebări pentru cupluri, întâlniri și prietenii. Vedeți modelul dvs. sigur, anxios, evitant sau înfricoșător, apoi deblocați ghidul complet pentru 6,99 USD.",
+  "resultLabel": "Stilul tău de atașament",
+  "resultMeta": "Bazat pe anxietatea de apropiere și evitarea",
+  "barsTitle": "Cele două scoruri ale tale",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție, nu un diagnostic sau un substitut pentru terapie. Dacă o relație se simte nesigură sau te simți copleșit, apelează la un profesionist calificat.",
+  "locked": [
+    "Cum arată stilul tău de atașament în momentele de zi cu zi",
+    "Ce faci când apropierea sau distanța se simte grea",
+    "Cum apar în întâlniri, cupluri și prietenii strânse",
+    "Pași practici pentru a te simți mai în siguranță",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Modul în care te conectezi cu oamenii apropiați influențează foarte mult: cum reacționezi la un răspuns târziu, cât de repede ai încredere și ce faci când o relație devine grea. Acest test de 30 de întrebări măsoară două lucruri: cât de mult îți faci griji pentru apropiere și cât de mult eviți să te apleci pe ceilalți.",
+    "Împreună, cele două scoruri te plasează într-unul din cele patru modele de atașament - sigur, anxios, evitant sau fricos. Vedeți-vă modelul gratuit, apoi deblocați ghidul complet pentru 6,99 USD."
+  ],
+  "highlights": [
+    "Anxietate de atașament: cât de mult îți faci griji că îți pierzi apropierea și aprobarea",
+    "Evitarea atașamentului: cât de greu îți este să depinzi de alții",
+    "Stilul tău: sigur, anxios, evitat sau cu frică",
+    "Cum se combină cele două scoruri ale tale pentru a modela relațiile strânse de zi cu zi"
+  ],
+  "faq": [
+    {
+      "q": "Este potrivit pentru cupluri?",
+      "a": "Da. Este scris pentru relațiile apropiate în general - întâlniri, cupluri de lungă durată și prietenii apropiate. O poți lua singur; compararea rezultatelor cu un partener este opțională."
+    },
+    {
+      "q": "Este acesta un test sau un diagnostic clinic?",
+      "a": "Nu. Este inspirat din cercetarea atașamentului și scris pentru auto-reflecția de zi cu zi. Nu diagnosticează nimic și nu este un substitut pentru un terapeut."
+    },
+    {
+      "q": "Se poate schimba stilul meu de atașament?",
+      "a": "Da. Tiparele de atașament sunt învățate și se pot schimba odată cu noi experiențe, relații și efort - rezultatul tău este un instantaneu de acum, nu o condamnare pe viață."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: stilul tău de atașament și cele două bare de scor. Plătit (6,99 USD, o singură dată): ghidul complet cu modele, impact în relație și pași practici."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Anxietate de apropiere"
+    },
+    {
+      "key": "avoidance",
+      "name": "Evitarea apropierii"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Îmi fac griji că oamenii la care țin nu le pasă de mine la fel de mult pe cât îmi pasă mie de ei."
+    },
+    {
+      "id": "a2",
+      "text": "Adesea am nevoie de asigurare că partenerul sau prietenii mei apropiați încă mă vor în preajmă."
+    },
+    {
+      "id": "a3",
+      "text": "Devin anxios când cineva pe care îl iubesc îmi ia mult timp să răspundă."
+    },
+    {
+      "id": "a4",
+      "text": "Uneori mă tem că oamenii apropiați îmi vor pleca."
+    },
+    {
+      "id": "a5",
+      "text": "Observ mici schimbări în tonul cuiva și îmi fac griji că ceva nu este în regulă."
+    },
+    {
+      "id": "a6",
+      "text": "Când planurile se schimbă în scurt timp, mă tem că cealaltă persoană mă evită."
+    },
+    {
+      "id": "a7",
+      "text": "Îmi este greu să mă calmez după un dezacord cu cineva apropiat."
+    },
+    {
+      "id": "a8",
+      "text": "Mă gândesc la modalități de a împiedica oamenii să-și piardă interesul pentru mine."
+    },
+    {
+      "id": "a9",
+      "text": "Mă pot simți mai ales nevoită când sunt stresat."
+    },
+    {
+      "id": "a10",
+      "text": "Îmi fac griji că sunt prea mult pentru ca oamenii să poată face față."
+    },
+    {
+      "id": "a11",
+      "text": "Rareori îmi fac griji dacă oamenilor apropiați îmi pasă cu adevărat."
+    },
+    {
+      "id": "a12",
+      "text": "Când cineva este tăcut, de obicei presupun că este doar ocupat."
+    },
+    {
+      "id": "a13",
+      "text": "Rămân calm când trebuie să aștept un timp ca un prieten sau partener să răspundă."
+    },
+    {
+      "id": "a14",
+      "text": "Am nevoie de semne frecvente de afecțiune ca să mă simt în siguranță."
+    },
+    {
+      "id": "a15",
+      "text": "Uneori testez dacă cuiva îi pasă încă retrăgându-se sau cerând dovezi."
+    },
+    {
+      "id": "v1",
+      "text": "Prefer să nu depind de nimeni, chiar și de oamenii pe care îi iubesc."
+    },
+    {
+      "id": "v2",
+      "text": "Când lucrurile se apropie prea mult, simt nevoia să mă retrag."
+    },
+    {
+      "id": "v3",
+      "text": "Îmi este greu să vorbesc despre sentimentele mele cu oamenii apropiați."
+    },
+    {
+      "id": "v4",
+      "text": "Îmi place să țin chestiunile personale pentru mine."
+    },
+    {
+      "id": "v5",
+      "text": "Dacă cineva cere mai multă apropiere decât vreau eu, mă simt inconfortabil."
+    },
+    {
+      "id": "v6",
+      "text": "Prefer să mă ocup singur de probleme decât să mă sprijin pe altcineva."
+    },
+    {
+      "id": "v7",
+      "text": "Evit să fiu primul care spune „Mi-e dor de tine” sau „Am nevoie de tine”."
+    },
+    {
+      "id": "v8",
+      "text": "Mă simt neliniștit când o relație devine prea serioasă și prea repede."
+    },
+    {
+      "id": "v9",
+      "text": "Când sunt rănit, mă retrag mai degrabă decât să vorbesc."
+    },
+    {
+      "id": "v10",
+      "text": "Țin oamenii la distanță de braț ca să nu fiu rănit."
+    },
+    {
+      "id": "v11",
+      "text": "Îmi este ușor să mă bazez pe oamenii apropiați."
+    },
+    {
+      "id": "v12",
+      "text": "Mă simt confortabil să-mi împărtășesc grijile cu un partener sau cu un prieten apropiat."
+    },
+    {
+      "id": "v13",
+      "text": "Când am nevoie de sprijin, mă adresez fără prea multă ezitare."
+    },
+    {
+      "id": "v14",
+      "text": "M-am dat înapoi de la relațiile care aveau nevoie de mai multă apropiere emoțională."
+    },
+    {
+      "id": "v15",
+      "text": "Mă simt în siguranță fiind deschis despre ceea ce mă simt cu oamenii pe care îi iubesc."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Securizat",
+      "tagline": "Confortabil cu apropiere și cu spațiu.",
+      "summary": "Îți este destul de ușor să ai încredere în oameni și să ceri ceea ce ai nevoie. Poți să fii aproape fără să te pierzi și să petreci timp separat fără să-ți faci griji că relația se estompează.",
+      "strengths": [
+        "Comunicați nevoile direct în loc să sugerați",
+        "Puteți face față dezacordului fără să vă panicați sau să vă închideți",
+        "Dați și acceptați sprijin fără a ține scorul"
+      ],
+      "growth": [
+        "Nu presupuneți că toată lumea găsește apropierea la fel de ușor ca tine",
+        "Ai grijă la dăruirea excesivă a partenerilor care nu sunt pregătiți să te întâlnească la jumătatea drumului",
+        "Continuați să faceți check-in - sigur nu înseamnă că nimic nu are nevoie de lucru"
+      ],
+      "relationships": "Construiți încredere prin consecvență și reparați rapid după conflict. De multe ori ești ancora calmă într-o relație.",
+      "tips": [
+        "Întrebați-vă partenerul ce îl face să se simtă în siguranță în loc să ghicească",
+        "Numiți o mică nevoie în această săptămână înainte ca aceasta să se transforme într-o plângere mai mare",
+        "Păstrează-ți propriile prietenii și interese, alături de relația ta"
+      ]
+    },
+    "anxious": {
+      "name": "anxios",
+      "tagline": "Îți pasă profund și îți faci griji să nu pierzi apropierea.",
+      "summary": "Simți lucrurile puternic în relațiile apropiate și observi rapid schimbări mici. Când cineva se retrage sau tace, mintea ta umple golul cu îngrijorare – și s-ar putea să ajungi mai mult, să ceri liniștire sau să te simți greu să te calmezi.",
+      "strengths": [
+        "Profund investit și atent la relație",
+        "Rapid de observat când ceva este oprit",
+        "Generos cu afectiune si efort"
+      ],
+      "growth": [
+        "Micile tăceri nu sunt întotdeauna un semn de avertizare",
+        "Căutarea reasigurării poate îndepărta oamenii dacă devine un test",
+        "Valoarea ta nu este decisă de starea de spirit a altcuiva"
+      ],
+      "relationships": "Vrei să te simți ales și apari pe deplin atunci când o faci. Comunicarea clară și regulată despre nevoi vă ajută să stabiliți mult mai mult decât sugestii sau teste.",
+      "tips": [
+        "Înainte de a reacționa la un răspuns lent, așteptați 20 de minute și faceți ceva care să vă atragă atenția",
+        "Solicitați direct ceea ce aveți nevoie („Un text rapid mă ajută să mă rezolv”) în loc să testați",
+        "Când simțiți nevoia de a vă retrage sau de a urmări, scrieți mai întâi sentimentul"
+      ]
+    },
+    "avoidant": {
+      "name": "Evitant",
+      "tagline": "Apreciezi independența și ții sentimentele aproape de piept.",
+      "summary": "Ești obișnuit să te descurci singur și te simți cel mai confortabil atunci când ai loc să respiri. Când o relație cere mai multă apropiere sau emoție, instinctul tău este să dai înapoi, mai degrabă decât să te apleci.",
+      "strengths": [
+        "Calm și capabil sub presiune",
+        "Respect de independența celorlalți",
+        "Rezolvă probleme fără a crea dramă"
+      ],
+      "growth": [
+        "Retragerea poate părea că nu-ți pasă",
+        "Exprimarea sentimentelor este o abilitate – devine mai ușor cu practica",
+        "Independența nu este același lucru cu a nu avea niciodată nevoie de nimeni"
+      ],
+      "relationships": "Dați dovadă de grijă prin fiabilitate și ajutor practic. Lăsând oamenii să intre puțin – începând cu sentimente mici – construiește apropierea pe care ți-o poți dori în liniște.",
+      "tips": [
+        "Împărtășește un sentiment sincer pe zi cu cineva în care ai încredere",
+        "Când vrei spațiu, spune „Am nevoie de o oră, nu sunt supărat” în loc să taci",
+        "Observați nevoia de a vă retrage și de a rămâne în cameră un minut în plus"
+      ]
+    },
+    "fearful": {
+      "name": "Înfricoșător-evitant",
+      "tagline": "Îți dorești apropiere și simți nevoia de a te proteja în același timp.",
+      "summary": "Tânjiți o conexiune profundă, dar când se apropie, simți o atracție puternică de a te proteja. Acest lucru poate părea ca venind fierbinte și apoi dați un pas înapoi - dorind reasigurare și apoi găsindu-i greu să ai încredere în el.",
+      "strengths": [
+        "Profund grijuliu și sensibil față de ceilalți",
+        "Conștientizare puternică că ceva nu se simte neregulat",
+        "Capabil de creștere reală odată ce te simți în siguranță"
+      ],
+      "growth": [
+        "Impingerea-tragerea poate fi confuză pentru tine și persoanele apropiate",
+        "Încrederea rapidă urmată de distanța bruscă merită să fie încetinită",
+        "Vechea rănire poate vorbi mai tare decât momentul prezent"
+      ],
+      "relationships": "Te descurci cel mai bine cu oameni răbdători, previzibili și acorduri clare. A vorbi cu voce tare despre tiparul tău push-pull îi reduce puterea.",
+      "tips": [
+        "Spune-i cuiva în care ai încredere: „Uneori mă retrag când chiar vreau să fiu aproape”",
+        "Când simțiți nevoia de a vă retrage, spuneți acest lucru și convineți asupra unei ore de check-in",
+        "Obțineți sprijin de la un terapeut sau un consilier dacă experiențele vechi se repetă în continuare"
+      ]
+    }
+  }
+}

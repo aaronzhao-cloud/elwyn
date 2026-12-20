@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Tes Gaya Lampiran",
+  "navTitle": "Gaya Lampiran",
+  "tagline": "Pahami bagaimana Anda terikat dalam hubungan dekat",
+  "metaDescription": "Tes gaya keterikatan 30 pertanyaan gratis untuk pasangan, kencan, dan persahabatan. Lihat pola aman, cemas, menghindar, atau takut Anda, lalu buka panduan lengkap seharga $6,99.",
+  "resultLabel": "Gaya keterikatan Anda",
+  "resultMeta": "Berdasarkan kedekatan, kecemasan dan penghindaran",
+  "barsTitle": "Dua skor Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri, bukan diagnosis atau pengganti terapi. Jika suatu hubungan terasa tidak aman atau Anda merasa kewalahan, hubungi profesional yang berkualifikasi.",
+  "locked": [
+    "Seperti apa gaya keterikatan Anda dalam momen sehari-hari",
+    "Apa yang kamu lakukan saat kedekatan atau jarak terasa berat",
+    "Bagaimana Anda tampil dalam kencan, pasangan, dan persahabatan dekat",
+    "Langkah praktis untuk merasa lebih aman",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Cara Anda terhubung dengan orang-orang dekat Anda sangat menentukan: cara Anda bereaksi terhadap balasan yang terlambat, seberapa cepat Anda percaya, dan apa yang Anda lakukan saat hubungan menjadi sulit. Tes 30 pertanyaan ini mengukur dua hal: seberapa besar Anda mengkhawatirkan kedekatan dan seberapa besar Anda menghindari bersandar pada orang lain.",
+    "Jika digabungkan, kedua skor tersebut menempatkan Anda pada salah satu dari empat pola keterikatan – aman, cemas, menghindar, atau takut. Lihat pola Anda secara gratis, lalu buka panduan lengkap seharga $6,99."
+  ],
+  "highlights": [
+    "Kecemasan terhadap keterikatan: seberapa besar Anda khawatir akan kehilangan kedekatan dan persetujuan",
+    "Penghindaran keterikatan: seberapa sulit Anda bergantung pada orang lain",
+    "Gaya Anda: Aman, Cemas, Penghindar, atau Penghindar Takut",
+    "Bagaimana kedua skor Anda digabungkan untuk membentuk hubungan dekat sehari-hari"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini cocok untuk pasangan?",
+      "a": "Ya. Ini ditulis untuk hubungan dekat secara umum — kencan, pasangan jangka panjang, dan persahabatan dekat. Anda bisa mengambilnya sendiri; membandingkan hasil dengan pasangan adalah opsional."
+    },
+    {
+      "q": "Apakah ini uji klinis atau diagnosis?",
+      "a": "Tidak. Ini terinspirasi oleh penelitian keterikatan dan ditulis untuk refleksi diri sehari-hari. Itu tidak mendiagnosis apa pun dan bukan pengganti terapis."
+    },
+    {
+      "q": "Bisakah gaya keterikatan saya berubah?",
+      "a": "Ya. Pola keterikatan dipelajari dan dapat berubah seiring dengan pengalaman, hubungan, dan upaya baru — hasil Anda adalah gambaran masa kini, bukan hukuman seumur hidup."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: gaya keterikatan Anda dan dua bilah skor Anda. Dibayar ($6,99, satu kali): panduan lengkap dengan pola, dampak hubungan, dan langkah-langkah praktis."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Kecemasan akan kedekatan"
+    },
+    {
+      "key": "avoidance",
+      "name": "Penghindaran kedekatan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Saya khawatir orang-orang yang saya sayangi tidak memedulikan saya seperti saya memedulikan mereka."
+    },
+    {
+      "id": "a2",
+      "text": "Saya sering kali membutuhkan kepastian bahwa pasangan atau teman dekat saya masih menginginkan saya."
+    },
+    {
+      "id": "a3",
+      "text": "Saya menjadi cemas ketika seseorang yang saya cintai membutuhkan waktu lama untuk membalasnya."
+    },
+    {
+      "id": "a4",
+      "text": "Saya terkadang takut orang-orang yang dekat dengan saya akan pergi."
+    },
+    {
+      "id": "a5",
+      "text": "Saya memperhatikan perubahan kecil pada nada bicara seseorang dan khawatir ada yang tidak beres."
+    },
+    {
+      "id": "a6",
+      "text": "Ketika rencana berubah dalam waktu singkat, saya khawatir orang lain menghindari saya."
+    },
+    {
+      "id": "a7",
+      "text": "Saya merasa sulit untuk tenang setelah berselisih paham dengan seseorang yang dekat."
+    },
+    {
+      "id": "a8",
+      "text": "Saya memikirkan cara untuk menjaga agar orang tidak kehilangan minat terhadap saya."
+    },
+    {
+      "id": "a9",
+      "text": "Saya bisa merasa sangat membutuhkan ketika saya sedang stres."
+    },
+    {
+      "id": "a10",
+      "text": "Saya khawatir saya terlalu berat untuk ditangani orang lain."
+    },
+    {
+      "id": "a11",
+      "text": "Saya jarang khawatir tentang apakah orang-orang yang dekat dengan saya benar-benar peduli."
+    },
+    {
+      "id": "a12",
+      "text": "Ketika seseorang sedang diam, saya biasanya berasumsi bahwa dia hanya sedang sibuk."
+    },
+    {
+      "id": "a13",
+      "text": "Saya tetap tenang ketika harus menunggu beberapa saat sampai teman atau pasangan membalas."
+    },
+    {
+      "id": "a14",
+      "text": "Saya perlu tanda-tanda kasih sayang yang sering untuk merasa aman."
+    },
+    {
+      "id": "a15",
+      "text": "Saya terkadang menguji apakah seseorang masih peduli dengan menarik diri atau meminta bukti."
+    },
+    {
+      "id": "v1",
+      "text": "Saya memilih untuk tidak bergantung pada siapa pun, bahkan pada orang yang saya cintai."
+    },
+    {
+      "id": "v2",
+      "text": "Ketika segalanya menjadi terlalu dekat, saya merasakan dorongan untuk mundur."
+    },
+    {
+      "id": "v3",
+      "text": "Sulit bagi saya untuk membicarakan perasaan saya dengan orang-orang terdekat saya."
+    },
+    {
+      "id": "v4",
+      "text": "Aku suka menyimpan urusan pribadiku untuk diriku sendiri."
+    },
+    {
+      "id": "v5",
+      "text": "Jika ada yang meminta kedekatan lebih dari yang saya inginkan, saya merasa tidak nyaman."
+    },
+    {
+      "id": "v6",
+      "text": "Saya lebih suka menghadapi masalah sendirian daripada bergantung pada orang lain."
+    },
+    {
+      "id": "v7",
+      "text": "Aku menghindari menjadi orang pertama yang mengatakan 'Aku merindukanmu' atau 'Aku membutuhkanmu'."
+    },
+    {
+      "id": "v8",
+      "text": "Saya merasa tidak nyaman ketika suatu hubungan menjadi terlalu serius dalam waktu yang terlalu cepat."
+    },
+    {
+      "id": "v9",
+      "text": "Ketika saya terluka, saya menarik diri daripada membicarakannya."
+    },
+    {
+      "id": "v10",
+      "text": "Saya menjaga jarak dengan orang-orang sehingga saya tidak akan terluka."
+    },
+    {
+      "id": "v11",
+      "text": "Saya merasa mudah untuk mengandalkan orang-orang yang dekat dengan saya."
+    },
+    {
+      "id": "v12",
+      "text": "Saya merasa nyaman berbagi kekhawatiran saya dengan pasangan atau teman dekat."
+    },
+    {
+      "id": "v13",
+      "text": "Ketika saya membutuhkan dukungan, saya menghubunginya tanpa ragu-ragu."
+    },
+    {
+      "id": "v14",
+      "text": "Saya telah mundur dari hubungan yang membutuhkan lebih banyak kedekatan emosional."
+    },
+    {
+      "id": "v15",
+      "text": "Saya merasa aman bersikap terbuka tentang perasaan saya dengan orang yang saya cintai."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Aman",
+      "tagline": "Nyaman dengan kedekatan dan ruang.",
+      "summary": "Anda merasa cukup mudah untuk memercayai orang lain dan meminta apa yang Anda butuhkan. Anda bisa dekat tanpa kehilangan diri sendiri dan menghabiskan waktu terpisah tanpa khawatir hubungan akan memudar.",
+      "strengths": [
+        "Anda mengomunikasikan kebutuhan secara langsung, bukan memberi isyarat",
+        "Anda dapat menangani perselisihan tanpa panik atau menutup diri",
+        "Anda memberi dan menerima dukungan tanpa mencatat skor"
+      ],
+      "growth": [
+        "Jangan berasumsi semua orang menemukan kedekatan semudah Anda",
+        "Waspadai pemberian berlebihan kepada pasangan yang belum siap menemui Anda di tengah jalan",
+        "Teruslah memeriksa — aman bukan berarti tidak ada yang perlu diperbaiki"
+      ],
+      "relationships": "Anda membangun kepercayaan melalui konsistensi dan perbaikan dengan cepat setelah konflik. Anda sering kali menjadi jangkar yang tenang dalam suatu hubungan.",
+      "tips": [
+        "Tanyakan pada pasangan Anda apa yang membuat mereka merasa aman daripada hanya menebak-nebak",
+        "Sebutkan satu kebutuhan kecil minggu ini sebelum berubah menjadi keluhan yang lebih besar",
+        "Pertahankan persahabatan dan minat Anda tetap hidup di samping hubungan Anda"
+      ]
+    },
+    "anxious": {
+      "name": "Cemas",
+      "tagline": "Anda sangat peduli dan khawatir kehilangan kedekatan.",
+      "summary": "Anda merasakan banyak hal dalam hubungan dekat dan menyadari perubahan kecil dengan cepat. Saat seseorang menarik diri atau terdiam, pikiran Anda mengisi kekosongan tersebut dengan kekhawatiran — dan Anda mungkin akan lebih menjangkau, meminta kepastian, atau merasa sulit untuk tenang.",
+      "strengths": [
+        "Berinvestasi secara mendalam dan memperhatikan hubungan",
+        "Cepat menyadari ketika ada sesuatu yang tidak beres",
+        "Murah hati dengan kasih sayang dan usaha"
+      ],
+      "growth": [
+        "Keheningan kecil tidak selalu merupakan tanda peringatan",
+        "Pencarian kepastian dapat membuat orang menjauh jika hal itu menjadi sebuah ujian",
+        "Nilaimu tidak ditentukan oleh suasana hati orang lain"
+      ],
+      "relationships": "Anda ingin merasa terpilih, dan Anda tampil sepenuhnya saat melakukannya. Komunikasi yang jelas dan teratur tentang kebutuhan membantu Anda menyelesaikan lebih dari sekadar petunjuk atau ujian.",
+      "tips": [
+        "Sebelum bereaksi terhadap balasan yang lambat, tunggu 20 menit dan lakukan sesuatu yang menarik perhatian Anda",
+        "Tanyakan langsung apa yang Anda butuhkan ('SMS singkat membantu saya menyelesaikannya') alih-alih menguji",
+        "Saat Anda merasakan dorongan untuk menarik diri atau mengejar, tuliskan perasaan tersebut terlebih dahulu"
+      ]
+    },
+    "avoidant": {
+      "name": "Menghindari",
+      "tagline": "Anda menghargai kemandirian dan menjaga perasaan tetap dekat.",
+      "summary": "Anda terbiasa menangani berbagai hal sendirian dan merasa paling nyaman saat memiliki ruang untuk bernapas. Ketika suatu hubungan meminta lebih banyak kedekatan atau emosi, naluri Anda adalah mundur daripada bersandar.",
+      "strengths": [
+        "Tenang dan mampu di bawah tekanan",
+        "Menghargai kemerdekaan orang lain",
+        "Memecahkan masalah tanpa menciptakan drama"
+      ],
+      "growth": [
+        "Menarik diri bisa terlihat seperti Anda tidak peduli",
+        "Mengekspresikan perasaan adalah sebuah keterampilan — akan menjadi lebih mudah dengan latihan",
+        "Kemandirian tidak sama dengan tidak membutuhkan siapapun"
+      ],
+      "relationships": "Anda menunjukkan kepedulian melalui keandalan dan bantuan praktis. Membiarkan orang lain masuk sedikit - dimulai dengan perasaan kecil - akan membangun kedekatan yang mungkin Anda inginkan.",
+      "tips": [
+        "Bagikan satu perasaan jujur setiap hari dengan seseorang yang Anda percayai",
+        "Saat Anda menginginkan ruang, katakan 'Saya butuh waktu satu jam, saya tidak kesal' daripada diam saja",
+        "Perhatikan dorongan untuk mundur dan tetap berada di kamar selama satu menit ekstra"
+      ]
+    },
+    "fearful": {
+      "name": "Penghindaran rasa takut",
+      "tagline": "Anda menginginkan kedekatan dan merasakan dorongan untuk melindungi diri sendiri pada saat yang bersamaan.",
+      "summary": "Anda mendambakan hubungan yang dalam, namun ketika hubungan itu semakin dekat, Anda merasakan tarikan yang kuat untuk melindungi diri sendiri. Hal ini bisa terlihat seperti datang dengan tiba-tiba dan kemudian mundur – menginginkan kepastian dan kemudian merasa sulit untuk memercayainya.",
+      "strengths": [
+        "Sangat peduli dan peka terhadap orang lain",
+        "Kesadaran kuat bahwa ada sesuatu yang terasa tidak beres",
+        "Mampu berkembang secara nyata setelah Anda merasa aman"
+      ],
+      "growth": [
+        "Tarik-ulurnya bisa membingungkan Anda dan orang-orang terdekat",
+        "Kepercayaan yang cepat diikuti dengan jarak yang tiba-tiba layak untuk diperlambat",
+        "Luka lama bisa berbicara lebih keras daripada saat ini"
+      ],
+      "relationships": "Anda melakukan yang terbaik dengan orang-orang yang sabar, mudah ditebak, dan kesepakatan yang jelas. Membicarakan pola dorong-tarik Anda dengan lantang akan mengurangi kekuatannya.",
+      "tips": [
+        "Beri tahu seseorang yang Anda percayai: 'Terkadang saya menarik diri padahal sebenarnya saya ingin dekat'",
+        "Saat Anda merasa ingin mundur, katakan dan sepakati waktu check-in",
+        "Dapatkan dukungan dari terapis atau konselor jika pengalaman lama terus terulang"
+      ]
+    }
+  }
+}

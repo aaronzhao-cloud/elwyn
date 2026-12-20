@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Jeg er festens liv."
+    },
+    {
+      "id": "a1",
+      "text": "Jeg føler lidt bekymring for andre."
+    },
+    {
+      "id": "c1",
+      "text": "Jeg er altid forberedt."
+    },
+    {
+      "id": "n1",
+      "text": "Jeg bliver let stresset."
+    },
+    {
+      "id": "o1",
+      "text": "Jeg har et rigt ordforråd."
+    },
+    {
+      "id": "e2",
+      "text": "Jeg taler ikke meget."
+    },
+    {
+      "id": "a2",
+      "text": "Jeg er interesseret i mennesker."
+    },
+    {
+      "id": "c2",
+      "text": "Jeg efterlader mine ejendele."
+    },
+    {
+      "id": "n2",
+      "text": "Jeg er afslappet det meste af tiden."
+    },
+    {
+      "id": "o2",
+      "text": "Jeg har svært ved at forstå abstrakte ideer."
+    },
+    {
+      "id": "e3",
+      "text": "Jeg føler mig godt tilpas omkring mennesker."
+    },
+    {
+      "id": "a3",
+      "text": "Jeg fornærmer folk."
+    },
+    {
+      "id": "c3",
+      "text": "Jeg er opmærksom på detaljer."
+    },
+    {
+      "id": "n3",
+      "text": "Jeg bekymrer mig om tingene."
+    },
+    {
+      "id": "o3",
+      "text": "Jeg har en levende fantasi."
+    },
+    {
+      "id": "e4",
+      "text": "Jeg holder mig i baggrunden."
+    },
+    {
+      "id": "a4",
+      "text": "Jeg sympatiserer med andres følelser."
+    },
+    {
+      "id": "c4",
+      "text": "Jeg laver noget rod i tingene."
+    },
+    {
+      "id": "n4",
+      "text": "Jeg føler mig sjældent blå."
+    },
+    {
+      "id": "o4",
+      "text": "Jeg er ikke interesseret i abstrakte ideer."
+    },
+    {
+      "id": "e5",
+      "text": "Jeg starter samtaler."
+    },
+    {
+      "id": "a5",
+      "text": "Jeg er ikke interesseret i andres problemer."
+    },
+    {
+      "id": "c5",
+      "text": "Jeg får lavet gøremål med det samme."
+    },
+    {
+      "id": "n5",
+      "text": "Jeg bliver let forstyrret."
+    },
+    {
+      "id": "o5",
+      "text": "Jeg har fremragende ideer."
+    },
+    {
+      "id": "e6",
+      "text": "Jeg har lidt at sige."
+    },
+    {
+      "id": "a6",
+      "text": "Jeg har et blødt hjerte."
+    },
+    {
+      "id": "c6",
+      "text": "Jeg glemmer ofte at stille tingene tilbage på deres rette plads."
+    },
+    {
+      "id": "n6",
+      "text": "Jeg bliver let ked af det."
+    },
+    {
+      "id": "o6",
+      "text": "Jeg har ikke en god fantasi."
+    },
+    {
+      "id": "e7",
+      "text": "Jeg taler med mange forskellige mennesker til fester."
+    },
+    {
+      "id": "a7",
+      "text": "Jeg er ikke rigtig interesseret i andre."
+    },
+    {
+      "id": "c7",
+      "text": "Jeg kan godt lide orden."
+    },
+    {
+      "id": "n7",
+      "text": "Jeg ændrer mit humør meget."
+    },
+    {
+      "id": "o7",
+      "text": "Jeg er hurtig til at forstå tingene."
+    },
+    {
+      "id": "e8",
+      "text": "Jeg kan ikke lide at gøre opmærksom på mig selv."
+    },
+    {
+      "id": "a8",
+      "text": "Jeg tager timeout for andre."
+    },
+    {
+      "id": "c8",
+      "text": "Jeg unddrager mig mine pligter."
+    },
+    {
+      "id": "n8",
+      "text": "Jeg har hyppige humørsvingninger."
+    },
+    {
+      "id": "o8",
+      "text": "Jeg bruger svære ord."
+    },
+    {
+      "id": "e9",
+      "text": "Jeg gider ikke være i centrum for opmærksomheden."
+    },
+    {
+      "id": "a9",
+      "text": "Jeg mærker andres følelser."
+    },
+    {
+      "id": "c9",
+      "text": "Jeg følger en tidsplan."
+    },
+    {
+      "id": "n9",
+      "text": "Jeg bliver let irriteret."
+    },
+    {
+      "id": "o9",
+      "text": "Jeg bruger tid på at reflektere over tingene."
+    },
+    {
+      "id": "e10",
+      "text": "Jeg er stille omkring fremmede."
+    },
+    {
+      "id": "a10",
+      "text": "Jeg får folk til at føle sig godt tilpas."
+    },
+    {
+      "id": "c10",
+      "text": "Jeg er krævende i mit arbejde."
+    },
+    {
+      "id": "n10",
+      "text": "Jeg føler mig ofte blå."
+    },
+    {
+      "id": "o10",
+      "text": "Jeg er fuld af ideer."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Jeg nyder at arbejde med mine hænder for at bygge eller reparere ting."
+    },
+    {
+      "id": "ir2",
+      "text": "Jeg kan godt lide at være udendørs eller bevæge mig i stedet for at sidde ved et skrivebord."
+    },
+    {
+      "id": "ir3",
+      "text": "Jeg ville nyde at betjene maskiner, værktøj eller udstyr."
+    },
+    {
+      "id": "ir4",
+      "text": "Jeg kan godt lide opgaver, hvor jeg kan se et konkret resultat til sidst."
+    },
+    {
+      "id": "ir5",
+      "text": "Jeg nyder at lære, hvordan mekaniske eller tekniske ting fungerer."
+    },
+    {
+      "id": "ir6",
+      "text": "Jeg vil hellere sidde ved et skrivebord end at arbejde med værktøj eller materialer."
+    },
+    {
+      "id": "ii1",
+      "text": "Jeg nyder at grave i et problem, indtil jeg forstår årsagen."
+    },
+    {
+      "id": "ii2",
+      "text": "Jeg kan godt lide at analysere data eller beviser for at finde mønstre."
+    },
+    {
+      "id": "ii3",
+      "text": "Jeg nyder at læse eller undersøge emner dybt."
+    },
+    {
+      "id": "ii4",
+      "text": "Jeg kan godt lide at spørge hvorfor og afprøve forklaringer."
+    },
+    {
+      "id": "ii5",
+      "text": "Jeg ville nyde at designe eksperimenter eller undersøgelser."
+    },
+    {
+      "id": "ii6",
+      "text": "Jeg foretrækker ikke at bruge tid på at analysere, hvorfor noget er sket, så længe det virker."
+    },
+    {
+      "id": "ia1",
+      "text": "Jeg nyder at tegne, skrive, designe eller lave ting."
+    },
+    {
+      "id": "ia2",
+      "text": "Jeg kan godt lide at komme med originale ideer og måder at udtrykke dem på."
+    },
+    {
+      "id": "ia3",
+      "text": "Jeg ville nyde at skabe billeder, historier eller musik."
+    },
+    {
+      "id": "ia4",
+      "text": "Jeg foretrækker åbne opgaver, hvor jeg kan improvisere."
+    },
+    {
+      "id": "ia5",
+      "text": "Jeg lægger mærke til skønhed og design i hverdagens ting."
+    },
+    {
+      "id": "ia6",
+      "text": "Jeg foretrækker klare rutiner frem for åbne kreative opgaver."
+    },
+    {
+      "id": "is1",
+      "text": "Jeg nyder at hjælpe folk med at lære eller løse problemer."
+    },
+    {
+      "id": "is2",
+      "text": "Jeg kan godt lide at lytte til folk og støtte dem."
+    },
+    {
+      "id": "is3",
+      "text": "Jeg kunne godt lide at undervise, coache eller vejlede andre."
+    },
+    {
+      "id": "is4",
+      "text": "Jeg har det godt, når jeg kan gøre nogens dag bedre."
+    },
+    {
+      "id": "is5",
+      "text": "Jeg foretrækker arbejde, hvor jeg interagerer med mennesker det meste af dagen."
+    },
+    {
+      "id": "is6",
+      "text": "Jeg foretrækker at arbejde alene med opgaver frem for at hjælpe folk hele dagen."
+    },
+    {
+      "id": "ie1",
+      "text": "Jeg nyder at overtale folk og komme med ideer."
+    },
+    {
+      "id": "ie2",
+      "text": "Jeg kan godt lide at lede et hold mod et mål."
+    },
+    {
+      "id": "ie3",
+      "text": "Jeg ville nyde at starte en virksomhed eller en ny virksomhed."
+    },
+    {
+      "id": "ie4",
+      "text": "Jeg er tryg ved at tage ansvar i en gruppe."
+    },
+    {
+      "id": "ie5",
+      "text": "Jeg nyder at forhandle og lukke aftaler."
+    },
+    {
+      "id": "ie6",
+      "text": "Jeg vil hellere følge en plan end at lede eller overtale andre."
+    },
+    {
+      "id": "ic1",
+      "text": "Jeg nyder at organisere information, filer og tidsplaner."
+    },
+    {
+      "id": "ic2",
+      "text": "Jeg kan godt lide at følge klare processer og tjeklister."
+    },
+    {
+      "id": "ic3",
+      "text": "Jeg er god til at føre nøjagtige optegnelser eller regneark."
+    },
+    {
+      "id": "ic4",
+      "text": "Jeg foretrækker arbejde med klare regler og forudsigelige trin."
+    },
+    {
+      "id": "ic5",
+      "text": "Jeg nyder at tjekke detaljer for at sikre, at der ikke går glip af noget."
+    },
+    {
+      "id": "ic6",
+      "text": "Jeg kan ikke lide at organisere filer, tidsplaner eller optegnelser."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Hvilken opgave ville du nyde mest på en typisk arbejdsdag?",
+      "options": [
+        {
+          "text": "At reparere et ødelagt system eller bygge noget, der virker"
+        },
+        {
+          "text": "Graver i data for at finde et mønster"
+        },
+        {
+          "text": "At designe noget originalt, som en grænseflade eller et visuelt"
+        },
+        {
+          "text": "At hjælpe nogen til at forstå og løse et problem"
+        },
+        {
+          "text": "At pitche en idé eller lede et projekt"
+        },
+        {
+          "text": "Organisering af information i klare trin og tjeklister"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Hvilket resultat får dig til at føle dig mest stolt på arbejdet?",
+      "options": [
+        {
+          "text": "Et hårdt problem løst"
+        },
+        {
+          "text": "Noget folk finder smukt eller dejligt"
+        },
+        {
+          "text": "En jeg hjalp med at vokse eller få succes"
+        },
+        {
+          "text": "En aftale lukket eller en beslutning vundet"
+        },
+        {
+          "text": "Et projekt leveret til tiden uden løse ender"
+        },
+        {
+          "text": "Noget der fungerer problemfrit, bygget med mine egne hænder"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Hvilken rolle indtager du naturligt i et team?",
+      "options": [
+        {
+          "text": "Specialisten, der går dybt i det svære"
+        },
+        {
+          "text": "Planlæggeren, der holder alt på sporet"
+        },
+        {
+          "text": "Overtaleren, der skubber beslutninger fremad"
+        },
+        {
+          "text": "Lytteren, der holder folk forbundet"
+        },
+        {
+          "text": "Idépersonen, der bringer en frisk vinkel"
+        },
+        {
+          "text": "Doeren, der får det praktiske arbejde udført"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Hvilket miljø vil du helst arbejde i?",
+      "options": [
+        {
+          "text": "Et stille rum, hvor jeg kan fokusere i lange stræk"
+        },
+        {
+          "text": "En hands-on indstilling med værktøjer og systemer"
+        },
+        {
+          "text": "Et studie, hvor ideer formes visuelt"
+        },
+        {
+          "text": "Et hold, hvor jeg taler med folk hele dagen"
+        },
+        {
+          "text": "Et tempofyldt sted med mål og konkurrence"
+        },
+        {
+          "text": "Et struktureret sted med klare regler og tidsplaner"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Hvilken form for læring nyder du mest?",
+      "options": [
+        {
+          "text": "Dykker dybt ned i et teknisk emne"
+        },
+        {
+          "text": "At øve en praktisk færdighed, indtil jeg mestrer den"
+        },
+        {
+          "text": "Udforske kreative ideer og design"
+        },
+        {
+          "text": "At forstå mennesker og hvad der får dem til at tikke"
+        },
+        {
+          "text": "At lede diskussioner og overtale andre"
+        },
+        {
+          "text": "Beherske klare, pålidelige processer"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Hvilket arbejdsresultat ville du bytte en højere løn for?",
+      "options": [
+        {
+          "text": "Løsning af svære problemer"
+        },
+        {
+          "text": "At bygge noget håndgribeligt"
+        },
+        {
+          "text": "Kreativ frihed"
+        },
+        {
+          "text": "At hjælpe mennesker"
+        },
+        {
+          "text": "Indflydelse og anerkendelse"
+        },
+        {
+          "text": "Stabilitet og orden"
+        }
+      ]
+    }
+  ]
+}

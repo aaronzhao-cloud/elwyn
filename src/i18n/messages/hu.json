@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn – Őszinte öntesztek ingyenes eredménnyel",
+    "siteDescription": "Ingyenes önértékelések: karrier-illesztés, 16 személyiségtípus, kötődési stílus, szerelmi nyelvek, kommunikációs stílus, tanulási stílus, kiégési ellenőrzés, tengerentúli alkalmazkodás és pénzes személyiség. Tekintse meg eredményét ingyenesen; a teljes jelentések egyszeri kifizetések.",
+    "testsIndexTitle": "Minden teszt – Ingyenes önértékelés",
+    "testsIndexDescription": "Ingyenes önértékelések becsületes eredményekkel: karrier-illesztés, 16 személyiségtípus, kötődési stílus, szerelmi nyelvek, kommunikációs stílus, tanulási stílus, kiégés ellenőrzése, tengerentúli alkalmazkodás és pénzes személyiség.",
+    "testTitle": "{title} – Ingyenes, őszinte, regisztráció nélkül",
+    "quizTitle": "{title} — Ingyenes teszt",
+    "reportTitle": "Az Ön jelentése",
+    "reportDescription": "Az Ön személyre szabott Elwyn-jelentése."
+  },
+  "nav": {
+    "home": "Otthon",
+    "tests": "Tesztek",
+    "howItWorks": "Hogyan működik",
+    "faq": "GYIK",
+    "cta": "Vegyen egy ingyenes tesztet",
+    "language": "Nyelv"
+  },
+  "footer": {
+    "tests": "Tesztek",
+    "elwyn": "Elwyn",
+    "company": "Társaság",
+    "allTests": "Minden teszt",
+    "careerFit": "Karrier alkalmassági teszt",
+    "type16": "16 személyiségtípus",
+    "attachment": "Csatolási stílus",
+    "money": "Pénzes személyiség",
+    "howItWorks": "Hogyan működik",
+    "faq": "GYIK",
+    "guides": "Útmutatók",
+    "shouldIChangeJobs": "Váltsak munkahelyet?",
+    "whatCareerFitsMe": "Milyen szakma illik hozzám?",
+    "about": "Körülbelül",
+    "privacy": "Adatvédelmi szabályzat",
+    "terms": "Szolgáltatási feltételek",
+    "rights": "© {year} Elwyn. Minden jog fenntartva."
+  },
+  "common": {
+    "startFree": "Kezdje ingyen",
+    "details": "Részletek",
+    "allTests": "Minden teszt",
+    "retake": "Töltse ki újra a tesztet",
+    "downloadPdf": "PDF letöltése",
+    "aboutTest": "← Erről a tesztről",
+    "questionsLine": "{n} kérdések · {min} perc · {price} teljes jelentés",
+    "testsIndexQuestionsLine": "{n} kérdések · {min} perc · ingyenes találat · {price} teljes jelentés",
+    "questionCount": "{n} kérdésekre",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Ingyenes találatok · Nincs regisztráció",
+    "heroTagline": "Önértékelések",
+    "heroTitleA": "Ismerd meg magad egy kicsit jobban.",
+    "heroTitleB": "Tekintse meg eredményét ingyenesen.",
+    "heroSubtitle": "Kilenc gyors önértékelés – a szakmai alkalmasságtól és a személyiségtípustól a kötődési stílusig, a kommunikációig, a pénzbeli szokásokig és a kiégésig. Válaszoljon őszintén, tekintse meg az eredményt ingyenesen, és csak akkor nyissa meg a teljes jelentést, ha szeretné a részleteket.",
+    "browseAll": "Böngésszen az összes teszt között",
+    "careerFit": "Karrier alkalmassági teszt",
+    "noteTitle": "Tervezés szerint őszinte:",
+    "noteDesc": "Nincs szükség fiókra. Minden teszt 3-8 percig tart. Ezek önreflexiós eszközök, nem orvosi, pszichológiai vagy pénzügyi tanácsok.",
+    "testsEyebrow": "Tesztek",
+    "testsHeading": "Válassz egy tesztet",
+    "testsIntro": "Minden teszt ingyenes eredményt ad. A teljes jelentés egyszeri kifizetés – előfizetés nélkül.",
+    "whyTagline": "Miért Elwyn?",
+    "whyTitle": "A ténylegesen felhasználható eredmények",
+    "whySubtitle": "Nincs négybetűs horoszkópos beszélgetés. Egyszerű válaszok, őszinte korlátok és valami, amit érdemes kipróbálni ezen a héten.",
+    "features": [
+      {
+        "title": "Ingyenes eredmény először",
+        "description": "Mielőtt bármit is fizetne, láthatja típusát, szintjét vagy fő egyezését. Nincs e-mail-kapu az ingyenes rész megtekintéséhez."
+      },
+      {
+        "title": "Egyszerű nyelvezet, szakzsargon nélkül",
+        "description": "A pontszámokat hétköznapi szavakkal magyarázzák, gyakorlati következő lépésekkel – nem pszichológiai kifejezések falaival."
+      },
+      {
+        "title": "Egyszeri ár, előfizetés nélkül",
+        "description": "A teljes jelentések egyszeri ára 5,90–9,90 USD. Nincs számla, nincs ismétlődő terhelés, őrizze meg PDF-ként."
+      },
+      {
+        "title": "Őszinte a korlátokkal kapcsolatban",
+        "description": "Világosan megmondjuk, mi az egyes eredmény és mi nem. Nincs klinikai diagnózis, nincs befektetési tanács, nincs túlkövetelés."
+      }
+    ],
+    "stepsTagline": "Hogyan működik",
+    "stepsTitle": "A kérdésektől a hasznos betekintésig néhány perc alatt",
+    "stepsSubtitle": "Képernyőnként egy kérdés. Menjen vissza bármikor.",
+    "steps": [
+      {
+        "title": "1. Válasszon egy tesztet",
+        "description": "Kilenc teszt a munkáról, a személyiségről, a kapcsolatokról, a tanulásról, a pénzről és a stresszről."
+      },
+      {
+        "title": "2. Válaszolj őszintén",
+        "description": "3-8 perc. A kérdések minden látogatáskor cserélődnek, így az újrafelvétel frissnek tűnik."
+      },
+      {
+        "title": "3. Tekintse meg az eredményt ingyenesen",
+        "description": "Az Ön típusa, kódja vagy szintje – plusz pontozósávok, ahol ezek segítenek."
+      },
+      {
+        "title": "4. Ha szeretné, nyissa ki a teljes jelentést",
+        "description": "Egyszeri fizetés. Erősségek, vak foltok, gyakorlati tippek és nyomtatható PDF."
+      }
+    ],
+    "stepsCta": "Böngésszen az összes teszt között",
+    "faqTagline": "GYIK",
+    "faqTitle": "Kérdések, válaszoltak",
+    "faq": [
+      {
+        "q": "Milyen vizsgálatokat vehetek igénybe?",
+        "a": "Karrier illeszkedés, 16 személyiségtípus, kötődési stílus, szerelmi nyelvek, kommunikációs stílus, tanulási stílus, kiégési önellenőrzés, tengerentúli alkalmazkodás és pénzes személyiség."
+      },
+      {
+        "q": "Ez pszichológiai diagnózis?",
+        "a": "Nem. Minden teszt egy önreflexiós eszköz, amely a saját válaszaiból épül fel. Nem diagnosztizál semmilyen állapotot – ha nehézségekkel küzd, forduljon szakképzett szakemberhez."
+      },
+      {
+        "q": "Mi ingyenes és mi fizetős?",
+        "a": "Ingyenes: a fő eredmény és a pontszám sávok, ahol releváns. Fizetett: a teljes jelentés részletes részekkel és gyakorlati tanácsokkal. Minden teszt felsorolja az árát, mielőtt fizetne."
+      },
+      {
+        "q": "Szükségem van fiókra vagy e-mailre?",
+        "a": "Nincs szükség fiókra. A válaszaid egy privát jelentési linkre mutató linkre hivatkoznak. A fizetést a Creem kezeli."
+      },
+      {
+        "q": "Minden alkalommal ugyanazokat a kérdéseket teszik fel?",
+        "a": "Nem. Minden látogatás új, kiegyensúlyozott kérdéseket hoz létre, és megkeveri a sorrendet, így a teszt ismételt kitöltése frissnek tűnik."
+      },
+      {
+        "q": "Kaphatok visszatérítést?",
+        "a": "Ha a jelentés nem töltődik be, vagy valami elromlott, írjon a support@elwyn.app címre, és mi helyrehozzuk. A részletekért lásd a Feltételek oldalt."
+      }
+    ],
+    "ctaTitle": "Készen állsz arra, hogy egy kicsit jobban megértsd magad?",
+    "ctaSubtitle": "Ingyenes eredmények minden tesztnél. A teljes jelentések egyszeri kifizetések – előfizetés nélkül.",
+    "ctaBrowse": "Böngésszen az összes teszt között",
+    "ctaHow": "Hogyan működik"
+  },
+  "tests": {
+    "eyebrow": "Tesztek",
+    "h1": "Ingyenes önértékelések",
+    "intro": "Válasszon egy tesztet, válaszoljon őszintén, és nézze meg az eredményt ingyenesen. Minden teszt önreflexiós eszköz – nincs számla, nincs előfizetés, és a teljes jelentés egyszeri kifizetés, csak ha további részletekre van szüksége.",
+    "disclaimer": "Valamennyi teszt csak áttekintésre szolgál. Ezek nem orvosi, pszichológiai, pénzügyi vagy jogi tanácsok. A későbbiekben tervezik a kis csapatok csapatértékelését."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Tesztek",
+    "startTest": "Indítsa el az ingyenes tesztet",
+    "questionsLine": "{n} kérdések · körülbelül {min} perc · nincs szükség fiókra",
+    "looksAt": "Mit néz ki ez a teszt",
+    "freeVsPaid": "Ingyenes előnézet és teljes jelentés",
+    "free": "Ingyenes",
+    "fullReport": "Teljes jelentés – {price} egyszer",
+    "oneTimeNote": "Egyszeri fizetés. Nincs előfizetés. A fizetést a Creem biztonságosan kezeli. A jelentést PDF formátumban mentheti a böngészőből.",
+    "pleaseNote": "Kérjük, vegye figyelembe:",
+    "faq": "GYIK",
+    "tryFree": "Próbáld ki ingyen",
+    "tryFreeText": "{n} kérdés, körülbelül {min} perc. Tekintse meg az eredményt, mielőtt a teljes jelentés mellett dönt.",
+    "otherTests": "Egyéb tesztek:",
+    "seeAll": "Tekintse meg az összes tesztet",
+    "barsFreeItem": "A pontszám sávok minden területen"
+  },
+  "quiz": {
+    "questionOf": "Question {n} of {total}",
+    "likertHint": "Mennyire jellemzi ez téged pontosan?",
+    "choiceHint": "Válassza ki az Önnek legmegfelelőbb lehetőséget",
+    "back": "Vissza",
+    "startOver": "Kezdje elölről",
+    "scoringTitle": "Válaszaid pontozása…",
+    "scoringDesc": "Ez néhány másodpercet vesz igénybe.",
+    "saveError": "Nem sikerült menteni a válaszokat ({err}). Kérjük, ellenőrizze a kapcsolatot, és válassza újra az utolsó lehetőséget.",
+    "scale": [
+      "határozottan nem értek egyet",
+      "Nem értek egyet",
+      "Semleges",
+      "Egyetértek",
+      "Teljesen egyetértek"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Jelentés betöltése…",
+    "loadingDesc": "Ha most fizetett, ez az oldal néhány másodpercig frissülhet.",
+    "errorTitle": "A jelentés nem található",
+    "errorCta": "Vegyen egy ingyenes tesztet",
+    "notFound": "Ez a jelentés hivatkozás nem létezik. Ellenőrizze a linket, vagy tegyen egy tesztet egy új létrehozásához.",
+    "buildFail": "Hiba történt a jelentés elkészítésekor. Kérjük, frissítse az oldalt.",
+    "loadFail": "Nem sikerült betölteni a jelentést ({err}). Kérjük, frissítse az oldalt.",
+    "missingLink": "Hiányzik a jelentés linkje. Tegyen egy tesztet, hogy elkészítse saját jelentését.",
+    "confirming": "Befizetés megerősítése…",
+    "confirmingDesc": "Kitartás – ez általában néhány másodpercet vesz igénybe.",
+    "freePreview": "Ingyenes előnézet",
+    "previewIntro": "Íme, mit mutatnak a válaszaid. Nyissa fel a teljes jelentést a részletek megtekintéséhez.",
+    "unlockTitle": "Nyissa meg a teljes jelentést",
+    "unlockBtn": "Oldja fel a teljes jelentést — {price}",
+    "unlockSub": "Egyszeri fizetés. Nincs előfizetés. Pénztár a Creem által.",
+    "lockedFallback": [
+      "A jelentés teljes részletei",
+      "Gyakorlati következő lépések",
+      "Tiszta PDF, amelyet megtarthat"
+    ],
+    "yourResult": "Az Ön eredménye",
+    "yourScores": "A pontszámaid",
+    "moreScores": "További pontszámok",
+    "codeLabel": "kód",
+    "paidEyebrow": "Az Ön teljes jelentése",
+    "match": "{fit}% egyezés",
+    "strengths": "Erősségek",
+    "gaps": "Lezárandó rések",
+    "plan": "90 napos terv",
+    "month": "{n} hónap",
+    "top3": "A legjobb 3 meccsed",
+    "otherRoles": "Egyéb közeli szerepek",
+    "openingCheckout": "Biztonságos pénztár megnyitása…",
+    "paymentsNotOpen": "A jelentés kifizetése még nem nyitott. Kérjük, látogasson vissza hamarosan.",
+    "checkoutUnavailable": "A Checkout átmenetileg nem elérhető. Kérjük, próbálja újra egy perc múlva.",
+    "networkError": "hálózati hiba",
+    "downloadPdf": "PDF letöltése",
+    "retake": "Tegye újra a tesztet",
+    "allTests": "Minden teszt"
+  },
+  "server": {
+    "blockStrengths": "Az erősségeid",
+    "blockGrowth": "Ahol növekedhetsz",
+    "blockWork": "A munkahelyen",
+    "blockRelationships": "Szoros kapcsolatokban",
+    "blockTips": "Gyakorlati következő lépések",
+    "highestScore": "A legmagasabb pontszáma {name} ({score}%).",
+    "lowestScore": "A legalacsonyabb pontszáma {name} ({score}%).",
+    "defaultDisclaimer": "Ez a jelentés egy önreflexiós eszköz, amely saját válaszaiból épül fel. Ez nem pszichológiai vagy orvosi diagnózis.",
+    "careerResultLabel": "Pályafutása legjobb meccse",
+    "careerResultMeta": "Holland kód (érdeklődés)",
+    "careerResultTagline": "Érdeklődésed és személyiséged válaszai alapján adja meg a 0–100 pontot.",
+    "careerBarsTitle": "Az Ön személyiségprofilja",
+    "careerExtraBarsTitle": "Érdeklődési profilja (RIASEC)",
+    "traits": {
+      "O": "Nyitottság",
+      "C": "Lelkiismeretesség",
+      "E": "Extraverzió",
+      "A": "Megfelelőség",
+      "N": "Érzelmi reaktivitás"
+    },
+    "riasec": {
+      "R": "Reális",
+      "I": "Nyomozó",
+      "A": "Művészi",
+      "S": "Társadalmi",
+      "E": "Vállalkozó",
+      "C": "Hagyományos"
+    },
+    "careerFallback": {
+      "disclaimer": "Ez a jelentés egy önreflexiós eszköz, amely saját válaszaiból épül fel. Ez nem pszichológiai diagnózis, és a mérkőzés pontszáma nem a munka sikerének ígérete.",
+      "headline": "A legerősebb meccsed: {name}",
+      "summary": "Válaszai a legerősebben a {first}-ra mutatnak ({firstFit}%-os egyezés), ezt követi a {second} ({secondFit}%) és a {third} ({thirdFit}%). Egyéb közeli szerepek: {others}. A legtisztább tulajdonságod: {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): Ön {phrase}{suffix}",
+      "strengthAbove": "— meghaladja azt, amire ennek a szerepnek általában szüksége van.",
+      "strengthClose": "— közel ahhoz, amire ennek a szerepnek általában szüksége van.",
+      "gapLine": "{name}: a szerepkörnek általában {need} körül kell, válaszai szerint {you}. A szakadék bezárása: {tip}",
+      "noGaps": "Nincsenek nagyobb vakfoltok azokon a tulajdonságokon, amelyekkel ez a szerep törődik – bizonyítsd tovább valódi projekteken.",
+      "why": "{work} Érdeklődési profilod {riasecFit}%-ban összhangban van azzal, amit ebben a szerepkörben az emberek szívesen csinálnak, és a személyiségre adott válaszaid {traitFit}%-ban közel állnak a szerepkör tipikus profiljához.",
+      "plan1": "Kezdje egy kicsi, valódi feladattal ezen a területen (heti 3-4 óra), és fejezzen be valamit, amit fel tud mutatni. {watchOut}",
+      "plan2": "Először a legnagyobb hiányosságon dolgozzon. {gap} Kérjen valakit, aki már a szerepkörben van, 20 percnyi visszajelzést a munkájáról.",
+      "plan3": "Csomagolja össze munkáját egy rövid esettanulmányba, és írja be önéletrajzába vagy portfóliójába. Jelentkezzen 5 szerepkörre, vagy vállaljon egy kapcsolódó projektet jelenlegi munkahelyén."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "kíváncsi, ötletes és nyitott az új ötletekre",
+        "low": "praktikus, megalapozott és a bevált módszereket részesíti előnyben",
+        "tip": "válasszon egy kis mellékprojektet egy új területen, és fejezze be."
+      },
+      "C": {
+        "high": "szervezett, megbízható és követhető",
+        "low": "rugalmas és spontán, kevésbé kötődik a rutinhoz",
+        "tip": "használjon egyszerű heti tervet, és kövesse nyomon a határidőket, amíg a követés automatikussá nem válik."
+      },
+      "E": {
+        "high": "energiával töltenek fel az emberek és a beszélgetés",
+        "low": "kényelmes, csendes és önálló munkavégzés",
+        "tip": "beszéljen egyszer minden megbeszélésen, és hetente adjon rövid tájékoztatást csapatának."
+      },
+      "A": {
+        "high": "együttműködő, empatikus és csapatközpontú",
+        "low": "közvetlen, kemény lelkű és hajlandó kihívni másokat",
+        "tip": "gyakorold az aktív hallgatást, és kérj visszajelzést egy csapattárstól arról, hogyan kezeled a nézeteltéréseket."
+      },
+      "N": {
+        "high": "gyorsan nyomást érez, és éber a kockázatokra",
+        "low": "nyugodt és stabil nyomás alatt",
+        "tip": "megóvja az alvást és a testmozgást, a nagy feladatokat pedig apró lépésekre bontja, hogy a stressz kezelhető legyen."
+      }
+    }
+  }
+}

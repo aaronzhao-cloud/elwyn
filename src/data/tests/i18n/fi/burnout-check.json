@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Burnoutin ja stressin itsetarkastus",
+  "navTitle": "Burnout Check",
+  "tagline": "Katso, alkaako työstressi väsyttää sinua",
+  "metaDescription": "Ilmainen 24 kysymyksen burnout ja stressin itsetarkastus. Katso riskitasosi ilmaiseksi ja avaa sitten käytännön palautusvaiheet ja rajojen neuvot 6,90 dollarilla.",
+  "resultLabel": "Uupumusriskitasosi",
+  "resultMeta": "Perustuu uupumukseen, irtautumiseen ja onnistumisen tunteeseen",
+  "barsTitle": "Kolme tulostasi",
+  "disclaimer": "Tämä on itsetarkastus, ei lääketieteellinen tai psykologinen diagnoosi. Jos tunnet itsesi jatkuvasti toivottomaksi, et pysty selviytymään tai sinulla on ajatuksia itsensä vahingoittamisesta, ota välittömästi yhteyttä lääkäriin, pätevään mielenterveysalan ammattilaiseen tai paikalliseen hätäkeskukseen.",
+  "locked": [
+    "Mikä alue rasittaa sinua: väsymys, irtautuminen vai itseluottamuksen menetys",
+    "Mitä pisteesi tarkoittavat englanniksi",
+    "Pienet toipumisvaiheet voit aloittaa tällä viikolla",
+    "Kuinka asettaa rajoja polttamatta siltoja",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Väsymys on normaalia. Väsymys, sammunut olo ja aivan kuin millään tekemälläsi ei olisi merkitystä – viikkoja – on merkki siitä, että stressisi ei ole helpottunut. Tämä 24 kysymyksestä koostuva itsetarkastus tarkastelee kolmea merkkiä: uupumusta, irtautumista ja huonompaa saavutuksen tunnetta.",
+    "Riskitasosi on ilmainen. Avaa koko opas hintaan 6,90 dollaria saadaksesi selkeän kuvan siitä, mikä alue vaatii ensin huomiota ja käytännön toimia palautuakseen."
+  ],
+  "highlights": [
+    "Uupumus – väsynyt ja tyhjäkäynti",
+    "Irtautuminen – kasvaa kyyniseksi, katkeaa tai käy läpi liikkeitä",
+    "Alhainen saavutuksen tunne – epäilet työtäsi ja edistymistäsi",
+    "Selkeän kielen riskitaso: pieni, kohtalainen tai korkea"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä lääketieteellinen vai psykologinen diagnoosi?",
+      "a": "Ei. Se on itsetarkastus vain pohdintaa varten. Jos sinulla on vaikeuksia, ota yhteyttä lääkäriin tai mielenterveysalan ammattilaiseen."
+    },
+    {
+      "q": "Perustuuko tämä tekijänoikeudella suojattuun burnout-asteikkoon?",
+      "a": "Ei. Kaikki lausunnot ovat omiamme ja kirjoitettu tätä itsetarkastusta varten. Kolme aluetta - uupumus, irtautuminen ja saavutus - ovat yleisesti keskusteltuja loppuunpalamisen ulottuvuuksia."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: yleinen riskitasosi ja kolme pistemäärää. Maksettu (6,90 dollaria, kerta): täydellinen opas, jossa kerrotaan, mitä pisteet tarkoittavat ja käytännön palautumisvaiheet."
+    },
+    {
+      "q": "Onko korkea tulos syy paniikkiin?",
+      "a": "Ei. Se kehottaa ottamaan stressisi vakavasti ja tekemään muutoksia – usein ympärilläsi olevien ihmisten tai ammattilaisen tuella."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Uupumus"
+    },
+    {
+      "key": "detachment",
+      "name": "Irtautuminen"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Menetetty luottamus"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Tunnen itseni henkisesti tyhjentyneeksi, kun lopetan työn."
+    },
+    {
+      "id": "x2",
+      "text": "Herään väsyneenä vaikka kokonaisen yön unen jälkeen."
+    },
+    {
+      "id": "x3",
+      "text": "Minun on vaikea saada energiaa takaisin vapaa-ajalla."
+    },
+    {
+      "id": "x4",
+      "text": "Olen väsynyt ennen kuin työpäivä edes alkaa."
+    },
+    {
+      "id": "x5",
+      "text": "Pienet tehtävät tuntuvat paljon raskaammilta kuin ennen."
+    },
+    {
+      "id": "x6",
+      "text": "Tunnen itseni usein fyysisesti uupuneeksi viikon loppuun mennessä."
+    },
+    {
+      "id": "x7",
+      "text": "Minulla on vähemmän kärsivällisyyttä ihmisten kanssa kuin ennen."
+    },
+    {
+      "id": "x8",
+      "text": "Minusta tuntuu, että juoksen tyhjänä useimpina päivinä."
+    },
+    {
+      "id": "d1",
+      "text": "Olen tullut kyynisemmäksi työni suhteen."
+    },
+    {
+      "id": "d2",
+      "text": "Välitän työni tuloksista vähemmän kuin ennen."
+    },
+    {
+      "id": "d3",
+      "text": "Huomaan käyväni liikkeen läpi."
+    },
+    {
+      "id": "d4",
+      "text": "Epäilen, onko työlläni merkitystä."
+    },
+    {
+      "id": "d5",
+      "text": "Vältän työn ajattelemista niin paljon kuin mahdollista."
+    },
+    {
+      "id": "d6",
+      "text": "Tunnen olevani erossa ihmisistä, joiden kanssa työskentelen."
+    },
+    {
+      "id": "d7",
+      "text": "Minun on vaikea kiinnostua tehtävistäni."
+    },
+    {
+      "id": "d8",
+      "text": "Teen minimin ja sammutan niin pian kuin mahdollista."
+    },
+    {
+      "id": "i1",
+      "text": "Tuntuu, etten saa mitään järkevää aikaan."
+    },
+    {
+      "id": "i2",
+      "text": "Minun on vaikea nähdä omaa edistymistäni tai saavutuksiani."
+    },
+    {
+      "id": "i3",
+      "text": "Tunnen olevani tehoton ratkaisemaan työssä kohtaamiani ongelmia."
+    },
+    {
+      "id": "i4",
+      "text": "Epäilen kykyäni tehdä työni hyvin."
+    },
+    {
+      "id": "i5",
+      "text": "Tunnen, että olen menettänyt luottamukseni taitoihin, joita minulla kerran oli."
+    },
+    {
+      "id": "i6",
+      "text": "Tunnen, että mikään, mitä teen, ei muutu."
+    },
+    {
+      "id": "i7",
+      "text": "Minusta on vaikeampaa käsitellä työssä olevia ongelmia kuin ennen."
+    },
+    {
+      "id": "i8",
+      "text": "Olen pettynyt saavuttamaani."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Tasapainoinen",
+      "tagline": "Stressitasosi näyttävät olevan tällä hetkellä hallittavissa.",
+      "summary": "Sinulla on väsyneitä päiviä kuten kaikilla, mutta toivut ja tunnet silti olevansa yhteydessä tekemiseen. Uupumusriskisi näyttää tällä hetkellä alhaiselta.",
+      "strengths": [
+        "Toivut hyvin vapaa-ajalla",
+        "Löydät edelleen merkityksen työstäsi",
+        "Sinulla on energiaa työn ulkopuolisiin asioihin"
+      ],
+      "growth": [
+        "Suojaa tottumukset, jotka pitävät sinut vakaana",
+        "Tarkkaile varhaisia merkkejä kiireisinä vuodenaikoina",
+        "Ota yhteyttä työtovereihin, jotka näyttävät venyneemmiltä kuin sinä"
+      ],
+      "work": "Pidä aikasi rajoissa ja tee mitä tahansa, mikä toimii – unta, liikuntaa, taukoja ja reaaliaikaista vapaa-aikaa.",
+      "tips": [
+        "Suojaa yksi EI-työ-ilta viikossa",
+        "Varaa seuraava todellinen lomasi nyt",
+        "Kysy yhdeltä kollegalta, kuinka heillä todella menee"
+      ]
+    },
+    "moderate": {
+      "name": "Jännittynyt",
+      "tagline": "Stressi alkaa näkyä – toimi ennen kuin siitä tulee normaalia.",
+      "summary": "Olet useammin väsynyt kuin ei, ja työ voi tuntua raskaammalta tai vähemmän merkitykselliseltä kuin ennen. Tämä on kohta, jossa pienillä muutoksilla on suurin vaikutus.",
+      "strengths": [
+        "Huomaat silti, että jokin on vialla",
+        "Sinulla on elämäsi alueita, jotka edelleen lataavat sinua",
+        "Voit kääntää tämän toisin päin muutamalla kohdistetulla muutoksella"
+      ],
+      "growth": [
+        "Älä odota lomaa korjataksesi tämän",
+        "Etsi suurin viemäri ja aseta raja sen ympärille",
+        "Puhu jollekulle, johon luotat, miltä sinusta tuntuu"
+      ],
+      "work": "Katso viikkosi: mitkä tehtävät, ihmiset tai tunnit kuluttavat sinua eniten? Leikkaa, delegoi tai neuvottele uudelleen yksi niistä ja suojaa todellinen lounastauko.",
+      "tips": [
+        "Valitse yksi työraja ja säilytä se kaksi viikkoa",
+        "Liiku tai kävele 20 minuuttia päivässä",
+        "Kerro ystävällesi tai esimiehellesi yksi rehellinen lause tunteistasi"
+      ]
+    },
+    "high": {
+      "name": "Käynnissä tyhjällä",
+      "tagline": "Sinulla on voimakkaita loppuunuutumisen merkkejä – ota tämä vakavasti.",
+      "summary": "Uupumus, irtautuminen tai itseluottamuksen menetys näkyvät sinulle voimakkaasti. Tämä ei ole luonteen puute tai merkki heikkoudesta - se tapahtuu, kun stressi jatkuu liian kauan ilman riittävää palautumista.",
+      "strengths": [
+        "Vastasit rehellisesti - se vaatii rohkeutta",
+        "Olet jo huomannut, mikä on vialla",
+        "Tämä voi parantaa tuen ja todellisten muutosten myötä"
+      ],
+      "growth": [
+        "Älä yritä korjata tätä yksin tai painamalla kovempaa",
+        "Keskustele lääkärin, mielenterveysalan ammattilaisen tai luotettavan henkilön kanssa tällä viikolla",
+        "Vähennä vaatimuksia missä voit: vapaa-aika, vähemmän sitoumuksia, avun pyytäminen"
+      ],
+      "work": "Burnout ei korjaa itseään tahdonvoimalla. Ota reaaliaikaista vapaata, jos voit, keskustele esimiehesi tai HR:n kanssa työmäärästä ja hae ammattiapua.",
+      "tips": [
+        "Varaa aika lääkärille tai neuvolaan tälle viikolle",
+        "Kerro yhdelle henkilölle, johon luotat, miten sinulla todella menee",
+        "Leikkaa yksi sitoumus viikostasi – tänään"
+      ]
+    }
+  }
+}

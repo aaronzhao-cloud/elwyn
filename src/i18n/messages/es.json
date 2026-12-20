@@ -5,7 +5,7 @@
     "testsIndexTitle": "Todas las pruebas: autoevaluaciones gratuitas",
     "testsIndexDescription": "Autoevaluaciones gratuitas con resultados honestos: adaptación profesional, 16 tipos de personalidad, estilo de apego, lenguajes del amor, estilo de comunicación, estilo de aprendizaje, control de agotamiento, adaptación en el extranjero y personalidad monetaria.",
     "testTitle": "{title} - Gratis, honesto, sin registro",
-    "quizTitle": "{title} — Free Test",
+    "quizTitle": "{title} — Prueba gratuita",
     "reportTitle": "Su informe",
     "reportDescription": "Tu informe personalizado de Elwyn."
   },
@@ -34,7 +34,7 @@
     "about": "Acerca de",
     "privacy": "Política de privacidad",
     "terms": "Términos de servicio",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year}Elwyn. Reservados todos los derechos."
   },
   "common": {
     "startFree": "Empieza gratis",
@@ -43,8 +43,8 @@
     "retake": "volver a tomar la prueba",
     "downloadPdf": "Descargar PDF",
     "aboutTest": "← Sobre esta prueba",
-    "questionsLine": "{n} questions · {min} min · {price} full report",
-    "testsIndexQuestionsLine": "{n} questions · {min} min · free result · {price} full report",
+    "questionsLine": "{n} preguntas · {min} min · {price} informe completo",
+    "testsIndexQuestionsLine": "{n} preguntas · {min} min · resultado gratuito · {price} informe completo",
     "questionCount": "{n} preguntas",
     "minutesCount": "{min} minutos"
   },
@@ -249,17 +249,17 @@
     },
     "careerFallback": {
       "disclaimer": "Este informe es una herramienta de autorreflexión construida a partir de sus propias respuestas. No es un diagnóstico psicológico y una puntuación coincidente no es una promesa de éxito laboral.",
-      "headline": "Your strongest match: {name}",
-      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "headline": "Tu partido más fuerte: {name}",
+      "summary": "Sus respuestas apuntan más claramente a {first} ({firstFit}% de coincidencia), seguido de {second} ({secondFit}%) y {third} ({thirdFit}%). Otros roles cercanos: {others}. Tu rasgo más claro es {trait}: {phrase}.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
-      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthLine": "{name} ({score}/100): eres {phrase}{suffix}",
       "strengthAbove": "– por encima de lo que este rol suele necesitar.",
       "strengthClose": "– cerca de lo que normalmente necesita este rol.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "gapLine": "{name}: el rol generalmente necesita alrededor de {need}, sus respuestas sugieren {you}. Para cerrar la brecha: {tip}",
       "noGaps": "No hay puntos ciegos importantes sobre los rasgos que le interesan a este rol; siga demostrándolo en proyectos reales.",
       "why": "{work} Tu perfil de intereses se alinea un {riasecFit}% con lo que las personas en este rol disfrutan hacer, y tus respuestas de personalidad están un {traitFit}% cerca del perfil típico del rol.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan1": "Comience con una tarea pequeña y real en este campo (3 a 4 horas por semana) y termine algo que pueda mostrar. {watchOut}",
       "plan2": "Trabaja primero en la brecha más grande. {gap} Pídele a alguien que ya esté en el puesto 20 minutos de comentarios sobre tu trabajo.",
       "plan3": "Empaqueta tu trabajo en un breve estudio de caso y ponlo en tu CV o portafolio. Postúlate para 5 roles o asume un proyecto relacionado en tu trabajo actual."
     },

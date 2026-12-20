@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Lærestilstest",
+  "navTitle": "Læringsstil",
+  "tagline": "Se, hvordan du nemmest tager ny information ind",
+  "metaDescription": "Gratis 20 spørgsmåls læringsstilstest for elever og forældre. Find din foretrukne måde at studere på, og lås op for tips og studiestrategier for $7,90.",
+  "resultLabel": "Din præference for læring",
+  "resultMeta": "En af fire studiepræferencer",
+  "barsTitle": "Dine fire præferencer",
+  "disclaimer": "Denne rapport beskriver studiepræferencer, ikke evner. Forskning beviser ikke, at matchning af undervisning til en stil løfter karaktererne - brug det som en måde at variere, hvordan du studerer, ikke som en grænse.",
+  "locked": [
+    "Din primære læringspræference, og hvordan den viser sig i klassen",
+    "Studieteknikker, der passer til, hvordan du lærer",
+    "Sådan reviderer du uden at miste tid på metoder, der ikke passer dig",
+    "Hvad skal du prøve, hvis din sædvanlige tilgang holder op med at virke",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "Nogle mennesker husker et diagram, andre en podcast, andre en side med noter eller gør tingene selv. Denne test med 20 spørgsmål viser, hvilke måder at modtage information på, der føles mest naturligt for dig - visuelt, lyttende, læse eller praktisk.",
+    "Den er skrevet til elever og forældre, der ønsker mere effektive studievaner. Se din vigtigste præference gratis; lås op for den fulde guide med studieteknikker for $7,90."
+  ],
+  "highlights": [
+    "Visuelt — diagrammer, diagrammer, farve og visuelle detaljer",
+    "Lytte — foredrag, diskussion og forklaring højt",
+    "Læsning og skrivning — noter, resuméer og skriftlige vejledninger",
+    "Hands-on — gør det, øv og lær ved at prøve"
+  ],
+  "faq": [
+    {
+      "q": "Er dette videnskabeligt bevist for at forbedre karaktererne?",
+      "a": "Nej. Forskning viser ikke, at undervisning af folk i deres foretrukne stil giver resultater. Det, der hjælper, er aktiv praksis og at matche hver opgave til den rigtige metode - denne test er et udgangspunkt for at udforske, hvad der føles lettere for dig."
+    },
+    {
+      "q": "Er det til børn eller voksne?",
+      "a": "Udsagnene er skrevet på almindeligt engelsk og passer bedst til ældre elever og voksne. Yngre elever kan besvare dem med hjælp fra en forælder."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: din primære læringspræference og dine fire scorebjælker. Betalt ($7,90, én gang): Undersøg teknikker efter dine præferencer, hvordan man kombinerer stilarter, og hvad man skal prøve, når en metode holder op med at virke."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Visuelt"
+    },
+    {
+      "key": "listening",
+      "name": "At lytte"
+    },
+    {
+      "key": "reading",
+      "name": "Læsning & Skrivning"
+    },
+    {
+      "key": "handson",
+      "name": "Hands-on"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Jeg husker tingene bedre, når jeg ser dem i et diagram eller diagram."
+    },
+    {
+      "id": "v2",
+      "text": "Jeg forestiller mig ting i mit hoved, når nogen forklarer dem."
+    },
+    {
+      "id": "v3",
+      "text": "Jeg foretrækker instruktioner med billeder eller skærmbilleder."
+    },
+    {
+      "id": "v4",
+      "text": "Et farverigt mindmap hjælper mig med at organisere ideer."
+    },
+    {
+      "id": "v5",
+      "text": "Jeg bemærker hurtigt layout og visuelle detaljer."
+    },
+    {
+      "id": "l1",
+      "text": "Jeg husker bedre, hvad jeg hørte i en forelæsning eller podcast, end hvad jeg læste."
+    },
+    {
+      "id": "l2",
+      "text": "Jeg forstår nye ideer bedre, når nogen forklarer dem højt."
+    },
+    {
+      "id": "l3",
+      "text": "Jeg kan godt lide at tale igennem et problem for at finde ud af det."
+    },
+    {
+      "id": "l4",
+      "text": "Jeg husker nemt sangtekster eller jingler."
+    },
+    {
+      "id": "l5",
+      "text": "At læse højt hjælper mig med at huske, hvad jeg studerer."
+    },
+    {
+      "id": "r1",
+      "text": "Jeg lærer bedst ved at læse klare noter eller en velskrevet guide."
+    },
+    {
+      "id": "r2",
+      "text": "Jeg kan godt lide at skrive resuméer med mine egne ord, når jeg studerer."
+    },
+    {
+      "id": "r3",
+      "text": "Jeg husker oplysninger bedre efter at have skrevet dem ned."
+    },
+    {
+      "id": "r4",
+      "text": "Jeg foretrækker skriftlige instruktioner frem for en video."
+    },
+    {
+      "id": "r5",
+      "text": "Jeg tager noter i hele sætninger frem for tegninger."
+    },
+    {
+      "id": "k1",
+      "text": "Jeg lærer bedst ved selv at prøve ting."
+    },
+    {
+      "id": "k2",
+      "text": "Jeg forstår noget, når jeg har bygget eller gjort det én gang."
+    },
+    {
+      "id": "k3",
+      "text": "Jeg foretrækker en praktisk demo frem for en lang forklaring."
+    },
+    {
+      "id": "k4",
+      "text": "Jeg kan godt lide at bevæge mig rundt eller pille ved noget, mens jeg tænker."
+    },
+    {
+      "id": "k5",
+      "text": "Jeg husker trin bedre efter at have øvet dem end efter at have læst om dem."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Visuelt",
+      "tagline": "Du lærer ved at se, hvordan tingene hænger sammen.",
+      "summary": "Diagrammer, diagrammer, farve og layout holder sig i din hukommelse. Du forstår ofte et emne hurtigere, når du først kan forestille dig det.",
+      "strengths": [
+        "Spotter hurtigt mønstre og struktur",
+        "God til at visualisere processer",
+        "Lærer godt af demoer og videoer"
+      ],
+      "growth": [
+        "Rent verbale lektioner kan være sværere at følge",
+        "Du bruger måske for lang tid på at få noter til at se smukke ud",
+        "Prøv at blande i huskepraksis, ikke kun genlæse diagrammer"
+      ],
+      "work": "Gør dine noter til diagrammer på én side, og lær diagrammet til en anden. Skitser det store billede, før du dykker ned i detaljer.",
+      "tips": [
+        "Gentegn et kapitel som et tankekort på én side fra hukommelsen",
+        "Brug kun farve til nøgleord",
+        "Når du har set en video, skal du lukke den og tegne, hvad du husker"
+      ]
+    },
+    "listening": {
+      "name": "At lytte",
+      "tagline": "Man lærer ved at høre det, sige det og diskutere det.",
+      "summary": "Foredrag, podcasts og samtaler holder dig til. At forklare en idé højt hjælper dig med at forstå den og huske den.",
+      "strengths": [
+        "God til at lytte og opfange nøglepunkter",
+        "Lærer godt i diskussions- og studiegrupper",
+        "Stærk verbal hukommelse"
+      ],
+      "growth": [
+        "Stille læsesessioner kan føles langsomme",
+        "Du tror måske, du ved noget, før du rent faktisk tester det",
+        "Støjende omgivelser gør fokus sværere"
+      ],
+      "work": "Studer ved at forklare begreber højt, som om du underviste dem, og brug lyd, hvor du kan. Par det med hurtige skrevne noter, så du kan gennemgå det.",
+      "tips": [
+        "Forklar dagens emne højt i to minutter uden noter",
+        "Optag et kort stemmeresumé og lyt til det senere",
+        "Studér med en partner og undervis på skift i hvert afsnit"
+      ]
+    },
+    "reading": {
+      "name": "Læsning & Skrivning",
+      "tagline": "Du lærer ved at læse, skrive og sætte det med dine egne ord.",
+      "summary": "Tydelige skriftlige forklaringer, resuméer og noter hjælper ideer til at holde fast. At skrive ting ned er, hvordan du tænker.",
+      "strengths": [
+        "God til at organisere information på skrift",
+        "Lærer godt af lærebøger og vejledninger",
+        "Stærke note-vaner"
+      ],
+      "growth": [
+        "Lang læsning kan glide over i passiv skimming",
+        "Du kan stole for meget på genlæsning i stedet for selvtest",
+        "Hold øje med at kopiere noter uden at forstå"
+      ],
+      "work": "Læs aktivt: Stil spørgsmål, før du læser, opsummer derefter hvert afsnit med dine egne ord og test dig selv.",
+      "tips": [
+        "Efter hver side skal du lukke bogen og skrive tre hovedpunkter",
+        "Gør overskrifter om til spørgsmål og besvar dem",
+        "Omskriv noter som en kort guide til en anden"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "Du lærer ved at gøre det selv.",
+      "summary": "At prøve ting, øve og bygge gør ideer virkelige for dig. Lang teori uden praktisk opgave bliver hurtigt kedelig.",
+      "strengths": [
+        "Lærer hurtigt ved at øve sig",
+        "God til at anvende ideer til virkelige problemer",
+        "Husker trin efter at have gjort dem én gang"
+      ],
+      "growth": [
+        "Du kan springe det grundlæggende over og gå glip af, hvorfor noget virker",
+        "Det er svært at sidde stille i lange lektioner",
+        "Nogle fag kræver mere teori end praksis"
+      ],
+      "work": "Gør det du studerer til en lille opgave, byg, quiz eller eksperiment. Hold pause for at forklare trinene, så viden hænger ved.",
+      "tips": [
+        "Efter at have læst en teori, prøv en lille øvelse med det samme",
+        "Brug flashcards eller øve spørgsmål i stedet for at genlæse",
+        "Lær nogen, hvordan man gør det trin for trin"
+      ]
+    }
+  }
+}

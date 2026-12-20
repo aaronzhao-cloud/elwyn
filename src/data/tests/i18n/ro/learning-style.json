@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Testul stilului de învățare",
+  "navTitle": "Stilul de învățare",
+  "tagline": "Vezi cum iei cel mai ușor informații noi",
+  "metaDescription": "Test gratuit de stil de învățare cu 20 de întrebări pentru elevi și părinți. Găsiți modul preferat de a studia, apoi deblocați sfaturi și strategii de studiu pentru 7,90 USD.",
+  "resultLabel": "Preferința dvs. de învățare",
+  "resultMeta": "Una dintre cele patru preferințe de studiu",
+  "barsTitle": "Cele patru preferințe ale tale",
+  "disclaimer": "Acest raport descrie preferințele de studiu, nu abilitățile. Cercetările nu demonstrează că potrivirea predării cu un stil ridică notele - folosește-o ca o modalitate de a varia modul în care studiezi, nu ca o limită.",
+  "locked": [
+    "Principala dvs. preferință de învățare și cum se manifestă în clasă",
+    "Studiați tehnici care se potrivesc cu modul în care învățați",
+    "Cum să revizuiți fără a pierde timp asupra metodelor care nu vi se potrivesc",
+    "Ce să încerci dacă abordarea ta obișnuită nu mai funcționează",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Unii oameni își amintesc o diagramă, alții un podcast, alții o pagină de note sau fac singuri lucrul. Acest test de 20 de întrebări arată care moduri de a prelua informațiile vi se par cele mai naturale - vizual, ascultare, citire sau practică.",
+    "Este scris pentru elevii și părinții care doresc obiceiuri de studiu mai eficiente. Vedeți gratuit preferința dvs. principală; deblocați ghidul complet cu tehnici de studiu pentru 7,90 USD."
+  ],
+  "highlights": [
+    "Vizual - diagrame, diagrame, culori și detalii vizuale",
+    "Ascultarea — prelegeri, discuții și explicații cu voce tare",
+    "Citire și scriere — note, rezumate și ghiduri scrise",
+    "Practic — a face asta, a exersa și a învăța încercând"
+  ],
+  "faq": [
+    {
+      "q": "Este dovedit științific că îmbunătățește notele?",
+      "a": "Nu. Cercetările nu arată că predarea oamenilor în stilul lor preferat aduce rezultate. Ceea ce ajută este practica activă și potrivirea fiecărei sarcini cu metoda potrivită - acest test este un punct de plecare pentru a explora ceea ce vi se pare mai ușor."
+    },
+    {
+      "q": "Este pentru copii sau adulți?",
+      "a": "Declarațiile sunt scrise în limba engleză simplă și se potrivesc cel mai bine studenților mai în vârstă și adulților. Elevii mai tineri le pot răspunde cu ajutorul unui părinte."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: preferința principală de învățare și cele patru bare de scor. Plătit (7,90 USD, o singură dată): studiați tehnici după preferința dvs., cum să combinați stilurile și ce să încercați când o metodă nu mai funcționează."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "vizual"
+    },
+    {
+      "key": "listening",
+      "name": "Ascultând"
+    },
+    {
+      "key": "reading",
+      "name": "Citirea și scrierea"
+    },
+    {
+      "key": "handson",
+      "name": "Hands-on"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Îmi amintesc mai bine lucrurile când le văd într-o diagramă sau diagramă."
+    },
+    {
+      "id": "v2",
+      "text": "Îmi imaginez lucruri în cap când cineva le explică."
+    },
+    {
+      "id": "v3",
+      "text": "Prefer instrucțiunile cu imagini sau capturi de ecran."
+    },
+    {
+      "id": "v4",
+      "text": "O hartă mentală colorată mă ajută să organizez ideile."
+    },
+    {
+      "id": "v5",
+      "text": "Observ rapid aspectul și detaliile vizuale."
+    },
+    {
+      "id": "l1",
+      "text": "Îmi amintesc mai bine ce am auzit într-o prelegere sau podcast decât ceea ce am citit."
+    },
+    {
+      "id": "l2",
+      "text": "Înțeleg mai bine ideile noi când cineva le explică cu voce tare."
+    },
+    {
+      "id": "l3",
+      "text": "Îmi place să vorbesc despre o problemă ca să o rezolv."
+    },
+    {
+      "id": "l4",
+      "text": "Îmi amintesc cu ușurință versurile cântecelor sau jingle-urile."
+    },
+    {
+      "id": "l5",
+      "text": "Citirea cu voce tare mă ajută să-mi amintesc ceea ce studiez."
+    },
+    {
+      "id": "r1",
+      "text": "Învăț cel mai bine citind note clare sau un ghid bine scris."
+    },
+    {
+      "id": "r2",
+      "text": "Îmi place să scriu rezumate în propriile mele cuvinte când studiez."
+    },
+    {
+      "id": "r3",
+      "text": "Îmi amintesc mai bine informațiile după ce le-am scris."
+    },
+    {
+      "id": "r4",
+      "text": "Prefer instrucțiunile scrise decât un videoclip."
+    },
+    {
+      "id": "r5",
+      "text": "Iau notițe în propoziții complete, mai degrabă decât în ​​desene."
+    },
+    {
+      "id": "k1",
+      "text": "Învăț cel mai bine încercând lucrurile singur."
+    },
+    {
+      "id": "k2",
+      "text": "Înțeleg ceva odată ce l-am construit sau l-am făcut o dată."
+    },
+    {
+      "id": "k3",
+      "text": "Prefer o demonstrație practică decât o explicație lungă."
+    },
+    {
+      "id": "k4",
+      "text": "Îmi place să mă mișc sau să mă joc cu ceva în timp ce mă gândesc."
+    },
+    {
+      "id": "k5",
+      "text": "Îmi amintesc pașii mai bine după ce i-am practicat decât după ce am citit despre ei."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "vizual",
+      "tagline": "Înveți văzând cum se potrivesc lucrurile.",
+      "summary": "Diagramele, diagramele, culorile și aspectul vă rămân în memorie. Adesea, înțelegeți un subiect mai repede odată ce vă puteți imagina.",
+      "strengths": [
+        "Detectează rapid modelele și structura",
+        "Bun la vizualizarea proceselor",
+        "Învață bine din demonstrații și videoclipuri"
+      ],
+      "growth": [
+        "Lecțiile pur verbale pot fi mai greu de urmat",
+        "Este posibil să petreceți prea mult timp pentru ca notele să pară frumoase",
+        "Încercați să amestecați în practica de reamintire, nu doar să recitiți diagramele"
+      ],
+      "work": "Transformă-ți notele în diagrame de o pagină și învață diagrama altcuiva. Schițați imaginea de ansamblu înainte de a vă scufunda în detalii.",
+      "tips": [
+        "Redesenați un capitol ca o hartă mentală de o pagină din memorie",
+        "Folosiți culoarea numai pentru termenii cheie",
+        "După ce vizionați un videoclip, închideți-l și schițați ceea ce vă amintiți"
+      ]
+    },
+    "listening": {
+      "name": "Ascultând",
+      "tagline": "Înveți auzind-o, spunând-o și discutând.",
+      "summary": "Prelegeri, podcasturi și conversații rămân cu tine. Explicarea unei idei cu voce tare vă ajută să o înțelegeți și să o amintiți.",
+      "strengths": [
+        "Bun la ascultare și la preluarea punctelor cheie",
+        "Învață bine în grupuri de discuții și de studiu",
+        "Memorie verbală puternică"
+      ],
+      "growth": [
+        "Sesiunile de lectură liniștite se pot simți lente",
+        "S-ar putea să credeți că știți ceva înainte de a-l testa efectiv",
+        "Mediile zgomotoase îngreunează concentrarea"
+      ],
+      "work": "Studiați explicând conceptele cu voce tare, ca și cum le-ați preda și folosiți audio acolo unde puteți. Asociați-l cu note scrise rapide, astfel încât să puteți revizui.",
+      "tips": [
+        "Explicați cu voce tare subiectul de astăzi timp de două minute, fără note",
+        "Înregistrați un scurt rezumat vocal și ascultați-l mai târziu",
+        "Studiați cu un partener și predați pe rând fiecare secțiune"
+      ]
+    },
+    "reading": {
+      "name": "Citirea și scrierea",
+      "tagline": "Înveți citind, scriind și exprimându-l în propriile tale cuvinte.",
+      "summary": "Explicațiile scrise clare, rezumatele și notele ajută ideile să se lipească. Scrierea lucrurilor este așa cum gândești.",
+      "strengths": [
+        "Bun la organizarea informațiilor în scris",
+        "Învață bine din manuale și ghiduri",
+        "Obiceiuri puternice de a lua notițe"
+      ],
+      "growth": [
+        "Citirea lungă se poate transforma în skimming pasiv",
+        "S-ar putea să vă bazați prea mult pe recitire în loc de autotestare",
+        "Atenție la copierea notelor fără a înțelege"
+      ],
+      "work": "Citiți activ: puneți întrebări înainte de a citi, apoi rezumați fiecare secțiune cu propriile cuvinte și testați-vă.",
+      "tips": [
+        "După fiecare pagină, închideți cartea și scrieți trei puncte cheie",
+        "Transformă titlurile în întrebări și răspunde la ele",
+        "Rescrie notele ca un scurt ghid pentru altcineva"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "Înveți făcând-o singur.",
+      "summary": "Încercarea de lucruri, exersarea și construirea face ideile reale pentru tine. Teoria lungă fără o sarcină practică devine rapid plictisitoare.",
+      "strengths": [
+        "Învață rapid exersând",
+        "Bun la aplicarea ideilor la probleme reale",
+        "Își amintește pașii după ce i-a făcut o dată"
+      ],
+      "growth": [
+        "Este posibil să săriți peste elementele de bază și să pierdeți de ce funcționează ceva",
+        "E greu să stai nemișcat pentru lecții lungi",
+        "Unele materii au nevoie de mai multă teorie decât practică"
+      ],
+      "work": "Transformă ceea ce studiezi într-o mică sarcină, construiește, chestionează sau experimentează. Faceți o pauză pentru a explica pașii, astfel încât cunoștințele să rămână.",
+      "tips": [
+        "După ce ați citit o teorie, încercați imediat un mic exercițiu",
+        "Folosiți carduri sau întrebări de exersare în loc să recitiți",
+        "Învață pe cineva cum să o facă pas cu pas"
+      ]
+    }
+  }
+}

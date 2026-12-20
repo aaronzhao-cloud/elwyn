@@ -34,7 +34,7 @@
     "about": "Sobre",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Serviço",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Todos os direitos reservados."
   },
   "common": {
     "startFree": "Comece gratuitamente",
@@ -250,16 +250,16 @@
     "careerFallback": {
       "disclaimer": "Este relatório é uma ferramenta de autorreflexão construída a partir de suas próprias respostas. Não é um diagnóstico psicológico e uma pontuação correspondente não é uma promessa de sucesso no trabalho.",
       "headline": "Seu par mais forte: {name}",
-      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "summary": "Suas respostas apontam mais fortemente para {first} ({firstFit}% de correspondência), seguida por {second} ({secondFit}%) e {third} ({thirdFit}%). Outras funções próximas: {others}. Sua característica mais clara é {trait}: {phrase}.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
-      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthLine": "{name} ({score}/100): você é {phrase}{suffix}",
       "strengthAbove": "- acima do que essa função normalmente precisa.",
       "strengthClose": "- perto do que essa função normalmente precisa.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "gapLine": "{name}: a função geralmente precisa de cerca de {need}, suas respostas sugerem {you}. Para fechar a lacuna: {tip}",
       "noGaps": "Não há grandes pontos cegos nas características com as quais esta função se preocupa – continue provando isso em projetos reais.",
       "why": "{work} Seu perfil de interesse se alinha {riasecFit}% com o que as pessoas nesta função gostam de fazer, e suas respostas de personalidade são {traitFit}% próximas do perfil típico da função.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan1": "Comece com uma tarefa pequena e real nesta área (3–4 horas por semana) e termine algo que você possa mostrar. {watchOut}",
       "plan2": "Trabalhe primeiro na maior lacuna. {gap} Peça a alguém que já esteja na função 20 minutos de feedback sobre seu trabalho.",
       "plan3": "Reúna seu trabalho em um breve estudo de caso e coloque-o em seu currículo ou portfólio. Candidate-se a 5 funções ou assuma um projeto relacionado em seu trabalho atual."
     },

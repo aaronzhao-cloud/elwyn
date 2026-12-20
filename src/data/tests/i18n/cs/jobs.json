@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistické — praktické, nástroje, věci",
+    "I": "Investigativní — analýza, nápady, řešení problémů",
+    "A": "Umělecké — kreativita, design, výraz",
+    "S": "Sociální — pomoc, výuka, lidé",
+    "E": "Podnikavý — vést, přesvědčovat, prodávat",
+    "C": "Konvenční — objednávka, data, proces"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Backend Developer",
+      "work": "Vytváří rozhraní API, služby a datové modely, které podporují produkty.",
+      "watchOut": "Dlouhé sólo ladění — stálé soustředění a trpělivost pro detaily."
+    },
+    "frontend-developer": {
+      "title": "Frontend Developer",
+      "work": "Proměňuje návrhy v rychlá a přístupná rozhraní, která lidé používají každý den.",
+      "watchOut": "Časté přepínání kontextu mezi designem, kódem a zpětnou vazbou."
+    },
+    "data-analyst": {
+      "title": "Datový analytik",
+      "work": "Proměňuje hrubá čísla na jasné odpovědi a panely pro rozhodování.",
+      "watchOut": "Spousta čištění dat a otázek zúčastněných stran – na přesnosti záleží."
+    },
+    "data-scientist": {
+      "title": "Data Scientist / ML Engineer",
+      "work": "Vytváří modely a experimenty pro předpovídání, klasifikaci a vysvětlení.",
+      "watchOut": "Nejisté výsledky a spousta matematiky — vyžaduje se pohodlí s nejednoznačností."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE inženýr",
+      "work": "Udržuje systémy spolehlivé díky automatizaci, monitorování a opravám incidentů.",
+      "watchOut": "Tlak na zavolání a rychlá reakce na incidenty."
+    },
+    "qa-engineer": {
+      "title": "QA / zkušební inženýr",
+      "work": "Zjistí, co se zlomí dříve, než to uživatelé udělají, a udržuje kvalitu předvídatelnou.",
+      "watchOut": "Opakované kontroly — záleží na trpělivosti a systematických návycích."
+    },
+    "product-manager": {
+      "title": "Produktový manažer",
+      "work": "Rozhoduje, co bude dále stavět, a sladí design, technologii a obchod.",
+      "watchOut": "Neustálé schůzky a konkurenční priority – potřebujete silnou kůži."
+    },
+    "ux-designer": {
+      "title": "UX / UI Designer",
+      "work": "Zkoumá potřeby uživatelů a navrhuje toky a rozhraní, která se cítí snadno.",
+      "watchOut": "Kola subjektivní zpětné vazby – musíte obhajovat a revidovat nápady."
+    },
+    "tech-support": {
+      "title": "Technická podpora / zákaznický úspěšný inženýr",
+      "work": "Pomáhá zákazníkům řešit technické problémy a získat hodnotu z produktu.",
+      "watchOut": "Opakující se vstupenky a emocionální rozhovory – klíčová je trpělivost."
+    },
+    "security-engineer": {
+      "title": "Bezpečnostní inženýr",
+      "work": "Najde a odstraní slabiny dříve, než to udělají útočníci.",
+      "watchOut": "Musí zůstat aktuální – pozornost věnovaná detailům je nesmlouvavá."
+    },
+    "engineering-manager": {
+      "title": "Vedoucí inženýrství",
+      "work": "Rozvíjí tým inženýrů a udržuje dodávky zdravé.",
+      "watchOut": "Méně času na psaní kódu – spousta problémů s lidmi."
+    },
+    "marketing-manager": {
+      "title": "Marketingový manažer",
+      "work": "Plánuje kampaně a zprávy, které osloví a přesvědčí to správné publikum.",
+      "watchOut": "Neustálý tlak na zasahování do čísel – na odolnosti a toleranci vůči nejednoznačnosti záleží."
+    },
+    "sales-manager": {
+      "title": "Account Executive / Sales Manager",
+      "work": "Buduje vztahy s klienty a uzavírá obchody, které splňují cílové výnosy.",
+      "watchOut": "Odmítnutí je součástí každého týdne – potřebujete silnou kůži a stálé pokračování."
+    },
+    "accountant": {
+      "title": "účetní",
+      "work": "Vede přesné finanční záznamy a připravuje výkazy a daňová přiznání.",
+      "watchOut": "Opakující se práce na detailech a tvrdé termíny – oprava skluzu stojí čas."
+    },
+    "financial-analyst": {
+      "title": "Finanční analytik",
+      "work": "Vytváří modely a analýzy, které vedou k rozhodování o rozpočtech a investicích.",
+      "watchOut": "Vysoké sázky na každé číslo – chyby jsou viditelné a termíny jsou těsné."
+    },
+    "teacher": {
+      "title": "Učitel",
+      "work": "Plánuje lekce a pomáhá studentům pochopit, procvičovat a růst.",
+      "watchOut": "Emocionální práce je neustálá – trpělivost a jasné hranice vás udrží v chodu."
+    },
+    "nurse": {
+      "title": "Registrovaná zdravotní sestra",
+      "work": "Pečuje o pacienty, sleduje jejich stav a koordinuje s lékaři.",
+      "watchOut": "Dlouhé směny a vysoký stres — záleží na fyzické výdrži a emočním klidu."
+    },
+    "doctor": {
+      "title": "Lékař",
+      "work": "Diagnostikuje stavy a rozhoduje o léčbě s pacienty a kolegy.",
+      "watchOut": "Roky studia a rozhodnutí o životě a smrti — trvalé soustředění a zodpovědnost."
+    },
+    "lawyer": {
+      "title": "právník",
+      "work": "Zkoumá pravidla, vytváří argumenty a zastupuje klienty ve sporech.",
+      "watchOut": "Dlouhé hodiny a protivná práce — preciznost a odolnost jsou zásadní."
+    },
+    "graphic-designer": {
+      "title": "Grafický designér",
+      "work": "Vytváří vizuály, rozvržení a značky, které komunikují sdělení.",
+      "watchOut": "Zpětná vazba od klientů může znamenat mnoho revizí – potřebujete silnou kůži a jasné slipy."
+    },
+    "mechanical-engineer": {
+      "title": "Strojní inženýr",
+      "work": "Navrhuje, testuje a zlepšuje stroje, produkty a výrobní procesy.",
+      "watchOut": "Návrhy musí přežít testování v reálném světě – trpělivost pro iteraci a detaily."
+    },
+    "civil-engineer": {
+      "title": "Stavební inženýr",
+      "work": "Plánuje a dohlíží na stavbu silnic, mostů a budov.",
+      "watchOut": "Bezpečnost i rozpočty závisí na vašich kontrolách – záleží na přísnosti a přítomnosti na webu."
+    },
+    "social-worker": {
+      "title": "Sociální pracovník",
+      "work": "Podporuje lidi, kteří čelí těžkostem, a spojuje je se službami.",
+      "watchOut": "Těžké emocionální případy – hranice a péče o sebe nejsou volitelné."
+    },
+    "operations-manager": {
+      "title": "provozní manažer",
+      "work": "Udržuje hladký chod každodenních procesů a koordinaci týmů.",
+      "watchOut": "Neustálé hašení mnoha detailů — potřebujete klid a prioritu."
+    },
+    "research-scientist": {
+      "title": "Výzkumný vědec",
+      "work": "Navrhuje studie, provádí experimenty a publikuje, co ukazují důkazy.",
+      "watchOut": "Financování a dlouhé časové osy – vytrvalost i přes neúspěch je součástí práce."
+    },
+    "hr-specialist": {
+      "title": "Specialista na HR / lidi",
+      "work": "Rekrutuje, podporuje a rozvíjí lidi a řídí politiky na pracovišti.",
+      "watchOut": "Vyvažování potřeb zaměstnanců a firemních pravidel — férovost a důvěrnost záleží."
+    }
+  }
+}

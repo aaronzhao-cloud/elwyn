@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kommunikációs stílus teszt",
+  "navTitle": "Kommunikációs stílus",
+  "tagline": "Nézze meg, hogyan találkozik a munkahelyén és otthon",
+  "metaDescription": "Ingyenes 24 kérdésből álló kommunikációs stílusteszt. Keresse meg, hogy Ön közvetlen, energikus, támogató vagy elemző, majd 9,90 dollárért tárja fel a teljes útmutatót.",
+  "resultLabel": "A kommunikációs stílusod",
+  "resultMeta": "A négy stílus egyike",
+  "barsTitle": "A te négy stílusod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a kommunikációs preferenciákról. Az emberek alkalmazkodnak a kontextushoz, ezért a stílusát alapértelmezettként kezelje, nem címkeként.",
+  "locked": [
+    "Az Ön teljes stílusprofilja: erősségek és vakfoltok",
+    "Hogyan tapasztalják meg más stílusok a munkában",
+    "Hogyan kezeljük az egyes stílusok konfliktusait",
+    "Amire szüksége van egy más stílusú partnerben vagy csapattársban",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Mindenkinek van egy alapértelmezett módja a beszédnek, a meghallgatásnak és a nézeteltérések kezelésének. This 24-question test shows whether you lean direct, energetic, supportive or analytical — and what that means in meetings, at home and in conflict.",
+    "Ingyenesen megkapja elsődleges stílusát. Unlock the full guide for $9.90 to see how others experience you, how to talk to different styles, and practical scripts for tough conversations."
+  ],
+  "highlights": [
+    "Közvetlen – az eredmények az elsők, gyors döntések, rövid mondatok",
+    "Energikus – lelkesedés, történetek, ötletek és az emberek energiája",
+    "Támogató – meghallgatás, harmónia, türelem és gondoskodás",
+    "Analitikus – tények, részletek, bizonyítékok és alapos gondolkodás"
+  ],
+  "faq": [
+    {
+      "q": "Ez a DISC teszt?",
+      "a": "Nem. Ez egy független négystílusú kommunikációs teszt saját kérdéseinkkel. Nem kapcsolódik semmilyen védjegyes értékeléshez."
+    },
+    {
+      "q": "Ez a teszt csak munkára vonatkozik?",
+      "a": "Nem. Hasznos csapatok és menedzserek számára, de ugyanez a stílus megjelenik a barátságokban és kapcsolatokban is. A jelentés mindkettőre kiterjed."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: az elsődleges kommunikációs stílusod és a négy pontsorod. Fizetett (9,90 USD, egyszer): a teljes útmutató vakfoltokkal, konfliktusszkriptekkel és stílusegyeztetési tippekkel."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Közvetlen"
+    },
+    {
+      "key": "energetic",
+      "name": "Energikus"
+    },
+    {
+      "key": "supportive",
+      "name": "Támogató"
+    },
+    {
+      "key": "analytical",
+      "name": "Elemző"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Egyenesen a lényegre térek a beszélgetésekben."
+    },
+    {
+      "id": "d2",
+      "text": "Engem jobban érdekel a döntés, mint az, hogy mindenki jól érezze magát."
+    },
+    {
+      "id": "d3",
+      "text": "Az értekezletek során egyértelmű eredményre és a következő lépésekre törekszem."
+    },
+    {
+      "id": "d4",
+      "text": "Akkor is nyersen hangozhatok, ha nem akarom."
+    },
+    {
+      "id": "d5",
+      "text": "Inkább gyorsan döntök, mintsem várok a további információkra."
+    },
+    {
+      "id": "d6",
+      "text": "Szeretek az lenni, aki meghatározza az irányt."
+    },
+    {
+      "id": "e1",
+      "text": "Energiát és lelkesedést viszek a beszélgetésekbe."
+    },
+    {
+      "id": "e2",
+      "text": "Hangosan gondolkodom és izgatott vagyok, amikor röpködnek az ötletek."
+    },
+    {
+      "id": "e3",
+      "text": "Szeretek mesélni és megnevettetni az embereket."
+    },
+    {
+      "id": "e4",
+      "text": "Jobban szeretem a nagy képű, pörgős beszélgetéseket, mint a részleteseket."
+    },
+    {
+      "id": "e5",
+      "text": "Gyakran megnyerem az embereket lelkesedéssel."
+    },
+    {
+      "id": "e6",
+      "text": "Unom az olyan beszélgetéseket, amelyek sokáig túl komolyak maradnak."
+    },
+    {
+      "id": "s1",
+      "text": "Beszélgetés közben többet hallgatok, mint beszélek."
+    },
+    {
+      "id": "s2",
+      "text": "Észreveszem, ha valaki a csapatból előbb ideges, mint mások."
+    },
+    {
+      "id": "s3",
+      "text": "Igyekszem kerülni a konfliktust, és kompromisszumot keresek."
+    },
+    {
+      "id": "s4",
+      "text": "Megkérdezem, hogy érzik magukat az emberek, mielőtt a következő témára térnénk."
+    },
+    {
+      "id": "s5",
+      "text": "Az emberek akkor jönnek hozzám, amikor szellőzniük kell."
+    },
+    {
+      "id": "s6",
+      "text": "Jobban szeretem az egyenletes, nyugodt tempót a beszélgetésekben."
+    },
+    {
+      "id": "a1",
+      "text": "Tényeket, adatokat kérek véleményalkotás előtt."
+    },
+    {
+      "id": "a2",
+      "text": "Szeretek mindent átgondolni, mielőtt válaszolok."
+    },
+    {
+      "id": "a3",
+      "text": "Hibákat és következetlenségeket veszek észre abban, amit az emberek mondanak."
+    },
+    {
+      "id": "a4",
+      "text": "Jobban szeretem az írásos, részletes kommunikációt, mint a gyors chateket."
+    },
+    {
+      "id": "a5",
+      "text": "Szeretném látni a bizonyítékokat, mielőtt meggyőződnék."
+    },
+    {
+      "id": "a6",
+      "text": "Amikor csak tehetem, távol tartom az érzelmeimet a döntésektől."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Közvetlen",
+      "tagline": "Az eredmények először. Mondd, amit gondolsz, gondold komolyan, amit mondasz.",
+      "summary": "Értékeli a tisztaságot és a lendületet. Rátérsz a lényegre, döntéseket kényszerítesz, és inkább az egyenes választ választod a hosszú történetekkel szemben.",
+      "strengths": [
+        "Tiszta és határozott nyomás alatt",
+        "Jól átvágja a homályos beszédet",
+        "Az emberek tudják, hol állnak veled"
+      ],
+      "growth": [
+        "A sebességed nyomást gyakorolhat a lassabb stílusokra",
+        "Kihagyhatja a „miért” részt, és elveszítheti a nevezési díjat",
+        "A tompaság nehezebben érhet, mint gondolnád"
+      ],
+      "work": "Akkor vagy a legjobb, ha döntéseket kell hozni, és valakinek előre kell vinnie a dolgokat. Adja meg az embereknek először a címet, majd a részleteket.",
+      "relationships": "Gondosságot tanúsítasz azzal, hogy megjavítod a dolgokat és átveszed az irányítást. Álljon meg, és kérdezze meg, hogyan érzi magát a másik személy, mielőtt megoldást kínálna.",
+      "tips": [
+        "Vezesd a címsort, majd tedd fel a kérdést: „Mit gondolsz?”",
+        "Adjon hozzá egysoros „miért”-et kéréseihez",
+        "Egy feszült beszédben először mondd el, amit értesz, majd az álláspontodat"
+      ]
+    },
+    "energetic": {
+      "name": "Energikus",
+      "tagline": "Ötletek, történetek és emberek. Felemeli a szobát.",
+      "summary": "Hangosan gondolkodik, megfertőzi az embereket a lelkesedésével, és gyorsan csatlakozik. A nagy kép és a változatosság leköti Önt; száraz részletek kimerítenek.",
+      "strengths": [
+        "Meggyőző és könnyű beszélgetni",
+        "Energiát és optimizmust hoz a csapatokba",
+        "Kiváló ötletbörze és hálózatépítés"
+      ],
+      "growth": [
+        "Előreugorhat, mielőtt ellenőrizné a részleteket",
+        "A hosszan megírt üzenetek válasz nélkül maradhatnak",
+        "Abban a pillanatban túl ígérheti"
+      ],
+      "work": "Ragyogsz a pályákon, a kezdőrúgásokban és az emberek mozgatására. Kövesse a nagy beszélgetéseket egy rövid írásos összefoglalóval, hogy semmi se vesszen el.",
+      "relationships": "Szórakozást és szeretetet hozol. Hagyjon teret a csendesebb beszélgetéseknek is – nem mindenhez van szükség egy ütésre.",
+      "tips": [
+        "Minden hangot egy soros következő lépéssel fejezzen be",
+        "Írd le a pillanatnyi ígéreteidet",
+        "Kérjen meg egy részletgazdag személyt, hogy ellenőrizze a tervet"
+      ]
+    },
+    "supportive": {
+      "name": "Támogató",
+      "tagline": "Először figyelj, és tartsd össze a csapatot.",
+      "summary": "Észreveszi az emberek érzéseit, mélyen hallgat, és jobban szereti az egyenletes, tiszteletteljes beszélgetéseket. Számodra számít a harmónia, és az is, hogy ott legyél, amikor számít.",
+      "strengths": [
+        "Az empatikus hallgatóságban az emberek megbíznak",
+        "Különböző nézőpontú beteg",
+        "Nyugodt jelenlét egy feszült szobában"
+      ],
+      "growth": [
+        "A béke megőrzése érdekében visszatarthatja saját véleményét",
+        "A nagy változások elsöprőnek tűnhetnek",
+        "A konfliktuskerülés lehetővé teszi a problémák növekedését"
+      ],
+      "work": "Egy csapat ragasztója vagy: beépítés, ügyfélszolgálat, meghallgatás és konfliktusok elsimítása. Mondja el véleményét az értekezletek elején, ahelyett, hogy megvárná a kérdést.",
+      "relationships": "Meleg és hűséges vagy. Ne feledje, hogy az Ön igényei is számítanak – a nemet mondás a kapcsolatról való gondoskodás része.",
+      "tips": [
+        "Mondja el véleményét a megbeszélés első öt percében",
+        "Kérjen egy rövid szünetet a nagy döntések előtt",
+        "Próbáljon ki egy közvetlen, kedves „nem”-et ezen a héten"
+      ]
+    },
+    "analytical": {
+      "name": "Elemző",
+      "tagline": "Tények, logika és körültekintő gondolkodás.",
+      "summary": "Bizonyítékot akarsz, mielőtt elköveted. Felfedezi azokat a hibákat, amelyeket mások hiányolnak, jó kérdéseket tesz fel, és inkább gondolja, mielőtt válaszolna.",
+      "strengths": [
+        "Óvatos és pontos",
+        "A döntéseket javító kérdések",
+        "Nyugodt és tárgyilagos, amikor mások reagálnak"
+      ],
+      "growth": [
+        "Lehet, hogy szkeptikusnak vagy távolinak tűnhet",
+        "Az elemzés késleltetheti a cselekvést",
+        "Az emberek kevésbé osztják meg ötleteiket, ha kritikát várnak"
+      ],
+      "work": "Ott jársz a legjobban, ahol a minőség és a pontosság számít. Oszd meg gondolataidat korán durva formában, hogy mások ne keverjék össze a csendet a nézeteltérésekkel.",
+      "relationships": "Megbízható és átgondolt vagy. Nyújtson meleget is – néha az embereknek szükségük van arra, hogy „hallom” a megoldás előtt.",
+      "tips": [
+        "Ossza meg érvelési tervezetét, ne csak a végső ítéletet",
+        "Kérdezd meg: \"van most elég döntenünk?\"",
+        "Kezdje a visszajelzést azzal, hogy mi a jó, mielőtt mi hiányzik"
+      ]
+    }
+  }
+}

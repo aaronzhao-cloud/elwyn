@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Test zámořských úprav",
+  "navTitle": "Zámořská úprava",
+  "tagline": "Podívejte se, jak dobře se zabydlujete v životě v zahraničí",
+  "metaDescription": "Zdarma 30-otázkový zámořský adaptační test pro studenty, expaty a nové přistěhovalce. Zkontrolujte svou sociální, praktickou a emocionální kondici a poté odemkněte radu za 7,90 $.",
+  "resultLabel": "Vaše úroveň nastavení",
+  "resultMeta": "Na základě sounáležitosti, každodenní sebedůvěry a emoční rovnováhy",
+  "barsTitle": "Vaše tři skóre",
+  "disclaimer": "Tato zpráva je průvodcem sebereflexe pro lidi žijící, studující nebo pracující v zahraničí. Není to diagnóza duševního zdraví. Pokud se cítíte trvale nízký, úzkostný nebo nebezpečný, kontaktujte kvalifikovaného odborníka nebo místní podpůrnou službu.",
+  "locked": [
+    "Kde se usazujete – a kde je tření",
+    "Co vaše tři skóre znamenají pro váš každodenní život v zahraničí",
+    "Praktické kroky pro přátele, jazyk a každodenní sebevědomí",
+    "Jak se vyrovnat se steskem po domově a osamělými týdny",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Život v zahraničí je vzrušující a vyčerpávající zároveň. Tento test s 30 otázkami se zabývá třemi částmi usazování: jak se zde cítíte propojeni s lidmi, jak si jistí každodenním životem a jak vyrovnané jsou vaše emoce.",
+    "Vaši celkovou úroveň nastavení získáte zdarma. Odemkněte si úplného průvodce za 7,90 $, abyste viděli, kde je tření a co s tím dělat – ať už jste mezinárodní student, expat nebo nový přistěhovalec."
+  ],
+  "highlights": [
+    "Sociální sounáležitost — přátelé, komunita a pocit domova s lidmi",
+    "Každodenní sebevědomí – jazyk, pochůzky, systémy a každodenní rutiny",
+    "Emocionální rovnováha – nálada, stesk po domově, zvládání a naděje",
+    "Celková úroveň nastavení od „stále nacházím nohy“ po „usazeno“"
+  ],
+  "faq": [
+    {
+      "q": "Pro koho je tento test určen?",
+      "a": "Zahraniční studenti, lidé na pracovních úkolech, noví přistěhovalci a kdokoli, kdo se v posledních několika letech přestěhoval do nové země."
+    },
+    {
+      "q": "Je normální cítit se v zahraničí osaměle?",
+      "a": "Velmi. Většina lidí zažívá osamělé nebo frustrující týdny, když se přestěhují do zahraničí. Nízké skóre neznamená selhání – ukazuje, kde by podpora nebo nový přístup pomohly nejvíce."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše celková úroveň úprav a vaše tři skóre. Placené (7,90 $, jednorázově): úplný průvodce s tím, co znamenají vaše skóre, praktickými kroky a tipy, jak se vyrovnat."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Sociální sounáležitost"
+    },
+    {
+      "key": "practical",
+      "name": "Každodenní sebevědomí"
+    },
+    {
+      "key": "emotional",
+      "name": "Emocionální rovnováha"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Mám tady alespoň jednoho člověka, kterému bych mohl zavolat, kdybych potřeboval pomoc."
+    },
+    {
+      "id": "b2",
+      "text": "Vím, jak se zde zapojit do společenských setkání, aniž bych se cítil mimo."
+    },
+    {
+      "id": "b3",
+      "text": "Cítím se jako součást komunity v mém současném městě."
+    },
+    {
+      "id": "b4",
+      "text": "Považuji za snadné zahájit konverzaci s místními lidmi."
+    },
+    {
+      "id": "b5",
+      "text": "Cítím se dobře, když někoho zvu na kávu nebo jídlo."
+    },
+    {
+      "id": "b6",
+      "text": "Mám lidi, se kterými můžu slavit dobré zprávy."
+    },
+    {
+      "id": "b7",
+      "text": "Cítím se zde ve společenských situacích mimo."
+    },
+    {
+      "id": "b8",
+      "text": "Často se cítím jako outsider, který se dívá dovnitř."
+    },
+    {
+      "id": "b9",
+      "text": "Vím, kde se zde setkám s lidmi, kteří sdílejí mé zájmy."
+    },
+    {
+      "id": "b10",
+      "text": "Tady můžu být mezi lidmi sám sebou."
+    },
+    {
+      "id": "p1",
+      "text": "Zvládnu tu každodenní pochůzky, aniž bych se cítil ztracený."
+    },
+    {
+      "id": "p2",
+      "text": "Rozumím tomu, jak fungují místní systémy – doprava, bankovnictví, zdravotnictví, bydlení."
+    },
+    {
+      "id": "p3",
+      "text": "Cítím se jistě v používání místního jazyka v každodenních situacích."
+    },
+    {
+      "id": "p4",
+      "text": "Když se něco pokazí – účet, schůzka, formulář – vím, koho se zeptat nebo kam jít."
+    },
+    {
+      "id": "p5",
+      "text": "Mám tu seřazenou základní rutinu: potraviny, dopravu a domů."
+    },
+    {
+      "id": "p6",
+      "text": "Potřebné informace najdu v místním jazyce bez velkého stresu."
+    },
+    {
+      "id": "p7",
+      "text": "Každodenní papírování ve mně vyvolává pocit bezmoci."
+    },
+    {
+      "id": "p8",
+      "text": "Vyhýbám se situacím, kdy musím mluvit místním jazykem."
+    },
+    {
+      "id": "p9",
+      "text": "Vím, které obchody, služby a aplikace zde nejlépe fungují pro každodenní život."
+    },
+    {
+      "id": "p10",
+      "text": "Cítím se zde pod kontrolou svého každodenního života."
+    },
+    {
+      "id": "e1",
+      "text": "Cítím se zabydlený ve svém novém životě zde."
+    },
+    {
+      "id": "e2",
+      "text": "Umím si tu život užít, i když mi chybí domov."
+    },
+    {
+      "id": "e3",
+      "text": "Moje nálada je většinou z týdne na týden stabilní."
+    },
+    {
+      "id": "e4",
+      "text": "Mám zdravé způsoby, jak se vyrovnat, když se mi stýská po domově."
+    },
+    {
+      "id": "e5",
+      "text": "Většinu času se tu cítím osaměle."
+    },
+    {
+      "id": "e6",
+      "text": "Chybějící mí staří přátelé a rodina mi brání vybudovat si zde život."
+    },
+    {
+      "id": "e7",
+      "text": "Často se bojím, že se sem nikdy pořádně nevejdu."
+    },
+    {
+      "id": "e8",
+      "text": "Můžu si s někým promluvit, když je to těžké."
+    },
+    {
+      "id": "e9",
+      "text": "Většinu týdnů spím a odpočívám dobře."
+    },
+    {
+      "id": "e10",
+      "text": "Cítím naději ohledně svého života zde."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Usazeno",
+      "tagline": "Vybudovali jste si zde život, který většinou funguje.",
+      "summary": "Cítíte se jako doma ve své každodenní rutině, máte lidi, na které se můžete spolehnout, a zvládnete těžší týdny, aniž byste ztratili půdu pod nohama.",
+      "strengths": [
+        "Silné každodenní rutiny a místní know-how",
+        "Síť podpory, o kterou se můžete opřít",
+        "Zdravé způsoby, jak se vyrovnat se steskem po domově"
+      ],
+      "growth": [
+        "Pokračujte v investování do přátelství – stále potřebují údržbu",
+        "Dávejte pozor na „druhý propad“, když novost vyprchá",
+        "Udělejte místo pro lidi novější než vy"
+      ],
+      "relationships": "Jste na dobrém místě pro budování hlubších místních přátelství. Stále říkejte ano na pozvánky a udělejte také první krok.",
+      "tips": [
+        "Naplánujte si jeden sociální plán týdně",
+        "Udržujte jednu místní tradici a jednu z domova",
+        "Podívejte se na někoho, kdo se sem přistěhoval nedávno než vy"
+      ]
+    },
+    "moderate": {
+      "name": "Usazování",
+      "tagline": "Nacházíte své nohy – některé části jsou snadné, jiné stále vynakládají úsilí.",
+      "summary": "Máte dobré i těžké dny. Části života se zde již cítí normálně, zatímco jiné oblasti – přátelé, jazyk nebo papírování – jsou stále jako práce.",
+      "strengths": [
+        "Přizpůsobujete se a stále se objevujete",
+        "Už víte, co je těžké a co funguje",
+        "Od svého příjezdu jste udělali pokrok"
+      ],
+      "growth": [
+        "Osamělé nebo frustrující týdny jsou normální – nejsou důkazem toho, že selháváte",
+        "Zaměřte se na jednu oblast, která vás nejvíce vyčerpává",
+        "Nečekejte, až se budete cítit připraveni oslovit"
+      ],
+      "relationships": "Možná už máte malý kruh. Zkuste tento měsíc jednu nízkotlakou aktivitu (třída, zájmový kroužek, dobrovolnická směna), abyste se setkali s lidmi se společnými zájmy.",
+      "tips": [
+        "Vyberte si nejnižší ze svých tří skóre a tento týden proveďte jednu malou akci",
+        "Zarezervujte si v kalendáři jednu věc, na kterou se těšíte",
+        "Řekněte jedné osobě doma, jak se skutečně máte"
+      ]
+    },
+    "low": {
+      "name": "Stále nacházíte své nohy",
+      "tagline": "Život tady je teď těžký – a to je běžnější, než si lidé připouštějí.",
+      "summary": "Každodenní úkoly, navazování přátelství nebo vaše nálada vám v tuto chvíli může připadat jako boj. Mnoho lidí se do této fáze dostalo po přestěhování do zahraničí – to neznamená, že jste udělali špatný krok.",
+      "strengths": [
+        "Jste upřímní ohledně toho, jak se věci mají",
+        "Unesete toho hodně najednou a stále jedete",
+        "Malé změny mohou způsobit větší rozdíl, než si myslíte"
+      ],
+      "growth": [
+        "Díky izolaci je všechno horší – připojení je na prvním místě",
+        "Rozdělte velké problémy na jeden malý krok po druhém",
+        "Zvažte odbornou nebo komunitní podporu včas, nejen když se situace zhorší"
+      ],
+      "relationships": "Začněte s jednou osobou: spolužákem, kolegou, sousedem nebo online komunitou z vaší domovské země. Pro začátek stačí jeden rozhovor týdně.",
+      "tips": [
+        "Vyberte si nejmenší možný krok: jedna zpráva, jedna procházka, jedna schůzka",
+        "Požádejte o pomoc službu pro studenty, komunitní centrum nebo místní linku pomoci",
+        "Pokud se cítíte trvale nízký nebo nebezpečný, kontaktujte lékaře nebo odborníka na duševní zdraví"
+      ]
+    }
+  }
+}

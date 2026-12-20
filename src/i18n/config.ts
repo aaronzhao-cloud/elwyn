@@ -1,102 +1,86 @@
 /**
- * Locale configuration for the multilingual Elwyn site.
+ * Locale configuration for the multilingual Elwyn site — single source of truth.
  *
  * English lives at the site root (no prefix); every other language lives in its own
  * directory, e.g. /de/, /de/tests/career-fit/, /de/quiz/career-fit/, /de/report/.
  *
- * Languages were picked for high card-payment usage (Creem checkout): Western/Northern
- * Europe + Japan + Korea. Add a language by adding its code here and running
- * `python3 scripts/translate_i18n.py <code>`.
+ * TO ADD A LANGUAGE: add one object to LOCALE_DEFS below, then run
+ *   python3 scripts/translate_i18n.py <code>
+ * and commit. Nothing else is per-language: routes, hreflang, sitemap, language
+ * switcher, quiz bank, reports and tests all read from this table.
+ *
+ * `htmlLang` / `ogLocale` are BCP 47 / Open Graph tags; `englishName` is what we tell
+ * the AI report writer to write in. Languages were picked for card-payment usage
+ * (Creem checkout) and purchasing power.
  */
-export const LOCALES = ['de', 'fr', 'es', 'it', 'pt', 'nl', 'pl', 'sv', 'ja', 'ko'] as const;
-export type Locale = (typeof LOCALES)[number];
-export type SiteLang = 'en' | Locale;
+export const LOCALE_DEFS = [
+  { code: 'en', label: 'English', short: 'EN', htmlLang: 'en', ogLocale: 'en_US', englishName: 'English' },
+  { code: 'de', label: 'Deutsch', short: 'DE', htmlLang: 'de', ogLocale: 'de_DE', englishName: 'German' },
+  { code: 'fr', label: 'Français', short: 'FR', htmlLang: 'fr', ogLocale: 'fr_FR', englishName: 'French' },
+  { code: 'es', label: 'Español', short: 'ES', htmlLang: 'es', ogLocale: 'es_ES', englishName: 'Spanish' },
+  { code: 'it', label: 'Italiano', short: 'IT', htmlLang: 'it', ogLocale: 'it_IT', englishName: 'Italian' },
+  {
+    code: 'pt',
+    label: 'Português',
+    short: 'PT',
+    htmlLang: 'pt-BR',
+    ogLocale: 'pt_BR',
+    englishName: 'Brazilian Portuguese',
+  },
+  { code: 'nl', label: 'Nederlands', short: 'NL', htmlLang: 'nl', ogLocale: 'nl_NL', englishName: 'Dutch' },
+  { code: 'pl', label: 'Polski', short: 'PL', htmlLang: 'pl', ogLocale: 'pl_PL', englishName: 'Polish' },
+  { code: 'sv', label: 'Svenska', short: 'SV', htmlLang: 'sv', ogLocale: 'sv_SE', englishName: 'Swedish' },
+  { code: 'da', label: 'Dansk', short: 'DA', htmlLang: 'da', ogLocale: 'da_DK', englishName: 'Danish' },
+  { code: 'no', label: 'Norsk', short: 'NO', htmlLang: 'nb', ogLocale: 'nb_NO', englishName: 'Norwegian' },
+  { code: 'fi', label: 'Suomi', short: 'FI', htmlLang: 'fi', ogLocale: 'fi_FI', englishName: 'Finnish' },
+  { code: 'cs', label: 'Čeština', short: 'CS', htmlLang: 'cs', ogLocale: 'cs_CZ', englishName: 'Czech' },
+  { code: 'hu', label: 'Magyar', short: 'HU', htmlLang: 'hu', ogLocale: 'hu_HU', englishName: 'Hungarian' },
+  { code: 'ro', label: 'Română', short: 'RO', htmlLang: 'ro', ogLocale: 'ro_RO', englishName: 'Romanian' },
+  { code: 'el', label: 'Ελληνικά', short: 'EL', htmlLang: 'el', ogLocale: 'el_GR', englishName: 'Greek' },
+  { code: 'tr', label: 'Türkçe', short: 'TR', htmlLang: 'tr', ogLocale: 'tr_TR', englishName: 'Turkish' },
+  { code: 'ja', label: '日本語', short: 'JA', htmlLang: 'ja', ogLocale: 'ja_JP', englishName: 'Japanese' },
+  { code: 'ko', label: '한국어', short: 'KO', htmlLang: 'ko', ogLocale: 'ko_KR', englishName: 'Korean' },
+  { code: 'id', label: 'Bahasa Indonesia', short: 'ID', htmlLang: 'id', ogLocale: 'id_ID', englishName: 'Indonesian' },
+  { code: 'vi', label: 'Tiếng Việt', short: 'VI', htmlLang: 'vi', ogLocale: 'vi_VN', englishName: 'Vietnamese' },
+  { code: 'th', label: 'ไทย', short: 'TH', htmlLang: 'th', ogLocale: 'th_TH', englishName: 'Thai' },
+  { code: 'hi', label: 'हिन्दी', short: 'HI', htmlLang: 'hi', ogLocale: 'hi_IN', englishName: 'Hindi' },
+] as const;
+
+export type SiteLang = (typeof LOCALE_DEFS)[number]['code'];
+export type Locale = Exclude<SiteLang, 'en'>;
 
 export const DEFAULT_LANG: SiteLang = 'en';
 
+/** All non-English locales (= directories generated under /<code>/). */
+export const LOCALES = LOCALE_DEFS.filter((d) => d.code !== 'en').map((d) => d.code) as Locale[];
+
+function pick(field: 'htmlLang' | 'ogLocale' | 'label' | 'short' | 'englishName'): Record<SiteLang, string> {
+  return Object.fromEntries(LOCALE_DEFS.map((d) => [d.code, d[field]])) as Record<SiteLang, string>;
+}
+
 /** BCP 47 tag used for <html lang> and hreflang. */
-export const HTML_LANG: Record<SiteLang, string> = {
-  en: 'en',
-  de: 'de',
-  fr: 'fr',
-  es: 'es',
-  it: 'it',
-  pt: 'pt-BR',
-  nl: 'nl',
-  pl: 'pl',
-  sv: 'sv',
-  ja: 'ja',
-  ko: 'ko',
-};
+export const HTML_LANG = pick('htmlLang');
 
 /** Open Graph locale (language_TERRITORY). */
-export const OG_LOCALE: Record<SiteLang, string> = {
-  en: 'en_US',
-  de: 'de_DE',
-  fr: 'fr_FR',
-  es: 'es_ES',
-  it: 'it_IT',
-  pt: 'pt_BR',
-  nl: 'nl_NL',
-  pl: 'pl_PL',
-  sv: 'sv_SE',
-  ja: 'ja_JP',
-  ko: 'ko_KR',
-};
+export const OG_LOCALE = pick('ogLocale');
 
 /** Native language name shown in the language switcher. */
-export const LOCALE_LABELS: Record<SiteLang, string> = {
-  en: 'English',
-  de: 'Deutsch',
-  fr: 'Français',
-  es: 'Español',
-  it: 'Italiano',
-  pt: 'Português',
-  nl: 'Nederlands',
-  pl: 'Polski',
-  sv: 'Svenska',
-  ja: '日本語',
-  ko: '한국어',
-};
+export const LOCALE_LABELS = pick('label');
 
 /** Short code shown on the compact switcher button. */
-export const LOCALE_SHORT: Record<SiteLang, string> = {
-  en: 'EN',
-  de: 'DE',
-  fr: 'FR',
-  es: 'ES',
-  it: 'IT',
-  pt: 'PT',
-  nl: 'NL',
-  pl: 'PL',
-  sv: 'SV',
-  ja: 'JA',
-  ko: 'KO',
-};
+export const LOCALE_SHORT = pick('short');
 
 /** English name passed to the AI report prompt ("Write in German"). */
-export const ENGLISH_NAME: Record<SiteLang, string> = {
-  en: 'English',
-  de: 'German',
-  fr: 'French',
-  es: 'Spanish',
-  it: 'Italian',
-  pt: 'Brazilian Portuguese',
-  nl: 'Dutch',
-  pl: 'Polish',
-  sv: 'Swedish',
-  ja: 'Japanese',
-  ko: 'Korean',
-};
+export const ENGLISH_NAME = pick('englishName');
 
-export const ALL_LANGS: SiteLang[] = ['en', ...LOCALES];
+export const ALL_LANGS: SiteLang[] = LOCALE_DEFS.map((d) => d.code);
 
 export function isLocale(v: unknown): v is Locale {
-  return typeof v === 'string' && (LOCALES as readonly string[]).includes(v);
+  return typeof v === 'string' && v !== 'en' && LOCALE_DEFS.some((d) => d.code === v);
 }
 
 export function isSiteLang(v: unknown): v is SiteLang {
-  return v === 'en' || isLocale(v);
+  return typeof v === 'string' && LOCALE_DEFS.some((d) => d.code === v);
 }
 
 /** Prefix a root-relative path (always starting with "/") with the locale directory. */

@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Kiinnitystyylitesti",
+  "navTitle": "Kiinnitystyyli",
+  "tagline": "Ymmärrä, miten sitoudut läheisiin ihmissuhteisiin",
+  "metaDescription": "Ilmainen 30 kysymyksen kiintymistyylitesti pariskunnille, treffeille ja ystävyyssuhteille. Katso turvallinen, ahdistunut, välttelevä tai pelottava mallisi ja avaa sitten koko opas hintaan 6,99 dollaria.",
+  "resultLabel": "Kiinnitystyylisi",
+  "resultMeta": "Perustuu läheisyyden ahdistukseen ja välttämiseen",
+  "barsTitle": "Kaksi tulostasi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas, ei diagnoosi tai hoidon korvike. Jos suhde tuntuu turvattomalta tai tunnet olevasi ylikuormittunut, ota yhteyttä pätevään ammattilaiseen.",
+  "locked": [
+    "Miltä kiintymystyylisi näyttää arjen hetkinä",
+    "Mitä teet, kun läheisyys tai etäisyys tuntuu vaikealta",
+    "Miten näyt treffeillä, pariskunnissa ja läheisissä ystävyyssuhteissa",
+    "Käytännön askeleita turvallisuuden lisäämiseksi",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Se, miten pidät yhteyttä läheisiisi, muokkaa paljon: kuinka reagoit myöhäiseen vastaukseen, kuinka nopeasti luotat ja mitä teet, kun suhde muuttuu vaikeaksi. Tämä 30 kysymyksen testi mittaa kahta asiaa: kuinka paljon olet huolissasi läheisyydestä ja kuinka paljon vältyt nojamasta muihin.",
+    "Yhdessä nämä kaksi pistemäärää asettavat sinut yhteen neljästä kiintymyskuviosta – turvassa, ahdistuneessa, välttelevässä tai peloissaan. Katso mallisi ilmaiseksi ja avaa sitten koko opas hintaan 6,99 dollaria."
+  ],
+  "highlights": [
+    "Kiintymysahdistus: kuinka paljon olet huolissasi läheisyyden ja hyväksynnän menettämisestä",
+    "Kiintymysten välttäminen: kuinka paljon sinun on vaikea olla riippuvainen muista",
+    "Tyylisi: Turvallinen, ahdistunut, välttelevä tai peloissaan välttelevä",
+    "Kuinka kaksi tuloksesi yhdistyvät muodostamaan jokapäiväisiä läheisiä suhteita"
+  ],
+  "faq": [
+    {
+      "q": "Sopiiko tämä pariskunnille?",
+      "a": "Kyllä. Se on kirjoitettu läheisille ihmissuhteille yleensä - treffeille, pitkäaikaisille pariskunnille ja läheisille ystävyyssuhteille. Voit ottaa sen yksin; tulosten vertailu kumppanin kanssa on valinnaista."
+    },
+    {
+      "q": "Onko tämä kliininen testi vai diagnoosi?",
+      "a": "Ei. Se on inspiroitunut kiintymystutkimuksesta ja kirjoitettu jokapäiväiseen itsereflektioon. Se ei diagnosoi mitään eikä korvaa terapeuttia."
+    },
+    {
+      "q": "Voiko liitetyylini muuttua?",
+      "a": "Kyllä. Kiintymysmallit opitaan ja voivat muuttua uusien kokemusten, suhteiden ja vaivannäön myötä – tuloksesi on tilannekuva nykyhetkestä, ei elinkautinen tuomio."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: kiinnitystyylisi ja kaksi pisteviivaa. Maksettu (6,99 dollaria, kerta): täydellinen opas kuvioineen, suhteineen ja käytännön vaiheineen."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Läheisyyden ahdistus"
+    },
+    {
+      "key": "avoidance",
+      "name": "Läheisyyden välttäminen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Olen huolissani siitä, että ihmiset, joista välitän, eivät välitä minusta niin paljon kuin minä välitän heistä."
+    },
+    {
+      "id": "a2",
+      "text": "Tarvitsen usein vakuutuksen siitä, että kumppanini tai läheiset ystäväni haluavat silti minut."
+    },
+    {
+      "id": "a3",
+      "text": "Olen ahdistunut, kun jonkun rakastaman henkilön vastaaminen kestää kauan."
+    },
+    {
+      "id": "a4",
+      "text": "Joskus pelkään, että läheiset ihmiset lähtevät."
+    },
+    {
+      "id": "a5",
+      "text": "Huomaan pieniä muutoksia jonkun sävyssä ja pelkään, että jokin on vialla."
+    },
+    {
+      "id": "a6",
+      "text": "Kun suunnitelmat muuttuvat lyhyellä varoitusajalla, olen huolissani siitä, että toinen henkilö välttää minua."
+    },
+    {
+      "id": "a7",
+      "text": "Minun on vaikea rauhoittua, kun olen eri mieltä jonkun läheisen kanssa."
+    },
+    {
+      "id": "a8",
+      "text": "Ajattelen tapoja estää ihmisiä menettämästä kiinnostusta minua kohtaan."
+    },
+    {
+      "id": "a9",
+      "text": "Tunnen olevani erityisen tarpeellinen, kun olen stressaantunut."
+    },
+    {
+      "id": "a10",
+      "text": "Olen huolissani siitä, että olen liikaa ihmisten käsitettäväksi."
+    },
+    {
+      "id": "a11",
+      "text": "Olen harvoin huolissani siitä, välittävätkö läheiset ihmiset todella."
+    },
+    {
+      "id": "a12",
+      "text": "Kun joku on hiljaa, oletan yleensä, että hän on vain kiireinen."
+    },
+    {
+      "id": "a13",
+      "text": "Pysyn rauhallisena, kun joudun odottamaan jonkin aikaa ystävän tai kumppanin vastausta."
+    },
+    {
+      "id": "a14",
+      "text": "Tarvitsen usein kiintymyksen merkkejä tunteakseni oloni turvalliseksi."
+    },
+    {
+      "id": "a15",
+      "text": "Joskus testaan, välittääkö joku edelleen, vetäytymällä tai pyytämällä todisteita."
+    },
+    {
+      "id": "v1",
+      "text": "En halua olla riippuvainen kenestäkään, edes ihmisistä, joita rakastan."
+    },
+    {
+      "id": "v2",
+      "text": "Kun asiat ovat liian lähellä, tunnen tarvetta vetäytyä taaksepäin."
+    },
+    {
+      "id": "v3",
+      "text": "Minun on vaikea puhua tunteistani läheisilleni."
+    },
+    {
+      "id": "v4",
+      "text": "Tykkään pitää henkilökohtaiset asiani omana tietonani."
+    },
+    {
+      "id": "v5",
+      "text": "Jos joku pyytää enemmän läheisyyttä kuin haluan, tunnen oloni epämukavaksi."
+    },
+    {
+      "id": "v6",
+      "text": "Käsittelen mieluummin ongelmia yksin kuin turvaudun johonkin toiseen."
+    },
+    {
+      "id": "v7",
+      "text": "Vältän sanomasta ensimmäisenä \"ikävöin sinua\" tai \"tarvitsen sinua\"."
+    },
+    {
+      "id": "v8",
+      "text": "Tunnen oloni epämukavaksi, kun suhde muuttuu liian vakavaksi liian nopeasti."
+    },
+    {
+      "id": "v9",
+      "text": "Kun minua loukkaantuu, vedän pois sen sijaan, että puhun siitä."
+    },
+    {
+      "id": "v10",
+      "text": "Pidän ihmiset käsivarren päässä, jotta en loukkaannu."
+    },
+    {
+      "id": "v11",
+      "text": "Minun on helppo luottaa läheisiin ihmisiin."
+    },
+    {
+      "id": "v12",
+      "text": "Minusta on mukava jakaa huoleni kumppanin tai läheisen ystävän kanssa."
+    },
+    {
+      "id": "v13",
+      "text": "Kun tarvitsen tukea, otan käteni epäröimättä."
+    },
+    {
+      "id": "v14",
+      "text": "Olen vetäytynyt suhteista, jotka vaativat enemmän emotionaalista läheisyyttä."
+    },
+    {
+      "id": "v15",
+      "text": "Tunnen oloni turvalliseksi, kun olen avoin siitä, mitä tunnen rakastamieni ihmisten kanssa."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Turvallinen",
+      "tagline": "Mukava läheisyydessä ja tilassa.",
+      "summary": "Sinun on melko helppoa luottaa ihmisiin ja kysyä mitä tarvitset. Voit olla lähellä menettämättä itseäsi ja viettää aikaa erillään ilman huolta, että suhde on hiipumassa.",
+      "strengths": [
+        "Kerrot tarpeistasi suoraan vihjailun sijaan",
+        "Voit käsitellä erimielisyyttä ilman paniikkia tai sulkemista",
+        "Annat ja otat vastaan tukea pitämättä pisteitä"
+      ],
+      "growth": [
+        "Älä oleta, että läheisyys on kaikkien mielestä yhtä helppoa kuin sinä",
+        "Varo liiallista antamista kumppaneille, jotka eivät ole valmiita tapaamaan sinua puolivälissä",
+        "Jatka sisäänkirjautumista – turvallisuus ei tarkoita, että mikään ei koskaan tarvitse työtä"
+      ],
+      "relationships": "Rakennat luottamusta johdonmukaisuudella ja korjaat nopeasti konfliktin jälkeen. Olet usein suhteen rauhallinen ankkuri.",
+      "tips": [
+        "Kysy kumppaniltasi, mikä saa hänet tuntemaan olonsa turvalliseksi arvaamisen sijaan",
+        "Nimeä yksi pieni tarve tällä viikolla, ennen kuin siitä tulee isompi valitus",
+        "Pidä omat ystävyyssuhteesi ja kiinnostuksesi elossa suhteenne rinnalla"
+      ]
+    },
+    "anxious": {
+      "name": "Ahdistunut",
+      "tagline": "Välität syvästi ja olet huolissasi läheisyyden menettämisestä.",
+      "summary": "Tunnet asiat vahvasti lähisuhteissa ja huomaat nopeasti pieniä muutoksia. Kun joku vetäytyy pois tai vaikenee, mielesi täyttää aukon huolella – ja saatat kurottaa enemmän, pyytää varmuutta tai tuntea vaikeaa rauhoittua.",
+      "strengths": [
+        "Suhteeseen syvästi panostettu ja tarkkaavainen",
+        "Nopeasti huomaamaan, kun jokin on poissa",
+        "Antelias kiintymyksellä ja vaivalla"
+      ],
+      "growth": [
+        "Pienet hiljaisuudet eivät aina ole varoitusmerkki",
+        "Varmuuden etsiminen voi työntää ihmiset pois, jos siitä tulee koe",
+        "Sinun arvoasi ei päätä jonkun toisen mieliala"
+      ],
+      "relationships": "Haluat tuntea itsesi valituksi, ja näytät täysillä, kun teet niin. Selkeä, säännöllinen viestintä tarpeista auttaa ratkaisemaan paljon enemmän kuin vihjeet tai testit.",
+      "tips": [
+        "Ennen kuin reagoit hitaaseen vastaukseen, odota 20 minuuttia ja tee jotain, mikä kiinnittää huomiosi",
+        "Kysy suoraan mitä tarvitset (\"Nopea teksti auttaa minua selviytymään\") testaamisen sijaan",
+        "Kun tunnet tarvetta vetäytyä tai jahdata, kirjoita tunne ensin muistiin"
+      ]
+    },
+    "avoidant": {
+      "name": "Välttelevä",
+      "tagline": "Arvostat itsenäisyyttä ja pidät tunteet lähellä rintaasi.",
+      "summary": "Olet tottunut käsittelemään asioita yksin ja tunnet olosi mukavammaksi, kun sinulla on tilaa hengittää. Kun suhde vaatii enemmän läheisyyttä tai tunteita, vaistosi on astua taaksepäin sen sijaan, että nojaat sisään.",
+      "strengths": [
+        "Rauhallinen ja paineensietokykyinen",
+        "Toisten ihmisten riippumattomuutta kunnioittaen",
+        "Ratkaisee ongelmat luomatta draamaa"
+      ],
+      "growth": [
+        "Vetäminen pois voi näyttää siltä, että et välitä",
+        "Tunteiden ilmaiseminen on taito – se helpottuu harjoittelemalla",
+        "Itsenäisyys ei ole sama asia kuin se, että ei koskaan tarvitse ketään"
+      ],
+      "relationships": "Osoitat huolenpitoa luotettavuudella ja käytännön avulla. Ihmisten sisäänpäästäminen - pienistä tunteista alkaen - rakentaa läheisyyttä, jota saatat hiljaa toivoa.",
+      "tips": [
+        "Jaa yksi rehellinen tunne päivässä jonkun kanssa, johon luotat",
+        "Kun haluat tilaa, sano \"Tarvitsen tunnin, en ole järkyttynyt\" sen sijaan, että olisit vain hiljaa",
+        "Huomaa halu vetäytyä ja pysyä huoneessa ylimääräinen minuutti"
+      ]
+    },
+    "fearful": {
+      "name": "Pelokas-välttelijä",
+      "tagline": "Haluat läheisyyttä ja tunnet halun suojella itseäsi samaan aikaan.",
+      "summary": "Kaipaat syvää yhteyttä, mutta kun se tulee lähelle, tunnet voimakkaan vedon suojella itseäsi. Se voi näyttää siltä, ​​että tulisit sisään ja sitten perääntyisit – kaipaisit varmuutta ja sitten on vaikea luottaa siihen.",
+      "strengths": [
+        "Syvästi välittävä ja herkkä muille",
+        "Vahva tietoisuus siitä, että jokin tuntuu pahalta",
+        "Pystyy todelliseen kasvuun, kun tunnet olosi turvalliseksi"
+      ],
+      "growth": [
+        "Työntö-veto voi olla hämmentävää sinulle ja läheisillesi",
+        "Nopea luottamus ja äkillinen etäisyys kannattaa hidastaa",
+        "Vanhat loukkaantumiset voivat puhua kovemmin kuin nykyhetki"
+      ],
+      "relationships": "Parhaiten pärjäät kärsivällisten, ennakoitavien ihmisten ja selkeiden sopimusten kanssa. Push-pull -kuviosta puhuminen ääneen heikentää sen tehoa.",
+      "tips": [
+        "Kerro jollekulle, johon luotat: \"Joskus vedän pois, kun todella haluan olla lähellä\"",
+        "Kun tunnet tarvetta vetäytyä, sano se ja sovi sisäänkirjautumisajasta",
+        "Pyydä apua terapeutilta tai ohjaajalta, jos vanhat kokemukset toistuvat"
+      ]
+    }
+  }
+}

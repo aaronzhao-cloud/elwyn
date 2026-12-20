@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Reális – gyakorlatias, eszközök, dolgok",
+    "I": "Nyomozó – elemzés, ötletek, problémamegoldás",
+    "A": "Művészi — kreativitás, tervezés, kifejezés",
+    "S": "Szociális – segítés, tanítás, emberek",
+    "E": "Vállalkozó – vezetés, meggyőzés, eladás",
+    "C": "Hagyományos – rendelés, adatok, folyamat"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Háttérfejlesztő",
+      "work": "Olyan API-kat, szolgáltatásokat és adatmodelleket hoz létre, amelyek megerősítik a termékeket.",
+      "watchOut": "Hosszú önálló hibakeresési munkamenetek – állandó fókusz és türelem a részletekhez."
+    },
+    "frontend-developer": {
+      "title": "Frontend fejlesztő",
+      "work": "A terveket gyors, hozzáférhető felületekké alakítja, amelyeket az emberek nap mint nap használnak.",
+      "watchOut": "Gyakori kontextusváltás a tervezés, a kód és a visszacsatolás között."
+    },
+    "data-analyst": {
+      "title": "Adatelemző",
+      "work": "A nyers számokat egyértelmű válaszokká és a döntések irányítópultjává alakítja.",
+      "watchOut": "Rengeteg adattisztítás és érdekelt felekkel kapcsolatos kérdés – a pontosság számít."
+    },
+    "data-scientist": {
+      "title": "Adattudós / ML mérnök",
+      "work": "Modelleket és kísérleteket épít előre, osztályoz és magyaráz.",
+      "watchOut": "Bizonytalan eredmények és rengeteg matematika – kényelemre van szükség a kétértelműséggel."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE mérnök",
+      "work": "Megbízhatóvá teszi a rendszereket automatizálással, felügyelettel és incidensek javításával.",
+      "watchOut": "Ügyeleti nyomás és gyors reagálás az eseményekre."
+    },
+    "qa-engineer": {
+      "title": "QA / Tesztmérnök",
+      "work": "Megkeresi, hogy mi törik el a felhasználók előtt, és kiszámíthatóvá teszi a minőséget.",
+      "watchOut": "Az ismétlődő ellenőrzések – a türelem és a szisztematikus szokások számítanak."
+    },
+    "product-manager": {
+      "title": "Termékmenedzser",
+      "work": "Eldönti, hogy mit építsen tovább, és összehangolja a tervezést, a technológiát és az üzletet.",
+      "watchOut": "Állandó találkozások és versengő prioritások – vastag bőrre van szüksége."
+    },
+    "ux-designer": {
+      "title": "UX / UI tervező",
+      "work": "Felkutatja a felhasználói igényeket, és egyszerűnek tűnő folyamatokat és felületeket tervez.",
+      "watchOut": "Szubjektív visszacsatolási körök – meg kell védened és felül kell vizsgálnod az ötleteket."
+    },
+    "tech-support": {
+      "title": "Műszaki támogatás / Ügyfél-sikermérnök",
+      "work": "Segít az ügyfeleknek megoldani a technikai problémákat és értéket kapni a termékből.",
+      "watchOut": "Ismétlődő jegyek és érzelmes beszélgetések – a türelem kulcsfontosságú."
+    },
+    "security-engineer": {
+      "title": "Biztonsági mérnök",
+      "work": "Megkeresi és bezárja a gyenge pontokat a támadók előtt.",
+      "watchOut": "Naprakésznek kell maradnia – a részletekre való odafigyelés nem alku tárgya."
+    },
+    "engineering-manager": {
+      "title": "Mérnöki vezető",
+      "work": "Mérnökökből álló csapatot hoz létre, és egészségesen tartja a szállítást.",
+      "watchOut": "Kevesebb idő a kódíráshoz – rengeteg ember problémája."
+    },
+    "marketing-manager": {
+      "title": "Marketing menedzser",
+      "work": "Kampányokat és üzeneteket tervez, amelyek elérik és meggyőzik a megfelelő közönséget.",
+      "watchOut": "Állandó nyomás a számok eltalálására – számít a rugalmasság és a kétértelműséggel szembeni tolerancia."
+    },
+    "sales-manager": {
+      "title": "Ügyfélvezető / értékesítési vezető",
+      "work": "Kapcsolatokat épít ki az ügyfelekkel, és olyan üzleteket köt, amelyek megfelelnek a bevételi céloknak.",
+      "watchOut": "Az elutasítás minden hét része – vastag bőrre és folyamatos követésre van szüksége."
+    },
+    "accountant": {
+      "title": "Könyvelő",
+      "work": "Pontos pénzügyi nyilvántartást vezet, jelentéseket és adóbevallásokat készít.",
+      "watchOut": "Ismétlődő részletmunka és kemény határidők – egy csúsztatás kijavítása időbe kerül."
+    },
+    "financial-analyst": {
+      "title": "Pénzügyi elemző",
+      "work": "Modelleket és elemzéseket készít a költségvetések és a befektetési döntések irányításához.",
+      "watchOut": "Minden szám nagy tétje – a hibák láthatóak, a határidők pedig szorosak."
+    },
+    "teacher": {
+      "title": "tanár",
+      "work": "Megtervezi az órákat, és segít a tanulóknak megérteni, gyakorolni és fejlődni.",
+      "watchOut": "Az érzelmi munka állandó – a türelem és a világos határok vezetnek tovább."
+    },
+    "nurse": {
+      "title": "Regisztrált nővér",
+      "work": "Gondoskodik a betegekről, figyelemmel kíséri állapotukat és egyeztet az orvosokkal.",
+      "watchOut": "Hosszú műszakok és nagy stressz – a fizikai állóképesség és az érzelmi nyugalom számít."
+    },
+    "doctor": {
+      "title": "Orvos",
+      "work": "A betegekkel és kollégáival együtt diagnosztizálja az állapotokat és dönt a kezelésről.",
+      "watchOut": "Több éves tanulás és élet-halál döntések – kitartó összpontosítás és felelősség."
+    },
+    "lawyer": {
+      "title": "Ügyvéd",
+      "work": "Szabályokat kutat, érveket épít fel és képviseli az ügyfeleket a vitákban.",
+      "watchOut": "Hosszú órák és ellentmondásos munka – a precizitás és a rugalmasság elengedhetetlen."
+    },
+    "graphic-designer": {
+      "title": "Grafikus tervező",
+      "work": "Látványokat, elrendezéseket és márkákat hoz létre, amelyek üzenetet közvetítenek.",
+      "watchOut": "Az ügyfelek visszajelzései számos módosítást jelenthetnek – vastag bőrre és átlátszó alsónadrágra van szüksége."
+    },
+    "mechanical-engineer": {
+      "title": "Gépészmérnök",
+      "work": "Gépeket, termékeket és gyártási folyamatokat tervez, tesztel és fejleszt.",
+      "watchOut": "A terveknek túl kell élniük a valós tesztelést – türelem az iterációhoz és a részletekhez."
+    },
+    "civil-engineer": {
+      "title": "Építőmérnök",
+      "work": "Tervezi és felügyeli az utak, hidak, épületek építését.",
+      "watchOut": "A biztonság és a költségkeret egyaránt függ az ellenőrzésektől – a szigorúság és a helyszíni jelenlét számít."
+    },
+    "social-worker": {
+      "title": "Szociális munkás",
+      "work": "Támogatja a nehézségekkel küzdő embereket, és összekapcsolja őket a szolgáltatásokkal.",
+      "watchOut": "Súlyos érzelmi esetek – a határok és az öngondoskodás nem kötelező."
+    },
+    "operations-manager": {
+      "title": "Műveleti vezető",
+      "work": "Gondoskodik a napi folyamatok zökkenőmentes működéséről és a csapatok összehangolásáról.",
+      "watchOut": "Folyamatos tűzoltás sok részletben – nyugalomra és prioritásokra van szüksége."
+    },
+    "research-scientist": {
+      "title": "Kutató tudós",
+      "work": "Tanulmányokat tervez, kísérleteket végez, és közzéteszi, amit a bizonyítékok mutatnak.",
+      "watchOut": "Finanszírozás és hosszú határidők – a kudarcokig tartó kitartás a munka része."
+    },
+    "hr-specialist": {
+      "title": "HR / emberszakértő",
+      "work": "Embereket toboroz, támogatja és fejleszt, valamint kezeli a munkahelyi szabályzatokat.",
+      "watchOut": "Az alkalmazottak igényei és a vállalati szabályok egyensúlya – a tisztesség és a titoktartás fontos."
+    }
+  }
+}

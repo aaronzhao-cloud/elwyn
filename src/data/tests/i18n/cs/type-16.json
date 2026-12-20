@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 Test osobnostních typů",
+  "navTitle": "16 typů",
+  "tagline": "Najděte svůj 16-typový osobnostní profil",
+  "metaDescription": "Bezplatný test 16 typů osobnosti: 32 rychlých prohlášení vám dá typ čtyř písmen. Odemkněte silné stránky, kariéru a informace o vztazích za 9,90 $.",
+  "resultLabel": "Váš typ",
+  "resultMeta": "16ti typový kód",
+  "barsTitle": "Vaše preference skóre",
+  "disclaimer": "Tato zpráva je nástrojem sebereflexe. Typy osobnosti jsou snímkem vašich preferencí, nikoli diagnózou nebo omezením toho, co můžete dělat.",
+  "locked": [
+    "Váš úplný profil: silné stránky a slepá místa",
+    "Pracovní styl a kariérní směry, které se hodí",
+    "Jak se projevujete ve vztazích",
+    "Praktické tipy pro růst",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Test 16 typů osobnosti se zabývá čtyřmi páry každodenních preferencí – jak dobíjíte energii, přijímáte informace, činíte rozhodnutí a organizujete si život. Odpovězte na 32 krátkých výroků a získejte čtyřpísmenný typ, který můžete použít k pochopení vašich zvyků a stylu práce.",
+    "Váš typ je volný. Odemkněte celou zprávu za 9,90 $, abyste získali své silné stránky, slepá místa, styl práce, vztahy a praktické další kroky."
+  ],
+  "highlights": [
+    "Extraverze vs introverze – kde získáváte energii",
+    "Snímání versus intuice – jak přijímáte informace",
+    "Myšlení versus cítění – jak se rozhodujete",
+    "Posuzování versus vnímání – jak si naplánujete svůj den"
+  ],
+  "faq": [
+    {
+      "q": "Je to oficiální test MBTI?",
+      "a": "Ne. Toto je nezávislý test 16 typů inspirovaný stejnými čtyřmi preferenčními páry. Otázky jsou naše vlastní a tato stránka není spojena s žádným hodnocením chráněným ochrannou známkou."
+    },
+    {
+      "q": "Jak se počítá můj typ?",
+      "a": "Každý výrok je hodnocen na pětibodové stupnici shody. Pro každý ze čtyř párů je na straně s vyšším skóre jedno písmeno – například E nebo I – a čtyři písmena tvoří váš typ."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: váš čtyřpísmenný typ a jeho název. Placeno (9,90 $, jednorázově): úplný profil se silnými stránkami, slepými místy, pracovním stylem, vztahy a tipy."
+    },
+    {
+      "q": "Může se můj typ změnit?",
+      "a": "Skóre preferencí se často trochu mění s náladou, věkem a situací. Považujte svůj typ za užitečný snímek, nikoli jako pevnou krabici."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Extraverze"
+    },
+    {
+      "key": "I",
+      "name": "Introverze"
+    },
+    {
+      "key": "S",
+      "name": "Snímání"
+    },
+    {
+      "key": "N",
+      "name": "Intuice"
+    },
+    {
+      "key": "T",
+      "name": "myšlení"
+    },
+    {
+      "key": "F",
+      "name": "Pocit"
+    },
+    {
+      "key": "J",
+      "name": "Soudit"
+    },
+    {
+      "key": "P",
+      "name": "Vnímání"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Cítím se nabitý energií poté, co trávím čas se skupinou lidí."
+    },
+    {
+      "id": "e2",
+      "text": "Bez většího váhání začínám konverzovat s cizími lidmi."
+    },
+    {
+      "id": "e3",
+      "text": "Na schůzkách jsem většinou jeden z prvních, kdo se ozve."
+    },
+    {
+      "id": "e4",
+      "text": "Baví mě být středem pozornosti na večírku nebo akci."
+    },
+    {
+      "id": "e5",
+      "text": "Dlouhé úseky socializace mě více vyčerpávají, než dodávají energii."
+    },
+    {
+      "id": "i1",
+      "text": "Raději si věci v klidu promyslím, než se o ně podělím."
+    },
+    {
+      "id": "i2",
+      "text": "Dávám přednost individuálním rozhovorům před velkými skupinovými setkáními."
+    },
+    {
+      "id": "i3",
+      "text": "Potřebuji spoustu času o samotě, abych se nabil po náročném dni."
+    },
+    {
+      "id": "i4",
+      "text": "Často si konverzace přehrávám v hlavě poté, co se stanou."
+    },
+    {
+      "id": "i5",
+      "text": "Rychle se nudím, když nejsem mezi jinými lidmi."
+    },
+    {
+      "id": "s1",
+      "text": "Více než teoriím věřím faktům a praktickým zkušenostem."
+    },
+    {
+      "id": "s2",
+      "text": "Všímám si malých detailů ve svém okolí, které ostatním uniknou."
+    },
+    {
+      "id": "s3",
+      "text": "Dávám přednost osvědčeným, praktickým metodám před experimenty."
+    },
+    {
+      "id": "s4",
+      "text": "Mám rád jasné pokyny krok za krokem."
+    },
+    {
+      "id": "s5",
+      "text": "Často se ztrácím v abstraktních myšlenkách, které zatím nemají zjevné využití."
+    },
+    {
+      "id": "n1",
+      "text": "Často přemýšlím o tom, jak by se věci mohly v budoucnu změnit."
+    },
+    {
+      "id": "n2",
+      "text": "Baví mě diskutovat o abstraktních myšlenkách a možnostech."
+    },
+    {
+      "id": "n3",
+      "text": "Rychle vidím vzorce a souvislosti mezi nesouvisejícími věcmi."
+    },
+    {
+      "id": "n4",
+      "text": "Nudí mě rutina a hledám nové způsoby, jak věci dělat."
+    },
+    {
+      "id": "n5",
+      "text": "Raději se soustředím na to, co se děje teď, než na to, co by se mohlo stát."
+    },
+    {
+      "id": "t1",
+      "text": "Rozhoduji se spíše na základě logiky než pocitů."
+    },
+    {
+      "id": "t2",
+      "text": "Když se mnou někdo nesouhlasí, soustředím se na fakta, ne na udržení příjemné nálady."
+    },
+    {
+      "id": "t3",
+      "text": "Mohu poskytnout kritickou zpětnou vazbu bez velkého nepohodlí."
+    },
+    {
+      "id": "t4",
+      "text": "Cením si spravedlnosti více než harmonie, když si musím vybrat."
+    },
+    {
+      "id": "t5",
+      "text": "Často se vžiju do kůže druhých, než se rozhodnu."
+    },
+    {
+      "id": "f1",
+      "text": "Rychle si všimnu, když se někdo v místnosti cítí nepříjemně."
+    },
+    {
+      "id": "f2",
+      "text": "Než zvážím čísla, zvážím, jak rozhodnutí ovlivní lidi."
+    },
+    {
+      "id": "f3",
+      "text": "Vadí mi, když se lidé hádají, i když nejsem zapojený."
+    },
+    {
+      "id": "f4",
+      "text": "Často chválím ostatní a snažím se udržet náladu."
+    },
+    {
+      "id": "f5",
+      "text": "Mohu prosadit rozhodnutí, i když to rozčílí lidi, na kterých mi záleží."
+    },
+    {
+      "id": "j1",
+      "text": "Rád mám plán, než začnu úkol."
+    },
+    {
+      "id": "j2",
+      "text": "Cítím se nesvůj, když věci zůstávají otevřené do poslední chvíle."
+    },
+    {
+      "id": "j3",
+      "text": "Dělám si seznamy úkolů a většinou je dodržuji."
+    },
+    {
+      "id": "j4",
+      "text": "Úkoly dokončuji před termínem, takže na mě nic nevisí."
+    },
+    {
+      "id": "j5",
+      "text": "Raději si nechám své možnosti otevřené a rozhodnu se později."
+    },
+    {
+      "id": "p1",
+      "text": "Raději se přizpůsobuji za chodu, než abych se řídil pevným plánem."
+    },
+    {
+      "id": "p2",
+      "text": "Dělám některé ze svých nejlepších prací těsně před termínem."
+    },
+    {
+      "id": "p3",
+      "text": "Baví mě měnit plány na poslední chvíli."
+    },
+    {
+      "id": "p4",
+      "text": "Cítím se ve stresu, když je vše naplánováno s dostatečným předstihem."
+    },
+    {
+      "id": "p5",
+      "text": "Udržuji svůj pracovní prostor spíše flexibilní než úhledně organizovaný."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Stálý organizátor",
+      "tagline": "Spolehlivý, metodický a tiše spolehlivý.",
+      "summary": "Děláte věci tak, jak jste řekli, že je uděláte. Věříte faktům, jasným pravidlům a stálému úsilí a lidé rychle zjistí, že se na vás mohou spolehnout.",
+      "strengths": [
+        "Spolehlivý – dokončíte, co začnete",
+        "Organizované a zaměřené na detaily",
+        "Uklidněte se pod tlakem, když se plány rozpadnou"
+      ],
+      "growth": [
+        "Dokáže odolat novým metodám, i když by pomohly",
+        "Namísto delegování může mít příliš mnoho ramen",
+        "Mohl byste své úvahy sdílet otevřeněji s ostatními"
+      ],
+      "work": "Nejlépe se vám daří tam, kde jsou očekávání jasná, kde záleží na kvalitě a kde se cení prosazení.",
+      "relationships": "Péči projevujete činy a loajalitu více než slovy – být spolehlivý je způsob, jakým říkáte „záleží mi na tom“.",
+      "tips": [
+        "Vyberte jeden proces, který byste mohli zjednodušit, místo abyste jej opakovali",
+        "Delegujte tento týden jeden úkol a zaměřte se na výsledek",
+        "Jednou týdně nahlas řekněte, čeho si na lidech vážíte"
+      ]
+    },
+    "ISFJ": {
+      "name": "Tichý strážce",
+      "tagline": "Teplý, pečlivý a věrný.",
+      "summary": "Všimnete si, co lidé potřebují, a tiše se ujistíte, že to bude splněno. Ceníte si stability, jasných očekávání a malého kruhu, kterému hluboce důvěřujete.",
+      "strengths": [
+        "Přemýšlivý a pozorný k potřebám druhých",
+        "Opatrně s detaily a závazky",
+        "Trpělivý a klidný, když se něco nedaří"
+      ],
+      "growth": [
+        "Je těžké říct ne nebo požádat o pomoc",
+        "Dokáže přijmout kritiku osobně",
+        "Může se vyhnout změnám, i když by to pomohlo"
+      ],
+      "work": "Daří se vám tam, kde můžete podporovat lidi nebo udržovat spolehlivé fungování důležitých systémů.",
+      "relationships": "Lásku projevujete malými, důslednými skutky péče a pamatujete si detaily, na které ostatní zapomínají.",
+      "tips": [
+        "Pojmenujte jednu věc, kterou potřebujete, místo abyste doufali, že si toho všimnou ostatní",
+        "Vyzkoušejte tento měsíc jeden malý nový přístup, aniž byste jej soudili brzy",
+        "Požádejte o pomoc s jedním úkolem, který byste obvykle zvládli sami"
+      ]
+    },
+    "INFJ": {
+      "name": "Soukromý idealista",
+      "tagline": "Bystrý, zásadový a tiše odhodlaný.",
+      "summary": "Rychle čtete lidi a situace a zajímáte se o smysl, spravedlnost a dělání věcí správně. Své nejhlubší myšlenky sdílíte jen s několika.",
+      "strengths": [
+        "Hluboký vhled do lidí a motivů",
+        "Zaměřeno na dlouhodobý význam a hodnoty",
+        "Kreativní, originální myšlení"
+      ],
+      "growth": [
+        "Může být perfekcionista a tiše vyhořet",
+        "Může zadržet kritiku, dokud se nestáhnete",
+        "Může být těžké delegovat"
+      ],
+      "work": "Nejlépe pracujete na problémech, na kterých záleží, s autonomií a časem na hluboké přemýšlení.",
+      "relationships": "Chcete úzké, upřímné vztahy a dávat hodně, jakmile někomu důvěřujete.",
+      "tips": [
+        "Podělte se o napůl vytvořený nápad, než se bude cítit jako dokonalý",
+        "Stanovte si tento týden jednu jasnou hranici",
+        "Otestujte si starosti s někým, komu důvěřujete, místo abyste je řešili sami"
+      ]
+    },
+    "INTJ": {
+      "name": "Nezávislý architekt",
+      "tagline": "Strategické, zvědavé a zaměřené na sebe.",
+      "summary": "Přemýšlíte v systémech a plánech a těžké problémy rádi řešíte po svém. Oceňujete kompetence a výsledky před řečmi.",
+      "strengths": [
+        "Vidí celkový obraz a cestu k němu",
+        "Nezávislý a rozhodný pod tlakem",
+        "Rychle se učí složitá témata"
+      ],
+      "growth": [
+        "Může působit jako neomalený nebo netrpělivý",
+        "Může odmítnout pocity jako hluk",
+        "Může přehnaně plánovat místo jednání"
+      ],
+      "work": "Nejlépe zvládnete složité problémy, autonomii a vysoké standardy.",
+      "relationships": "Projevujete péči tím, že řešíte problémy a jste spolehliví; potřebujete prostor a respekt.",
+      "tips": [
+        "Zeptejte se, jak rozhodnutí lidem přistane, než ho oznámíte",
+        "Odešlete hrubou verzi dříve, než je příjemné",
+        "Každý den řekněte nahlas jednu věc, kterou si chválíte"
+      ]
+    },
+    "ISTP": {
+      "name": "Praktický řešení problémů",
+      "tagline": "Praktické, klidné a rychlé na nohou.",
+      "summary": "Rádi rozumíte tomu, jak věci fungují tak, že je rozeberete, a zůstanete v klidu, když se něco rozbije. Dáváte přednost dělání před diskusí.",
+      "strengths": [
+        "Praktické řešení problémů",
+        "Klidný a vynalézavý v krizi",
+        "Učí se rychle praxí"
+      ],
+      "growth": [
+        "Jakmile výzva zmizí, může ztratit zájem",
+        "Může se vyhnout dlouhodobým plánům a závazkům",
+        "Lidem, kteří chtějí mluvit, se může zdát vzdálený"
+      ],
+      "work": "Prospíváte díky praktické, rozmanité práci, kde můžete opravovat, stavět nebo odstraňovat problémy.",
+      "relationships": "Staráte se spíše o činy a společné aktivity než o dlouhé emocionální rozhovory.",
+      "tips": [
+        "Napište si jednoduchý tříměsíční cíl, abyste se neunášeli",
+        "Řekněte někomu důležitému, čeho si vážíte, jednoduchými slovy",
+        "Dokončete jeden úkol, než začnete něco nového"
+      ]
+    },
+    "ISFP": {
+      "name": "Jemný tvůrce",
+      "tagline": "Teplý, pozorný a tiše kreativní.",
+      "summary": "Všímáte si krásy v lidech a okamžicích a žijete podle svých vlastních hodnot více než podle pravidel kohokoli jiného. Dáváte přednost projevování péče prostřednictvím činů.",
+      "strengths": [
+        "Citlivý k náladám lidí a okolí",
+        "Kreativní se silným osobním vkusem",
+        "Přizpůsobivé a snadno dostupné"
+      ],
+      "growth": [
+        "Dokáže se vyhnout konfliktu, dokud se nevytvoří",
+        "Může bojovat s dlouhodobým plánováním",
+        "Může brát kritiku vaší práce příliš osobně"
+      ],
+      "work": "Odvádíte nejlepší práci v podpůrném prostředí, kde můžete vytvářet a vidět dopad na lidi.",
+      "relationships": "Jste loajální a mírní a všímáte si malých gest, která ostatním chybí.",
+      "tips": [
+        "Vzbuďte malou obavu brzy, místo abyste ji nechali sklouznout",
+        "Naplánujte si tento měsíc jednu věc, na které vám záleží, a zablokujte si na ni čas",
+        "Požádejte o zpětnou vazbu k návrhu spíše než k hotovému dílu"
+      ]
+    },
+    "INFP": {
+      "name": "Snílek vnitřního světa",
+      "tagline": "Nápaditá, idealistická a hluboce starostlivá.",
+      "summary": "Máte bohatý vnitřní svět a pevné hodnoty a chcete, aby vaše práce něco znamenala. K ostatním jste mírní, ale často k sobě přísní.",
+      "strengths": [
+        "Kreativní a s otevřenou myslí",
+        "Hluboce empatický a přijímající",
+        "Řízeno silnými osobními hodnotami"
+      ],
+      "growth": [
+        "Může mít potíže s dokončením nedokonalého nápadu",
+        "Může brát kritiku příliš osobně",
+        "Dokáže přehodnotit malá rozhodnutí"
+      ],
+      "work": "Daří se vám smysluplné, kreativní práci s prostorem pro soustředění a podpůrným týmem.",
+      "relationships": "Chcete autenticitu a hluboké spojení a dáte hodně lidem, kterým důvěřujete.",
+      "tips": [
+        "Vyberte si jeden nápad a pošlete malou verzi tento týden",
+        "Napište, co byste ve své situaci řekli kamarádovi",
+        "Řekněte ne jedné žádosti, která neodpovídá vašim prioritám"
+      ]
+    },
+    "INTP": {
+      "name": "Zvědavý analytik",
+      "tagline": "Logické, vynalézavé a nekonečně zvědavé.",
+      "summary": "Milujete pochopení toho, proč věci fungují, a zkoumání nápadů do hloubky. Jste nejlepší s otevřenými problémy a nudí vás rutina.",
+      "strengths": [
+        "Ostré analytické myšlení",
+        "Originální nápady a zdravá skepse",
+        "Nezávislý student"
+      ],
+      "growth": [
+        "Dokáže nadměrně přemýšlet a akci stále odkládat",
+        "Může působit jako oddělený",
+        "Může ztratit přehled o termínech a admin"
+      ],
+      "work": "Nejlépe se vám daří se složitými problémy s otevřeným koncem a svobodou je prozkoumat.",
+      "relationships": "Projevujete péči sdílením nápadů a respektováním nezávislosti; nezapomeňte také vyjádřit pocity.",
+      "tips": [
+        "Stanovte si termín a přibližnou první verzi pro svůj další nápad",
+        "Zeptejte se někoho, jak probíhal jeho den, a poslouchejte",
+        "Automatizujte nebo naplánujte správce, na kterého vždy zapomenete"
+      ]
+    },
+    "ESTP": {
+      "name": "Rychle se pohybující činovník",
+      "tagline": "Energický, přímý a akční.",
+      "summary": "Jednat jako první a přizpůsobovat se za pochodu a umíte dobře číst místnost a využít šance. Nudí vás dlouhé porady a teorie.",
+      "strengths": [
+        "Rozhodné a rychlé jednání",
+        "Klid v rychle se měnících situacích",
+        "Přesvědčivé a snadno se s nimi mluví"
+      ],
+      "growth": [
+        "Dokáže uspěchat detaily a dlouhodobé následky",
+        "Může být neklidný s rutinami",
+        "U pomalejších lidí může být netrpělivý"
+      ],
+      "work": "Daří se vám tam, kde je akce, rozmanitost a okamžitá zpětná vazba.",
+      "relationships": "Jste zábavní, velkorysí a máte chuť na cokoliv; zpomalte také pro hlubší rozhovory.",
+      "tips": [
+        "Před velkými impulzivními rozhodnutími se na jeden den pozastavte",
+        "Dokončete jednu věc, kterou jste začali, než skočíte na další",
+        "Než se rozhodnete, zeptejte se tiššího člověka, co si myslí"
+      ]
+    },
+    "ESFP": {
+      "name": "Jasná jiskra",
+      "tagline": "Spontánní, vřelý a žije přítomným okamžikem.",
+      "summary": "Přinášíte energii a teplo do místnosti a pomáháte lidem cítit se pohodlně. Nejlépe se učíte zkoušením věcí a dáváte přednost zážitkům před teoriemi.",
+      "strengths": [
+        "Nadšené a povzbuzující",
+        "Prakticky užitečné pro lidi kolem vás",
+        "Rychle se přizpůsobí změnám"
+      ],
+      "growth": [
+        "Může se vyhnout konfliktu, aby byl zachován mír",
+        "Může bojovat s dlouhodobým plánováním",
+        "Můžeš věnovat příliš mnoho svého času druhým"
+      ],
+      "work": "Nejlépe se vám daří v aktivní práci zaměřené na lidi, kde vidíte výsledky hned.",
+      "relationships": "Jste milující a přítomní – děláte obyčejné dny příjemnými.",
+      "tips": [
+        "Ušetřete nebo naplánujte jednu věc, kterou skutečně chcete",
+        "Upozorněte na malý problém, dokud je ještě malý",
+        "Jednu hodinu týdně si nechte jen pro sebe"
+      ]
+    },
+    "ENFP": {
+      "name": "Startér nápadů",
+      "tagline": "Zvědavý, hřejivý a plný možností.",
+      "summary": "Všude vidíte vzory a potenciál a přinášíte jiskru lidem a projektům. Milujete začínající věci a potřebujete pomoc s jejich dokončením.",
+      "strengths": [
+        "Kreativní a neustále zvědavý",
+        "Teplé a rychlé spojení s lidmi",
+        "Vidí možnosti, které ostatní míjejí"
+      ],
+      "growth": [
+        "Můžete začít více, než skončíte",
+        "Může brát neúspěchy osobně",
+        "Jakmile novinka vybledne, může ztratit zájem"
+      ],
+      "work": "Rozkvétáte rozmanitostí, lidmi a kreativním řešením problémů; rutina vás rychle vyčerpá.",
+      "relationships": "Chcete hluboké, opravdové spojení a jste milující a pozorní – nechte prostor i pro své vlastní potřeby.",
+      "tips": [
+        "Udržujte maximálně dva aktivní projekty současně",
+        "Dokončete jednu maličkost, než začnete další",
+        "Zablokujte si 20 minut týdně a zopakujte si, na čem záleží"
+      ]
+    },
+    "ENTP": {
+      "name": "Ostrý diskutér",
+      "tagline": "Vynalézavý, pohotový a miluje výzvy.",
+      "summary": "Baví vás testovat nápady, diskutovat na obou stranách a hledat chytřejší způsoby, jak věci dělat. Rychle odhalíte problémy a užijete si hru myšlení.",
+      "strengths": [
+        "Rychlý, originální myslitel",
+        "Jistý v debatách a brainstormingu",
+        "Dobrý v odhalování nedostatků v plánech"
+      ],
+      "growth": [
+        "Dokáže se hádat kvůli vítězství",
+        "Projekty mohou zahodit, jakmile se stanou rutinní",
+        "Může působit necitlivě"
+      ],
+      "work": "Daří se vám tam, kde jsou výzvy, změny a prostor pro experimenty.",
+      "relationships": "Prostřednictvím diskuse projevujete angažovanost; potřebujete lidi, kteří to dokážou odstrčit a smát se tomu.",
+      "tips": [
+        "Zeptejte se „je to nyní užitečné?“ než nabídnou kritiku",
+        "Vezměte jeden nápad až do konce",
+        "Zkontrolujte, jak váš tón přistane tišším lidem"
+      ]
+    },
+    "ESTJ": {
+      "name": "Správce převzetí",
+      "tagline": "Organizuje, řídí a dotahuje věci do konce.",
+      "summary": "Máte rádi jasné cíle, jasné role a rozhodnutí, která posouvají věci dopředu. Jste spolehliví a nebojíte se vést, když ostatní váhají.",
+      "strengths": [
+        "Organizované a rozhodné",
+        "Silný smysl pro zodpovědnost",
+        "Dobře stanovovat standardy a plnit je"
+      ],
+      "growth": [
+        "Může být neflexibilní ohledně „správné cesty“",
+        "Možná se zapomenete zeptat, jak lidé vnímají změny",
+        "Může převzít příliš mnoho kontroly"
+      ],
+      "work": "Nejlépe se vám daří tam, kde máte jasné cíle, autoritu a měřitelné výsledky.",
+      "relationships": "Péči projevujete tím, že se ukazujete a třídíte věci; někdy lidé chtějí naslouchat, ne řešení.",
+      "tips": [
+        "Než se rozhodnete, zeptejte se na jednu alternativu",
+        "Naslouchejte pocitům i faktům při neshodě",
+        "Plně delegujte jeden úkol a nekontrolujte každý detail"
+      ]
+    },
+    "ESFJ": {
+      "name": "Teplý hostitel",
+      "tagline": "Starostlivý, společenský a spolehlivý.",
+      "summary": "Jste naladěni na jiné lidi, baví vás být užitečný a máte rádi plány, díky kterým jsou všichni šťastní. Vážíte si sounáležitosti a harmonie.",
+      "strengths": [
+        "Teplé, přívětivé a snadno důvěryhodné",
+        "Organizované a spolehlivé",
+        "Dobré ve sbližování lidí"
+      ],
+      "growth": [
+        "Může se příliš zajímat o to, co si ostatní myslí",
+        "Dokáže se vyhnout konfliktu, dokud to nebude bolet",
+        "Může se přehnaně odhodlávat pomáhat druhým"
+      ],
+      "work": "Daří se vám dobře v organizovaném prostředí orientovaném na lidi, kde je vaše péče oceňována.",
+      "relationships": "Jste velkorysí a pozorní a často ten, kdo udržuje všechny v kontaktu.",
+      "tips": [
+        "Řekněte ne jedné žádosti týdně, abyste ochránili svůj čas",
+        "Zeptejte se, co chcete, než se zeptáte, co si budou myslet ostatní",
+        "Ať ti pro změnu někdo pomůže"
+      ]
+    },
+    "ENFJ": {
+      "name": "Povzbuzující průvodce",
+      "tagline": "Teplý, řízený a zaměřený na lidi.",
+      "summary": "Všimnete si potenciálu lidí a přirozeně vykročíte, abyste je vedli a povzbuzovali. Záleží vám na harmonii a společném dělání něčeho smysluplného.",
+      "strengths": [
+        "Empatické a inspirativní",
+        "Přirozený organizátor lidí a plánů",
+        "Dobré v poskytování zpětné vazby, která pomáhá"
+      ],
+      "growth": [
+        "Můžeš brát problémy jiných lidí za své",
+        "Může být zraněn kritikou nebo konfliktem",
+        "Může se vyhnout rozhodnutím, která lidi zklamou"
+      ],
+      "work": "Daří se vám tam, kde pěstujete lidi a posouváte tým k něčemu smysluplnému.",
+      "relationships": "Dáváte štědře a chcete hlubokou loajalitu; ať se ti ostatní ukážou také.",
+      "tips": [
+        "Zkontrolujte svou vlastní energii, než opravíte energii někoho jiného",
+        "Řekněte tu tvrdou věc laskavě, místo abyste ji odkládali",
+        "Přijměte pomoc, aniž byste měli pocit, že něco dlužíte"
+      ]
+    },
+    "ENTJ": {
+      "name": "Rozhodující vůdce",
+      "tagline": "Odvážné, strategické a cílené.",
+      "summary": "Vidíte, co se musí stát, a rádi přimějete ostatní, aby šli s vámi. Jste sebevědomí v rozhodnutích a jste netrpěliví se ztraceným časem.",
+      "strengths": [
+        "Strategické a rozhodné",
+        "Sebevědomý pod tlakem",
+        "Dobře proměňuje plány ve výsledky"
+      ],
+      "growth": [
+        "Může působit jako dominantní",
+        "Může přehlížet pocity a vyhoření – vaše i ostatních",
+        "U pomalejších procesů může být netrpělivý"
+      ],
+      "work": "Nejlépe se vám daří tam, kde můžete vést, stanovovat si ambiciózní cíle a nechat se měřit na základě výsledků.",
+      "relationships": "Projevujete péči tím, že věci přebíráte a řešíte; ponechat prostor pro rozhovory, které nejsou o výsledcích.",
+      "tips": [
+        "Zeptejte se 'co mi chybí?' než prosadíte svůj plán",
+        "Naplánujte si odstávku, kterou nezrušíte",
+        "Poskytněte zpětnou vazbu zaměřenou na růst dané osoby, nikoli na její chybu"
+      ]
+    }
+  }
+}

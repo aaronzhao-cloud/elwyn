@@ -5,7 +5,7 @@
     "testsIndexTitle": "모든 테스트 - 무료 자체 평가",
     "testsIndexDescription": "진로적합성, 16가지 성격유형, 애착스타일, 사랑의 언어, 소통스타일, 학습스타일, 번아웃 체크, 해외적응, 금전적 성격 등 솔직한 결과가 담긴 무료 자가진단이 가능합니다.",
     "testTitle": "{title} — 무료, 정직, 가입 불필요",
-    "quizTitle": "{title} — Free Test",
+    "quizTitle": "{title} — 무료 테스트",
     "reportTitle": "귀하의 신고",
     "reportDescription": "귀하의 맞춤형 Elwyn 보고서."
   },
@@ -34,7 +34,7 @@
     "about": "소개",
     "privacy": "개인 정보 보호 정책",
     "terms": "서비스 약관",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} 엘윈. 모든 권리 보유."
   },
   "common": {
     "startFree": "무료로 시작하세요",
@@ -250,7 +250,7 @@
     "careerFallback": {
       "disclaimer": "이 보고서는 여러분의 답변을 바탕으로 만들어진 자기성찰의 도구입니다. 심리 진단도 아니고, 매치 스코어가 직업 성공을 약속하는 것도 아닙니다.",
       "headline": "당신의 가장 강한 상대: {name}",
-      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "summary": "귀하의 답변은 {first}({firstFit}% 일치)이 가장 강력하고 그 다음이 {second}({secondFit}%) 및 {third}({thirdFit}%)입니다. 다른 가까운 역할: {others}. 당신의 가장 분명한 특징은 {trait}: {phrase}입니다.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): 귀하는 {phrase}{suffix}입니다",
@@ -259,7 +259,7 @@
       "gapLine": "{name}: 역할은 일반적으로 {need} 정도에 필요합니다. 귀하의 답변은 {you}을(를) 제안합니다. 격차를 줄이려면: {tip}",
       "noGaps": "이 역할이 관심을 갖는 특성에는 큰 사각지대가 없습니다. 실제 프로젝트에서 이를 계속 입증하세요.",
       "why": "{work} 귀하의 관심 프로필은 이 역할에 있는 사람들이 즐기는 일과 {riasecFit}% 일치하며 귀하의 성격 답변은 해당 역할의 일반적인 프로필에 {traitFit}% 가깝습니다.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan1": "이 분야에서 하나의 작고 실제적인 작업(주당 3~4시간)으로 시작하고 보여줄 수 있는 작업을 완료하세요. {watchOut}",
       "plan2": "가장 큰 격차를 먼저 해결하세요. {gap} 이미 해당 역할을 맡은 사람에게 작업에 대한 피드백을 20분 동안 요청하세요.",
       "plan3": "여러분의 작업을 짧은 사례 연구로 묶어 이력서나 포트폴리오에 넣으세요. 5가지 역할에 지원하거나 현재 직장에서 관련 프로젝트를 맡아보세요."
     },

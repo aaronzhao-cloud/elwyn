@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Saya adalah kehidupan pesta."
+    },
+    {
+      "id": "a1",
+      "text": "Saya merasa kurang peduli pada orang lain."
+    },
+    {
+      "id": "c1",
+      "text": "Saya selalu siap."
+    },
+    {
+      "id": "n1",
+      "text": "Saya mudah stres."
+    },
+    {
+      "id": "o1",
+      "text": "Saya memiliki kosakata yang kaya."
+    },
+    {
+      "id": "e2",
+      "text": "Saya tidak banyak bicara."
+    },
+    {
+      "id": "a2",
+      "text": "Saya tertarik pada orang."
+    },
+    {
+      "id": "c2",
+      "text": "Saya meninggalkan barang-barang saya."
+    },
+    {
+      "id": "n2",
+      "text": "Saya seringnya santai."
+    },
+    {
+      "id": "o2",
+      "text": "Saya mengalami kesulitan memahami ide-ide abstrak."
+    },
+    {
+      "id": "e3",
+      "text": "Saya merasa nyaman berada di dekat orang-orang."
+    },
+    {
+      "id": "a3",
+      "text": "Saya menghina orang."
+    },
+    {
+      "id": "c3",
+      "text": "Saya memperhatikan detailnya."
+    },
+    {
+      "id": "n3",
+      "text": "Saya khawatir tentang banyak hal."
+    },
+    {
+      "id": "o3",
+      "text": "Saya memiliki imajinasi yang jelas."
+    },
+    {
+      "id": "e4",
+      "text": "Saya tetap berada di latar belakang."
+    },
+    {
+      "id": "a4",
+      "text": "Saya bersimpati dengan perasaan orang lain."
+    },
+    {
+      "id": "c4",
+      "text": "Aku membuat kekacauan."
+    },
+    {
+      "id": "n4",
+      "text": "Saya jarang merasa sedih."
+    },
+    {
+      "id": "o4",
+      "text": "Saya tidak tertarik pada ide-ide abstrak."
+    },
+    {
+      "id": "e5",
+      "text": "Saya memulai percakapan."
+    },
+    {
+      "id": "a5",
+      "text": "Saya tidak tertarik dengan masalah orang lain."
+    },
+    {
+      "id": "c5",
+      "text": "Saya segera menyelesaikan tugas."
+    },
+    {
+      "id": "n5",
+      "text": "Saya mudah terganggu."
+    },
+    {
+      "id": "o5",
+      "text": "Saya punya ide bagus."
+    },
+    {
+      "id": "e6",
+      "text": "Saya tidak punya banyak hal untuk dikatakan."
+    },
+    {
+      "id": "a6",
+      "text": "Saya memiliki hati yang lembut."
+    },
+    {
+      "id": "c6",
+      "text": "Saya sering lupa mengembalikan barang ke tempatnya semula."
+    },
+    {
+      "id": "n6",
+      "text": "Saya mudah marah."
+    },
+    {
+      "id": "o6",
+      "text": "Saya tidak memiliki imajinasi yang baik."
+    },
+    {
+      "id": "e7",
+      "text": "Saya berbicara dengan banyak orang berbeda di pesta."
+    },
+    {
+      "id": "a7",
+      "text": "Saya tidak terlalu tertarik pada orang lain."
+    },
+    {
+      "id": "c7",
+      "text": "Saya suka ketertiban."
+    },
+    {
+      "id": "n7",
+      "text": "Aku sering mengubah moodku."
+    },
+    {
+      "id": "o7",
+      "text": "Saya cepat memahami berbagai hal."
+    },
+    {
+      "id": "e8",
+      "text": "Saya tidak suka menarik perhatian pada diri saya sendiri."
+    },
+    {
+      "id": "a8",
+      "text": "Saya meluangkan waktu untuk orang lain."
+    },
+    {
+      "id": "c8",
+      "text": "Saya mengabaikan tugas saya."
+    },
+    {
+      "id": "n8",
+      "text": "Saya sering mengalami perubahan suasana hati."
+    },
+    {
+      "id": "o8",
+      "text": "Saya menggunakan kata-kata sulit."
+    },
+    {
+      "id": "e9",
+      "text": "Saya tidak keberatan menjadi pusat perhatian."
+    },
+    {
+      "id": "a9",
+      "text": "Saya merasakan emosi orang lain."
+    },
+    {
+      "id": "c9",
+      "text": "Saya mengikuti jadwal."
+    },
+    {
+      "id": "n9",
+      "text": "Saya mudah tersinggung."
+    },
+    {
+      "id": "o9",
+      "text": "Saya menghabiskan waktu untuk merenungkan berbagai hal."
+    },
+    {
+      "id": "e10",
+      "text": "Saya pendiam ketika berada di dekat orang asing."
+    },
+    {
+      "id": "a10",
+      "text": "Saya membuat orang merasa nyaman."
+    },
+    {
+      "id": "c10",
+      "text": "Saya teliti dalam pekerjaan saya."
+    },
+    {
+      "id": "n10",
+      "text": "Saya sering merasa sedih."
+    },
+    {
+      "id": "o10",
+      "text": "Saya penuh dengan ide."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Saya menikmati bekerja dengan tangan saya untuk membangun atau memperbaiki sesuatu."
+    },
+    {
+      "id": "ir2",
+      "text": "Saya suka berada di luar ruangan atau bergerak daripada duduk di depan meja."
+    },
+    {
+      "id": "ir3",
+      "text": "Saya akan menikmati mengoperasikan mesin, perkakas, atau perlengkapan."
+    },
+    {
+      "id": "ir4",
+      "text": "Saya menyukai tugas di mana saya dapat melihat hasil nyata pada akhirnya."
+    },
+    {
+      "id": "ir5",
+      "text": "Saya senang mempelajari cara kerja hal-hal mekanis atau teknis."
+    },
+    {
+      "id": "ir6",
+      "text": "Saya lebih suka duduk di meja daripada bekerja dengan alat atau bahan."
+    },
+    {
+      "id": "ii1",
+      "text": "Saya senang menggali suatu masalah sampai saya memahami akar permasalahannya."
+    },
+    {
+      "id": "ii2",
+      "text": "Saya suka menganalisis data atau bukti untuk menemukan pola."
+    },
+    {
+      "id": "ii3",
+      "text": "Saya menikmati membaca atau meneliti topik secara mendalam."
+    },
+    {
+      "id": "ii4",
+      "text": "Saya suka bertanya mengapa dan menguji penjelasannya."
+    },
+    {
+      "id": "ii5",
+      "text": "Saya akan menikmati merancang eksperimen atau studi."
+    },
+    {
+      "id": "ii6",
+      "text": "Saya memilih untuk tidak menghabiskan waktu menganalisis mengapa sesuatu terjadi, asalkan berhasil."
+    },
+    {
+      "id": "ia1",
+      "text": "Saya menikmati menggambar, menulis, mendesain atau membuat sesuatu."
+    },
+    {
+      "id": "ia2",
+      "text": "Saya suka memunculkan ide-ide orisinal dan cara mengekspresikannya."
+    },
+    {
+      "id": "ia3",
+      "text": "Saya akan menikmati menciptakan visual, cerita atau musik."
+    },
+    {
+      "id": "ia4",
+      "text": "Saya lebih menyukai tugas-tugas terbuka dimana saya dapat berimprovisasi."
+    },
+    {
+      "id": "ia5",
+      "text": "Saya memperhatikan keindahan dan desain dalam kehidupan sehari-hari."
+    },
+    {
+      "id": "ia6",
+      "text": "Saya lebih memilih rutinitas yang jelas daripada tugas kreatif yang terbuka."
+    },
+    {
+      "id": "is1",
+      "text": "Saya senang membantu orang belajar atau memecahkan masalah."
+    },
+    {
+      "id": "is2",
+      "text": "Saya suka mendengarkan orang dan mendukung mereka."
+    },
+    {
+      "id": "is3",
+      "text": "Saya akan menikmati mengajar, membimbing, atau membimbing orang lain."
+    },
+    {
+      "id": "is4",
+      "text": "Saya merasa senang ketika saya bisa membuat hari seseorang menjadi lebih baik."
+    },
+    {
+      "id": "is5",
+      "text": "Saya lebih suka pekerjaan di mana saya berinteraksi dengan orang-orang hampir sepanjang hari."
+    },
+    {
+      "id": "is6",
+      "text": "Saya lebih suka mengerjakan tugas sendiri daripada membantu orang sepanjang hari."
+    },
+    {
+      "id": "ie1",
+      "text": "Saya senang membujuk orang dan menyampaikan ide."
+    },
+    {
+      "id": "ie2",
+      "text": "Saya suka memimpin tim menuju suatu tujuan."
+    },
+    {
+      "id": "ie3",
+      "text": "Saya akan menikmati memulai bisnis atau usaha baru."
+    },
+    {
+      "id": "ie4",
+      "text": "Saya merasa nyaman mengambil alih tanggung jawab dalam suatu kelompok."
+    },
+    {
+      "id": "ie5",
+      "text": "Saya menikmati negosiasi dan mencapai kesepakatan."
+    },
+    {
+      "id": "ie6",
+      "text": "Saya lebih suka mengikuti rencana daripada memimpin atau membujuk orang lain."
+    },
+    {
+      "id": "ic1",
+      "text": "Saya menikmati mengatur informasi, file, dan jadwal."
+    },
+    {
+      "id": "ic2",
+      "text": "Saya suka mengikuti proses dan daftar periksa yang jelas."
+    },
+    {
+      "id": "ic3",
+      "text": "Saya pandai menyimpan catatan atau spreadsheet yang akurat."
+    },
+    {
+      "id": "ic4",
+      "text": "Saya lebih suka bekerja dengan aturan yang jelas dan langkah-langkah yang dapat diprediksi."
+    },
+    {
+      "id": "ic5",
+      "text": "Saya senang memeriksa detail untuk memastikan tidak ada yang terlewat."
+    },
+    {
+      "id": "ic6",
+      "text": "Saya tidak suka mengatur file, jadwal, atau catatan."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Tugas mana yang paling Anda nikmati pada hari kerja biasa?",
+      "options": [
+        {
+          "text": "Memperbaiki sistem yang rusak atau membangun sesuatu yang berfungsi"
+        },
+        {
+          "text": "Menggali data untuk menemukan pola"
+        },
+        {
+          "text": "Mendesain sesuatu yang orisinal, seperti antarmuka atau visual"
+        },
+        {
+          "text": "Membantu seseorang memahami dan memecahkan suatu masalah"
+        },
+        {
+          "text": "Mempromosikan ide atau memimpin proyek"
+        },
+        {
+          "text": "Mengorganisasikan informasi ke dalam langkah-langkah dan daftar periksa yang jelas"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Hasil mana yang paling membuat Anda merasa bangga di tempat kerja?",
+      "options": [
+        {
+          "text": "Masalah sulit terpecahkan"
+        },
+        {
+          "text": "Sesuatu yang menurut orang indah atau menyenangkan"
+        },
+        {
+          "text": "Seseorang yang saya bantu tumbuh atau sukses"
+        },
+        {
+          "text": "Kesepakatan tercapai atau keputusan dimenangkan"
+        },
+        {
+          "text": "Sebuah proyek selesai tepat waktu tanpa ada jalan keluar"
+        },
+        {
+          "text": "Sesuatu yang bekerja dengan lancar, dibuat dengan tangan saya sendiri"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Dalam sebuah tim, peran manakah yang biasanya Anda ambil?",
+      "options": [
+        {
+          "text": "Spesialis yang mendalami bagian yang sulit"
+        },
+        {
+          "text": "Perencana yang menjaga segala sesuatunya tetap pada jalurnya"
+        },
+        {
+          "text": "Pembujuk yang mendorong keputusan ke depan"
+        },
+        {
+          "text": "Pendengar yang membuat orang tetap terhubung"
+        },
+        {
+          "text": "Orang dengan ide yang membawa sudut pandang segar"
+        },
+        {
+          "text": "Pelaku yang menyelesaikan kerja praktek"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Lingkungan manakah yang Anda pilih untuk bekerja?",
+      "options": [
+        {
+          "text": "Ruang yang tenang di mana saya bisa fokus untuk waktu yang lama"
+        },
+        {
+          "text": "Pengaturan praktis dengan alat dan sistem"
+        },
+        {
+          "text": "Sebuah studio tempat ide dibentuk secara visual"
+        },
+        {
+          "text": "Sebuah tim tempat saya berbicara dengan orang-orang sepanjang hari"
+        },
+        {
+          "text": "Tempat serba cepat dengan target dan kompetisi"
+        },
+        {
+          "text": "Tempat terstruktur dengan aturan dan jadwal yang jelas"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Pembelajaran seperti apa yang paling Anda nikmati?",
+      "options": [
+        {
+          "text": "Menyelami topik teknis secara mendalam"
+        },
+        {
+          "text": "Mempraktikkan keterampilan praktis sampai saya menguasainya"
+        },
+        {
+          "text": "Mengeksplorasi ide dan desain kreatif"
+        },
+        {
+          "text": "Memahami orang dan apa yang membuat mereka tergerak"
+        },
+        {
+          "text": "Memimpin diskusi dan membujuk orang lain"
+        },
+        {
+          "text": "Menguasai proses yang jelas dan andal"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Hasil pekerjaan manakah yang ingin Anda tukarkan dengan gaji yang lebih tinggi?",
+      "options": [
+        {
+          "text": "Memecahkan masalah yang sulit"
+        },
+        {
+          "text": "Membangun sesuatu yang nyata"
+        },
+        {
+          "text": "Kebebasan kreatif"
+        },
+        {
+          "text": "Membantu orang"
+        },
+        {
+          "text": "Pengaruh dan pengakuan"
+        },
+        {
+          "text": "Stabilitas dan ketertiban"
+        }
+      ]
+    }
+  ]
+}

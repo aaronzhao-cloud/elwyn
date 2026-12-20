@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tes Gaya Komunikasi",
+  "navTitle": "Gaya Komunikasi",
+  "tagline": "Lihat bagaimana penampilan Anda di tempat kerja dan di rumah",
+  "metaDescription": "Tes gaya komunikasi 24 pertanyaan gratis. Temukan apakah Anda orang yang lugas, energik, suportif, atau analitis, lalu buka panduan lengkapnya seharga $9,90.",
+  "resultLabel": "Gaya komunikasi Anda",
+  "resultMeta": "Salah satu dari empat gaya",
+  "barsTitle": "Empat gaya Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri tentang preferensi komunikasi. Orang-orang beradaptasi dengan konteks, jadi perlakukan gaya Anda sebagai standar, bukan label.",
+  "locked": [
+    "Profil gaya lengkap Anda: kekuatan dan titik buta",
+    "Bagaimana pengalaman gaya lain yang Anda alami di tempat kerja",
+    "Bagaimana menangani konflik dengan masing-masing gaya",
+    "Apa yang Anda butuhkan dalam diri partner atau rekan satu tim dengan gaya berbeda",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Setiap orang memiliki cara standar dalam berbicara, mendengarkan, dan menangani perselisihan. Tes dengan 24 pertanyaan ini menunjukkan apakah Anda cenderung lugas, energik, suportif, atau analitis — dan apa artinya dalam rapat, di rumah, dan dalam konflik.",
+    "Anda mendapatkan gaya utama Anda secara gratis. Buka panduan lengkap seharga $9,90 untuk melihat pengalaman orang lain terhadap Anda, cara berbicara dengan gaya berbeda, dan skrip praktis untuk percakapan sulit."
+  ],
+  "highlights": [
+    "Langsung - hasil pertama, keputusan cepat, kalimat pendek",
+    "Energik — antusiasme, cerita, ide, dan energi masyarakat",
+    "Mendukung - mendengarkan, harmoni, kesabaran dan perhatian",
+    "Analitis — fakta, detail, bukti, dan pemikiran yang cermat"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini tes DISC?",
+      "a": "Tidak. Ini adalah tes komunikasi empat gaya independen dengan pertanyaan kita sendiri. Itu tidak berafiliasi dengan penilaian merek dagang apa pun."
+    },
+    {
+      "q": "Apakah tes ini hanya untuk pekerjaan?",
+      "a": "Tidak. Ini berguna untuk tim dan manajer, tetapi gaya yang sama muncul dalam persahabatan dan hubungan. Laporan ini mencakup keduanya."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: gaya komunikasi utama Anda dan empat bilah skor Anda. Dibayar ($9,90, satu kali): panduan lengkap dengan titik buta, skrip konflik, dan tip pencocokan gaya."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Langsung"
+    },
+    {
+      "key": "energetic",
+      "name": "Energik"
+    },
+    {
+      "key": "supportive",
+      "name": "Mendukung"
+    },
+    {
+      "key": "analytical",
+      "name": "Analitis"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Saya langsung ke inti pembicaraan."
+    },
+    {
+      "id": "d2",
+      "text": "Saya lebih peduli pada keputusan daripada perasaan nyaman semua orang."
+    },
+    {
+      "id": "d3",
+      "text": "Dalam rapat, saya mendorong hasil yang jelas dan langkah selanjutnya."
+    },
+    {
+      "id": "d4",
+      "text": "Saya bisa terdengar blak-blakan meskipun saya tidak bermaksud demikian."
+    },
+    {
+      "id": "d5",
+      "text": "Saya lebih suka mengambil keputusan cepat daripada menunggu informasi lebih lanjut."
+    },
+    {
+      "id": "d6",
+      "text": "Saya suka menjadi orang yang menentukan arah."
+    },
+    {
+      "id": "e1",
+      "text": "Saya membawa energi dan antusiasme ke dalam percakapan."
+    },
+    {
+      "id": "e2",
+      "text": "Saya berpikir keras dan bersemangat ketika ide-ide bermunculan."
+    },
+    {
+      "id": "e3",
+      "text": "Saya senang bercerita dan membuat orang tertawa."
+    },
+    {
+      "id": "e4",
+      "text": "Saya lebih menyukai percakapan yang bergambar besar dan cepat daripada percakapan yang mendetail."
+    },
+    {
+      "id": "e5",
+      "text": "Saya sering memenangkan hati orang dengan antusias."
+    },
+    {
+      "id": "e6",
+      "text": "Saya bosan dengan percakapan yang terlalu serius dalam waktu lama."
+    },
+    {
+      "id": "s1",
+      "text": "Saya lebih banyak mendengarkan daripada berbicara dalam suatu percakapan."
+    },
+    {
+      "id": "s2",
+      "text": "Saya memperhatikan ketika seseorang dalam tim merasa kesal sebelum orang lain melakukannya."
+    },
+    {
+      "id": "s3",
+      "text": "Saya mencoba menghindari konflik dan mencari kompromi."
+    },
+    {
+      "id": "s4",
+      "text": "Saya bertanya bagaimana perasaan orang sebelum beralih ke topik berikutnya."
+    },
+    {
+      "id": "s5",
+      "text": "Orang-orang datang kepada saya ketika mereka perlu melampiaskannya."
+    },
+    {
+      "id": "s6",
+      "text": "Saya lebih menyukai kecepatan percakapan yang stabil dan tenang."
+    },
+    {
+      "id": "a1",
+      "text": "Saya meminta fakta dan data sebelum membentuk opini."
+    },
+    {
+      "id": "a2",
+      "text": "Saya suka memikirkan semuanya sebelum menjawab."
+    },
+    {
+      "id": "a3",
+      "text": "Saya memperhatikan kesalahan dan ketidakkonsistenan dalam perkataan orang."
+    },
+    {
+      "id": "a4",
+      "text": "Saya lebih suka komunikasi tertulis dan mendetail daripada obrolan cepat."
+    },
+    {
+      "id": "a5",
+      "text": "Saya ingin melihat buktinya sebelum saya yakin."
+    },
+    {
+      "id": "a6",
+      "text": "Saya menjauhkan emosi dari keputusan ketika saya bisa."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Langsung",
+      "tagline": "Hasil pertama. Katakan apa yang Anda maksud, sungguh-sungguh dengan apa yang Anda katakan.",
+      "summary": "Anda menghargai kejelasan dan momentum. Anda langsung pada intinya, mendorong pengambilan keputusan, dan lebih memilih jawaban langsung daripada cerita panjang.",
+      "strengths": [
+        "Jelas dan tegas di bawah tekanan",
+        "Pandai memotong pembicaraan yang tidak jelas",
+        "Orang-orang tahu di mana mereka berdiri bersama Anda"
+      ],
+      "growth": [
+        "Kecepatan Anda bisa terasa seperti tekanan pada gaya yang lebih lambat",
+        "Anda mungkin melewatkan pertanyaan 'mengapa' dan kehilangan dukungan",
+        "Keterusterangan bisa lebih sulit dari yang Anda inginkan"
+      ],
+      "work": "Anda berada dalam kondisi terbaik ketika keputusan perlu dibuat dan seseorang harus bergerak maju. Berikan judulnya terlebih dahulu kepada orang-orang, baru detailnya.",
+      "relationships": "Anda menunjukkan kepedulian dengan memperbaiki keadaan dan mengambil alih. Berhentilah sejenak untuk menanyakan perasaan orang lain sebelum menawarkan solusi.",
+      "tips": [
+        "Awali dengan judul, lalu tanyakan 'bagaimana menurut Anda?'",
+        "Tambahkan satu baris 'mengapa' ke permintaan Anda",
+        "Dalam pembicaraan yang menegangkan, sampaikan apa yang Anda pahami terlebih dahulu, lalu maksud Anda"
+      ]
+    },
+    "energetic": {
+      "name": "Energik",
+      "tagline": "Ide, cerita, dan orang. Anda mengangkat ruangan.",
+      "summary": "Anda berpikir keras, menulari orang dengan antusiasme Anda, dan terhubung dengan cepat. Gambaran besar dan variasi membuat Anda tetap terlibat; detail kering menguras tenaga Anda.",
+      "strengths": [
+        "Persuasif dan mudah diajak bicara",
+        "Memberikan energi dan optimisme pada tim",
+        "Hebat dalam bertukar pikiran dan membangun jaringan"
+      ],
+      "growth": [
+        "Anda dapat melompat ke depan sebelum memeriksa detailnya",
+        "Pesan tertulis yang panjang bisa tidak terjawab",
+        "Anda bisa memberikan janji yang berlebihan pada saat ini"
+      ],
+      "work": "Anda bersinar dalam lemparan, kickoff, dan membuat orang bergerak. Tindak lanjuti percakapan besar dengan ringkasan tertulis singkat agar tidak ada yang hilang.",
+      "relationships": "Anda membawa kesenangan dan kasih sayang. Berikan ruang untuk percakapan yang lebih tenang juga — tidak semuanya membutuhkan lucunya.",
+      "tips": [
+        "Akhiri setiap promosi dengan satu baris langkah berikutnya",
+        "Tuliskan janji yang Anda buat saat ini",
+        "Mintalah orang yang berpikiran detail untuk memeriksa rencana Anda"
+      ]
+    },
+    "supportive": {
+      "name": "Mendukung",
+      "tagline": "Anda mendengarkan terlebih dahulu dan menjaga tim tetap bersama.",
+      "summary": "Anda memperhatikan perasaan orang lain, Anda mendengarkan secara mendalam, dan Anda lebih menyukai percakapan yang stabil dan penuh hormat. Harmoni penting bagi Anda, begitu pula kehadiran Anda di saat-saat penting.",
+      "strengths": [
+        "Pendengar yang berempati dipercaya orang",
+        "Sabar dengan sudut pandang berbeda",
+        "Kehadiran yang tenang di ruangan yang tegang"
+      ],
+      "growth": [
+        "Anda mungkin menahan pendapat Anda sendiri untuk menjaga perdamaian",
+        "Perubahan besar bisa terasa membebani",
+        "Penghindaran konflik membuat masalah semakin besar"
+      ],
+      "work": "Anda adalah perekat sebuah tim: orientasi, layanan pelanggan, mendengarkan, dan meredakan konflik. Sampaikan pandangan Anda di awal rapat alih-alih menunggu diminta.",
+      "relationships": "Anda hangat dan setia. Ingatlah bahwa kebutuhan Anda juga diperhitungkan - mengatakan tidak adalah bagian dari menjaga hubungan.",
+      "tips": [
+        "Nyatakan pendapat Anda dalam lima menit pertama rapat",
+        "Mintalah jeda sejenak sebelum mengambil keputusan besar",
+        "Cobalah yang langsung, katakan 'tidak' minggu ini"
+      ]
+    },
+    "analytical": {
+      "name": "Analitis",
+      "tagline": "Fakta, logika dan pemikiran yang cermat.",
+      "summary": "Anda menginginkan bukti sebelum Anda berkomitmen. Anda melihat kekurangan yang diabaikan orang lain, mengajukan pertanyaan bagus, dan lebih memilih waktu untuk berpikir sebelum menjawab.",
+      "strengths": [
+        "Hati-hati dan akurat",
+        "Pertanyaan yang meningkatkan keputusan",
+        "Tenang dan obyektif ketika orang lain bereaksi"
+      ],
+      "growth": [
+        "Anda mungkin terlihat skeptis atau menjauhkan diri",
+        "Analisis dapat menunda tindakan",
+        "Orang mungkin lebih sedikit berbagi ide jika mereka mengharapkan kritik"
+      ],
+      "work": "Anda melakukan yang terbaik jika kualitas dan akurasi penting. Sampaikan pemikiran Anda secara kasar sejak dini sehingga orang lain tidak salah mengartikan diam sebagai ketidaksepakatan.",
+      "relationships": "Anda menunjukkan kepedulian dengan bersikap dapat diandalkan dan penuh perhatian. Tawarkan kehangatan juga — terkadang orang membutuhkan 'Saya mendengarmu' sebelum memberikan solusi.",
+      "tips": [
+        "Bagikan draf alasan Anda, bukan hanya keputusan akhir",
+        "Tanyakan 'apakah kita mempunyai cukup uang untuk memutuskan sekarang?'",
+        "Mulailah umpan balik dengan apa yang baik sebelum apa yang kurang"
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Pénzes személyiségteszt",
+  "navTitle": "Pénzes személyiség",
+  "tagline": "Tudja meg, hogyan hoz ténylegesen a kiadási döntéseket",
+  "metaDescription": "Ingyenes, 20 kérdésből álló személyiségteszt. Nézze meg, hogy Ön megtakarító, költekező, tervező vagy adományozó, majd 5,90 dollárért tárja fel a teljes pénzhasználati szokásokat.",
+  "resultLabel": "A pénzes személyiséged",
+  "resultMeta": "A négy pénzes szokás egyike",
+  "barsTitle": "A négy pénzes szokásod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a pénzzel kapcsolatos szokásokról és a személyiségről. Ez nem pénzügyi, adózási vagy befektetési tanácsadás. A fontosabb pénzügyi döntések meghozatalához forduljon szakképzett szakemberhez.",
+  "locked": [
+    "Az Ön fő pénzes személyisége és mi hajtja",
+    "Azok a kiadások, amelyekre a legvalószínűbb, hogy bedől",
+    "Egy egyszerű szokás, ami passzol a stílusodhoz (nem költségvetési előadás)",
+    "Hogyan jelenik meg a stílusod egy partnerrel vagy családdal",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Miért érzik magukat kényelmetlenül egyesek, ha nincs tele a megtakarítási számla, míg mások boldogan költenek a körülöttük lévő emberekre? Ez a 20 kérdésből álló teszt négy pénzhasználati szokást vizsgál: óvatos megtakarítást, spontán költekezést, tervezést és adományozást.",
+    "Tekintse meg elsődleges pénzbeli személyiségét ingyenesen. Nyissa meg a teljes útmutatót 5,90 dollárért, hogy megértse a kiváltó okokat, egy olyan szokást, amely illeszkedik stílusához, és hogyan jelennek meg szokásai a kapcsolatokban."
+  ],
+  "highlights": [
+    "Óvatos megtakarító – biztonság, párna és minden kiáramlás figyelése",
+    "Spontán Spender – élvezi most, és késztetésből vásárol",
+    "Tervező – költségvetések, célok és annak ismerete, hogy hová megy a pénz",
+    "Nagylelkű adakozó – a barátokkal való bánásmód és a szeretett emberek segítése"
+  ],
+  "faq": [
+    {
+      "q": "Ad ez befektetési tanácsot?",
+      "a": "Nem. Csak a pénzzel kapcsolatos szokásokat és a személyiséget írja le. Ez nem pénzügyi, adózási vagy befektetési tanácsadás."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a fő pénzbeli személyiséged és négy pontsáv. Fizetett (5,90 USD, egyszer): a teljes útmutató a triggerekkel, egy szokás, amely illeszkedik a stílusához és a kapcsolati tippekhez."
+    },
+    {
+      "q": "A párok együtt bírják?",
+      "a": "Igen – a pénzes személyiségek összehasonlítása az egyik leghasznosabb módja ennek a tesztnek. Vedd külön, és hasonlítsd össze a jegyzeteket."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Óvatos Megtakarító"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontán Spender"
+    },
+    {
+      "key": "planner",
+      "name": "Tervező"
+    },
+    {
+      "key": "giver",
+      "name": "Nagylelkű Adakozó"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Aggódok, amikor a megtakarítási számlám alacsonyabb a szokásosnál."
+    },
+    {
+      "id": "s2",
+      "text": "Szeretem, ha van egy párna pénzem vészhelyzetekre."
+    },
+    {
+      "id": "s3",
+      "text": "Alaposan összehasonlítom az árakat, mielőtt vásárolok valamit."
+    },
+    {
+      "id": "s4",
+      "text": "Inkább spórolok a jövőre, mintsem hogy most költsek."
+    },
+    {
+      "id": "s5",
+      "text": "Szorosan figyelem, hogy mi hagyja el a bankszámlámat minden hónapban."
+    },
+    {
+      "id": "p1",
+      "text": "Gyakran csak azért veszek késztetésből valamit, mert jó érzés."
+    },
+    {
+      "id": "p2",
+      "text": "Szívesen kezelem magam anélkül, hogy előre tervezek."
+    },
+    {
+      "id": "p3",
+      "text": "Inkább költök most élményekre, mint későbbre."
+    },
+    {
+      "id": "p4",
+      "text": "Az eladásoknak és a korlátozott ajánlatoknak nehéz ellenállnom."
+    },
+    {
+      "id": "p5",
+      "text": "Néha többet költök, mint amennyit szerettem volna egy éjszakára vagy kirándulásra."
+    },
+    {
+      "id": "l1",
+      "text": "Körülbelül tudom, hová megy a pénzem minden hónapban."
+    },
+    {
+      "id": "l2",
+      "text": "Megtakarítási célokat tűzök ki és követem a fejlődésemet."
+    },
+    {
+      "id": "l3",
+      "text": "A nagy vásárlásokat előre megtervezem."
+    },
+    {
+      "id": "l4",
+      "text": "Szeretem, ha leírják a költségvetést."
+    },
+    {
+      "id": "l5",
+      "text": "Havonta legalább egyszer felülvizsgálom a kiadásaimat."
+    },
+    {
+      "id": "g1",
+      "text": "Szívesen fizetek a barátokért vagy a családomért, amikor csak tehetem."
+    },
+    {
+      "id": "g2",
+      "text": "Gyakran adok olyan ajándékokat, amelyek kicsit drágák erre az alkalomra."
+    },
+    {
+      "id": "g3",
+      "text": "Nehezen tudok nem segíteni, ha valakinek, akit érdekel, pénzre van szüksége."
+    },
+    {
+      "id": "g4",
+      "text": "Jól érzem magam, ha bánhatok a körülöttem lévőkkel."
+    },
+    {
+      "id": "g5",
+      "text": "Néha kölcsön adok pénzt ismerősöknek."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Óvatos Megtakarító",
+      "tagline": "Jobban alszol, ha tele van a biztonsági háló.",
+      "summary": "Nyugtalanul érzi magát, ha a puffer vékony, és megkönnyebbül, ha a megtakarítások nőnek. Ellenőrzi az árakat, mérlegeli a vásárlásokat, és szeretné tudni, hogy a holnapi nap fedezi.",
+      "strengths": [
+        "Fegyelmezett a mindennapi kiadásokkal",
+        "Jó felkészülni a meglepetésekre",
+        "Ritkán befolyásolja az impulzusvásárlás"
+      ],
+      "growth": [
+        "Bűntudatot érezhet még az apró finomságok miatt is",
+        "A szorongás miatt túl erősen kapaszkodhatsz",
+        "Az élvezet engedélye nélküli mentés örömtelen lehet"
+      ],
+      "relationships": "Gondoskodást tanúsít azáltal, hogy felelős. Beszéljen nyíltan az aggodalmairól, hogy a partner ne tekintse irányítónak.",
+      "tips": [
+        "Minden hónapban tegyen félre egy kis „bűntudat-mentes” kiadási összeget",
+        "Írj le egy dolgot, amire spórolsz, és miért",
+        "Havonta ellenőrizze pufferét, hogy leállíthassa a napi ellenőrzést"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontán Spender",
+      "tagline": "Azt hiszed, az élet azért van, hogy élj – most.",
+      "summary": "Szívesen költél élményekre, finomságokra és azokra az emberekre, akiket szeretsz. Az ajánlatok, késztetések könnyen elkapnak, a bankszámlakivonattal pedig néha megbánás érkezik.",
+      "strengths": [
+        "Nagylelkű tapasztalatokkal és jó időkkel",
+        "Gyorsan igent mondani a lehetőségekre",
+        "Élvezed az életet a pillanatban"
+      ],
+      "growth": [
+        "Az impulzusos vásárlások gyorsabban növekednek, mint amire számítottál",
+        "Jövő – Ön is szeretne szavazni",
+        "Az érzelmek több döntést hozhatnak, mint amennyit észrevesz"
+      ],
+      "relationships": "Szórakozást és spontaneitást hozol. Egyezzenek meg egy kis „kérdések nélkül” összegben, hogy mindketten tiszteletben érezzék magukat.",
+      "tips": [
+        "Várjon 48 órát, mielőtt egy meghatározott összeget meghaladó, nem alapvető fontosságú vásárlást végezne",
+        "Mozgasson egy kis automatikus összeget a megtakarításokra fizetésnapon",
+        "Jegyezze fel, mit érzett az utolsó impulzusvásárlás előtt"
+      ]
+    },
+    "planner": {
+      "name": "A Tervező",
+      "tagline": "Szereted tudni, hová megy minden dollár.",
+      "summary": "Célokat tűz ki, nyomon követi a kiadásokat, és előre tervezi a nagy vásárlásokat. Nyugodtnak érzed magad, ha a számok világosak – és nyugtalannak, ha a dolgok homályosak.",
+      "strengths": [
+        "Szervezett és célorientált",
+        "Jó a hosszú távú gondolkodásban",
+        "Nyugodt a pénzügyi döntésekben"
+      ],
+      "growth": [
+        "Lehet, hogy túl optimalizálja az apró dolgokat",
+        "A meglepetések szorongást okozhatnak",
+        "A túl szoros tervhez nehéz ragaszkodni"
+      ],
+      "relationships": "Ön egy állandó partner. Adjon helyet a közös céloknak, ne csak a saját terveinek.",
+      "tips": [
+        "Hagyjon egy kis „rugalmas” sort a költségvetésében a meglepetésekhez",
+        "Naponta helyett havonta tekintse át tervét",
+        "Ossz meg egy pénzügyi célt valakivel, aki közel áll hozzád"
+      ]
+    },
+    "giver": {
+      "name": "Nagylelkű Adakozó",
+      "tagline": "Akkor érzed legjobban magad, ha a körülötted lévő emberekről gondoskodnak.",
+      "summary": "Szeretsz másokért fizetni, átgondolt ajándékokat adni és segíteni a rászoruló barátain. Néha a nagylelkűsége messzebbre megy, mint a pénztárcája szánta.",
+      "strengths": [
+        "Nagylelkű és megfontolt",
+        "Az emberek vigyáznak rád körülötted",
+        "Többre értékeled a kapcsolatokat, mint a dolgokat"
+      ],
+      "growth": [
+        "Mindenkinek igent mondani többe kerül, mint a pénz",
+        "Adhat a pénzből, amire magának szüksége volt",
+        "Megérdemled ugyanazt a kedvességet, amit adsz"
+      ],
+      "relationships": "Meleg partner vagy. Beszéljen a költségvetés korai odaítéléséről, hogy a nagylelkűség soha ne váljon haraggá.",
+      "tips": [
+        "Állítson be egy havi adományozási összeget, és maradjon benne",
+        "Ha a költségvetés szűkös, adj időt a pénz helyett",
+        "Hagyd, hogy egyszer valaki kezeljen téged"
+      ]
+    }
+  }
+}

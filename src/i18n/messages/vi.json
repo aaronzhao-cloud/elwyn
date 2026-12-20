@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Tự kiểm tra trung thực với kết quả miễn phí",
+    "siteDescription": "Tự đánh giá miễn phí: sự phù hợp với nghề nghiệp, 16 loại tính cách, phong cách gắn bó, ngôn ngữ tình yêu, phong cách giao tiếp, phong cách học tập, kiểm tra sự kiệt sức, điều chỉnh ở nước ngoài và tính cách tiền bạc. Xem kết quả của bạn miễn phí; báo cáo đầy đủ là thanh toán một lần.",
+    "testsIndexTitle": "Tất cả các bài kiểm tra - Tự đánh giá miễn phí",
+    "testsIndexDescription": "Tự đánh giá miễn phí với kết quả trung thực: sự phù hợp với nghề nghiệp, 16 loại tính cách, phong cách gắn bó, ngôn ngữ tình yêu, phong cách giao tiếp, phong cách học tập, kiểm tra sự kiệt sức, điều chỉnh ở nước ngoài và tính cách tiền bạc.",
+    "testTitle": "{title} — Miễn phí, trung thực, không cần đăng ký",
+    "quizTitle": "{title} — Kiểm tra miễn phí",
+    "reportTitle": "Báo cáo của bạn",
+    "reportDescription": "Báo cáo Elwyn được cá nhân hóa của bạn."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "tests": "Kiểm tra",
+    "howItWorks": "Nó hoạt động như thế nào",
+    "faq": "Câu hỏi thường gặp",
+    "cta": "Làm bài kiểm tra miễn phí",
+    "language": "Ngôn ngữ"
+  },
+  "footer": {
+    "tests": "Kiểm tra",
+    "elwyn": "Elwyn",
+    "company": "Công ty",
+    "allTests": "Tất cả các bài kiểm tra",
+    "careerFit": "Bài kiểm tra mức độ phù hợp với nghề nghiệp",
+    "type16": "16 loại tính cách",
+    "attachment": "Kiểu đính kèm",
+    "money": "Tính cách tiền bạc",
+    "howItWorks": "Nó hoạt động như thế nào",
+    "faq": "Câu hỏi thường gặp",
+    "guides": "Hướng dẫn",
+    "shouldIChangeJobs": "Tôi có nên thay đổi công việc không?",
+    "whatCareerFitsMe": "Nghề nghiệp nào phù hợp với tôi?",
+    "about": "Giới thiệu",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản dịch vụ",
+    "rights": "© {year} Elwyn. Mọi quyền được bảo lưu."
+  },
+  "common": {
+    "startFree": "Bắt đầu miễn phí",
+    "details": "Chi tiết",
+    "allTests": "Tất cả các bài kiểm tra",
+    "retake": "Làm lại bài kiểm tra",
+    "downloadPdf": "Tải xuống bản PDF",
+    "aboutTest": "← Về bài kiểm tra này",
+    "questionsLine": "{n} câu hỏi · {min} phút · {price} báo cáo đầy đủ",
+    "testsIndexQuestionsLine": "{n} câu hỏi · {min} phút · kết quả miễn phí · {price} báo cáo đầy đủ",
+    "questionCount": "{n} câu hỏi",
+    "minutesCount": "{min} phút"
+  },
+  "home": {
+    "heroBadge": "Kết quả miễn phí · Không cần đăng ký",
+    "heroTagline": "Tự đánh giá",
+    "heroTitleA": "Biết bản thân tốt hơn một chút.",
+    "heroTitleB": "Xem kết quả của bạn miễn phí.",
+    "heroSubtitle": "Chín bản tự đánh giá nhanh - từ sự phù hợp với nghề nghiệp và loại tính cách đến phong cách gắn bó, giao tiếp, thói quen tiền bạc và sự kiệt sức. Trả lời trung thực, xem kết quả của bạn miễn phí và chỉ mở khóa báo cáo đầy đủ nếu bạn muốn biết chi tiết.",
+    "browseAll": "Duyệt tất cả các bài kiểm tra",
+    "careerFit": "Bài kiểm tra mức độ phù hợp với nghề nghiệp",
+    "noteTitle": "Trung thực theo thiết kế:",
+    "noteDesc": "Không cần tài khoản. Mỗi bài kiểm tra mất 3–8 phút. Đây là những công cụ tự phản ánh, không phải lời khuyên về y tế, tâm lý hay tài chính.",
+    "testsEyebrow": "Kiểm tra",
+    "testsHeading": "Chọn một bài kiểm tra",
+    "testsIntro": "Mỗi bài kiểm tra đều cho bạn một kết quả miễn phí. Báo cáo đầy đủ là khoản thanh toán một lần - không cần đăng ký.",
+    "whyTagline": "Tại sao Elwyn",
+    "whyTitle": "Kết quả bạn thực sự có thể sử dụng",
+    "whySubtitle": "Không có chuyện tử vi bốn chữ. Câu trả lời rõ ràng, giới hạn trung thực và điều gì đó để thử trong tuần này.",
+    "features": [
+      {
+        "title": "Kết quả miễn phí đầu tiên",
+        "description": "Bạn xem loại, cấp độ hoặc trận đấu chính của mình trước khi trả bất kỳ khoản nào. Không có cổng email để xem phần miễn phí."
+      },
+      {
+        "title": "Ngôn ngữ đơn giản, không có biệt ngữ",
+        "description": "Điểm số được giải thích bằng lời nói hàng ngày, kèm theo các bước thực tế tiếp theo - không phải những bức tường thuật ngữ tâm lý học."
+      },
+      {
+        "title": "Giá một lần, không đăng ký",
+        "description": "Báo cáo đầy đủ có giá $5,90–$9,90 một lần. Không cần tài khoản, không tính phí định kỳ, hãy giữ nó dưới dạng PDF."
+      },
+      {
+        "title": "Trung thực về giới hạn",
+        "description": "Chúng tôi nói rõ ràng từng kết quả là gì và không phải là gì. Không có chẩn đoán lâm sàng, không có lời khuyên đầu tư, không có tuyên bố quá mức."
+      }
+    ],
+    "stepsTagline": "Nó hoạt động như thế nào",
+    "stepsTitle": "Từ câu hỏi đến thông tin chi tiết hữu ích trong vài phút",
+    "stepsSubtitle": "Một câu hỏi cho mỗi màn hình. Quay lại bất cứ lúc nào.",
+    "steps": [
+      {
+        "title": "1. Chọn một bài kiểm tra",
+        "description": "Chín bài kiểm tra bao gồm công việc, tính cách, các mối quan hệ, học tập, tiền bạc và căng thẳng."
+      },
+      {
+        "title": "2. Trả lời thành thật",
+        "description": "3–8 phút. Các câu hỏi được luân chuyển trong mỗi lần truy cập để việc thi lại mang lại cảm giác mới mẻ."
+      },
+      {
+        "title": "3. Xem kết quả của bạn miễn phí",
+        "description": "Loại, mã hoặc cấp độ của bạn — cộng với các thanh điểm để trợ giúp."
+      },
+      {
+        "title": "4. Mở khóa báo cáo đầy đủ nếu bạn muốn",
+        "description": "Thanh toán một lần. Điểm mạnh, điểm mù, lời khuyên thiết thực và bản PDF bạn có thể in."
+      }
+    ],
+    "stepsCta": "Duyệt tất cả các bài kiểm tra",
+    "faqTagline": "Câu hỏi thường gặp",
+    "faqTitle": "Câu hỏi, câu trả lời",
+    "faq": [
+      {
+        "q": "Tôi có thể làm những bài kiểm tra nào?",
+        "a": "Sự phù hợp với nghề nghiệp, 16 loại tính cách, phong cách gắn bó, ngôn ngữ tình yêu, phong cách giao tiếp, phong cách học tập, tự kiểm tra sự kiệt sức, điều chỉnh ở nước ngoài và tính cách tiền bạc."
+      },
+      {
+        "q": "Đây có phải là một chẩn đoán tâm lý?",
+        "a": "Không. Mỗi bài kiểm tra là một công cụ tự phản ánh được xây dựng từ các câu trả lời của chính bạn. Nó không chẩn đoán bất kỳ tình trạng nào - nếu bạn đang gặp khó khăn, hãy nói chuyện với chuyên gia có trình độ."
+      },
+      {
+        "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+        "a": "Miễn phí: kết quả chính và thanh điểm của bạn nếu có liên quan. Trả phí: báo cáo đầy đủ với các phần chi tiết và lời khuyên thực tế. Mỗi bài kiểm tra liệt kê giá của nó trước khi bạn trả tiền."
+      },
+      {
+        "q": "Tôi có cần tài khoản hoặc email không?",
+        "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết đến một liên kết báo cáo riêng tư. Việc thanh toán được xử lý bởi Creem."
+      },
+      {
+        "q": "Những câu hỏi tương tự có được hỏi mỗi lần không?",
+        "a": "Không. Mỗi lần truy cập sẽ đưa ra một bộ câu hỏi cân bằng mới và xáo trộn thứ tự, vì vậy việc làm lại bài kiểm tra sẽ mang lại cảm giác mới mẻ."
+      },
+      {
+        "q": "Tôi có thể được hoàn lại tiền không?",
+        "a": "Nếu báo cáo không tải hoặc có lỗi xảy ra, hãy liên hệ với support@elwyn.app và chúng tôi sẽ khắc phục. Xem trang Điều khoản để biết chi tiết."
+      }
+    ],
+    "ctaTitle": "Sẵn sàng để hiểu bản thân tốt hơn một chút?",
+    "ctaSubtitle": "Kết quả miễn phí trên mỗi bài kiểm tra. Báo cáo đầy đủ là thanh toán một lần - không cần đăng ký.",
+    "ctaBrowse": "Duyệt tất cả các bài kiểm tra",
+    "ctaHow": "Nó hoạt động như thế nào"
+  },
+  "tests": {
+    "eyebrow": "Kiểm tra",
+    "h1": "Tự đánh giá miễn phí",
+    "intro": "Chọn một bài kiểm tra, trả lời trung thực và xem kết quả của bạn miễn phí. Mỗi bài kiểm tra là một công cụ tự phản ánh — không cần tài khoản, không đăng ký và báo cáo đầy đủ chỉ là khoản thanh toán một lần nếu bạn muốn biết thêm chi tiết.",
+    "disclaimer": "Tất cả các bài kiểm tra chỉ mang tính phản ánh. Chúng không phải là lời khuyên về y tế, tâm lý, tài chính hay pháp lý. Việc đánh giá nhóm dành cho các nhóm nhỏ sẽ được thực hiện sau này."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Kiểm tra",
+    "startTest": "Bắt đầu thử nghiệm miễn phí",
+    "questionsLine": "{n} câu hỏi · khoảng {min} phút · không cần tài khoản",
+    "looksAt": "Bài kiểm tra này xem xét điều gì",
+    "freeVsPaid": "Xem trước miễn phí so với báo cáo đầy đủ",
+    "free": "miễn phí",
+    "fullReport": "Báo cáo đầy đủ — {price} một lần",
+    "oneTimeNote": "Thanh toán một lần. Không có đăng ký. Việc thanh toán được Creem xử lý an toàn. Bạn có thể lưu báo cáo dưới dạng PDF từ trình duyệt của mình.",
+    "pleaseNote": "Xin lưu ý:",
+    "faq": "Câu hỏi thường gặp",
+    "tryFree": "Dùng thử miễn phí",
+    "tryFreeText": "{n} câu hỏi, khoảng {min} phút. Xem kết quả của bạn trước khi bạn quyết định báo cáo đầy đủ.",
+    "otherTests": "Các xét nghiệm khác:",
+    "seeAll": "Xem tất cả các bài kiểm tra",
+    "barsFreeItem": "Thanh điểm của bạn cho từng khu vực"
+  },
+  "quiz": {
+    "questionOf": "Câu hỏi {n} của {total}",
+    "likertHint": "Điều này mô tả bạn chính xác đến mức nào?",
+    "choiceHint": "Chọn tùy chọn phù hợp với bạn nhất",
+    "back": "Quay lại",
+    "startOver": "Bắt đầu lại",
+    "scoringTitle": "Đang chấm điểm các câu trả lời của bạn…",
+    "scoringDesc": "Việc này mất vài giây.",
+    "saveError": "Không thể lưu câu trả lời của bạn ({err}). Vui lòng kiểm tra kết nối của bạn và chọn lại tùy chọn cuối cùng.",
+    "scale": [
+      "Rất không đồng ý",
+      "Không đồng ý",
+      "trung lập",
+      "đồng ý",
+      "Rất đồng ý"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Đang tải báo cáo của bạn…",
+    "loadingDesc": "Nếu bạn vừa thanh toán, trang này có thể được làm mới trong vài giây.",
+    "errorTitle": "Không tìm thấy báo cáo",
+    "errorCta": "Làm bài kiểm tra miễn phí",
+    "notFound": "Liên kết báo cáo này không tồn tại. Hãy kiểm tra liên kết hoặc làm bài kiểm tra để tạo một liên kết mới.",
+    "buildFail": "Đã xảy ra lỗi khi xây dựng báo cáo của bạn. Vui lòng làm mới trang.",
+    "loadFail": "Không thể tải báo cáo của bạn ({err}). Vui lòng làm mới trang.",
+    "missingLink": "Thiếu liên kết báo cáo. Hãy làm bài kiểm tra để có được báo cáo của riêng bạn.",
+    "confirming": "Đang xác nhận thanh toán của bạn…",
+    "confirmingDesc": "Hãy chờ nhé - quá trình này thường mất vài giây.",
+    "freePreview": "Xem trước miễn phí",
+    "previewIntro": "Đây là những gì câu trả lời của bạn hiển thị. Mở khóa báo cáo đầy đủ để xem chi tiết.",
+    "unlockTitle": "Mở khóa báo cáo đầy đủ",
+    "unlockBtn": "Mở khóa báo cáo đầy đủ — {price}",
+    "unlockSub": "Thanh toán một lần. Không có đăng ký. Thanh toán bằng Creem.",
+    "lockedFallback": [
+      "Chi tiết báo cáo đầy đủ",
+      "Các bước thực tế tiếp theo",
+      "Một bản PDF sạch mà bạn có thể giữ"
+    ],
+    "yourResult": "Kết quả của bạn",
+    "yourScores": "Điểm số của bạn",
+    "moreScores": "Nhiều điểm hơn",
+    "codeLabel": "Mã",
+    "paidEyebrow": "Báo cáo đầy đủ của bạn",
+    "match": "{fit}% trùng khớp",
+    "strengths": "Điểm mạnh",
+    "gaps": "Những khoảng trống cần đóng lại",
+    "plan": "kế hoạch 90 ngày",
+    "month": "Tháng {n}",
+    "top3": "3 trận đấu hàng đầu của bạn",
+    "otherRoles": "Các vai trò thân thiết khác",
+    "openingCheckout": "Đang mở thanh toán an toàn…",
+    "paymentsNotOpen": "Thanh toán cho báo cáo này chưa được mở. Vui lòng kiểm tra lại sớm.",
+    "checkoutUnavailable": "Thanh toán tạm thời không có sẵn. Vui lòng thử lại sau một phút.",
+    "networkError": "lỗi mạng",
+    "downloadPdf": "Tải xuống bản PDF",
+    "retake": "Làm lại bài kiểm tra",
+    "allTests": "Tất cả các bài kiểm tra"
+  },
+  "server": {
+    "blockStrengths": "Điểm mạnh của bạn",
+    "blockGrowth": "Nơi bạn có thể phát triển",
+    "blockWork": "Tại nơi làm việc",
+    "blockRelationships": "Trong mối quan hệ thân thiết",
+    "blockTips": "Các bước thực tế tiếp theo",
+    "highestScore": "Điểm cao nhất của bạn là {name} ({score}%).",
+    "lowestScore": "Điểm thấp nhất của bạn là {name} ({score}%).",
+    "defaultDisclaimer": "Báo cáo này là một công cụ tự phản ánh được xây dựng từ các câu trả lời của chính bạn. Nó không phải là một chẩn đoán tâm lý hoặc y tế.",
+    "careerResultLabel": "Trận đấu đỉnh cao trong sự nghiệp của bạn",
+    "careerResultMeta": "Mã Hà Lan (lợi ích)",
+    "careerResultTagline": "Điểm trận đấu 0–100, dựa trên câu trả lời về sở thích và tính cách của bạn.",
+    "careerBarsTitle": "Hồ sơ cá tính của bạn",
+    "careerExtraBarsTitle": "Hồ sơ sở thích của bạn (RIASEC)",
+    "traits": {
+      "O": "Sự cởi mở",
+      "C": "Sự tận tâm",
+      "E": "hướng ngoại",
+      "A": "Tính dễ chịu",
+      "N": "Phản ứng cảm xúc"
+    },
+    "riasec": {
+      "R": "Thực tế",
+      "I": "điều tra",
+      "A": "nghệ thuật",
+      "S": "Xã hội",
+      "E": "dám nghĩ dám làm",
+      "C": "thông thường"
+    },
+    "careerFallback": {
+      "disclaimer": "Báo cáo này là một công cụ tự phản ánh được xây dựng từ các câu trả lời của chính bạn. Đó không phải là một chẩn đoán tâm lý, và điểm số trận đấu không phải là lời hứa hẹn thành công trong công việc.",
+      "headline": "Trận đấu mạnh nhất của bạn: {name}",
+      "summary": "Câu trả lời của bạn tập trung nhiều nhất vào {first} ({firstFit}% match), tiếp theo là {second} ({secondFit}%) và {third} ({thirdFit}%). Các vai trò thân thiết khác: {others}. Đặc điểm rõ ràng nhất của bạn là {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthAbove": "- trên những gì vai trò này thường cần.",
+      "strengthClose": "- gần với những gì vai trò này thường cần.",
+      "gapLine": "{name}: vai trò thường cần khoảng {need}, câu trả lời của bạn gợi ý {you}. Để thu hẹp khoảng cách: {tip}",
+      "noGaps": "Không có điểm mù lớn nào về những đặc điểm mà vai trò này quan tâm - hãy tiếp tục chứng minh điều đó trong các dự án thực tế.",
+      "why": "{work} Hồ sơ sở thích của bạn phù hợp với {riasecFit}% những gì mọi người ở vai trò này thích làm và câu trả lời về tính cách của bạn {traitFit}% gần với hồ sơ điển hình của vai trò đó.",
+      "plan1": "Bắt đầu với một nhiệm vụ nhỏ, thực tế trong lĩnh vực này (3–4 giờ một tuần) và hoàn thành nhiệm vụ mà bạn có thể thể hiện. {watchOut}",
+      "plan2": "Hãy xử lý khoảng trống lớn nhất trước tiên. {gap} Yêu cầu người đã đảm nhận vai trò này đưa ra phản hồi trong 20 phút về công việc của bạn.",
+      "plan3": "Hãy gói công việc của bạn thành một nghiên cứu điển hình ngắn và đưa nó vào CV hoặc portfolio của bạn. Ứng tuyển vào 5 vai trò hoặc đảm nhận một dự án liên quan trong công việc hiện tại của bạn."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "tò mò, giàu trí tưởng tượng và cởi mở với những ý tưởng mới",
+        "low": "thực tế, có căn cứ và thích những cách đã được chứng minh",
+        "tip": "chọn một dự án phụ nhỏ ở một khu vực mới và hoàn thành nó."
+      },
+      "C": {
+        "high": "có tổ chức, đáng tin cậy và tuân theo",
+        "low": "linh hoạt và tự phát, ít bị ràng buộc bởi thói quen",
+        "tip": "sử dụng một kế hoạch hàng tuần đơn giản và theo dõi thời hạn cho đến khi việc theo dõi trở nên tự động."
+      },
+      "E": {
+        "high": "được tiếp thêm năng lượng bởi mọi người và cuộc trò chuyện",
+        "low": "thoải mái làm việc lặng lẽ và độc lập",
+        "tip": "lên tiếng một lần trong mỗi cuộc họp và đưa ra một bản cập nhật ngắn cho nhóm của bạn mỗi tuần."
+      },
+      "A": {
+        "high": "hợp tác, đồng cảm và có tinh thần đồng đội",
+        "low": "thẳng thắn, cứng rắn và sẵn sàng thách thức người khác",
+        "tip": "thực hành lắng nghe tích cực và yêu cầu đồng đội đưa ra phản hồi về cách bạn xử lý sự bất đồng."
+      },
+      "N": {
+        "high": "nhanh chóng cảm thấy áp lực và cảnh giác với rủi ro",
+        "low": "bình tĩnh và ổn định dưới áp lực",
+        "tip": "bảo vệ giấc ngủ và tập thể dục, đồng thời chia các nhiệm vụ lớn thành các bước nhỏ để kiểm soát căng thẳng."
+      }
+    }
+  }
+}

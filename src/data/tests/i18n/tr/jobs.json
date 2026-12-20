@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Gerçekçi - uygulamalı, araçlar, şeyler",
+    "I": "Araştırmacı – analiz, fikirler, problem çözme",
+    "A": "Sanatsal — yaratıcılık, tasarım, ifade",
+    "S": "Sosyal — yardım etme, öğretme, insanlar",
+    "E": "Girişimci – liderlik eden, ikna eden, satan",
+    "C": "Geleneksel — düzen, veri, süreç"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Arka Uç Geliştiricisi",
+      "work": "Ürünlere güç veren API'ler, hizmetler ve veri modelleri oluşturur.",
+      "watchOut": "Uzun tek başına hata ayıklama oturumları - ayrıntılara yönelik sürekli odaklanma ve sabır."
+    },
+    "frontend-developer": {
+      "title": "Ön Uç Geliştirici",
+      "work": "Tasarımları insanların her gün kullandığı hızlı, erişilebilir arayüzlere dönüştürür.",
+      "watchOut": "Tasarım, kod ve geri bildirim arasında sık sık içerik değişimi."
+    },
+    "data-analyst": {
+      "title": "Veri Analisti",
+      "work": "Ham sayıları net yanıtlara ve kararlar için gösterge tablolarına dönüştürür.",
+      "watchOut": "Çok sayıda veri temizleme ve paydaş sorusu; hassaslık önemlidir."
+    },
+    "data-scientist": {
+      "title": "Veri Bilimcisi / ML Mühendisi",
+      "work": "Tahmin etmek, sınıflandırmak ve açıklamak için modeller ve deneyler oluşturur.",
+      "watchOut": "Belirsiz sonuçlar ve bol miktarda matematik; belirsizliğin yanında rahatlık da gereklidir."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE Mühendisi",
+      "work": "Otomasyon, izleme ve olay düzeltmeleriyle sistemleri güvenilir tutar.",
+      "watchOut": "Çağrı üzerine baskı ve olaylara hızlı müdahale."
+    },
+    "qa-engineer": {
+      "title": "Kalite Kontrol / Test Mühendisi",
+      "work": "Kırılanları kullanıcılardan önce bulur ve kaliteyi öngörülebilir tutar.",
+      "watchOut": "Tekrarlayan kontroller — sabır ve sistematik alışkanlıklar önemlidir."
+    },
+    "product-manager": {
+      "title": "Ürün Müdürü",
+      "work": "Bundan sonra ne inşa edileceğine karar verir ve tasarım, teknoloji ve işletmeyi uyumlu hale getirir.",
+      "watchOut": "Sürekli toplantılar ve birbiriyle yarışan öncelikler; kalın bir cilde ihtiyacınız var."
+    },
+    "ux-designer": {
+      "title": "UX / UI Tasarımcısı",
+      "work": "Kullanıcı ihtiyaçlarını araştırır ve kolay görünen akışlar ve arayüzler tasarlar.",
+      "watchOut": "Öznel geri bildirim turları: Fikirleri savunmanız ve gözden geçirmeniz gerekir."
+    },
+    "tech-support": {
+      "title": "Teknik Destek / Müşteri Başarı Mühendisi",
+      "work": "Müşterilerin teknik sorunları çözmelerine ve üründen değer elde etmelerine yardımcı olur.",
+      "watchOut": "Tekrarlanan biletler ve duygusal konuşmalar; sabır çok önemlidir."
+    },
+    "security-engineer": {
+      "title": "Güvenlik Mühendisi",
+      "work": "Saldırganlardan önce zayıf noktaları bulur ve kapatır.",
+      "watchOut": "Güncel kalmalı; detaylara gösterilen özen tartışılamaz."
+    },
+    "engineering-manager": {
+      "title": "Mühendislik Müdürü",
+      "work": "Mühendislerden oluşan bir ekip oluşturur ve teslimatı sağlıklı tutar.",
+      "watchOut": "Kod yazmak için daha az zaman - birçok insan sorunu."
+    },
+    "marketing-manager": {
+      "title": "Pazarlama Müdürü",
+      "work": "Doğru kitleye ulaşıp ikna edecek kampanya ve mesajları planlar.",
+      "watchOut": "Rakamlara ulaşmak için sürekli baskı; belirsizliklere karşı esneklik ve hoşgörü önemlidir."
+    },
+    "sales-manager": {
+      "title": "Müşteri Yöneticisi / Satış Müdürü",
+      "work": "Müşterilerle ilişkiler kurar ve gelir hedeflerini karşılayan anlaşmaları kapatır.",
+      "watchOut": "Reddedilmek her haftanın bir parçasıdır; kalın bir cilde ve istikrarlı bir şekilde takip edilmeye ihtiyacınız vardır."
+    },
+    "accountant": {
+      "title": "Muhasebeci",
+      "work": "Mali kayıtları doğru tutar ve raporlar ile vergi beyannamelerini hazırlar.",
+      "watchOut": "Tekrarlanan detay çalışmaları ve zorlu teslim tarihleri; bir kaymanın düzeltilmesi zaman alır."
+    },
+    "financial-analyst": {
+      "title": "Finansal Analist",
+      "work": "Bütçelere ve yatırım kararlarına rehberlik edecek modeller ve analizler oluşturur.",
+      "watchOut": "Her sayının riski büyüktür; hatalar görülebilir ve son tarihler kısıtlıdır."
+    },
+    "teacher": {
+      "title": "Öğretmen",
+      "work": "Dersleri planlar ve öğrencilerin anlamalarına, pratik yapmalarına ve büyümelerine yardımcı olur.",
+      "watchOut": "Duygusal emek süreklidir; sabır ve net sınırlar ilerlemenizi sağlar."
+    },
+    "nurse": {
+      "title": "Kayıtlı Hemşire",
+      "work": "Hastalarla ilgilenir, durumlarını izler ve doktorlarla koordinasyon sağlar.",
+      "watchOut": "Uzun vardiyalar ve yüksek stres; fiziksel dayanıklılık ve duygusal sakinlik."
+    },
+    "doctor": {
+      "title": "Hekim",
+      "work": "Hastalar ve meslektaşlarıyla birlikte koşulları teşhis eder ve tedaviye karar verir.",
+      "watchOut": "Yıllar süren çalışma ve ölüm kalım kararları – sürekli odaklanma ve sorumluluk."
+    },
+    "lawyer": {
+      "title": "Avukat",
+      "work": "Kuralları araştırır, argümanlar oluşturur ve anlaşmazlıklarda müşterileri temsil eder.",
+      "watchOut": "Uzun saatler ve zorlu çalışma; hassasiyet ve dayanıklılık çok önemlidir."
+    },
+    "graphic-designer": {
+      "title": "Grafik Tasarımcı",
+      "work": "Bir mesajı ileten görseller, düzenler ve markalar oluşturur.",
+      "watchOut": "Müşteri geri bildirimi birçok revizyon anlamına gelebilir; kalın bir cilde ve net özetlere ihtiyacınız var."
+    },
+    "mechanical-engineer": {
+      "title": "Makine Mühendisi",
+      "work": "Makineleri, ürünleri ve üretim süreçlerini tasarlar, test eder ve iyileştirir.",
+      "watchOut": "Tasarımlar gerçek dünya testlerinden sağ çıkmalıdır; yineleme ve ayrıntı konusunda sabır."
+    },
+    "civil-engineer": {
+      "title": "İnşaat Mühendisi",
+      "work": "Yolların, köprülerin ve binaların inşasını planlar ve denetler.",
+      "watchOut": "Hem güvenlik hem de bütçeler kontrollerinize bağlıdır; titizlik ve sitenin varlığı önemlidir."
+    },
+    "social-worker": {
+      "title": "Sosyal Görevli",
+      "work": "Zorluklarla karşı karşıya kalan insanları destekler ve onları hizmetlerle buluşturur.",
+      "watchOut": "Ağır duygusal durumlar – sınırlar ve kişisel bakım isteğe bağlı değildir."
+    },
+    "operations-manager": {
+      "title": "Operasyon Müdürü",
+      "work": "Günlük süreçlerin sorunsuz çalışmasını ve ekiplerin koordineli çalışmasını sağlar.",
+      "watchOut": "Birçok ayrıntıda sürekli yangınla mücadele; sakinliğe ve önceliklendirmeye ihtiyacınız var."
+    },
+    "research-scientist": {
+      "title": "Araştırma Bilimcisi",
+      "work": "Çalışmalar tasarlar, deneyler yapar ve kanıtların gösterdiğini yayınlar.",
+      "watchOut": "Finansman ve uzun zaman çizelgeleri: Başarısızlığa rağmen ısrar, işin bir parçasıdır."
+    },
+    "hr-specialist": {
+      "title": "İK / İnsan Uzmanı",
+      "work": "İnsanları işe alır, destekler ve geliştirir ve işyeri politikalarını yönetir.",
+      "watchOut": "Çalışan ihtiyaçlarını ve şirket kurallarını dengelemek — adalet ve gizlilik önemlidir."
+    }
+  }
+}

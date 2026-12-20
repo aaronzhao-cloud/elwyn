@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Aşk Dili Testi",
+  "navTitle": "Aşk Dilleri",
+  "tagline": "En çok nasıl sevildiğinizi ve önemsendiğinizi hissettiğinizi keşfedin",
+  "metaDescription": "Çiftler ve flörtler için ücretsiz 30 soruluk aşk dili testi. Sevildiğini hissetmenin en iyi yolunu bulun ve ardından 9,90 $ karşılığında tam ilişki rehberinin kilidini açın.",
+  "resultLabel": "Sevildiğini hissetmenin en iyi yolu",
+  "resultMeta": "Altı aşk tercihinden biri",
+  "barsTitle": "Altı tercihiniz",
+  "disclaimer": "Bu rapor, yakın ilişkilerdeki tercihlerinizi anlamaya yönelik bir öz değerlendirme kılavuzudur. Bu bir teşhis ya da ilişki kararı değil.",
+  "locked": [
+    "Birincil ve ikincil aşk tercihleriniz",
+    "Sevildiğinizi hissettiren ve sizi sessizce tüketen şey nedir?",
+    "Zorlayıcı görünmeden ihtiyacınız olanı nasıl isteyebilirsiniz?",
+    "Farklı bir tarza sahip bir ortağa ne verilir?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "İnsanlar farklı şekillerde sevildiğini hissederler: Bazıları kelimelere ihtiyaç duyar, bazıları zamana, bazıları ise bulaşık konusunda yardıma ihtiyaç duyar. Bu 30 soruluk test, teşvik edici sözler ve odaklanılmış zamandan, düşünceli hediyelere, pratik yardıma, sıcak yakınlığa ve ortak büyümeye kadar altı tercihi ölçer.",
+    "Birincil aşk tarzınızı ücretsiz görün. İkincil tarzınızı, sizi neyin tükettiğini ve ihtiyacınız olanı nasıl isteyeceğinizi - ister flört ediyor ister evli olun - anlamak için 9,90 $ karşılığında tam kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Cesaretlendirici sözler – iltifatlar, takdirler ve dürüst övgüler",
+    "Odaklanmış zaman — elinizde telefon olmadan bölünmemiş dikkat",
+    "Düşünceli jetonlar - birinin hatırladığını gösteren küçük hediyeler",
+    "Uygulamalı yardım — birisi gününüzü kolaylaştırıyor",
+    "Sıcak yakınlık – sarılma, elle tutulma, fiziksel rahatlık",
+    "Paylaşılan büyüme — hedeflerinizi ve büyümenizi destekleyen bir ortak"
+  ],
+  "faq": [
+    {
+      "q": "Bu '5 Sevgi Dili' mi?",
+      "a": "Hayır. Bu, altı tercih alanı ve kendi sorularımızdan oluşan bağımsız bir testtir. Herhangi bir kitaba veya ticari markalı değerlendirmeye bağlı değildir."
+    },
+    {
+      "q": "Çiftler birlikte alabilir mi?",
+      "a": "Evet, bu onu kullanmanın en iyi yollarından biridir. Ayrı ayrı alın, ardından en iyi stillerinizi karşılaştırın ve her birinizin daha fazla neye ihtiyacı olduğu hakkında konuşun."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: en iyi aşk stiliniz ve altı puan çubuğunuz. Ücretli (bir defalık 9,90 ABD doları): ikincil tarzınızı, sizi nelerin tükettiğini, ihtiyaçlarınızı nasıl soracağınızı ve uyumluluk ipuçlarını içeren tam kılavuz."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Teşvik edici kelimeler"
+    },
+    {
+      "key": "time",
+      "name": "Odaklanmış zaman"
+    },
+    {
+      "key": "tokens",
+      "name": "Düşünceli belirteçler"
+    },
+    {
+      "key": "help",
+      "name": "Uygulamalı yardım"
+    },
+    {
+      "key": "closeness",
+      "name": "Sıcak yakınlık"
+    },
+    {
+      "key": "growth",
+      "name": "Paylaşılan büyüme"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Birisi bana benimle gurur duyduğunu söylediğinde çok önemsendiğimi hissediyorum."
+    },
+    {
+      "id": "w2",
+      "text": "Samimi bir iltifat bütün günümü güzelleştirebilir."
+    },
+    {
+      "id": "w3",
+      "text": "Sadece varsaymaya değil, 'Seni seviyorum' veya 'Seni takdir ediyorum' sözlerini duymaya ihtiyacım var."
+    },
+    {
+      "id": "w4",
+      "text": "Kırıcı sözler uzun süre aklımda kalıyor."
+    },
+    {
+      "id": "w5",
+      "text": "Birisi bana küçük bir şey için teşekkür ettiğinde, gerçekten görüldüğümü hissediyorum."
+    },
+    {
+      "id": "t1",
+      "text": "Yavaş, telefonsuz bir akşam yemeği benim için pahalı bir hediyeden daha anlamlı."
+    },
+    {
+      "id": "t2",
+      "text": "Birisi bana tüm dikkatini verdiğinde sevildiğimi hissediyorum."
+    },
+    {
+      "id": "t3",
+      "text": "Sadece ikimiz olduğumuzda birlikte vakit geçirmekten en iyi şekilde yararlanıyorum."
+    },
+    {
+      "id": "t4",
+      "text": "İptal edilen planlar bana insanların sandığından daha fazla zarar verdi."
+    },
+    {
+      "id": "t5",
+      "text": "Bir yürüyüş ve gerçek bir sohbet benim mükemmel bir akşam fikrimdir."
+    },
+    {
+      "id": "g1",
+      "text": "Birinin benim hakkımda bir şeyler hatırladığını gösteren küçük bir sürpriz çok şey ifade eder."
+    },
+    {
+      "id": "g2",
+      "text": "Anlamlı hediyeler, notlar ya da hediyelik eşyaları yıllarca saklarım."
+    },
+    {
+      "id": "g3",
+      "text": "Birisi bana bir geziden küçük bir şey getirdiğinde, ilgilenildiğimi hissediyorum."
+    },
+    {
+      "id": "g4",
+      "text": "Düşünceli bir hediye, pahalı bir hediyeden daha çok 'Seni tanıyorum' der."
+    },
+    {
+      "id": "g5",
+      "text": "Önemli bir tarihi unutmak normalde sandığımdan daha çok acı verir."
+    },
+    {
+      "id": "h1",
+      "text": "Yorgun ya da meşgul olduğumda birisi bana bir görevde yardım ettiğinde sevildiğimi hissediyorum."
+    },
+    {
+      "id": "h2",
+      "text": "Eylemler benim için kelimelerden daha önemli."
+    },
+    {
+      "id": "h3",
+      "text": "Partnerim hoşlanmadığım bir işi üstlendiğinde, ilgilenildiğimi hissediyorum."
+    },
+    {
+      "id": "h4",
+      "text": "Birisinin yardıma ihtiyacım olduğunu fark etmesi ve hemen yapması çok şey ifade ediyor."
+    },
+    {
+      "id": "h5",
+      "text": "Birisi bana sorulmadan günümü kolaylaştırdığında desteklendiğimi hissediyorum."
+    },
+    {
+      "id": "c1",
+      "text": "Birisi elimi tuttuğunda veya bana sarıldığında kendimi güvende ve sevildiğimi hissediyorum."
+    },
+    {
+      "id": "c2",
+      "text": "Fiziksel rahatlık beni kelimelerden daha hızlı sakinleştirir."
+    },
+    {
+      "id": "c3",
+      "text": "Rahatlarken veya bir şeyler izlerken sevdiğim kişiye yakın olmayı seviyorum."
+    },
+    {
+      "id": "c4",
+      "text": "Zor bir günün sonunda sıcak bir kucaklaşma benim için gerçek bir fark yaratıyor."
+    },
+    {
+      "id": "c5",
+      "text": "Birbirimize yakın oturmak, konuşmadan bile kendimi bağlı hissetmemi sağlıyor."
+    },
+    {
+      "id": "d1",
+      "text": "Birisi beni gelişmeye teşvik ettiğinde en çok sevildiğimi hissediyorum."
+    },
+    {
+      "id": "d2",
+      "text": "Hedeflerimi destekleyen ve ilerlememi kutlayan bir ortak istiyorum."
+    },
+    {
+      "id": "d3",
+      "text": "Fikirlerimi dinleyen ve yeni şeyler denemem için beni zorlayan biri bana kendimi değerli hissettiriyor."
+    },
+    {
+      "id": "d4",
+      "text": "Birisi benim için neyin önemli olduğunu öğrenmek için zaman ayırdığında önemsendiğimi hissediyorum."
+    },
+    {
+      "id": "d5",
+      "text": "En iyi ilişkiler kendimin daha iyi bir versiyonu olmama yardımcı olur."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Cesaretlendirici Kelimeler",
+      "tagline": "Bunu duyduğunuzda sevildiğinizi hissedersiniz.",
+      "summary": "İltifatlar, takdirler ve dürüst teşvikler sizi derinden etkiler. Yıllarca nazik sözleri tekrarlıyorsunuz - ve aynı zamanda incitici olanları da.",
+      "strengths": [
+        "Çabayı fark edip teşekkür edersiniz",
+        "İnsanları neşelendirmekte iyisin",
+        "Sıcak ve açık iletişim kuruyorsunuz"
+      ],
+      "growth": [
+        "Kelimeler düşündüğünüzden daha uzun süre yanınızda kalabilir",
+        "Sessizlik size onaylanmama gibi gelebilir",
+        "Sevgiyi yalnızca yüksek sesle söylenenlerle ölçmemeye çalışın"
+      ],
+      "relationships": "Partnerinize açıkça şunu söyleyin: 'Beni takdir ettiğinizi duymaya ihtiyacım var.' Onlardan spesifik olmalarını isteyin; sadece 'iyi iş' değil, neyi fark ettiklerini sorun.",
+      "tips": [
+        "Haftada belirli bir iltifat isteyin",
+        "Kelimeler sessiz olsa bile eylemlerin sevgiyi gösterdiğine dikkat edin",
+        "Bir sohbete samimi bir teşekkürle başlayın"
+      ]
+    },
+    "time": {
+      "name": "Odaklanmış Zaman",
+      "tagline": "Birisi size tüm dikkatini verdiğinde sevildiğinizi hissedersiniz.",
+      "summary": "Telefonsuz bir akşam yemeği, uzun bir yürüyüş, gerçek bir sohbet; işte kendinizi en değerli hissettiğiniz yer burasıdır. İptal edilen planlar ve yarım yamalak dinlemek insanların sandığından daha fazla acı verir.",
+      "strengths": [
+        "Tamamen insanlarla birliktesiniz",
+        "Anlamlı ortak ritüeller yaratırsınız",
+        "Sen derinden dinle"
+      ],
+      "growth": [
+        "Birisi başka yollar denediğinde bile sevilmediğinizi hissedebilirsiniz",
+        "Yoğun haftalar sizi görmezden gelinmiş hissetmenize neden olabilir",
+        "Telafi etmek için fazla program yapabilirsiniz"
+      ],
+      "relationships": "Korumalı bir zaman isteyin (haftalık bir randevu, telefonsuz bir saat) ve bunu her iki şekilde de koruyun.",
+      "tips": [
+        "Sevdiğiniz biriyle yinelenen bir saat telefonsuz görüşme ayarlayın",
+        "'Seni özledim, yakın zamanda gerçek zaman geçirebilir miyiz?' beklemek yerine",
+        "Haftada bir kez birlikte 20 dakikalık yürüyüş yapmayı deneyin"
+      ]
+    },
+    "tokens": {
+      "name": "Düşünceli Jetonlar",
+      "tagline": "Birisi sizi küçük şekillerde hatırladığında sevildiğinizi hissedersiniz.",
+      "summary": "Küçük bir sürpriz, bir not, bir geziden hatıra; mesele para değil. Sen orada olmadığında birinin seni düşündüğünün kanıtıdır.",
+      "strengths": [
+        "İnsanların nelerden hoşlandığını hatırlamakta harikasın",
+        "Küçük hareketlerle düşüncelisin",
+        "Sevdiğiniz insanlarla ilgili ayrıntıları fark edersiniz"
+      ],
+      "growth": [
+        "Unutulmuş bir tarihe çok fazla şey okuyabilirsiniz",
+        "Harcamayı önemsemekle eşitleyebilirsiniz",
+        "ima etmek yerine ne sevdiğini söylemek sorun değil"
+      ],
+      "relationships": "Partnerinize bu jestin sizin için ne anlama geldiğini söyleyin: 'Mesele fiyat değil, beni düşünmenizdir.'",
+      "tips": [
+        "Sizi mutlu eden küçük şeylerin kısa bir listesini tutun",
+        "İpuçları vermek yerine notlar veya küçük sürprizler isteyin",
+        "İnsanların size verdiği ücretsiz hediyelerin de bir listesini yapın"
+      ]
+    },
+    "help": {
+      "name": "Uygulamalı Yardım",
+      "tagline": "Birisi gününüzü kolaylaştırdığında sevildiğinizi hissedersiniz.",
+      "summary": "Çabayı fark ediyorsunuz. Birinin tabağınızdan bir işi alması, yorulduğunuzda yardım etmesi ya da sorulmadan bir şeyi tamir etmesi çiçeklerden daha anlamlıdır.",
+      "strengths": [
+        "Güvenilir ve pratiksiniz",
+        "Sevgini yaparak gösterirsin",
+        "Çabayı ve takibi takdir edersiniz"
+      ],
+      "growth": [
+        "Aksiyonu beklerken tatlı sözleri fark edemeyebilirsiniz",
+        "Yardım tek taraflıysa, hafife alındığınızı hissedebilirsiniz",
+        "Tükenmeden önce yardım isteyin"
+      ],
+      "relationships": "İsteklerinizi spesifik ve nazik bir şekilde yapın: 'Salı günleri akşam yemeğini devralabilir misiniz?' 'Asla yardım etmiyorsun'dan daha iyi çalışır.",
+      "tips": [
+        "Bu hafta somut bir görev isteyin",
+        "Gördüğünüz çaba için insanlara teşekkür edin",
+        "Tükenmeden destek istediğinizi yüksek sesle söyleyin"
+      ]
+    },
+    "closeness": {
+      "name": "Sıcak Yakınlık",
+      "tagline": "Dokunma ve fiziksel varlık yoluyla sevildiğinizi hissedersiniz.",
+      "summary": "Bir kucaklaşma, bir elin tutuşması, kanepeye yakın oturmak; fiziksel yakınlık sizi sakinleştirir ve kendinizi güvende hissetmenizi sağlar. Mesafe, küçük dozlarda bile reddedilme hissi yaratabilir.",
+      "strengths": [
+        "Doğal olarak rahatlık veriyorsun",
+        "Sevecen ve mevcutsun",
+        "Etrafınızdaki insanları sakinleştirirsiniz"
+      ],
+      "growth": [
+        "Birisi alıngan bir ruh halinde olmadığında reddedilmiş hissedebilirsiniz",
+        "Fiziksel mesafe olduğundan daha büyük hissedilebilir",
+        "Dokunma tercihleri hakkında açıkça konuşun"
+      ],
+      "relationships": "Neyi sevdiğinizi paylaşın: eve vardığınızda sarılmak, yürürken el ele tutuşmak. Ayrıca partnerinizin nasıl dokunulmaktan hoşlandığını da sorun.",
+      "tips": [
+        "Güne gerçek bir kucaklamayla başlayın",
+        "İhtiyacınız olduğunda kendinizi kötü hissetmek yerine rahatlık isteyin",
+        "Partnerinizin tercihlerini kontrol edin; dokunma her ikisine de iyi gelmelidir"
+      ]
+    },
+    "growth": {
+      "name": "Paylaşılan Büyüme",
+      "tagline": "Birisi senin en iyi halin olmanı istediğinde sevildiğini hissedersin.",
+      "summary": "Hedeflerinize yönelik destek, fikirlerinizi merak etmek ve sizinle birlikte büyüyen bir ortak; bunlar size değerli olduğunuzu hissettiren şeylerdir.",
+      "strengths": [
+        "Meraklısınız ve yeni fikirlere açıksınız",
+        "İnsanların hedeflerini destekliyorsunuz",
+        "İlişkilere ivme katıyorsunuz"
+      ],
+      "growth": [
+        "Partneriniz hırslı olmadığında kendinizi sıkışmış hissedebilirsiniz",
+        "Aşkı bir projeye dönüştürmemeye çalışın",
+        "Kendinize ve başkalarına dinlenme günleri tanıyın"
+      ],
+      "relationships": "Hedefler ve hayaller hakkında düzenli olarak konuşun ve büyük kazanımların yanı sıra küçük ilerlemeleri de kutlamaya yer açın.",
+      "tips": [
+        "Bu hafta heyecanlandığınız bir hedefi paylaşın",
+        "Bir ortağa ne için çalıştıklarını sorun",
+        "Küçük bir galibiyeti yüksek sesle kutlayın"
+      ]
+    }
+  }
+}

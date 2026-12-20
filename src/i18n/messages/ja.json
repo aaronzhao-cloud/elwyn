@@ -34,7 +34,7 @@
     "about": "について",
     "privacy": "プライバシーポリシー",
     "terms": "利用規約",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} エルウィン。無断転載を禁じます。"
   },
   "common": {
     "startFree": "無料で始める",
@@ -46,7 +46,7 @@
     "questionsLine": "{n} 件の質問 · {min} 分 · {price} の完全なレポート",
     "testsIndexQuestionsLine": "{n} 件の質問 · {min} 分 · 無料の結果 · {price} の完全なレポート",
     "questionCount": "{n} 個の質問",
-    "minutesCount": "{min} min"
+    "minutesCount": "{min} 分"
   },
   "home": {
     "heroBadge": "無料の結果 · サインアップなし",
@@ -258,8 +258,8 @@
       "strengthClose": "— この役割が通常必要とするものに近い。",
       "gapLine": "{name}: 通常、役割には {need} 程度が必要です。あなたの回答では {you} が推奨されます。ギャップを埋めるには: {tip}",
       "noGaps": "この役割が重視する特性に関して大きな盲点はありません。実際のプロジェクトでそれを証明し続けてください。",
-      "why": "{work} Your interest profile lines up {riasecFit}% with what people in this role enjoy doing, and your personality answers are {traitFit}% close to the role's typical profile.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "why": "{work} あなたの興味のプロファイルは、この役割の人々が楽しんでいることと {riasecFit}% 一致しており、あなたの性格の回答は、その役割の典型的なプロファイルに {traitFit}% 近いです。",
+      "plan1": "この分野の小さな実際のタスク (週 3 ～ 4 時間) を 1 つ始めて、見せられるものを完成させます。 {watchOut}",
       "plan2": "最初に最大のギャップに取り組みます。 {gap} すでにその役割を担っている人に、あなたの仕事についての 20 分間のフィードバックを求めます。",
       "plan3": "自分の仕事を短いケーススタディにまとめて、履歴書やポートフォリオに載せます。 5 つの役割に応募するか、現在の仕事で関連するプロジェクトを引き受けてください。"
     },

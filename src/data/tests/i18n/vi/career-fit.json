@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Kiểm tra mức độ phù hợp với nghề nghiệp",
+  "navTitle": "Sự nghiệp phù hợp",
+  "tagline": "Tìm nghề nghiệp thực sự phù hợp với bạn",
+  "metaDescription": "Bài kiểm tra mức độ phù hợp nghề nghiệp gồm 56 câu hỏi miễn phí sử dụng tính cách Big Five và sở thích của RIASEC. Xem trận đấu sự nghiệp hàng đầu của bạn miễn phí; mở khóa báo cáo đầy đủ với giá 9,90 USD.",
+  "resultLabel": "Trận đấu đỉnh cao của bạn",
+  "resultMeta": "Mã Hà Lan (lợi ích)",
+  "barsTitle": "Điểm số của bạn",
+  "disclaimer": "Báo cáo này là một công cụ tự phản ánh được xây dựng từ các câu trả lời của chính bạn. Đó không phải là một chẩn đoán tâm lý, và điểm số trận đấu không phải là lời hứa hẹn thành công trong công việc.",
+  "locked": [
+    "Top 3 trận đấu vai trò đầy đủ chi tiết",
+    "Điểm mạnh và điểm yếu của bạn cho từng vai trò",
+    "Kế hoạch hành động 90 ngày",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Bạn nên chuyển đổi công việc - hay ở lại? Bài kiểm tra mức độ phù hợp với nghề nghiệp kết hợp hồ sơ tính cách Big Five với đánh giá sở thích của RIASEC để cho biết loại công việc nào phù hợp với cách bạn thực sự muốn suy nghĩ và làm việc.",
+    "Bạn trả lời 56 câu hỏi nhanh, xem miễn phí trận đấu nghề nghiệp hàng đầu của mình và có thể mở khóa báo cáo đầy đủ với 3 vai trò hàng đầu, các khoảng trống cần đóng và kế hoạch hành động 90 ngày với giá 9,90 đô la — một lần, không cần đăng ký."
+  ],
+  "highlights": [
+    "Tính cách: cởi mở, tận tâm, hướng ngoại, dễ chịu và phản ứng cảm xúc, từ IPIP Big Five trong phạm vi công cộng",
+    "Sở thích: sáu lĩnh vực RIASEC - Thực tế, Điều tra, Nghệ thuật, Xã hội, Doanh nghiệp và Thông thường",
+    "Điểm phù hợp cho 26 vai trò trong công việc công nghệ, chăm sóc sức khỏe, giáo dục, kinh doanh, luật và sáng tạo",
+    "Mã Hà Lan (ba chữ cái) và vai trò hàng đầu của bạn được miễn phí"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là một bài kiểm tra tâm lý thực sự?",
+      "a": "Nó sử dụng IPIP Big Five trong miền công cộng và một mô hình đối sánh đơn giản lấy cảm hứng từ khung RIASEC. Nó là một công cụ tự phản ánh, không phải là một đánh giá lâm sàng hay một lời đảm bảo việc làm."
+    },
+    {
+      "q": "Phải mất bao lâu?",
+      "a": "Khoảng 8 phút. 56 câu hỏi, mỗi câu một màn hình và bạn có thể quay lại bất kỳ lúc nào."
+    },
+    {
+      "q": "Những câu hỏi tương tự có được hỏi mỗi lần không?",
+      "a": "Không. Mỗi lượt truy cập sẽ rút ra một loạt các mục về tính cách và sở thích mới, đồng thời xáo trộn thứ tự, để bài kiểm tra vẫn mới nếu bạn làm lại."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: thanh điểm, mã Hà Lan và trận đấu đỉnh cao trong sự nghiệp của bạn. Được trả ($9,90, một lần): chi tiết về 3 vai trò hàng đầu, các khoảng trống và kế hoạch 90 ngày."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết đến một liên kết báo cáo riêng tư. Việc thanh toán được xử lý bởi Creem."
+    },
+    {
+      "q": "Tôi có thể được hoàn lại tiền không?",
+      "a": "Nếu báo cáo không tải hoặc có lỗi xảy ra, hãy liên hệ với support@elwyn.app và chúng tôi sẽ khắc phục. Xem trang Điều khoản để biết chi tiết."
+    }
+  ]
+}

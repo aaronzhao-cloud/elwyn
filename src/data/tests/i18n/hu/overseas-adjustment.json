@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Tengerentúli beállítási teszt",
+  "navTitle": "Tengerentúli kiigazítás",
+  "tagline": "Nézze meg, milyen jól beilleszkedik a külföldi életbe",
+  "metaDescription": "Ingyenes, 30 kérdésből álló tengerentúli alkalmazkodási teszt diákoknak, expatoknak és új bevándorlóknak. Ellenőrizze szociális, gyakorlati és érzelmi illeszkedését, majd kapjon tanácsot 7,90 dollárért.",
+  "resultLabel": "Az Ön beállítási szintje",
+  "resultMeta": "Összetartozáson, mindennapi magabiztosságon és érzelmi egyensúlyon alapul",
+  "barsTitle": "A három pontszámod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a külföldön élő, tanuló vagy dolgozó emberek számára. Ez nem mentális egészségügyi diagnózis. Ha tartósan lemerültnek, nyugtalannak vagy bizonytalannak érzi magát, forduljon szakképzett szakemberhez vagy helyi ügyfélszolgálathoz.",
+  "locked": [
+    "Hol helyezkedsz el – és hol van a súrlódás",
+    "Mit jelent a három pontszáma a külföldi mindennapi életében?",
+    "Gyakorlati lépések a barátokért, a nyelvért és a mindennapi önbizalomért",
+    "Hogyan lehet megbirkózni a honvággyal és a magányos hetekkel",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "A külföldön élni izgalmas és kimerítő egyszerre. Ez a 30 kérdésből álló teszt a beilleszkedés három részét vizsgálja: mennyire kötődik az itteni emberekhez, mennyire vagy magabiztos a mindennapi életben, és mennyire kiegyensúlyozottak az érzelmei.",
+    "Ingyenesen kapja meg az általános beállítási szintet. Nyissa meg a teljes útmutatót 7,90 dollárért, hogy megtudja, hol van a súrlódás, és mit kell tenni ellene – akár nemzetközi diák, akár emigráns, akár új bevándorló."
+  ],
+  "highlights": [
+    "Társadalmi hovatartozás – barátok, közösség és otthon érzés az emberek között",
+    "Mindennapi bizalom – nyelv, feladatok, rendszerek és napi rutinok",
+    "Érzelmi egyensúly – hangulat, honvágy, megküzdés és remény",
+    "Általános beállítási szint a „még mindig megtalálja a lábát” a „megnyugodott”ig"
+  ],
+  "faq": [
+    {
+      "q": "Kinek szól ez a teszt?",
+      "a": "Nemzetközi diákok, munkakörben dolgozók, új bevándorlók és mindenki, aki az elmúlt néhány évben új országba költözött."
+    },
+    {
+      "q": "Normális, ha külföldön magányosnak érzi magát?",
+      "a": "Nagyon. A legtöbb embernek vannak magányos vagy frusztráló hetek, amikor külföldre költözik. Az alacsony pontszám nem kudarc – megmutatja, hogy a támogatás vagy egy új megközelítés hol segítene leginkább."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: az általános beállítási szint és a három pontsáv. Fizetett (7,90 USD, egyszer): a teljes útmutató a pontszámok jelentésével, gyakorlati lépésekkel és megküzdési tippekkel."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Társadalmi hovatartozás"
+    },
+    {
+      "key": "practical",
+      "name": "Mindennapi önbizalom"
+    },
+    {
+      "key": "emotional",
+      "name": "Érzelmi egyensúly"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Van itt legalább egy ember, akit felhívhatok, ha segítségre lenne szükségem."
+    },
+    {
+      "id": "b2",
+      "text": "Tudom, hogyan csatlakozhatok itt a társasági összejövetelekhez anélkül, hogy kihagynám magam."
+    },
+    {
+      "id": "b3",
+      "text": "Úgy érzem magam, mint egy közösség része a jelenlegi városomban."
+    },
+    {
+      "id": "b4",
+      "text": "Könnyen kezdek beszélgetést a helyiekkel."
+    },
+    {
+      "id": "b5",
+      "text": "Jól érzem magam, ha meghívok valakit egy kávéra vagy egy vacsorára."
+    },
+    {
+      "id": "b6",
+      "text": "Vannak emberek, akikkel együtt ünnepelhetem a jó hírt."
+    },
+    {
+      "id": "b7",
+      "text": "Idegennek érzem magam a társadalmi helyzetekben."
+    },
+    {
+      "id": "b8",
+      "text": "Gyakran úgy érzem magam, mint egy kívülálló, aki benéz."
+    },
+    {
+      "id": "b9",
+      "text": "Tudom, hogy hol találkozhatok olyan emberekkel, akiknek hasonló az érdeklődési köreim."
+    },
+    {
+      "id": "b10",
+      "text": "Önmagam lehetek itt az emberek között."
+    },
+    {
+      "id": "p1",
+      "text": "El tudom intézni a mindennapi teendőket itt anélkül, hogy elveszettnek érzem magam."
+    },
+    {
+      "id": "p2",
+      "text": "Megértem, hogyan működnek a helyi rendszerek – közlekedés, bank, egészségügy, lakhatás."
+    },
+    {
+      "id": "p3",
+      "text": "Magabiztosan használom a helyi nyelvet a mindennapi helyzetekben."
+    },
+    {
+      "id": "p4",
+      "text": "Ha valami elromlik – egy számla, egy találkozó, egy nyomtatvány –, tudom, kitől kell megkérdeznem, vagy hova kell mennem."
+    },
+    {
+      "id": "p5",
+      "text": "Itt vannak rendezve az alapvető rutinom: élelmiszerek, szállítás és haza."
+    },
+    {
+      "id": "p6",
+      "text": "Különösebb stressz nélkül megtalálom a szükséges információkat a helyi nyelven."
+    },
+    {
+      "id": "p7",
+      "text": "A mindennapi papírmunka miatt tehetetlennek érzem magam."
+    },
+    {
+      "id": "p8",
+      "text": "Kerülöm azokat a helyzeteket, amikor a helyi nyelvet kell beszélnem."
+    },
+    {
+      "id": "p9",
+      "text": "Tudom, hogy mely üzletek, szolgáltatások és alkalmazások működnek a legjobban a mindennapi életben."
+    },
+    {
+      "id": "p10",
+      "text": "Úgy érzem, irányítom a mindennapi életemet."
+    },
+    {
+      "id": "e1",
+      "text": "Úgy érzem, betelepültem az itteni új életembe."
+    },
+    {
+      "id": "e2",
+      "text": "Élvezhetem az itteni életemet akkor is, ha hiányzik az otthonom."
+    },
+    {
+      "id": "e3",
+      "text": "A hangulatom többnyire stabil hétről hétre."
+    },
+    {
+      "id": "e4",
+      "text": "Vannak egészséges módszereim arra, hogy megbirkózzak, ha honvágyam van."
+    },
+    {
+      "id": "e5",
+      "text": "A legtöbbször magányosnak érzem magam itt."
+    },
+    {
+      "id": "e6",
+      "text": "A régi barátaim és a családom hiánya megakadályoz abban, hogy itt építsek életet."
+    },
+    {
+      "id": "e7",
+      "text": "Gyakran aggódom, hogy soha nem fogok igazán beilleszkedni ide."
+    },
+    {
+      "id": "e8",
+      "text": "Beszélhetek valakivel, ha nehéznek érzem magam."
+    },
+    {
+      "id": "e9",
+      "text": "A legtöbb héten jól alszom és pihenek."
+    },
+    {
+      "id": "e10",
+      "text": "Reménykedek az itteni életemben."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Letelepedett",
+      "tagline": "Olyan életet építettél fel itt, amely többnyire működik.",
+      "summary": "Otthon érzed magad a napi rutinban, vannak olyan emberek, akikre számíthatsz, és a nehezebb heteket is kibírod anélkül, hogy elveszítenéd a lábad.",
+      "strengths": [
+        "Erős mindennapi rutinok és helyi know-how",
+        "Támogatási hálózat, amelyre támaszkodhat",
+        "Egészséges módszerek a honvágy leküzdésére"
+      ],
+      "growth": [
+        "Továbbra is fektessen be a barátságokba – még mindig karbantartásra van szükségük",
+        "Figyelje meg a „második merülést”, amikor az újdonság elmúlik",
+        "Adj helyet a nálad újabb embereknek"
+      ],
+      "relationships": "Jó helyen jársz arra, hogy mélyebb helyi barátságokat építs. Továbbra is mondjon igent a meghívókra, és tegye meg az első lépést is.",
+      "tips": [
+        "Tervezz be heti egy szociális tervet",
+        "Őrizzen meg egy helyi és egy otthoni hagyományt",
+        "Nézz be valakit, aki nemrég költözött ide, mint te"
+      ]
+    },
+    "moderate": {
+      "name": "Betelepülés",
+      "tagline": "Megtalálja a lábát – egyes részek könnyűnek érzik magukat, mások még mindig erőfeszítést igényelnek.",
+      "summary": "Vannak szép és nehéz napjaid. Az élet egyes részei itt már normálisnak érzik magukat, míg más területek – barátok, nyelv vagy papírmunka – még mindig munkának érzik magukat.",
+      "strengths": [
+        "Alkalmazkodsz, és folyamatosan megjelenik",
+        "Már tudod, mi a nehéz és mi az, ami működik",
+        "Érkezése óta haladást ért el"
+      ],
+      "growth": [
+        "A magányos vagy frusztráló hetek normálisak – ezek nem bizonyítékok arra, hogy kudarcot vallasz",
+        "Célozza meg azt a területet, amely a legjobban kimeríti",
+        "Ne várja meg, amíg úgy érzi, készen áll a kezét nyújtani"
+      ],
+      "relationships": "Lehet, hogy már van egy szűk kör. Próbáljon ki egy alacsony nyomású tevékenységet ebben a hónapban (egy osztály, egy hobbicsoport, egy önkéntes műszak), hogy közös érdeklődésű emberekkel találkozzon.",
+      "tips": [
+        "Válaszd ki a legalacsonyabbat a három pontszámod közül, és hajts végre egy apró lépést ezen a héten",
+        "Foglaljon le egy dolgot a naptárban, amit már nagyon vár",
+        "Mondd el otthon egy embernek, hogy valójában hogy vagy"
+      ]
+    },
+    "low": {
+      "name": "Még mindig megtalálja a lábát",
+      "tagline": "Az itteni élet most nehéznek tűnik – és ez gyakoribb, mint ahogyan azt az emberek elismerik.",
+      "summary": "A mindennapi feladatok, a barátkozás vagy a hangulatod pillanatnyilag küzdelmesnek tűnhet. Sokan külföldre költözés után jutottak el ebbe a szakaszba – ez nem jelenti azt, hogy rossz lépést tett.",
+      "strengths": [
+        "Ön őszinte a dolgok alakulását illetően",
+        "Sokat viszel egyszerre, és még mindig mész",
+        "A kis változtatások nagyobb változást hozhatnak, mint gondolnád"
+      ],
+      "growth": [
+        "Az elszigeteltség mindent rosszabbá tesz – a kapcsolat az elsődleges",
+        "Bontsa fel a nagy problémákat egy lépésre",
+        "Vegye fontolóra a szakmai vagy közösségi támogatást korán, ne csak akkor, amikor a dolgok rosszabbra fordulnak"
+      ],
+      "relationships": "Kezdje egy személlyel: egy osztálytárssal, egy kollégával, egy szomszéddal vagy egy online közösséggel a hazájában. Kezdésnek elég heti egy beszélgetés.",
+      "tips": [
+        "Válassza ki a lehető legkisebb lépést: egy üzenet, egy séta, egy találkozó",
+        "Kérjen segítséget diákszolgálattól, közösségi központtól vagy helyi segélyvonaltól",
+        "Ha tartósan alacsonynak érzi magát vagy nem biztonságos, forduljon orvoshoz vagy mentális egészségügyi szakemberhez"
+      ]
+    }
+  }
+}

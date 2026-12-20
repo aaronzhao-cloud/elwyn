@@ -9,12 +9,24 @@ import pt from './pt.json';
 import nl from './nl.json';
 import pl from './pl.json';
 import sv from './sv.json';
+import da from './da.json';
+import no from './no.json';
+import fi from './fi.json';
+import cs from './cs.json';
+import hu from './hu.json';
+import ro from './ro.json';
+import el from './el.json';
+import tr from './tr.json';
 import ja from './ja.json';
 import ko from './ko.json';
+import id from './id.json';
+import vi from './vi.json';
+import th from './th.json';
+import hi from './hi.json';
 
 export type Messages = typeof en;
 
-const MESSAGES: Record<SiteLang, Messages> = { en, de, fr, es, it, pt, nl, pl, sv, ja, ko } as unknown as Record<SiteLang, Messages>;
+const MESSAGES: Record<SiteLang, Messages> = { en, de, fr, es, it, pt, nl, pl, sv, da, no, fi, cs, hu, ro, el, tr, ja, ko, id, vi, th, hi } as unknown as Record<SiteLang, Messages>;
 
 export function getMessages(lang: SiteLang): Messages {
   return MESSAGES[lang] ?? en;

@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Oversøisk Justeringstest",
+  "navTitle": "Oversøisk justering",
+  "tagline": "Se, hvor godt du er faldet til i livet i udlandet",
+  "metaDescription": "Gratis 30 spørgsmåls oversøiske tilpasningstest for studerende, expats og nye immigranter. Tjek din sociale, praktiske og følelsesmæssige pasform, og lås op for råd for $7,90.",
+  "resultLabel": "Dit tilpasningsniveau",
+  "resultMeta": "Baseret på tilhørsforhold, hverdagssikkerhed og følelsesmæssig balance",
+  "barsTitle": "Dine tre scoringer",
+  "disclaimer": "Denne rapport er en selvrefleksionsguide til personer, der bor, studerer eller arbejder i udlandet. It is not a mental health diagnosis. Hvis du føler dig vedvarende lav, angst eller utryg, bedes du kontakte en kvalificeret professionel eller lokal supporttjeneste.",
+  "locked": [
+    "Hvor du sætter dig til rette - og hvor gnidningen er",
+    "Hvad dine tre scoringer betyder for din dagligdag i udlandet",
+    "Praktiske trin for venner, sprog og hverdagssikkerhed",
+    "Hvordan man takler hjemve og ensomme uger",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "At bo i udlandet er spændende og udmattende på samme tid. Denne test med 30 spørgsmål ser på tre dele af at finde sig til rette: hvor forbundet du føler dig til folk her, hvor sikker du er i hverdagen, og hvor afbalancerede dine følelser er.",
+    "Du får dit overordnede tilpasningsniveau gratis. Lås op for den fulde guide for $7,90 for at se, hvor friktionen er, og hvad du skal gøre ved det - uanset om du er international studerende, udstationeret eller ny immigrant."
+  ],
+  "highlights": [
+    "Socialt tilhørsforhold — venner, fællesskab og at føle sig hjemme med mennesker",
+    "Hverdagens selvtillid — sprog, ærinder, systemer og daglige rutiner",
+    "Følelsesmæssig balance - humør, hjemve, mestring og håb",
+    "Et overordnet tilpasningsniveau fra 'stadig at finde dine fødder' til 'afgjort'"
+  ],
+  "faq": [
+    {
+      "q": "Hvem er denne test til?",
+      "a": "Internationale studerende, folk på arbejdsopgaver, nye immigranter og alle, der er flyttet til et nyt land inden for de sidste par år."
+    },
+    {
+      "q": "Er det normalt at føle sig ensom i udlandet?",
+      "a": "Meget. De fleste mennesker har ensomme eller frustrerende uger, når de flytter til udlandet. En lav score er ikke en fiasko - den viser, hvor støtte eller en ny tilgang ville hjælpe mest."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: dit overordnede tilpasningsniveau og dine tre scorebjælker. Betalt ($7,90, én gang): den fulde guide med, hvad dine score betyder, praktiske trin og håndteringstip."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Socialt tilhørsforhold"
+    },
+    {
+      "key": "practical",
+      "name": "Hverdagstillid"
+    },
+    {
+      "key": "emotional",
+      "name": "Følelsesmæssig balance"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Jeg har mindst én person her, jeg kunne ringe til, hvis jeg havde brug for hjælp."
+    },
+    {
+      "id": "b2",
+      "text": "Jeg ved, hvordan man deltager i sociale sammenkomster her uden at føle mig malplaceret."
+    },
+    {
+      "id": "b3",
+      "text": "Jeg føler mig som en del af et fællesskab i min nuværende by."
+    },
+    {
+      "id": "b4",
+      "text": "Jeg synes, det er nemt at starte samtaler med lokalbefolkningen."
+    },
+    {
+      "id": "b5",
+      "text": "Jeg føler mig tryg ved at invitere nogen ud til en kop kaffe eller et måltid."
+    },
+    {
+      "id": "b6",
+      "text": "Jeg har folk, jeg kan fejre gode nyheder med."
+    },
+    {
+      "id": "b7",
+      "text": "Jeg føler mig malplaceret i sociale situationer her."
+    },
+    {
+      "id": "b8",
+      "text": "Jeg føler mig ofte som en outsider, der kigger ind."
+    },
+    {
+      "id": "b9",
+      "text": "Jeg ved, hvor jeg kan møde mennesker, der deler mine interesser her."
+    },
+    {
+      "id": "b10",
+      "text": "Jeg kan være mig selv omkring mennesker her."
+    },
+    {
+      "id": "p1",
+      "text": "Jeg kan klare hverdagens ærinder her uden at føle mig fortabt."
+    },
+    {
+      "id": "p2",
+      "text": "Jeg forstår, hvordan lokale systemer fungerer - transport, bank, sundhedspleje, boliger."
+    },
+    {
+      "id": "p3",
+      "text": "Jeg føler mig sikker på at bruge det lokale sprog i daglige situationer."
+    },
+    {
+      "id": "p4",
+      "text": "Når noget går galt - en regning, en aftale, en formular - ved jeg, hvem jeg skal spørge, eller hvor jeg skal henvende mig."
+    },
+    {
+      "id": "p5",
+      "text": "Jeg har min grundlæggende rutine her sorteret: dagligvarer, transport og hjem."
+    },
+    {
+      "id": "p6",
+      "text": "Jeg kan finde den information, jeg har brug for, på det lokale sprog uden meget stress."
+    },
+    {
+      "id": "p7",
+      "text": "Daglig papirarbejde her får mig til at føle mig hjælpeløs."
+    },
+    {
+      "id": "p8",
+      "text": "Jeg undgår situationer, hvor jeg skal tale det lokale sprog."
+    },
+    {
+      "id": "p9",
+      "text": "Jeg ved, hvilke butikker, tjenester og apps der fungerer bedst i hverdagen her."
+    },
+    {
+      "id": "p10",
+      "text": "Jeg føler, at jeg har kontrol over min hverdag her."
+    },
+    {
+      "id": "e1",
+      "text": "Jeg føler mig godt tilpas i mit nye liv her."
+    },
+    {
+      "id": "e2",
+      "text": "Jeg kan nyde mit liv her, selv når jeg savner hjem."
+    },
+    {
+      "id": "e3",
+      "text": "Mit humør er for det meste stabilt fra uge til uge."
+    },
+    {
+      "id": "e4",
+      "text": "Jeg har sunde måder at klare mig på, når jeg har hjemve."
+    },
+    {
+      "id": "e5",
+      "text": "Jeg føler mig ensom det meste af tiden her."
+    },
+    {
+      "id": "e6",
+      "text": "Savnet af mine gamle venner og familie forhindrer mig i at bygge et liv her."
+    },
+    {
+      "id": "e7",
+      "text": "Jeg er ofte bekymret for, at jeg aldrig rigtig vil passe ind her."
+    },
+    {
+      "id": "e8",
+      "text": "Jeg kan tale med nogen, når tingene føles hårde."
+    },
+    {
+      "id": "e9",
+      "text": "Jeg sover og hviler mig godt de fleste uger."
+    },
+    {
+      "id": "e10",
+      "text": "Jeg føler mig håbefuld om mit liv her."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Afgjort",
+      "tagline": "Du har bygget et liv her, der for det meste fungerer.",
+      "summary": "Du føler dig hjemme i din daglige rutine, du har mennesker, du kan regne med, og du kan klare de hårdere uger uden at miste fodfæstet.",
+      "strengths": [
+        "Stærke hverdagsrutiner og lokal knowhow",
+        "Et supportnetværk, du kan læne dig op ad",
+        "Sunde måder at klare hjemve på"
+      ],
+      "growth": [
+        "Fortsæt med at investere i venskaber - de har stadig brug for vedligeholdelse",
+        "Hold øje med det 'andet dyk', når det nye forsvinder",
+        "Giv plads til folk, der er nyere end dig"
+      ],
+      "relationships": "Du er et godt sted at opbygge dybere lokale venskaber. Bliv ved med at sige ja til invitationer og tag også det første skridt.",
+      "tips": [
+        "Planlæg en socialplan om ugen",
+        "Hold én lokal tradition og én hjemmefra",
+        "Tjek ind på en person, der er flyttet hertil for nylig end dig"
+      ]
+    },
+    "moderate": {
+      "name": "Sætter sig ind",
+      "tagline": "Du er ved at finde dine fødder - nogle dele føles nemme, andre kræver stadig en indsats.",
+      "summary": "Du har gode dage og hårde dage. Dele af livet her føles allerede normalt, mens andre områder - venner, sprog eller papirarbejde - stadig føles som arbejde.",
+      "strengths": [
+        "Du tilpasser dig og bliver ved med at dukke op",
+        "Du ved allerede, hvad der er svært, og hvad der virker",
+        "Du har gjort fremskridt, siden du ankom"
+      ],
+      "growth": [
+        "Ensomme eller frustrerende uger er normale - de er ikke et bevis på, at du fejler",
+        "Målret mod det ene område, der dræner dig mest",
+        "Vent ikke, indtil du føler dig klar til at række ud"
+      ],
+      "relationships": "Du har måske allerede en lille cirkel. Prøv en lavtryksaktivitet i denne måned (en klasse, en hobbygruppe, et frivilligt arbejde) for at møde mennesker med fælles interesser.",
+      "tips": [
+        "Vælg den laveste af dine tre scores, og tag en lille handling i denne uge",
+        "Book en ting du ser frem til i kalenderen",
+        "Fortæl én person derhjemme, hvordan du egentlig har det"
+      ]
+    },
+    "low": {
+      "name": "Finder stadig dine fødder",
+      "tagline": "Livet her føles hårdt lige nu - og det er mere almindeligt, end folk indrømmer.",
+      "summary": "Daglige opgaver, at få venner eller dit humør kan føles som en kamp i øjeblikket. Mange mennesker rammer dette stadie efter at have flyttet til udlandet - det betyder ikke, at du har taget det forkerte skridt.",
+      "strengths": [
+        "Du er ærlig omkring, hvordan det går",
+        "Du bærer meget på én gang og går stadig",
+        "Små ændringer kan gøre en større forskel, end du tror"
+      ],
+      "growth": [
+        "Isolation får alt til at føles værre - forbindelse er første prioritet",
+        "Bryd store problemer op i et lille skridt ad gangen",
+        "Overvej professionel støtte eller støtte fra lokalsamfundet tidligt, ikke kun når tingene bliver værre"
+      ],
+      "relationships": "Start med én person: en klassekammerat, en kollega, en nabo eller et online-fællesskab fra dit hjemland. En samtale om ugen er nok til at begynde.",
+      "tips": [
+        "Vælg det mindst mulige trin: én besked, én gåtur, én aftale",
+        "Spørg om hjælp fra et studietilbud, et medborgerhus eller en lokal hjælpelinje",
+        "Hvis du føler dig vedvarende lav eller utryg, skal du kontakte en læge eller en mental sundhedsprofessionel"
+      ]
+    }
+  }
+}

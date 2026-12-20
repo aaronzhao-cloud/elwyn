@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Test av vedleggsstil",
+  "navTitle": "Vedleggsstil",
+  "tagline": "Forstå hvordan du knytter bånd i nære relasjoner",
+  "metaDescription": "Gratis 30-spørsmåls vedleggsstiltest for par, dating og vennskap. Se ditt sikre, engstelige, unnvikende eller fryktelige mønster, og lås opp hele guiden for $6,99.",
+  "resultLabel": "Din tilknytningsstil",
+  "resultMeta": "Basert på nærhetsangst og unngåelse",
+  "barsTitle": "Dine to scoringer",
+  "disclaimer": "Denne rapporten er en selvrefleksjonsguide, ikke en diagnose eller en erstatning for terapi. Hvis et forhold føles utrygt eller du føler deg overveldet, ta kontakt med en kvalifisert profesjonell.",
+  "locked": [
+    "Hvordan tilknytningsstilen din ser ut i hverdagsøyeblikk",
+    "Hva du gjør når nærhet eller avstand føles vanskelig",
+    "Hvordan du viser deg i dating, par og nære vennskap",
+    "Praktiske trinn for å føle deg tryggere",
+    "En ren PDF du kan beholde"
+  ],
+  "intro": [
+    "Hvordan du kobler deg til folk nær deg former mye: hvordan du reagerer på et sent svar, hvor raskt du stoler på, og hva du gjør når et forhold blir vanskelig. Denne testen med 30 spørsmål måler to ting: hvor mye du bekymrer deg for nærhet og hvor mye du unngår å lene deg på andre.",
+    "Sammen plasserer de to poengsummene deg i ett av fire tilknytningsmønstre - trygg, engstelig, unnvikende eller redd. Se mønsteret ditt gratis, og lås opp hele guiden for $6,99."
+  ],
+  "highlights": [
+    "Tilknytningsangst: hvor mye du bekymrer deg for å miste nærhet og godkjenning",
+    "Unngåelse av tilknytning: hvor mye du synes det er vanskelig å være avhengig av andre",
+    "Din stil: Trygg, engstelig, unnvikende eller redd-unngående",
+    "Hvordan de to poengsummene dine kombineres for å forme hverdagens nære relasjoner"
+  ],
+  "faq": [
+    {
+      "q": "Passer dette for par?",
+      "a": "Ja. Den er skrevet for nære relasjoner generelt - dating, langsiktige par og nære vennskap. Du kan ta det alene; å sammenligne resultater med en partner er valgfritt."
+    },
+    {
+      "q": "Er dette en klinisk test eller diagnose?",
+      "a": "Nei. Den er inspirert av tilknytningsforskning og skrevet for hverdagslig selvrefleksjon. Det diagnostiserer ikke noe og er ikke en erstatning for en terapeut."
+    },
+    {
+      "q": "Kan vedleggsstilen min endres?",
+      "a": "Ja. Tilknytningsmønstre læres og kan endres med nye erfaringer, relasjoner og innsats – resultatet ditt er et øyeblikksbilde av nå, ikke en livstidsdom."
+    },
+    {
+      "q": "Hva er gratis og hva betales?",
+      "a": "Gratis: din vedleggsstil og dine to poengstreker. Betalt ($6,99, én gang): den fullstendige guiden med mønstre, relasjonspåvirkning og praktiske trinn."
+    },
+    {
+      "q": "Trenger jeg en konto eller e-post?",
+      "a": "Ingen konto nødvendig. Svarene dine er knyttet til en privat rapportlenke, og betalingen håndteres av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Nærhetsangst"
+    },
+    {
+      "key": "avoidance",
+      "name": "Unngåelse av nærhet"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Jeg bekymrer meg for at folk jeg bryr meg om ikke bryr seg like mye om meg som jeg bryr meg om dem."
+    },
+    {
+      "id": "a2",
+      "text": "Jeg trenger ofte forsikring om at min partner eller nære venner fortsatt vil ha meg rundt."
+    },
+    {
+      "id": "a3",
+      "text": "Jeg blir engstelig når noen jeg elsker bruker lang tid på å svare."
+    },
+    {
+      "id": "a4",
+      "text": "Noen ganger frykter jeg at de som står meg nær skal dra."
+    },
+    {
+      "id": "a5",
+      "text": "Jeg merker små endringer i noens tonefall og bekymrer meg for at noe er galt."
+    },
+    {
+      "id": "a6",
+      "text": "Når planene endres på kort varsel, bekymrer jeg meg for at den andre personen unngår meg."
+    },
+    {
+      "id": "a7",
+      "text": "Jeg synes det er vanskelig å roe meg ned etter en uenighet med noen nære."
+    },
+    {
+      "id": "a8",
+      "text": "Jeg tenker på måter å hindre folk i å miste interessen for meg."
+    },
+    {
+      "id": "a9",
+      "text": "Jeg kan føle meg spesielt trengende når jeg er under stress."
+    },
+    {
+      "id": "a10",
+      "text": "Jeg bekymrer meg for at jeg er for mye for folk å håndtere."
+    },
+    {
+      "id": "a11",
+      "text": "Jeg bekymrer meg sjelden for om folk i nærheten av meg virkelig bryr seg."
+    },
+    {
+      "id": "a12",
+      "text": "Når noen er stille, antar jeg vanligvis at de bare er opptatt."
+    },
+    {
+      "id": "a13",
+      "text": "Jeg holder meg rolig når jeg må vente en stund på at en venn eller partner skal svare."
+    },
+    {
+      "id": "a14",
+      "text": "Jeg trenger hyppige tegn på hengivenhet for å føle meg trygg."
+    },
+    {
+      "id": "a15",
+      "text": "Noen ganger tester jeg om noen fortsatt bryr seg ved å trekke meg eller be om bevis."
+    },
+    {
+      "id": "v1",
+      "text": "Jeg foretrekker å ikke være avhengig av noen, selv ikke folk jeg elsker."
+    },
+    {
+      "id": "v2",
+      "text": "Når ting kommer for nærme, føler jeg trangen til å trekke meg tilbake."
+    },
+    {
+      "id": "v3",
+      "text": "Det er vanskelig for meg å snakke om følelsene mine med folk nær meg."
+    },
+    {
+      "id": "v4",
+      "text": "Jeg liker å holde mine personlige saker for meg selv."
+    },
+    {
+      "id": "v5",
+      "text": "Hvis noen ber om mer nærhet enn jeg ønsker, føler jeg meg ukomfortabel."
+    },
+    {
+      "id": "v6",
+      "text": "Jeg vil heller takle problemer alene enn å støtte meg på noen andre."
+    },
+    {
+      "id": "v7",
+      "text": "Jeg unngår å være den første som sier «jeg savner deg» eller «jeg trenger deg»."
+    },
+    {
+      "id": "v8",
+      "text": "Jeg føler meg urolig når et forhold blir for alvorlig for raskt."
+    },
+    {
+      "id": "v9",
+      "text": "Når jeg er såret, trekker jeg meg unna i stedet for å snakke gjennom det."
+    },
+    {
+      "id": "v10",
+      "text": "Jeg holder folk på en armlengdes avstand så jeg ikke blir skadet."
+    },
+    {
+      "id": "v11",
+      "text": "Jeg synes det er lett å stole på folk som står meg nær."
+    },
+    {
+      "id": "v12",
+      "text": "Jeg er komfortabel med å dele bekymringene mine med en partner eller nær venn."
+    },
+    {
+      "id": "v13",
+      "text": "Når jeg trenger støtte, når jeg ut uten mye å nøle."
+    },
+    {
+      "id": "v14",
+      "text": "Jeg har gått tilbake fra forhold som trengte mer følelsesmessig nærhet."
+    },
+    {
+      "id": "v15",
+      "text": "Jeg føler meg trygg på å være åpen om hvordan jeg har det med menneskene jeg elsker."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Sikker",
+      "tagline": "Behagelig med nærhet og med plass.",
+      "summary": "Du finner det ganske lett å stole på folk og spørre om det du trenger. Du kan være nær uten å miste deg selv og tilbringe tid fra hverandre uten å bekymre deg for at forholdet forsvinner.",
+      "strengths": [
+        "Du kommuniserer behov direkte i stedet for å hinte",
+        "Du kan håndtere uenighet uten å få panikk eller slå av",
+        "Du gir og aksepterer støtte uten å holde poeng"
+      ],
+      "growth": [
+        "Ikke anta at alle finner nærhet like lett som deg",
+        "Se etter overgivelse til partnere som ikke er klare til å møte deg halvveis",
+        "Fortsett å sjekke inn - sikkert betyr ikke at ingenting trenger arbeid"
+      ],
+      "relationships": "Du bygger tillit gjennom konsistens og reparerer raskt etter konflikt. Du er ofte det rolige ankeret i et forhold.",
+      "tips": [
+        "Spør partneren din hva som får dem til å føle seg trygge i stedet for å gjette",
+        "Nevn ett lite behov denne uken før det blir en større klage",
+        "Hold dine egne vennskap og interesser i live ved siden av forholdet ditt"
+      ]
+    },
+    "anxious": {
+      "name": "Engstelig",
+      "tagline": "Du bryr deg dypt og bekymrer deg for å miste nærhet.",
+      "summary": "Du kjenner ting sterkt i nære relasjoner og merker små forskyvninger raskt. Når noen trekker seg unna eller blir stille, fyller sinnet ditt gapet med bekymring – og du kan nå ut mer, be om forsikring eller føle deg vanskelig å roe ned.",
+      "strengths": [
+        "Dypt investert og oppmerksom på forholdet",
+        "Raskt å legge merke til når noe er av",
+        "Sjenerøs med hengivenhet og innsats"
+      ],
+      "growth": [
+        "Små stillheter er ikke alltid et varseltegn",
+        "Å søke trygghet kan skyve folk vekk hvis det blir en test",
+        "Din verdi avgjøres ikke av andres humør"
+      ],
+      "relationships": "Du vil føle deg utvalgt, og du stiller opp for fullt når du gjør det. Klar, regelmessig kommunikasjon om behov hjelper deg med å avgjøre mye mer enn hint eller tester.",
+      "tips": [
+        "Før du reagerer på et tregt svar, vent 20 minutter og gjør noe som tar oppmerksomheten din",
+        "Spør direkte om det du trenger ('En rask tekst hjelper meg å ordne seg') i stedet for å teste",
+        "Når du føler trangen til å trekke deg tilbake eller jage, skriv ned følelsen først"
+      ]
+    },
+    "avoidant": {
+      "name": "Unngående",
+      "tagline": "Du verdsetter uavhengighet og holder følelsene tett til brystet.",
+      "summary": "Du er vant til å håndtere ting alene og føler deg mest komfortabel når du har plass til å puste. Når et forhold ber om mer nærhet eller følelser, er instinktet ditt å gå tilbake i stedet for å lene seg inn.",
+      "strengths": [
+        "Rolig og dyktig under press",
+        "Respekt for andre menneskers uavhengighet",
+        "Løser problemer uten å skape dramatikk"
+      ],
+      "growth": [
+        "Å trekke seg unna kan se ut som om du ikke bryr deg",
+        "Å uttrykke følelser er en ferdighet - det blir lettere med trening",
+        "Uavhengighet er ikke det samme som å aldri trenge noen"
+      ],
+      "relationships": "Du viser omsorg gjennom pålitelighet og praktisk hjelp. Å slippe folk inn litt - starter med små følelser - bygger den nærheten du kanskje stille ønsker.",
+      "tips": [
+        "Del en ærlig følelse om dagen med noen du stoler på",
+        "Når du vil ha plass, si \"Jeg trenger en time, jeg er ikke opprørt\" i stedet for bare å stille",
+        "Legg merke til trangen til å trekke seg tilbake og bli i rommet i ett ekstra minutt"
+      ]
+    },
+    "fearful": {
+      "name": "Fryktelig-unngående",
+      "tagline": "Du ønsker nærhet og føler trang til å beskytte deg selv samtidig.",
+      "summary": "Du ønsker dyp forbindelse, men når den nærmer seg, føler du en sterk dragning for å beskytte deg selv. Det kan se ut som å komme inn og deretter gå tilbake – å ønske trygghet og så finne det vanskelig å stole på den.",
+      "strengths": [
+        "Dypt omsorgsfull og følsom overfor andre",
+        "Sterk bevissthet om at noe føles av",
+        "I stand til reell vekst når du føler deg trygg"
+      ],
+      "growth": [
+        "Push-pull kan være forvirrende for deg og menneskene nær deg",
+        "Rask tillit etterfulgt av plutselig avstand er verdt å bremse ned",
+        "Gamle såre kan snakke høyere enn det nåværende øyeblikket"
+      ],
+      "relationships": "Du klarer deg best med tålmodige, forutsigbare mennesker og klare avtaler. Å snakke om push-pull-mønsteret ditt høyt tar kraften ned et hakk.",
+      "tips": [
+        "Fortell noen du stoler på: «Noen ganger trekker jeg meg unna når jeg faktisk vil være nær»",
+        "Når du føler trang til å trekke deg, si ifra og avtal tid for innsjekking",
+        "Få støtte fra en terapeut eller rådgiver hvis gamle erfaringer stadig gjentar seg"
+      ]
+    }
+  }
+}

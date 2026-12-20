@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "Kiểm tra 16 loại tính cách",
+  "navTitle": "16 loại",
+  "tagline": "Tìm hồ sơ tính cách 16 loại của bạn",
+  "metaDescription": "Bài kiểm tra 16 loại tính cách miễn phí: 32 câu nhanh sẽ cho bạn một loại gồm bốn chữ cái. Khám phá những điểm mạnh, sự nghiệp và hiểu biết sâu sắc về mối quan hệ với giá 9,90 đô la.",
+  "resultLabel": "Kiểu của bạn",
+  "resultMeta": "Mã 16 loại",
+  "barsTitle": "Điểm ưu tiên của bạn",
+  "disclaimer": "Báo cáo này là một công cụ tự phản ánh. Các loại tính cách là một bức ảnh chụp nhanh về sở thích của bạn, không phải là chẩn đoán hay giới hạn về những gì bạn có thể làm.",
+  "locked": [
+    "Hồ sơ đầy đủ của bạn: điểm mạnh và điểm mù",
+    "Phong cách làm việc và định hướng nghề nghiệp phù hợp",
+    "Cách bạn thể hiện trong các mối quan hệ",
+    "Lời khuyên tăng trưởng thực tế",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Bài kiểm tra 16 loại tính cách xem xét bốn cặp sở thích hàng ngày - cách bạn nạp lại năng lượng, tiếp nhận thông tin, đưa ra quyết định và tổ chức cuộc sống của mình. Trả lời 32 câu ngắn và nhận được một loại gồm bốn chữ cái mà bạn có thể sử dụng để hiểu thói quen và phong cách làm việc của mình.",
+    "Loại của bạn là miễn phí. Mở khóa báo cáo đầy đủ với giá 9,90 USD để biết điểm mạnh, điểm mù, phong cách làm việc, mối quan hệ và các bước thực tế tiếp theo của bạn."
+  ],
+  "highlights": [
+    "Hướng ngoại và hướng nội - nơi bạn lấy được năng lượng của mình",
+    "Cảm giác và Trực giác - cách bạn tiếp nhận thông tin",
+    "Suy nghĩ và Cảm giác - cách bạn đưa ra quyết định",
+    "Đánh giá và Nhận thức - cách bạn lên kế hoạch cho ngày của mình"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là bài kiểm tra MBTI chính thức không?",
+      "a": "Không. Đây là bài kiểm tra 16 loại độc lập được lấy cảm hứng từ bốn cặp sở thích giống nhau. Các câu hỏi là của riêng chúng tôi và trang web này không liên kết với bất kỳ đánh giá đã đăng ký nhãn hiệu nào."
+    },
+    {
+      "q": "Loại của tôi được tính như thế nào?",
+      "a": "Mỗi tuyên bố được tính theo thang điểm đồng ý năm điểm. Đối với mỗi cặp trong số bốn cặp, bên có điểm cao hơn sẽ có một chữ cái - ví dụ E hoặc I - và bốn chữ cái đó tạo thành loại của bạn."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: loại gồm bốn chữ cái của bạn và tên của nó. Được trả ($9,90, một lần): hồ sơ đầy đủ với các điểm mạnh, điểm mù, phong cách làm việc, các mối quan hệ và lời khuyên."
+    },
+    {
+      "q": "Loại của tôi có thể thay đổi?",
+      "a": "Điểm ưa thích thường thay đổi một chút tùy theo tâm trạng, độ tuổi và hoàn cảnh. Hãy coi loại của bạn như một ảnh chụp nhanh hữu ích chứ không phải một hộp cố định."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "hướng ngoại"
+    },
+    {
+      "key": "I",
+      "name": "hướng nội"
+    },
+    {
+      "key": "S",
+      "name": "Cảm biến"
+    },
+    {
+      "key": "N",
+      "name": "Trực giác"
+    },
+    {
+      "key": "T",
+      "name": "suy nghĩ"
+    },
+    {
+      "key": "F",
+      "name": "cảm giác"
+    },
+    {
+      "key": "J",
+      "name": "Đánh giá"
+    },
+    {
+      "key": "P",
+      "name": "Nhận thức"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Tôi cảm thấy tràn đầy năng lượng sau khi dành thời gian với một nhóm người."
+    },
+    {
+      "id": "e2",
+      "text": "Tôi bắt đầu cuộc trò chuyện với người lạ mà không hề do dự."
+    },
+    {
+      "id": "e3",
+      "text": "Trong các cuộc họp, tôi thường là người phát biểu đầu tiên."
+    },
+    {
+      "id": "e4",
+      "text": "Tôi thích trở thành trung tâm của sự chú ý tại một bữa tiệc hoặc sự kiện."
+    },
+    {
+      "id": "e5",
+      "text": "Việc giao tiếp xã hội trong thời gian dài khiến tôi kiệt sức hơn là tiếp thêm sinh lực cho tôi."
+    },
+    {
+      "id": "i1",
+      "text": "Tôi thích suy nghĩ mọi việc một cách lặng lẽ trước khi chia sẻ chúng."
+    },
+    {
+      "id": "i2",
+      "text": "Tôi thích những cuộc trò chuyện riêng tư hơn là những cuộc tụ tập nhóm lớn."
+    },
+    {
+      "id": "i3",
+      "text": "Tôi cần nhiều thời gian ở một mình để nạp lại năng lượng sau một ngày bận rộn."
+    },
+    {
+      "id": "i4",
+      "text": "Tôi thường nhớ lại những cuộc trò chuyện trong đầu sau khi chúng diễn ra."
+    },
+    {
+      "id": "i5",
+      "text": "Tôi nhanh chóng cảm thấy buồn chán khi không ở cạnh người khác."
+    },
+    {
+      "id": "s1",
+      "text": "Tôi tin vào sự thật và kinh nghiệm thực tế hơn là lý thuyết."
+    },
+    {
+      "id": "s2",
+      "text": "Tôi nhận thấy những chi tiết nhỏ xung quanh mình mà người khác bỏ sót."
+    },
+    {
+      "id": "s3",
+      "text": "Tôi thích các phương pháp thực tế đã được chứng minh hơn là thử nghiệm."
+    },
+    {
+      "id": "s4",
+      "text": "Tôi thích hướng dẫn rõ ràng, từng bước."
+    },
+    {
+      "id": "s5",
+      "text": "Tôi thường bị lạc trong những ý tưởng trừu tượng chưa có công dụng rõ ràng."
+    },
+    {
+      "id": "n1",
+      "text": "Tôi thường nghĩ về việc mọi thứ có thể sẽ khác như thế nào trong tương lai."
+    },
+    {
+      "id": "n2",
+      "text": "Tôi thích thảo luận về những ý tưởng và khả năng trừu tượng."
+    },
+    {
+      "id": "n3",
+      "text": "Tôi nhanh chóng nhìn thấy các khuôn mẫu và mối liên hệ giữa những thứ không liên quan."
+    },
+    {
+      "id": "n4",
+      "text": "Tôi cảm thấy nhàm chán với thói quen thường ngày và tìm kiếm những cách mới để làm việc."
+    },
+    {
+      "id": "n5",
+      "text": "Tôi thích tập trung vào những gì đang xảy ra hơn là những gì có thể xảy ra."
+    },
+    {
+      "id": "t1",
+      "text": "Tôi đưa ra quyết định dựa trên logic nhiều hơn là cảm xúc."
+    },
+    {
+      "id": "t2",
+      "text": "Khi ai đó không đồng ý với tôi, tôi tập trung vào sự thật chứ không phải giữ tâm trạng dễ chịu."
+    },
+    {
+      "id": "t3",
+      "text": "Tôi có thể đưa ra những phản hồi quan trọng mà không gặp nhiều khó chịu."
+    },
+    {
+      "id": "t4",
+      "text": "Tôi coi trọng sự công bằng hơn là sự hòa hợp khi phải lựa chọn."
+    },
+    {
+      "id": "t5",
+      "text": "Tôi thường đặt mình vào vị trí của người khác trước khi đưa ra quyết định."
+    },
+    {
+      "id": "f1",
+      "text": "Tôi nhanh chóng nhận thấy khi có người trong phòng cảm thấy không thoải mái."
+    },
+    {
+      "id": "f2",
+      "text": "Tôi cân nhắc xem một quyết định sẽ ảnh hưởng đến mọi người như thế nào trước khi cân nhắc các con số."
+    },
+    {
+      "id": "f3",
+      "text": "Tôi khó chịu khi mọi người tranh cãi, ngay cả khi tôi không liên quan."
+    },
+    {
+      "id": "f4",
+      "text": "Tôi thường khen ngợi người khác và cố gắng giữ không khí ấm áp."
+    },
+    {
+      "id": "f5",
+      "text": "Tôi có thể đưa ra quyết định ngay cả khi điều đó làm những người tôi quan tâm khó chịu."
+    },
+    {
+      "id": "j1",
+      "text": "Tôi muốn có một kế hoạch trước khi bắt đầu một nhiệm vụ."
+    },
+    {
+      "id": "j2",
+      "text": "Tôi cảm thấy bất an khi mọi chuyện bị bỏ ngỏ cho đến phút cuối cùng."
+    },
+    {
+      "id": "j3",
+      "text": "Tôi lập danh sách việc cần làm và chủ yếu làm theo chúng."
+    },
+    {
+      "id": "j4",
+      "text": "Tôi hoàn thành nhiệm vụ trước thời hạn nên không có gì khiến tôi phải bận tâm."
+    },
+    {
+      "id": "j5",
+      "text": "Tôi thích để ngỏ các lựa chọn của mình và quyết định sau."
+    },
+    {
+      "id": "p1",
+      "text": "Tôi thích thích nghi khi tôi đi hơn là tuân theo một kế hoạch cố định."
+    },
+    {
+      "id": "p2",
+      "text": "Tôi làm một số công việc tốt nhất của mình khi gần đến thời hạn."
+    },
+    {
+      "id": "p3",
+      "text": "Tôi thích thay đổi kế hoạch vào phút cuối."
+    },
+    {
+      "id": "p4",
+      "text": "Tôi cảm thấy căng thẳng khi mọi thứ đều được lên kế hoạch từ trước."
+    },
+    {
+      "id": "p5",
+      "text": "Tôi giữ không gian làm việc của mình linh hoạt hơn là sắp xếp gọn gàng."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Người tổ chức ổn định",
+      "tagline": "Đáng tin cậy, có phương pháp và đáng tin cậy một cách thầm lặng.",
+      "summary": "Bạn hoàn thành mọi việc theo cách bạn nói. Bạn tin tưởng vào sự thật, các quy tắc rõ ràng và nỗ lực ổn định, và mọi người nhanh chóng nhận ra rằng họ có thể tin tưởng vào bạn.",
+      "strengths": [
+        "Đáng tin cậy - bạn hoàn thành những gì bạn bắt đầu",
+        "Có tổ chức và tập trung vào chi tiết",
+        "Bình tĩnh trước áp lực khi kế hoạch thất bại"
+      ],
+      "growth": [
+        "Có thể chống lại các phương pháp mới ngay cả khi chúng có ích",
+        "Có thể gánh vác quá nhiều thay vì ủy thác",
+        "Có thể chia sẻ lý luận của bạn một cách cởi mở hơn với người khác"
+      ],
+      "work": "Bạn làm tốt nhất khi kỳ vọng rõ ràng, chất lượng quan trọng và việc theo đuổi được đánh giá cao.",
+      "relationships": "Bạn thể hiện sự quan tâm thông qua hành động và lòng trung thành hơn là lời nói - đáng tin cậy là cách bạn nói 'Tôi quan tâm'.",
+      "tips": [
+        "Chọn một quy trình bạn có thể đơn giản hóa thay vì lặp lại nó",
+        "Giao một nhiệm vụ trong tuần này và tập trung vào kết quả",
+        "Nói to những điều bạn đánh giá cao ở mọi người mỗi tuần một lần"
+      ]
+    },
+    "ISFJ": {
+      "name": "Người bảo vệ thầm lặng",
+      "tagline": "Nhiệt tình, cẩn thận và trung thành.",
+      "summary": "Bạn nhận thấy những gì mọi người cần và lặng lẽ đảm bảo rằng nó được thực hiện. Bạn coi trọng sự ổn định, những kỳ vọng rõ ràng và một vòng tròn nhỏ mà bạn tin tưởng sâu sắc.",
+      "strengths": [
+        "Chu đáo và quan tâm đến nhu cầu của người khác",
+        "Cẩn thận với các chi tiết và cam kết",
+        "Kiên nhẫn và bình tĩnh khi có sự cố xảy ra"
+      ],
+      "growth": [
+        "Cảm thấy khó khăn khi nói không hoặc yêu cầu giúp đỡ",
+        "Có thể nhận những lời chỉ trích cá nhân",
+        "Có thể tránh thay đổi ngay cả khi điều đó có ích"
+      ],
+      "work": "Bạn phát triển mạnh mẽ ở nơi bạn có thể hỗ trợ mọi người hoặc duy trì hoạt động ổn định của các hệ thống quan trọng.",
+      "relationships": "Bạn thể hiện tình yêu thương thông qua những hành động quan tâm nhỏ nhặt, nhất quán và ghi nhớ những chi tiết mà người khác quên.",
+      "tips": [
+        "Kể tên một thứ bạn cần thay vì hy vọng người khác chú ý đến",
+        "Hãy thử một cách tiếp cận nhỏ mới trong tháng này mà không cần phán xét sớm",
+        "Yêu cầu trợ giúp với một nhiệm vụ mà bạn thường xử lý một mình"
+      ]
+    },
+    "INFJ": {
+      "name": "Người theo chủ nghĩa lý tưởng riêng tư",
+      "tagline": "Sâu sắc, có nguyên tắc và quyết tâm một cách lặng lẽ.",
+      "summary": "Bạn đọc người và tình huống một cách nhanh chóng và quan tâm đến ý nghĩa, sự công bằng và làm mọi việc đúng đắn. Bạn chia sẻ những suy nghĩ sâu sắc nhất của mình chỉ với một số ít.",
+      "strengths": [
+        "Cái nhìn sâu sắc về con người và động cơ",
+        "Tập trung vào ý nghĩa và giá trị lâu dài",
+        "Tư duy sáng tạo, độc đáo"
+      ],
+      "growth": [
+        "Có thể là người cầu toàn và lặng lẽ cháy hết mình",
+        "Có thể giữ lại những lời chỉ trích cho đến khi bạn rút lui",
+        "Có thể cảm thấy khó khăn khi ủy thác"
+      ],
+      "work": "Bạn làm việc tốt nhất khi giải quyết những vấn đề quan trọng, với sự tự chủ và thời gian để suy nghĩ sâu sắc.",
+      "relationships": "Bạn muốn có những mối quan hệ thân thiết, chân thành và cho đi thật nhiều khi bạn tin tưởng ai đó.",
+      "tips": [
+        "Chia sẻ ý tưởng còn dang dở trước khi nó trở nên hoàn hảo",
+        "Đặt một ranh giới rõ ràng trong tuần này",
+        "Kiểm tra nỗi lo lắng với người mà bạn tin tưởng thay vì giải quyết nó một mình"
+      ]
+    },
+    "INTJ": {
+      "name": "Kiến trúc sư độc lập",
+      "tagline": "Có chiến lược, tò mò và tự định hướng.",
+      "summary": "Bạn suy nghĩ theo hệ thống và kế hoạch, đồng thời bạn thích giải quyết các vấn đề khó khăn theo cách riêng của mình. Bạn coi trọng năng lực và kết quả hơn là nói chuyện phiếm.",
+      "strengths": [
+        "Nhìn thấy bức tranh lớn và con đường đến đó",
+        "Độc lập và quyết đoán trước áp lực",
+        "Học nhanh các chủ đề phức tạp"
+      ],
+      "growth": [
+        "Có thể bị coi là thẳng thừng hoặc thiếu kiên nhẫn",
+        "Có thể gạt bỏ cảm xúc như tiếng ồn",
+        "Có thể lập kế hoạch quá mức thay vì hành động"
+      ],
+      "work": "Bạn giải quyết tốt nhất những vấn đề phức tạp, tính tự chủ và tiêu chuẩn cao.",
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách giải quyết vấn đề và là người đáng tin cậy; bạn cần không gian và sự tôn trọng.",
+      "tips": [
+        "Hỏi xem quyết định sẽ đến với mọi người như thế nào trước khi bạn công bố nó",
+        "Gửi một phiên bản thô sớm hơn cảm thấy thoải mái",
+        "Nói to một điều đánh giá cao mỗi ngày"
+      ]
+    },
+    "ISTP": {
+      "name": "Trình giải quyết vấn đề thực tế",
+      "tagline": "Thực tế, bình tĩnh và nhanh chóng trên đôi chân của bạn.",
+      "summary": "Bạn muốn hiểu cách mọi thứ hoạt động bằng cách tách chúng ra và bạn giữ bình tĩnh khi có điều gì đó xảy ra. Bạn thích làm hơn là thảo luận.",
+      "strengths": [
+        "Giải quyết vấn đề thực tế",
+        "Bình tĩnh và tháo vát trong cơn khủng hoảng",
+        "Học nhanh bằng cách làm"
+      ],
+      "growth": [
+        "Có thể mất hứng thú khi thử thách không còn nữa",
+        "Có thể tránh các kế hoạch và cam kết dài hạn",
+        "Có thể có vẻ xa cách với những người muốn nói chuyện"
+      ],
+      "work": "Bạn phát triển nhờ công việc thực hành đa dạng, nơi bạn có thể sửa chữa, xây dựng hoặc khắc phục sự cố.",
+      "relationships": "Bạn quan tâm thông qua hành động và hoạt động chung hơn là những cuộc nói chuyện dài dòng đầy cảm xúc.",
+      "tips": [
+        "Viết một mục tiêu đơn giản trong ba tháng để bạn không bị trôi dạt",
+        "Nói với ai đó quan trọng những gì bạn đánh giá cao bằng lời nói đơn giản",
+        "Hoàn thành một nhiệm vụ trước khi bắt đầu một nhiệm vụ mới"
+      ]
+    },
+    "ISFP": {
+      "name": "Người sáng tạo nhẹ nhàng",
+      "tagline": "Ấm áp, tinh ý và lặng lẽ sáng tạo.",
+      "summary": "Bạn nhận thấy vẻ đẹp của con người và khoảnh khắc, đồng thời bạn sống theo những giá trị của riêng mình hơn những quy tắc của bất kỳ ai khác. Bạn thích thể hiện sự quan tâm thông qua hành động.",
+      "strengths": [
+        "Nhạy cảm với tâm trạng và môi trường xung quanh của mọi người",
+        "Sáng tạo với sở thích cá nhân mạnh mẽ",
+        "Dễ thích nghi và dễ gần"
+      ],
+      "growth": [
+        "Có thể tránh xung đột cho đến khi nó hình thành",
+        "Có thể gặp khó khăn với việc lập kế hoạch dài hạn",
+        "Có thể nhận những lời chỉ trích về công việc của bạn một cách quá cá nhân"
+      ],
+      "work": "Bạn làm tốt nhất công việc của mình trong một môi trường hỗ trợ, nơi bạn có thể tạo ra và nhìn thấy tác động đến mọi người.",
+      "relationships": "Bạn chung thủy và dịu dàng, và bạn để ý đến những cử chỉ nhỏ mà người khác bỏ qua.",
+      "tips": [
+        "Nêu lên sớm một mối quan ngại nhỏ thay vì để nó trôi qua",
+        "Lên kế hoạch cho một việc bạn quan tâm trong tháng này và dành thời gian cho việc đó",
+        "Yêu cầu phản hồi về bản nháp thay vì bản hoàn thiện"
+      ]
+    },
+    "INFP": {
+      "name": "Kẻ mộng mơ trong thế giới nội tâm",
+      "tagline": "Giàu trí tưởng tượng, lý tưởng và quan tâm sâu sắc.",
+      "summary": "Bạn có một thế giới nội tâm phong phú và những giá trị mạnh mẽ, và bạn muốn công việc của mình có ý nghĩa gì đó. Bạn dịu dàng với người khác nhưng lại thường khắt khe với chính mình.",
+      "strengths": [
+        "Sáng tạo và cởi mở",
+        "Đồng cảm sâu sắc và chấp nhận",
+        "Được thúc đẩy bởi các giá trị cá nhân mạnh mẽ"
+      ],
+      "growth": [
+        "Có thể đấu tranh để hoàn thành một ý tưởng không hoàn hảo",
+        "Có thể coi những lời chỉ trích quá cá nhân",
+        "Có thể suy nghĩ quá nhiều về những quyết định nhỏ"
+      ],
+      "work": "Bạn phát triển nhờ công việc sáng tạo, có ý nghĩa, có không gian để tập trung và một nhóm hỗ trợ.",
+      "relationships": "Bạn muốn tính chân thực và sự kết nối sâu sắc, đồng thời cống hiến thật nhiều cho những người bạn tin tưởng.",
+      "tips": [
+        "Chọn một ý tưởng và gửi một phiên bản nhỏ trong tuần này",
+        "Viết ra những gì bạn sẽ nói với một người bạn trong hoàn cảnh của bạn",
+        "Nói không với một yêu cầu không phù hợp với ưu tiên của bạn"
+      ]
+    },
+    "INTP": {
+      "name": "Nhà phân tích tò mò",
+      "tagline": "Logic, sáng tạo và không ngừng tò mò.",
+      "summary": "Bạn thích tìm hiểu lý do tại sao mọi thứ hoạt động và khám phá các ý tưởng một cách sâu sắc. Bạn đang ở trạng thái tốt nhất với những vấn đề mở và nhàm chán với thói quen.",
+      "strengths": [
+        "Tư duy phân tích sắc bén",
+        "Những ý tưởng độc đáo và sự hoài nghi lành mạnh",
+        "Người học độc lập"
+      ],
+      "growth": [
+        "Có thể suy nghĩ quá nhiều và tiếp tục trì hoãn hành động",
+        "Có thể bị coi là tách biệt",
+        "Có thể mất dấu thời hạn và quản trị viên"
+      ],
+      "work": "Bạn giải quyết tốt nhất những vấn đề phức tạp, có kết thúc mở và được tự do khám phá chúng.",
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách chia sẻ ý tưởng và tôn trọng tính độc lập; nhớ bày tỏ cảm xúc nữa.",
+      "tips": [
+        "Đặt thời hạn và phiên bản đầu tiên sơ bộ cho ý tưởng tiếp theo của bạn",
+        "Hỏi ai đó ngày của họ trôi qua thế nào và chỉ lắng nghe",
+        "Tự động hóa hoặc lên lịch quản trị viên mà bạn luôn quên"
+      ]
+    },
+    "ESTP": {
+      "name": "Người hành động nhanh",
+      "tagline": "Năng động, trực tiếp và hành động đầu tiên.",
+      "summary": "Bạn hành động trước và điều chỉnh khi thực hiện, đồng thời bạn rất giỏi trong việc đọc tình hình và nắm bắt cơ hội. Bạn cảm thấy nhàm chán bởi những cuộc họp kéo dài và lý thuyết.",
+      "strengths": [
+        "Quyết đoán và hành động nhanh chóng",
+        "Bình tĩnh trong những tình huống thay đổi nhanh chóng",
+        "Thuyết phục và dễ nói chuyện"
+      ],
+      "growth": [
+        "Có thể vội vã chi tiết quá khứ và hậu quả lâu dài",
+        "Có thể bồn chồn với những thói quen",
+        "Có thể thiếu kiên nhẫn với những người chậm hơn"
+      ],
+      "work": "Bạn phát triển mạnh ở nơi có hành động, sự đa dạng và phản hồi ngay lập tức.",
+      "relationships": "Bạn vui vẻ, hào phóng và sẵn sàng cho mọi việc; hãy chậm lại để có những cuộc trò chuyện sâu sắc hơn.",
+      "tips": [
+        "Tạm dừng một ngày trước những quyết định bốc đồng lớn",
+        "Hoàn thành một việc bạn đã bắt đầu trước khi chuyển sang việc tiếp theo",
+        "Hỏi người trầm tính hơn xem họ nghĩ gì trước khi quyết định"
+      ]
+    },
+    "ESFP": {
+      "name": "Tia sáng rực rỡ",
+      "tagline": "Tự phát, ấm áp và sống trong khoảnh khắc.",
+      "summary": "Bạn mang lại năng lượng và sự ấm áp cho căn phòng và giúp mọi người cảm thấy thoải mái. Bạn học tốt nhất bằng cách thử mọi thứ và thích trải nghiệm hơn là lý thuyết.",
+      "strengths": [
+        "Nhiệt tình và khuyến khích",
+        "Thiết thực hữu ích cho những người xung quanh bạn",
+        "Thích ứng nhanh chóng với sự thay đổi"
+      ],
+      "growth": [
+        "Có thể tránh xung đột để giữ hòa bình",
+        "Có thể đấu tranh với kế hoạch dài hạn",
+        "Có thể dành quá nhiều thời gian của bạn cho người khác"
+      ],
+      "work": "Bạn làm tốt nhất những công việc tích cực, tiếp xúc với mọi người, nơi bạn nhận thấy kết quả ngay lập tức.",
+      "relationships": "Bạn giàu tình cảm và hiện tại - bạn khiến những ngày bình thường trở nên dễ chịu.",
+      "tips": [
+        "Tiết kiệm hoặc lên kế hoạch cho một điều bạn thực sự muốn",
+        "Nêu lên một vấn đề nhỏ khi nó vẫn còn nhỏ",
+        "Dành một giờ mỗi tuần chỉ cho riêng mình"
+      ]
+    },
+    "ENFP": {
+      "name": "Người khởi đầu ý tưởng",
+      "tagline": "Tò mò, ấm áp và đầy tiềm năng.",
+      "summary": "Bạn nhìn thấy các khuôn mẫu và tiềm năng ở khắp mọi nơi, đồng thời bạn mang lại tia sáng cho mọi người và các dự án. Bạn thích bắt đầu mọi thứ và cần sự giúp đỡ để hoàn thành chúng.",
+      "strengths": [
+        "Sáng tạo và không ngừng tò mò",
+        "Ấm áp và nhanh chóng kết nối với mọi người",
+        "Nhìn thấy những khả năng mà người khác bỏ lỡ"
+      ],
+      "growth": [
+        "Có thể bắt đầu nhiều hơn bạn kết thúc",
+        "Có thể nhận thất bại cá nhân",
+        "Có thể mất hứng thú khi sự mới lạ mất đi"
+      ],
+      "work": "Bạn phát triển nhờ sự đa dạng, con người và khả năng giải quyết vấn đề một cách sáng tạo; thói quen làm bạn kiệt sức nhanh chóng.",
+      "relationships": "Bạn muốn có sự kết nối sâu sắc, chân thành, tình cảm và chu đáo - hãy dành chỗ cho những nhu cầu của riêng bạn.",
+      "tips": [
+        "Giữ tối đa hai dự án đang hoạt động cùng một lúc",
+        "Hoàn thành một việc nhỏ trước khi bắt đầu việc tiếp theo",
+        "Dành 20 phút mỗi tuần để xem lại những gì quan trọng"
+      ]
+    },
+    "ENTP": {
+      "name": "Người tranh luận sắc bén",
+      "tagline": "Sáng tạo, nhanh trí và thích thử thách.",
+      "summary": "Bạn thích thử nghiệm các ý tưởng, tranh luận cả hai phía và tìm ra những cách thông minh hơn để thực hiện mọi việc. Bạn phát hiện vấn đề nhanh chóng và tận hưởng trò chơi tư duy.",
+      "strengths": [
+        "Người suy nghĩ nhanh chóng, độc đáo",
+        "Tự tin trong tranh luận và động não",
+        "Giỏi phát hiện những sai sót trong kế hoạch"
+      ],
+      "growth": [
+        "Có thể tranh luận để giành chiến thắng",
+        "Có thể bỏ dự án khi chúng đã trở thành thói quen",
+        "Có thể bị coi là thiếu nhạy cảm"
+      ],
+      "work": "Bạn phát triển mạnh ở nơi có thử thách, thay đổi và có cơ hội để thử nghiệm.",
+      "relationships": "Bạn thể hiện sự gắn kết thông qua thảo luận; bạn cần những người có thể phản kháng và cười về điều đó.",
+      "tips": [
+        "Hỏi 'điều này bây giờ có hữu ích không?' trước khi đưa ra lời phê bình",
+        "Thực hiện một ý tưởng cho đến khi kết thúc",
+        "Kiểm tra xem giọng điệu của bạn tiếp cận như thế nào với những người trầm tính hơn"
+      ]
+    },
+    "ESTJ": {
+      "name": "Người quản lý chịu trách nhiệm",
+      "tagline": "Tổ chức, chỉ đạo và hoàn thành công việc.",
+      "summary": "Bạn thích những mục tiêu rõ ràng, vai trò và những quyết định rõ ràng để đưa mọi thứ tiến về phía trước. Bạn là người đáng tin cậy và không ngại dẫn đầu khi người khác do dự.",
+      "strengths": [
+        "Có tổ chức và quyết đoán",
+        "Tinh thần trách nhiệm mạnh mẽ",
+        "Giỏi thiết lập các tiêu chuẩn và đáp ứng chúng"
+      ],
+      "growth": [
+        "Có thể không linh hoạt về 'đúng cách'",
+        "Có thể quên hỏi mọi người cảm thấy thế nào về những thay đổi",
+        "Có thể mất quá nhiều quyền kiểm soát"
+      ],
+      "work": "Bạn làm tốt nhất khi có mục tiêu rõ ràng, quyền hạn và kết quả có thể đo lường được.",
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách có mặt và sắp xếp mọi thứ; đôi khi mọi người muốn lắng nghe chứ không phải giải pháp.",
+      "tips": [
+        "Yêu cầu một lựa chọn thay thế trước khi quyết định",
+        "Lắng nghe cảm xúc cũng như sự thật khi bất đồng",
+        "Giao phó toàn bộ một nhiệm vụ và không kiểm tra từng chi tiết"
+      ]
+    },
+    "ESFJ": {
+      "name": "Chủ nhà ấm áp",
+      "tagline": "Chăm sóc, hòa đồng và đáng tin cậy.",
+      "summary": "Bạn hòa nhập với người khác, bạn thích trở nên hữu ích và bạn thích những kế hoạch khiến mọi người vui vẻ. Bạn coi trọng sự thuộc về và hòa hợp.",
+      "strengths": [
+        "Ấm áp, thân thiện và dễ tin tưởng",
+        "Có tổ chức và đáng tin cậy",
+        "Rất giỏi trong việc gắn kết mọi người lại với nhau"
+      ],
+      "growth": [
+        "Có thể quan tâm quá nhiều đến những gì người khác nghĩ",
+        "Có thể tránh xung đột cho đến khi nó bị tổn thương",
+        "Có thể cam kết giúp đỡ người khác"
+      ],
+      "work": "Bạn làm tốt trong môi trường có tổ chức, tiếp xúc với mọi người, nơi sự quan tâm của bạn được coi trọng.",
+      "relationships": "Bạn là người hào phóng, chu đáo và thường là người giữ liên lạc với mọi người.",
+      "tips": [
+        "Nói không với một yêu cầu mỗi tuần để bảo vệ thời gian của bạn",
+        "Hỏi những gì bạn muốn trước khi hỏi những gì người khác sẽ nghĩ",
+        "Hãy để ai đó giúp bạn thay đổi"
+      ]
+    },
+    "ENFJ": {
+      "name": "Hướng dẫn khuyến khích",
+      "tagline": "Ấm áp, định hướng và lấy con người làm trung tâm.",
+      "summary": "Bạn nhận thấy tiềm năng của mọi người và tự nhiên đứng ra hướng dẫn và khuyến khích họ. Bạn quan tâm đến sự hòa hợp và cùng nhau làm điều gì đó có ý nghĩa.",
+      "strengths": [
+        "Đồng cảm và truyền cảm hứng",
+        "Nhà tổ chức tự nhiên của con người và kế hoạch",
+        "Giỏi đưa ra phản hồi giúp ích"
+      ],
+      "growth": [
+        "Có thể coi vấn đề của người khác là vấn đề của mình",
+        "Có thể bị tổn thương bởi những lời chỉ trích hoặc xung đột",
+        "Có thể tránh những quyết định khiến mọi người thất vọng"
+      ],
+      "work": "Bạn phát triển mạnh mẽ khi bạn phát triển con người và đưa nhóm hướng tới điều gì đó có ý nghĩa.",
+      "relationships": "Bạn cho đi một cách hào phóng và muốn có lòng trung thành sâu sắc; hãy để người khác cũng xuất hiện vì bạn.",
+      "tips": [
+        "Kiểm tra năng lượng của chính bạn trước khi sửa chữa người khác",
+        "Hãy nói điều khó khăn một cách tử tế thay vì trì hoãn nó",
+        "Chấp nhận sự giúp đỡ mà không cảm thấy mình mắc nợ điều gì đó"
+      ]
+    },
+    "ENTJ": {
+      "name": "Người lãnh đạo quyết đoán",
+      "tagline": "Táo bạo, có chiến lược và có mục tiêu.",
+      "summary": "Bạn thấy điều gì cần phải xảy ra và muốn người khác cùng di chuyển với mình. Bạn tự tin vào các quyết định và thiếu kiên nhẫn với việc lãng phí thời gian.",
+      "strengths": [
+        "Chiến lược và quyết đoán",
+        "Tự tin trước áp lực",
+        "Giỏi biến kế hoạch thành kết quả"
+      ],
+      "growth": [
+        "Có thể bị coi là thống trị",
+        "Có thể bỏ qua cảm giác và sự kiệt sức - của bạn và của người khác",
+        "Có thể thiếu kiên nhẫn với các quy trình chậm hơn"
+      ],
+      "work": "Bạn làm tốt nhất ở lĩnh vực mà bạn có thể dẫn đầu, đặt ra các mục tiêu đầy tham vọng và được đo lường dựa trên kết quả.",
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách chịu trách nhiệm và giải quyết mọi việc; nhường chỗ cho những cuộc trò chuyện không liên quan đến kết quả.",
+      "tips": [
+        "Hỏi 'tôi đang thiếu gì?' trước khi thúc đẩy kế hoạch của bạn",
+        "Lên lịch thời gian ngừng hoạt động bạn sẽ không hủy",
+        "Đưa ra phản hồi tập trung vào sự phát triển của người đó chứ không phải lỗi lầm của họ"
+      ]
+    }
+  }
+}

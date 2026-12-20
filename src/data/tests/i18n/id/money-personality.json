@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tes Kepribadian Uang",
+  "navTitle": "Kepribadian Uang",
+  "tagline": "Pahami bagaimana Anda sebenarnya membuat keputusan pengeluaran",
+  "metaDescription": "Tes kepribadian uang 20 pertanyaan gratis. Temukan apakah Anda seorang penabung, pembelanja, perencana, atau pemberi, lalu buka panduan lengkap kebiasaan uang Anda seharga $5,90.",
+  "resultLabel": "Kepribadian uang Anda",
+  "resultMeta": "Salah satu dari empat kebiasaan uang",
+  "barsTitle": "Empat kebiasaan uang Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri tentang kebiasaan uang dan kepribadian. Ini bukan nasihat keuangan, pajak atau investasi. Untuk keputusan keuangan besar, bicaralah dengan profesional yang berkualifikasi.",
+  "locked": [
+    "Kepribadian uang utama Anda dan apa yang mendorongnya",
+    "Pemicu pembelanjaan yang kemungkinan besar membuat Anda terpesona",
+    "Kebiasaan sederhana yang sesuai dengan gaya Anda (bukan kuliah penganggaran)",
+    "Bagaimana gaya Anda tampil bersama pasangan atau keluarga",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Mengapa sebagian orang merasa resah jika rekening tabungannya penuh, sementara sebagian lainnya dengan senang hati membelanjakannya untuk orang-orang disekitarnya? Tes 20 pertanyaan ini menguji empat kebiasaan uang: menabung dengan hati-hati, belanja spontan, perencanaan dan memberi.",
+    "Lihat kepribadian uang utama Anda secara gratis. Buka panduan lengkap Anda seharga $5,90 untuk memahami pemicu Anda, kebiasaan yang sesuai dengan gaya Anda dan bagaimana kebiasaan Anda muncul dalam hubungan."
+  ],
+  "highlights": [
+    "Cautious Saver — keamanan, bantalan, dan pengawasan setiap arus keluar",
+    "Pembelanja Spontan — menikmati sekarang dan membeli secara impulsif",
+    "Perencana — anggaran, sasaran, dan mengetahui ke mana uang disalurkan",
+    "Pemberi yang Murah Hati — memperlakukan teman dan membantu orang yang Anda cintai"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini memberikan nasihat investasi?",
+      "a": "Tidak. Ini hanya menggambarkan kebiasaan uang dan kepribadian. Ini bukan nasihat keuangan, pajak atau investasi."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: kepribadian uang utama Anda dan empat bilah skor. Dibayar ($5,90, satu kali): panduan lengkap dengan pemicu Anda, kebiasaan yang sesuai dengan gaya dan tip hubungan Anda."
+    },
+    {
+      "q": "Bisakah pasangan melakukannya bersama-sama?",
+      "a": "Ya — membandingkan kepribadian uang adalah salah satu cara paling berguna untuk menggunakan tes ini. Ambil secara terpisah dan bandingkan catatannya."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Penghemat yang Berhati-hati"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Pembelanjaan Spontan"
+    },
+    {
+      "key": "planner",
+      "name": "perencana"
+    },
+    {
+      "key": "giver",
+      "name": "Pemberi yang Murah Hati"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Saya merasa cemas ketika rekening tabungan saya lebih rendah dari biasanya."
+    },
+    {
+      "id": "s2",
+      "text": "Saya suka mempunyai simpanan uang untuk keadaan darurat."
+    },
+    {
+      "id": "s3",
+      "text": "Saya membandingkan harga dengan cermat sebelum membeli sesuatu."
+    },
+    {
+      "id": "s4",
+      "text": "Saya lebih memilih menabung untuk masa depan daripada membelanjakannya sekarang."
+    },
+    {
+      "id": "s5",
+      "text": "Saya terus memperhatikan apa yang keluar dari rekening bank saya setiap bulan."
+    },
+    {
+      "id": "p1",
+      "text": "Saya sering membeli sesuatu secara impulsif hanya karena rasanya enak."
+    },
+    {
+      "id": "p2",
+      "text": "Saya menikmati memperlakukan diri sendiri tanpa perencanaan sebelumnya."
+    },
+    {
+      "id": "p3",
+      "text": "Saya lebih suka menghabiskan pengalaman sekarang daripada menabung untuk nanti."
+    },
+    {
+      "id": "p4",
+      "text": "Penjualan dan penawaran terbatas sulit untuk saya tolak."
+    },
+    {
+      "id": "p5",
+      "text": "Terkadang saya menghabiskan lebih dari yang seharusnya untuk keluar malam atau jalan-jalan."
+    },
+    {
+      "id": "l1",
+      "text": "Saya tahu secara kasar ke mana perginya uang saya setiap bulannya."
+    },
+    {
+      "id": "l2",
+      "text": "Saya menetapkan tujuan penghematan dan melacak kemajuan saya."
+    },
+    {
+      "id": "l3",
+      "text": "Saya merencanakan pembelian besar sebelumnya."
+    },
+    {
+      "id": "l4",
+      "text": "Saya suka jika anggarannya tertulis."
+    },
+    {
+      "id": "l5",
+      "text": "Saya meninjau pengeluaran saya setidaknya sebulan sekali."
+    },
+    {
+      "id": "g1",
+      "text": "Saya menikmati membayar teman atau keluarga bila saya bisa."
+    },
+    {
+      "id": "g2",
+      "text": "Saya sering memberikan hadiah yang sedikit mahal untuk acara ini."
+    },
+    {
+      "id": "g3",
+      "text": "Saya merasa sulit untuk tidak membantu ketika seseorang yang saya sayangi membutuhkan uang."
+    },
+    {
+      "id": "g4",
+      "text": "Saya merasa senang ketika saya bisa memperlakukan orang-orang di sekitar saya."
+    },
+    {
+      "id": "g5",
+      "text": "Saya terkadang meminjamkan uang kepada orang yang saya kenal."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Penghemat yang Berhati-hati",
+      "tagline": "Anda tidur lebih nyenyak saat jaring pengaman penuh.",
+      "summary": "Anda merasa tidak nyaman ketika buffernya tipis dan lega ketika tabungan bertambah. Anda memeriksa harga, menimbang pembelian, dan ingin tahu bahwa hari esok sudah tercakup.",
+      "strengths": [
+        "Disiplin dalam pengeluaran sehari-hari",
+        "Pandai mempersiapkan kejutan",
+        "Jarang terpengaruh oleh pembelian impulsif"
+      ],
+      "growth": [
+        "Anda mungkin merasa bersalah bahkan untuk suguhan kecil",
+        "Kecemasan bisa membuat Anda berpegangan terlalu erat",
+        "Menabung tanpa izin untuk menikmati bisa terasa tidak menyenangkan"
+      ],
+      "relationships": "Anda menunjukkan kepedulian dengan bertanggung jawab. Bicarakan kekhawatiran Anda secara terbuka sehingga pasangan tidak menganggapnya sebagai hal yang mengendalikan.",
+      "tips": [
+        "Sisihkan sejumlah kecil pengeluaran 'bebas rasa bersalah' setiap bulannya",
+        "Tuliskan satu hal yang Anda simpan dan alasannya",
+        "Periksa buffer Anda setiap bulan sehingga Anda dapat berhenti memeriksa setiap hari"
+      ]
+    },
+    "spontaneous": {
+      "name": "Pembelanjaan Spontan",
+      "tagline": "Anda percaya hidup adalah untuk dijalani - saat ini.",
+      "summary": "Anda menikmati belanja untuk pengalaman, suguhan, dan orang-orang yang Anda cintai. Tawaran dan dorongan hati menarik perhatian Anda dengan mudah, dan penyesalan terkadang datang bersamaan dengan laporan bank.",
+      "strengths": [
+        "Murah hati dengan pengalaman dan saat-saat indah",
+        "Cepat mengatakan ya pada peluang",
+        "Anda menikmati hidup saat ini"
+      ],
+      "growth": [
+        "Pembelian impulsif bertambah lebih cepat dari yang Anda harapkan",
+        "Masa depan-Anda juga ingin memberikan suara",
+        "Emosi dapat mendorong lebih banyak keputusan daripada yang Anda sadari"
+      ],
+      "relationships": "Anda menghadirkan kesenangan dan spontanitas. Setujui jumlah kecil 'tidak ada pertanyaan' sehingga Anda berdua merasa dihormati.",
+      "tips": [
+        "Tunggu 48 jam sebelum pembelian yang tidak penting dalam jumlah yang ditentukan",
+        "Pindahkan sejumlah kecil uang otomatis ke tabungan pada hari gajian",
+        "Catat apa yang Anda rasakan sebelum pembelian impulsif terakhir Anda"
+      ]
+    },
+    "planner": {
+      "name": "Perencana",
+      "tagline": "Anda ingin tahu ke mana perginya setiap dolar.",
+      "summary": "Anda menetapkan sasaran, melacak pengeluaran, dan merencanakan pembelian besar ke depan. Anda merasa tenang ketika angka-angkanya jelas – dan gelisah ketika segala sesuatunya tidak jelas.",
+      "strengths": [
+        "Terorganisir dan berorientasi pada tujuan",
+        "Pandai dalam berpikir jangka panjang",
+        "Tenang dalam keputusan keuangan"
+      ],
+      "growth": [
+        "Anda mungkin terlalu mengoptimalkan hal-hal kecil",
+        "Kejutan bisa membuat Anda cemas",
+        "Rencana yang terlalu ketat sulit untuk dipatuhi"
+      ],
+      "relationships": "Anda adalah mitra tetap. Berikan ruang untuk tujuan bersama, bukan hanya rencana Anda sendiri.",
+      "tips": [
+        "Sisakan sedikit batas 'fleksibel' dalam anggaran Anda untuk kejutan",
+        "Tinjau rencana Anda setiap bulan, bukan setiap hari",
+        "Bagikan satu tujuan finansial dengan seseorang yang dekat dengan Anda"
+      ]
+    },
+    "giver": {
+      "name": "Pemberi yang Murah Hati",
+      "tagline": "Anda merasa paling baik ketika orang-orang di sekitar Anda diperhatikan.",
+      "summary": "Anda senang membayar orang lain, memberikan hadiah yang bijaksana, dan membantu teman yang membutuhkan. Terkadang kemurahan hati Anda melampaui apa yang diinginkan dompet Anda.",
+      "strengths": [
+        "Murah hati dan bijaksana",
+        "Orang-orang di sekitar Anda merasa diperhatikan",
+        "Anda menghargai hubungan dibandingkan hal-hal lain"
+      ],
+      "growth": [
+        "Mengatakan ya kepada semua orang lebih mahal daripada uang",
+        "Anda dapat memberi dari uang yang Anda butuhkan sendiri",
+        "Anda berhak mendapatkan kebaikan yang sama yang Anda berikan"
+      ],
+      "relationships": "Anda adalah pasangan yang hangat. Bicarakan tentang memberikan anggaran sejak dini sehingga kemurahan hati tidak pernah berubah menjadi kebencian.",
+      "tips": [
+        "Tetapkan jumlah pemberian bulanan dan tetap di dalamnya",
+        "Berikan waktu daripada uang ketika anggaran terbatas",
+        "Biarkan seseorang mentraktir Anda sesekali"
+      ]
+    }
+  }
+}

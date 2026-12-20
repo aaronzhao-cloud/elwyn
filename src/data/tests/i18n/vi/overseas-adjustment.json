@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Kiểm tra điều chỉnh ở nước ngoài",
+  "navTitle": "Điều chỉnh ở nước ngoài",
+  "tagline": "Xem bạn đang ổn định cuộc sống ở nước ngoài như thế nào",
+  "metaDescription": "Bài kiểm tra điều chỉnh ở nước ngoài gồm 30 câu hỏi miễn phí dành cho sinh viên, người nước ngoài và người mới nhập cư. Kiểm tra mức độ phù hợp về mặt xã hội, thực tế và cảm xúc của bạn, sau đó nhận được lời khuyên với giá 7,90 USD.",
+  "resultLabel": "Mức độ điều chỉnh của bạn",
+  "resultMeta": "Dựa trên sự thuộc về, sự tự tin hàng ngày và sự cân bằng cảm xúc",
+  "barsTitle": "Ba điểm của bạn",
+  "disclaimer": "Báo cáo này là tài liệu hướng dẫn tự suy ngẫm cho những người đang sinh sống, học tập và làm việc ở nước ngoài. Đây không phải là chẩn đoán sức khỏe tâm thần. Nếu bạn liên tục cảm thấy thấp thỏm, lo lắng hoặc không an toàn, vui lòng liên hệ với dịch vụ hỗ trợ tại địa phương hoặc chuyên nghiệp có trình độ.",
+  "locked": [
+    "Nơi bạn đang ổn định - và nơi xảy ra xích mích",
+    "Ba điểm số của bạn có ý nghĩa gì đối với cuộc sống hàng ngày của bạn ở nước ngoài",
+    "Các bước thiết thực cho bạn bè, ngôn ngữ và sự tự tin hàng ngày",
+    "Làm thế nào để đối phó với nỗi nhớ nhà và những tuần cô đơn",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Sống ở nước ngoài vừa thú vị vừa mệt mỏi. Bài kiểm tra gồm 30 câu hỏi này xem xét ba phần của quá trình hòa nhập: mức độ kết nối của bạn với mọi người ở đây, mức độ tự tin của bạn trong cuộc sống hàng ngày và mức độ cân bằng cảm xúc của bạn.",
+    "Bạn nhận được mức điều chỉnh tổng thể miễn phí. Mở khóa hướng dẫn đầy đủ với giá 7,90 đô la để biết xung đột ở đâu và phải làm gì với vấn đề đó — cho dù bạn là sinh viên quốc tế, người nước ngoài hay người mới nhập cư."
+  ],
+  "highlights": [
+    "Thuộc về xã hội - bạn bè, cộng đồng và cảm giác như ở nhà với mọi người",
+    "Sự tự tin hàng ngày - ngôn ngữ, việc vặt, hệ thống và thói quen hàng ngày",
+    "Cân bằng cảm xúc - tâm trạng, nỗi nhớ nhà, cách đương đầu và hy vọng",
+    "Mức độ điều chỉnh tổng thể từ 'vẫn tìm được chân' đến 'ổn định'"
+  ],
+  "faq": [
+    {
+      "q": "Bài kiểm tra này dành cho ai?",
+      "a": "Sinh viên quốc tế, người đi làm, người nhập cư mới và bất kỳ ai đã chuyển đến một đất nước mới trong vài năm qua."
+    },
+    {
+      "q": "Cảm giác cô đơn ở nước ngoài có bình thường không?",
+      "a": "Rất. Hầu hết mọi người đều có những tuần cô đơn hoặc chán nản khi chuyển ra nước ngoài. Điểm thấp không phải là thất bại - nó cho thấy sự hỗ trợ hoặc cách tiếp cận mới sẽ giúp ích nhiều nhất ở đâu."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: mức điều chỉnh tổng thể và ba thanh điểm của bạn. Trả phí ($7,90, một lần): hướng dẫn đầy đủ về ý nghĩa của điểm số, các bước thực tế và mẹo đối phó."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Thuộc về xã hội"
+    },
+    {
+      "key": "practical",
+      "name": "Tự tin mỗi ngày"
+    },
+    {
+      "key": "emotional",
+      "name": "Cân bằng cảm xúc"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Tôi có ít nhất một người ở đây mà tôi có thể gọi nếu cần trợ giúp."
+    },
+    {
+      "id": "b2",
+      "text": "Tôi biết cách tham gia các cuộc tụ họp xã hội ở đây mà không cảm thấy lạc lõng."
+    },
+    {
+      "id": "b3",
+      "text": "Tôi cảm thấy mình là một phần của cộng đồng ở thành phố hiện tại của tôi."
+    },
+    {
+      "id": "b4",
+      "text": "Tôi thấy thật dễ dàng để bắt đầu cuộc trò chuyện với người dân địa phương."
+    },
+    {
+      "id": "b5",
+      "text": "Tôi cảm thấy thoải mái khi mời ai đó đi uống cà phê hoặc dùng bữa."
+    },
+    {
+      "id": "b6",
+      "text": "Tôi có những người mà tôi có thể cùng chúc mừng tin vui."
+    },
+    {
+      "id": "b7",
+      "text": "Tôi cảm thấy lạc lõng trong các tình huống xã hội ở đây."
+    },
+    {
+      "id": "b8",
+      "text": "Tôi thường có cảm giác như người ngoài nhìn vào."
+    },
+    {
+      "id": "b9",
+      "text": "Tôi biết nơi để gặp những người có cùng sở thích với tôi ở đây."
+    },
+    {
+      "id": "b10",
+      "text": "Tôi có thể là chính mình khi ở cạnh mọi người ở đây."
+    },
+    {
+      "id": "p1",
+      "text": "Tôi có thể xử lý các công việc vặt hàng ngày ở đây mà không cảm thấy lạc lõng."
+    },
+    {
+      "id": "p2",
+      "text": "Tôi hiểu cách thức hoạt động của các hệ thống địa phương - giao thông, ngân hàng, chăm sóc sức khỏe, nhà ở."
+    },
+    {
+      "id": "p3",
+      "text": "Tôi cảm thấy tự tin khi sử dụng ngôn ngữ địa phương trong các tình huống hàng ngày."
+    },
+    {
+      "id": "p4",
+      "text": "Khi có sự cố xảy ra - hóa đơn, cuộc hẹn, biểu mẫu - tôi biết phải hỏi ai hoặc đi đâu."
+    },
+    {
+      "id": "p5",
+      "text": "Tôi đã sắp xếp các thói quen cơ bản của mình ở đây: cửa hàng tạp hóa, phương tiện đi lại và nhà."
+    },
+    {
+      "id": "p6",
+      "text": "Tôi có thể tìm thấy thông tin tôi cần bằng ngôn ngữ địa phương mà không gặp nhiều căng thẳng."
+    },
+    {
+      "id": "p7",
+      "text": "Công việc giấy tờ hàng ngày ở đây khiến tôi cảm thấy bất lực."
+    },
+    {
+      "id": "p8",
+      "text": "Tôi tránh những tình huống mà tôi phải nói tiếng địa phương."
+    },
+    {
+      "id": "p9",
+      "text": "Tôi biết cửa hàng, dịch vụ và ứng dụng nào hoạt động tốt nhất cho cuộc sống hàng ngày ở đây."
+    },
+    {
+      "id": "p10",
+      "text": "Tôi cảm thấy kiểm soát được cuộc sống hàng ngày của mình ở đây."
+    },
+    {
+      "id": "e1",
+      "text": "Tôi cảm thấy ổn định cuộc sống mới ở đây."
+    },
+    {
+      "id": "e2",
+      "text": "Tôi có thể tận hưởng cuộc sống của mình ở đây ngay cả khi tôi nhớ nhà."
+    },
+    {
+      "id": "e3",
+      "text": "Tâm trạng của tôi hầu như ổn định từ tuần này sang tuần khác."
+    },
+    {
+      "id": "e4",
+      "text": "Tôi có những cách lành mạnh để đối phó khi tôi cảm thấy nhớ nhà."
+    },
+    {
+      "id": "e5",
+      "text": "Hầu hết thời gian ở đây tôi cảm thấy cô đơn."
+    },
+    {
+      "id": "e6",
+      "text": "Việc nhớ nhung những người bạn cũ và gia đình khiến tôi không thể xây dựng cuộc sống ở đây."
+    },
+    {
+      "id": "e7",
+      "text": "Tôi thường lo lắng rằng mình sẽ không bao giờ thực sự phù hợp với nơi này."
+    },
+    {
+      "id": "e8",
+      "text": "Tôi có thể nói chuyện với ai đó khi mọi việc trở nên khó khăn."
+    },
+    {
+      "id": "e9",
+      "text": "Tôi ngủ và nghỉ ngơi tốt hầu hết các tuần."
+    },
+    {
+      "id": "e10",
+      "text": "Tôi cảm thấy hy vọng về cuộc sống của mình ở đây."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Đã giải quyết",
+      "tagline": "Bạn đã xây dựng một cuộc sống ở đây hầu như thành công.",
+      "summary": "Bạn cảm thấy như ở nhà trong thói quen hàng ngày của mình, bạn có những người mà bạn có thể tin cậy và bạn có thể xử lý những tuần khó khăn hơn mà không bị mất thăng bằng.",
+      "strengths": [
+        "Thói quen hàng ngày vững chắc và bí quyết địa phương",
+        "Một mạng lưới hỗ trợ mà bạn có thể dựa vào",
+        "Những cách lành mạnh để đối phó với nỗi nhớ nhà"
+      ],
+      "growth": [
+        "Tiếp tục đầu tư vào tình bạn - chúng vẫn cần được duy trì",
+        "Hãy để ý đến 'lần nhúng thứ hai' khi sự mới mẻ mất đi",
+        "Nhường chỗ cho những người mới hơn bạn"
+      ],
+      "relationships": "Bạn đang ở một nơi tốt để xây dựng tình bạn địa phương sâu sắc hơn. Hãy tiếp tục nói đồng ý với những lời mời và thực hiện bước đi đầu tiên.",
+      "tips": [
+        "Lên lịch một kế hoạch xã hội mỗi tuần",
+        "Giữ một truyền thống địa phương và một truyền thống ở nhà",
+        "Kiểm tra xem ai đó đã chuyển đến đây gần đây hơn bạn"
+      ]
+    },
+    "moderate": {
+      "name": "định cư ở",
+      "tagline": "Bạn đang tìm được đôi chân của mình - một số phần cảm thấy dễ dàng, những phần khác vẫn cần nỗ lực.",
+      "summary": "Bạn có những ngày tốt lành và những ngày khó khăn. Các phần của cuộc sống ở đây vốn đã bình thường, trong khi các lĩnh vực khác - bạn bè, ngôn ngữ hoặc giấy tờ - vẫn giống như công việc.",
+      "strengths": [
+        "Bạn đang thích nghi và tiếp tục xuất hiện",
+        "Bạn đã biết điều gì khó và điều gì hiệu quả",
+        "Bạn đã tiến bộ kể từ khi đến"
+      ],
+      "growth": [
+        "Những tuần cô đơn hoặc chán nản là điều bình thường - chúng không phải là bằng chứng cho thấy bạn đang thất bại",
+        "Nhắm mục tiêu vào khu vực khiến bạn kiệt sức nhất",
+        "Đừng đợi cho đến khi bạn cảm thấy sẵn sàng để tiếp cận"
+      ],
+      "relationships": "Có thể bạn đã có một vòng tròn nhỏ rồi. Hãy thử một hoạt động ít áp lực trong tháng này (một lớp học, một nhóm sở thích, một ca tình nguyện) để gặp gỡ những người có chung sở thích.",
+      "tips": [
+        "Chọn điểm thấp nhất trong ba điểm của bạn và thực hiện một hành động nhỏ trong tuần này",
+        "Đặt một điều bạn mong đợi trên lịch",
+        "Nói với một người ở nhà bạn thực sự đang làm như thế nào"
+      ]
+    },
+    "low": {
+      "name": "Vẫn Tìm Thấy Đôi Chân Của Bạn",
+      "tagline": "Cuộc sống ở đây hiện tại thật khó khăn - và điều đó phổ biến hơn những gì mọi người thừa nhận.",
+      "summary": "Công việc hàng ngày, kết bạn hoặc tâm trạng của bạn có thể khiến bạn cảm thấy khó khăn vào lúc này. Nhiều người rơi vào giai đoạn này sau khi chuyển ra nước ngoài - điều đó không có nghĩa là bạn đã đi sai hướng.",
+      "strengths": [
+        "Bạn thành thật về mọi việc đang diễn ra như thế nào",
+        "Bạn đang mang rất nhiều thứ cùng một lúc và vẫn đi",
+        "Những thay đổi nhỏ có thể tạo ra sự khác biệt lớn hơn bạn nghĩ"
+      ],
+      "growth": [
+        "Sự cô lập khiến mọi thứ trở nên tồi tệ hơn - kết nối là ưu tiên hàng đầu",
+        "Chia các vấn đề lớn thành từng bước nhỏ",
+        "Hãy cân nhắc hỗ trợ từ chuyên gia hoặc cộng đồng sớm, không chỉ khi mọi thứ trở nên tồi tệ hơn"
+      ],
+      "relationships": "Bắt đầu với một người: bạn cùng lớp, đồng nghiệp, hàng xóm hoặc cộng đồng trực tuyến ở quê hương bạn. Một cuộc trò chuyện mỗi tuần là đủ để bắt đầu.",
+      "tips": [
+        "Chọn bước nhỏ nhất có thể: một tin nhắn, một cuộc dạo chơi, một cuộc hẹn",
+        "Yêu cầu trợ giúp từ dịch vụ sinh viên, trung tâm cộng đồng hoặc đường dây trợ giúp địa phương",
+        "Nếu bạn liên tục cảm thấy thấp thỏm hoặc không an toàn, hãy liên hệ với bác sĩ hoặc chuyên gia sức khỏe tâm thần"
+      ]
+    }
+  }
+}

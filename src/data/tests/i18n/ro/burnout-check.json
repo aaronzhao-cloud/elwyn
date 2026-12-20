@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Autoevaluare a epuizării și a stresului",
+  "navTitle": "Verificarea epuizării",
+  "tagline": "Vedeți dacă stresul de la locul de muncă începe să vă obosească",
+  "metaDescription": "Autoverificare gratuită a epuizării și a stresului cu 24 de întrebări. Vedeți-vă nivelul de risc gratuit, apoi deblocați pașii practici de recuperare și sfaturi privind limitele pentru 6,90 USD.",
+  "resultLabel": "Nivelul tău de risc de epuizare",
+  "resultMeta": "Bazat pe epuizare, detașare și sentiment de realizare",
+  "barsTitle": "Cele trei scoruri ale tale",
+  "disclaimer": "Acesta este un autoverificare, nu un diagnostic medical sau psihologic. Dacă vă simțiți în mod persistent fără speranță, incapabil să faceți față sau aveți gânduri de autovătămare, contactați imediat un medic, un profesionist calificat în sănătate mintală sau serviciul local de urgență.",
+  "locked": [
+    "Ce zonă te epuizează: oboseală, detașare sau pierderea încrederii",
+    "Ce înseamnă scorurile tale în limba engleză simplă",
+    "Mici pași de recuperare pe care îi puteți începe săptămâna aceasta",
+    "Cum să stabiliți limite fără a arde poduri",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Să te simți obosit este normal. Să te simți obosit, oprit și ca și cum nimic din ceea ce faci nu contează - timp de săptămâni - este un semn că stresul tău nu este eliberat. Această autoverificare cu 24 de întrebări analizează trei semne: epuizare, detașare și un sentiment mai scăzut de realizare.",
+    "Nivelul dvs. de risc este gratuit. Deblocați ghidul complet pentru 6,90 USD pentru o imagine clară a zonei care necesită atenție în primul rând și pașii practici pentru recuperare."
+  ],
+  "highlights": [
+    "Epuizare - senzație de epuizare și alergare pe gol",
+    "Detașare - deveniți cinic, deconectați sau treceți prin mișcări",
+    "Simț scăzut de realizare - îndoială de munca și progresul tău",
+    "Un nivel de risc clar: scăzut, moderat sau ridicat"
+  ],
+  "faq": [
+    {
+      "q": "Este acesta un diagnostic medical sau psihologic?",
+      "a": "Nu. Este o autoverificare doar pentru reflecție. Dacă aveți dificultăți, contactați un medic sau un specialist în sănătate mintală."
+    },
+    {
+      "q": "Se bazează pe o scală de burnout protejată de drepturi de autor?",
+      "a": "Nu. Toate declarațiile sunt ale noastre și sunt scrise pentru această autoverificare. Cele trei domenii - epuizare, detașare și realizare - sunt de obicei discutate dimensiuni ale epuizării."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: nivelul de risc general și trei bare de scor. Plătit (6,90 USD, o singură dată): ghidul complet cu ceea ce înseamnă scorurile dvs. și pașii practici de recuperare."
+    },
+    {
+      "q": "Este un scor mare un motiv de panică?",
+      "a": "Nu. Este un îndemn să vă luați în serios stresul și să faceți schimbări – adesea cu sprijinul oamenilor din jurul vostru sau al unui profesionist."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Epuizare"
+    },
+    {
+      "key": "detachment",
+      "name": "detasare"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Încrederea pierdută"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Mă simt epuizat din punct de vedere emoțional când termin munca."
+    },
+    {
+      "id": "x2",
+      "text": "Mă trezesc obosită chiar și după o noapte întreagă de somn."
+    },
+    {
+      "id": "x3",
+      "text": "Îmi este greu să-mi recuperez energia în timpul liber."
+    },
+    {
+      "id": "x4",
+      "text": "Mă simt epuizat chiar înainte de a începe ziua de lucru."
+    },
+    {
+      "id": "x5",
+      "text": "Sarcinile mici par mult mai grele decât înainte."
+    },
+    {
+      "id": "x6",
+      "text": "Deseori mă simt epuizat din punct de vedere fizic până la sfârșitul săptămânii."
+    },
+    {
+      "id": "x7",
+      "text": "Am mai puțină răbdare cu oamenii decât înainte."
+    },
+    {
+      "id": "x8",
+      "text": "Simt că alerg în gol în majoritatea zilelor."
+    },
+    {
+      "id": "d1",
+      "text": "Am devenit mai cinic cu privire la munca mea."
+    },
+    {
+      "id": "d2",
+      "text": "Îmi pasă mai puțin de rezultatul muncii mele decât înainte."
+    },
+    {
+      "id": "d3",
+      "text": "Mă trec prin mișcări."
+    },
+    {
+      "id": "d4",
+      "text": "Mă îndoiesc că munca mea face diferența."
+    },
+    {
+      "id": "d5",
+      "text": "Evit pe cât posibil să mă gândesc la muncă."
+    },
+    {
+      "id": "d6",
+      "text": "Mă simt deconectat de oamenii cu care lucrez."
+    },
+    {
+      "id": "d7",
+      "text": "Îmi este greu să mă interesez de sarcinile mele."
+    },
+    {
+      "id": "d8",
+      "text": "Fac minim și opresc cât de repede pot."
+    },
+    {
+      "id": "i1",
+      "text": "Simt că nu fac nimic semnificativ."
+    },
+    {
+      "id": "i2",
+      "text": "Mă străduiesc să-mi văd propriile progrese sau realizări."
+    },
+    {
+      "id": "i3",
+      "text": "Mă simt ineficient în rezolvarea problemelor cu care mă confrunt la locul de muncă."
+    },
+    {
+      "id": "i4",
+      "text": "Mă îndoiesc de capacitatea mea de a-mi face treaba bine."
+    },
+    {
+      "id": "i5",
+      "text": "Simt că mi-am pierdut încrederea în abilitățile pe care le aveam cândva."
+    },
+    {
+      "id": "i6",
+      "text": "Simt că nimic din ce fac nu va face diferența."
+    },
+    {
+      "id": "i7",
+      "text": "Îmi este mai greu să rezolv problemele la locul de muncă decât înainte."
+    },
+    {
+      "id": "i8",
+      "text": "Mă simt dezamăgit de ceea ce obțin."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Echilibrat",
+      "tagline": "Nivelul tău de stres pare gestionabil chiar acum.",
+      "summary": "Ai zile obosite ca toată lumea, dar îți revii și încă te simți conectat la ceea ce faci. Riscul tău de epuizare pare scăzut în acest moment.",
+      "strengths": [
+        "Îți revii bine în timpul liber",
+        "Încă găsești sens în munca ta",
+        "Ai energie pentru lucruri din afara muncii"
+      ],
+      "growth": [
+        "Protejați obiceiurile care vă mențin constant",
+        "Urmăriți semnele timpurii în timpul anotimpurilor aglomerate",
+        "Verificați-vă cu colegii care par mai întinși decât dvs"
+      ],
+      "work": "Păstrează limitele în jurul timpului tău și continuă să faci orice funcționează - somn, exerciții fizice, pauze și timp real liber.",
+      "tips": [
+        "Protejați o seară fără muncă pe săptămână",
+        "Rezervă-ți următoarea vacanță adevărată acum",
+        "Întreabă un coleg cum se simte cu adevărat"
+      ]
+    },
+    "moderate": {
+      "name": "Strecurat",
+      "tagline": "Stresul începe să se arate - acționează înainte să devină normal.",
+      "summary": "Sunteți obosit de cele mai multe ori, iar munca poate fi mai grea sau mai puțin semnificativă decât înainte. Acesta este punctul în care schimbările mici au cel mai mare efect.",
+      "strengths": [
+        "Încă observi că ceva nu e în regulă",
+        "Ai zone din viața ta care încă te reîncarcă",
+        "Puteți schimba acest lucru cu câteva modificări concentrate"
+      ],
+      "growth": [
+        "Nu așteptați o vacanță pentru a rezolva acest lucru",
+        "Găsiți cea mai mare scurgere și stabiliți o limită în jurul lui",
+        "Vorbește cu cineva în care ai încredere despre cum te simți"
+      ],
+      "work": "Privește săptămâna ta: ce sarcini, oameni sau ore te epuizează cel mai mult? Tăiați, delegați sau renegociați unul dintre ele și protejați o adevărată pauză de prânz.",
+      "tips": [
+        "Alegeți o limită de lucru și păstrați-o timp de două săptămâni",
+        "Mișcă-te sau mergi 20 de minute pe zi",
+        "Spune-i unui prieten sau manager o propoziție sinceră despre cum te simți"
+      ]
+    },
+    "high": {
+      "name": "Rulează pe Gol",
+      "tagline": "Dați semne puternice de epuizare - vă rugăm să luați acest lucru în serios.",
+      "summary": "Epuizarea, detașarea sau pierderea încrederii se manifestă puternic pentru tine. Acesta nu este un defect de caracter sau un semn că ești slab - este ceea ce se întâmplă atunci când stresul durează prea mult timp fără o recuperare suficientă.",
+      "strengths": [
+        "Ai răspuns sincer – pentru asta e nevoie de curaj",
+        "Ai observat deja ce este în neregulă",
+        "Acest lucru se poate îmbunătăți cu sprijin și schimbări reale"
+      ],
+      "growth": [
+        "Nu încercați să rezolvați acest lucru singur sau apăsând mai tare",
+        "Discutați cu un medic, un profesionist în sănătate mintală sau o persoană de încredere în această săptămână",
+        "Reduceți solicitările acolo unde puteți: timp liber, mai puține angajamente, cere ajutor"
+      ],
+      "work": "Burnout-ul nu se rezolvă cu voința. Luați-vă timp liber dacă puteți, discutați cu managerul sau HR despre volumul de muncă și căutați sprijin profesionist.",
+      "tips": [
+        "Rezervați o programare la medic sau la consiliere săptămâna aceasta",
+        "Spune-i unei persoane în care ai încredere cum te descurci cu adevărat",
+        "Reduceți un angajament din săptămâna dvs. - astăzi"
+      ]
+    }
+  }
+}

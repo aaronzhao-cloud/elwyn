@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Kiégés és stressz önellenőrzés",
+  "navTitle": "Burnout Check",
+  "tagline": "Nézze meg, nem kezd-e fárasztani a munkahelyi stressz",
+  "metaDescription": "Ingyenes 24 kérdésből álló kiégés és stressz önellenőrzés. Tekintse meg kockázati szintjét ingyenesen, majd 6,90 dollárért kaphat gyakorlati helyreállítási lépéseket és tanácsokat a határokkal kapcsolatban.",
+  "resultLabel": "Kiégési kockázati szintje",
+  "resultMeta": "A kimerültség, az elhatárolódás és a sikerélmény alapján",
+  "barsTitle": "A három pontszámod",
+  "disclaimer": "Ez önellenőrzés, nem orvosi vagy pszichológiai diagnózis. Ha tartósan reménytelennek érzi magát, nem tud megbirkózni vele, vagy önkárosító gondolatai támadnak, azonnal forduljon orvoshoz, szakképzett mentális egészségügyi szakemberhez vagy a helyi sürgősségi szolgálathoz.",
+  "locked": [
+    "Melyik terület fáraszt meg: fáradtság, leválás vagy önbizalomvesztés",
+    "Mit jelentenek a pontszámok egyszerű angol nyelven",
+    "Kis helyreállítási lépések, amelyeket ezen a héten kezdhet el",
+    "Hogyan szabjunk határokat hidak égetése nélkül",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "A fáradtság érzése normális. Ha fáradtnak érzi magát, kikapcsoltnak érzi magát, és mintha semmi sem számítana – hetek óta – annak a jele, hogy a stressz nem enyhül. Ez a 24 kérdésből álló önellenőrzés három jelet vizsgál: a kimerültséget, az elszakadást és az alacsonyabb sikerélményt.",
+    "A kockázati szintje ingyenes. Nyissa meg a teljes útmutatót 6,90 USD-ért, hogy világos képet kapjon arról, melyik területre van szüksége először, és gyakorlati lépéseket kell tennie a helyreállításhoz."
+  ],
+  "highlights": [
+    "Kimerültség – kimerültség érzése és üresjárat",
+    "Eltávolodás – egyre cinikussá válik, megszakad a kapcsolat vagy átmegy a mozdulatokon",
+    "Alacsony sikerélmény – kétségbe vonja munkáját és előrehaladását",
+    "Az egyszerű nyelvű kockázati szint: alacsony, közepes vagy magas"
+  ],
+  "faq": [
+    {
+      "q": "Ez orvosi vagy pszichológiai diagnózis?",
+      "a": "Nem. Ez egy önellenőrzés, csak a mérlegelés céljából. Ha nehézségekkel küzd, forduljon orvoshoz vagy mentális egészségügyi szakemberhez."
+    },
+    {
+      "q": "Ez egy szerzői jog által védett kiégési skálán alapul?",
+      "a": "Nem. Minden állítás sajátunk, és ehhez az önellenőrzéshez írtuk. A három terület – a kimerültség, az elszakadás és a teljesítmény – a kiégés gyakran tárgyalt dimenziói."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: az általános kockázati szint és három pontsáv. Fizetett (6,90 USD, egyszer): a teljes útmutató a pontszámok jelentésével és a gyakorlati helyreállítási lépésekkel."
+    },
+    {
+      "q": "A magas pontszám ok a pánikra?",
+      "a": "Nem. Ez arra ösztönöz, hogy vegye komolyan a stresszt, és hajtson végre változtatásokat – gyakran a környezetében lévő emberek vagy egy szakember támogatásával."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Kimerültség"
+    },
+    {
+      "key": "detachment",
+      "name": "Leválasztás"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Elveszett önbizalom"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Érzelmileg kimerültnek érzem magam, amikor befejezem a munkát."
+    },
+    {
+      "id": "x2",
+      "text": "Még egy teljes éjszakai alvás után is fáradtan ébredek."
+    },
+    {
+      "id": "x3",
+      "text": "Nehezemre esik visszanyerni az energiámat a szabadság alatt."
+    },
+    {
+      "id": "x4",
+      "text": "Kimerültnek érzem magam, mielőtt a munkanap elkezdődik."
+    },
+    {
+      "id": "x5",
+      "text": "A kis feladatok sokkal nehezebbek, mint korábban."
+    },
+    {
+      "id": "x6",
+      "text": "Gyakran érzem, hogy fizikailag kimerültem a hét végére."
+    },
+    {
+      "id": "x7",
+      "text": "Kevésbé vagyok türelmes az emberekhez, mint korábban."
+    },
+    {
+      "id": "x8",
+      "text": "Úgy érzem, a legtöbb nap üresen futok."
+    },
+    {
+      "id": "d1",
+      "text": "Cinikusabb lettem a munkámmal kapcsolatban."
+    },
+    {
+      "id": "d2",
+      "text": "Kevésbé érdekel a munkám eredménye, mint korábban."
+    },
+    {
+      "id": "d3",
+      "text": "Azon kapom magam, hogy végigmegyek a mozdulatokon."
+    },
+    {
+      "id": "d4",
+      "text": "Kétlem, hogy a munkám jelent-e változást."
+    },
+    {
+      "id": "d5",
+      "text": "Amennyire lehet, kerülöm a munkára gondolást."
+    },
+    {
+      "id": "d6",
+      "text": "Úgy érzem, elszakadok azoktól, akikkel együtt dolgozom."
+    },
+    {
+      "id": "d7",
+      "text": "Nehezen kezdek érdeklődni a feladataim iránt."
+    },
+    {
+      "id": "d8",
+      "text": "Megteszem a minimumot, és amint lehet kikapcsolom."
+    },
+    {
+      "id": "i1",
+      "text": "Úgy érzem, nem csinálok semmi értelmeset."
+    },
+    {
+      "id": "i2",
+      "text": "Küzdök azért, hogy lássam saját fejlődésemet vagy eredményeimet."
+    },
+    {
+      "id": "i3",
+      "text": "Úgy érzem, nem vagyok hatékony a munkahelyemen felmerülő problémák megoldásában."
+    },
+    {
+      "id": "i4",
+      "text": "Kétlem, hogy képes vagyok-e jól végezni a munkámat."
+    },
+    {
+      "id": "i5",
+      "text": "Úgy érzem, elvesztettem az egykori képességeim iránti bizalmat."
+    },
+    {
+      "id": "i6",
+      "text": "Úgy érzem, hogy semmi, amit csinálok, nem fog változni."
+    },
+    {
+      "id": "i7",
+      "text": "A munkahelyi problémákat nehezebben kezelem, mint korábban."
+    },
+    {
+      "id": "i8",
+      "text": "Csalódott vagyok amiatt, amit elérek."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Kiegyensúlyozott",
+      "tagline": "Stresszszintje jelenleg kezelhetőnek tűnik.",
+      "summary": "Vannak fáradt napjaid, mint mindenkinek, de felépülsz, és továbbra is úgy érzed, hogy kapcsolatban állsz azzal, amit csinálsz. A kiégés kockázata jelenleg alacsonynak tűnik.",
+      "strengths": [
+        "Szabadidőben jól felépülsz",
+        "Még mindig találsz értelmet a munkádnak",
+        "Van energiád a munkán kívüli dolgokra"
+      ],
+      "growth": [
+        "Védje meg azokat a szokásait, amelyek stabilan tartanak",
+        "Vigyázzon a korai jelekre a forgalmas évszakokban",
+        "Érdeklődjön az Önnél feszültebbnek tűnő kollégákkal"
+      ],
+      "work": "Tartsa be a határokat az idő körül, és folytassa azt, ami működik – alvás, edzés, szünetek és valós szabadság.",
+      "tips": [
+        "Védje meg heti egy NEM-munka estét",
+        "Foglalja le most a következő igazi szünetet",
+        "Kérdezd meg az egyik kollégát, hogy áll valójában"
+      ]
+    },
+    "moderate": {
+      "name": "Feszült",
+      "tagline": "A stressz kezd megmutatkozni – cselekedj, mielőtt normálissá válna.",
+      "summary": "Gyakrabban vagy fáradt, és a munka nehezebbnek vagy kevésbé értelmesnek tűnhet, mint korábban. Ez az a pont, ahol a kis változtatásoknak van a legnagyobb hatása.",
+      "strengths": [
+        "Még mindig észreveszed, hogy valami elromlott",
+        "Vannak olyan területei az életednek, amelyek még mindig feltöltenek",
+        "Ezt néhány célzott változtatással megfordíthatja"
+      ],
+      "growth": [
+        "Ne várja meg a nyaralást, hogy megoldja ezt",
+        "Keresse meg a legnagyobb lefolyót, és állítson be egy határt körülötte",
+        "Beszélj valakivel, akiben megbízol, hogy mit érzel"
+      ],
+      "work": "Nézze meg a hetét: mely feladatok, emberek vagy órák terhelik meg leginkább? Vágja ki, delegálja vagy tárgyalja újra az egyiket, és óvja meg az igazi ebédszünetet.",
+      "tips": [
+        "Válasszon egy munkahatárt, és tartsa meg két hétig",
+        "Mozogj vagy sétálj napi 20 percet",
+        "Mondj el egy barátodnak vagy menedzsernek egy őszinte mondatot arról, hogy mit érzel"
+      ]
+    },
+    "high": {
+      "name": "Üresen fut",
+      "tagline": "A kiégés erős jeleit mutatja – kérjük, vegye ezt komolyan.",
+      "summary": "A kimerültség, az elszakadás vagy az önbizalom elvesztése erősen megmutatkozik számodra. Ez nem jellemhiba vagy gyengeség jele – ez történik, ha a stressz túl sokáig tart anélkül, hogy kellőképpen felépülne.",
+      "strengths": [
+        "Őszintén válaszoltál – ehhez bátorság kell",
+        "Már észrevetted, mi a baj",
+        "Ez támogatással és valódi változtatásokkal javulhat"
+      ],
+      "growth": [
+        "Ne próbálja egyedül vagy erősebb nyomással megjavítani",
+        "Ezen a héten beszéljen egy orvossal, egy mentális egészségügyi szakemberrel vagy egy megbízható személlyel",
+        "Csökkentse az igényeket, ahol csak lehet: szabadság, kevesebb kötelezettségvállalás, segítségkérés"
+      ],
+      "work": "A kiégés nem akaraterővel oldja meg magát. Vegyen ki valós időt, ha teheti, beszéljen a menedzserével vagy a HR-esével a munkaterhelésről, és kérjen szakmai támogatást.",
+      "tips": [
+        "Foglaljon időpontot orvoshoz vagy tanácsadóhoz ezen a héten",
+        "Mondd el egy olyan személynek, akiben megbízol, hogyan csinálod valójában",
+        "Vágjon ki egy kötelezettségvállalást a hetéből – még ma"
+      ]
+    }
+  }
+}

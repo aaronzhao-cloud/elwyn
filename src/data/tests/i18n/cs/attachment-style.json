@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Test stylu přílohy",
+  "navTitle": "Styl přílohy",
+  "tagline": "Uvědomte si, jak se spojujete v blízkých vztazích",
+  "metaDescription": "Bezplatný test stylu přílohy s 30 otázkami pro páry, randění a přátelství. Podívejte se na svůj bezpečný, úzkostný, vyhýbavý nebo strašný vzor a poté odemkněte kompletního průvodce za 6,99 $.",
+  "resultLabel": "Váš styl připojení",
+  "resultMeta": "Na základě úzkosti z blízkosti a vyhýbání se",
+  "barsTitle": "Vaše dvě skóre",
+  "disclaimer": "Tato zpráva je průvodcem sebereflexe, nikoli diagnózou nebo náhradou terapie. Pokud se vztah necítíte bezpečně nebo se cítíte ohromeni, obraťte se na kvalifikovaného odborníka.",
+  "locked": [
+    "Jak vypadá váš styl připojení v každodenních chvílích",
+    "Co děláte, když je blízkost nebo vzdálenost těžká",
+    "Jak se projevujete v randění, párech a blízkých přátelstvích",
+    "Praktické kroky, jak se cítit bezpečněji",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Způsob, jakým se spojujete s blízkými lidmi, hodně ovlivňuje: jak reagujete na pozdní odpověď, jak rychle si důvěřujete a co děláte, když je vztah těžký. Tento test s 30 otázkami měří dvě věci: jak moc si děláte starosti s blízkostí a jak moc se vyhýbáte opírání se o ostatní.",
+    "Společně vás tato dvě skóre zařadí do jednoho ze čtyř vzorů připoutanosti – bezpečné, úzkostné, vyhýbavé nebo ustrašené. Prohlédněte si svůj vzor zdarma a poté odemkněte úplného průvodce za 6,99 $."
+  ],
+  "highlights": [
+    "Úzkost z připoutanosti: jak moc se obáváte ztráty blízkosti a souhlasu",
+    "Vyhýbání se připoutání: jak moc je pro vás těžké spoléhat se na druhé",
+    "Váš styl: Bezpečný, Úzkostlivý, Vyhýbavý nebo Vyhýbavý strach",
+    "Jak se vaše dvě skóre spojují, aby utvářely každodenní blízké vztahy"
+  ],
+  "faq": [
+    {
+      "q": "Je to vhodné pro páry?",
+      "a": "Ano. Je napsán pro blízké vztahy obecně — randění, dlouhodobé páry a blízká přátelství. Můžete si to vzít sám; porovnání výsledků s partnerem je volitelné."
+    },
+    {
+      "q": "Je to klinický test nebo diagnóza?",
+      "a": "Ne. Je inspirován výzkumem příloh a je napsán pro každodenní sebereflexi. Nic nediagnostikuje a nenahrazuje terapeuta."
+    },
+    {
+      "q": "Může se můj styl přílohy změnit?",
+      "a": "Ano. Vzorce připoutání se naučíte a mohou se změnit s novými zkušenostmi, vztahy a úsilím – vaším výsledkem je momentální moment, nikoli doživotní trest."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: váš styl přílohy a vaše dvě skóre. Placené (6,99 $, jednorázově): úplný průvodce se vzory, dopadem na vztah a praktickými kroky."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Úzkost z blízkosti"
+    },
+    {
+      "key": "avoidance",
+      "name": "Vyhýbání se blízkosti"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Obávám se, že lidé, na kterých mi záleží, se o mě nestarají tak jako já o ně."
+    },
+    {
+      "id": "a2",
+      "text": "Často potřebuji ujištění, že mě můj partner nebo blízcí přátelé stále chtějí."
+    },
+    {
+      "id": "a3",
+      "text": "Jsem nervózní, když někomu, koho miluji, trvá dlouho, než odpovídá."
+    },
+    {
+      "id": "a4",
+      "text": "Někdy se bojím, že mi blízcí odejdou."
+    },
+    {
+      "id": "a5",
+      "text": "Všímám si malých změn v něčím tónu a obávám se, že něco není v pořádku."
+    },
+    {
+      "id": "a6",
+      "text": "Když se plány v krátké době změní, obávám se, že se mi ten druhý vyhýbá."
+    },
+    {
+      "id": "a7",
+      "text": "Těžko se uklidňuji po neshodě s někým blízkým."
+    },
+    {
+      "id": "a8",
+      "text": "Přemýšlím o způsobech, jak zabránit tomu, aby o mě lidé ztratili zájem."
+    },
+    {
+      "id": "a9",
+      "text": "Když jsem ve stresu, cítím se obzvláště potřebný."
+    },
+    {
+      "id": "a10",
+      "text": "Obávám se, že jsem příliš mnoho, než aby to lidé zvládli."
+    },
+    {
+      "id": "a11",
+      "text": "Málokdy si dělám starosti s tím, jestli mi na mně blízkým opravdu záleží."
+    },
+    {
+      "id": "a12",
+      "text": "Když je někdo zticha, obvykle předpokládám, že je jen zaneprázdněný."
+    },
+    {
+      "id": "a13",
+      "text": "Zůstávám v klidu, když musím chvíli počkat na odpověď přítele nebo partnera."
+    },
+    {
+      "id": "a14",
+      "text": "Potřebuji časté známky náklonnosti, abych se cítil bezpečně."
+    },
+    {
+      "id": "a15",
+      "text": "Někdy testuji, zda to někoho ještě zajímá, tím, že se stahuji nebo žádám o důkaz."
+    },
+    {
+      "id": "v1",
+      "text": "Raději na nikom nezávisím, dokonce ani na lidech, které miluji."
+    },
+    {
+      "id": "v2",
+      "text": "Když se věci dostanou příliš blízko, cítím nutkání se stáhnout."
+    },
+    {
+      "id": "v3",
+      "text": "Je pro mě těžké mluvit o svých pocitech s blízkými lidmi."
+    },
+    {
+      "id": "v4",
+      "text": "Osobní záležitosti si rád nechávám pro sebe."
+    },
+    {
+      "id": "v5",
+      "text": "Pokud někdo žádá o větší blízkost, než chci, cítím se nepříjemně."
+    },
+    {
+      "id": "v6",
+      "text": "Raději bych problémy řešil sám, než abych se opíral o někoho jiného."
+    },
+    {
+      "id": "v7",
+      "text": "Vyhýbám se tomu, abych jako první řekl „chybíš mi“ nebo „potřebuji tě“."
+    },
+    {
+      "id": "v8",
+      "text": "Cítím se nesvůj, když se vztah stane příliš vážným příliš rychle."
+    },
+    {
+      "id": "v9",
+      "text": "Když jsem zraněný, raději se odtáhnu, než abych to promluvil."
+    },
+    {
+      "id": "v10",
+      "text": "Držím lidi na délku paže, abych se nezranil."
+    },
+    {
+      "id": "v11",
+      "text": "Je pro mě snadné se spolehnout na lidi, kteří jsou mi blízcí."
+    },
+    {
+      "id": "v12",
+      "text": "Je mi příjemné sdílet své starosti s partnerem nebo blízkým přítelem."
+    },
+    {
+      "id": "v13",
+      "text": "Když potřebuji podporu, natáhnu se bez většího váhání."
+    },
+    {
+      "id": "v14",
+      "text": "Ustoupil jsem ze vztahů, které potřebovaly více citové blízkosti."
+    },
+    {
+      "id": "v15",
+      "text": "Cítím se bezpečně a otevřeně o tom, jak se cítím s lidmi, které miluji."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Zabezpečte",
+      "tagline": "Pohodlné s blízkostí a prostorem.",
+      "summary": "Zjistíte, že je docela snadné důvěřovat lidem a žádat o to, co potřebujete. Můžete si být blízcí, aniž byste ztratili sami sebe a trávit čas odděleně, aniž byste se museli bát, že vztah uvadá.",
+      "strengths": [
+        "Komunikujete potřeby přímo namísto napovídání",
+        "Nesouhlas zvládnete bez paniky nebo uzavření",
+        "Poskytujete a přijímáte podporu bez udržování skóre"
+      ],
+      "growth": [
+        "Nepředpokládejte, že každý najde blízkost tak snadno jako vy",
+        "Dávejte pozor na přehnané dávání partnerům, kteří nejsou připraveni se s vámi setkat na půli cesty",
+        "Neustále se přihlašujte – bezpečné neznamená, že nic nepotřebuje práci"
+      ],
+      "relationships": "Důvěru si budujete prostřednictvím důslednosti a rychle po konfliktu opravujete. Často jste klidnou kotvou ve vztahu.",
+      "tips": [
+        "Zeptejte se svého partnera, kvůli čemu se cítí bezpečně, místo abyste hádali",
+        "Jmenujte jednu malou potřebu tohoto týdne, než se změní ve větší stížnost",
+        "Udržujte svá vlastní přátelství a zájmy naživu vedle vašeho vztahu"
+      ]
+    },
+    "anxious": {
+      "name": "Úzkostlivý",
+      "tagline": "Hluboce vám záleží a obáváte se ztráty blízkosti.",
+      "summary": "V blízkých vztazích cítíte věci silně a rychle si všimnete malých posunů. Když se někdo odtáhne nebo ztichne, vaše mysl zaplní mezeru starostí – a můžete se více natáhnout, požádat o ujištění nebo se těžko uklidnit.",
+      "strengths": [
+        "Hluboce investovaný a pozorný ke vztahu",
+        "Rychle si všimnete, když je něco špatně",
+        "Velkorysý s láskou a úsilím"
+      ],
+      "growth": [
+        "Malé ticho není vždy varovným signálem",
+        "Hledání ujištění může lidi odstrčit, pokud se stane zkouškou",
+        "O vaší hodnotě nerozhoduje nálada někoho jiného"
+      ],
+      "relationships": "Chcete se cítit vyvolení, a když to uděláte, naplno se ukážete. Jasná a pravidelná komunikace o potřebách vám pomůže vyřešit mnohem více než rady nebo testy.",
+      "tips": [
+        "Než zareagujete na pomalou odpověď, počkejte 20 minut a udělejte něco, co upoutá vaši pozornost",
+        "Zeptejte se přímo na to, co potřebujete ('Rychlý text mi pomůže usadit se') místo testování",
+        "Když pocítíte nutkání stáhnout se nebo pronásledovat, nejprve si ten pocit zapište"
+      ]
+    },
+    "avoidant": {
+      "name": "Vyhýbavý",
+      "tagline": "Ceníte si nezávislosti a držíte city blízko své hrudi.",
+      "summary": "Jste zvyklí řešit věci sami a cítíte se nejpohodlněji, když máte prostor k dýchání. Když vztah vyžaduje více blízkosti nebo emocí, vaším instinktem je spíše ustoupit, než se přiklonit.",
+      "strengths": [
+        "Klidný a schopný pod tlakem",
+        "Respektování nezávislosti ostatních lidí",
+        "Řeší problémy bez vytváření dramatu"
+      ],
+      "growth": [
+        "Odtahování může vypadat, že je vám to jedno",
+        "Vyjadřování pocitů je dovednost – s praxí se to stává snazší",
+        "Nezávislost není totéž jako nikdy nikoho nepotřebovat"
+      ],
+      "relationships": "Péči projevujete spolehlivostí a praktickou pomocí. Vpustit lidi trochu dovnitř – počínaje malými pocity – vytvoří blízkost, kterou můžete tiše chtít.",
+      "tips": [
+        "Podělte se o jeden upřímný pocit denně s někým, komu důvěřujete",
+        "Když chcete prostor, řekněte: „Potřebuji hodinu, nejsem naštvaný“ místo toho, abyste jen ztichli",
+        "Všimněte si nutkání stáhnout se a zůstat v místnosti ještě jednu minutu navíc"
+      ]
+    },
+    "fearful": {
+      "name": "Bojácný-vyhýbavý",
+      "tagline": "Chcete blízkost a zároveň cítit nutkání chránit se.",
+      "summary": "Toužíte po hlubokém spojení, ale když se přiblíží, cítíte silný tah, abyste se ochránili. Může to vypadat, jako byste přišli a pak ustoupili – chtít ujištění a pak je těžké tomu věřit.",
+      "strengths": [
+        "Hluboce starostlivý a citlivý k ostatním",
+        "Silné vědomí, že něco není v pořádku",
+        "Schopný skutečného růstu, jakmile se budete cítit bezpečně"
+      ],
+      "growth": [
+        "Push-pull může být matoucí pro vás a vaše blízké",
+        "Rychlá důvěra následovaná náhlou vzdáleností stojí za zpomalení",
+        "Staré zranění může mluvit hlasitěji než přítomný okamžik"
+      ],
+      "relationships": "Nejlépe se vám daří s trpělivými, předvídatelnými lidmi a jasnými dohodami. Mluvit o svém vzoru push-pull nahlas snižuje jeho sílu.",
+      "tips": [
+        "Řekněte někomu, komu důvěřujete: 'Někdy se odtáhnu, když chci být opravdu blízko'",
+        "Když pocítíte nutkání odstoupit, řekněte to a domluvte se na čase odbavení",
+        "Získejte podporu od terapeuta nebo poradce, pokud se staré zkušenosti stále opakují"
+      ]
+    }
+  }
+}

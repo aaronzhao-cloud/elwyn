@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Ben partinin hayatıyım."
+    },
+    {
+      "id": "a1",
+      "text": "Başkaları için çok az endişe duyuyorum."
+    },
+    {
+      "id": "c1",
+      "text": "Ben her zaman hazırlıklıyım."
+    },
+    {
+      "id": "n1",
+      "text": "Kolayca strese girerim."
+    },
+    {
+      "id": "o1",
+      "text": "Zengin bir kelime dağarcığına sahibim."
+    },
+    {
+      "id": "e2",
+      "text": "Çok fazla konuşmuyorum."
+    },
+    {
+      "id": "a2",
+      "text": "İnsanlara ilgi duyuyorum."
+    },
+    {
+      "id": "c2",
+      "text": "Eşyalarımı etrafa bırakıyorum."
+    },
+    {
+      "id": "n2",
+      "text": "Çoğu zaman rahatım."
+    },
+    {
+      "id": "o2",
+      "text": "Soyut fikirleri anlamakta güçlük çekiyorum."
+    },
+    {
+      "id": "e3",
+      "text": "İnsanların yanında kendimi rahat hissediyorum."
+    },
+    {
+      "id": "a3",
+      "text": "İnsanlara hakaret ediyorum."
+    },
+    {
+      "id": "c3",
+      "text": "Detaylara dikkat ediyorum."
+    },
+    {
+      "id": "n3",
+      "text": "Bazı şeyler hakkında endişeleniyorum."
+    },
+    {
+      "id": "o3",
+      "text": "Canlı bir hayal gücüm var."
+    },
+    {
+      "id": "e4",
+      "text": "Ben arka planda tutuyorum."
+    },
+    {
+      "id": "a4",
+      "text": "Başkalarının duygularına sempati duyuyorum."
+    },
+    {
+      "id": "c4",
+      "text": "Ortalığı karıştırıyorum."
+    },
+    {
+      "id": "n4",
+      "text": "Nadiren üzgün hissediyorum."
+    },
+    {
+      "id": "o4",
+      "text": "Soyut fikirlerle ilgilenmiyorum."
+    },
+    {
+      "id": "e5",
+      "text": "Konuşmalara başlıyorum."
+    },
+    {
+      "id": "a5",
+      "text": "Başkalarının sorunları beni ilgilendirmiyor."
+    },
+    {
+      "id": "c5",
+      "text": "İşleri hemen hallediyorum."
+    },
+    {
+      "id": "n5",
+      "text": "Kolayca rahatsız olurum."
+    },
+    {
+      "id": "o5",
+      "text": "Mükemmel fikirlerim var."
+    },
+    {
+      "id": "e6",
+      "text": "Söyleyecek çok az şeyim var."
+    },
+    {
+      "id": "a6",
+      "text": "Yumuşak bir kalbim var."
+    },
+    {
+      "id": "c6",
+      "text": "Çoğu zaman eşyaları yerli yerlerine koymayı unutuyorum."
+    },
+    {
+      "id": "n6",
+      "text": "Kolayca sinirlenirim."
+    },
+    {
+      "id": "o6",
+      "text": "İyi bir hayal gücüm yok."
+    },
+    {
+      "id": "e7",
+      "text": "Partilerde birçok farklı insanla konuşuyorum."
+    },
+    {
+      "id": "a7",
+      "text": "Başkalarıyla pek ilgilenmiyorum."
+    },
+    {
+      "id": "c7",
+      "text": "Düzeni severim."
+    },
+    {
+      "id": "n7",
+      "text": "Ruh halimi çok değiştiriyorum."
+    },
+    {
+      "id": "o7",
+      "text": "Bazı şeyleri çabuk anlıyorum."
+    },
+    {
+      "id": "e8",
+      "text": "Dikkatleri üzerime çekmeyi sevmiyorum."
+    },
+    {
+      "id": "a8",
+      "text": "Başkalarına zaman ayırıyorum."
+    },
+    {
+      "id": "c8",
+      "text": "Görevlerimden kaçıyorum."
+    },
+    {
+      "id": "n8",
+      "text": "Sık sık ruh hali değişimleri yaşıyorum."
+    },
+    {
+      "id": "o8",
+      "text": "Zor kelimeler kullanıyorum."
+    },
+    {
+      "id": "e9",
+      "text": "İlgi odağı olmayı umursamıyorum."
+    },
+    {
+      "id": "a9",
+      "text": "Başkalarının duygularını hissediyorum."
+    },
+    {
+      "id": "c9",
+      "text": "Bir programı takip ediyorum."
+    },
+    {
+      "id": "n9",
+      "text": "Kolayca sinirlenirim."
+    },
+    {
+      "id": "o9",
+      "text": "Bir şeyler üzerinde düşünerek zaman harcıyorum."
+    },
+    {
+      "id": "e10",
+      "text": "Yabancıların yanında sessizim."
+    },
+    {
+      "id": "a10",
+      "text": "İnsanların kendilerini rahat hissetmelerini sağlıyorum."
+    },
+    {
+      "id": "c10",
+      "text": "İşimde titizim."
+    },
+    {
+      "id": "n10",
+      "text": "Sık sık üzgün hissediyorum."
+    },
+    {
+      "id": "o10",
+      "text": "Fikirlerle doluyum."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Bir şeyleri inşa etmek veya onarmak için ellerimi kullanmaktan hoşlanırım."
+    },
+    {
+      "id": "ir2",
+      "text": "Masa başında oturmak yerine dışarıda olmayı veya etrafta dolaşmayı seviyorum."
+    },
+    {
+      "id": "ir3",
+      "text": "Makineleri, aletleri veya ekipmanları kullanmaktan keyif alırım."
+    },
+    {
+      "id": "ir4",
+      "text": "Sonunda somut bir sonuç görebileceğim görevleri severim."
+    },
+    {
+      "id": "ir5",
+      "text": "Mekanik veya teknik şeylerin nasıl çalıştığını öğrenmek hoşuma gider."
+    },
+    {
+      "id": "ir6",
+      "text": "Aletler veya malzemelerle çalışmaktansa masa başında oturmayı tercih ederim."
+    },
+    {
+      "id": "ii1",
+      "text": "Temel nedenini anlayana kadar bir sorunu derinlemesine araştırmaktan hoşlanırım."
+    },
+    {
+      "id": "ii2",
+      "text": "Kalıpları bulmak için verileri veya kanıtları analiz etmeyi seviyorum."
+    },
+    {
+      "id": "ii3",
+      "text": "Konuları derinlemesine okumaktan veya araştırmaktan hoşlanırım."
+    },
+    {
+      "id": "ii4",
+      "text": "Nedenini sormayı ve açıklamaları test etmeyi seviyorum."
+    },
+    {
+      "id": "ii5",
+      "text": "Deneyler veya çalışmalar tasarlamaktan hoşlanırım."
+    },
+    {
+      "id": "ii6",
+      "text": "İşe yaradığı sürece bir şeyin neden olduğunu analiz etmeye zaman harcamamayı tercih ederim."
+    },
+    {
+      "id": "ia1",
+      "text": "Çizim yapmaktan, yazmaktan, tasarlamaktan veya bir şeyler yapmaktan keyif alıyorum."
+    },
+    {
+      "id": "ia2",
+      "text": "Orijinal fikirler bulmayı ve bunları ifade etmenin yollarını seviyorum."
+    },
+    {
+      "id": "ia3",
+      "text": "Görsel, hikaye veya müzik yaratmaktan keyif alırım."
+    },
+    {
+      "id": "ia4",
+      "text": "Doğaçlama yapabileceğim açık uçlu görevleri tercih ederim."
+    },
+    {
+      "id": "ia5",
+      "text": "Gündelik şeylerde güzelliği ve tasarımı fark ediyorum."
+    },
+    {
+      "id": "ia6",
+      "text": "Açık rutinleri açık uçlu yaratıcı görevlere tercih ederim."
+    },
+    {
+      "id": "is1",
+      "text": "İnsanların öğrenmesine veya sorunları çözmesine yardımcı olmaktan hoşlanırım."
+    },
+    {
+      "id": "is2",
+      "text": "İnsanları dinlemeyi ve onlara destek olmayı seviyorum."
+    },
+    {
+      "id": "is3",
+      "text": "Başkalarına öğretmekten, koçluk yapmaktan veya mentorluk yapmaktan keyif alırım."
+    },
+    {
+      "id": "is4",
+      "text": "Birinin gününü daha iyi hale getirebildiğimde kendimi iyi hissediyorum."
+    },
+    {
+      "id": "is5",
+      "text": "Günün büyük bölümünde insanlarla etkileşim halinde olduğum işleri tercih ederim."
+    },
+    {
+      "id": "is6",
+      "text": "Bütün gün insanlara yardım etmek yerine görevler üzerinde tek başıma çalışmayı tercih ederim."
+    },
+    {
+      "id": "ie1",
+      "text": "İnsanları ikna etmeyi ve fikir sunmayı seviyorum."
+    },
+    {
+      "id": "ie2",
+      "text": "Bir takımı hedefe doğru yönlendirmeyi seviyorum."
+    },
+    {
+      "id": "ie3",
+      "text": "Bir iş kurmaktan veya yeni bir girişim kurmaktan keyif alırım."
+    },
+    {
+      "id": "ie4",
+      "text": "Bir grupta sorumluluk almakta rahatım."
+    },
+    {
+      "id": "ie5",
+      "text": "Anlaşma yapmaktan ve anlaşma yapmaktan hoşlanırım."
+    },
+    {
+      "id": "ie6",
+      "text": "Başkalarına liderlik etmek ya da ikna etmektense bir planı izlemeyi tercih ederim."
+    },
+    {
+      "id": "ic1",
+      "text": "Bilgileri, dosyaları ve programları organize etmekten hoşlanırım."
+    },
+    {
+      "id": "ic2",
+      "text": "Açık süreçleri ve kontrol listelerini takip etmeyi seviyorum."
+    },
+    {
+      "id": "ic3",
+      "text": "Doğru kayıt veya elektronik tablo tutma konusunda iyiyim."
+    },
+    {
+      "id": "ic4",
+      "text": "Açık kurallar ve öngörülebilir adımlarla çalışmayı tercih ederim."
+    },
+    {
+      "id": "ic5",
+      "text": "Hiçbir şeyin kaçırılmadığından emin olmak için ayrıntıları kontrol etmekten hoşlanırım."
+    },
+    {
+      "id": "ic6",
+      "text": "Dosyaları, programları veya kayıtları düzenlemeyi sevmiyorum."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Tipik bir iş gününde en çok hangi görevden keyif alırsınız?",
+      "options": [
+        {
+          "text": "Bozuk bir sistemi onarmak veya çalışan bir şey inşa etmek"
+        },
+        {
+          "text": "Bir model bulmak için verileri araştırmak"
+        },
+        {
+          "text": "Arayüz veya görsel gibi orijinal bir şey tasarlamak"
+        },
+        {
+          "text": "Birinin bir sorunu anlamasına ve çözmesine yardımcı olmak"
+        },
+        {
+          "text": "Bir fikri ortaya koymak veya bir projeye liderlik etmek"
+        },
+        {
+          "text": "Bilgilerin net adımlar ve kontrol listeleri halinde düzenlenmesi"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "İşyerinde sizi en çok gururlandıran sonuç hangisi?",
+      "options": [
+        {
+          "text": "Zor bir sorun çözüldü"
+        },
+        {
+          "text": "İnsanların güzel ya da hoş bulduğu bir şey"
+        },
+        {
+          "text": "Büyümesine veya başarılı olmasına yardım ettiğim biri"
+        },
+        {
+          "text": "Bir anlaşma tamamlandı veya bir karar kazanıldı"
+        },
+        {
+          "text": "Hiçbir yarım kalmış iş olmadan zamanında teslim edilen bir proje"
+        },
+        {
+          "text": "Sorunsuz çalışan, kendi ellerimle yaptığım bir şey"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Bir takımda doğal olarak hangi rolü üstlenirsiniz?",
+      "options": [
+        {
+          "text": "Zor kısmın derinliklerine inen uzman"
+        },
+        {
+          "text": "Her şeyi yolunda tutan planlayıcı"
+        },
+        {
+          "text": "Kararları ileri iten ikna edici"
+        },
+        {
+          "text": "İnsanları bağlantıda tutan dinleyici"
+        },
+        {
+          "text": "Yeni bir bakış açısı getiren fikir insanı"
+        },
+        {
+          "text": "Pratik işi yaptıran kişi"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Hangi ortamda çalışmayı tercih edersiniz?",
+      "options": [
+        {
+          "text": "Uzun süre odaklanabileceğim sessiz bir alan"
+        },
+        {
+          "text": "Araçlar ve sistemlerle uygulamalı bir ortam"
+        },
+        {
+          "text": "Fikirlerin görsel olarak şekillendiği bir stüdyo"
+        },
+        {
+          "text": "Bütün gün insanlarla konuştuğum bir ekip"
+        },
+        {
+          "text": "Hedeflerin ve rekabetin olduğu hızlı tempolu bir yer"
+        },
+        {
+          "text": "Açık kurallara ve programlara sahip yapılandırılmış bir yer"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "En çok hangi tür öğrenmeyi seviyorsunuz?",
+      "options": [
+        {
+          "text": "Teknik bir konunun derinliklerine dalmak"
+        },
+        {
+          "text": "Bir pratik beceride ustalaşana kadar pratik yapmak"
+        },
+        {
+          "text": "Yaratıcı fikirleri ve tasarımı keşfetmek"
+        },
+        {
+          "text": "İnsanları ve onları neyin harekete geçirdiğini anlamak"
+        },
+        {
+          "text": "Tartışmalara liderlik etmek ve başkalarını ikna etmek"
+        },
+        {
+          "text": "Açık ve güvenilir süreçlere hakim olmak"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Daha yüksek bir maaşı hangi iş sonucuyla takas edersiniz?",
+      "options": [
+        {
+          "text": "Zor sorunları çözme"
+        },
+        {
+          "text": "Somut bir şey inşa etmek"
+        },
+        {
+          "text": "Yaratıcı özgürlük"
+        },
+        {
+          "text": "İnsanlara yardım etmek"
+        },
+        {
+          "text": "Etki ve tanınma"
+        },
+        {
+          "text": "İstikrar ve düzen"
+        }
+      ]
+    }
+  ]
+}

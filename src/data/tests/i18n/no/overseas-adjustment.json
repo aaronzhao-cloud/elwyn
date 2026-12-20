@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Oversjøisk justeringstest",
+  "navTitle": "Oversjøisk justering",
+  "tagline": "Se hvor godt du kommer deg til rette i livet i utlandet",
+  "metaDescription": "Gratis 30 spørsmåls oversjøisk tilpasningstest for studenter, expats og nye innvandrere. Sjekk din sosiale, praktiske og emosjonelle passform, og lås opp råd for $7,90.",
+  "resultLabel": "Justeringsnivået ditt",
+  "resultMeta": "Basert på tilhørighet, hverdagssikkerhet og følelsesmessig balanse",
+  "barsTitle": "Dine tre poengsummer",
+  "disclaimer": "Denne rapporten er en selvrefleksjonsguide for personer som bor, studerer eller jobber i utlandet. Det er ikke en psykisk helsediagnose. Hvis du føler deg vedvarende lav, engstelig eller utrygg, vennligst kontakt en kvalifisert profesjonell eller lokal støttetjeneste.",
+  "locked": [
+    "Hvor du setter deg til rette - og hvor friksjonen er",
+    "Hva dine tre poengsum betyr for hverdagen din i utlandet",
+    "Praktiske grep for venner, språk og hverdagssikkerhet",
+    "Hvordan takle hjemlengsel og ensomme uker",
+    "En ren PDF du kan beholde"
+  ],
+  "intro": [
+    "Å bo i utlandet er spennende og utmattende på samme tid. Denne testen med 30 spørsmål ser på tre deler av å finne seg til rette: hvor knyttet du føler deg til folk her, hvor trygg du er i hverdagen og hvor balanserte følelsene dine er.",
+    "Du får det totale justeringsnivået ditt gratis. Lås opp hele guiden for $7,90 for å se hvor friksjonen er og hva du skal gjøre med det - enten du er en internasjonal student, en expat eller en ny innvandrer."
+  ],
+  "highlights": [
+    "Sosial tilhørighet — venner, fellesskap og hjemmefølelse med mennesker",
+    "Hverdagssikkerhet — språk, ærend, systemer og daglige rutiner",
+    "Emosjonell balanse - humør, hjemlengsel, mestring og håp",
+    "Et samlet justeringsnivå fra \"fortsatt finne føttene dine\" til \"avgjort\""
+  ],
+  "faq": [
+    {
+      "q": "Hvem er denne testen for?",
+      "a": "Internasjonale studenter, folk på arbeidsoppgaver, nye innvandrere og alle som har flyttet til et nytt land de siste årene."
+    },
+    {
+      "q": "Er det normalt å føle seg ensom i utlandet?",
+      "a": "Veldig. De fleste har ensomme eller frustrerende uker når de flytter til utlandet. En lav poengsum er ikke en fiasko – den viser hvor støtte eller en ny tilnærming vil hjelpe mest."
+    },
+    {
+      "q": "Hva er gratis og hva betales?",
+      "a": "Gratis: ditt generelle justeringsnivå og dine tre poengstreker. Betalt ($7,90, én gang): den fullstendige guiden med hva poengsummene dine betyr, praktiske trinn og mestringstips."
+    },
+    {
+      "q": "Trenger jeg en konto eller e-post?",
+      "a": "Ingen konto nødvendig. Svarene dine er knyttet til en privat rapportlenke, og betalingen håndteres av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Sosial tilhørighet"
+    },
+    {
+      "key": "practical",
+      "name": "Hverdagstillit"
+    },
+    {
+      "key": "emotional",
+      "name": "Emosjonell balanse"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Jeg har minst én person her jeg kan ringe hvis jeg trenger hjelp."
+    },
+    {
+      "id": "b2",
+      "text": "Jeg vet hvordan jeg skal være med på sosiale sammenkomster her uten å føle meg malplassert."
+    },
+    {
+      "id": "b3",
+      "text": "Jeg føler meg som en del av et fellesskap i min nåværende by."
+    },
+    {
+      "id": "b4",
+      "text": "Jeg synes det er lett å starte samtaler med lokalbefolkningen."
+    },
+    {
+      "id": "b5",
+      "text": "Jeg føler meg komfortabel med å invitere noen ut på en kaffe eller et måltid."
+    },
+    {
+      "id": "b6",
+      "text": "Jeg har folk jeg kan feire gode nyheter med."
+    },
+    {
+      "id": "b7",
+      "text": "Jeg føler meg malplassert i sosiale situasjoner her."
+    },
+    {
+      "id": "b8",
+      "text": "Jeg føler meg ofte som en outsider som ser inn."
+    },
+    {
+      "id": "b9",
+      "text": "Jeg vet hvor jeg kan møte folk som deler mine interesser her."
+    },
+    {
+      "id": "b10",
+      "text": "Jeg kan være meg selv rundt folk her."
+    },
+    {
+      "id": "p1",
+      "text": "Jeg kan håndtere hverdagens ærend her uten å føle meg fortapt."
+    },
+    {
+      "id": "p2",
+      "text": "Jeg forstår hvordan lokale systemer fungerer – transport, bank, helsevesen, bolig."
+    },
+    {
+      "id": "p3",
+      "text": "Jeg føler meg trygg på å bruke det lokale språket i daglige situasjoner."
+    },
+    {
+      "id": "p4",
+      "text": "Når noe går galt - en regning, en avtale, et skjema - vet jeg hvem jeg skal spørre eller hvor jeg skal gå."
+    },
+    {
+      "id": "p5",
+      "text": "Jeg har min grunnleggende rutine her sortert: dagligvarer, transport og hjem."
+    },
+    {
+      "id": "p6",
+      "text": "Jeg kan finne informasjonen jeg trenger på det lokale språket uten mye stress."
+    },
+    {
+      "id": "p7",
+      "text": "Daglig papirarbeid her får meg til å føle meg hjelpeløs."
+    },
+    {
+      "id": "p8",
+      "text": "Jeg unngår situasjoner der jeg må snakke det lokale språket."
+    },
+    {
+      "id": "p9",
+      "text": "Jeg vet hvilke butikker, tjenester og apper som fungerer best for hverdagen her."
+    },
+    {
+      "id": "p10",
+      "text": "Jeg føler at jeg har kontroll over hverdagen min her."
+    },
+    {
+      "id": "e1",
+      "text": "Jeg føler meg godt til rette i mitt nye liv her."
+    },
+    {
+      "id": "e2",
+      "text": "Jeg kan nyte livet mitt her selv når jeg savner hjem."
+    },
+    {
+      "id": "e3",
+      "text": "Humøret mitt er stort sett stabilt fra uke til uke."
+    },
+    {
+      "id": "e4",
+      "text": "Jeg har sunne måter å takle på når jeg har hjemlengsel."
+    },
+    {
+      "id": "e5",
+      "text": "Jeg føler meg mest ensom her."
+    },
+    {
+      "id": "e6",
+      "text": "Savn av mine gamle venner og familie hindrer meg i å bygge et liv her."
+    },
+    {
+      "id": "e7",
+      "text": "Jeg er ofte bekymret for at jeg aldri vil passe inn her."
+    },
+    {
+      "id": "e8",
+      "text": "Jeg kan snakke med noen når ting føles vanskelig."
+    },
+    {
+      "id": "e9",
+      "text": "Jeg sover og hviler godt de fleste ukene."
+    },
+    {
+      "id": "e10",
+      "text": "Jeg føler meg håpefull om livet mitt her."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Avgjort",
+      "tagline": "Du har bygget et liv her som stort sett fungerer.",
+      "summary": "Du føler deg hjemme i hverdagen din, du har folk du kan stole på og du kan takle de vanskeligere ukene uten å miste fotfestet.",
+      "strengths": [
+        "Sterke hverdagsrutiner og lokal kunnskap",
+        "Et støttenettverk du kan støtte deg på",
+        "Sunne måter å takle hjemlengsel på"
+      ],
+      "growth": [
+        "Fortsett å investere i vennskap – de trenger fortsatt vedlikehold",
+        "Se etter \"andre dukkert\" når det nye tar slutt",
+        "Gi plass til folk som er nyere enn deg"
+      ],
+      "relationships": "Du er på et godt sted å bygge dypere lokale vennskap. Fortsett å si ja til invitasjoner og ta det første grepet også.",
+      "tips": [
+        "Planlegg en sosial plan i uken",
+        "Hold én lokal tradisjon og én hjemmefra",
+        "Sjekk inn noen som har flyttet hit nylig enn deg"
+      ]
+    },
+    "moderate": {
+      "name": "Setter seg inn",
+      "tagline": "Du finner føttene dine - noen deler føles lette, andre krever fortsatt innsats.",
+      "summary": "Du har gode dager og harde dager. Deler av livet her føles allerede normalt, mens andre områder – venner, språk eller papirarbeid – fortsatt føles som jobb.",
+      "strengths": [
+        "Du tilpasser deg og dukker stadig opp",
+        "Du vet allerede hva som er vanskelig og hva som fungerer",
+        "Du har gjort fremskritt siden du ankom"
+      ],
+      "growth": [
+        "Ensomme eller frustrerende uker er normalt - de er ikke bevis på at du mislykkes",
+        "Målrett det ene området som drenerer deg mest",
+        "Ikke vent til du føler deg klar til å nå ut"
+      ],
+      "relationships": "Du har kanskje en liten sirkel allerede. Prøv en lavtrykksaktivitet denne måneden (en klasse, en hobbygruppe, et frivillig skift) for å møte mennesker med felles interesser.",
+      "tips": [
+        "Velg den laveste av de tre poengsummene dine og gjør en liten handling denne uken",
+        "Bestill en ting du ser frem til i kalenderen",
+        "Fortell en person hjemme hvordan du egentlig har det"
+      ]
+    },
+    "low": {
+      "name": "Finner fortsatt føttene dine",
+      "tagline": "Livet her føles vanskelig akkurat nå - og det er mer vanlig enn folk innrømmer.",
+      "summary": "Hverdagsoppgaver, å få venner eller humøret ditt kan føles som en kamp for øyeblikket. Mange mennesker treffer dette stadiet etter å ha flyttet til utlandet - det betyr ikke at du gjorde feil trekk.",
+      "strengths": [
+        "Du er ærlig om hvordan ting går",
+        "Du bærer mye på en gang og går fortsatt",
+        "Små endringer kan gjøre en større forskjell enn du tror"
+      ],
+      "growth": [
+        "Isolasjon får alt til å føles verre - tilkobling er førsteprioritet",
+        "Del store problemer i ett lite skritt av gangen",
+        "Vurder profesjonell eller samfunnsstøtte tidlig, ikke bare når ting blir verre"
+      ],
+      "relationships": "Start med én person: en klassekamerat, en kollega, en nabo eller et nettsamfunn fra hjemlandet ditt. En samtale i uken er nok til å begynne.",
+      "tips": [
+        "Velg det minste mulige trinnet: én melding, én tur, én avtale",
+        "Be om hjelp fra en studenttjeneste, samfunnshus eller lokal hjelpetelefon",
+        "Hvis du føler deg vedvarende lav eller utrygg, kontakt lege eller psykisk helsepersonell"
+      ]
+    }
+  }
+}

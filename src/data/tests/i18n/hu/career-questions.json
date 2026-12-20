@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Én vagyok a párt élete."
+    },
+    {
+      "id": "a1",
+      "text": "Kevés aggodalmat érzek mások iránt."
+    },
+    {
+      "id": "c1",
+      "text": "Mindig készen állok."
+    },
+    {
+      "id": "n1",
+      "text": "Könnyen stresszes leszek."
+    },
+    {
+      "id": "o1",
+      "text": "Gazdag szókincsem van."
+    },
+    {
+      "id": "e2",
+      "text": "Nem beszélek sokat."
+    },
+    {
+      "id": "a2",
+      "text": "Érdekelnek az emberek."
+    },
+    {
+      "id": "c2",
+      "text": "Otthagyom a holmimat."
+    },
+    {
+      "id": "n2",
+      "text": "Az idő nagy részében nyugodt vagyok."
+    },
+    {
+      "id": "o2",
+      "text": "Nehezen értem az absztrakt gondolatokat."
+    },
+    {
+      "id": "e3",
+      "text": "Jól érzem magam az emberek között."
+    },
+    {
+      "id": "a3",
+      "text": "sértegetem az embereket."
+    },
+    {
+      "id": "c3",
+      "text": "Odafigyelek a részletekre."
+    },
+    {
+      "id": "n3",
+      "text": "Aggódom a dolgok miatt."
+    },
+    {
+      "id": "o3",
+      "text": "Élénk képzelőerőm van."
+    },
+    {
+      "id": "e4",
+      "text": "a háttérben tartom."
+    },
+    {
+      "id": "a4",
+      "text": "Együttérzek mások érzéseivel."
+    },
+    {
+      "id": "c4",
+      "text": "összezavarom a dolgokat."
+    },
+    {
+      "id": "n4",
+      "text": "Ritkán érzem magam kéknek."
+    },
+    {
+      "id": "o4",
+      "text": "Nem érdekelnek az absztrakt ötletek."
+    },
+    {
+      "id": "e5",
+      "text": "beszélgetéseket kezdek."
+    },
+    {
+      "id": "a5",
+      "text": "Nem érdekelnek mások problémái."
+    },
+    {
+      "id": "c5",
+      "text": "Azonnal elvégzem a házimunkát."
+    },
+    {
+      "id": "n5",
+      "text": "Könnyen megzavarom."
+    },
+    {
+      "id": "o5",
+      "text": "Kiváló ötleteim vannak."
+    },
+    {
+      "id": "e6",
+      "text": "Kevés mondanivalóm van."
+    },
+    {
+      "id": "a6",
+      "text": "lágy szívem van."
+    },
+    {
+      "id": "c6",
+      "text": "Gyakran elfelejtem visszatenni a dolgokat a megfelelő helyükre."
+    },
+    {
+      "id": "n6",
+      "text": "könnyen ideges leszek."
+    },
+    {
+      "id": "o6",
+      "text": "nincs jó képzelőerőm."
+    },
+    {
+      "id": "e7",
+      "text": "Sokféle emberrel beszélgetek a bulikon."
+    },
+    {
+      "id": "a7",
+      "text": "Nem igazán érdekelnek mások."
+    },
+    {
+      "id": "c7",
+      "text": "Szeretem a rendet."
+    },
+    {
+      "id": "n7",
+      "text": "Sokat változtat a hangulatom."
+    },
+    {
+      "id": "o7",
+      "text": "Gyorsan megértem a dolgokat."
+    },
+    {
+      "id": "e8",
+      "text": "Nem szeretem felhívni magamra a figyelmet."
+    },
+    {
+      "id": "a8",
+      "text": "Szakítok időt másokra."
+    },
+    {
+      "id": "c8",
+      "text": "Kibújok a kötelességeim alól."
+    },
+    {
+      "id": "n8",
+      "text": "Gyakran vannak hangulatingadozásaim."
+    },
+    {
+      "id": "o8",
+      "text": "Nehéz szavakat használok."
+    },
+    {
+      "id": "e9",
+      "text": "Nem bánom, hogy a figyelem középpontjában vagyok."
+    },
+    {
+      "id": "a9",
+      "text": "Érzem mások érzelmeit."
+    },
+    {
+      "id": "c9",
+      "text": "betartom a menetrendet."
+    },
+    {
+      "id": "n9",
+      "text": "Könnyen irritálok."
+    },
+    {
+      "id": "o9",
+      "text": "Időt töltök a dolgok elmélkedésével."
+    },
+    {
+      "id": "e10",
+      "text": "Csendes vagyok idegenek közelében."
+    },
+    {
+      "id": "a10",
+      "text": "Megnyugtatom az embereket."
+    },
+    {
+      "id": "c10",
+      "text": "Igényes vagyok a munkámban."
+    },
+    {
+      "id": "n10",
+      "text": "Gyakran érzem magam kéknek."
+    },
+    {
+      "id": "o10",
+      "text": "Tele vagyok ötletekkel."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Szívesen dolgozom a kezemmel dolgokat építeni vagy javítani."
+    },
+    {
+      "id": "ir2",
+      "text": "Szeretek a szabadban lenni vagy mozogni, mint az íróasztalnál ülni."
+    },
+    {
+      "id": "ir3",
+      "text": "Szívesen kezelnék gépeket, szerszámokat vagy berendezéseket."
+    },
+    {
+      "id": "ir4",
+      "text": "Szeretem azokat a feladatokat, ahol a végén konkrét eredményt látok."
+    },
+    {
+      "id": "ir5",
+      "text": "Szeretem megtanulni, hogyan működnek a mechanikai vagy műszaki dolgok."
+    },
+    {
+      "id": "ir6",
+      "text": "Inkább ülök az íróasztalhoz, minthogy szerszámokkal vagy anyagokkal dolgozzak."
+    },
+    {
+      "id": "ii1",
+      "text": "Addig szeretek beleásni egy problémába, amíg meg nem értem a kiváltó okot."
+    },
+    {
+      "id": "ii2",
+      "text": "Szeretek adatokat vagy bizonyítékokat elemezni, hogy mintákat találjak."
+    },
+    {
+      "id": "ii3",
+      "text": "Szeretek olvasni vagy mélyen kutatni témákat."
+    },
+    {
+      "id": "ii4",
+      "text": "Szeretek kérdezni, hogy miért, és tesztelni a magyarázatokat."
+    },
+    {
+      "id": "ii5",
+      "text": "Szívesen terveznék kísérleteket vagy tanulmányokat."
+    },
+    {
+      "id": "ii6",
+      "text": "Inkább nem töltöm az időt azzal, hogy elemezzem, miért történt valami, amíg működik."
+    },
+    {
+      "id": "ia1",
+      "text": "Szeretek rajzolni, írni, tervezni vagy készíteni dolgokat."
+    },
+    {
+      "id": "ia2",
+      "text": "Szeretek eredeti ötletekkel és kifejezési módokkal előállni."
+    },
+    {
+      "id": "ia3",
+      "text": "Szívesen alkotnék látványelemeket, történeteket vagy zenét."
+    },
+    {
+      "id": "ia4",
+      "text": "Jobban szeretem a nyílt végű feladatokat, ahol tudok improvizálni."
+    },
+    {
+      "id": "ia5",
+      "text": "A mindennapi dolgokban észreveszem a szépséget és a dizájnt."
+    },
+    {
+      "id": "ia6",
+      "text": "Jobban szeretem a világos rutinokat, mint a nyílt végű kreatív feladatokat."
+    },
+    {
+      "id": "is1",
+      "text": "Szeretek segíteni az embereknek tanulni vagy problémákat megoldani."
+    },
+    {
+      "id": "is2",
+      "text": "Szeretem meghallgatni az embereket és támogatni őket."
+    },
+    {
+      "id": "is3",
+      "text": "Szívesen tanítanék, tanítanék vagy mentorálnék másokat."
+    },
+    {
+      "id": "is4",
+      "text": "Jól érzem magam, ha szebbé tehetem valaki napját."
+    },
+    {
+      "id": "is5",
+      "text": "Inkább olyan munkát szeretek, ahol a nap nagy részében emberekkel találkozom."
+    },
+    {
+      "id": "is6",
+      "text": "Inkább egyedül dolgozom a feladatokon, mint hogy egész nap segítsek embereken."
+    },
+    {
+      "id": "ie1",
+      "text": "Szeretem az embereket meggyőzni és ötleteket hirdetni."
+    },
+    {
+      "id": "ie2",
+      "text": "Szeretek egy csapatot egy cél felé vezetni."
+    },
+    {
+      "id": "ie3",
+      "text": "Szívesen indítok vállalkozást vagy új vállalkozást."
+    },
+    {
+      "id": "ie4",
+      "text": "Jól érzem magam csoportban."
+    },
+    {
+      "id": "ie5",
+      "text": "Szeretek tárgyalni és üzleteket kötni."
+    },
+    {
+      "id": "ie6",
+      "text": "Inkább követek egy tervet, mintsem hogy vezesselek vagy rábeszéljek másokat."
+    },
+    {
+      "id": "ic1",
+      "text": "Szeretek információkat, fájlokat és menetrendeket rendszerezni."
+    },
+    {
+      "id": "ic2",
+      "text": "Szeretem az egyértelmű folyamatokat és ellenőrző listákat követni."
+    },
+    {
+      "id": "ic3",
+      "text": "Jól tudok pontos nyilvántartásokat vagy táblázatokat vezetni."
+    },
+    {
+      "id": "ic4",
+      "text": "Jobban szeretem a világos szabályokkal, kiszámítható lépésekkel végzett munkát."
+    },
+    {
+      "id": "ic5",
+      "text": "Szeretem ellenőrizni a részleteket, hogy megbizonyosodjon arról, hogy semmi sem marad el."
+    },
+    {
+      "id": "ic6",
+      "text": "Nem szeretem a fájlok, ütemtervek vagy nyilvántartások rendszerezését."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Melyik feladatnak örülnél a legjobban egy átlagos munkanapon?",
+      "options": [
+        {
+          "text": "Meghibásodott rendszer javítása, vagy valami működő építése"
+        },
+        {
+          "text": "Az adatokba való beleásás a minta megtalálásához"
+        },
+        {
+          "text": "Valami eredeti tervezés, például interfész vagy látványelem"
+        },
+        {
+          "text": "Segítsen valakinek megérteni és megoldani egy problémát"
+        },
+        {
+          "text": "Ötlet bemutatása vagy projekt vezetése"
+        },
+        {
+          "text": "Az információk egyértelmű lépésekbe és ellenőrző listákba rendezése"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Melyik eredményre a legbüszkébb a munkában?",
+      "options": [
+        {
+          "text": "Nehéz probléma megoldva"
+        },
+        {
+          "text": "Valamit, amit az emberek szépnek vagy kellemesnek találnak"
+        },
+        {
+          "text": "Valaki, akinek segítettem a növekedésben vagy a sikerben"
+        },
+        {
+          "text": "Lezárult az üzlet vagy egy döntés született"
+        },
+        {
+          "text": "Egy projekt, amelyet időben teljesítettek, laza vég nélkül"
+        },
+        {
+          "text": "Valami, ami zökkenőmentesen működik, saját kezemmel építettem"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Természetesen milyen szerepet tölt be egy csapatban?",
+      "options": [
+        {
+          "text": "A szakember, aki mélyen belemegy a nehéz részbe"
+        },
+        {
+          "text": "A tervező, aki mindent a pályán tart"
+        },
+        {
+          "text": "A meggyőző, aki előre viszi a döntéseket"
+        },
+        {
+          "text": "A hallgató, aki összeköti az embereket"
+        },
+        {
+          "text": "Az ötletember, aki új szöget hoz"
+        },
+        {
+          "text": "A cselekvő, aki elvégzi a gyakorlati munkát"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Melyik környezetben dolgoznál szívesebben?",
+      "options": [
+        {
+          "text": "Csendes hely, ahol hosszú szakaszokra koncentrálhatok"
+        },
+        {
+          "text": "Praktikus beállítás eszközökkel és rendszerekkel"
+        },
+        {
+          "text": "Egy stúdió, ahol az ötletek vizuálisan formálódnak"
+        },
+        {
+          "text": "Egy csapat, ahol egész nap beszélgetek az emberekkel"
+        },
+        {
+          "text": "Egy pörgős hely célokkal és versennyel"
+        },
+        {
+          "text": "Strukturált hely, világos szabályokkal és menetrendekkel"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Melyik tanulási formát élvezed a legjobban?",
+      "options": [
+        {
+          "text": "Mélyen merülni egy műszaki témába"
+        },
+        {
+          "text": "Gyakorlati készség gyakorlása, amíg el nem sajátítom"
+        },
+        {
+          "text": "Kreatív ötletek és design felfedezése"
+        },
+        {
+          "text": "Megérteni az embereket és azt, hogy mi teszi őket ketyegővé"
+        },
+        {
+          "text": "Megbeszélések vezetése és mások meggyőzése"
+        },
+        {
+          "text": "Világos, megbízható folyamatok elsajátítása"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Melyik munkavégzésért cserélne el magasabb fizetést?",
+      "options": [
+        {
+          "text": "Nehéz problémák megoldása"
+        },
+        {
+          "text": "Valami kézzelfogható építés"
+        },
+        {
+          "text": "Alkotói szabadság"
+        },
+        {
+          "text": "Az emberek segítése"
+        },
+        {
+          "text": "Befolyás és elismerés"
+        },
+        {
+          "text": "Stabilitás és rend"
+        }
+      ]
+    }
+  ]
+}

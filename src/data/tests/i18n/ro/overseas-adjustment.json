@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Test de ajustare în străinătate",
+  "navTitle": "Ajustare de peste mări",
+  "tagline": "Vezi cât de bine te instalezi în viața în străinătate",
+  "metaDescription": "Test gratuit de ajustare în străinătate cu 30 de întrebări pentru studenți, expați și noi imigranți. Verifică-ți potrivirea socială, practică și emoțională, apoi deblochează sfaturi pentru 7,90 USD.",
+  "resultLabel": "Nivelul dvs. de ajustare",
+  "resultMeta": "Bazat pe apartenență, încredere de zi cu zi și echilibru emoțional",
+  "barsTitle": "Cele trei scoruri ale tale",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție pentru persoanele care trăiesc, studiază sau lucrează în străinătate. Nu este un diagnostic de sănătate mintală. Dacă vă simțiți în mod persistent scăpat, anxios sau nesigur, vă rugăm să contactați un profesionist calificat sau un serviciu de asistență local.",
+  "locked": [
+    "Unde vă instalați - și unde este frecarea",
+    "Ce înseamnă cele trei scoruri ale tale pentru viața de zi cu zi în străinătate",
+    "Pași practici pentru prieteni, limbaj și încredere de zi cu zi",
+    "Cum să faci față dorului de casă și săptămânilor de singurătate",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Traiul in strainatate este incitant si epuizant in acelasi timp. Acest test de 30 de întrebări analizează trei părți ale stabilirii: cât de conectat te simți cu oamenii de aici, cât de încrezător ești în viața de zi cu zi și cât de echilibrate sunt emoțiile tale.",
+    "Veți obține gratuit nivelul de ajustare general. Deblocați ghidul complet pentru 7,90 USD pentru a vedea unde este fricțiunea și ce să faceți în acest sens - indiferent dacă sunteți un student internațional, un expatriat sau un nou imigrant."
+  ],
+  "highlights": [
+    "Apartenenta sociala — prieteni, comunitate si senzatie ca acasa cu oamenii",
+    "Încrederea de zi cu zi — limbaj, comisioane, sisteme și rutine zilnice",
+    "Echilibrul emoțional - starea de spirit, dorul de casă, adaptarea și speranța",
+    "Un nivel general de ajustare de la „încă îți găsești picioarele” la „stabilit”"
+  ],
+  "faq": [
+    {
+      "q": "Pentru cine este acest test?",
+      "a": "Studenți internaționali, oameni aflați în misiune, noi imigranți și oricine s-a mutat într-o țară nouă în ultimii câțiva ani."
+    },
+    {
+      "q": "Este normal să te simți singur în străinătate?",
+      "a": "Foarte. Majoritatea oamenilor au săptămâni singure sau frustrante când se mută în străinătate. Un scor scăzut nu este un eșec - arată unde sprijinul sau o nouă abordare ar ajuta cel mai mult."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: nivelul general de ajustare și cele trei bare de scor. Plătit (7,90 USD, o singură dată): ghidul complet cu ceea ce înseamnă scorurile dvs., pași practici și sfaturi pentru a face față."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Apartenenta sociala"
+    },
+    {
+      "key": "practical",
+      "name": "Încrederea de zi cu zi"
+    },
+    {
+      "key": "emotional",
+      "name": "Echilibrul emoțional"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Am cel puțin o persoană aici pe care aș putea să o sun dacă aș avea nevoie de ajutor."
+    },
+    {
+      "id": "b2",
+      "text": "Știu cum să mă alătur la adunările sociale aici fără să mă simt deplasat."
+    },
+    {
+      "id": "b3",
+      "text": "Mă simt parte dintr-o comunitate din orașul meu actual."
+    },
+    {
+      "id": "b4",
+      "text": "Mi se pare ușor să încep conversații cu localnici."
+    },
+    {
+      "id": "b5",
+      "text": "Mă simt confortabil să invit pe cineva la o cafea sau la o masă."
+    },
+    {
+      "id": "b6",
+      "text": "Am oameni cu care pot sărbători vești bune."
+    },
+    {
+      "id": "b7",
+      "text": "Mă simt deplasat în situațiile sociale de aici."
+    },
+    {
+      "id": "b8",
+      "text": "Adesea mă simt ca un străin care caută înăuntru."
+    },
+    {
+      "id": "b9",
+      "text": "Știu unde să întâlnesc oameni care îmi împărtășesc interesele aici."
+    },
+    {
+      "id": "b10",
+      "text": "Pot fi eu însumi în jurul oamenilor de aici."
+    },
+    {
+      "id": "p1",
+      "text": "Mă descurc aici cu sarcinile de zi cu zi fără să mă simt pierdut."
+    },
+    {
+      "id": "p2",
+      "text": "Înțeleg cum funcționează sistemele locale - transport, servicii bancare, îngrijire medicală, locuințe."
+    },
+    {
+      "id": "p3",
+      "text": "Mă simt încrezător în utilizarea limbii locale în situațiile de zi cu zi."
+    },
+    {
+      "id": "p4",
+      "text": "Când ceva nu merge bine - o factură, o programare, un formular - știu pe cine să întreb sau unde să merg."
+    },
+    {
+      "id": "p5",
+      "text": "Am rutina mea de bază aici sortată: alimente, transport și acasă."
+    },
+    {
+      "id": "p6",
+      "text": "Pot găsi informațiile de care am nevoie în limba locală fără prea mult stres."
+    },
+    {
+      "id": "p7",
+      "text": "Hârtiile de zi cu zi aici mă fac să mă simt neajutorat."
+    },
+    {
+      "id": "p8",
+      "text": "Evit situațiile în care trebuie să vorbesc limba locală."
+    },
+    {
+      "id": "p9",
+      "text": "Știu care magazine, servicii și aplicații funcționează cel mai bine pentru viața de zi cu zi aici."
+    },
+    {
+      "id": "p10",
+      "text": "Mă simt în control asupra vieții mele de zi cu zi aici."
+    },
+    {
+      "id": "e1",
+      "text": "Mă simt stabilit în noua mea viață aici."
+    },
+    {
+      "id": "e2",
+      "text": "Mă pot bucura de viața mea aici chiar și atunci când îmi este dor de casă."
+    },
+    {
+      "id": "e3",
+      "text": "Starea mea de spirit este în mare parte stabilă de la o săptămână la alta."
+    },
+    {
+      "id": "e4",
+      "text": "Am moduri sănătoase de a face față când îmi este dor de casă."
+    },
+    {
+      "id": "e5",
+      "text": "Mă simt singur aici de cele mai multe ori."
+    },
+    {
+      "id": "e6",
+      "text": "Dorul de vechii prieteni și familie mă împiedică să-mi construiesc o viață aici."
+    },
+    {
+      "id": "e7",
+      "text": "De multe ori îmi fac griji că nu mă voi potrivi niciodată aici."
+    },
+    {
+      "id": "e8",
+      "text": "Pot vorbi cu cineva atunci când lucrurile sunt dificile."
+    },
+    {
+      "id": "e9",
+      "text": "Dorm și mă odihnesc bine în majoritatea săptămânilor."
+    },
+    {
+      "id": "e10",
+      "text": "Mă simt plin de speranță în ceea ce privește viața mea aici."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Asezat",
+      "tagline": "Ți-ai construit aici o viață care funcționează în mare parte.",
+      "summary": "Te simți ca acasă în rutina ta zilnică, ai oameni pe care te poți baza și poți face față săptămânilor mai grele fără să-ți pierzi picioarele.",
+      "strengths": [
+        "Rutine de zi cu zi puternice și know-how local",
+        "O rețea de asistență pe care te poți baza",
+        "Modalități sănătoase de a face față dorului de casă"
+      ],
+      "growth": [
+        "Continuați să investiți în prietenii – au încă nevoie de întreținere",
+        "Urmăriți-vă „a doua scufundare” când noutatea dispare",
+        "Fă loc pentru oameni mai noi decât tine"
+      ],
+      "relationships": "Ești într-un loc bun pentru a construi prietenii locale mai profunde. Continuă să spui da invitațiilor și fă și tu prima mișcare.",
+      "tips": [
+        "Programați un plan social pe săptămână",
+        "Păstrați o tradiție locală și una de acasă",
+        "Verificați pe cineva care s-a mutat aici mai recent decât tine"
+      ]
+    },
+    "moderate": {
+      "name": "Instalându-se în",
+      "tagline": "Îți găsești picioarele – unele părți se simt ușor, altele necesită efort.",
+      "summary": "Ai zile bune și zile grele. Anumite părți ale vieții de aici se simt deja normale, în timp ce alte domenii — prietenii, limba sau documentele — încă se simt ca de lucru.",
+      "strengths": [
+        "Te adaptezi și continui să apari",
+        "Știți deja ce este greu și ce funcționează",
+        "Ai făcut progrese de la sosire"
+      ],
+      "growth": [
+        "Săptămânile singuratice sau frustrante sunt normale – nu sunt o dovadă că eșuezi",
+        "Țintește zona care te drenează cel mai mult",
+        "Nu așteptați până când vă simțiți gata să contactați"
+      ],
+      "relationships": "Este posibil să aveți deja un cerc mic. Încercați o activitate cu presiune scăzută luna aceasta (o clasă, un grup de hobby, o tură de voluntariat) pentru a întâlni oameni cu interese comune.",
+      "tips": [
+        "Alegeți cel mai mic dintre cele trei scoruri și faceți o mică acțiune în această săptămână",
+        "Rezervați un lucru pe care îl așteptați cu nerăbdare în calendar",
+        "Spune-i unei persoane înapoi acasă cum te descurci cu adevărat"
+      ]
+    },
+    "low": {
+      "name": "Încă îți găsești picioarele",
+      "tagline": "Viața aici se simte grea acum - și asta este mai frecvent decât recunosc oamenii.",
+      "summary": "Sarcinile de zi cu zi, a-ți face prieteni sau starea ta de spirit se pot simți ca o luptă în acest moment. Mulți oameni au ajuns în această etapă după ce s-au mutat în străinătate - nu înseamnă că ați făcut o mișcare greșită.",
+      "strengths": [
+        "Ești sincer despre cum merg lucrurile",
+        "Porți multe deodată și încă mergi",
+        "Micile schimbări pot face o diferență mai mare decât crezi"
+      ],
+      "growth": [
+        "Izolarea face ca totul să se simtă mai rău – conexiunea este prima prioritate",
+        "Împărțiți problemele mari într-un pas mic la un moment dat",
+        "Luați în considerare sprijinul profesional sau comunitar din timp, nu numai atunci când lucrurile se înrăutățesc"
+      ],
+      "relationships": "Începeți cu o singură persoană: un coleg de clasă, un coleg, un vecin sau o comunitate online din țara dvs. de origine. O conversație pe săptămână este suficientă pentru a începe.",
+      "tips": [
+        "Alegeți cel mai mic pas posibil: un mesaj, o plimbare, o întâlnire",
+        "Solicitați ajutor de la un serviciu pentru studenți, un centru comunitar sau o linie de asistență locală",
+        "Dacă vă simțiți în mod persistent scăzut sau nesigur, contactați un medic sau un specialist în sănătate mintală"
+      ]
+    }
+  }
+}

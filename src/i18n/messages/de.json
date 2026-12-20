@@ -34,7 +34,7 @@
     "about": "Über",
     "privacy": "Datenschutzrichtlinie",
     "terms": "Nutzungsbedingungen",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Alle Rechte vorbehalten."
   },
   "common": {
     "startFree": "Kostenlos starten",
@@ -259,7 +259,7 @@
       "gapLine": "{name}: Die Rolle benötigt normalerweise etwa {need}, Ihre Antworten deuten auf {you} hin. Um die Lücke zu schließen: {tip}",
       "noGaps": "Keine großen blinden Flecken in Bezug auf die Eigenschaften, die dieser Rolle wichtig sind – beweisen Sie es weiterhin bei realen Projekten.",
       "why": "{work} Ihr Interessenprofil stimmt um {riasecFit} % mit dem überein, was Menschen in dieser Rolle gerne tun, und Ihre Persönlichkeitsantworten liegen um {traitFit} % nahe am typischen Profil der Rolle.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan1": "Beginnen Sie mit einer kleinen, echten Aufgabe in diesem Bereich (3–4 Stunden pro Woche) und erledigen Sie etwas, das Sie vorzeigen können. {watchOut}",
       "plan2": "Arbeiten Sie zuerst an der größten Lücke. {gap} Bitten Sie jemanden, der die Rolle bereits innehat, um 20 Minuten Feedback zu Ihrer Arbeit.",
       "plan3": "Packen Sie Ihre Arbeit in eine kurze Fallstudie und fügen Sie sie in Ihren Lebenslauf oder Ihr Portfolio ein. Bewerben Sie sich auf 5 Stellen oder übernehmen Sie ein verwandtes Projekt in Ihrem aktuellen Job."
     },

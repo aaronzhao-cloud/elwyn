@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kiểm tra phong cách học tập",
+  "navTitle": "Phong cách học tập",
+  "tagline": "Xem cách bạn tiếp nhận thông tin mới dễ dàng nhất",
+  "metaDescription": "Bài kiểm tra phong cách học tập gồm 20 câu hỏi miễn phí dành cho học sinh và phụ huynh. Tìm cách học ưa thích của bạn, sau đó mở khóa các mẹo và chiến lược học tập với giá 7,90 USD.",
+  "resultLabel": "Sở thích học tập của bạn",
+  "resultMeta": "Một trong bốn sở thích học tập",
+  "barsTitle": "Bốn sở thích của bạn",
+  "disclaimer": "Báo cáo này mô tả sở thích học tập chứ không phải khả năng. Nghiên cứu không chứng minh rằng việc dạy phù hợp với một phong cách sẽ nâng cao điểm số - hãy sử dụng nó như một cách để thay đổi cách học của bạn chứ không phải như một giới hạn.",
+  "locked": [
+    "Sở thích học tập chính của bạn và cách nó thể hiện trong lớp",
+    "Nghiên cứu các kỹ thuật phù hợp với cách bạn học",
+    "Cách ôn tập mà không mất thời gian vào những phương pháp không phù hợp với bạn",
+    "Cần thử điều gì nếu cách tiếp cận thông thường của bạn không còn hiệu quả",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Một số người nhớ một sơ đồ, những người khác nhớ một podcast, những người khác nhớ một trang ghi chú hoặc tự mình làm việc đó. Bài kiểm tra gồm 20 câu hỏi này cho thấy bạn cảm thấy cách tiếp nhận thông tin nào tự nhiên nhất — trực quan, nghe, đọc hoặc thực hành.",
+    "Nó được viết dành cho học sinh và phụ huynh muốn có thói quen học tập hiệu quả hơn. Xem tùy chọn chính của bạn miễn phí; mở khóa hướng dẫn đầy đủ với các kỹ thuật nghiên cứu với giá 7,90 USD."
+  ],
+  "highlights": [
+    "Trực quan - sơ đồ, biểu đồ, màu sắc và chi tiết trực quan",
+    "Nghe - giảng bài, thảo luận và giải thích thành tiếng",
+    "Đọc & Viết — ghi chú, tóm tắt và hướng dẫn bằng văn bản",
+    "Thực hành - thực hiện, thực hành và học hỏi bằng cách cố gắng"
+  ],
+  "faq": [
+    {
+      "q": "Điều này đã được khoa học chứng minh là có thể cải thiện điểm số chưa?",
+      "a": "Không. Nghiên cứu không chỉ ra rằng việc dạy mọi người theo phong cách họ ưa thích sẽ mang lại kết quả. Điều hữu ích là thực hành tích cực và kết hợp từng nhiệm vụ với phương pháp phù hợp - bài kiểm tra này là điểm khởi đầu để khám phá điều gì khiến bạn cảm thấy dễ dàng hơn."
+    },
+    {
+      "q": "Nó dành cho trẻ em hay người lớn?",
+      "a": "Các báo cáo được viết bằng tiếng Anh đơn giản và phù hợp nhất với học sinh lớn tuổi và người lớn. Những học sinh nhỏ tuổi hơn có thể trả lời chúng với sự giúp đỡ của phụ huynh."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: sở thích học tập chính của bạn và bốn thanh điểm của bạn. Trả phí ($7,90, một lần): nghiên cứu các kỹ thuật theo sở thích của bạn, cách kết hợp các phong cách và những gì cần thử khi một phương pháp ngừng hoạt động."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Trực quan"
+    },
+    {
+      "key": "listening",
+      "name": "Nghe"
+    },
+    {
+      "key": "reading",
+      "name": "Đọc & Viết"
+    },
+    {
+      "key": "handson",
+      "name": "Thực hành"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Tôi nhớ mọi thứ tốt hơn khi nhìn thấy chúng dưới dạng sơ đồ hoặc biểu đồ."
+    },
+    {
+      "id": "v2",
+      "text": "Tôi hình dung mọi thứ trong đầu khi ai đó giải thích chúng."
+    },
+    {
+      "id": "v3",
+      "text": "Tôi thích hướng dẫn bằng hình ảnh hoặc ảnh chụp màn hình."
+    },
+    {
+      "id": "v4",
+      "text": "Bản đồ tư duy đầy màu sắc giúp tôi sắp xếp các ý tưởng."
+    },
+    {
+      "id": "v5",
+      "text": "Tôi nhận thấy bố cục và chi tiết hình ảnh một cách nhanh chóng."
+    },
+    {
+      "id": "l1",
+      "text": "Tôi nhớ những gì tôi nghe trong bài giảng hoặc podcast tốt hơn những gì tôi đọc."
+    },
+    {
+      "id": "l2",
+      "text": "Tôi hiểu những ý tưởng mới tốt hơn khi ai đó giải thích chúng thành tiếng."
+    },
+    {
+      "id": "l3",
+      "text": "Tôi thích nói chuyện thông qua một vấn đề để tìm ra nó."
+    },
+    {
+      "id": "l4",
+      "text": "Tôi nhớ lời bài hát hoặc tiếng leng keng một cách dễ dàng."
+    },
+    {
+      "id": "l5",
+      "text": "Đọc to giúp tôi nhớ những gì tôi học."
+    },
+    {
+      "id": "r1",
+      "text": "Tôi học tốt nhất bằng cách đọc các ghi chú rõ ràng hoặc một hướng dẫn được viết tốt."
+    },
+    {
+      "id": "r2",
+      "text": "Tôi thích viết tóm tắt bằng lời của chính mình khi học."
+    },
+    {
+      "id": "r3",
+      "text": "Tôi nhớ thông tin tốt hơn sau khi viết nó ra."
+    },
+    {
+      "id": "r4",
+      "text": "Tôi thích hướng dẫn bằng văn bản hơn video."
+    },
+    {
+      "id": "r5",
+      "text": "Tôi ghi chú bằng câu đầy đủ hơn là bằng hình vẽ."
+    },
+    {
+      "id": "k1",
+      "text": "Tôi học tốt nhất bằng cách tự mình thử mọi thứ."
+    },
+    {
+      "id": "k2",
+      "text": "Tôi hiểu điều gì đó một khi tôi đã xây dựng hoặc thực hiện nó một lần."
+    },
+    {
+      "id": "k3",
+      "text": "Tôi thích một bản demo thực hành hơn là một lời giải thích dài dòng."
+    },
+    {
+      "id": "k4",
+      "text": "Tôi thích di chuyển xung quanh hoặc nghịch nghịch thứ gì đó trong khi suy nghĩ."
+    },
+    {
+      "id": "k5",
+      "text": "Tôi nhớ các bước tốt hơn sau khi thực hành chúng hơn là sau khi đọc về chúng."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Trực quan",
+      "tagline": "Bạn học bằng cách xem mọi thứ khớp với nhau như thế nào.",
+      "summary": "Sơ đồ, biểu đồ, màu sắc và bố cục sẽ in sâu vào trí nhớ của bạn. Bạn thường hiểu một chủ đề nhanh hơn một khi bạn có thể hình dung ra nó.",
+      "strengths": [
+        "Điểm mẫu và cấu trúc một cách nhanh chóng",
+        "Tốt trong việc hình dung các quy trình",
+        "Học tốt từ các bản demo và video"
+      ],
+      "growth": [
+        "Những bài học thuần túy bằng lời nói có thể khó theo dõi hơn",
+        "Bạn có thể mất quá nhiều thời gian để ghi chú trông đẹp mắt",
+        "Hãy thử kết hợp với việc thực hành thu hồi, không chỉ đọc lại sơ đồ"
+      ],
+      "work": "Biến ghi chú của bạn thành sơ đồ một trang và dạy sơ đồ đó cho người khác. Phác thảo bức tranh lớn trước khi đi sâu vào chi tiết.",
+      "tips": [
+        "Vẽ lại một chương dưới dạng bản đồ tư duy một trang từ trí nhớ",
+        "Chỉ sử dụng màu sắc cho các thuật ngữ chính",
+        "Sau khi xem video, hãy đóng nó lại và phác họa những gì bạn nhớ"
+      ]
+    },
+    "listening": {
+      "name": "Nghe",
+      "tagline": "Bạn học bằng cách nghe, nói và thảo luận về nó.",
+      "summary": "Các bài giảng, podcast và các cuộc trò chuyện luôn gắn bó với bạn. Việc giải thích thành tiếng một ý tưởng sẽ giúp bạn hiểu và ghi nhớ nó.",
+      "strengths": [
+        "Giỏi lắng nghe và nắm bắt những điểm chính",
+        "Học tốt trong các nhóm thảo luận và học tập",
+        "Trí nhớ bằng lời nói mạnh mẽ"
+      ],
+      "growth": [
+        "Những buổi đọc yên tĩnh có thể khiến bạn cảm thấy chậm",
+        "Bạn có thể nghĩ rằng bạn biết điều gì đó trước khi thực sự thử nghiệm nó",
+        "Môi trường ồn ào khiến việc tập trung khó khăn hơn"
+      ],
+      "work": "Học bằng cách giải thích to các khái niệm như thể bạn đang dạy chúng và sử dụng âm thanh nếu có thể. Ghép nối nó với các ghi chú bằng văn bản nhanh để bạn có thể xem lại.",
+      "tips": [
+        "Giải thích to chủ đề hôm nay trong hai phút mà không cần ghi chú",
+        "Ghi lại một bản tóm tắt bằng giọng nói ngắn và nghe nó sau",
+        "Học cùng bạn và thay phiên nhau dạy từng phần"
+      ]
+    },
+    "reading": {
+      "name": "Đọc & Viết",
+      "tagline": "Bạn học bằng cách đọc, viết và diễn đạt nó bằng từ ngữ của riêng bạn.",
+      "summary": "Giải thích, tóm tắt và ghi chú rõ ràng bằng văn bản giúp các ý tưởng được gắn kết. Viết ra mọi thứ là cách bạn nghĩ.",
+      "strengths": [
+        "Có khả năng tổ chức thông tin tốt bằng văn bản",
+        "Học tốt từ sách giáo khoa và hướng dẫn",
+        "Thói quen ghi chú mạnh mẽ"
+      ],
+      "growth": [
+        "Đọc dài có thể chuyển sang đọc lướt thụ động",
+        "Bạn có thể quá tin tưởng vào việc đọc lại thay vì tự kiểm tra",
+        "Chú ý sao chép ghi chú mà không hiểu"
+      ],
+      "work": "Đọc tích cực: đặt câu hỏi trước khi đọc, sau đó tóm tắt từng phần bằng từ ngữ của chính bạn và tự kiểm tra.",
+      "tips": [
+        "Sau mỗi trang, đóng sách lại và viết ba điểm chính",
+        "Biến tiêu đề thành câu hỏi và trả lời chúng",
+        "Viết lại ghi chú như một hướng dẫn ngắn cho người khác"
+      ]
+    },
+    "handson": {
+      "name": "Thực hành",
+      "tagline": "Bạn học bằng cách tự mình làm điều đó.",
+      "summary": "Việc thử nghiệm, thực hành và xây dựng sẽ biến ý tưởng thành hiện thực đối với bạn. Lý thuyết dài dòng mà không có nhiệm vụ thực hành sẽ nhanh chóng trở nên nhàm chán.",
+      "strengths": [
+        "Học nhanh bằng cách thực hành",
+        "Giỏi áp dụng ý tưởng vào các vấn đề thực tế",
+        "Ghi nhớ các bước sau khi thực hiện chúng một lần"
+      ],
+      "growth": [
+        "Bạn có thể bỏ qua những điều cơ bản và bỏ lỡ lý do tại sao điều gì đó lại hiệu quả",
+        "Ngồi yên trong những bài học dài thật khó",
+        "Một số môn học cần lý thuyết nhiều hơn thực hành"
+      ],
+      "work": "Biến những gì bạn học thành một nhiệm vụ nhỏ, xây dựng, câu đố hoặc thử nghiệm. Tạm dừng để giải thích các bước để nắm vững kiến ​​thức.",
+      "tips": [
+        "Đọc xong lý thuyết hãy thử làm ngay một bài tập nhỏ",
+        "Sử dụng flashcards hoặc câu hỏi thực hành thay vì đọc lại",
+        "Dạy ai đó cách thực hiện từng bước"
+      ]
+    }
+  }
+}

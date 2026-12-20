@@ -5,7 +5,7 @@
     "testsIndexTitle": "Tutti i test: autovalutazioni gratuite",
     "testsIndexDescription": "Autovalutazioni gratuite con risultati onesti: idoneità alla carriera, 16 tipi di personalità, stile di attaccamento, linguaggi dell'amore, stile di comunicazione, stile di apprendimento, controllo del burnout, adattamento all'estero e personalità monetaria.",
     "testTitle": "{title}: gratuito, onesto, senza registrazione",
-    "quizTitle": "{title} — Free Test",
+    "quizTitle": "{title} — Prova gratuita",
     "reportTitle": "La tua relazione",
     "reportDescription": "Il tuo report Elwyn personalizzato."
   },
@@ -34,7 +34,7 @@
     "about": "Circa",
     "privacy": "Informativa sulla privacy",
     "terms": "Termini di servizio",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Tutti i diritti riservati."
   },
   "common": {
     "startFree": "Inizia gratis",
@@ -43,8 +43,8 @@
     "retake": "Rifai il test",
     "downloadPdf": "Scarica PDF",
     "aboutTest": "← A proposito di questo test",
-    "questionsLine": "{n} questions · {min} min · {price} full report",
-    "testsIndexQuestionsLine": "{n} questions · {min} min · free result · {price} full report",
+    "questionsLine": "{n} domande · {min} min · {price} rapporto completo",
+    "testsIndexQuestionsLine": "{n} domande · {min} min · risultato libero · {price} rapporto completo",
     "questionCount": "{n} domande",
     "minutesCount": "{min} min"
   },
@@ -150,7 +150,7 @@
     "looksAt": "Cosa esamina questo test",
     "freeVsPaid": "Anteprima gratuita rispetto al rapporto completo",
     "free": "Gratuito",
-    "fullReport": "Full report — {price} one time",
+    "fullReport": "Rapporto completo — {price} una volta",
     "oneTimeNote": "Pagamento una tantum. Nessun abbonamento. Il pagamento è gestito in modo sicuro da Creem. Puoi salvare il report come PDF dal tuo browser.",
     "pleaseNote": "Notare che:",
     "faq": "Domande frequenti",
@@ -161,7 +161,7 @@
     "barsFreeItem": "Le barre del punteggio per ciascuna area"
   },
   "quiz": {
-    "questionOf": "Question {n} of {total}",
+    "questionOf": "Domanda {n} di {total}",
     "likertHint": "Quanto accuratamente ti descrive?",
     "choiceHint": "Scegli l'opzione più adatta a te",
     "back": "Indietro",
@@ -253,13 +253,13 @@
       "summary": "Le tue risposte puntano maggiormente a {first} ({firstFit}% corrispondenza), seguito da {second} ({secondFit}%) e {third} ({thirdFit}%). Altri ruoli vicini: {others}. La tua caratteristica più chiara è {trait}: {phrase}.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
-      "strengthLine": "{name} ({score}/100): you are {phrase}{suffix}",
+      "strengthLine": "{name} ({score}/100): sei {phrase}{suffix}",
       "strengthAbove": "- al di sopra di ciò di cui questo ruolo normalmente ha bisogno.",
       "strengthClose": "- vicino a ciò di cui questo ruolo di solito ha bisogno.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "gapLine": "{name}: il ruolo solitamente richiede circa {need}, le tue risposte suggeriscono {you}. Per colmare il divario: {tip}",
       "noGaps": "Nessun grande punto cieco sulle caratteristiche che interessano a questo ruolo: continua a dimostrarlo su progetti reali.",
-      "why": "{work} Your interest profile lines up {riasecFit}% with what people in this role enjoy doing, and your personality answers are {traitFit}% close to the role's typical profile.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "why": "{work} Il tuo profilo di interessi è in linea del {riasecFit}% con ciò che piace fare alle persone in questo ruolo e le tue risposte sulla personalità sono vicine al {traitFit}% del profilo tipico del ruolo.",
+      "plan1": "Inizia con un piccolo compito reale in questo campo (3-4 ore a settimana) e finisci qualcosa che puoi mostrare. {watchOut}",
       "plan2": "Lavora prima sul divario più grande. {gap} Chiedi a qualcuno che già ricopre il ruolo un feedback di 20 minuti sul tuo lavoro.",
       "plan3": "Prepara il tuo lavoro in un breve caso di studio e inseriscilo nel tuo CV o portfolio. Candidati a 5 ruoli o intraprendi un progetto correlato al tuo lavoro attuale."
     },

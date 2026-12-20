@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Tes Kesesuaian Karir",
+  "navTitle": "Kesesuaian Karir",
+  "tagline": "Temukan karier yang benar-benar cocok untuk Anda",
+  "metaDescription": "Tes kecocokan karier 56 pertanyaan gratis menggunakan kepribadian Lima Besar dan minat RIASEC. Lihat pertandingan karier terbaik Anda secara gratis; buka kunci laporan lengkap seharga $9,90.",
+  "resultLabel": "Pertandingan terbaik Anda",
+  "resultMeta": "Kode Belanda (minat)",
+  "barsTitle": "Skor Anda",
+  "disclaimer": "Laporan ini adalah alat refleksi diri yang dibangun dari jawaban Anda sendiri. Ini bukanlah diagnosis psikologis, dan skor pertandingan bukanlah jaminan kesuksesan dalam pekerjaan.",
+  "locked": [
+    "3 peran teratas cocok dengan detail lengkap",
+    "Kekuatan dan kesenjangan Anda untuk setiap peran",
+    "Rencana aksi 90 hari",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Haruskah Anda berganti pekerjaan – atau tetap tinggal? Career Fit Test menggabungkan profil kepribadian Lima Besar dengan penilaian minat RIASEC untuk menunjukkan jenis pekerjaan mana yang sesuai dengan cara Anda berpikir dan bekerja.",
+    "Anda menjawab 56 pertanyaan singkat, melihat pertandingan karir teratas Anda secara gratis, dan dapat membuka laporan lengkap dengan 3 peran teratas Anda, kesenjangan yang harus ditutup, dan rencana tindakan 90 hari seharga $9,90 — satu kali, tanpa berlangganan."
+  ],
+  "highlights": [
+    "Kepribadian: keterbukaan, kesadaran, ekstraversi, keramahan, dan reaktivitas emosional, dari item Lima Besar IPIP domain publik",
+    "Minat: enam bidang RIASEC — Realistis, Investigasi, Artistik, Sosial, Enterprising, dan Konvensional",
+    "Cocokkan skor untuk 26 peran di bidang teknologi, perawatan kesehatan, pendidikan, bisnis, hukum, dan pekerjaan kreatif",
+    "Kode Holland (tiga huruf) dan peran utama Anda bebas"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini tes psikologi sungguhan?",
+      "a": "Ia menggunakan item Lima Besar IPIP domain publik dan model pencocokan sederhana yang terinspirasi oleh kerangka RIASEC. Ini adalah alat refleksi diri, bukan penilaian klinis atau jaminan pekerjaan."
+    },
+    {
+      "q": "Berapa lama?",
+      "a": "Sekitar 8 menit. 56 pertanyaan, satu per layar, dan Anda dapat kembali kapan saja."
+    },
+    {
+      "q": "Apakah pertanyaan yang sama ditanyakan setiap saat?",
+      "a": "Tidak. Setiap kunjungan mengambil serangkaian item kepribadian dan minat baru serta mengacak urutannya, sehingga tes tetap segar jika Anda mengulanginya."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: bilah skor Anda, kode Belanda Anda, dan pertandingan karier teratas Anda. Dibayar ($9,90, satu kali): 3 peran teratas secara detail, kesenjangan, dan rencana 90 hari."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi. Pembayaran ditangani oleh Creem."
+    },
+    {
+      "q": "Bisakah saya mendapatkan pengembalian dana?",
+      "a": "Jika laporan tidak dimuat atau ada yang rusak, hubungi support@elwyn.app dan kami akan memperbaikinya. Lihat halaman Persyaratan untuk detailnya."
+    }
+  ]
+}

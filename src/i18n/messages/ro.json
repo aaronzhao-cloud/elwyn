@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn — Autotestări oneste cu rezultate gratuite",
+    "siteDescription": "Autoevaluări gratuite: potrivire în carieră, 16 tipuri de personalitate, stil de atașament, limbajul iubirii, stilul de comunicare, stilul de învățare, verificarea epuizării, adaptarea în străinătate și personalitatea banilor. Vedeți rezultatul gratuit; rapoartele complete sunt plăți unice.",
+    "testsIndexTitle": "Toate testele — Autoevaluări gratuite",
+    "testsIndexDescription": "Autoevaluări gratuite cu rezultate oneste: potrivire în carieră, 16 tipuri de personalitate, stil de atașament, limbajul iubirii, stilul de comunicare, stilul de învățare, verificarea epuizării, adaptarea în străinătate și personalitatea banilor.",
+    "testTitle": "{title} — Gratuit, sincer, fără înregistrare",
+    "quizTitle": "{title} — Test gratuit",
+    "reportTitle": "Raportul dvs",
+    "reportDescription": "Raportul dvs. personalizat Elwyn."
+  },
+  "nav": {
+    "home": "Acasă",
+    "tests": "Teste",
+    "howItWorks": "Cum funcționează",
+    "faq": "Întrebări frecvente",
+    "cta": "Faceți un test gratuit",
+    "language": "Limba"
+  },
+  "footer": {
+    "tests": "Teste",
+    "elwyn": "Elwyn",
+    "company": "Compania",
+    "allTests": "Toate testele",
+    "careerFit": "Test de adaptare la carieră",
+    "type16": "16 tipuri de personalitate",
+    "attachment": "Stilul de atașament",
+    "money": "Personalitatea banilor",
+    "howItWorks": "Cum funcționează",
+    "faq": "Întrebări frecvente",
+    "guides": "Ghiduri",
+    "shouldIChangeJobs": "Ar trebui să schimb locul de muncă?",
+    "whatCareerFitsMe": "Ce carieră mi se potrivește?",
+    "about": "Despre",
+    "privacy": "Politica de confidențialitate",
+    "terms": "Termeni și condiții",
+    "rights": "© {year} Elwyn. Toate drepturile rezervate."
+  },
+  "common": {
+    "startFree": "Începe gratuit",
+    "details": "Detalii",
+    "allTests": "Toate testele",
+    "retake": "Reluați testul",
+    "downloadPdf": "Descărcați PDF",
+    "aboutTest": "← Despre acest test",
+    "questionsLine": "{n} întrebări · {min} min · {price} raport complet",
+    "testsIndexQuestionsLine": "{n} întrebări · {min} min · rezultat gratuit · {price} raport complet",
+    "questionCount": "{n} întrebări",
+    "minutesCount": "{min} min"
+  },
+  "home": {
+    "heroBadge": "Rezultate gratuite · Fără înscriere",
+    "heroTagline": "Autoevaluări",
+    "heroTitleA": "Cunoaște-te puțin mai bine.",
+    "heroTitleB": "Vedeți rezultatul dvs. gratuit.",
+    "heroSubtitle": "Nouă autoevaluări rapide — de la potrivirea în carieră și tipul de personalitate la stilul de atașament, comunicare, obiceiuri de bani și epuizare. Răspundeți sincer, vedeți rezultatul gratuit și deblocați raportul complet numai dacă doriți detaliile.",
+    "browseAll": "Răsfoiți toate testele",
+    "careerFit": "Test de adaptare la carieră",
+    "noteTitle": "Sincer prin design:",
+    "noteDesc": "Nu este nevoie de cont. Fiecare test durează 3-8 minute. Acestea sunt instrumente de auto-reflecție, nu sfaturi medicale, psihologice sau financiare.",
+    "testsEyebrow": "Teste",
+    "testsHeading": "Alegeți un test",
+    "testsIntro": "Fiecare test vă oferă un rezultat gratuit. Raportul complet este o plată unică - fără abonament.",
+    "whyTagline": "De ce Elwyn",
+    "whyTitle": "Rezultate pe care le puteți folosi efectiv",
+    "whySubtitle": "Nu vorbesc despre horoscop din patru litere. Răspunsuri simple, limite sincere și ceva de încercat săptămâna aceasta.",
+    "features": [
+      {
+        "title": "Primul rezultat gratuit",
+        "description": "Îți vezi tipul, nivelul sau meciul principal înainte de a plăti orice. Nicio poartă de e-mail pentru a vedea partea gratuită."
+      },
+      {
+        "title": "Limbă simplă, fără jargon",
+        "description": "Scorurile sunt explicate în cuvinte de zi cu zi, cu următorii pași practici - nu ziduri de termeni psihologici."
+      },
+      {
+        "title": "Preț unic, fără abonament",
+        "description": "Rapoartele complete costă 5,90 USD–9,90 USD o dată. Fără cont, fără taxe recurente, păstrați-l ca PDF."
+      },
+      {
+        "title": "Sincer în privința limitelor",
+        "description": "Spunem clar ce este și ce nu este fiecare rezultat. Fără diagnostice clinice, fără sfaturi de investiții, fără suprareclamații."
+      }
+    ],
+    "stepsTagline": "Cum funcționează",
+    "stepsTitle": "De la întrebări la informații utile în câteva minute",
+    "stepsSubtitle": "O întrebare pe ecran. Întoarce-te oricând.",
+    "steps": [
+      {
+        "title": "1. Alegeți un test",
+        "description": "Nouă teste care acoperă munca, personalitatea, relațiile, învățarea, banii și stresul."
+      },
+      {
+        "title": "2. Raspunde sincer",
+        "description": "3–8 minute. Întrebările se rotesc la fiecare vizită, astfel încât o reluare să fie proaspătă."
+      },
+      {
+        "title": "3. Vedeți rezultatul gratuit",
+        "description": "Tipul, codul sau nivelul dvs. - plus bare de scor acolo unde vă ajută."
+      },
+      {
+        "title": "4. Deblocați raportul complet dacă doriți",
+        "description": "Plată unică. Puncte tari, puncte moarte, sfaturi practice și un PDF pe care îl puteți imprima."
+      }
+    ],
+    "stepsCta": "Răsfoiți toate testele",
+    "faqTagline": "Întrebări frecvente",
+    "faqTitle": "Întrebări, răspuns",
+    "faq": [
+      {
+        "q": "Ce teste pot face?",
+        "a": "Potrivire în carieră, 16 tipuri de personalitate, stil de atașament, limbajul iubirii, stilul de comunicare, stilul de învățare, autoverificarea epuizării, adaptarea în străinătate și personalitatea banilor."
+      },
+      {
+        "q": "Este acesta un diagnostic psihologic?",
+        "a": "Nu. Fiecare test este un instrument de auto-reflecție construit din propriile răspunsuri. Nu diagnosticează nicio afecțiune - dacă aveți dificultăți, discutați cu un profesionist calificat."
+      },
+      {
+        "q": "Ce este gratuit și ce este plătit?",
+        "a": "Gratuit: rezultatul principal și barele de scor, acolo unde este cazul. Plătit: raportul complet cu secțiuni detaliate și sfaturi practice. Fiecare test își afișează prețul înainte de a plăti."
+      },
+      {
+        "q": "Am nevoie de un cont sau de e-mail?",
+        "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat. Plata este gestionată de Creem."
+      },
+      {
+        "q": "Sunt puse aceleași întrebări de fiecare dată?",
+        "a": "Nu. Fiecare vizită atrage un nou set echilibrat de întrebări și amestecă ordinea, așa că reluarea unui test se simte proaspătă."
+      },
+      {
+        "q": "Pot primi o rambursare?",
+        "a": "Dacă raportul nu se încarcă sau ceva este rupt, contactați support@elwyn.app și îl vom corecta. Consultați pagina Termeni pentru detalii."
+      }
+    ],
+    "ctaTitle": "Sunteți gata să vă înțelegeți puțin mai bine?",
+    "ctaSubtitle": "Rezultate gratuite la fiecare test. Rapoartele complete sunt plăți unice – fără abonament.",
+    "ctaBrowse": "Răsfoiți toate testele",
+    "ctaHow": "Cum funcționează"
+  },
+  "tests": {
+    "eyebrow": "Teste",
+    "h1": "Autoevaluări gratuite",
+    "intro": "Alegeți un test, răspundeți sincer și vedeți rezultatul gratuit. Fiecare test este un instrument de auto-reflecție — fără cont, fără abonament, iar raportul complet este o plată unică doar dacă doriți mai multe detalii.",
+    "disclaimer": "Toate testele sunt doar pentru reflecție. Nu sunt sfaturi medicale, psihologice, financiare sau juridice. O evaluare a echipei pentru echipele mici este planificată pentru mai târziu."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Teste",
+    "startTest": "Începeți testul gratuit",
+    "questionsLine": "{n} întrebări · despre {min} min · nu este nevoie de cont",
+    "looksAt": "La ce se uită acest test",
+    "freeVsPaid": "Previzualizare gratuită vs raport complet",
+    "free": "Gratuit",
+    "fullReport": "Raport complet — {price} o singură dată",
+    "oneTimeNote": "Plată unică. Fără abonament. Cazarea este gestionată în siguranță de Creem. Puteți salva raportul ca PDF din browser.",
+    "pleaseNote": "Vă rugăm să rețineți:",
+    "faq": "Întrebări frecvente",
+    "tryFree": "Încercați-l gratuit",
+    "tryFreeText": "{n} întrebări, aproximativ {min} minute. Vedeți rezultatul înainte de a vă decide asupra raportului complet.",
+    "otherTests": "Alte teste:",
+    "seeAll": "Vezi toate testele",
+    "barsFreeItem": "Barele de scor pentru fiecare zonă"
+  },
+  "quiz": {
+    "questionOf": "Întrebarea {n} din {total}",
+    "likertHint": "Cât de exact te descrie asta?",
+    "choiceHint": "Alegeți opțiunea care vi se potrivește cel mai bine",
+    "back": "Înapoi",
+    "startOver": "Începe de la capăt",
+    "scoringTitle": "Punctajul răspunsurilor tale...",
+    "scoringDesc": "Acest lucru durează câteva secunde.",
+    "saveError": "Nu s-au putut salva răspunsurile dvs. ({err}). Vă rugăm să vă verificați conexiunea și să alegeți din nou ultima opțiune.",
+    "scale": [
+      "Nu sunt puternic de acord",
+      "Nu sunt de acord",
+      "Neutru",
+      "De acord",
+      "Foarte de acord"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Se încarcă raportul...",
+    "loadingDesc": "Dacă tocmai ați plătit, această pagină se poate reîmprospăta pentru câteva secunde.",
+    "errorTitle": "Raportul nu a fost găsit",
+    "errorCta": "Faceți un test gratuit",
+    "notFound": "Acest link pentru raport nu există. Verificați linkul sau faceți un test pentru a crea unul nou.",
+    "buildFail": "Ceva a mers prost la construirea raportului dvs. Vă rugăm să reîmprospătați pagina.",
+    "loadFail": "Raportul dvs. nu a putut fi încărcat ({err}). Vă rugăm să reîmprospătați pagina.",
+    "missingLink": "Lipsește linkul raportului. Faceți un test pentru a obține propriul raport.",
+    "confirming": "Se confirmă plata…",
+    "confirmingDesc": "Stați bine - acest lucru durează de obicei câteva secunde.",
+    "freePreview": "Previzualizare gratuită",
+    "previewIntro": "Iată ce arată răspunsurile tale. Deblocați raportul complet pentru a vedea detaliile.",
+    "unlockTitle": "Deblocați raportul complet",
+    "unlockBtn": "Deblocați raportul complet — {price}",
+    "unlockSub": "Plată unică. Fără abonament. Checkout de către Creem.",
+    "lockedFallback": [
+      "Detalii complete ale raportului",
+      "Următorii pași practici",
+      "Un PDF curat pe care îl puteți păstra"
+    ],
+    "yourResult": "Rezultatul dvs",
+    "yourScores": "Scorurile tale",
+    "moreScores": "Mai multe scoruri",
+    "codeLabel": "Cod",
+    "paidEyebrow": "Raportul dvs. complet",
+    "match": "{fit}% potrivire",
+    "strengths": "Puncte forte",
+    "gaps": "Goluri de închis",
+    "plan": "plan de 90 de zile",
+    "month": "Luna {n}",
+    "top3": "Top 3 meciuri ale tale",
+    "otherRoles": "Alte roluri apropiate",
+    "openingCheckout": "Se deschide checkout securizat...",
+    "paymentsNotOpen": "Plățile pentru acest raport nu sunt încă deschise. Vă rugăm să reveniți în curând.",
+    "checkoutUnavailable": "Checkout este temporar indisponibil. Vă rugăm să încercați din nou peste un minut.",
+    "networkError": "eroare de rețea",
+    "downloadPdf": "Descărcați PDF",
+    "retake": "Reluați testul",
+    "allTests": "Toate testele"
+  },
+  "server": {
+    "blockStrengths": "Atuurile tale",
+    "blockGrowth": "Unde poți crește",
+    "blockWork": "La serviciu",
+    "blockRelationships": "În relații apropiate",
+    "blockTips": "Următorii pași practici",
+    "highestScore": "Cel mai mare scor al tău este {name} ({score}%).",
+    "lowestScore": "Cel mai mic scor este {name} ({score}%).",
+    "defaultDisclaimer": "Acest raport este un instrument de auto-reflecție construit din propriile răspunsuri. Nu este un diagnostic psihologic sau medical.",
+    "careerResultLabel": "Cel mai bun meci din carieră",
+    "careerResultMeta": "Cod olandez (dobânzi)",
+    "careerResultTagline": "Scorul de potrivire 0–100, pe baza răspunsurilor dvs. de interes și personalitate.",
+    "careerBarsTitle": "Profilul dvs. de personalitate",
+    "careerExtraBarsTitle": "Profilul dvs. de interes (RIASEC)",
+    "traits": {
+      "O": "Deschidere",
+      "C": "Conștiință",
+      "E": "Extraversie",
+      "A": "Amabilitatea",
+      "N": "Reactivitate emoțională"
+    },
+    "riasec": {
+      "R": "Realist",
+      "I": "Investigativ",
+      "A": "artistic",
+      "S": "Social",
+      "E": "Întreprinzător",
+      "C": "Convențional"
+    },
+    "careerFallback": {
+      "disclaimer": "Acest raport este un instrument de auto-reflecție construit din propriile răspunsuri. Nu este un diagnostic psihologic, iar un scor de meci nu este o promisiune de succes la locul de muncă.",
+      "headline": "Cel mai puternic meci al tău: {name}",
+      "summary": "Răspunsurile tale indică cel mai puternic spre {first} ({firstFit}% potrivire), urmat de {second} ({secondFit}%) și {third} ({thirdFit}%). Alte roluri apropiate: {others}. Trăsătura ta cea mai clară este {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): ești {phrase}{suffix}",
+      "strengthAbove": "— peste ceea ce are nevoie de obicei acest rol.",
+      "strengthClose": "— aproape de ceea ce are nevoie de obicei pentru acest rol.",
+      "gapLine": "{name}: rolul are nevoie de obicei în jurul {need}, răspunsurile tale sugerează {you}. Pentru a reduce decalajul: {tip}",
+      "noGaps": "Fără puncte oarbe majore cu privire la trăsăturile care îi pasă acestui rol – continuă să dovedească acest lucru în proiecte reale.",
+      "why": "{work} Profilul dvs. de interese se aliniază {riasecFit}% cu ceea ce le place să facă oamenilor din acest rol, iar răspunsurile dvs. de personalitate sunt {traitFit}% apropiate de profilul tipic al rolului.",
+      "plan1": "Începeți cu o sarcină mică și reală în acest domeniu (3-4 ore pe săptămână) și finalizați ceva ce puteți arăta. {watchOut}",
+      "plan2": "Lucrează mai întâi la cel mai mare decalaj. {gap} Cereți cuiva care este deja în rol pentru 20 de minute de feedback cu privire la munca dvs.",
+      "plan3": "Împachetați-vă munca într-un scurt studiu de caz și puneți-l pe CV-ul sau portofoliul dvs. Aplicați pentru 5 roluri sau preluați un proiect similar în jobul dvs. actual."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "curios, imaginativ și deschis la idei noi",
+        "low": "practic, fundamentat și preferă căile dovedite",
+        "tip": "alegeți un mic proiect secundar într-o zonă nouă și finalizați-l."
+      },
+      "C": {
+        "high": "organizat, de încredere și împlinit",
+        "low": "flexibil și spontan, mai puțin legat de rutină",
+        "tip": "utilizați un plan săptămânal simplu și urmăriți termenele limită până când urmărirea devine automată."
+      },
+      "E": {
+        "high": "energizat de oameni și conversație",
+        "low": "confortabil de lucru în liniște și independent",
+        "tip": "vorbiți o dată la fiecare întâlnire și oferiți o scurtă actualizare echipei dvs. în fiecare săptămână."
+      },
+      "A": {
+        "high": "cooperant, empatic și orientat spre echipă",
+        "low": "direct, dur la minte și dispus să-i provoace pe alții",
+        "tip": "exersați ascultarea activă și cereți unui coleg de echipă feedback despre modul în care gestionați dezacordul."
+      },
+      "N": {
+        "high": "rapid să simtă presiune și atent la riscuri",
+        "low": "calm și constant sub presiune",
+        "tip": "protejați somnul și exercițiile fizice și împărțiți sarcinile mari în pași mici pentru a menține stresul controlabil."
+      }
+    }
+  }
+}

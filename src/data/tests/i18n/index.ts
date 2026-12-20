@@ -105,6 +105,102 @@ import svMoneyPersonality from './sv/money-personality.json';
 import svOverseasAdjustment from './sv/overseas-adjustment.json';
 import svType16 from './sv/type-16.json';
 
+import daQuestions from './da/career-questions.json';
+import daJobs from './da/jobs.json';
+import daAttachmentStyle from './da/attachment-style.json';
+import daBurnoutCheck from './da/burnout-check.json';
+import daCareerFit from './da/career-fit.json';
+import daCommunicationStyle from './da/communication-style.json';
+import daLearningStyle from './da/learning-style.json';
+import daLoveLanguages from './da/love-languages.json';
+import daMoneyPersonality from './da/money-personality.json';
+import daOverseasAdjustment from './da/overseas-adjustment.json';
+import daType16 from './da/type-16.json';
+
+import noQuestions from './no/career-questions.json';
+import noJobs from './no/jobs.json';
+import noAttachmentStyle from './no/attachment-style.json';
+import noBurnoutCheck from './no/burnout-check.json';
+import noCareerFit from './no/career-fit.json';
+import noCommunicationStyle from './no/communication-style.json';
+import noLearningStyle from './no/learning-style.json';
+import noLoveLanguages from './no/love-languages.json';
+import noMoneyPersonality from './no/money-personality.json';
+import noOverseasAdjustment from './no/overseas-adjustment.json';
+import noType16 from './no/type-16.json';
+
+import fiQuestions from './fi/career-questions.json';
+import fiJobs from './fi/jobs.json';
+import fiAttachmentStyle from './fi/attachment-style.json';
+import fiBurnoutCheck from './fi/burnout-check.json';
+import fiCareerFit from './fi/career-fit.json';
+import fiCommunicationStyle from './fi/communication-style.json';
+import fiLearningStyle from './fi/learning-style.json';
+import fiLoveLanguages from './fi/love-languages.json';
+import fiMoneyPersonality from './fi/money-personality.json';
+import fiOverseasAdjustment from './fi/overseas-adjustment.json';
+import fiType16 from './fi/type-16.json';
+
+import csQuestions from './cs/career-questions.json';
+import csJobs from './cs/jobs.json';
+import csAttachmentStyle from './cs/attachment-style.json';
+import csBurnoutCheck from './cs/burnout-check.json';
+import csCareerFit from './cs/career-fit.json';
+import csCommunicationStyle from './cs/communication-style.json';
+import csLearningStyle from './cs/learning-style.json';
+import csLoveLanguages from './cs/love-languages.json';
+import csMoneyPersonality from './cs/money-personality.json';
+import csOverseasAdjustment from './cs/overseas-adjustment.json';
+import csType16 from './cs/type-16.json';
+
+import huQuestions from './hu/career-questions.json';
+import huJobs from './hu/jobs.json';
+import huAttachmentStyle from './hu/attachment-style.json';
+import huBurnoutCheck from './hu/burnout-check.json';
+import huCareerFit from './hu/career-fit.json';
+import huCommunicationStyle from './hu/communication-style.json';
+import huLearningStyle from './hu/learning-style.json';
+import huLoveLanguages from './hu/love-languages.json';
+import huMoneyPersonality from './hu/money-personality.json';
+import huOverseasAdjustment from './hu/overseas-adjustment.json';
+import huType16 from './hu/type-16.json';
+
+import roQuestions from './ro/career-questions.json';
+import roJobs from './ro/jobs.json';
+import roAttachmentStyle from './ro/attachment-style.json';
+import roBurnoutCheck from './ro/burnout-check.json';
+import roCareerFit from './ro/career-fit.json';
+import roCommunicationStyle from './ro/communication-style.json';
+import roLearningStyle from './ro/learning-style.json';
+import roLoveLanguages from './ro/love-languages.json';
+import roMoneyPersonality from './ro/money-personality.json';
+import roOverseasAdjustment from './ro/overseas-adjustment.json';
+import roType16 from './ro/type-16.json';
+
+import elQuestions from './el/career-questions.json';
+import elJobs from './el/jobs.json';
+import elAttachmentStyle from './el/attachment-style.json';
+import elBurnoutCheck from './el/burnout-check.json';
+import elCareerFit from './el/career-fit.json';
+import elCommunicationStyle from './el/communication-style.json';
+import elLearningStyle from './el/learning-style.json';
+import elLoveLanguages from './el/love-languages.json';
+import elMoneyPersonality from './el/money-personality.json';
+import elOverseasAdjustment from './el/overseas-adjustment.json';
+import elType16 from './el/type-16.json';
+
+import trQuestions from './tr/career-questions.json';
+import trJobs from './tr/jobs.json';
+import trAttachmentStyle from './tr/attachment-style.json';
+import trBurnoutCheck from './tr/burnout-check.json';
+import trCareerFit from './tr/career-fit.json';
+import trCommunicationStyle from './tr/communication-style.json';
+import trLearningStyle from './tr/learning-style.json';
+import trLoveLanguages from './tr/love-languages.json';
+import trMoneyPersonality from './tr/money-personality.json';
+import trOverseasAdjustment from './tr/overseas-adjustment.json';
+import trType16 from './tr/type-16.json';
+
 import jaQuestions from './ja/career-questions.json';
 import jaJobs from './ja/jobs.json';
 import jaAttachmentStyle from './ja/attachment-style.json';
@@ -128,6 +224,54 @@ import koLoveLanguages from './ko/love-languages.json';
 import koMoneyPersonality from './ko/money-personality.json';
 import koOverseasAdjustment from './ko/overseas-adjustment.json';
 import koType16 from './ko/type-16.json';
+
+import idQuestions from './id/career-questions.json';
+import idJobs from './id/jobs.json';
+import idAttachmentStyle from './id/attachment-style.json';
+import idBurnoutCheck from './id/burnout-check.json';
+import idCareerFit from './id/career-fit.json';
+import idCommunicationStyle from './id/communication-style.json';
+import idLearningStyle from './id/learning-style.json';
+import idLoveLanguages from './id/love-languages.json';
+import idMoneyPersonality from './id/money-personality.json';
+import idOverseasAdjustment from './id/overseas-adjustment.json';
+import idType16 from './id/type-16.json';
+
+import viQuestions from './vi/career-questions.json';
+import viJobs from './vi/jobs.json';
+import viAttachmentStyle from './vi/attachment-style.json';
+import viBurnoutCheck from './vi/burnout-check.json';
+import viCareerFit from './vi/career-fit.json';
+import viCommunicationStyle from './vi/communication-style.json';
+import viLearningStyle from './vi/learning-style.json';
+import viLoveLanguages from './vi/love-languages.json';
+import viMoneyPersonality from './vi/money-personality.json';
+import viOverseasAdjustment from './vi/overseas-adjustment.json';
+import viType16 from './vi/type-16.json';
+
+import thQuestions from './th/career-questions.json';
+import thJobs from './th/jobs.json';
+import thAttachmentStyle from './th/attachment-style.json';
+import thBurnoutCheck from './th/burnout-check.json';
+import thCareerFit from './th/career-fit.json';
+import thCommunicationStyle from './th/communication-style.json';
+import thLearningStyle from './th/learning-style.json';
+import thLoveLanguages from './th/love-languages.json';
+import thMoneyPersonality from './th/money-personality.json';
+import thOverseasAdjustment from './th/overseas-adjustment.json';
+import thType16 from './th/type-16.json';
+
+import hiQuestions from './hi/career-questions.json';
+import hiJobs from './hi/jobs.json';
+import hiAttachmentStyle from './hi/attachment-style.json';
+import hiBurnoutCheck from './hi/burnout-check.json';
+import hiCareerFit from './hi/career-fit.json';
+import hiCommunicationStyle from './hi/communication-style.json';
+import hiLearningStyle from './hi/learning-style.json';
+import hiLoveLanguages from './hi/love-languages.json';
+import hiMoneyPersonality from './hi/money-personality.json';
+import hiOverseasAdjustment from './hi/overseas-adjustment.json';
+import hiType16 from './hi/type-16.json';
 
 export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
   de: {
@@ -250,6 +394,126 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'type-16': svType16 as unknown as TestOverride,
     },
   },
+  da: {
+    questions: daQuestions as unknown as Record<string, unknown>,
+    jobs: daJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': daAttachmentStyle as unknown as TestOverride,
+      'burnout-check': daBurnoutCheck as unknown as TestOverride,
+      'career-fit': daCareerFit as unknown as TestOverride,
+      'communication-style': daCommunicationStyle as unknown as TestOverride,
+      'learning-style': daLearningStyle as unknown as TestOverride,
+      'love-languages': daLoveLanguages as unknown as TestOverride,
+      'money-personality': daMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': daOverseasAdjustment as unknown as TestOverride,
+      'type-16': daType16 as unknown as TestOverride,
+    },
+  },
+  no: {
+    questions: noQuestions as unknown as Record<string, unknown>,
+    jobs: noJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': noAttachmentStyle as unknown as TestOverride,
+      'burnout-check': noBurnoutCheck as unknown as TestOverride,
+      'career-fit': noCareerFit as unknown as TestOverride,
+      'communication-style': noCommunicationStyle as unknown as TestOverride,
+      'learning-style': noLearningStyle as unknown as TestOverride,
+      'love-languages': noLoveLanguages as unknown as TestOverride,
+      'money-personality': noMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': noOverseasAdjustment as unknown as TestOverride,
+      'type-16': noType16 as unknown as TestOverride,
+    },
+  },
+  fi: {
+    questions: fiQuestions as unknown as Record<string, unknown>,
+    jobs: fiJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': fiAttachmentStyle as unknown as TestOverride,
+      'burnout-check': fiBurnoutCheck as unknown as TestOverride,
+      'career-fit': fiCareerFit as unknown as TestOverride,
+      'communication-style': fiCommunicationStyle as unknown as TestOverride,
+      'learning-style': fiLearningStyle as unknown as TestOverride,
+      'love-languages': fiLoveLanguages as unknown as TestOverride,
+      'money-personality': fiMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': fiOverseasAdjustment as unknown as TestOverride,
+      'type-16': fiType16 as unknown as TestOverride,
+    },
+  },
+  cs: {
+    questions: csQuestions as unknown as Record<string, unknown>,
+    jobs: csJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': csAttachmentStyle as unknown as TestOverride,
+      'burnout-check': csBurnoutCheck as unknown as TestOverride,
+      'career-fit': csCareerFit as unknown as TestOverride,
+      'communication-style': csCommunicationStyle as unknown as TestOverride,
+      'learning-style': csLearningStyle as unknown as TestOverride,
+      'love-languages': csLoveLanguages as unknown as TestOverride,
+      'money-personality': csMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': csOverseasAdjustment as unknown as TestOverride,
+      'type-16': csType16 as unknown as TestOverride,
+    },
+  },
+  hu: {
+    questions: huQuestions as unknown as Record<string, unknown>,
+    jobs: huJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': huAttachmentStyle as unknown as TestOverride,
+      'burnout-check': huBurnoutCheck as unknown as TestOverride,
+      'career-fit': huCareerFit as unknown as TestOverride,
+      'communication-style': huCommunicationStyle as unknown as TestOverride,
+      'learning-style': huLearningStyle as unknown as TestOverride,
+      'love-languages': huLoveLanguages as unknown as TestOverride,
+      'money-personality': huMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': huOverseasAdjustment as unknown as TestOverride,
+      'type-16': huType16 as unknown as TestOverride,
+    },
+  },
+  ro: {
+    questions: roQuestions as unknown as Record<string, unknown>,
+    jobs: roJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': roAttachmentStyle as unknown as TestOverride,
+      'burnout-check': roBurnoutCheck as unknown as TestOverride,
+      'career-fit': roCareerFit as unknown as TestOverride,
+      'communication-style': roCommunicationStyle as unknown as TestOverride,
+      'learning-style': roLearningStyle as unknown as TestOverride,
+      'love-languages': roLoveLanguages as unknown as TestOverride,
+      'money-personality': roMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': roOverseasAdjustment as unknown as TestOverride,
+      'type-16': roType16 as unknown as TestOverride,
+    },
+  },
+  el: {
+    questions: elQuestions as unknown as Record<string, unknown>,
+    jobs: elJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': elAttachmentStyle as unknown as TestOverride,
+      'burnout-check': elBurnoutCheck as unknown as TestOverride,
+      'career-fit': elCareerFit as unknown as TestOverride,
+      'communication-style': elCommunicationStyle as unknown as TestOverride,
+      'learning-style': elLearningStyle as unknown as TestOverride,
+      'love-languages': elLoveLanguages as unknown as TestOverride,
+      'money-personality': elMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': elOverseasAdjustment as unknown as TestOverride,
+      'type-16': elType16 as unknown as TestOverride,
+    },
+  },
+  tr: {
+    questions: trQuestions as unknown as Record<string, unknown>,
+    jobs: trJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': trAttachmentStyle as unknown as TestOverride,
+      'burnout-check': trBurnoutCheck as unknown as TestOverride,
+      'career-fit': trCareerFit as unknown as TestOverride,
+      'communication-style': trCommunicationStyle as unknown as TestOverride,
+      'learning-style': trLearningStyle as unknown as TestOverride,
+      'love-languages': trLoveLanguages as unknown as TestOverride,
+      'money-personality': trMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': trOverseasAdjustment as unknown as TestOverride,
+      'type-16': trType16 as unknown as TestOverride,
+    },
+  },
   ja: {
     questions: jaQuestions as unknown as Record<string, unknown>,
     jobs: jaJobs as unknown as Record<string, unknown>,
@@ -278,6 +542,66 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'money-personality': koMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': koOverseasAdjustment as unknown as TestOverride,
       'type-16': koType16 as unknown as TestOverride,
+    },
+  },
+  id: {
+    questions: idQuestions as unknown as Record<string, unknown>,
+    jobs: idJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': idAttachmentStyle as unknown as TestOverride,
+      'burnout-check': idBurnoutCheck as unknown as TestOverride,
+      'career-fit': idCareerFit as unknown as TestOverride,
+      'communication-style': idCommunicationStyle as unknown as TestOverride,
+      'learning-style': idLearningStyle as unknown as TestOverride,
+      'love-languages': idLoveLanguages as unknown as TestOverride,
+      'money-personality': idMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': idOverseasAdjustment as unknown as TestOverride,
+      'type-16': idType16 as unknown as TestOverride,
+    },
+  },
+  vi: {
+    questions: viQuestions as unknown as Record<string, unknown>,
+    jobs: viJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': viAttachmentStyle as unknown as TestOverride,
+      'burnout-check': viBurnoutCheck as unknown as TestOverride,
+      'career-fit': viCareerFit as unknown as TestOverride,
+      'communication-style': viCommunicationStyle as unknown as TestOverride,
+      'learning-style': viLearningStyle as unknown as TestOverride,
+      'love-languages': viLoveLanguages as unknown as TestOverride,
+      'money-personality': viMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': viOverseasAdjustment as unknown as TestOverride,
+      'type-16': viType16 as unknown as TestOverride,
+    },
+  },
+  th: {
+    questions: thQuestions as unknown as Record<string, unknown>,
+    jobs: thJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': thAttachmentStyle as unknown as TestOverride,
+      'burnout-check': thBurnoutCheck as unknown as TestOverride,
+      'career-fit': thCareerFit as unknown as TestOverride,
+      'communication-style': thCommunicationStyle as unknown as TestOverride,
+      'learning-style': thLearningStyle as unknown as TestOverride,
+      'love-languages': thLoveLanguages as unknown as TestOverride,
+      'money-personality': thMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': thOverseasAdjustment as unknown as TestOverride,
+      'type-16': thType16 as unknown as TestOverride,
+    },
+  },
+  hi: {
+    questions: hiQuestions as unknown as Record<string, unknown>,
+    jobs: hiJobs as unknown as Record<string, unknown>,
+    tests: {
+      'attachment-style': hiAttachmentStyle as unknown as TestOverride,
+      'burnout-check': hiBurnoutCheck as unknown as TestOverride,
+      'career-fit': hiCareerFit as unknown as TestOverride,
+      'communication-style': hiCommunicationStyle as unknown as TestOverride,
+      'learning-style': hiLearningStyle as unknown as TestOverride,
+      'love-languages': hiLoveLanguages as unknown as TestOverride,
+      'money-personality': hiMoneyPersonality as unknown as TestOverride,
+      'overseas-adjustment': hiOverseasAdjustment as unknown as TestOverride,
+      'type-16': hiType16 as unknown as TestOverride,
     },
   },
 };

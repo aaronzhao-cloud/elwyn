@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Rahan persoonallisuustesti",
+  "navTitle": "Raha persoonallisuus",
+  "tagline": "Ymmärrä, miten todella teet kulutuspäätöksiä",
+  "metaDescription": "Ilmainen 20 kysymyksen rahallinen persoonallisuustesti. Selvitä, oletko säästäjä, kuluttaja, suunnittelija vai lahjoittaja, ja avaa sitten koko rahatottumusoppaasi 5,90 dollarilla.",
+  "resultLabel": "Rahapersoonallisuutesi",
+  "resultMeta": "Yksi neljästä rahatottumuksesta",
+  "barsTitle": "Neljä rahatapaasi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas rahankäyttötottumuksista ja persoonasta. Se ei ole rahoitus-, vero- tai sijoitusneuvontaa. Jos haluat tehdä suuria taloudellisia päätöksiä, keskustele pätevän ammattilaisen kanssa.",
+  "locked": [
+    "Tärkein rahapersoonallisuutesi ja mikä sitä ohjaa",
+    "Kulutus laukaisee, joihin todennäköisimmin putoat",
+    "Yksinkertainen tapa, joka sopii tyyliisi (ei budjetointiluento)",
+    "Kuinka tyylisi näkyy kumppanin tai perheen kanssa",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Miksi jotkut ihmiset tuntevat olonsa levottomaksi, ellei säästötili ole täynnä, kun taas toiset käyttävät mielellään ympärillään oleviin ihmisiin? Tässä 20 kysymyksen testissä tarkastellaan neljää rahankäyttötapaa: varovainen säästäminen, spontaani kuluttaminen, suunnittelu ja antaminen.",
+    "Katso ensisijainen rahapersoonallisuutesi ilmaiseksi. Avaa täydellinen oppaasi hintaan 5,90 dollaria ymmärtääksesi laukaisesi, tapasi, joka sopii tyyliisi ja miten tapasi näkyvät ihmissuhteissa."
+  ],
+  "highlights": [
+    "Varovainen säästäjä – turva, pehmuste ja tarkkailee jokaista ulosvirtausta",
+    "Spontaani Kuluttaja – nauti nyt ja ostat impulssilla",
+    "Suunnittelija – budjetit, tavoitteet ja tietäminen, mihin rahat menevät",
+    "Antelias antaja – kohtele ystäviäsi ja auta ihmisiä, joita rakastat"
+  ],
+  "faq": [
+    {
+      "q": "Antaako tämä sijoitusneuvoja?",
+      "a": "Ei. Se kuvaa vain rahankäyttötottumuksia ja persoonallisuutta. Se ei ole rahoitus-, vero- tai sijoitusneuvontaa."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: tärkein rahapersoonallisuutesi ja neljä tulospalkkia. Maksullinen (5,90 dollaria, kerta): täydellinen opas triggereineen, tapa, joka sopii tyyliisi ja suhdevinkkeineen."
+    },
+    {
+      "q": "Voivatko parit ottaa sen yhdessä?",
+      "a": "Kyllä – rahapersoonallisuuksien vertailu on yksi hyödyllisimmistä tavoista käyttää tätä testiä. Ota se erikseen ja vertaa muistiinpanoja."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Varovainen säästäjä"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Spontaani Kuluttaja"
+    },
+    {
+      "key": "planner",
+      "name": "Suunnittelija"
+    },
+    {
+      "key": "giver",
+      "name": "Antelias antaja"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Olen huolissani, kun säästötilini on tavallista alhaisempi."
+    },
+    {
+      "id": "s2",
+      "text": "Pidän siitä, että minulla on tyyny rahaa hätätilanteita varten."
+    },
+    {
+      "id": "s3",
+      "text": "Vertailen hintoja huolellisesti ennen kuin ostan jotain."
+    },
+    {
+      "id": "s4",
+      "text": "Säästän mieluummin tulevaisuutta varten kuin kulutan nyt."
+    },
+    {
+      "id": "s5",
+      "text": "Seuraan tarkasti, mitä pankkitililtäni jää kuukausittain."
+    },
+    {
+      "id": "p1",
+      "text": "Usein ostan jotain mielijohteesta vain siksi, että se tuntuu hyvältä."
+    },
+    {
+      "id": "p2",
+      "text": "Nautin itseni hoitamisesta suunnittelematta etukäteen."
+    },
+    {
+      "id": "p3",
+      "text": "Käytän mieluummin kokemuksia nyt kuin säästän myöhempään."
+    },
+    {
+      "id": "p4",
+      "text": "Minun on vaikea vastustaa myyntiä ja rajoitettuja tarjouksia."
+    },
+    {
+      "id": "p5",
+      "text": "Käytän joskus illanviettoon tai matkaan enemmän kuin tarkoitin."
+    },
+    {
+      "id": "l1",
+      "text": "Tiedän suunnilleen mihin rahani menevät kuukausittain."
+    },
+    {
+      "id": "l2",
+      "text": "Asetan säästämistavoitteita ja seuraan edistymistäni."
+    },
+    {
+      "id": "l3",
+      "text": "Suunnittelen isoja ostoksia etukäteen."
+    },
+    {
+      "id": "l4",
+      "text": "Pidän siitä, että budjetti kirjoitetaan ylös."
+    },
+    {
+      "id": "l5",
+      "text": "Tarkistan kulutukseni vähintään kerran kuukaudessa."
+    },
+    {
+      "id": "g1",
+      "text": "Nautin maksamisesta ystäville tai perheelle, kun voin."
+    },
+    {
+      "id": "g2",
+      "text": "Annan usein vähän kalliita lahjoja tilaisuuteen."
+    },
+    {
+      "id": "g3",
+      "text": "Minun on vaikea olla auttamatta, kun joku, josta välitän, tarvitsee rahaa."
+    },
+    {
+      "id": "g4",
+      "text": "Minusta tuntuu hyvältä, kun voin kohdella ympärilläni olevia ihmisiä."
+    },
+    {
+      "id": "g5",
+      "text": "Lainaan joskus rahaa tutuilleni."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Varovainen säästäjä",
+      "tagline": "Nukut paremmin, kun turvaverkko on täynnä.",
+      "summary": "Tunnet olosi epämukavaksi, kun puskuri on ohut ja helpotus, kun säästöt kasvavat. Tarkistat hinnat, punnitat ostokset ja haluat tietää, että huominen on katettu.",
+      "strengths": [
+        "Kuria päivittäiseen kulutukseen",
+        "Hyvä valmistautumaan yllätyksiin",
+        "Harvoin impulssiostot vaikuttavat"
+      ],
+      "growth": [
+        "Saatat tuntea syyllisyyttä pienistäkin herkuista",
+        "Ahdistus voi saada sinut pitämään kiinni liian tiukasti",
+        "Säästäminen ilman lupaa nauttia voi tuntua ilottomalta"
+      ],
+      "relationships": "Osoitat huolenpitoa olemalla vastuussa. Puhu avoimesti huolistasi, jotta kumppani ei pidä sitä hallitsevana.",
+      "tips": [
+        "Varaa pieni \"syytön\" kulutussumma joka kuukausi",
+        "Kirjoita muistiin yksi asia, jota varten säästät ja miksi",
+        "Tarkista puskurisi kuukausittain, jotta voit lopettaa päivittäisen tarkistamisen"
+      ]
+    },
+    "spontaneous": {
+      "name": "Spontaani Kuluttaja",
+      "tagline": "Uskot, että elämä on elämistä varten – juuri nyt.",
+      "summary": "Nautit kuluttamisesta elämyksiin, herkkuihin ja ihmisiin, joita rakastat. Tarjoukset ja impulssit tarttuvat helposti kiinni, ja tiliotteen mukana tulee joskus katumusta.",
+      "strengths": [
+        "Antelias kokemuksilla ja hyvillä hetkillä",
+        "Nopeasti sanomaan kyllä mahdollisuuksille",
+        "Nautit elämästä tässä hetkessä"
+      ],
+      "growth": [
+        "Impulssiostot lisääntyvät nopeammin kuin odotat",
+        "Tulevaisuus - sinäkin haluaisit äänestää",
+        "Tunteet voivat saada aikaan enemmän päätöksiä kuin huomaatkaan"
+      ],
+      "relationships": "Tuot hauskaa ja spontaanisuutta. Sovi pienestä \"ei kysymyksiä\" -määrästä, jotta teitä molempia kunnioitetaan.",
+      "tips": [
+        "Odota 48 tuntia ennen ei-välttämättömiä ostoksia, jotka ylittävät tietyn summan",
+        "Siirrä pieni automaattinen summa säästöihin palkkapäivänä",
+        "Huomaa, miltä sinusta tuntui ennen viimeistä impulssiostostasi"
+      ]
+    },
+    "planner": {
+      "name": "Suunnittelija",
+      "tagline": "Haluat tietää, mihin jokainen dollari menee.",
+      "summary": "Asetat tavoitteita, seuraat kulutusta ja suunnittelet suuria ostoksia etukäteen. Tunnet olosi rauhalliseksi, kun luvut ovat selkeitä – ja levottomalta, kun asiat ovat epämääräisiä.",
+      "strengths": [
+        "Järjestäytynyt ja tavoitteellinen",
+        "Hyvä pitkän tähtäimen ajatteluun",
+        "Rauhallinen taloudellisissa päätöksissä"
+      ],
+      "growth": [
+        "Saatat liikaa optimoida pieniä asioita",
+        "Yllätykset voivat saada sinut ahdistuneeksi",
+        "Liian tiukka suunnitelma on vaikea pitää kiinni"
+      ],
+      "relationships": "Olet vakaa kumppani. Tee tilaa yhteisille tavoitteille oman suunnitelmasi sijaan.",
+      "tips": [
+        "Jätä budjettiisi pieni \"jousto\" yllätyksiä varten",
+        "Tarkista suunnitelmasi kuukausittain päivittäisen sijaan",
+        "Jaa yksi taloudellinen tavoite jonkun läheisesi kanssa"
+      ]
+    },
+    "giver": {
+      "name": "Antelias antaja",
+      "tagline": "Tunnet olosi parhaaksi, kun ympärilläsi olevista ihmisistä pidetään huolta.",
+      "summary": "Nautit muiden puolesta maksamisesta, harkittujen lahjojen antamisesta ja hädässä olevien ystävien auttamisesta. Joskus anteliaisuus menee pidemmälle kuin lompakkosi tarkoitti.",
+      "strengths": [
+        "Antelias ja huomaavainen",
+        "Ihmisistä pidetään huolta ympärilläsi",
+        "Arvostat suhteita tavaroiden edelle"
+      ],
+      "growth": [
+        "Kyllä kaikille maksaa enemmän kuin rahaa",
+        "Voit antaa rahaa, jota tarvitset itse",
+        "Ansaitset saman ystävällisyyden, jonka annat"
+      ],
+      "relationships": "Olet lämmin kumppani. Puhu budjettien antamisesta ajoissa, jotta anteliaisuus ei koskaan muutu kaunaksi.",
+      "tips": [
+        "Aseta kuukausittainen lahjoitussumma ja pysy sen sisällä",
+        "Anna aikaa rahan sijasta, kun budjetti on tiukka",
+        "Anna jonkun hoitaa sinua silloin tällöin"
+      ]
+    }
+  }
+}

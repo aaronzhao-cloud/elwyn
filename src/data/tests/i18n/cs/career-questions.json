@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Já jsem život strany."
+    },
+    {
+      "id": "a1",
+      "text": "Cítím malý zájem o ostatní."
+    },
+    {
+      "id": "c1",
+      "text": "Jsem vždy připraven."
+    },
+    {
+      "id": "n1",
+      "text": "Snadno se vystresuji."
+    },
+    {
+      "id": "o1",
+      "text": "Mám bohatou slovní zásobu."
+    },
+    {
+      "id": "e2",
+      "text": "Moc nemluvím."
+    },
+    {
+      "id": "a2",
+      "text": "Zajímám se o lidi."
+    },
+    {
+      "id": "c2",
+      "text": "Nechávám své věci kolem."
+    },
+    {
+      "id": "n2",
+      "text": "Většinu času jsem v klidu."
+    },
+    {
+      "id": "o2",
+      "text": "Mám potíže s chápáním abstraktních myšlenek."
+    },
+    {
+      "id": "e3",
+      "text": "Cítím se dobře mezi lidmi."
+    },
+    {
+      "id": "a3",
+      "text": "Urážím lidi."
+    },
+    {
+      "id": "c3",
+      "text": "Věnuji pozornost detailům."
+    },
+    {
+      "id": "n3",
+      "text": "Dělám si starosti o věci."
+    },
+    {
+      "id": "o3",
+      "text": "Mám bujnou představivost."
+    },
+    {
+      "id": "e4",
+      "text": "Držím se v pozadí."
+    },
+    {
+      "id": "a4",
+      "text": "Soucítím s pocity ostatních."
+    },
+    {
+      "id": "c4",
+      "text": "Dělám nepořádek ve věcech."
+    },
+    {
+      "id": "n4",
+      "text": "Málokdy se cítím modrý."
+    },
+    {
+      "id": "o4",
+      "text": "Nemám zájem o abstraktní myšlenky."
+    },
+    {
+      "id": "e5",
+      "text": "Začínám konverzace."
+    },
+    {
+      "id": "a5",
+      "text": "Nezajímají mě problémy jiných lidí."
+    },
+    {
+      "id": "c5",
+      "text": "Úkoly mám hotové hned."
+    },
+    {
+      "id": "n5",
+      "text": "Jsem snadno vyrušitelný."
+    },
+    {
+      "id": "o5",
+      "text": "Mám skvělé nápady."
+    },
+    {
+      "id": "e6",
+      "text": "Mám málo co říct."
+    },
+    {
+      "id": "a6",
+      "text": "Mám měkké srdce."
+    },
+    {
+      "id": "c6",
+      "text": "Často zapomínám vrátit věci na správné místo."
+    },
+    {
+      "id": "n6",
+      "text": "Snadno se rozčílím."
+    },
+    {
+      "id": "o6",
+      "text": "Nemám dobrou představivost."
+    },
+    {
+      "id": "e7",
+      "text": "Na večírcích mluvím se spoustou různých lidí."
+    },
+    {
+      "id": "a7",
+      "text": "O ostatní se opravdu nezajímám."
+    },
+    {
+      "id": "c7",
+      "text": "Mám rád pořádek."
+    },
+    {
+      "id": "n7",
+      "text": "Hodně měním náladu."
+    },
+    {
+      "id": "o7",
+      "text": "Rychle věcem rozumím."
+    },
+    {
+      "id": "e8",
+      "text": "Nerad na sebe poutám pozornost."
+    },
+    {
+      "id": "a8",
+      "text": "Beru si čas na ostatní."
+    },
+    {
+      "id": "c8",
+      "text": "Vyhýbám se svým povinnostem."
+    },
+    {
+      "id": "n8",
+      "text": "Mám časté výkyvy nálad."
+    },
+    {
+      "id": "o8",
+      "text": "Používám obtížná slova."
+    },
+    {
+      "id": "e9",
+      "text": "Nevadí mi být středem pozornosti."
+    },
+    {
+      "id": "a9",
+      "text": "Cítím emoce ostatních."
+    },
+    {
+      "id": "c9",
+      "text": "Řídím se rozvrhem."
+    },
+    {
+      "id": "n9",
+      "text": "Snadno se rozčílím."
+    },
+    {
+      "id": "o9",
+      "text": "Trávím čas přemýšlením o věcech."
+    },
+    {
+      "id": "e10",
+      "text": "Mezi cizími lidmi jsem zticha."
+    },
+    {
+      "id": "a10",
+      "text": "Dávám lidem pocit klidu."
+    },
+    {
+      "id": "c10",
+      "text": "Jsem ve své práci náročný."
+    },
+    {
+      "id": "n10",
+      "text": "Často se cítím modrý."
+    },
+    {
+      "id": "o10",
+      "text": "Jsem plný nápadů."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Baví mě pracovat rukama při stavbě nebo opravě věcí."
+    },
+    {
+      "id": "ir2",
+      "text": "Raději jsem venku nebo se pohybuji, než abych seděl u stolu."
+    },
+    {
+      "id": "ir3",
+      "text": "Bavilo by mě obsluhovat stroje, nářadí nebo zařízení."
+    },
+    {
+      "id": "ir4",
+      "text": "Mám rád úkoly, kde na konci vidím konkrétní výsledek."
+    },
+    {
+      "id": "ir5",
+      "text": "Baví mě učit se, jak fungují mechanické nebo technické věci."
+    },
+    {
+      "id": "ir6",
+      "text": "Raději bych seděl u stolu, než abych pracoval s nástroji nebo materiály."
+    },
+    {
+      "id": "ii1",
+      "text": "Baví mě vrtat se v problému, dokud nepochopím hlavní příčinu."
+    },
+    {
+      "id": "ii2",
+      "text": "Rád analyzuji data nebo důkazy, abych našel vzorce."
+    },
+    {
+      "id": "ii3",
+      "text": "Baví mě číst nebo zkoumat témata do hloubky."
+    },
+    {
+      "id": "ii4",
+      "text": "Rád se ptám proč a zkouším vysvětlení."
+    },
+    {
+      "id": "ii5",
+      "text": "Bavilo by mě navrhovat experimenty nebo studie."
+    },
+    {
+      "id": "ii6",
+      "text": "Raději netrávím čas analyzováním toho, proč se něco stalo, pokud to funguje."
+    },
+    {
+      "id": "ia1",
+      "text": "Baví mě kreslit, psát, navrhovat nebo vyrábět věci."
+    },
+    {
+      "id": "ia2",
+      "text": "Rád přicházím s originálními nápady a způsoby, jak je vyjádřit."
+    },
+    {
+      "id": "ia3",
+      "text": "Bavilo by mě vytvářet vizuály, příběhy nebo hudbu."
+    },
+    {
+      "id": "ia4",
+      "text": "Preferuji úkoly s otevřeným koncem, kde mohu improvizovat."
+    },
+    {
+      "id": "ia5",
+      "text": "Všímám si krásy a designu v každodenních věcech."
+    },
+    {
+      "id": "ia6",
+      "text": "Dávám přednost jasným rutinám před kreativními úkoly s otevřeným koncem."
+    },
+    {
+      "id": "is1",
+      "text": "Baví mě pomáhat lidem učit se nebo řešit problémy."
+    },
+    {
+      "id": "is2",
+      "text": "Rád naslouchám lidem a podporuji je."
+    },
+    {
+      "id": "is3",
+      "text": "Bavilo by mě učit, koučovat nebo mentorovat ostatní."
+    },
+    {
+      "id": "is4",
+      "text": "Cítím se dobře, když můžu někomu zlepšit den."
+    },
+    {
+      "id": "is5",
+      "text": "Preferuji práci, kde většinu dne komunikuji s lidmi."
+    },
+    {
+      "id": "is6",
+      "text": "Raději pracuji na úkolech sám, než abych celý den pomáhal lidem."
+    },
+    {
+      "id": "ie1",
+      "text": "Baví mě přesvědčovat lidi a předkládat nápady."
+    },
+    {
+      "id": "ie2",
+      "text": "Baví mě vést tým k cíli."
+    },
+    {
+      "id": "ie3",
+      "text": "Bavilo by mě začít podnikat nebo nový podnik."
+    },
+    {
+      "id": "ie4",
+      "text": "Je mi příjemné převzít vedení ve skupině."
+    },
+    {
+      "id": "ie5",
+      "text": "Baví mě vyjednávat a uzavírat obchody."
+    },
+    {
+      "id": "ie6",
+      "text": "Raději budu následovat plán, než vést nebo přesvědčovat ostatní."
+    },
+    {
+      "id": "ic1",
+      "text": "Baví mě organizovat informace, soubory a plány."
+    },
+    {
+      "id": "ic2",
+      "text": "Rád dodržuji jasné procesy a kontrolní seznamy."
+    },
+    {
+      "id": "ic3",
+      "text": "Jsem dobrý ve vedení přesných záznamů nebo tabulek."
+    },
+    {
+      "id": "ic4",
+      "text": "Preferuji práci s jasnými pravidly a předvídatelnými kroky."
+    },
+    {
+      "id": "ic5",
+      "text": "Baví mě kontrolovat detaily, abych se ujistil, že nic nepřehlédnu."
+    },
+    {
+      "id": "ic6",
+      "text": "Nerad organizuji soubory, plány nebo záznamy."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Který úkol by vás v typický pracovní den bavil nejvíce?",
+      "options": [
+        {
+          "text": "Oprava nefunkčního systému nebo vybudování něčeho, co funguje"
+        },
+        {
+          "text": "Kopání v datech najít vzor"
+        },
+        {
+          "text": "Navrhování něčeho originálního, jako je rozhraní nebo vizuál"
+        },
+        {
+          "text": "Pomáhat někomu pochopit a vyřešit problém"
+        },
+        {
+          "text": "Prezentace nápadu nebo vedení projektu"
+        },
+        {
+          "text": "Uspořádání informací do jasných kroků a kontrolních seznamů"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Na jaký výsledek se v práci cítíte nejvíce hrdí?",
+      "options": [
+        {
+          "text": "Těžký problém vyřešen"
+        },
+        {
+          "text": "Něco, co lidé považují za krásné nebo rozkošné"
+        },
+        {
+          "text": "Někdo, komu jsem pomohl růst nebo uspět"
+        },
+        {
+          "text": "Dohoda uzavřena nebo vyhráno rozhodnutí"
+        },
+        {
+          "text": "Projekt doručený včas bez nedostatků"
+        },
+        {
+          "text": "Něco, co funguje hladce, postavené vlastníma rukama"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Jakou roli v týmu přirozeně zastáváte?",
+      "options": [
+        {
+          "text": "Specialista, který jde hluboko do té nejtěžší části"
+        },
+        {
+          "text": "Plánovač, který udržuje vše na správné cestě"
+        },
+        {
+          "text": "Přesvědčovatel, který posouvá rozhodnutí kupředu"
+        },
+        {
+          "text": "Posluchač, který udržuje lidi ve spojení"
+        },
+        {
+          "text": "Osoba, která přináší nový úhel pohledu"
+        },
+        {
+          "text": "Ten, kdo dělá praktickou práci"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "V jakém prostředí byste raději pracoval?",
+      "options": [
+        {
+          "text": "Tichý prostor, kde se mohu soustředit na dlouhé úseky"
+        },
+        {
+          "text": "Praktické nastavení s nástroji a systémy"
+        },
+        {
+          "text": "Studio, kde se nápady formují vizuálně"
+        },
+        {
+          "text": "Tým, kde celý den mluvím s lidmi"
+        },
+        {
+          "text": "Rychlé místo s cíli a soutěží"
+        },
+        {
+          "text": "Strukturované místo s jasnými pravidly a harmonogramy"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Jaký druh učení tě nejvíc baví?",
+      "options": [
+        {
+          "text": "Ponořte se hluboko do technického tématu"
+        },
+        {
+          "text": "Procvičování praktické dovednosti, dokud ji nezvládnu"
+        },
+        {
+          "text": "Zkoumání kreativních nápadů a designu"
+        },
+        {
+          "text": "Porozumět lidem a tomu, co je nutí"
+        },
+        {
+          "text": "Vedení diskusí a přesvědčování ostatních"
+        },
+        {
+          "text": "Zvládnutí jasných a spolehlivých procesů"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Za jaký pracovní výsledek byste vyměnili vyšší plat?",
+      "options": [
+        {
+          "text": "Řešení obtížných problémů"
+        },
+        {
+          "text": "Budování něčeho hmatatelného"
+        },
+        {
+          "text": "Kreativní svoboda"
+        },
+        {
+          "text": "Pomáhat lidem"
+        },
+        {
+          "text": "Vliv a uznání"
+        },
+        {
+          "text": "Stabilita a řád"
+        }
+      ]
+    }
+  ]
+}

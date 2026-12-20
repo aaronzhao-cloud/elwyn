@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kiểm tra phong cách giao tiếp",
+  "navTitle": "Phong cách giao tiếp",
+  "tagline": "Xem cách bạn gặp ở nơi làm việc và ở nhà",
+  "metaDescription": "Bài kiểm tra phong cách giao tiếp gồm 24 câu hỏi miễn phí. Tìm hiểu xem bạn là người trực tiếp, năng nổ, hỗ trợ hay phân tích, sau đó mở khóa hướng dẫn đầy đủ với giá 9,90 đô la.",
+  "resultLabel": "Phong cách giao tiếp của bạn",
+  "resultMeta": "Một trong bốn phong cách",
+  "barsTitle": "Bốn phong cách của bạn",
+  "disclaimer": "Báo cáo này là một hướng dẫn tự phản ánh về sở thích giao tiếp. Mọi người thích ứng với bối cảnh, vì vậy hãy coi phong cách của bạn như một mặc định chứ không phải một nhãn hiệu.",
+  "locked": [
+    "Hồ sơ phong cách đầy đủ của bạn: điểm mạnh và điểm mù",
+    "Những phong cách khác trải nghiệm bạn như thế nào tại nơi làm việc",
+    "Cách xử lý xung đột với từng phong cách",
+    "Những gì bạn cần ở một đối tác hoặc đồng đội có phong cách khác biệt",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Mọi người đều có cách nói chuyện, lắng nghe và giải quyết bất đồng theo cách riêng của mình. Bài kiểm tra gồm 24 câu hỏi này cho thấy bạn thiên về hướng trực tiếp, năng nổ, hỗ trợ hay phân tích - và điều đó có ý nghĩa gì trong các cuộc họp, ở nhà và khi xung đột.",
+    "Bạn nhận được phong cách chính của bạn miễn phí. Mở khóa hướng dẫn đầy đủ với giá 9,90 USD để xem người khác trải nghiệm về bạn như thế nào, cách nói chuyện với các phong cách khác nhau và các kịch bản thực tế cho những cuộc trò chuyện khó khăn."
+  ],
+  "highlights": [
+    "Trực tiếp - kết quả đầu tiên, quyết định nhanh chóng, câu ngắn",
+    "Năng động - sự nhiệt tình, những câu chuyện, ý tưởng và năng lượng của con người",
+    "Hỗ trợ - lắng nghe, hòa hợp, kiên nhẫn và quan tâm",
+    "Phân tích - sự kiện, chi tiết, bằng chứng và suy nghĩ cẩn thận"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là bài kiểm tra DISC không?",
+      "a": "Không. Đây là bài kiểm tra giao tiếp bốn phong cách độc lập với các câu hỏi của riêng chúng tôi. Nó không liên kết với bất kỳ đánh giá nhãn hiệu nào."
+    },
+    {
+      "q": "Bài kiểm tra này chỉ dành cho công việc?",
+      "a": "Không. Nó hữu ích cho các nhóm và người quản lý, nhưng phong cách tương tự cũng xuất hiện trong tình bạn và các mối quan hệ. Báo cáo bao gồm cả hai."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: phong cách giao tiếp chính và bốn thanh điểm của bạn. Trả phí ($9,90, một lần): hướng dẫn đầy đủ với các điểm mù, kịch bản xung đột và mẹo phù hợp với phong cách."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "trực tiếp"
+    },
+    {
+      "key": "energetic",
+      "name": "tràn đầy năng lượng"
+    },
+    {
+      "key": "supportive",
+      "name": "hỗ trợ"
+    },
+    {
+      "key": "analytical",
+      "name": "phân tích"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Tôi đi thẳng vào vấn đề trong cuộc trò chuyện."
+    },
+    {
+      "id": "d2",
+      "text": "Tôi quan tâm đến quyết định hơn là việc mọi người cảm thấy thoải mái."
+    },
+    {
+      "id": "d3",
+      "text": "Trong các cuộc họp, tôi thúc đẩy đạt được kết quả rõ ràng và các bước tiếp theo."
+    },
+    {
+      "id": "d4",
+      "text": "Tôi có thể nói thẳng ngay cả khi tôi không cố ý."
+    },
+    {
+      "id": "d5",
+      "text": "Tôi thà đưa ra quyết định nhanh chóng hơn là chờ đợi thêm thông tin."
+    },
+    {
+      "id": "d6",
+      "text": "Tôi thích là người đưa ra hướng đi."
+    },
+    {
+      "id": "e1",
+      "text": "Tôi mang năng lượng và sự nhiệt tình vào các cuộc trò chuyện."
+    },
+    {
+      "id": "e2",
+      "text": "Tôi suy nghĩ thành tiếng và cảm thấy hào hứng khi các ý tưởng đang bay cao."
+    },
+    {
+      "id": "e3",
+      "text": "Tôi thích kể chuyện và làm mọi người cười."
+    },
+    {
+      "id": "e4",
+      "text": "Tôi thích những cuộc trò chuyện có bức tranh toàn cảnh, nhịp độ nhanh hơn những cuộc trò chuyện chi tiết."
+    },
+    {
+      "id": "e5",
+      "text": "Tôi thường chinh phục được mọi người bằng sự nhiệt tình."
+    },
+    {
+      "id": "e6",
+      "text": "Tôi cảm thấy nhàm chán trong những cuộc trò chuyện quá nghiêm túc kéo dài."
+    },
+    {
+      "id": "s1",
+      "text": "Tôi lắng nghe nhiều hơn là nói trong một cuộc trò chuyện."
+    },
+    {
+      "id": "s2",
+      "text": "Tôi nhận thấy khi ai đó trong nhóm buồn bã trước khi những người khác làm vậy."
+    },
+    {
+      "id": "s3",
+      "text": "Tôi cố gắng tránh xung đột và tìm kiếm sự thỏa hiệp."
+    },
+    {
+      "id": "s4",
+      "text": "Tôi hỏi mọi người cảm thấy thế nào trước khi chuyển sang chủ đề tiếp theo."
+    },
+    {
+      "id": "s5",
+      "text": "Mọi người đến với tôi khi họ cần trút giận."
+    },
+    {
+      "id": "s6",
+      "text": "Tôi thích nhịp độ ổn định, bình tĩnh trong các cuộc trò chuyện."
+    },
+    {
+      "id": "a1",
+      "text": "Tôi yêu cầu sự thật và dữ liệu trước khi đưa ra ý kiến."
+    },
+    {
+      "id": "a2",
+      "text": "Tôi thích suy nghĩ kỹ trước khi trả lời."
+    },
+    {
+      "id": "a3",
+      "text": "Tôi nhận thấy những sai lầm và mâu thuẫn trong những gì mọi người nói."
+    },
+    {
+      "id": "a4",
+      "text": "Tôi thích giao tiếp bằng văn bản, chi tiết hơn là trò chuyện nhanh."
+    },
+    {
+      "id": "a5",
+      "text": "Tôi muốn xem bằng chứng trước khi bị thuyết phục."
+    },
+    {
+      "id": "a6",
+      "text": "Tôi tránh xa cảm xúc khi đưa ra quyết định khi có thể."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "trực tiếp",
+      "tagline": "Kết quả đầu tiên. Nói những gì bạn muốn nói, có nghĩa là những gì bạn nói.",
+      "summary": "Bạn coi trọng sự rõ ràng và động lực. Bạn đi thẳng vào vấn đề, thúc đẩy các quyết định và thích một câu trả lời thẳng thắn hơn là một câu chuyện dài dòng.",
+      "strengths": [
+        "Rõ ràng và quyết đoán dưới áp lực",
+        "Giỏi cắt đứt những cuộc nói chuyện mơ hồ",
+        "Mọi người biết họ đứng ở đâu với bạn"
+      ],
+      "growth": [
+        "Tốc độ của bạn có thể giống như áp lực đối với phong cách chậm hơn",
+        "Bạn có thể bỏ qua phần 'tại sao' và mất đi sự tham gia",
+        "Sự cùn có thể tiếp đất khó hơn bạn dự định"
+      ],
+      "work": "Bạn đang ở trạng thái tốt nhất khi cần đưa ra quyết định và ai đó phải tiến hành mọi việc. Cung cấp cho mọi người tiêu đề đầu tiên, sau đó là chi tiết.",
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách sửa chữa mọi thứ và chịu trách nhiệm. Hãy tạm dừng để hỏi xem người kia cảm thấy thế nào trước khi đưa ra giải pháp.",
+      "tips": [
+        "Dẫn đầu bằng dòng tiêu đề, sau đó hỏi 'bạn nghĩ gì?'",
+        "Thêm một dòng 'tại sao' vào yêu cầu của bạn",
+        "Trong một cuộc nói chuyện căng thẳng, hãy nói điều bạn hiểu trước, sau đó mới nói quan điểm của bạn"
+      ]
+    },
+    "energetic": {
+      "name": "tràn đầy năng lượng",
+      "tagline": "Ý tưởng, câu chuyện và con người. Bạn nhấc phòng lên.",
+      "summary": "Bạn suy nghĩ chín chắn, truyền sự nhiệt tình của mình cho mọi người và kết nối nhanh chóng. Hình ảnh lớn và sự đa dạng giúp bạn luôn gắn bó; chi tiết khô làm bạn kiệt sức.",
+      "strengths": [
+        "Thuyết phục và dễ nói chuyện",
+        "Mang lại năng lượng và sự lạc quan cho các đội",
+        "Tuyệt vời trong việc động não và kết nối mạng"
+      ],
+      "growth": [
+        "Bạn có thể nhảy về phía trước trước khi kiểm tra chi tiết",
+        "Những tin nhắn dài có thể không được trả lời",
+        "Bạn có thể hứa hẹn quá mức vào lúc này"
+      ],
+      "work": "Bạn tỏa sáng trong các pha ném bóng, khởi động và khiến mọi người chuyển động. Theo dõi các cuộc trò chuyện lớn bằng một bản tóm tắt ngắn gọn bằng văn bản để không bỏ lỡ điều gì.",
+      "relationships": "Bạn mang lại niềm vui và tình cảm. Cũng tạo không gian cho những cuộc trò chuyện yên tĩnh hơn — không phải mọi thứ đều cần một câu kết.",
+      "tips": [
+        "Kết thúc mọi quảng cáo chiêu hàng bằng bước tiếp theo một dòng",
+        "Viết ra những lời hứa bạn thực hiện trong thời điểm này",
+        "Hãy nhờ một người có đầu óc chi tiết kiểm tra kế hoạch của bạn"
+      ]
+    },
+    "supportive": {
+      "name": "hỗ trợ",
+      "tagline": "Bạn lắng nghe trước và giữ cả nhóm cùng nhau.",
+      "summary": "Bạn chú ý đến cảm giác của mọi người, bạn lắng nghe sâu sắc và thích những cuộc trò chuyện ổn định, tôn trọng. Sự hài hòa quan trọng đối với bạn và việc có mặt ở đó khi điều đó quan trọng cũng vậy.",
+      "strengths": [
+        "Người lắng nghe đồng cảm được mọi người tin tưởng",
+        "Bệnh nhân có quan điểm khác nhau",
+        "Sự hiện diện bình tĩnh trong một căn phòng căng thẳng"
+      ],
+      "growth": [
+        "Bạn có thể giữ lại ý kiến ​​của riêng mình để giữ hòa bình",
+        "Những thay đổi lớn có thể khiến bạn cảm thấy choáng ngợp",
+        "Né tránh xung đột khiến vấn đề phát triển"
+      ],
+      "work": "Bạn là chất kết dính của một nhóm: tham gia, chăm sóc khách hàng, lắng nghe và giải quyết xung đột. Hãy nêu quan điểm của bạn sớm trong cuộc họp thay vì chờ được hỏi.",
+      "relationships": "Bạn ấm áp và trung thành. Hãy nhớ rằng nhu cầu của bạn cũng được tính đến - nói không là một phần của việc chăm sóc mối quan hệ.",
+      "tips": [
+        "Nêu ý kiến của bạn trong năm phút đầu tiên của cuộc họp",
+        "Yêu cầu tạm dừng một chút trước những quyết định lớn",
+        "Hãy thử nói 'không' trực tiếp trong tuần này"
+      ]
+    },
+    "analytical": {
+      "name": "phân tích",
+      "tagline": "Sự thật, logic và suy nghĩ cẩn thận.",
+      "summary": "Bạn muốn có bằng chứng trước khi bạn cam kết. Bạn phát hiện ra những sai sót mà người khác bỏ qua, đặt những câu hỏi hay và thích có thời gian suy nghĩ trước khi trả lời.",
+      "strengths": [
+        "Cẩn thận và chính xác",
+        "Các câu hỏi cải thiện quyết định",
+        "Bình tĩnh và khách quan khi người khác phản ứng"
+      ],
+      "growth": [
+        "Bạn có thể bị coi là hoài nghi hoặc xa cách",
+        "Phân tích có thể trì hoãn hành động",
+        "Mọi người có thể chia sẻ ý tưởng ít hơn nếu họ mong đợi một lời phê bình"
+      ],
+      "work": "Bạn làm tốt nhất khi chất lượng và độ chính xác là vấn đề quan trọng. Hãy sớm chia sẻ suy nghĩ của bạn một cách thô bạo để người khác không nhầm lẫn sự im lặng với sự bất đồng.",
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách đáng tin cậy và chu đáo. Cũng mang lại sự ấm áp - đôi khi mọi người cần câu 'Tôi nghe thấy bạn' trước khi đưa ra giải pháp.",
+      "tips": [
+        "Chia sẻ lý do dự thảo của bạn, không chỉ phán quyết cuối cùng",
+        "Hãy hỏi 'chúng ta có đủ khả năng để quyết định bây giờ không?'",
+        "Bắt đầu phản hồi với những gì tốt trước những gì còn thiếu"
+      ]
+    }
+  }
+}

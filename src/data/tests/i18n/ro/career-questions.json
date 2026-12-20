@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Eu sunt viața de petrecere."
+    },
+    {
+      "id": "a1",
+      "text": "Simt puțină îngrijorare pentru ceilalți."
+    },
+    {
+      "id": "c1",
+      "text": "Sunt mereu pregătit."
+    },
+    {
+      "id": "n1",
+      "text": "Ma stresez usor."
+    },
+    {
+      "id": "o1",
+      "text": "Am un vocabular bogat."
+    },
+    {
+      "id": "e2",
+      "text": "nu vorbesc mult."
+    },
+    {
+      "id": "a2",
+      "text": "Sunt interesat de oameni."
+    },
+    {
+      "id": "c2",
+      "text": "Îmi las lucrurile prin preajmă."
+    },
+    {
+      "id": "n2",
+      "text": "Sunt relaxat de cele mai multe ori."
+    },
+    {
+      "id": "o2",
+      "text": "Am dificultăți în înțelegerea ideilor abstracte."
+    },
+    {
+      "id": "e3",
+      "text": "Mă simt confortabil în preajma oamenilor."
+    },
+    {
+      "id": "a3",
+      "text": "Insult oamenii."
+    },
+    {
+      "id": "c3",
+      "text": "Sunt atent la detalii."
+    },
+    {
+      "id": "n3",
+      "text": "Îmi fac griji pentru lucruri."
+    },
+    {
+      "id": "o3",
+      "text": "Am o imaginație vie."
+    },
+    {
+      "id": "e4",
+      "text": "ma tin pe fundal."
+    },
+    {
+      "id": "a4",
+      "text": "Simtizesc sentimentele altora."
+    },
+    {
+      "id": "c4",
+      "text": "Fac o mizerie de lucruri."
+    },
+    {
+      "id": "n4",
+      "text": "Rareori mă simt albastru."
+    },
+    {
+      "id": "o4",
+      "text": "Nu mă interesează ideile abstracte."
+    },
+    {
+      "id": "e5",
+      "text": "Încep conversații."
+    },
+    {
+      "id": "a5",
+      "text": "Nu mă interesează problemele altora."
+    },
+    {
+      "id": "c5",
+      "text": "Îmi fac treburile imediat."
+    },
+    {
+      "id": "n5",
+      "text": "Sunt usor deranjat."
+    },
+    {
+      "id": "o5",
+      "text": "Am idei excelente."
+    },
+    {
+      "id": "e6",
+      "text": "Am puține de spus."
+    },
+    {
+      "id": "a6",
+      "text": "Am o inimă moale."
+    },
+    {
+      "id": "c6",
+      "text": "De multe ori uit să pun lucrurile înapoi la locul lor."
+    },
+    {
+      "id": "n6",
+      "text": "ma supar usor."
+    },
+    {
+      "id": "o6",
+      "text": "Nu am o imaginație bună."
+    },
+    {
+      "id": "e7",
+      "text": "Vorbesc cu o mulțime de oameni diferiți la petreceri."
+    },
+    {
+      "id": "a7",
+      "text": "Nu sunt chiar interesat de alții."
+    },
+    {
+      "id": "c7",
+      "text": "Îmi place ordinea."
+    },
+    {
+      "id": "n7",
+      "text": "Îmi schimb foarte mult starea de spirit."
+    },
+    {
+      "id": "o7",
+      "text": "Sunt rapid să înțeleg lucrurile."
+    },
+    {
+      "id": "e8",
+      "text": "Nu-mi place să atrag atenția asupra mea."
+    },
+    {
+      "id": "a8",
+      "text": "Îmi iau timp pentru alții."
+    },
+    {
+      "id": "c8",
+      "text": "Mă eschip de la îndatoririle mele."
+    },
+    {
+      "id": "n8",
+      "text": "Am frecvente schimbări de dispoziție."
+    },
+    {
+      "id": "o8",
+      "text": "Folosesc cuvinte dificile."
+    },
+    {
+      "id": "e9",
+      "text": "Nu mă deranjează să fiu în centrul atenției."
+    },
+    {
+      "id": "a9",
+      "text": "Simt emoțiile altora."
+    },
+    {
+      "id": "c9",
+      "text": "Urmez un program."
+    },
+    {
+      "id": "n9",
+      "text": "Ma enervez usor."
+    },
+    {
+      "id": "o9",
+      "text": "Petrec timpul reflectând asupra lucrurilor."
+    },
+    {
+      "id": "e10",
+      "text": "Sunt tăcut în preajma străinilor."
+    },
+    {
+      "id": "a10",
+      "text": "Îi fac pe oameni să se simtă în largul meu."
+    },
+    {
+      "id": "c10",
+      "text": "Sunt exigent în munca mea."
+    },
+    {
+      "id": "n10",
+      "text": "Adesea mă simt albastru."
+    },
+    {
+      "id": "o10",
+      "text": "Sunt plin de idei."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Îmi place să lucrez cu mâinile pentru a construi sau repara lucruri."
+    },
+    {
+      "id": "ir2",
+      "text": "Îmi place să stau în aer liber sau să mă mișc în loc să stau la birou."
+    },
+    {
+      "id": "ir3",
+      "text": "Mi-ar plăcea să folosesc mașini, unelte sau echipamente."
+    },
+    {
+      "id": "ir4",
+      "text": "Îmi plac sarcinile în care pot vedea un rezultat concret la final."
+    },
+    {
+      "id": "ir5",
+      "text": "Îmi place să învăț cum funcționează lucrurile mecanice sau tehnice."
+    },
+    {
+      "id": "ir6",
+      "text": "Prefer să stau la un birou decât să lucrez cu unelte sau materiale."
+    },
+    {
+      "id": "ii1",
+      "text": "Îmi face plăcere să cercetez o problemă până când înțeleg cauza principală."
+    },
+    {
+      "id": "ii2",
+      "text": "Îmi place să analizez date sau dovezi pentru a găsi modele."
+    },
+    {
+      "id": "ii3",
+      "text": "Îmi place să citesc sau să cercetez subiecte profund."
+    },
+    {
+      "id": "ii4",
+      "text": "Îmi place să întreb de ce și să testez explicații."
+    },
+    {
+      "id": "ii5",
+      "text": "Mi-ar plăcea să proiectez experimente sau studii."
+    },
+    {
+      "id": "ii6",
+      "text": "Prefer să nu petrec timp analizând de ce s-a întâmplat ceva, atâta timp cât funcționează."
+    },
+    {
+      "id": "ia1",
+      "text": "Îmi place să desenez, să scriu, să proiectez sau să fac lucruri."
+    },
+    {
+      "id": "ia2",
+      "text": "Îmi place să vin cu idei originale și modalități de a le exprima."
+    },
+    {
+      "id": "ia3",
+      "text": "Mi-ar plăcea să creez imagini, povești sau muzică."
+    },
+    {
+      "id": "ia4",
+      "text": "Prefer sarcinile deschise unde pot improviza."
+    },
+    {
+      "id": "ia5",
+      "text": "Observ frumusețea și designul în lucrurile de zi cu zi."
+    },
+    {
+      "id": "ia6",
+      "text": "Prefer rutinele clare sarcinilor creative deschise."
+    },
+    {
+      "id": "is1",
+      "text": "Îmi place să ajut oamenii să învețe sau să rezolve probleme."
+    },
+    {
+      "id": "is2",
+      "text": "Îmi place să ascult oamenii și să-i susțin."
+    },
+    {
+      "id": "is3",
+      "text": "Mi-ar plăcea să predau, să-i îndrumez sau să-i îndrum pe alții."
+    },
+    {
+      "id": "is4",
+      "text": "Mă simt bine când pot face ziua cuiva mai bună."
+    },
+    {
+      "id": "is5",
+      "text": "Prefer munca în care interacționez cu oamenii cea mai mare parte a zilei."
+    },
+    {
+      "id": "is6",
+      "text": "Prefer să lucrez singur la sarcini decât să ajut oamenii toată ziua."
+    },
+    {
+      "id": "ie1",
+      "text": "Îmi place să conving oamenii și să propun idei."
+    },
+    {
+      "id": "ie2",
+      "text": "Îmi place să conduc o echipă către un obiectiv."
+    },
+    {
+      "id": "ie3",
+      "text": "Mi-ar plăcea să încep o afacere sau o nouă afacere."
+    },
+    {
+      "id": "ie4",
+      "text": "Mă simt confortabil să preiau conducerea într-un grup."
+    },
+    {
+      "id": "ie5",
+      "text": "Îmi place să negociez și să închei oferte."
+    },
+    {
+      "id": "ie6",
+      "text": "Aș prefera să urmez un plan decât să conduc sau să-i conving pe alții."
+    },
+    {
+      "id": "ic1",
+      "text": "Îmi place să organizez informații, fișiere și programe."
+    },
+    {
+      "id": "ic2",
+      "text": "Îmi place să urmăresc procese și liste de verificare clare."
+    },
+    {
+      "id": "ic3",
+      "text": "Mă pricep să țin înregistrări sau foi de calcul precise."
+    },
+    {
+      "id": "ic4",
+      "text": "Prefer să lucrez cu reguli clare și pași previzibili."
+    },
+    {
+      "id": "ic5",
+      "text": "Îmi face plăcere să verific detaliile pentru a mă asigura că nimic nu este ratat."
+    },
+    {
+      "id": "ic6",
+      "text": "Nu-mi place să organizez fișiere, programe sau înregistrări."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Ce sarcină ți-ar plăcea cel mai mult într-o zi obișnuită de lucru?",
+      "options": [
+        {
+          "text": "Repararea unui sistem defect sau construirea unui lucru care funcționează"
+        },
+        {
+          "text": "Săpați în date pentru a găsi un model"
+        },
+        {
+          "text": "Proiectarea a ceva original, cum ar fi o interfață sau o imagine vizuală"
+        },
+        {
+          "text": "A ajuta pe cineva să înțeleagă și să rezolve o problemă"
+        },
+        {
+          "text": "Prezentarea unei idei sau conducerea unui proiect"
+        },
+        {
+          "text": "Organizarea informațiilor în pași clari și liste de verificare"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Care rezultat te face să te simți cel mai mândru la locul de muncă?",
+      "options": [
+        {
+          "text": "O problemă grea rezolvată"
+        },
+        {
+          "text": "Ceva pe care oamenii îl consideră frumos sau încântător"
+        },
+        {
+          "text": "Cineva pe care am ajutat-o să crească sau să reușesc"
+        },
+        {
+          "text": "O afacere încheiată sau o decizie câștigată"
+        },
+        {
+          "text": "Un proiect livrat la timp, fără capete libere"
+        },
+        {
+          "text": "Ceva care funcționează fără probleme, construit cu propriile mele mâini"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Într-o echipă, ce rol ai în mod natural?",
+      "options": [
+        {
+          "text": "Specialistul care pătrunde adânc în partea grea"
+        },
+        {
+          "text": "Planificatorul care ține totul pe drumul cel bun"
+        },
+        {
+          "text": "Persuasorul care împinge deciziile înainte"
+        },
+        {
+          "text": "Ascultătorul care ține oamenii conectați"
+        },
+        {
+          "text": "Persoana de idee care aduce un unghi nou"
+        },
+        {
+          "text": "Factorul care realizează munca practică"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "În ce mediu ai prefera să lucrezi?",
+      "options": [
+        {
+          "text": "Un spațiu liniștit în care mă pot concentra pe perioade lungi"
+        },
+        {
+          "text": "O setare practică cu instrumente și sisteme"
+        },
+        {
+          "text": "Un studio în care ideile sunt modelate vizual"
+        },
+        {
+          "text": "O echipă în care vorbesc cu oamenii toată ziua"
+        },
+        {
+          "text": "Un loc în ritm rapid, cu ținte și competiție"
+        },
+        {
+          "text": "Un loc structurat cu reguli și programe clare"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Ce fel de învățare vă place cel mai mult?",
+      "options": [
+        {
+          "text": "Scufundare adânc într-un subiect tehnic"
+        },
+        {
+          "text": "Practicând o abilitate practică până când o stăpânesc"
+        },
+        {
+          "text": "Explorarea ideilor creative și a designului"
+        },
+        {
+          "text": "Înțelegerea oamenilor și ceea ce îi face să treacă"
+        },
+        {
+          "text": "Conducerea discuțiilor și convingerea altora"
+        },
+        {
+          "text": "Stăpânirea proceselor clare, de încredere"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Pentru ce rezultat al muncii ai schimba un salariu mai mare?",
+      "options": [
+        {
+          "text": "Rezolvarea problemelor dificile"
+        },
+        {
+          "text": "Construirea a ceva tangibil"
+        },
+        {
+          "text": "Libertatea creativă"
+        },
+        {
+          "text": "Ajutând oamenii"
+        },
+        {
+          "text": "Influență și recunoaștere"
+        },
+        {
+          "text": "Stabilitate și ordine"
+        }
+      ]
+    }
+  ]
+}

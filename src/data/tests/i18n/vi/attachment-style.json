@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Kiểm tra kiểu đính kèm",
+  "navTitle": "Kiểu đính kèm",
+  "tagline": "Hiểu cách bạn gắn kết trong các mối quan hệ thân thiết",
+  "metaDescription": "Bài kiểm tra phong cách đính kèm gồm 30 câu hỏi miễn phí dành cho các cặp đôi, hẹn hò và tình bạn. Xem mô hình an toàn, lo lắng, né tránh hoặc sợ hãi của bạn, sau đó mở khóa hướng dẫn đầy đủ với giá 6,99 đô la.",
+  "resultLabel": "Phong cách gắn bó của bạn",
+  "resultMeta": "Dựa trên sự lo lắng và tránh né gần gũi",
+  "barsTitle": "Hai điểm của bạn",
+  "disclaimer": "Báo cáo này là một hướng dẫn tự phản ánh, không phải là một chẩn đoán hay thay thế cho liệu pháp điều trị. Nếu một mối quan hệ cảm thấy không an toàn hoặc bạn cảm thấy choáng ngợp, hãy liên hệ với một chuyên gia có trình độ.",
+  "locked": [
+    "Phong cách gắn bó của bạn trông như thế nào trong những khoảnh khắc hàng ngày",
+    "Bạn làm gì khi cảm thấy khó gần hoặc xa",
+    "Cách bạn thể hiện trong các cuộc hẹn hò, cặp đôi và tình bạn thân thiết",
+    "Các bước thiết thực để cảm thấy an toàn hơn",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Cách bạn kết nối với những người thân thiết ảnh hưởng rất nhiều đến bạn: cách bạn phản ứng với một câu trả lời muộn, mức độ tin tưởng nhanh chóng và những gì bạn làm khi một mối quan hệ trở nên khó khăn. Bài kiểm tra gồm 30 câu hỏi này đo lường hai điều: mức độ bạn lo lắng về sự gần gũi và mức độ bạn tránh dựa dẫm vào người khác.",
+    "Cùng với nhau, hai điểm số này đặt bạn vào một trong bốn kiểu gắn bó - an toàn, lo lắng, né tránh hoặc sợ hãi. Xem mẫu của bạn miễn phí, sau đó mở khóa hướng dẫn đầy đủ với giá 6,99 USD."
+  ],
+  "highlights": [
+    "Lo lắng về sự gắn bó: bạn lo lắng đến mức nào về việc mất đi sự gần gũi và chấp thuận",
+    "Tránh gắn bó: bạn cảm thấy khó phụ thuộc vào người khác đến mức nào",
+    "Phong cách của bạn: An toàn, Lo lắng, Né tránh hoặc Sợ hãi-né tránh",
+    "Hai điểm số của bạn kết hợp như thế nào để hình thành các mối quan hệ thân thiết hàng ngày"
+  ],
+  "faq": [
+    {
+      "q": "Điều này có phù hợp cho các cặp đôi không?",
+      "a": "Đúng. Nó được viết cho những mối quan hệ thân thiết nói chung - hẹn hò, những cặp đôi lâu năm và tình bạn thân thiết. Bạn có thể mang nó một mình; so sánh kết quả với đối tác là tùy chọn."
+    },
+    {
+      "q": "Đây có phải là một xét nghiệm lâm sàng hoặc chẩn đoán?",
+      "a": "Không. Nó được lấy cảm hứng từ nghiên cứu về sự gắn bó và được viết để tự suy ngẫm hàng ngày. Nó không chẩn đoán được bất cứ điều gì và không thể thay thế cho một nhà trị liệu."
+    },
+    {
+      "q": "Kiểu đính kèm của tôi có thể thay đổi không?",
+      "a": "Đúng. Các mô hình gắn bó được học hỏi và có thể thay đổi theo những trải nghiệm, mối quan hệ và nỗ lực mới - kết quả của bạn là một bức ảnh chụp nhanh hiện tại, không phải là bản án chung thân."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: kiểu đính kèm của bạn và hai thanh điểm của bạn. Trả phí ($6,99, một lần): hướng dẫn đầy đủ với các mẫu, tác động của mối quan hệ và các bước thực tế."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Nỗi lo gần gũi"
+    },
+    {
+      "key": "avoidance",
+      "name": "Tránh xa sự gần gũi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Tôi lo lắng rằng những người tôi quan tâm không quan tâm đến tôi nhiều như tôi quan tâm đến họ."
+    },
+    {
+      "id": "a2",
+      "text": "Tôi thường cần được trấn an rằng đối tác hoặc bạn thân của tôi vẫn muốn tôi ở bên."
+    },
+    {
+      "id": "a3",
+      "text": "Tôi trở nên lo lắng khi người tôi yêu mất một thời gian dài để trả lời."
+    },
+    {
+      "id": "a4",
+      "text": "Đôi khi tôi sợ những người thân thiết với mình sẽ ra đi."
+    },
+    {
+      "id": "a5",
+      "text": "Tôi nhận thấy những thay đổi nhỏ trong giọng điệu của ai đó và lo lắng rằng có điều gì đó không ổn."
+    },
+    {
+      "id": "a6",
+      "text": "Khi kế hoạch thay đổi trong thời gian ngắn, tôi lo lắng người kia đang tránh mặt tôi."
+    },
+    {
+      "id": "a7",
+      "text": "Tôi thấy khó bình tĩnh lại sau khi bất đồng quan điểm với người thân."
+    },
+    {
+      "id": "a8",
+      "text": "Tôi nghĩ cách để mọi người không mất hứng thú với tôi."
+    },
+    {
+      "id": "a9",
+      "text": "Tôi có thể cảm thấy đặc biệt thiếu thốn khi tôi bị căng thẳng."
+    },
+    {
+      "id": "a10",
+      "text": "Tôi lo lắng rằng tôi quá nhiều để mọi người có thể xử lý."
+    },
+    {
+      "id": "a11",
+      "text": "Tôi hiếm khi lo lắng về việc liệu những người thân thiết với tôi có thực sự quan tâm hay không."
+    },
+    {
+      "id": "a12",
+      "text": "Khi ai đó im lặng, tôi thường cho rằng họ chỉ đang bận."
+    },
+    {
+      "id": "a13",
+      "text": "Tôi giữ bình tĩnh khi phải đợi một lúc để bạn bè hoặc đối tác trả lời."
+    },
+    {
+      "id": "a14",
+      "text": "Tôi cần những dấu hiệu yêu thương thường xuyên để cảm thấy an toàn."
+    },
+    {
+      "id": "a15",
+      "text": "Đôi khi tôi kiểm tra xem ai đó có còn quan tâm hay không bằng cách rút lui hoặc yêu cầu đưa ra bằng chứng."
+    },
+    {
+      "id": "v1",
+      "text": "Tôi không muốn phụ thuộc vào bất cứ ai, kể cả những người tôi yêu thương."
+    },
+    {
+      "id": "v2",
+      "text": "Khi mọi thứ đến quá gần, tôi cảm thấy muốn rút lui."
+    },
+    {
+      "id": "v3",
+      "text": "Tôi khó có thể nói ra cảm xúc của mình với những người thân thiết."
+    },
+    {
+      "id": "v4",
+      "text": "Tôi thích giữ những vấn đề cá nhân cho riêng mình."
+    },
+    {
+      "id": "v5",
+      "text": "Nếu ai đó yêu cầu gần gũi hơn tôi muốn, tôi cảm thấy không thoải mái."
+    },
+    {
+      "id": "v6",
+      "text": "Tôi thà giải quyết vấn đề một mình còn hơn dựa vào người khác."
+    },
+    {
+      "id": "v7",
+      "text": "Tôi tránh là người đầu tiên nói 'Anh nhớ em' hoặc 'Anh cần em'."
+    },
+    {
+      "id": "v8",
+      "text": "Tôi cảm thấy khó chịu khi một mối quan hệ trở nên quá nghiêm túc quá nhanh."
+    },
+    {
+      "id": "v9",
+      "text": "Khi tôi bị tổn thương, tôi rút lui hơn là nói chuyện."
+    },
+    {
+      "id": "v10",
+      "text": "Tôi giữ khoảng cách với mọi người để tôi không bị thương."
+    },
+    {
+      "id": "v11",
+      "text": "Tôi thấy thật dễ dàng để dựa vào những người gần gũi với tôi."
+    },
+    {
+      "id": "v12",
+      "text": "Tôi cảm thấy thoải mái khi chia sẻ những lo lắng của mình với đối tác hoặc bạn thân."
+    },
+    {
+      "id": "v13",
+      "text": "Khi tôi cần sự hỗ trợ, tôi sẽ liên hệ mà không do dự nhiều."
+    },
+    {
+      "id": "v14",
+      "text": "Tôi đã rút lui khỏi những mối quan hệ cần sự gần gũi về mặt tình cảm hơn."
+    },
+    {
+      "id": "v15",
+      "text": "Tôi cảm thấy an toàn khi cởi mở về cảm giác của mình với những người tôi yêu thương."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "An toàn",
+      "tagline": "Thoải mái với sự gần gũi và không gian.",
+      "summary": "Bạn thấy khá dễ dàng để tin tưởng mọi người và yêu cầu những gì bạn cần. Bạn có thể gần gũi mà không đánh mất chính mình và dành thời gian xa nhau mà không lo mối quan hệ đang nhạt dần.",
+      "strengths": [
+        "Bạn truyền đạt nhu cầu một cách trực tiếp thay vì gợi ý",
+        "Bạn có thể xử lý sự bất đồng mà không hoảng sợ hoặc tắt máy",
+        "Bạn đưa ra và chấp nhận hỗ trợ mà không cần ghi điểm"
+      ],
+      "growth": [
+        "Đừng cho rằng mọi người đều tìm thấy sự gần gũi dễ dàng như bạn",
+        "Chú ý đến việc trao tặng quá mức cho những đối tác chưa sẵn sàng gặp bạn giữa chừng",
+        "Tiếp tục kiểm tra - an toàn không có nghĩa là không cần làm gì cả"
+      ],
+      "relationships": "Bạn xây dựng niềm tin thông qua sự nhất quán và sửa chữa nhanh chóng sau xung đột. Bạn thường là chiếc neo bình tĩnh trong một mối quan hệ.",
+      "tips": [
+        "Hỏi đối tác của bạn điều gì khiến họ cảm thấy an toàn thay vì đoán mò",
+        "Hãy kể tên một nhu cầu nhỏ trong tuần này trước khi nó trở thành một lời phàn nàn lớn hơn",
+        "Giữ tình bạn và lợi ích của riêng bạn tồn tại cùng với mối quan hệ của bạn"
+      ]
+    },
+    "anxious": {
+      "name": "lo lắng",
+      "tagline": "Bạn quan tâm sâu sắc và lo lắng về việc mất đi sự gần gũi.",
+      "summary": "Bạn cảm nhận mọi thứ một cách mạnh mẽ trong các mối quan hệ thân thiết và nhanh chóng nhận thấy những thay đổi nhỏ. Khi ai đó rời xa hoặc im lặng, tâm trí bạn sẽ lấp đầy khoảng trống bằng sự lo lắng - và bạn có thể tiếp cận nhiều hơn, yêu cầu sự trấn an hoặc cảm thấy khó bình tĩnh.",
+      "strengths": [
+        "Đầu tư sâu sắc và quan tâm đến mối quan hệ",
+        "Nhanh chóng nhận thấy khi có điều gì đó không ổn",
+        "Hào phóng với tình cảm và nỗ lực"
+      ],
+      "growth": [
+        "Sự im lặng nhỏ không phải lúc nào cũng là dấu hiệu cảnh báo",
+        "Việc tìm kiếm sự yên tâm có thể đẩy mọi người ra xa nếu nó trở thành một bài kiểm tra",
+        "Giá trị của bạn không được quyết định bởi tâm trạng của người khác"
+      ],
+      "relationships": "Bạn muốn cảm thấy được lựa chọn và bạn thể hiện đầy đủ khi làm như vậy. Giao tiếp rõ ràng, thường xuyên về nhu cầu sẽ giúp bạn giải quyết được nhiều điều hơn là những gợi ý hoặc bài kiểm tra.",
+      "tips": [
+        "Trước khi phản ứng với câu trả lời chậm, hãy đợi 20 phút và làm điều gì đó khiến bạn chú ý",
+        "Hỏi trực tiếp những gì bạn cần ('Một tin nhắn nhanh giúp tôi giải quyết') thay vì kiểm tra",
+        "Khi bạn cảm thấy muốn rút lui hoặc đuổi theo, hãy viết cảm giác đó ra trước"
+      ]
+    },
+    "avoidant": {
+      "name": "tránh né",
+      "tagline": "Bạn coi trọng sự độc lập và luôn giữ tình cảm trong lồng ngực.",
+      "summary": "Bạn đã quen với việc giải quyết mọi việc một mình và cảm thấy thoải mái nhất khi có không gian để thở. Khi một mối quan hệ đòi hỏi sự gần gũi hoặc cảm xúc hơn, bản năng của bạn là lùi lại thay vì dựa vào.",
+      "strengths": [
+        "Bình tĩnh và có khả năng chịu áp lực",
+        "Tôn trọng sự độc lập của người khác",
+        "Giải quyết vấn đề mà không tạo ra kịch tính"
+      ],
+      "growth": [
+        "Kéo đi có thể có vẻ như bạn không quan tâm",
+        "Thể hiện cảm xúc là một kỹ năng - nó sẽ dễ dàng hơn nếu luyện tập",
+        "Độc lập không có nghĩa là không cần ai"
+      ],
+      "relationships": "Bạn thể hiện sự quan tâm thông qua sự tin cậy và sự giúp đỡ thiết thực. Để mọi người tham gia một chút - bắt đầu từ những cảm xúc nhỏ - sẽ tạo nên sự gần gũi mà bạn có thể mong muốn một cách thầm lặng.",
+      "tips": [
+        "Chia sẻ một cảm giác chân thật mỗi ngày với người mà bạn tin tưởng",
+        "Khi bạn muốn có không gian riêng, hãy nói 'Tôi cần một giờ, tôi không buồn đâu' thay vì chỉ im lặng",
+        "Nhận thấy sự thôi thúc muốn lùi lại và ở trong phòng thêm một phút"
+      ]
+    },
+    "fearful": {
+      "name": "Sợ hãi-né tránh",
+      "tagline": "Bạn muốn sự gần gũi và đồng thời cảm thấy muốn bảo vệ bản thân.",
+      "summary": "Bạn khao khát sự kết nối sâu sắc, nhưng khi nó đến gần, bạn lại cảm thấy có một lực hút mạnh mẽ để bảo vệ bản thân. Điều đó có thể giống như việc bạn trở nên nóng nảy rồi lùi lại - muốn được trấn an và sau đó cảm thấy khó tin tưởng vào điều đó.",
+      "strengths": [
+        "Quan tâm sâu sắc và nhạy cảm với người khác",
+        "Nhận thức rõ ràng rằng có điều gì đó không ổn",
+        "Có khả năng phát triển thực sự khi bạn cảm thấy an toàn"
+      ],
+      "growth": [
+        "Việc kéo đẩy có thể gây nhầm lẫn cho bạn và những người thân thiết với bạn",
+        "Niềm tin nhanh chóng theo sau là khoảng cách đột ngột đáng để chậm lại",
+        "Nỗi đau cũ có thể nói to hơn khoảnh khắc hiện tại"
+      ],
+      "relationships": "Bạn làm tốt nhất với những người kiên nhẫn, có thể đoán trước và có những thỏa thuận rõ ràng. Việc nói to về kiểu kéo đẩy của bạn sẽ làm giảm sức mạnh của nó xuống một bậc.",
+      "tips": [
+        "Hãy nói với người bạn tin tưởng: 'Đôi khi tôi tránh xa khi thực sự muốn được gần gũi'",
+        "Khi bạn cảm thấy muốn rút lui, hãy nói như vậy và đồng ý về thời gian nhận phòng",
+        "Nhận hỗ trợ từ nhà trị liệu hoặc cố vấn nếu trải nghiệm cũ cứ lặp đi lặp lại"
+      ]
+    }
+  }
+}

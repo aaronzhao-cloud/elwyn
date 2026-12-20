@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Thực tế - thực hành, công cụ, đồ vật",
+    "I": "Điều tra - phân tích, ý tưởng, giải quyết vấn đề",
+    "A": "Nghệ thuật - sáng tạo, thiết kế, thể hiện",
+    "S": "Xã hội - giúp đỡ, giảng dạy, con người",
+    "E": "Mạnh dạn – lãnh đạo, thuyết phục, bán hàng",
+    "C": "Thông thường - thứ tự, dữ liệu, quy trình"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Nhà phát triển phụ trợ",
+      "work": "Xây dựng các API, dịch vụ và mô hình dữ liệu hỗ trợ sản phẩm.",
+      "watchOut": "Các phiên gỡ lỗi một mình kéo dài - tập trung ổn định và kiên nhẫn đối với vấn đề chi tiết."
+    },
+    "frontend-developer": {
+      "title": "Nhà phát triển giao diện người dùng",
+      "work": "Biến các thiết kế thành giao diện nhanh chóng, dễ tiếp cận mà mọi người sử dụng hàng ngày.",
+      "watchOut": "Chuyển đổi ngữ cảnh thường xuyên giữa thiết kế, mã và phản hồi."
+    },
+    "data-analyst": {
+      "title": "Nhà phân tích dữ liệu",
+      "work": "Biến số thô thành câu trả lời và bảng chỉ số rõ ràng để đưa ra quyết định.",
+      "watchOut": "Rất nhiều câu hỏi về việc dọn dẹp dữ liệu và các bên liên quan - vấn đề chính xác."
+    },
+    "data-scientist": {
+      "title": "Nhà khoa học dữ liệu / Kỹ sư ML",
+      "work": "Xây dựng các mô hình và thí nghiệm để dự đoán, phân loại và giải thích.",
+      "watchOut": "Các kết quả không chắc chắn và nhiều phép toán - cần phải thoải mái với sự mơ hồ."
+    },
+    "devops-engineer": {
+      "title": "Kỹ sư DevOps / SRE",
+      "work": "Duy trì độ tin cậy của hệ thống bằng tính năng tự động hóa, giám sát và khắc phục sự cố.",
+      "watchOut": "Áp lực theo yêu cầu và ứng phó sự cố nhanh chóng."
+    },
+    "qa-engineer": {
+      "title": "QA / Kỹ sư kiểm tra",
+      "work": "Tìm những gì bị hỏng trước khi người dùng thực hiện và giữ cho chất lượng có thể dự đoán được.",
+      "watchOut": "Kiểm tra lặp đi lặp lại - sự kiên nhẫn và thói quen có hệ thống rất quan trọng."
+    },
+    "product-manager": {
+      "title": "Giám đốc sản phẩm",
+      "work": "Quyết định những gì sẽ xây dựng tiếp theo và điều chỉnh thiết kế, công nghệ và kinh doanh.",
+      "watchOut": "Những cuộc họp liên tục và những ưu tiên cạnh tranh - bạn cần một làn da dày."
+    },
+    "ux-designer": {
+      "title": "Nhà thiết kế UX/UI",
+      "work": "Nghiên cứu nhu cầu của người dùng và thiết kế các luồng cũng như giao diện dễ dàng.",
+      "watchOut": "Các vòng phản hồi chủ quan - bạn cần bảo vệ và sửa đổi các ý tưởng."
+    },
+    "tech-support": {
+      "title": "Hỗ trợ kỹ thuật / Kỹ sư thành công của khách hàng",
+      "work": "Giúp khách hàng giải quyết các vấn đề kỹ thuật và nhận được giá trị từ sản phẩm.",
+      "watchOut": "Những tấm vé lặp đi lặp lại và những cuộc trò chuyện đầy cảm xúc - sự kiên nhẫn là chìa khóa."
+    },
+    "security-engineer": {
+      "title": "Kỹ sư bảo mật",
+      "work": "Tìm và đóng điểm yếu trước khi kẻ tấn công làm.",
+      "watchOut": "Phải luôn cập nhật - sự chú ý đến từng chi tiết là không thể thương lượng."
+    },
+    "engineering-manager": {
+      "title": "Giám đốc kỹ thuật",
+      "work": "Phát triển đội ngũ kỹ sư và đảm bảo quá trình giao hàng diễn ra suôn sẻ.",
+      "watchOut": "Ít thời gian viết mã hơn - nhiều người gặp vấn đề."
+    },
+    "marketing-manager": {
+      "title": "Giám đốc tiếp thị",
+      "work": "Lên kế hoạch cho các chiến dịch và thông điệp tiếp cận và thuyết phục đúng đối tượng.",
+      "watchOut": "Áp lực liên tục để đạt được những con số - khả năng phục hồi và khả năng chịu đựng sự mơ hồ."
+    },
+    "sales-manager": {
+      "title": "Nhân viên kế toán/Quản lý bán hàng",
+      "work": "Xây dựng mối quan hệ với khách hàng và chốt các giao dịch đạt được mục tiêu doanh thu.",
+      "watchOut": "Từ chối là một phần của mỗi tuần - bạn cần có làn da dày và kiên định theo đuổi."
+    },
+    "accountant": {
+      "title": "kế toán viên",
+      "work": "Giữ hồ sơ tài chính chính xác và chuẩn bị các báo cáo và hồ sơ thuế.",
+      "watchOut": "Công việc chi tiết lặp đi lặp lại và thời hạn khó khăn - một sai sót sẽ tốn thời gian để sửa chữa."
+    },
+    "financial-analyst": {
+      "title": "Nhà phân tích tài chính",
+      "work": "Xây dựng các mô hình và phân tích để hướng dẫn ngân sách và quyết định đầu tư.",
+      "watchOut": "Đặt cược cao vào mọi con số - sai sót có thể nhìn thấy được và thời hạn rất gấp rút."
+    },
+    "teacher": {
+      "title": "giáo viên",
+      "work": "Lập kế hoạch bài học và giúp học sinh hiểu, thực hành và phát triển.",
+      "watchOut": "Lao động cảm xúc là không ngừng - sự kiên nhẫn và ranh giới rõ ràng giúp bạn tiếp tục."
+    },
+    "nurse": {
+      "title": "Y tá đã đăng ký",
+      "work": "Chăm sóc bệnh nhân, theo dõi tình trạng của họ và phối hợp với bác sĩ.",
+      "watchOut": "Những ca làm việc dài và căng thẳng cao - sức chịu đựng về thể chất và vấn đề bình tĩnh về mặt cảm xúc."
+    },
+    "doctor": {
+      "title": "bác sĩ",
+      "work": "Chẩn đoán tình trạng và quyết định điều trị cùng với bệnh nhân và đồng nghiệp.",
+      "watchOut": "Nhiều năm nghiên cứu và những quyết định sinh tử - sự tập trung và trách nhiệm bền vững."
+    },
+    "lawyer": {
+      "title": "luật sư",
+      "work": "Nghiên cứu các quy tắc, xây dựng lập luận và đại diện cho khách hàng trong các tranh chấp.",
+      "watchOut": "Thời gian dài và công việc bất lợi - độ chính xác và khả năng phục hồi là điều cần thiết."
+    },
+    "graphic-designer": {
+      "title": "Nhà thiết kế đồ họa",
+      "work": "Tạo hình ảnh, bố cục và thương hiệu để truyền tải thông điệp.",
+      "watchOut": "Phản hồi của khách hàng có thể có nghĩa là phải sửa đổi nhiều lần — bạn cần có làn da dày và bản tóm tắt rõ ràng."
+    },
+    "mechanical-engineer": {
+      "title": "Kỹ sư cơ khí",
+      "work": "Thiết kế, thử nghiệm và cải tiến máy móc, sản phẩm và quy trình sản xuất.",
+      "watchOut": "Các thiết kế phải vượt qua thử nghiệm trong thế giới thực - sự kiên nhẫn để lặp lại và chi tiết."
+    },
+    "civil-engineer": {
+      "title": "Kỹ sư xây dựng",
+      "work": "Lập kế hoạch và giám sát việc xây dựng đường, cầu và các tòa nhà.",
+      "watchOut": "Sự an toàn và ngân sách đều phụ thuộc vào việc kiểm tra của bạn - tính nghiêm ngặt và sự hiện diện của địa điểm là vấn đề quan trọng."
+    },
+    "social-worker": {
+      "title": "Nhân viên xã hội",
+      "work": "Hỗ trợ những người gặp khó khăn và kết nối họ với các dịch vụ.",
+      "watchOut": "Những trường hợp nặng nề về tình cảm - ranh giới và sự tự chăm sóc bản thân không phải là tùy chọn."
+    },
+    "operations-manager": {
+      "title": "Giám đốc điều hành",
+      "work": "Giúp các quy trình hàng ngày diễn ra suôn sẻ và các nhóm phối hợp với nhau.",
+      "watchOut": "Chữa cháy liên tục trên nhiều chi tiết — bạn cần sự bình tĩnh và sắp xếp thứ tự ưu tiên."
+    },
+    "research-scientist": {
+      "title": "Nhà khoa học nghiên cứu",
+      "work": "Thiết kế nghiên cứu, thực hiện thí nghiệm và công bố những gì bằng chứng cho thấy.",
+      "watchOut": "Nguồn tài trợ và thời gian dài - kiên trì vượt qua thất bại là một phần của công việc."
+    },
+    "hr-specialist": {
+      "title": "Chuyên gia nhân sự/con người",
+      "work": "Tuyển dụng, hỗ trợ và phát triển con người cũng như xử lý các chính sách tại nơi làm việc.",
+      "watchOut": "Cân bằng nhu cầu của nhân viên và các quy tắc của công ty - vấn đề công bằng và bảo mật."
+    }
+  }
+}

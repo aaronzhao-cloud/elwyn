@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Karriere Fit Test",
+  "navTitle": "Karriere Fit",
+  "tagline": "Finn den karrieren som faktisk passer deg",
+  "metaDescription": "Gratis 56 spørsmåls karrieretilpasningstest med Big Five-personlighet og RIASEC-interesser. Se din beste karriere match gratis; lås opp hele rapporten for $9,90.",
+  "resultLabel": "Din toppkamp",
+  "resultMeta": "Holland-kode (interesser)",
+  "barsTitle": "Poengsummene dine",
+  "disclaimer": "Denne rapporten er et selvrefleksjonsverktøy bygget ut fra dine egne svar. Det er ikke en psykologisk diagnose, og en kampscore er ikke et løfte om jobbsuksess.",
+  "locked": [
+    "Topp 3 rollekamper i full detalj",
+    "Dine styrker og hull for hver rolle",
+    "En 90-dagers handlingsplan",
+    "En ren PDF du kan beholde"
+  ],
+  "intro": [
+    "Bør du bytte jobb - eller bli? Career Fit Test kombinerer en Big Five-personlighetsprofil med en RIASEC-interessevurdering for å vise hvilke typer arbeid som passer slik du faktisk liker å tenke og jobbe.",
+    "Du svarer på 56 raske spørsmål, ser din beste karrierekamp gratis, og kan låse opp hele rapporten med dine topp 3 roller, hull som skal lukkes og en 90-dagers handlingsplan for $9,90 – én gang, uten abonnement."
+  ],
+  "highlights": [
+    "Personlighet: åpenhet, samvittighetsfullhet, ekstraversjon, behagelighet og emosjonell reaktivitet, fra IPIP Big Five-gjenstander i det offentlige domene",
+    "Interesser: seks RIASEC-områder - Realistisk, undersøkende, kunstnerisk, sosialt, initiativrik og konvensjonell",
+    "Match poengsum for 26 roller på tvers av teknologi, helsevesen, utdanning, næringsliv, jus og kreativt arbeid",
+    "En Holland-kode (tre bokstaver) og din topprolle fri"
+  ],
+  "faq": [
+    {
+      "q": "Er dette en ekte psykologisk test?",
+      "a": "Den bruker IPIP Big Five-elementer i det offentlige domene og en enkel matchende modell inspirert av RIASEC-rammeverket. Det er et selvrefleksjonsverktøy, ikke en klinisk vurdering eller en jobbgaranti."
+    },
+    {
+      "q": "Hvor lang tid tar det?",
+      "a": "Ca 8 minutter. 56 spørsmål, ett per skjerm, og du kan gå tilbake når som helst."
+    },
+    {
+      "q": "Stilles de samme spørsmålene hver gang?",
+      "a": "Nei. Hvert besøk trekker et nytt sett med personlighets- og interesseelementer og blander bestillingen, slik at testen forblir fersk hvis du tar den på nytt."
+    },
+    {
+      "q": "Hva er gratis og hva betales?",
+      "a": "Gratis: dine poengstreker, din Holland-kode og din beste karrierekamp. Betalt ($9,90, én gang): topp 3 roller i detalj, hull og en 90-dagers plan."
+    },
+    {
+      "q": "Trenger jeg en konto eller e-post?",
+      "a": "Ingen konto nødvendig. Svarene dine er koblet til en privat rapportlenke. Betaling håndteres av Creem."
+    },
+    {
+      "q": "Kan jeg få refusjon?",
+      "a": "Hvis rapporten ikke laster inn eller noe er ødelagt, kontakt support@elwyn.app, så ordner vi det. Se vilkårssiden for detaljer."
+    }
+  ]
+}

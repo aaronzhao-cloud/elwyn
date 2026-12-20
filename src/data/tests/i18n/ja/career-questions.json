@@ -440,7 +440,7 @@
           "text": "目標と競争があり、ペースが速い場所"
         },
         {
-          "text": "A structured place with clear rules and schedules"
+          "text": "明確なルールとスケジュールが設定された構造化された場所"
         }
       ]
     },
@@ -470,7 +470,7 @@
     },
     {
       "id": "w6",
-      "text": "Which work outcome would you trade a higher salary for?",
+      "text": "より高い給与と引き換えに、どの仕事の成果を求めますか?",
       "options": [
         {
           "text": "難しい問題を解決する"

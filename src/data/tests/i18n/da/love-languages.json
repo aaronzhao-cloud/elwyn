@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kærlighedssprogtest",
+  "navTitle": "Elsker sprog",
+  "tagline": "Opdag, hvordan du føler dig mest elsket og holdt af",
+  "metaDescription": "Gratis 30 spørgsmåls kærlighedssprogtest til par og dating. Find din bedste måde at føle dig elsket på, og lås derefter op for hele forholdsguiden for $9,90.",
+  "resultLabel": "Din bedste måde at føle sig elsket på",
+  "resultMeta": "En af seks kærlighedspræferencer",
+  "barsTitle": "Dine seks præferencer",
+  "disclaimer": "Denne rapport er en selvreflekterende guide til at forstå dine præferencer i nære relationer. Det er ikke en diagnose eller en forholdsdom.",
+  "locked": [
+    "Dine primære og sekundære kærlighedspræferencer",
+    "Hvad får dig til at føle dig elsket - og hvad der stille og roligt dræner dig",
+    "Sådan beder du om det, du har brug for, uden at lyde krævende",
+    "Hvad skal man give en partner med en anden stil",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "Folk føler sig elsket på forskellige måder: Nogle har brug for ord, nogle har brug for tid, nogle har brug for hjælp til opvasken. Denne test med 30 spørgsmål måler seks præferencer - fra opmuntrende ord og fokuseret tid til tankevækkende gaver, praktisk hjælp, varm nærhed og fælles vækst.",
+    "Se din primære kærlighedsstil gratis. Lås op for den fulde guide til $9,90 for at forstå din sekundære stil, hvad der dræner dig, og hvordan du beder om det, du har brug for - uanset om du er kærester eller gift."
+  ],
+  "highlights": [
+    "Opmuntrende ord - komplimenter, påskønnelse og ærlig ros",
+    "Fokuseret tid — udelt opmærksomhed uden en telefon i hånden",
+    "Tankevækkende tokens - små gaver, der viser, at nogen husker",
+    "Praktisk hjælp - nogen, der gør din dag lettere",
+    "Varm nærhed - et kram, en håndholdt, fysisk trøst",
+    "Delt vækst — en partner, der understøtter dine mål og vækst"
+  ],
+  "faq": [
+    {
+      "q": "Er dette 'De 5 kærlighedssprog'?",
+      "a": "Nej. Dette er en uafhængig test med seks præferenceområder og vores egne spørgsmål. Det er ikke forbundet med nogen bog- eller varemærkebeskyttet vurdering."
+    },
+    {
+      "q": "Kan par tage det sammen?",
+      "a": "Ja - det er en af ​​de bedste måder at bruge det på. Tag det separat, sammenlign derefter dine bedste styles og tal om, hvad I hver især har brug for mere af."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: din bedste kærlighedsstil og dine seks scorebjælker. Betalt ($9,90, én gang): den fulde guide med din sekundære stil, hvad dræner dig, hvordan du beder om dine behov og kompatibilitetstip."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Opmuntrende ord"
+    },
+    {
+      "key": "time",
+      "name": "Fokuseret tid"
+    },
+    {
+      "key": "tokens",
+      "name": "Tankevækkende tokens"
+    },
+    {
+      "key": "help",
+      "name": "Hands-on hjælp"
+    },
+    {
+      "key": "closeness",
+      "name": "Varm nærhed"
+    },
+    {
+      "key": "growth",
+      "name": "Fælles vækst"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Jeg føler mig mest bekymret, når nogen fortæller mig, at de er stolte af mig."
+    },
+    {
+      "id": "w2",
+      "text": "En oprigtig kompliment kan gøre hele min dag."
+    },
+    {
+      "id": "w3",
+      "text": "Jeg har brug for at høre 'Jeg elsker dig' eller 'Jeg sætter pris på dig', ikke bare antage det."
+    },
+    {
+      "id": "w4",
+      "text": "Sårende ord forbliver hos mig i lang tid."
+    },
+    {
+      "id": "w5",
+      "text": "Når nogen takker mig for noget lille, føler jeg mig oprigtigt set."
+    },
+    {
+      "id": "t1",
+      "text": "En langsom, telefonfri middag betyder mere for mig end en dyr gave."
+    },
+    {
+      "id": "t2",
+      "text": "Jeg føler mig elsket, når nogen giver mig deres fulde opmærksomhed."
+    },
+    {
+      "id": "t3",
+      "text": "Jeg får mest ud af tiden sammen, når det kun er os to."
+    },
+    {
+      "id": "t4",
+      "text": "Aflyste planer skader mig mere, end folk måske er klar over."
+    },
+    {
+      "id": "t5",
+      "text": "En gåtur og en rigtig samtale er min idé om en perfekt aften."
+    },
+    {
+      "id": "g1",
+      "text": "En lille overraskelse, der viser, at nogen huskede noget om mig, betyder meget."
+    },
+    {
+      "id": "g2",
+      "text": "Jeg opbevarer meningsfulde gaver, sedler eller souvenirs i årevis."
+    },
+    {
+      "id": "g3",
+      "text": "Når nogen bringer mig lidt tilbage fra en tur, føler jeg mig passet på."
+    },
+    {
+      "id": "g4",
+      "text": "En tankevækkende gave siger 'Jeg kender dig' mere end en dyr."
+    },
+    {
+      "id": "g5",
+      "text": "At glemme en vigtig date svier mere, end jeg plejer at lade være med."
+    },
+    {
+      "id": "h1",
+      "text": "Jeg føler mig elsket, når nogen hjælper mig med en opgave, når jeg er træt eller har travlt."
+    },
+    {
+      "id": "h2",
+      "text": "Handlinger betyder mere for mig end ord."
+    },
+    {
+      "id": "h3",
+      "text": "Når min partner klarer en opgave, jeg ikke kan lide, føler jeg mig passet på."
+    },
+    {
+      "id": "h4",
+      "text": "Det betyder meget, når nogen opdager, at jeg har brug for hjælp og bare gør det."
+    },
+    {
+      "id": "h5",
+      "text": "Jeg føler mig støttet, når nogen gør min dag lettere uden at blive spurgt."
+    },
+    {
+      "id": "c1",
+      "text": "Jeg føler mig tryg og elsket, når nogen holder min hånd eller krammer mig."
+    },
+    {
+      "id": "c2",
+      "text": "Fysisk komfort beroliger mig hurtigere end ord."
+    },
+    {
+      "id": "c3",
+      "text": "Jeg kan godt lide at være tæt på den person, jeg elsker, mens jeg slapper af eller ser noget."
+    },
+    {
+      "id": "c4",
+      "text": "Et varmt kram i slutningen af ​​en hård dag gør en reel forskel for mig."
+    },
+    {
+      "id": "c5",
+      "text": "At sidde tæt sammen får mig til at føle mig forbundet selv uden at tale."
+    },
+    {
+      "id": "d1",
+      "text": "Jeg føler mig mest elsket, når nogen opmuntrer mig til at vokse."
+    },
+    {
+      "id": "d2",
+      "text": "Jeg vil have en partner, der støtter mine mål og fejrer mine fremskridt."
+    },
+    {
+      "id": "d3",
+      "text": "En, der lytter til mine ideer og udfordrer mig til at prøve nye ting, får mig til at føle mig værdsat."
+    },
+    {
+      "id": "d4",
+      "text": "Jeg føler mig passet på, når nogen tager sig tid til at lære om, hvad der betyder noget for mig."
+    },
+    {
+      "id": "d5",
+      "text": "De bedste relationer hjælper mig til at blive en bedre udgave af mig selv."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Opmuntrende ord",
+      "tagline": "Man føler sig elsket, når man hører det.",
+      "summary": "Komplimenter, påskønnelse og ærlig opmuntring lander dybt for dig. Du gentager venlige ord i årevis - og også sårende.",
+      "strengths": [
+        "Du mærker indsats og siger tak",
+        "Du er god til at heppe på folk",
+        "Du kommunikerer varmt og åbent"
+      ],
+      "growth": [
+        "Ord kan blive hos dig længere end beregnet",
+        "Stilhed kan føles som misbilligelse for dig",
+        "Prøv ikke kun at måle kærlighed på det, der bliver sagt højt"
+      ],
+      "relationships": "Sig tydeligt til din partner: 'Jeg har brug for at høre, at du sætter pris på mig.' Bed dem om at være specifikke - hvad de lagde mærke til, ikke bare \"godt arbejde\".",
+      "tips": [
+        "Bed om et specifikt kompliment om ugen",
+        "Læg mærke til, når handlinger viser kærlighed, selvom ordene er stille",
+        "Start en samtale med en oprigtig tak"
+      ]
+    },
+    "time": {
+      "name": "Fokuseret tid",
+      "tagline": "Du føler dig elsket, når nogen giver dig deres fulde opmærksomhed.",
+      "summary": "En telefonfri middag, en lang gåtur, en rigtig samtale - det er der, du føler dig mest værdsat. Aflyste planer og halvlytning gør mere ondt, end folk er klar over.",
+      "strengths": [
+        "Du er fuldt ud til stede med mennesker",
+        "Du skaber meningsfulde fælles ritualer",
+        "Du lytter dybt"
+      ],
+      "growth": [
+        "Du kan føle dig uelsket, selv når nogen prøver på andre måder",
+        "Travle uger kan få dig til at føle dig ignoreret",
+        "Du kan overplanlægge for at kompensere"
+      ],
+      "relationships": "Bed om beskyttet tid - en ugentlig dato, en telefonfri time - og beskyt det begge veje.",
+      "tips": [
+        "Indstil en tilbagevendende telefonfri time med en, du elsker",
+        "Sig 'jeg savner dig, kan vi få realtid snart?' i stedet for at vente",
+        "Prøv en 20-minutters gåtur sammen en gang om ugen"
+      ]
+    },
+    "tokens": {
+      "name": "Tankevækkende tokens",
+      "tagline": "Du føler dig elsket, når nogen husker dig på små måder.",
+      "summary": "En lille overraskelse, en seddel, en souvenir fra en rejse - det handler ikke om penge. Det er et bevis på, at nogen tænkte på dig, da du ikke var der.",
+      "strengths": [
+        "Du er god til at huske, hvad folk kan lide",
+        "Du er betænksom med små bevægelser",
+        "Du bemærker detaljer om de mennesker, du elsker"
+      ],
+      "growth": [
+        "Du kan læse for meget ind i en glemt date",
+        "Du kan måske sidestille udgifter med omsorg",
+        "Det er okay at sige, hvad du kan lide i stedet for at antyde"
+      ],
+      "relationships": "Fortæl din partner, hvad gestus betyder for dig: 'Det er ikke prisen, det er, at du tænkte på mig.'",
+      "tips": [
+        "Hold en kort liste over små ting, der gør dig glad",
+        "Bed om noter eller små overraskelser i stedet for at slippe hints",
+        "Lav en liste over de gratis gaver, folk også giver dig"
+      ]
+    },
+    "help": {
+      "name": "Hands-on hjælp",
+      "tagline": "Du føler dig elsket, når nogen gør din dag lettere.",
+      "summary": "Du mærker indsats. En, der tager en opgave fra din tallerken, hjælper, når du er træt eller ordner noget uden at blive spurgt, betyder mere end blomster.",
+      "strengths": [
+        "Du er pålidelig og praktisk",
+        "Du viser kærlighed gennem at gøre",
+        "Du sætter pris på indsats og opfølgning"
+      ],
+      "growth": [
+        "Du bemærker måske ikke søde ord, mens du venter på handling",
+        "Du kan føle dig taget for givet, hvis hjælpen er ensidig",
+        "Bed om hjælp, før du brænder ud"
+      ],
+      "relationships": "Kom med specifikke og venlige anmodninger: 'Kan du overtage middagen om tirsdagen?' fungerer bedre end 'Du hjælper aldrig'.",
+      "tips": [
+        "Bed om én konkret opgave i denne uge",
+        "Tak folk for indsatsen, du ser",
+        "Sig højt, at du vil have støtte, før du er udmattet"
+      ]
+    },
+    "closeness": {
+      "name": "Varm Nærhed",
+      "tagline": "Du føler dig elsket gennem berøring og fysisk nærvær.",
+      "summary": "Et kram, en håndholdt, at sidde tæt på sofaen - fysisk nærhed beroliger dig og får dig til at føle dig tryg. Afstand, selv i små doser, kan føles som afvisning.",
+      "strengths": [
+        "Du giver komfort naturligt",
+        "Du er kærlig og nærværende",
+        "Du beroliger mennesker omkring dig"
+      ],
+      "growth": [
+        "Du kan føle dig afvist, når nogen ikke er i følsomt humør",
+        "Fysisk afstand kan føles større, end den er",
+        "Tal åbent om berøringspræferencer"
+      ],
+      "relationships": "Del, hvad du kan lide: et kram, når du kommer hjem, hold i hånden på en gåtur. Spørg også, hvordan din partner kan lide at blive rørt.",
+      "tips": [
+        "Start dagen med et rigtigt kram",
+        "Bed om komfort, når du har brug for det i stedet for at føle dig lav",
+        "Tjek din partners præferencer - berøring skal føles godt for begge"
+      ]
+    },
+    "growth": {
+      "name": "Fælles vækst",
+      "tagline": "Du føler dig elsket, når nogen vil have dig til at blive dit bedste jeg.",
+      "summary": "Støtte til dine mål, nysgerrighed på dine ideer og en partner, der vokser sammen med dig - det er det, der får dig til at føle dig værdsat.",
+      "strengths": [
+        "Du er nysgerrig og åben for nye ideer",
+        "Du støtter folks mål",
+        "Du bringer momentum til relationer"
+      ],
+      "growth": [
+        "Du kan føle dig fastlåst, når en partner ikke er ambitiøs",
+        "Prøv ikke at gøre kærlighed til et projekt",
+        "Tillad hviledage for dig selv og andre"
+      ],
+      "relationships": "Tal regelmæssigt om mål og drømme - og giv plads til at fejre små fremskridt såvel som store gevinster.",
+      "tips": [
+        "Del et mål, du er begejstret for denne uge",
+        "Spørg en partner, hvad de arbejder hen imod",
+        "Fejr en lille sejr højt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test komunikačního stylu",
+  "navTitle": "Komunikační styl",
+  "tagline": "Podívejte se, jak se potkáváte v práci a doma",
+  "metaDescription": "Zdarma 24otázkový test komunikačního stylu. Zjistěte, zda jste přímí, energičtí, podpůrní nebo analytickí, a poté odemkněte úplného průvodce za 9,90 $.",
+  "resultLabel": "Váš styl komunikace",
+  "resultMeta": "Jeden ze čtyř stylů",
+  "barsTitle": "Vaše čtyři styly",
+  "disclaimer": "Tato zpráva je průvodcem pro sebereflexi komunikačních preferencí. Lidé se přizpůsobují kontextu, takže svůj styl považujte za výchozí, nikoli za štítek.",
+  "locked": [
+    "Váš úplný stylový profil: silné stránky a slepá místa",
+    "Jak vás při práci prožívají jiné styly",
+    "Jak zvládnout konflikt s každým stylem",
+    "Co potřebujete u partnera nebo spoluhráče s jiným stylem",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Každý má standardní způsob mluvení, naslouchání a řešení nesouhlasu. Tento test s 24 otázkami ukazuje, zda jste přímočarí, energičtí, podpůrní nebo analytickí – a co to znamená na schůzkách, doma i v konfliktech.",
+    "Získáte svůj primární styl zdarma. Odemkněte si úplného průvodce za 9,90 $, abyste viděli, jak vás vnímají ostatní, jak mluvit různými styly a praktické skripty pro náročné konverzace."
+  ],
+  "highlights": [
+    "Přímé — výsledky jako první, rychlá rozhodnutí, krátké věty",
+    "Energetic — nadšení, příběhy, nápady a energie lidí",
+    "Podporující – naslouchání, harmonie, trpělivost a péče",
+    "Analytické – fakta, detaily, důkazy a pečlivé myšlení"
+  ],
+  "faq": [
+    {
+      "q": "Je to test DISKU?",
+      "a": "Ne. Toto je nezávislý čtyřstylový komunikační test s našimi vlastními otázkami. Není spojen s žádným hodnocením chráněným ochrannou známkou."
+    },
+    {
+      "q": "Je tento test pouze pro práci?",
+      "a": "Ne. Je to užitečné pro týmy a manažery, ale stejný styl se projevuje i v přátelstvích a vztazích. Zpráva zahrnuje obojí."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: váš primární komunikační styl a vaše čtyři skóre. Placeno (9,90 $, jednorázově): úplný průvodce se slepými místy, konfliktními skripty a tipy na přizpůsobení stylu."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Přímý"
+    },
+    {
+      "key": "energetic",
+      "name": "Energický"
+    },
+    {
+      "key": "supportive",
+      "name": "Podpůrný"
+    },
+    {
+      "key": "analytical",
+      "name": "Analytické"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "V rozhovorech přejdu přímo k věci."
+    },
+    {
+      "id": "d2",
+      "text": "Záleží mi víc na rozhodnutí než na tom, aby se všichni cítili dobře."
+    },
+    {
+      "id": "d3",
+      "text": "Na poradách prosazuji jasný výsledek a další kroky."
+    },
+    {
+      "id": "d4",
+      "text": "Můžu znít otevřeně, i když to nechci."
+    },
+    {
+      "id": "d5",
+      "text": "Raději se rozhodnu rychle, než čekat na další informace."
+    },
+    {
+      "id": "d6",
+      "text": "Rád jsem tím, kdo udává směr."
+    },
+    {
+      "id": "e1",
+      "text": "Do rozhovorů vnáším energii a nadšení."
+    },
+    {
+      "id": "e2",
+      "text": "Přemýšlím nahlas a vzrušuji se, když nápady letí."
+    },
+    {
+      "id": "e3",
+      "text": "Baví mě vyprávět příběhy a rozesmát lidi."
+    },
+    {
+      "id": "e4",
+      "text": "Dávám přednost rozsáhlým a rychlým rozhovorům před podrobnými."
+    },
+    {
+      "id": "e5",
+      "text": "Často si lidi získám nadšením."
+    },
+    {
+      "id": "e6",
+      "text": "Nudím se v rozhovorech, které zůstávají dlouho příliš vážné."
+    },
+    {
+      "id": "s1",
+      "text": "V rozhovoru víc poslouchám, než mluvím."
+    },
+    {
+      "id": "s2",
+      "text": "Všímám si, když je někdo v týmu naštvaný dřív než ostatní."
+    },
+    {
+      "id": "s3",
+      "text": "Snažím se vyhýbat konfliktům a hledám kompromis."
+    },
+    {
+      "id": "s4",
+      "text": "Ptám se, jak se lidé cítí, než přejdu k dalšímu tématu."
+    },
+    {
+      "id": "s5",
+      "text": "Lidé za mnou chodí, když se potřebují vyvětrat."
+    },
+    {
+      "id": "s6",
+      "text": "V rozhovorech preferuji klidné, klidné tempo."
+    },
+    {
+      "id": "a1",
+      "text": "Než si udělám názor, ptám se na fakta a údaje."
+    },
+    {
+      "id": "a2",
+      "text": "Než odpovím, rád si věci promyslím."
+    },
+    {
+      "id": "a3",
+      "text": "Všímám si chyb a nesrovnalostí v tom, co lidé říkají."
+    },
+    {
+      "id": "a4",
+      "text": "Preferuji písemnou, podrobnou komunikaci před rychlými chaty."
+    },
+    {
+      "id": "a5",
+      "text": "Chci vidět důkazy, než budu přesvědčen."
+    },
+    {
+      "id": "a6",
+      "text": "Když můžu, nechávám emoce mimo rozhodování."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Přímý",
+      "tagline": "Nejprve výsledky. Řekni, co myslíš, vážně to, co říkáš.",
+      "summary": "Ceníte si jasnosti a dynamiky. Dostanete se k věci, budete tlačit na rozhodnutí a dáváte přednost přímé odpovědi před dlouhým příběhem.",
+      "strengths": [
+        "Jasné a rozhodné pod tlakem",
+        "Dobře protínají vágní řeči",
+        "Lidé vědí, kde s vámi stojí"
+      ],
+      "growth": [
+        "Vaše rychlost může působit jako tlak na pomalejší styly",
+        "Můžete přeskočit „proč“ a ztratit buy-in",
+        "Tupost může přistát tvrději, než zamýšlíte"
+      ],
+      "work": "Jste v nejlepším, když je třeba rozhodovat a někdo musí věci posunout dopředu. Dejte lidem nejdřív titulek, pak detaily.",
+      "relationships": "Projevujete péči tím, že věci opravujete a přebíráte kontrolu. Než nabídnete řešení, zastavte se a zeptejte se, jak se ten druhý cítí.",
+      "tips": [
+        "Začněte s titulkem a poté se zeptejte „co si myslíte?“",
+        "Přidejte ke svým požadavkům jednořádkové „proč“.",
+        "V napjaté řeči nejprve řekněte, čemu rozumíte, a potom svůj názor"
+      ]
+    },
+    "energetic": {
+      "name": "Energický",
+      "tagline": "Nápady, příběhy a lidé. Zvedneš místnost.",
+      "summary": "Přemýšlíte nahlas, nakazíte lidi svým nadšením a rychle se spojíte. Velký obraz a rozmanitost vás udrží v záběru; suchý detail tě vyčerpává.",
+      "strengths": [
+        "Přesvědčivé a snadno se s nimi mluví",
+        "Vnáší do týmů energii a optimismus",
+        "Skvělý v brainstormingu a networkingu"
+      ],
+      "growth": [
+        "Před kontrolou podrobností můžete skočit dopředu",
+        "Dlouhé psané zprávy mohou zůstat bez odpovědi",
+        "V tuto chvíli můžete přehnaně slibovat"
+      ],
+      "work": "Zazáříte na hřišti, výkopech a rozhýbání lidí. Navazujte na velké rozhovory krátkým písemným shrnutím, aby se nic neztratilo.",
+      "relationships": "Přinášíte zábavu a náklonnost. Udělejte si prostor i pro tišší konverzace – ne všechno potřebuje pointu.",
+      "tips": [
+        "Ukončete každé hřiště dalším krokem s jedním řádkem",
+        "Zapište si sliby, které v tuto chvíli dáváte",
+        "Požádejte osobu se zaměřením na detaily, aby zkontrolovala váš plán"
+      ]
+    },
+    "supportive": {
+      "name": "Podpůrný",
+      "tagline": "Nejprve poslouchejte a udržujte tým pohromadě.",
+      "summary": "Všímáte si, jak se lidé cítí, hluboce nasloucháte a dáváte přednost stabilním, uctivým rozhovorům. Harmonie je pro vás důležitá a stejně tak i přítomnost, když se to počítá.",
+      "strengths": [
+        "Empatickému posluchači lidé důvěřují",
+        "Pacient s různými názory",
+        "Klidná přítomnost v napjaté místnosti"
+      ],
+      "growth": [
+        "Můžete zadržet svůj vlastní názor, abyste zachovali mír",
+        "Velké změny se mohou zdát ohromující",
+        "Vyhýbání se konfliktům umožňuje růst problémů"
+      ],
+      "work": "Jste tmelem týmu: nástup, péče o zákazníky, naslouchání a vyhlazování konfliktů. Řekněte svůj názor brzy na schůzkách, místo abyste čekali, až se vás zeptáme.",
+      "relationships": "Jste vřelí a loajální. Pamatujte, že vaše potřeby se také počítají – říkat ne je součástí péče o vztah.",
+      "tips": [
+        "Vyjádřete svůj názor v prvních pěti minutách schůzky",
+        "Před velkými rozhodnutími si vyžádejte krátkou pauzu",
+        "Zkuste tento týden jedno přímé, laskavé „ne“."
+      ]
+    },
+    "analytical": {
+      "name": "Analytické",
+      "tagline": "Fakta, logika a pečlivé myšlení.",
+      "summary": "Než se zavážete, chcete důkazy. Zjistíte nedostatky, které ostatní přehlédnou, kladete dobré otázky a dáváte přednost času na přemýšlení před odpovědí.",
+      "strengths": [
+        "Pečlivé a přesné",
+        "Otázky, které zlepšují rozhodování",
+        "Klidný a objektivní, když ostatní reagují"
+      ],
+      "growth": [
+        "Můžete působit jako skeptický nebo vzdálený",
+        "Analýza může zpozdit akci",
+        "Lidé mohou méně sdílet myšlenky, pokud očekávají kritiku"
+      ],
+      "work": "Nejlépe se vám daří tam, kde záleží na kvalitě a přesnosti. Podělte se o své myšlenky brzy v hrubé formě, aby si ostatní nepletli mlčení s nesouhlasem.",
+      "relationships": "Projevujete péči tím, že jste spolehliví a ohleduplní. Nabídněte také teplo – někdy lidé potřebují před řešením „Slyším tě“.",
+      "tips": [
+        "Podělte se o svůj návrh odůvodnění, nejen o konečný verdikt",
+        "Zeptejte se 'máme dost na to, abychom se teď rozhodli?'",
+        "Začněte zpětnou vazbu tím, co je dobré, před tím, co chybí"
+      ]
+    }
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 Tes Tipe Kepribadian",
+  "navTitle": "16 Jenis",
+  "tagline": "Temukan profil kepribadian 16 tipe Anda",
+  "metaDescription": "Tes 16 tipe kepribadian gratis: 32 pernyataan cepat memberi Anda tipe empat huruf. Temukan kekuatan, karier, dan wawasan hubungan seharga $9,90.",
+  "resultLabel": "Tipe Anda",
+  "resultMeta": "Kode 16 jenis",
+  "barsTitle": "Skor preferensi Anda",
+  "disclaimer": "Laporan ini merupakan alat refleksi diri. Tipe kepribadian adalah gambaran preferensi Anda, bukan diagnosis atau batasan tentang apa yang dapat Anda lakukan.",
+  "locked": [
+    "Profil lengkap Anda: kekuatan dan titik buta",
+    "Gaya kerja dan arah karir yang sesuai",
+    "Bagaimana Anda tampil dalam suatu hubungan",
+    "Kiat pertumbuhan praktis",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Tes 16 Tipe Kepribadian mengamati empat pasangan preferensi sehari-hari — bagaimana Anda mengisi ulang tenaga, menerima informasi, membuat keputusan, dan mengatur hidup Anda. Jawablah 32 pernyataan singkat dan dapatkan tipe empat huruf yang dapat Anda gunakan untuk memahami kebiasaan dan gaya kerja Anda.",
+    "Tipe Anda gratis. Buka laporan lengkap seharga $9,90 untuk mengetahui kekuatan, kelemahan, gaya kerja, hubungan, dan langkah praktis Anda selanjutnya."
+  ],
+  "highlights": [
+    "Ekstraversi vs Introversi - tempat Anda mendapatkan energi",
+    "Penginderaan vs Intuisi - cara Anda menerima informasi",
+    "Berpikir vs Merasa — bagaimana Anda membuat keputusan",
+    "Menilai vs Mempersepsi — bagaimana Anda merencanakan hari Anda"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini tes MBTI resmi?",
+      "a": "Tidak. Ini adalah tes 16 jenis independen yang terinspirasi oleh empat pasangan preferensi yang sama. Pertanyaannya adalah milik kami sendiri dan situs ini tidak berafiliasi dengan penilaian merek dagang apa pun."
+    },
+    {
+      "q": "Bagaimana tipe saya dihitung?",
+      "a": "Setiap pernyataan diberi skor pada skala persetujuan lima poin. Untuk masing-masing dari empat pasangan, sisi dengan skor lebih tinggi memberikan satu huruf — misalnya E atau I — dan empat huruf tersebut membuat tipe Anda."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: jenis empat huruf Anda dan namanya. Dibayar ($9,90, satu kali): profil lengkap dengan kekuatan, titik buta, gaya kerja, hubungan, dan tip."
+    },
+    {
+      "q": "Bisakah tipe saya berubah?",
+      "a": "Skor preferensi sering kali sedikit berubah seiring dengan suasana hati, usia, dan situasi. Perlakukan tipe Anda sebagai gambaran yang berguna, bukan kotak tetap."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Ekstraversi"
+    },
+    {
+      "key": "I",
+      "name": "Introversi"
+    },
+    {
+      "key": "S",
+      "name": "Merasakan"
+    },
+    {
+      "key": "N",
+      "name": "Intuisi"
+    },
+    {
+      "key": "T",
+      "name": "Berpikir"
+    },
+    {
+      "key": "F",
+      "name": "Perasaan"
+    },
+    {
+      "key": "J",
+      "name": "Menilai"
+    },
+    {
+      "key": "P",
+      "name": "Memahami"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Saya merasa bersemangat setelah menghabiskan waktu bersama sekelompok orang."
+    },
+    {
+      "id": "e2",
+      "text": "Saya memulai percakapan dengan orang asing tanpa ragu-ragu."
+    },
+    {
+      "id": "e3",
+      "text": "Dalam rapat, saya biasanya menjadi orang pertama yang angkat bicara."
+    },
+    {
+      "id": "e4",
+      "text": "Saya senang menjadi pusat perhatian di sebuah pesta atau acara."
+    },
+    {
+      "id": "e5",
+      "text": "Sosialisasi yang berkepanjangan lebih menguras tenaga saya daripada memberi energi."
+    },
+    {
+      "id": "i1",
+      "text": "Saya lebih suka memikirkan semuanya dengan tenang sebelum saya membagikannya."
+    },
+    {
+      "id": "i2",
+      "text": "Saya lebih memilih percakapan satu lawan satu daripada pertemuan kelompok besar."
+    },
+    {
+      "id": "i3",
+      "text": "Saya membutuhkan banyak waktu sendirian untuk memulihkan tenaga setelah hari yang sibuk."
+    },
+    {
+      "id": "i4",
+      "text": "Saya sering memutar ulang percakapan di kepala saya setelah itu terjadi."
+    },
+    {
+      "id": "i5",
+      "text": "Saya cepat bosan jika tidak berada di dekat orang lain."
+    },
+    {
+      "id": "s1",
+      "text": "Saya lebih mempercayai fakta dan pengalaman daripada teori."
+    },
+    {
+      "id": "s2",
+      "text": "Saya memperhatikan detail-detail kecil di sekeliling saya yang terlewatkan oleh orang lain."
+    },
+    {
+      "id": "s3",
+      "text": "Saya lebih memilih metode yang terbukti dan praktis daripada eksperimen."
+    },
+    {
+      "id": "s4",
+      "text": "Saya suka petunjuk langkah demi langkah yang jelas."
+    },
+    {
+      "id": "s5",
+      "text": "Saya sering tersesat dalam ide-ide abstrak yang belum jelas kegunaannya."
+    },
+    {
+      "id": "n1",
+      "text": "Saya sering berpikir tentang bagaimana segala sesuatunya bisa berbeda di masa depan."
+    },
+    {
+      "id": "n2",
+      "text": "Saya menikmati mendiskusikan ide-ide abstrak dan kemungkinan-kemungkinan."
+    },
+    {
+      "id": "n3",
+      "text": "Saya dengan cepat melihat pola dan hubungan antara hal-hal yang tidak berhubungan."
+    },
+    {
+      "id": "n4",
+      "text": "Saya bosan dengan rutinitas dan mencari cara baru dalam melakukan sesuatu."
+    },
+    {
+      "id": "n5",
+      "text": "Saya lebih suka fokus pada apa yang terjadi sekarang daripada apa yang mungkin terjadi."
+    },
+    {
+      "id": "t1",
+      "text": "Saya membuat keputusan berdasarkan logika lebih dari perasaan."
+    },
+    {
+      "id": "t2",
+      "text": "Ketika seseorang tidak setuju dengan saya, saya fokus pada fakta, bukan menjaga suasana hati tetap menyenangkan."
+    },
+    {
+      "id": "t3",
+      "text": "Saya dapat memberikan umpan balik kritis tanpa banyak ketidaknyamanan."
+    },
+    {
+      "id": "t4",
+      "text": "Saya lebih menghargai keadilan daripada harmoni ketika saya harus memilih."
+    },
+    {
+      "id": "t5",
+      "text": "Saya sering menempatkan diri pada posisi orang lain sebelum menilai suatu keputusan."
+    },
+    {
+      "id": "f1",
+      "text": "Saya segera menyadari ketika seseorang di ruangan itu merasa tidak nyaman."
+    },
+    {
+      "id": "f2",
+      "text": "Saya mempertimbangkan bagaimana suatu keputusan akan mempengaruhi orang-orang sebelum saya mempertimbangkan angka-angkanya."
+    },
+    {
+      "id": "f3",
+      "text": "Saya merasa terganggu ketika ada orang yang berdebat, meskipun saya tidak terlibat."
+    },
+    {
+      "id": "f4",
+      "text": "Saya sering memuji orang lain dan berusaha menjaga suasana hati tetap hangat."
+    },
+    {
+      "id": "f5",
+      "text": "Saya dapat mengambil keputusan meskipun itu membuat orang yang saya sayangi kesal."
+    },
+    {
+      "id": "j1",
+      "text": "Saya suka memiliki rencana sebelum memulai suatu tugas."
+    },
+    {
+      "id": "j2",
+      "text": "Saya merasa tidak nyaman ketika segala sesuatunya dibiarkan terbuka sampai menit terakhir."
+    },
+    {
+      "id": "j3",
+      "text": "Saya membuat daftar tugas dan kebanyakan mengikutinya."
+    },
+    {
+      "id": "j4",
+      "text": "Saya menyelesaikan tugas sebelum batas waktu sehingga tidak ada yang membebani saya."
+    },
+    {
+      "id": "j5",
+      "text": "Saya lebih suka membiarkan pilihan saya tetap terbuka dan memutuskannya nanti."
+    },
+    {
+      "id": "p1",
+      "text": "Saya lebih suka beradaptasi seiring berjalannya waktu daripada mengikuti rencana yang sudah pasti."
+    },
+    {
+      "id": "p2",
+      "text": "Saya melakukan beberapa pekerjaan terbaik saya mendekati tenggat waktu."
+    },
+    {
+      "id": "p3",
+      "text": "Saya menikmati perubahan rencana pada menit-menit terakhir."
+    },
+    {
+      "id": "p4",
+      "text": "Saya merasa stres ketika segala sesuatunya direncanakan dengan baik sebelumnya."
+    },
+    {
+      "id": "p5",
+      "text": "Saya menjaga ruang kerja saya tetap fleksibel dan tidak tertata rapi."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Penyelenggara yang Mantap",
+      "tagline": "Dapat diandalkan, metodis, dan dapat diandalkan secara diam-diam.",
+      "summary": "Anda menyelesaikan sesuatu seperti yang Anda katakan. Anda memercayai fakta, peraturan yang jelas, dan upaya yang mantap, dan orang-orang dengan cepat mengetahui bahwa mereka dapat mengandalkan Anda.",
+      "strengths": [
+        "Dapat diandalkan — Anda menyelesaikan apa yang Anda mulai",
+        "Terorganisir dan fokus pada detail",
+        "Tenang di bawah tekanan ketika rencana gagal"
+      ],
+      "growth": [
+        "Dapat menolak metode baru meskipun metode tersebut dapat membantu",
+        "Mungkin memikul terlalu banyak beban daripada mendelegasikan",
+        "Bisa membagikan alasan Anda secara lebih terbuka kepada orang lain"
+      ],
+      "work": "Anda melakukan yang terbaik jika ekspektasinya jelas, kualitas penting, dan tindak lanjut dihargai.",
+      "relationships": "Anda lebih menunjukkan kepedulian melalui tindakan dan kesetiaan daripada kata-kata — dapat diandalkan adalah cara Anda mengatakan 'Saya peduli'.",
+      "tips": [
+        "Pilih satu proses yang bisa Anda sederhanakan daripada mengulanginya",
+        "Delegasikan satu tugas minggu ini dan fokuslah pada hasilnya",
+        "Katakan dengan lantang apa yang Anda hargai dari orang lain seminggu sekali"
+      ]
+    },
+    "ISFJ": {
+      "name": "Penjaga yang Tenang",
+      "tagline": "Hangat, hati-hati dan setia.",
+      "summary": "Anda memperhatikan apa yang dibutuhkan orang lain dan diam-diam memastikan hal itu terlaksana. Anda menghargai stabilitas, ekspektasi yang jelas, dan lingkaran kecil yang sangat Anda percayai.",
+      "strengths": [
+        "Bijaksana dan memperhatikan kebutuhan orang lain",
+        "Hati-hati dengan detail dan komitmen",
+        "Sabar dan tabah ketika ada masalah"
+      ],
+      "growth": [
+        "Sulit untuk mengatakan tidak atau meminta bantuan",
+        "Dapat menerima kritik secara pribadi",
+        "Mungkin menghindari perubahan meskipun itu akan membantu"
+      ],
+      "work": "Anda berkembang jika Anda dapat mendukung orang atau menjaga sistem penting tetap berjalan dengan andal.",
+      "relationships": "Anda menunjukkan cinta melalui tindakan kepedulian yang kecil dan konsisten serta mengingat detail yang dilupakan orang lain.",
+      "tips": [
+        "Sebutkan satu hal yang Anda perlukan daripada berharap orang lain memperhatikannya",
+        "Cobalah satu pendekatan kecil baru bulan ini tanpa menghakiminya lebih awal",
+        "Mintalah bantuan untuk satu tugas yang biasanya Anda tangani sendiri"
+      ]
+    },
+    "INFJ": {
+      "name": "Idealis Pribadi",
+      "tagline": "Berwawasan luas, berprinsip, dan bertekad dengan tenang.",
+      "summary": "Anda membaca orang dan situasi dengan cepat dan peduli pada makna, keadilan, dan melakukan sesuatu dengan benar. Anda membagikan pemikiran terdalam Anda hanya kepada sedikit orang.",
+      "strengths": [
+        "Wawasan mendalam tentang orang dan motif",
+        "Berfokus pada makna dan nilai jangka panjang",
+        "Pemikiran kreatif dan orisinal"
+      ],
+      "growth": [
+        "Bisa menjadi perfeksionis dan kelelahan dengan tenang",
+        "Mungkin menahan kritik sampai Anda menarik diri",
+        "Sulit untuk mendelegasikan"
+      ],
+      "work": "Anda bekerja paling baik dalam mengatasi masalah yang penting, dengan otonomi dan waktu untuk berpikir secara mendalam.",
+      "relationships": "Anda menginginkan hubungan yang dekat, jujur, dan memberi banyak hal setelah Anda memercayai seseorang.",
+      "tips": [
+        "Bagikan ide yang setengah jadi sebelum terasa sempurna",
+        "Tetapkan satu batasan yang jelas minggu ini",
+        "Uji kekhawatiran Anda dengan seseorang yang Anda percayai alih-alih menyelesaikannya sendirian"
+      ]
+    },
+    "INTJ": {
+      "name": "Arsitek Independen",
+      "tagline": "Strategis, ingin tahu, dan mandiri.",
+      "summary": "Anda berpikir dalam sistem dan rencana, dan Anda suka memecahkan masalah sulit dengan cara Anda sendiri. Anda menghargai kompetensi dan hasil dibandingkan obrolan ringan.",
+      "strengths": [
+        "Melihat gambaran besarnya dan jalan menuju ke sana",
+        "Independen dan tegas di bawah tekanan",
+        "Cepat mempelajari topik yang kompleks"
+      ],
+      "growth": [
+        "Dapat terkesan blak-blakan atau tidak sabaran",
+        "Mungkin mengabaikan perasaan sebagai kebisingan",
+        "Dapat membuat rencana yang berlebihan daripada bertindak"
+      ],
+      "work": "Anda melakukan yang terbaik dengan masalah yang kompleks, otonomi, dan standar yang tinggi.",
+      "relationships": "Anda menunjukkan kepedulian dengan memecahkan masalah dan dapat diandalkan; Anda membutuhkan ruang dan rasa hormat.",
+      "tips": [
+        "Tanyakan bagaimana suatu keputusan akan diambil sebelum Anda mengumumkannya",
+        "Kirimkan versi kasar sebelum terasa nyaman",
+        "Ucapkan satu hal yang menghargai dengan lantang setiap hari"
+      ]
+    },
+    "ISTP": {
+      "name": "Pemecah Masalah Praktis",
+      "tagline": "Praktis, tenang dan cepat di kaki Anda.",
+      "summary": "Anda suka memahami cara kerja dengan memisahkannya, dan Anda tetap tenang ketika ada sesuatu yang rusak. Anda lebih suka melakukan daripada berdiskusi.",
+      "strengths": [
+        "Pemecahan masalah secara praktis",
+        "Tenang dan banyak akal dalam krisis",
+        "Belajar cepat dengan melakukan"
+      ],
+      "growth": [
+        "Dapat kehilangan minat setelah tantangannya hilang",
+        "Mungkin menghindari rencana dan komitmen jangka panjang",
+        "Bisa terasa jauh bagi orang yang ingin berbicara"
+      ],
+      "work": "Anda berkembang dengan pekerjaan praktis dan bervariasi yang dapat Anda perbaiki, bangun, atau pecahkan masalah.",
+      "relationships": "Anda peduli melalui tindakan dan aktivitas bersama daripada pembicaraan emosional yang panjang.",
+      "tips": [
+        "Tulislah target tiga bulan yang sederhana agar Anda tidak terhanyut",
+        "Beri tahu seseorang yang penting apa yang Anda hargai dengan kata-kata sederhana",
+        "Selesaikan satu tugas sebelum memulai sesuatu yang baru"
+      ]
+    },
+    "ISFP": {
+      "name": "Pembuat yang Lembut",
+      "tagline": "Hangat, jeli, dan diam-diam kreatif.",
+      "summary": "Anda memperhatikan keindahan pada orang-orang dan momen, dan Anda hidup dengan nilai-nilai Anda sendiri lebih dari aturan orang lain. Anda lebih suka menunjukkan kepedulian melalui tindakan.",
+      "strengths": [
+        "Peka terhadap suasana hati orang dan lingkungan sekitar",
+        "Kreatif dengan selera pribadi yang kuat",
+        "Mudah beradaptasi dan mudah bergaul"
+      ],
+      "growth": [
+        "Dapat menghindari konflik sampai konflik itu menumpuk",
+        "Mungkin kesulitan dengan perencanaan jangka panjang",
+        "Dapat menerima kritik terhadap pekerjaan Anda terlalu pribadi"
+      ],
+      "work": "Anda melakukan pekerjaan terbaik Anda dalam lingkungan yang mendukung di mana Anda dapat menciptakan dan melihat dampaknya terhadap orang lain.",
+      "relationships": "Anda setia dan lembut, dan Anda memperhatikan tindakan kecil yang dilewatkan orang lain.",
+      "tips": [
+        "Sampaikan kekhawatiran kecil sejak dini alih-alih membiarkannya begitu saja",
+        "Rencanakan satu hal yang Anda pedulikan bulan ini dan luangkan waktu untuk itu",
+        "Mintalah umpan balik mengenai drafnya, bukan bagian yang sudah jadi"
+      ]
+    },
+    "INFP": {
+      "name": "Pemimpi Dunia Batin",
+      "tagline": "Imajinatif, idealis, dan sangat peduli.",
+      "summary": "Anda memiliki dunia batin yang kaya dan nilai-nilai yang kuat, dan Anda ingin pekerjaan Anda bermakna. Anda lembut terhadap orang lain tetapi sering kali keras pada diri sendiri.",
+      "strengths": [
+        "Kreatif dan berpikiran terbuka",
+        "Sangat berempati dan menerima",
+        "Didorong oleh nilai-nilai pribadi yang kuat"
+      ],
+      "growth": [
+        "Dapat berjuang untuk menyelesaikan ide yang tidak sempurna",
+        "Mungkin menerima kritik terlalu pribadi",
+        "Dapat terlalu memikirkan keputusan-keputusan kecil"
+      ],
+      "work": "Anda berkembang dalam pekerjaan yang bermakna dan kreatif dengan ruang untuk fokus dan tim yang suportif.",
+      "relationships": "Anda menginginkan keaslian dan hubungan yang mendalam, dan memberikan banyak hal kepada orang yang Anda percayai.",
+      "tips": [
+        "Pilih satu ide dan kirimkan versi kecilnya minggu ini",
+        "Tuliskan apa yang ingin Anda sampaikan kepada teman mengenai situasi Anda",
+        "Katakan tidak pada satu permintaan yang tidak sesuai dengan prioritas Anda"
+      ]
+    },
+    "INTP": {
+      "name": "Analis Penasaran",
+      "tagline": "Logis, inventif, dan rasa ingin tahu yang tiada habisnya.",
+      "summary": "Anda suka memahami mengapa segala sesuatunya berhasil dan mengeksplorasi ide secara mendalam. Anda berada dalam kondisi terbaik dengan masalah terbuka dan bosan dengan rutinitas.",
+      "strengths": [
+        "Pemikiran analitis yang tajam",
+        "Ide orisinal dan skeptisisme yang sehat",
+        "Pembelajar mandiri"
+      ],
+      "growth": [
+        "Dapat berpikir berlebihan dan terus menunda tindakan",
+        "Mungkin terlihat terpisah",
+        "Bisa lupa tenggat waktu dan admin"
+      ],
+      "work": "Anda melakukan yang terbaik dengan masalah yang kompleks dan terbuka serta kebebasan untuk mengeksplorasinya.",
+      "relationships": "Anda menunjukkan kepedulian dengan berbagi ide dan menghormati kemandirian; ingatlah untuk mengungkapkan perasaan juga.",
+      "tips": [
+        "Tetapkan tenggat waktu dan versi kasar pertama untuk ide Anda berikutnya",
+        "Tanyakan seseorang bagaimana harinya dan dengarkan saja",
+        "Otomatiskan atau jadwalkan admin yang selalu Anda lupakan"
+      ]
+    },
+    "ESTP": {
+      "name": "Pelaku yang Bergerak Cepat",
+      "tagline": "Energik, langsung, dan mengutamakan tindakan.",
+      "summary": "Anda bertindak terlebih dahulu dan menyesuaikan diri seiring berjalannya waktu, dan Anda pandai membaca ruangan dan memanfaatkan peluang. Anda bosan dengan pertemuan panjang dan teori.",
+      "strengths": [
+        "Tegas dan cepat bertindak",
+        "Tenang dalam situasi yang berubah dengan cepat",
+        "Persuasif dan mudah diajak bicara"
+      ],
+      "growth": [
+        "Dapat mengabaikan detail dan konsekuensi jangka panjang",
+        "Mungkin gelisah dengan rutinitas",
+        "Bisa menjadi tidak sabar dengan orang yang lebih lambat"
+      ],
+      "work": "Anda berkembang jika ada tindakan, variasi, dan umpan balik langsung.",
+      "relationships": "Anda menyenangkan, murah hati, dan siap melakukan apa pun; pelan-pelan juga untuk percakapan yang lebih dalam.",
+      "tips": [
+        "Berhentilah sejenak selama sehari sebelum mengambil keputusan besar yang impulsif",
+        "Selesaikan satu hal yang Anda mulai sebelum melompat ke hal berikutnya",
+        "Tanyakan kepada orang yang lebih pendiam apa pendapatnya sebelum mengambil keputusan"
+      ]
+    },
+    "ESFP": {
+      "name": "Percikan Cerah",
+      "tagline": "Spontan, hangat dan hidup pada saat ini.",
+      "summary": "Anda membawa energi dan kehangatan ke dalam ruangan dan membantu orang merasa nyaman. Anda belajar paling baik dengan mencoba berbagai hal dan lebih memilih pengalaman daripada teori.",
+      "strengths": [
+        "Antusias dan memberi semangat",
+        "Praktis membantu orang-orang di sekitar Anda",
+        "Beradaptasi dengan cepat terhadap perubahan"
+      ],
+      "growth": [
+        "Mungkin menghindari konflik untuk menjaga perdamaian",
+        "Dapat kesulitan dengan perencanaan jangka panjang",
+        "Dapat memberikan terlalu banyak waktu Anda kepada orang lain"
+      ],
+      "work": "Anda melakukan yang terbaik dalam pekerjaan yang aktif dan berhadapan dengan orang lain di mana Anda langsung melihat hasilnya.",
+      "relationships": "Anda penuh kasih sayang dan hadir - Anda membuat hari-hari biasa terasa menyenangkan.",
+      "tips": [
+        "Simpan atau rencanakan satu hal yang sebenarnya Anda inginkan",
+        "Angkatlah suatu persoalan kecil selagi masih kecil",
+        "Luangkan satu jam seminggu hanya untuk diri Anda sendiri"
+      ]
+    },
+    "ENFP": {
+      "name": "Pemula Ide",
+      "tagline": "Penasaran, hangat dan penuh kemungkinan.",
+      "summary": "Anda melihat pola dan potensi di mana-mana, dan Anda memberikan semangat kepada orang-orang dan proyek. Anda suka memulai sesuatu dan membutuhkan bantuan untuk menyelesaikannya.",
+      "strengths": [
+        "Kreatif dan selalu ingin tahu",
+        "Hangat dan cepat terhubung dengan orang lain",
+        "Melihat kemungkinan yang terlewatkan oleh orang lain"
+      ],
+      "growth": [
+        "Dapat memulai lebih dari yang Anda selesaikan",
+        "Mungkin menerima kemunduran secara pribadi",
+        "Bisa kehilangan minat setelah hal baru memudar"
+      ],
+      "work": "Anda berkembang dengan variasi, orang-orang, dan pemecahan masalah yang kreatif; rutinitas menguras tenaga Anda dengan cepat.",
+      "relationships": "Anda menginginkan hubungan yang dalam dan tulus serta penuh kasih sayang dan perhatian — berikan ruang untuk kebutuhan Anda sendiri juga.",
+      "tips": [
+        "Simpan paling banyak dua proyek aktif sekaligus",
+        "Selesaikan satu hal kecil sebelum memulai hal berikutnya",
+        "Blokir 20 menit seminggu untuk meninjau hal-hal yang penting"
+      ]
+    },
+    "ENTP": {
+      "name": "Debat yang Tajam",
+      "tagline": "Inventif, cerdas, dan menyukai tantangan.",
+      "summary": "Anda senang menguji ide, memperdebatkan kedua belah pihak, dan menemukan cara yang lebih cerdas untuk melakukan sesuatu. Anda melihat masalah dengan cepat dan menikmati permainan berpikir.",
+      "strengths": [
+        "Pemikir yang cepat dan orisinal",
+        "Percaya diri dalam berdebat dan bertukar pikiran",
+        "Pandai menemukan kelemahan dalam rencana"
+      ],
+      "growth": [
+        "Bisa berdebat demi kemenangan",
+        "Mungkin membatalkan proyek setelah menjadi rutin",
+        "Dapat terlihat tidak sensitif"
+      ],
+      "work": "Anda berkembang jika ada tantangan, perubahan, dan ruang untuk bereksperimen.",
+      "relationships": "Anda menunjukkan keterlibatan melalui diskusi; Anda membutuhkan orang yang dapat menolak dan menertawakannya.",
+      "tips": [
+        "Tanyakan 'apakah ini berguna sekarang?' sebelum memberikan kritik",
+        "Ambil satu ide sampai selesai",
+        "Periksa bagaimana nada bicara Anda terdengar pada orang yang lebih pendiam"
+      ]
+    },
+    "ESTJ": {
+      "name": "Manajer Pengambilalihan",
+      "tagline": "Terorganisir, mengarahkan dan menyelesaikan sesuatu.",
+      "summary": "Anda menyukai tujuan yang jelas, peran dan keputusan yang jelas yang memajukan segala sesuatunya. Anda dapat diandalkan dan tidak takut untuk memimpin ketika orang lain ragu.",
+      "strengths": [
+        "Terorganisir dan tegas",
+        "Rasa tanggung jawab yang kuat",
+        "Pandai menetapkan standar dan memenuhinya"
+      ],
+      "growth": [
+        "Bisa menjadi tidak fleksibel tentang 'cara yang benar'",
+        "Mungkin lupa bertanya bagaimana perasaan orang terhadap perubahan",
+        "Dapat mengambil terlalu banyak kendali"
+      ],
+      "work": "Anda akan melakukan yang terbaik jika ada tujuan yang jelas, otoritas, dan hasil yang terukur.",
+      "relationships": "Anda menunjukkan kepedulian dengan muncul dan menyelesaikan masalah; terkadang orang ingin mendengarkan, bukan solusi.",
+      "tips": [
+        "Tanyakan satu alternatif sebelum memutuskan",
+        "Dengarkan perasaan serta fakta dalam perselisihan",
+        "Delegasikan satu tugas sepenuhnya dan jangan memeriksa setiap detail"
+      ]
+    },
+    "ESFJ": {
+      "name": "Tuan Rumah yang Hangat",
+      "tagline": "Peduli, mudah bergaul dan dapat diandalkan.",
+      "summary": "Anda peka terhadap orang lain, Anda senang menjadi orang yang berguna, dan Anda menyukai rencana yang membuat semua orang bahagia. Anda menghargai rasa memiliki dan harmoni.",
+      "strengths": [
+        "Hangat, ramah dan mudah dipercaya",
+        "Terorganisir dan dapat diandalkan",
+        "Pandai menyatukan orang"
+      ],
+      "growth": [
+        "Mungkin terlalu peduli dengan apa yang dipikirkan orang lain",
+        "Dapat menghindari konflik hingga menyakitkan",
+        "Mungkin terlalu berkomitmen untuk membantu orang lain"
+      ],
+      "work": "Anda akan berhasil dalam lingkungan yang terorganisir dan berhadapan dengan banyak orang, di mana kepedulian Anda dihargai.",
+      "relationships": "Anda murah hati dan penuh perhatian, dan sering kali menjadi orang yang menjaga hubungan dengan semua orang.",
+      "tips": [
+        "Katakan tidak pada satu permintaan dalam seminggu untuk menghemat waktu Anda",
+        "Tanyakan apa yang Anda inginkan sebelum menanyakan apa yang dipikirkan orang lain",
+        "Biarkan seseorang membantu Anda untuk perubahan"
+      ]
+    },
+    "ENFJ": {
+      "name": "Panduan yang Mendorong",
+      "tagline": "Hangat, bersemangat, dan berpusat pada orang.",
+      "summary": "Anda memperhatikan potensi orang-orang dan secara alami melangkah untuk membimbing dan mendorong mereka. Anda peduli dengan keharmonisan dan melakukan sesuatu yang bermakna bersama.",
+      "strengths": [
+        "Empati dan menginspirasi",
+        "Pengatur alami orang dan rencana",
+        "Pandai memberikan umpan balik yang membantu"
+      ],
+      "growth": [
+        "Mungkin menganggap masalah orang lain sebagai masalah Anda sendiri",
+        "Bisa terluka karena kritik atau konflik",
+        "Mungkin menghindari keputusan yang mengecewakan orang"
+      ],
+      "work": "Anda berkembang saat Anda menumbuhkan orang dan menggerakkan tim menuju sesuatu yang bermakna.",
+      "relationships": "Anda memberi dengan murah hati dan menginginkan kesetiaan yang mendalam; biarkan orang lain muncul untuk Anda juga.",
+      "tips": [
+        "Periksa energi Anda sendiri sebelum memperbaiki energi orang lain",
+        "Katakan hal yang sulit dengan baik hati daripada menundanya",
+        "Terima bantuan tanpa merasa Anda berhutang budi"
+      ]
+    },
+    "ENTJ": {
+      "name": "Pemimpin yang Tegas",
+      "tagline": "Berani, strategis, dan berorientasi pada tujuan.",
+      "summary": "Anda memahami apa yang perlu terjadi dan ingin membuat orang lain ikut bergerak bersama Anda. Anda percaya diri dalam mengambil keputusan dan tidak sabar dengan waktu yang terbuang.",
+      "strengths": [
+        "Strategis dan tegas",
+        "Percaya diri di bawah tekanan",
+        "Pandai mengubah rencana menjadi hasil"
+      ],
+      "growth": [
+        "Dapat tampil mendominasi",
+        "Mungkin mengabaikan perasaan dan kelelahan – perasaan Anda dan orang lain",
+        "Bisa menjadi tidak sabar dengan proses yang lebih lambat"
+      ],
+      "work": "Anda melakukan yang terbaik jika Anda bisa memimpin, menetapkan tujuan yang ambisius, dan terukur dalam hasilnya.",
+      "relationships": "Anda menunjukkan kepedulian dengan mengambil alih dan menyelesaikan berbagai hal; berikan ruang untuk percakapan yang bukan tentang hasil.",
+      "tips": [
+        "Tanyakan 'apa yang saya lewatkan?' sebelum memaksakan rencanamu",
+        "Jadwalkan waktu henti yang tidak akan Anda batalkan",
+        "Berikan umpan balik yang fokus pada pertumbuhan orang tersebut, bukan kesalahannya"
+      ]
+    }
+  }
+}

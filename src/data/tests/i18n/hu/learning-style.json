@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tanulási stílus teszt",
+  "navTitle": "Tanulási stílus",
+  "tagline": "Tekintse meg, hogyan fogadja be legkönnyebben az új információkat",
+  "metaDescription": "Ingyenes 20 kérdésből álló tanulási stílusteszt diákoknak és szülőknek. Találja meg a kívánt tanulási módot, majd nyerjen tippeket és tanulmányozási stratégiákat 7,90 dollárért.",
+  "resultLabel": "Az Ön tanulási preferenciája",
+  "resultMeta": "A négy tanulmányi preferencia egyike",
+  "barsTitle": "Az Ön négy preferenciája",
+  "disclaimer": "Ez a jelentés a tanulmányi preferenciákat írja le, nem a képességeket. A kutatások nem igazolják, hogy a tanítás stílushoz igazítása emeli az osztályzatokat – használja a tanulási mód megváltoztatásának egyik módjaként, ne pedig korlátként.",
+  "locked": [
+    "Az Ön fő tanulási preferenciája, és hogyan jelenik meg az órán",
+    "Tanuljon olyan technikákat, amelyek illeszkednek a tanuláshoz",
+    "Hogyan lehet időveszteség nélkül felülvizsgálni azokat a módszereket, amelyek nem felelnek meg Önnek",
+    "Mit próbáljon ki, ha a szokásos megközelítése nem működik",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Vannak, akik emlékeznek egy diagramra, mások egy podcastra, mások egy oldalnyi jegyzetre vagy maguk csinálják a dolgot. Ez a 20 kérdésből álló teszt megmutatja, hogy az információfelvétel mely módjai vannak a legtermészetesebbnek – vizuális, hallgatási, olvasási vagy gyakorlati.",
+    "Olyan diákoknak és szülőknek íródott, akik hatékonyabb tanulási szokásokat szeretnének. Tekintse meg fő preferenciáját ingyenesen; Nyissa meg a teljes útmutatót a tanulmányi technikákkal 7,90 dollárért."
+  ],
+  "highlights": [
+    "Vizuális – diagramok, diagramok, színek és vizuális részletek",
+    "Hallgatás – előadások, vita és hangos magyarázat",
+    "Olvasás és írás – jegyzetek, összefoglalók és írásos útmutatók",
+    "Gyakorlati gyakorlat – csináld, gyakorold és kipróbálva tanulj"
+  ],
+  "faq": [
+    {
+      "q": "Tudományosan bizonyított, hogy ez javítja az osztályzatokat?",
+      "a": "Nem. A kutatások nem mutatják, hogy az emberek által preferált stílusban való tanítás növeli az eredményeket. Az aktív gyakorlás és az egyes feladatoknak a megfelelő módszerhez való hozzáigazítása segít – ez a teszt egy kiindulópont annak feltárásához, hogy mi az, ami könnyebbnek érzi az Ön számára."
+    },
+    {
+      "q": "Gyerekeknek vagy felnőtteknek való?",
+      "a": "Az állítások egyszerű angol nyelven íródnak, és a legjobban megfelelnek az idősebb diákoknak és a felnőtteknek. A fiatalabb diákok szülői segítséggel válaszolhatnak rájuk."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a fő tanulási preferencia és a négy pontsáv. Fizetős (7,90 USD, egyszer): tanulmányozd az ízlésed szerinti technikákat, hogyan kombinálhatod a stílusokat, és mit próbálj ki, ha egy módszer nem működik."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Vizuális"
+    },
+    {
+      "key": "listening",
+      "name": "Hallgatás"
+    },
+    {
+      "key": "reading",
+      "name": "Olvasás és írás"
+    },
+    {
+      "key": "handson",
+      "name": "Gyakorlatilag"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Jobban emlékszem a dolgokra, ha diagramon vagy diagramon látom őket."
+    },
+    {
+      "id": "v2",
+      "text": "Elképzelek dolgokat a fejemben, amikor valaki elmagyarázza őket."
+    },
+    {
+      "id": "v3",
+      "text": "Jobban szeretem a képekkel vagy képernyőképekkel ellátott utasításokat."
+    },
+    {
+      "id": "v4",
+      "text": "Egy színes gondolattérkép segít az ötletek rendszerezésében."
+    },
+    {
+      "id": "v5",
+      "text": "Gyorsan észreveszem az elrendezést és a vizuális részleteket."
+    },
+    {
+      "id": "l1",
+      "text": "Jobban emlékszem arra, amit egy előadáson vagy podcaston hallottam, mint az, amit olvastam."
+    },
+    {
+      "id": "l2",
+      "text": "Jobban megértem az új ötleteket, ha valaki hangosan elmagyarázza azokat."
+    },
+    {
+      "id": "l3",
+      "text": "Szeretek átbeszélni egy problémát, hogy rájöjjek rá."
+    },
+    {
+      "id": "l4",
+      "text": "Könnyen emlékszem a dalszövegekre vagy a csilingelésekre."
+    },
+    {
+      "id": "l5",
+      "text": "A hangos olvasás segít emlékezni arra, amit tanultam."
+    },
+    {
+      "id": "r1",
+      "text": "A legjobban úgy tanulok, ha világos jegyzeteket vagy egy jól megírt útmutatót olvasok."
+    },
+    {
+      "id": "r2",
+      "text": "Tanulás közben szeretek saját szavaimmal összefoglalókat írni."
+    },
+    {
+      "id": "r3",
+      "text": "Leírás után jobban emlékszem az információkra."
+    },
+    {
+      "id": "r4",
+      "text": "Jobban szeretem az írásos utasításokat, mint a videót."
+    },
+    {
+      "id": "r5",
+      "text": "Inkább egész mondatokkal jegyzetelek, mint rajzokkal."
+    },
+    {
+      "id": "k1",
+      "text": "Úgy tanulok a legjobban, ha magam próbálok ki dolgokat."
+    },
+    {
+      "id": "k2",
+      "text": "Megértek valamit, ha egyszer megépítettem vagy megcsináltam."
+    },
+    {
+      "id": "k3",
+      "text": "Jobban szeretem a gyakorlati bemutatót, mint a hosszú magyarázatot."
+    },
+    {
+      "id": "k4",
+      "text": "Szeretek mozogni vagy babrálni valamivel, miközben gondolkodom."
+    },
+    {
+      "id": "k5",
+      "text": "Jobban emlékszem a lépésekre gyakorlásuk után, mint olvasás után."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Vizuális",
+      "tagline": "Azáltal tanulsz, hogy látod, hogyan illeszkednek egymáshoz a dolgok.",
+      "summary": "Diagramok, diagramok, színek és elrendezés megmarad a memóriájában. Gyakran gyorsabban megérti a témát, ha el tudja képzelni.",
+      "strengths": [
+        "Gyorsan észreveszi a mintákat és a szerkezetet",
+        "Jó a folyamatok vizualizálásában",
+        "Jól tanul a demókból és videókból"
+      ],
+      "growth": [
+        "A tisztán verbális leckéket nehezebb követni",
+        "Előfordulhat, hogy túl sokáig tölti a jegyzetek szép megjelenését",
+        "Próbáljon keverni a visszahívási gyakorlatban, ne csak diagramokat olvasson újra"
+      ],
+      "work": "Alakítsa fel jegyzeteit egyoldalas diagramokká, és tanítsa meg valakinek a diagramot. Vázolja fel a nagy képet, mielőtt belemerülne a részletekbe.",
+      "tips": [
+        "Rajzoljon újra egy fejezetet egyoldalas gondolattérképként emlékezetből",
+        "Csak a legfontosabb kifejezésekhez használja a színt",
+        "A videó megtekintése után zárja be, és vázolja fel, mire emlékszik"
+      ]
+    },
+    "listening": {
+      "name": "Hallgatás",
+      "tagline": "Úgy tanulsz, ha hallod, kimondod és megbeszéled.",
+      "summary": "Az előadások, a podcastok és a beszélgetések megragadnak. Egy ötlet hangos elmagyarázása segít megérteni és emlékezni rá.",
+      "strengths": [
+        "Jól hallgat és felveszi a legfontosabb pontokat",
+        "Jól tanul vita- és tanulócsoportokban",
+        "Erős verbális memória"
+      ],
+      "growth": [
+        "A csendes olvasás lassúnak tűnhet",
+        "Előfordulhat, hogy azt gondolja, hogy tud valamit, mielőtt ténylegesen tesztelné",
+        "A zajos környezet megnehezíti a fókuszt"
+      ],
+      "work": "Tanulj úgy, hogy hangosan magyarázd el a fogalmakat, mintha tanítanád őket, és használj hangot, ahol csak tudod. Párosítsa gyors jegyzetekkel, hogy áttekinthesse.",
+      "tips": [
+        "Magyarázd el hangosan a mai témát két percig, jegyzetek nélkül",
+        "Rögzítsen egy rövid hangos összefoglalót, és hallgassa meg később",
+        "Tanuljon egy partnerrel, és felváltva tanítson minden részt"
+      ]
+    },
+    "reading": {
+      "name": "Olvasás és írás",
+      "tagline": "Olvasással, írással és saját szavaival fogalmazva tanulsz.",
+      "summary": "A világos írásos magyarázatok, összefoglalók és megjegyzések segítik az ötletek ragadását. A dolgokat úgy írod le, ahogy gondolod.",
+      "strengths": [
+        "Jól tudja írásban rendszerezni az információkat",
+        "Jól tanul a tankönyvekből és útmutatókból",
+        "Erős jegyzetelési szokások"
+      ],
+      "growth": [
+        "A hosszú olvasás passzív áttanulásba sodródhat",
+        "Előfordulhat, hogy az önellenőrzés helyett az újraolvasásra hagyatkozik",
+        "Ügyeljen arra, hogy megértés nélkül másoljon jegyzeteket"
+      ],
+      "work": "Olvass aktívan: tegyél fel kérdéseket olvasás előtt, majd foglald össze az egyes részeket saját szavaiddal, és teszteld magad.",
+      "tips": [
+        "Minden oldal után csukja be a könyvet, és írjon három kulcsfontosságú pontot",
+        "A címsorokat kérdésekké alakítsa, és válaszoljon rájuk",
+        "Írja át a jegyzeteket rövid útmutatóként valaki más számára"
+      ]
+    },
+    "handson": {
+      "name": "Hands-On",
+      "tagline": "Úgy tanulsz, ha magad csinálod.",
+      "summary": "A dolgok kipróbálása, gyakorlása és építése az ötleteket valóra váltja számodra. A hosszú elmélet gyakorlati feladat nélkül hamar unalmassá válik.",
+      "strengths": [
+        "Gyakorlással gyorsan tanul",
+        "Jó az ötleteket valós problémákra alkalmazni",
+        "Emlékszik a lépésekre, miután egyszer megtette őket"
+      ],
+      "growth": [
+        "Előfordulhat, hogy kihagyja az alapokat, és elmulasztja, hogy valami miért működik",
+        "Hosszú órákon át mozdulatlanul ülni nehéz",
+        "Egyes tárgyak több elméletet igényelnek, mint gyakorlatot"
+      ],
+      "work": "Alakítsd át a tanultakat egy kis feladattá, építsd, kvízbe vagy kísérletbe. Szünetben elmagyarázza a lépéseket, hogy a tudás megmaradjon.",
+      "tips": [
+        "Miután elolvasott egy elméletet, azonnal próbáljon ki egy kis gyakorlatot",
+        "Használjon kártyákat vagy gyakoroljon kérdéseket az újraolvasás helyett",
+        "Lépésről lépésre taníts meg valakit, hogyan kell csinálni"
+      ]
+    }
+  }
+}

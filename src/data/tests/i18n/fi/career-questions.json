@@ -1,0 +1,496 @@
+{
+  "bigfive": [
+    {
+      "id": "e1",
+      "text": "Olen puolueen elämä."
+    },
+    {
+      "id": "a1",
+      "text": "Tunnen vähän huolta muista."
+    },
+    {
+      "id": "c1",
+      "text": "Olen aina valmis."
+    },
+    {
+      "id": "n1",
+      "text": "Stressaantun helposti."
+    },
+    {
+      "id": "o1",
+      "text": "Minulla on rikas sanavarasto."
+    },
+    {
+      "id": "e2",
+      "text": "En puhu paljon."
+    },
+    {
+      "id": "a2",
+      "text": "Olen kiinnostunut ihmisistä."
+    },
+    {
+      "id": "c2",
+      "text": "Jätän tavarani ympärilleni."
+    },
+    {
+      "id": "n2",
+      "text": "Olen rentoutunut suurimman osan ajasta."
+    },
+    {
+      "id": "o2",
+      "text": "Minun on vaikea ymmärtää abstrakteja ajatuksia."
+    },
+    {
+      "id": "e3",
+      "text": "Tunnen oloni mukavaksi ihmisten seurassa."
+    },
+    {
+      "id": "a3",
+      "text": "loukkaan ihmisiä."
+    },
+    {
+      "id": "c3",
+      "text": "Kiinnitän huomiota yksityiskohtiin."
+    },
+    {
+      "id": "n3",
+      "text": "Olen huolissani asioista."
+    },
+    {
+      "id": "o3",
+      "text": "Minulla on vilkas mielikuvitus."
+    },
+    {
+      "id": "e4",
+      "text": "Pidän taustalla."
+    },
+    {
+      "id": "a4",
+      "text": "Tunnen myötätuntoa muiden tunteita kohtaan."
+    },
+    {
+      "id": "c4",
+      "text": "Minä sotkeen asiat."
+    },
+    {
+      "id": "n4",
+      "text": "Tunnen oloni harvoin siniseksi."
+    },
+    {
+      "id": "o4",
+      "text": "En ole kiinnostunut abstrakteista ideoista."
+    },
+    {
+      "id": "e5",
+      "text": "Aloitan keskustelut."
+    },
+    {
+      "id": "a5",
+      "text": "En ole kiinnostunut muiden ihmisten ongelmista."
+    },
+    {
+      "id": "c5",
+      "text": "Saan työt tehtyä heti."
+    },
+    {
+      "id": "n5",
+      "text": "Olen helposti häiriintynyt."
+    },
+    {
+      "id": "o5",
+      "text": "Minulla on erinomaisia ​​ideoita."
+    },
+    {
+      "id": "e6",
+      "text": "Minulla on vähän sanottavaa."
+    },
+    {
+      "id": "a6",
+      "text": "Minulla on pehmeä sydän."
+    },
+    {
+      "id": "c6",
+      "text": "Unohdan usein laittaa tavarat oikeille paikoilleen."
+    },
+    {
+      "id": "n6",
+      "text": "Hermostun helposti."
+    },
+    {
+      "id": "o6",
+      "text": "Minulla ei ole hyvä mielikuvitus."
+    },
+    {
+      "id": "e7",
+      "text": "Juhlissa puhun monien eri ihmisten kanssa."
+    },
+    {
+      "id": "a7",
+      "text": "En ole varsinaisesti kiinnostunut muista."
+    },
+    {
+      "id": "c7",
+      "text": "Pidän järjestyksestä."
+    },
+    {
+      "id": "n7",
+      "text": "Muutan mielialaani paljon."
+    },
+    {
+      "id": "o7",
+      "text": "Olen nopea ymmärtämään asioita."
+    },
+    {
+      "id": "e8",
+      "text": "En halua kiinnittää huomiota itseeni."
+    },
+    {
+      "id": "a8",
+      "text": "Otan aikaa muille."
+    },
+    {
+      "id": "c8",
+      "text": "Välttelen velvollisuuksiani."
+    },
+    {
+      "id": "n8",
+      "text": "Minulla on usein mielialanvaihteluita."
+    },
+    {
+      "id": "o8",
+      "text": "Käytän vaikeita sanoja."
+    },
+    {
+      "id": "e9",
+      "text": "Minua ei haittaa olla huomion keskipiste."
+    },
+    {
+      "id": "a9",
+      "text": "Tunnen muiden tunteita."
+    },
+    {
+      "id": "c9",
+      "text": "Noudatan aikataulua."
+    },
+    {
+      "id": "n9",
+      "text": "ärsyyntyy helposti."
+    },
+    {
+      "id": "o9",
+      "text": "Käytän aikaa asioiden pohtimiseen."
+    },
+    {
+      "id": "e10",
+      "text": "Olen hiljainen vieraiden ihmisten seurassa."
+    },
+    {
+      "id": "a10",
+      "text": "Saan ihmiset tuntemaan olonsa helpoksi."
+    },
+    {
+      "id": "c10",
+      "text": "Olen vaativa työssäni."
+    },
+    {
+      "id": "n10",
+      "text": "Tunnen itseni usein siniseksi."
+    },
+    {
+      "id": "o10",
+      "text": "Olen täynnä ideoita."
+    }
+  ],
+  "interests": [
+    {
+      "id": "ir1",
+      "text": "Nautin työskentelystä käsilläni asioiden rakentamisessa tai korjaamisessa."
+    },
+    {
+      "id": "ir2",
+      "text": "Pidän enemmän ulkona olemisesta tai liikkumisesta kuin pöydän ääressä istumisesta."
+    },
+    {
+      "id": "ir3",
+      "text": "Haluaisin käyttää koneita, työkaluja tai laitteita."
+    },
+    {
+      "id": "ir4",
+      "text": "Pidän tehtävistä, joissa näen lopussa konkreettisen tuloksen."
+    },
+    {
+      "id": "ir5",
+      "text": "Nautin siitä, että opin kuinka mekaaniset tai tekniset asiat toimivat."
+    },
+    {
+      "id": "ir6",
+      "text": "Istun mieluummin pöydän ääressä kuin työskentelen työkalujen tai materiaalien kanssa."
+    },
+    {
+      "id": "ii1",
+      "text": "Nautin ongelman kaivamisesta, kunnes ymmärrän perimmäisen syyn."
+    },
+    {
+      "id": "ii2",
+      "text": "Tykkään analysoida tietoja tai todisteita löytääkseni malleja."
+    },
+    {
+      "id": "ii3",
+      "text": "Nautin lukemisesta tai aiheiden syvällisestä tutkimisesta."
+    },
+    {
+      "id": "ii4",
+      "text": "Tykkään kysyä miksi ja testata selityksiä."
+    },
+    {
+      "id": "ii5",
+      "text": "Haluaisin suunnitella kokeita tai tutkimuksia."
+    },
+    {
+      "id": "ii6",
+      "text": "En halua käyttää aikaa analysoimalla, miksi jotain tapahtui, kunhan se toimii."
+    },
+    {
+      "id": "ia1",
+      "text": "Nautin piirtämisestä, kirjoittamisesta, suunnittelusta tai tekemisestä."
+    },
+    {
+      "id": "ia2",
+      "text": "Tykkään keksiä omaperäisiä ideoita ja tapoja ilmaista niitä."
+    },
+    {
+      "id": "ia3",
+      "text": "Haluaisin luoda grafiikkaa, tarinoita tai musiikkia."
+    },
+    {
+      "id": "ia4",
+      "text": "Pidän mieluummin avoimista työtehtävistä, joissa voin improvisoida."
+    },
+    {
+      "id": "ia5",
+      "text": "Huomaan kauneuden ja designin arjen asioissa."
+    },
+    {
+      "id": "ia6",
+      "text": "Pidän selkeistä rutiineista enemmän kuin avoimia luovia tehtäviä."
+    },
+    {
+      "id": "is1",
+      "text": "Nautin ihmisten auttamisesta oppimaan tai ratkaisemaan ongelmia."
+    },
+    {
+      "id": "is2",
+      "text": "Tykkään kuunnella ihmisiä ja tukea heitä."
+    },
+    {
+      "id": "is3",
+      "text": "Haluaisin opettaa, valmentaa tai mentoroida muita."
+    },
+    {
+      "id": "is4",
+      "text": "Minusta tuntuu hyvältä, kun voin tehdä jonkun päivästä paremman."
+    },
+    {
+      "id": "is5",
+      "text": "Pidän mieluummin työstä, jossa olen vuorovaikutuksessa ihmisten kanssa suurimman osan päivästä."
+    },
+    {
+      "id": "is6",
+      "text": "Työskentelen mieluummin yksin tehtävissä kuin ihmisten auttamisessa koko päivän."
+    },
+    {
+      "id": "ie1",
+      "text": "Nautin ihmisten suostuttelusta ja ideoiden esittämisestä."
+    },
+    {
+      "id": "ie2",
+      "text": "Pidän joukkueen johtamisesta kohti tavoitetta."
+    },
+    {
+      "id": "ie3",
+      "text": "Haluaisin perustaa yrityksen tai uuden yrityksen."
+    },
+    {
+      "id": "ie4",
+      "text": "Olen mukava ottaa vastuuta ryhmässä."
+    },
+    {
+      "id": "ie5",
+      "text": "Nautin neuvottelemisesta ja sopimusten tekemisestä."
+    },
+    {
+      "id": "ie6",
+      "text": "Seuraan mieluummin suunnitelmaa kuin johdan tai suostuttelen muita."
+    },
+    {
+      "id": "ic1",
+      "text": "Nautin tietojen, tiedostojen ja aikataulujen järjestämisestä."
+    },
+    {
+      "id": "ic2",
+      "text": "Tykkään seurata selkeitä prosesseja ja tarkistuslistoja."
+    },
+    {
+      "id": "ic3",
+      "text": "Olen hyvä pitämään tarkat kirjat tai laskentataulukot."
+    },
+    {
+      "id": "ic4",
+      "text": "Pidän mieluummin selkeiden sääntöjen ja ennustettavien askelten noudattamisesta."
+    },
+    {
+      "id": "ic5",
+      "text": "Nautin yksityiskohtien tarkistamisesta varmistaakseni, ettei mitään jää huomaamatta."
+    },
+    {
+      "id": "ic6",
+      "text": "En pidä tiedostojen, aikataulujen tai tietueiden järjestämisestä."
+    }
+  ],
+  "career": [
+    {
+      "id": "w1",
+      "text": "Mistä tehtävästä nautit eniten tavallisena työpäivänä?",
+      "options": [
+        {
+          "text": "Korjaa rikkinäinen järjestelmä tai rakentaa jotain toimivaa"
+        },
+        {
+          "text": "Tietojen kaivaminen mallin löytämiseksi"
+        },
+        {
+          "text": "Suunnittele jotain omaperäistä, kuten käyttöliittymää tai visuaalista"
+        },
+        {
+          "text": "Auttaa jotakuta ymmärtämään ja ratkaisemaan ongelman"
+        },
+        {
+          "text": "Idean esittely tai projektin johtaminen"
+        },
+        {
+          "text": "Järjestä tiedot selkeiksi vaiheiksi ja tarkistuslistoiksi"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "text": "Mikä tulos saa sinut olemaan ylpeänä työssäsi?",
+      "options": [
+        {
+          "text": "Vaikea ongelma ratkaistu"
+        },
+        {
+          "text": "Jotain ihmisten mielestä kaunista tai ihanaa"
+        },
+        {
+          "text": "Joku, jota olen auttanut kasvamaan tai menestymään"
+        },
+        {
+          "text": "Kauppa päättyi tai päätös voitettiin"
+        },
+        {
+          "text": "Projekti, joka toimitettiin ajallaan ilman irrallisia päitä"
+        },
+        {
+          "text": "Jotain, joka toimii sujuvasti, rakennettu omin käsin"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "text": "Minkä roolin otat luonnollisesti tiimissäsi?",
+      "options": [
+        {
+          "text": "Asiantuntija, joka menee syvälle vaikeimpaan osaan"
+        },
+        {
+          "text": "Suunnittelija, joka pitää kaiken oikeilla jäljillä"
+        },
+        {
+          "text": "Taivuttaja, joka vie päätöksiä eteenpäin"
+        },
+        {
+          "text": "Kuuntelija, joka pitää ihmiset yhteydessä"
+        },
+        {
+          "text": "Idea-ihminen, joka tuo uuden näkökulman"
+        },
+        {
+          "text": "Tekijä, joka saa käytännön työn tehtyä"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "text": "Millaisessa ympäristössä työskentelet mieluummin?",
+      "options": [
+        {
+          "text": "Hiljainen tila, jossa voin keskittyä pitkiä matkoja"
+        },
+        {
+          "text": "Käytännöllinen asetus työkaluilla ja järjestelmillä"
+        },
+        {
+          "text": "Studio, jossa ideoita muotoillaan visuaalisesti"
+        },
+        {
+          "text": "Ryhmä, jossa puhun ihmisten kanssa koko päivän"
+        },
+        {
+          "text": "Nopeatempoinen paikka, jossa on tavoitteita ja kilpailua"
+        },
+        {
+          "text": "Jäsennelty paikka, jossa on selkeät säännöt ja aikataulut"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "text": "Millaisesta oppimisesta pidät eniten?",
+      "options": [
+        {
+          "text": "Sukellus syvälle tekniseen aiheeseen"
+        },
+        {
+          "text": "Harjoittelen käytännön taitoa, kunnes hallitsen sen"
+        },
+        {
+          "text": "Luovien ideoiden ja suunnittelun tutkiminen"
+        },
+        {
+          "text": "Ihmisten ymmärtäminen ja se, mikä saa heidät tikkimään"
+        },
+        {
+          "text": "Keskustelun johtaminen ja muiden suostuttelu"
+        },
+        {
+          "text": "Selkeiden ja luotettavien prosessien hallinta"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "text": "Mihin työtulokseen vaihtaisit korkeamman palkan?",
+      "options": [
+        {
+          "text": "Vaikeiden ongelmien ratkaiseminen"
+        },
+        {
+          "text": "Rakentaa jotain konkreettista"
+        },
+        {
+          "text": "Luova vapaus"
+        },
+        {
+          "text": "Ihmisten auttaminen"
+        },
+        {
+          "text": "Vaikutus ja tunnustus"
+        },
+        {
+          "text": "Vakaus ja järjestys"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "slug": "burnout-check",
+  "order": 8,
+  "engine": "bands",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "exhaustion": 8,
+    "detachment": 8,
+    "inefficacy": 8
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Tự kiểm tra tình trạng kiệt sức và căng thẳng",
+  "navTitle": "Kiểm tra kiệt sức",
+  "tagline": "Xem liệu căng thẳng trong công việc có đang bắt đầu làm bạn suy sụp hay không",
+  "metaDescription": "24 câu hỏi miễn phí và tự kiểm tra mức độ căng thẳng. Xem mức độ rủi ro của bạn một cách tự do, sau đó mở khóa các bước khôi phục thực tế và lời khuyên về ranh giới với giá 6,90 USD.",
+  "resultLabel": "Mức độ rủi ro kiệt sức của bạn",
+  "resultMeta": "Dựa trên sự kiệt sức, tách rời và cảm giác hoàn thành",
+  "barsTitle": "Ba điểm của bạn",
+  "disclaimer": "Đây là một sự tự kiểm tra, không phải là một chẩn đoán y tế hay tâm lý. Nếu bạn liên tục cảm thấy vô vọng, không thể đương đầu hoặc có ý nghĩ tự làm hại bản thân, hãy liên hệ ngay với bác sĩ, chuyên gia sức khỏe tâm thần có trình độ hoặc dịch vụ cấp cứu tại địa phương của bạn.",
+  "locked": [
+    "Lĩnh vực nào đang khiến bạn suy sụp: mệt mỏi, tách biệt hay mất tự tin",
+    "Điểm số của bạn có ý nghĩa gì bằng tiếng Anh",
+    "Các bước khôi phục nhỏ bạn có thể bắt đầu trong tuần này",
+    "Cách thiết lập ranh giới mà không cần đốt cầu",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Cảm thấy mệt mỏi là điều bình thường. Cảm thấy mệt mỏi, chán nản và dường như không có việc gì bạn làm quan trọng - trong nhiều tuần - là dấu hiệu cho thấy sự căng thẳng của bạn không hề thuyên giảm. Bài kiểm tra tự kiểm tra gồm 24 câu hỏi này xem xét ba dấu hiệu: kiệt sức, tách biệt và cảm giác thành tựu thấp hơn.",
+    "Mức độ rủi ro của bạn là miễn phí. Mở khóa hướng dẫn đầy đủ với giá 6,90 USD để có bức tranh rõ ràng về lĩnh vực nào cần được chú ý trước tiên và các bước thực tế để phục hồi."
+  ],
+  "highlights": [
+    "Kiệt sức - cảm thấy kiệt sức và trống rỗng",
+    "Sự tách rời - ngày càng hoài nghi, mất kết nối hoặc làm theo những chuyển động",
+    "Cảm giác hoàn thành thấp - nghi ngờ công việc và sự tiến bộ của bạn",
+    "Mức độ rủi ro ngôn ngữ đơn giản: thấp, trung bình hoặc cao"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là một chẩn đoán y tế hoặc tâm lý?",
+      "a": "Không. Đây chỉ là sự tự kiểm tra để phản ánh. Nếu bạn đang gặp khó khăn, hãy liên hệ với bác sĩ hoặc chuyên gia sức khỏe tâm thần."
+    },
+    {
+      "q": "Điều này có dựa trên thang đo kiệt sức có bản quyền không?",
+      "a": "Không. Tất cả các tuyên bố đều là của riêng chúng tôi và được viết để tự kiểm tra. Ba lĩnh vực – kiệt sức, tách rời và hoàn thành – là những khía cạnh thường được thảo luận về tình trạng kiệt sức."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: mức độ rủi ro tổng thể của bạn và ba thanh điểm. Trả phí ($6,90, một lần): hướng dẫn đầy đủ về ý nghĩa của điểm số của bạn và các bước khôi phục thực tế."
+    },
+    {
+      "q": "Điểm cao có phải là lý do để hoảng sợ?",
+      "a": "Không. Đó là lời nhắc bạn hãy xem xét căng thẳng của mình một cách nghiêm túc và thực hiện thay đổi - thường là với sự hỗ trợ từ những người xung quanh hoặc chuyên gia."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "exhaustion",
+      "name": "Kiệt sức"
+    },
+    {
+      "key": "detachment",
+      "name": "Biệt đội"
+    },
+    {
+      "key": "inefficacy",
+      "name": "Mất niềm tin"
+    }
+  ],
+  "questions": [
+    {
+      "id": "x1",
+      "text": "Tôi cảm thấy kiệt sức về mặt cảm xúc khi hoàn thành công việc."
+    },
+    {
+      "id": "x2",
+      "text": "Tôi thức dậy mệt mỏi ngay cả sau một đêm ngủ đủ giấc."
+    },
+    {
+      "id": "x3",
+      "text": "Tôi thấy thật khó để lấy lại năng lượng trong thời gian nghỉ ngơi."
+    },
+    {
+      "id": "x4",
+      "text": "Tôi cảm thấy kiệt sức trước khi ngày làm việc bắt đầu."
+    },
+    {
+      "id": "x5",
+      "text": "Những công việc nhỏ cảm thấy nặng nề hơn nhiều so với trước đây."
+    },
+    {
+      "id": "x6",
+      "text": "Tôi thường cảm thấy mệt mỏi về thể chất vào cuối tuần."
+    },
+    {
+      "id": "x7",
+      "text": "Tôi ít kiên nhẫn hơn với mọi người so với trước đây."
+    },
+    {
+      "id": "x8",
+      "text": "Tôi cảm thấy như hầu hết các ngày tôi đều trống rỗng."
+    },
+    {
+      "id": "d1",
+      "text": "Tôi trở nên hoài nghi hơn về công việc của mình."
+    },
+    {
+      "id": "d2",
+      "text": "Tôi ít quan tâm đến kết quả công việc của mình hơn trước đây."
+    },
+    {
+      "id": "d3",
+      "text": "Tôi thấy mình đang thực hiện các chuyển động."
+    },
+    {
+      "id": "d4",
+      "text": "Tôi nghi ngờ liệu công việc của tôi có tạo nên sự khác biệt hay không."
+    },
+    {
+      "id": "d5",
+      "text": "Tôi tránh nghĩ về công việc nhiều nhất có thể."
+    },
+    {
+      "id": "d6",
+      "text": "Tôi cảm thấy mất kết nối với những người tôi làm việc cùng."
+    },
+    {
+      "id": "d7",
+      "text": "Tôi cảm thấy khó có hứng thú với công việc của mình."
+    },
+    {
+      "id": "d8",
+      "text": "Tôi làm ở mức tối thiểu và tắt ngay khi có thể."
+    },
+    {
+      "id": "i1",
+      "text": "Tôi cảm thấy như mình chưa làm được điều gì có ý nghĩa."
+    },
+    {
+      "id": "i2",
+      "text": "Tôi đấu tranh để nhìn thấy sự tiến bộ hoặc thành tích của riêng tôi."
+    },
+    {
+      "id": "i3",
+      "text": "Tôi cảm thấy không hiệu quả trong việc giải quyết các vấn đề tôi gặp phải trong công việc."
+    },
+    {
+      "id": "i4",
+      "text": "Tôi nghi ngờ khả năng làm tốt công việc của mình."
+    },
+    {
+      "id": "i5",
+      "text": "Tôi cảm thấy mình đã mất niềm tin vào những kỹ năng mà tôi từng có."
+    },
+    {
+      "id": "i6",
+      "text": "Tôi cảm thấy rằng không có gì tôi làm sẽ tạo nên sự khác biệt."
+    },
+    {
+      "id": "i7",
+      "text": "Tôi thấy khó giải quyết các vấn đề ở nơi làm việc hơn trước."
+    },
+    {
+      "id": "i8",
+      "text": "Tôi cảm thấy thất vọng với những gì mình đạt được."
+    }
+  ],
+  "profiles": {
+    "low": {
+      "name": "Cân bằng",
+      "tagline": "Mức độ căng thẳng của bạn hiện có vẻ có thể kiểm soát được.",
+      "summary": "Bạn cũng có những ngày mệt mỏi như mọi người, nhưng bạn hồi phục và vẫn cảm thấy gắn kết với những gì mình làm. Hiện tại, nguy cơ kiệt sức của bạn có vẻ thấp.",
+      "strengths": [
+        "Bạn hồi phục tốt trong thời gian nghỉ ngơi",
+        "Bạn vẫn tìm thấy ý nghĩa trong công việc của mình",
+        "Bạn có năng lượng cho những việc ngoài công việc"
+      ],
+      "growth": [
+        "Hãy bảo vệ những thói quen đang giúp bạn vững vàng",
+        "Chú ý những dấu hiệu sớm trong mùa bận rộn",
+        "Kiểm tra với những đồng nghiệp có vẻ căng thẳng hơn bạn"
+      ],
+      "work": "Giữ ranh giới về thời gian của bạn và tiếp tục làm bất cứ điều gì hiệu quả - ngủ, tập thể dục, giải lao và thời gian nghỉ thực sự.",
+      "tips": [
+        "Bảo vệ một buổi tối KHÔNG làm việc mỗi tuần",
+        "Đặt kỳ nghỉ thực sự tiếp theo của bạn ngay bây giờ",
+        "Hỏi một đồng nghiệp xem họ thực sự đang làm như thế nào"
+      ]
+    },
+    "moderate": {
+      "name": "căng thẳng",
+      "tagline": "Căng thẳng bắt đầu xuất hiện - hãy hành động trước khi nó trở nên bình thường.",
+      "summary": "Bạn thường xuyên cảm thấy mệt mỏi và công việc có thể nặng nề hơn hoặc ít ý nghĩa hơn trước. Đây là điểm mà những thay đổi nhỏ có tác dụng lớn nhất.",
+      "strengths": [
+        "Bạn vẫn nhận thấy có gì đó không ổn",
+        "Bạn có những lĩnh vực trong cuộc sống vẫn tiếp thêm năng lượng cho bạn",
+        "Bạn có thể xoay chuyển tình thế này bằng một vài thay đổi tập trung"
+      ],
+      "growth": [
+        "Đừng đợi một kỳ nghỉ để khắc phục điều này",
+        "Tìm cống lớn nhất và đặt một ranh giới xung quanh nó",
+        "Nói chuyện với người mà bạn tin tưởng về cảm giác của bạn"
+      ],
+      "work": "Hãy nhìn vào tuần của bạn: nhiệm vụ, con người hay thời gian nào khiến bạn kiệt sức nhất? Cắt giảm, ủy quyền hoặc đàm phán lại một trong số chúng và bảo vệ một giờ nghỉ trưa thực sự.",
+      "tips": [
+        "Chọn một ranh giới công việc và giữ nó trong hai tuần",
+        "Di chuyển hoặc đi bộ 20 phút mỗi ngày",
+        "Nói với bạn bè hoặc người quản lý một câu trung thực về cảm giác của bạn"
+      ]
+    },
+    "high": {
+      "name": "Đang chạy trống",
+      "tagline": "Bạn đang có dấu hiệu kiệt sức rõ rệt - hãy xem xét điều này một cách nghiêm túc.",
+      "summary": "Sự kiệt sức, tách biệt hay mất tự tin đang thể hiện rõ rệt ở bạn. Đây không phải là một khuyết điểm về tính cách hay một dấu hiệu cho thấy bạn yếu đuối - đó là điều xảy ra khi căng thẳng kéo dài quá lâu mà không đủ khả năng hồi phục.",
+      "strengths": [
+        "Bạn đã trả lời thành thật - điều đó cần có sự can đảm",
+        "Bạn đã phát hiện ra điều gì sai trái",
+        "Điều này có thể cải thiện với sự hỗ trợ và thay đổi thực sự"
+      ],
+      "growth": [
+        "Đừng cố gắng khắc phục điều này một mình hoặc bằng cách cố gắng hơn nữa",
+        "Nói chuyện với bác sĩ, chuyên gia sức khỏe tâm thần hoặc người đáng tin cậy trong tuần này",
+        "Giảm nhu cầu khi có thể: thời gian nghỉ, ít cam kết hơn, yêu cầu giúp đỡ"
+      ],
+      "work": "Sự kiệt sức không tự khắc phục được bằng sức mạnh ý chí. Hãy dành thời gian nghỉ thực sự nếu có thể, nói chuyện với người quản lý hoặc bộ phận nhân sự của bạn về khối lượng công việc và tìm kiếm sự hỗ trợ từ chuyên gia.",
+      "tips": [
+        "Đặt lịch hẹn gặp bác sĩ hoặc tư vấn trong tuần này",
+        "Nói với một người mà bạn tin tưởng rằng bạn thực sự đang làm như thế nào",
+        "Cắt giảm một cam kết trong tuần của bạn - hôm nay"
+      ]
+    }
+  }
+}

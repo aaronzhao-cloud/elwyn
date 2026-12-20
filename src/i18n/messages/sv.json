@@ -34,7 +34,7 @@
     "about": "Om",
     "privacy": "Sekretesspolicy",
     "terms": "Användarvillkor",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Alla rättigheter reserverade."
   },
   "common": {
     "startFree": "Börja gratis",
@@ -250,13 +250,13 @@
     "careerFallback": {
       "disclaimer": "Denna rapport är ett verktyg för självreflektion byggt utifrån dina egna svar. Det är inte en psykologisk diagnos, och en matchpoäng är inte ett löfte om framgång på jobbet.",
       "headline": "Din starkaste matchning: {name}",
-      "summary": "Your answers point most strongly to {first} ({firstFit}% match), followed by {second} ({secondFit}%) and {third} ({thirdFit}%). Other close roles: {others}. Your clearest trait is {trait}: {phrase}.",
+      "summary": "Dina svar pekar mest på {first} ({firstFit}% matchning), följt av {second} ({secondFit}%) och {third} ({thirdFit}%). Andra nära roller: {others}. Din tydligaste egenskap är {trait}: {phrase}.",
       "othersItem": "{name} ({fit}%)",
       "othersJoin": ", ",
       "strengthLine": "{name} ({score}/100): du är {phrase}{suffix}",
       "strengthAbove": "— över vad denna roll vanligtvis behöver.",
       "strengthClose": "— nära vad denna roll vanligtvis behöver.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "gapLine": "{name}: rollen behöver vanligtvis runt {need}, dina svar föreslår {you}. För att täppa till gapet: {tip}",
       "noGaps": "Inga större blinda fläckar på egenskaperna som denna roll bryr sig om – fortsätt att bevisa det i riktiga projekt.",
       "why": "{work} Din intresseprofil överensstämmer med {riasecFit} % med vad personer i den här rollen tycker om att göra, och dina personlighetssvar är {traitFit} % nära rollens typiska profil.",
       "plan1": "Börja med en liten, verklig uppgift inom detta område (3–4 timmar i veckan) och avsluta något du kan visa. {watchOut}",

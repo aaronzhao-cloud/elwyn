@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "Test af 16 personlighedstyper",
+  "navTitle": "16 typer",
+  "tagline": "Find din 16-type personlighedsprofil",
+  "metaDescription": "Gratis test af 16 personlighedstyper: 32 hurtige udsagn giver dig en type på fire bogstaver. Lås op for styrker, karrierer og relationsindsigt for $9,90.",
+  "resultLabel": "Din type",
+  "resultMeta": "16-type kode",
+  "barsTitle": "Dine præferencescores",
+  "disclaimer": "Denne rapport er et værktøj til selvrefleksion. Personlighedstyper er et øjebliksbillede af dine præferencer, ikke en diagnose eller en grænse for, hvad du kan gøre.",
+  "locked": [
+    "Din fulde profil: styrker og blinde vinkler",
+    "Arbejdsstil og karriereretninger, der passer",
+    "Hvordan du viser dig i forhold",
+    "Praktiske væksttips",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "Testen af ​​16 personlighedstyper ser på fire hverdagspræferencepar – hvordan du genoplader, tager information ind, træffer beslutninger og organiserer dit liv. Besvar 32 korte udsagn og få en type på fire bogstaver, som du kan bruge til at forstå dine vaner og arbejdsstil.",
+    "Din type er gratis. Lås op for hele rapporten for $9,90 for at få dine styrker, blinde vinkler, arbejdsstil, relationer og praktiske næste trin."
+  ],
+  "highlights": [
+    "Ekstraversion vs indadvendthed - hvor du får din energi",
+    "Sansning vs intuition - hvordan du modtager information",
+    "Tænkning vs Følelse - hvordan du træffer beslutninger",
+    "At dømme vs. at opfatte - hvordan du planlægger din dag"
+  ],
+  "faq": [
+    {
+      "q": "Er dette den officielle MBTI-test?",
+      "a": "Nej. Dette er en uafhængig 16-type test inspireret af de samme fire præferencepar. Spørgsmålene er vores egne, og denne side er ikke tilknyttet nogen varemærkebeskyttet vurdering."
+    },
+    {
+      "q": "Hvordan beregnes min type?",
+      "a": "Hvert udsagn bedømmes på en fempunktsoverenskomstskala. For hvert af de fire par giver siden med den højeste score ét bogstav - for eksempel E eller I - og de fire bogstaver gør din type."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: din firebogstavstype og dens navn. Betalt ($9,90, én gang): den fulde profil med styrker, blinde vinkler, arbejdsstil, relationer og tips."
+    },
+    {
+      "q": "Kan min type ændre sig?",
+      "a": "Præferencescorer glider ofte lidt med humør, alder og situation. Behandl din type som et nyttigt øjebliksbillede, ikke en fast boks."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Ekstraversion"
+    },
+    {
+      "key": "I",
+      "name": "Indadvendthed"
+    },
+    {
+      "key": "S",
+      "name": "Sansning"
+    },
+    {
+      "key": "N",
+      "name": "Intuition"
+    },
+    {
+      "key": "T",
+      "name": "Tænker"
+    },
+    {
+      "key": "F",
+      "name": "Følelse"
+    },
+    {
+      "key": "J",
+      "name": "Bedømmelse"
+    },
+    {
+      "key": "P",
+      "name": "Opfatter"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Jeg føler mig energisk efter at have tilbragt tid med en gruppe mennesker."
+    },
+    {
+      "id": "e2",
+      "text": "Jeg starter samtaler med fremmede uden megen tøven."
+    },
+    {
+      "id": "e3",
+      "text": "I møder er jeg normalt en af ​​de første, der kommer til orde."
+    },
+    {
+      "id": "e4",
+      "text": "Jeg nyder at være i centrum ved en fest eller begivenhed."
+    },
+    {
+      "id": "e5",
+      "text": "Lange stræk med socialt samvær dræner mig mere, end de giver mig energi."
+    },
+    {
+      "id": "i1",
+      "text": "Jeg foretrækker at tænke tingene stille og roligt igennem, før jeg deler dem."
+    },
+    {
+      "id": "i2",
+      "text": "Jeg foretrækker en-til-en samtaler frem for store gruppesammenkomster."
+    },
+    {
+      "id": "i3",
+      "text": "Jeg har brug for masser af tid alene til at lade op efter en travl dag."
+    },
+    {
+      "id": "i4",
+      "text": "Jeg afspiller ofte samtaler i mit hoved, efter de har fundet sted."
+    },
+    {
+      "id": "i5",
+      "text": "Jeg keder mig hurtigt, når jeg ikke er omkring andre mennesker."
+    },
+    {
+      "id": "s1",
+      "text": "Jeg stoler mere på fakta og praktisk erfaring end teorier."
+    },
+    {
+      "id": "s2",
+      "text": "Jeg bemærker små detaljer i mine omgivelser, som andre savner."
+    },
+    {
+      "id": "s3",
+      "text": "Jeg foretrækker gennemprøvede, praktiske metoder frem for eksperimenter."
+    },
+    {
+      "id": "s4",
+      "text": "Jeg kan godt lide klare trin-for-trin instruktioner."
+    },
+    {
+      "id": "s5",
+      "text": "Jeg farer ofte vild i abstrakte ideer, som endnu ikke har nogen åbenlys brug."
+    },
+    {
+      "id": "n1",
+      "text": "Jeg tænker ofte på, hvordan tingene kunne være anderledes i fremtiden."
+    },
+    {
+      "id": "n2",
+      "text": "Jeg nyder at diskutere abstrakte ideer og muligheder."
+    },
+    {
+      "id": "n3",
+      "text": "Jeg ser hurtigt mønstre og sammenhænge mellem ikke-relaterede ting."
+    },
+    {
+      "id": "n4",
+      "text": "Jeg keder mig af rutine og leder efter nye måder at gøre tingene på."
+    },
+    {
+      "id": "n5",
+      "text": "Jeg foretrækker at fokusere på, hvad der sker nu, frem for hvad der kan ske."
+    },
+    {
+      "id": "t1",
+      "text": "Jeg træffer beslutninger baseret på logik mere end følelser."
+    },
+    {
+      "id": "t2",
+      "text": "Når nogen er uenig med mig, fokuserer jeg på fakta, ikke på at holde humøret behageligt."
+    },
+    {
+      "id": "t3",
+      "text": "Jeg kan give kritisk feedback uden det store ubehag."
+    },
+    {
+      "id": "t4",
+      "text": "Jeg værdsætter retfærdighed mere end harmoni, når jeg skal vælge."
+    },
+    {
+      "id": "t5",
+      "text": "Jeg sætter mig ofte i andres sted, før jeg dømmer en beslutning."
+    },
+    {
+      "id": "f1",
+      "text": "Jeg mærker hurtigt, når nogen i rummet føler sig utilpas."
+    },
+    {
+      "id": "f2",
+      "text": "Jeg vejer, hvordan en beslutning vil påvirke folk, før jeg vejer tallene."
+    },
+    {
+      "id": "f3",
+      "text": "Det generer mig, når folk skændes, selvom jeg ikke er involveret."
+    },
+    {
+      "id": "f4",
+      "text": "Jeg roser ofte andre og forsøger at holde humøret varmt."
+    },
+    {
+      "id": "f5",
+      "text": "Jeg kan skubbe en beslutning videre, selvom den forstyrrer folk, jeg holder af."
+    },
+    {
+      "id": "j1",
+      "text": "Jeg kan godt lide at have en plan, før jeg går i gang med en opgave."
+    },
+    {
+      "id": "j2",
+      "text": "Jeg føler mig utryg, når tingene står åbne indtil sidste øjeblik."
+    },
+    {
+      "id": "j3",
+      "text": "Jeg laver to-do-lister og følger dem for det meste."
+    },
+    {
+      "id": "j4",
+      "text": "Jeg afslutter opgaver inden deadline, så intet hænger over mig."
+    },
+    {
+      "id": "j5",
+      "text": "Jeg foretrækker at holde mine muligheder åbne og beslutte mig senere."
+    },
+    {
+      "id": "p1",
+      "text": "Jeg foretrækker at tilpasse mig mens jeg går frem for at følge en fast plan."
+    },
+    {
+      "id": "p2",
+      "text": "Jeg gør noget af mit bedste arbejde tæt på deadline."
+    },
+    {
+      "id": "p3",
+      "text": "Jeg nyder at ændre planer i sidste øjeblik."
+    },
+    {
+      "id": "p4",
+      "text": "Jeg føler mig stresset, når alt er planlagt i god tid."
+    },
+    {
+      "id": "p5",
+      "text": "Jeg holder mit arbejdsområde fleksibelt frem for pænt organiseret."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Den faste arrangør",
+      "tagline": "Pålidelig, metodisk og stille og roligt pålidelig.",
+      "summary": "Du får tingene gjort, som du sagde, du ville. Du stoler på fakta, klare regler og en konstant indsats, og folk lærer hurtigt, at de kan regne med dig.",
+      "strengths": [
+        "Pålidelig - du afslutter, hvad du starter",
+        "Organiseret og detaljefokuseret",
+        "Ro under pres, når planer falder fra hinanden"
+      ],
+      "growth": [
+        "Kan modstå nye metoder, selv når de ville hjælpe",
+        "Kan skulde for meget i stedet for at uddelegere",
+        "Kunne dele din begrundelse mere åbent med andre"
+      ],
+      "work": "Du klarer dig bedst, hvor forventningerne er klare, kvalitet betyder noget, og opfølgning værdsættes.",
+      "relationships": "Du viser omsorg gennem handlinger og loyalitet mere end ord - at være pålidelig er, hvordan du siger 'jeg er ligeglad'.",
+      "tips": [
+        "Vælg en proces, du kan forenkle i stedet for at gentage den",
+        "Uddeleger én opgave i denne uge og fokuser på resultatet",
+        "Sig, hvad du sætter pris på hos folk højt en gang om ugen"
+      ]
+    },
+    "ISFJ": {
+      "name": "Den stille vogter",
+      "tagline": "Varm, omhyggelig og loyal.",
+      "summary": "Du lægger mærke til, hvad folk har brug for, og sørger stille og roligt for, at det bliver gjort. Du værdsætter stabilitet, klare forventninger og en lille cirkel, du har stor tillid til.",
+      "strengths": [
+        "Tænksom og opmærksom på andres behov",
+        "Omhyggelig med detaljer og forpligtelser",
+        "Tålmodig og stabil, når det går galt"
+      ],
+      "growth": [
+        "Har svært ved at sige nej eller bede om hjælp",
+        "Kan tage kritik personligt",
+        "Kan undgå forandring, selv når det ville hjælpe"
+      ],
+      "work": "Du trives, hvor du kan støtte mennesker eller holde vigtige systemer kørende pålideligt.",
+      "relationships": "Du viser kærlighed gennem små, konsekvente omsorgshandlinger og husker detaljer, som andre glemmer.",
+      "tips": [
+        "Nævn én ting, du har brug for i stedet for at håbe, at andre lægger mærke til det",
+        "Prøv en lille ny tilgang denne måned uden at bedømme det tidligt",
+        "Bed om hjælp til en opgave, du normalt ville klare alene"
+      ]
+    },
+    "INFJ": {
+      "name": "Den private idealist",
+      "tagline": "Indsigtsfuld, principiel og stille bestemt.",
+      "summary": "Du læser mennesker og situationer hurtigt og bekymrer dig om mening, retfærdighed og at gøre tingene rigtigt. Du deler dine dybeste tanker med kun få.",
+      "strengths": [
+        "Dyb indsigt i mennesker og motiver",
+        "Fokuseret på langsigtet mening og værdier",
+        "Kreativ, original tænkning"
+      ],
+      "growth": [
+        "Kan være perfektionist og brænde stille ud",
+        "Må godt holde kritik tilbage, indtil du trækker dig",
+        "Kan finde det svært at uddelegere"
+      ],
+      "work": "Du arbejder bedst på problemer, der betyder noget, med autonomi og tid til at tænke dybt.",
+      "relationships": "Du vil have tætte, ærlige forbindelser og give meget, når du først stoler på nogen.",
+      "tips": [
+        "Del en halvformet idé, før den føles perfekt",
+        "Sæt én klar grænse i denne uge",
+        "Test en bekymring med en, du stoler på, i stedet for at løse den alene"
+      ]
+    },
+    "INTJ": {
+      "name": "Den uafhængige arkitekt",
+      "tagline": "Strategisk, nysgerrig og selvstyret.",
+      "summary": "Du tænker i systemer og planer, og du kan lide at løse svære problemer på din egen måde. Du værdsætter kompetence og resultater frem for small talk.",
+      "strengths": [
+        "Ser det store billede og vejen dertil",
+        "Uafhængig og beslutsom under pres",
+        "Hurtig til at lære komplekse emner"
+      ],
+      "growth": [
+        "Kan virke sløv eller utålmodig",
+        "Kan afvise følelser som støj",
+        "Kan overplanlægge i stedet for at handle"
+      ],
+      "work": "Du klarer dig bedst med komplekse problemer, selvstændighed og høje standarder.",
+      "relationships": "Du viser omsorg ved at løse problemer og være pålidelig; du har brug for plads og respekt.",
+      "tips": [
+        "Spørg, hvordan en beslutning vil lande for folk, før du annoncerer den",
+        "Send en grov version tidligere end det føles behageligt",
+        "Sig én anerkendende ting højt hver dag"
+      ]
+    },
+    "ISTP": {
+      "name": "Den praktiske problemløser",
+      "tagline": "Praktisk, rolig og hurtig på fødderne.",
+      "summary": "Du kan godt lide at forstå, hvordan tingene fungerer ved at skille dem ad, og du holder dig rolig, når noget går i stykker. Du foretrækker at gøre frem for at diskutere.",
+      "strengths": [
+        "Praktisk problemløsning",
+        "Rolig og ressourcestærk i en krise",
+        "Lærer hurtigt ved at gøre"
+      ],
+      "growth": [
+        "Kan miste interessen, når udfordringen er væk",
+        "Kan undgå langsigtede planer og forpligtelser",
+        "Kan virke fjernt for folk, der gerne vil tale"
+      ],
+      "work": "Du trives med praktisk, varieret arbejde, hvor du kan reparere, bygge eller fejlfinde.",
+      "relationships": "Du bekymrer dig gennem handlinger og fælles aktiviteter frem for lange følelsesmæssige samtaler.",
+      "tips": [
+        "Skriv et simpelt tre-måneders mål, så du ikke glider",
+        "Fortæl en vigtig person, hvad du sætter pris på med rene ord",
+        "Afslut én opgave, før du begynder på noget nyt"
+      ]
+    },
+    "ISFP": {
+      "name": "Den blide skaber",
+      "tagline": "Varm, opmærksom og stille og roligt kreativ.",
+      "summary": "Du bemærker skønhed i mennesker og øjeblikke, og du lever efter dine egne værdier mere end nogen andens regler. Du foretrækker at vise omsorg gennem handlinger.",
+      "strengths": [
+        "Følsom over for folks humør og omgivelser",
+        "Kreativ med en stærk personlig smag",
+        "Tilpasningsbar og nem at være i nærheden af"
+      ],
+      "growth": [
+        "Kan undgå konflikt, indtil den bygger sig op",
+        "Kan kæmpe med langsigtet planlægning",
+        "Kan tage kritik af dit arbejde for personligt"
+      ],
+      "work": "Du gør dit bedste arbejde i et støttende miljø, hvor du kan skabe og se indflydelsen på mennesker.",
+      "relationships": "Du er loyal og blid, og du lægger mærke til de små gestus, andre savner.",
+      "tips": [
+        "Ret en lille bekymring tidligt i stedet for at lade den glide",
+        "Planlæg en ting, du holder af denne måned, og bloker tid til det",
+        "Bed om feedback på et udkast i stedet for det færdige stykke"
+      ]
+    },
+    "INFP": {
+      "name": "Den indre verdensdrømmer",
+      "tagline": "Fantasifuld, idealistisk og dybt omsorgsfuld.",
+      "summary": "Du har en rig indre verden og stærke værdier, og du vil gerne have, at dit arbejde betyder noget. Du er blid over for andre, men ofte hård ved dig selv.",
+      "strengths": [
+        "Kreativ og åbensindet",
+        "Dybt empatisk og accepterende",
+        "Drevet af stærke personlige værdier"
+      ],
+      "growth": [
+        "Kan kæmpe for at afslutte en ufuldkommen idé",
+        "Kan tage kritik for personligt",
+        "Kan overtænke små beslutninger"
+      ],
+      "work": "Du trives med meningsfuldt, kreativt arbejde med plads til at fokusere og et støttende team.",
+      "relationships": "Du ønsker autenticitet og dyb forbindelse, og giver meget til de mennesker, du stoler på.",
+      "tips": [
+        "Vælg en idé, og send en lille version i denne uge",
+        "Skriv ned, hvad du ville fortælle en ven i din situation",
+        "Sig nej til én anmodning, der ikke passer til dine prioriteter"
+      ]
+    },
+    "INTP": {
+      "name": "Den nysgerrige analytiker",
+      "tagline": "Logisk, opfindsom og uendelig nysgerrig.",
+      "summary": "Du elsker at forstå, hvorfor ting fungerer, og at udforske ideer i dybden. Du har det bedst med åbne problemer og keder dig af rutine.",
+      "strengths": [
+        "Skarp analytisk tænkning",
+        "Originale ideer og sund skepsis",
+        "Selvstændig lærende"
+      ],
+      "growth": [
+        "Kan overtænke og blive ved med at udsætte handling",
+        "Kan virke løsrevet",
+        "Kan miste overblikket over deadlines og admin"
+      ],
+      "work": "Du klarer dig bedst med komplekse, åbne problemer og friheden til at udforske dem.",
+      "relationships": "Du viser omsorg ved at dele ideer og respektere uafhængighed; husk også at udtrykke følelser.",
+      "tips": [
+        "Sæt en deadline og en grov første version til din næste idé",
+        "Spørg nogen, hvordan deres dag gik, og lyt bare",
+        "Automatiser eller planlæg den admin, du altid glemmer"
+      ]
+    },
+    "ESTP": {
+      "name": "Den hurtigt bevægende gører",
+      "tagline": "Energisk, direkte og handlingsorienteret.",
+      "summary": "Du handler først og justerer, mens du går, og du er god til at læse et rum og gribe chancer. Du keder dig af lange møder og teori.",
+      "strengths": [
+        "Beslutsom og hurtig til at handle",
+        "Ro i hurtigt skiftende situationer",
+        "Overbevisende og nem at tale med"
+      ],
+      "growth": [
+        "Kan haste forbi detaljer og langsigtede konsekvenser",
+        "Kan blive rastløs med rutiner",
+        "Kan være utålmodig med langsommere mennesker"
+      ],
+      "work": "Du trives, hvor der er action, variation og umiddelbar feedback.",
+      "relationships": "Du er sjov, generøs og går op i alt; også sænke farten for de dybere samtaler.",
+      "tips": [
+        "Hold pause i en dag før store impulsive beslutninger",
+        "Afslut én ting, du startede, før du hopper til den næste",
+        "Spørg en mere stille person, hvad de synes, før han beslutter sig"
+      ]
+    },
+    "ESFP": {
+      "name": "Den lyse gnist",
+      "tagline": "Spontant, varmt og lever i nuet.",
+      "summary": "Du bringer energi og varme til rummet og hjælper folk med at føle sig godt tilpas. Du lærer bedst ved at prøve ting og foretrækker erfaringer frem for teorier.",
+      "strengths": [
+        "Entusiastisk og opmuntrende",
+        "Praktisk hjælpsom for folk omkring dig",
+        "Tilpasser sig hurtigt til forandringer"
+      ],
+      "growth": [
+        "Kan undgå konflikter for at bevare freden",
+        "Kan kæmpe med langsigtet planlægning",
+        "Kan give for meget af din tid til andre"
+      ],
+      "work": "Du klarer dig bedst i et menneskevendt, aktivt arbejde, hvor du ser resultater med det samme.",
+      "relationships": "Du er kærlig og nærværende - du får almindelige dage til at føles godt.",
+      "tips": [
+        "Gem eller planlæg en ting, du rent faktisk vil have",
+        "Rejs et lille problem, mens det stadig er lille",
+        "Hold en time om ugen kun for dig selv"
+      ]
+    },
+    "ENFP": {
+      "name": "Idéstarteren",
+      "tagline": "Nysgerrig, varm og fuld af muligheder.",
+      "summary": "Du ser mønstre og potentiale overalt, og du bringer en gnist til mennesker og projekter. Du elsker at starte ting og har brug for hjælp til at afslutte dem.",
+      "strengths": [
+        "Kreativ og konstant nysgerrig",
+        "Varm og hurtig til at komme i kontakt med mennesker",
+        "Ser muligheder andre går glip af"
+      ],
+      "growth": [
+        "Kan starte mere, end du er færdig",
+        "Kan tage tilbageslag personligt",
+        "Kan miste interessen, når nyheden forsvinder"
+      ],
+      "work": "Du blomstrer med variation, mennesker og kreativ problemløsning; rutinen dræner dig hurtigt.",
+      "relationships": "Du ønsker en dyb, ægte forbindelse og er kærlig og opmærksom - lad også plads til dine egne behov.",
+      "tips": [
+        "Hold højst to aktive projekter ad gangen",
+        "Afslut én lille ting, før du starter den næste",
+        "Bloker 20 minutter om ugen for at gennemgå, hvad der betyder noget"
+      ]
+    },
+    "ENTP": {
+      "name": "Den skarpe debattør",
+      "tagline": "Opfindsom, kvik og elsker en udfordring.",
+      "summary": "Du nyder at teste ideer, diskutere begge sider og finde smartere måder at gøre tingene på. Du opdager problemer hurtigt og nyder tankespillet.",
+      "strengths": [
+        "Hurtig, original tænker",
+        "Selvsikker i debatter og brainstorming",
+        "God til at spotte fejl i planer"
+      ],
+      "growth": [
+        "Kan argumentere for at vinde",
+        "Kan droppe projekter, når de får rutine",
+        "Kan virke ufølsom"
+      ],
+      "work": "Du trives, hvor der er udfordring, forandring og plads til at eksperimentere.",
+      "relationships": "Du viser engagement gennem diskussion; du har brug for folk, der kan trække sig tilbage og grine af det.",
+      "tips": [
+        "Spørg 'er det nyttigt nu?' før du kommer med en kritik",
+        "Tag én idé helt igennem til slut",
+        "Tjek, hvordan din tone lander hos mere stille mennesker"
+      ]
+    },
+    "ESTJ": {
+      "name": "Take-Charge Manager",
+      "tagline": "Organiserer, leder og får tingene gjort.",
+      "summary": "Du kan lide klare mål, klare roller og beslutninger, der bringer tingene fremad. Du er pålidelig og ikke bange for at lede, når andre tøver.",
+      "strengths": [
+        "Organiseret og beslutsom",
+        "Stærk ansvarsfølelse",
+        "God til at sætte standarder og opfylde dem"
+      ],
+      "growth": [
+        "Kan være ufleksibel omkring 'den rigtige måde'",
+        "Kan glemme at spørge, hvordan folk har det med ændringer",
+        "Kan tage for meget kontrol"
+      ],
+      "work": "Du klarer dig bedst, hvor der er klare mål, autoritet og målbare resultater.",
+      "relationships": "Du viser omsorg ved at møde op og ordne tingene; nogle gange ønsker folk at lytte, ikke løsninger.",
+      "tips": [
+        "Spørg efter et alternativ, før du beslutter dig",
+        "Lyt efter følelser såvel som fakta i en uenighed",
+        "Uddeleger én opgave fuldt ud, og modstå at kontrollere hver detalje"
+      ]
+    },
+    "ESFJ": {
+      "name": "Den varme vært",
+      "tagline": "Omsorgsfuld, omgængelig og pålidelig.",
+      "summary": "Du er indstillet på andre mennesker, du nyder at være nyttig, og du kan lide planer, der holder alle glade. Du værdsætter tilhørsforhold og harmoni.",
+      "strengths": [
+        "Varm, imødekommende og let at stole på",
+        "Organiseret og pålidelig",
+        "God til at bringe mennesker sammen"
+      ],
+      "growth": [
+        "Kan være ligeglad med, hvad andre tænker",
+        "Kan undgå konflikt, indtil det gør ondt",
+        "Kan forpligte sig til at hjælpe andre"
+      ],
+      "work": "Du klarer dig godt i mennesker-vendte, organiserede miljøer, hvor din omsorg værdsættes.",
+      "relationships": "Du er generøs og opmærksom, og ofte den, der holder kontakten til alle.",
+      "tips": [
+        "Sig nej til én anmodning om ugen for at beskytte din tid",
+        "Spørg, hvad du vil, før du spørger, hvad andre vil tænke",
+        "Lad nogen hjælpe dig til en forandring"
+      ]
+    },
+    "ENFJ": {
+      "name": "Den opmuntrende guide",
+      "tagline": "Varm, dreven og menneskecentreret.",
+      "summary": "Du lægger mærke til folks potentiale og træder naturligt op for at vejlede og opmuntre dem. I holder af harmoni og at gøre noget meningsfuldt sammen.",
+      "strengths": [
+        "Empatisk og inspirerende",
+        "Naturlig tilrettelægger af mennesker og planer",
+        "God til at give feedback, der hjælper"
+      ],
+      "growth": [
+        "Kan påtage sig andres problemer som dine egne",
+        "Kan blive såret af kritik eller konflikt",
+        "Kan undgå beslutninger, der skuffer folk"
+      ],
+      "work": "Du trives, hvor du vokser mennesker og flytter et team mod noget meningsfuldt.",
+      "relationships": "Du giver generøst og ønsker dyb loyalitet; lad andre også dukke op for dig.",
+      "tips": [
+        "Tjek din egen energi, før du fikser en andens",
+        "Sig det svære venligt i stedet for at udsætte det",
+        "Tag imod hjælp uden at føle, at du skylder noget tilbage"
+      ]
+    },
+    "ENTJ": {
+      "name": "Den afgørende leder",
+      "tagline": "Fed, strategisk og målrettet.",
+      "summary": "Du ser, hvad der skal ske og kan lide at få andre til at flytte med dig. Du er sikker på beslutninger og utålmodig med spildtid.",
+      "strengths": [
+        "Strategisk og afgørende",
+        "Selvsikker under pres",
+        "God til at omsætte planer til resultater"
+      ],
+      "growth": [
+        "Kan virke dominerende",
+        "Kan overse følelser og udbrændthed - dine og andres",
+        "Kan være utålmodig med langsommere processer"
+      ],
+      "work": "Du gør det bedst, hvor du kan lede, sætter ambitiøse mål og bliver målt på resultater.",
+      "relationships": "Du viser omsorg ved at tage ansvar og løse ting; give plads til samtaler, der ikke handler om resultater.",
+      "tips": [
+        "Spørg 'hvad mangler jeg?' før du skubber din plan",
+        "Planlæg nedetid, du vil ikke annullere",
+        "Giv feedback fokuseret på personens vækst, ikke deres fejl"
+      ]
+    }
+  }
+}

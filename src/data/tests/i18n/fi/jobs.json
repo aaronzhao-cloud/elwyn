@@ -1,0 +1,142 @@
+{
+  "riasecLabels": {
+    "R": "Realistinen – käytännönläheinen, työkalut, asiat",
+    "I": "Tutkiva – analyysi, ideat, ongelmanratkaisu",
+    "A": "Taiteellinen - luovuus, suunnittelu, ilmaisu",
+    "S": "Sosiaalinen – auttaminen, opettaminen, ihmiset",
+    "E": "Yrittäjyys – johtaminen, suostuttelu, myynti",
+    "C": "Perinteinen – tilaus, tiedot, prosessi"
+  },
+  "roles": {
+    "backend-developer": {
+      "title": "Taustakehittäjä",
+      "work": "Rakentaa sovellusliittymiä, palveluita ja tietomalleja, jotka tehostavat tuotteita.",
+      "watchOut": "Pitkät vianetsintäistunnot yksin – vakaa keskittyminen ja kärsivällisyys yksityiskohtien suhteen."
+    },
+    "frontend-developer": {
+      "title": "Käyttöliittymän kehittäjä",
+      "work": "Muuttaa mallit nopeiksi, helppokäyttöisiksi käyttöliittymiksi, joita ihmiset käyttävät päivittäin.",
+      "watchOut": "Toistuva kontekstin vaihto suunnittelun, koodin ja palautteen välillä."
+    },
+    "data-analyst": {
+      "title": "Data-analyytikko",
+      "work": "Muuntaa raakaluvut selkeiksi vastauksiksi ja hallintapaneeleiksi päätöksiä varten.",
+      "watchOut": "Paljon tietojen puhdistamista ja sidosryhmien kysymyksiä – tarkkuus on tärkeää."
+    },
+    "data-scientist": {
+      "title": "Tietotieteilijä / ML-insinööri",
+      "work": "Rakentaa malleja ja kokeiluja ennustaakseen, luokitellakseen ja selittääkseen.",
+      "watchOut": "Epävarmat tulokset ja paljon matematiikkaa – tarvitaan mukavuutta ja epäselvyyttä."
+    },
+    "devops-engineer": {
+      "title": "DevOps / SRE-insinööri",
+      "work": "Pitää järjestelmät luotettavina automaation, valvonnan ja tapausten korjausten avulla.",
+      "watchOut": "Päivystyspaine ja nopea reagointi tapauksiin."
+    },
+    "qa-engineer": {
+      "title": "QA / testausinsinööri",
+      "work": "Löytää, mikä katkeaa ennen kuin käyttäjät tekevät, ja pitää laadun ennustettavana.",
+      "watchOut": "Toistuvat tarkastukset – kärsivällisyys ja järjestelmälliset tavat ovat tärkeitä."
+    },
+    "product-manager": {
+      "title": "Tuotepäällikkö",
+      "work": "Päättää, mitä rakentaa seuraavaksi ja yhdistää suunnittelun, tekniikan ja liiketoiminnan.",
+      "watchOut": "Jatkuvat tapaamiset ja kilpailevat prioriteetit – tarvitset paksun ihon."
+    },
+    "ux-designer": {
+      "title": "UX / UI-suunnittelija",
+      "work": "Tutkii käyttäjien tarpeita ja suunnittelee sujuvalta tuntuvia virtauksia ja käyttöliittymiä.",
+      "watchOut": "Subjektiiviset palautekierrokset – sinun on puolustettava ja tarkistettava ideoita."
+    },
+    "tech-support": {
+      "title": "Tekninen tuki / Asiakasmenestysinsinööri",
+      "work": "Auttaa asiakkaita ratkaisemaan teknisiä ongelmia ja saamaan lisäarvoa tuotteesta.",
+      "watchOut": "Toistuvat liput ja tunnepitoiset keskustelut – kärsivällisyys on avainasemassa."
+    },
+    "security-engineer": {
+      "title": "Turvainsinööri",
+      "work": "Etsii ja sulkee heikkoudet ennen hyökkääjää.",
+      "watchOut": "On pysyttävä ajan tasalla – yksityiskohtiin huomioimisesta ei voida neuvotella."
+    },
+    "engineering-manager": {
+      "title": "Insinööripäällikkö",
+      "work": "Kasvata insinööritiimiä ja pitää toimituksen terveenä.",
+      "watchOut": "Vähemmän aikaa koodin kirjoittamiseen – paljon ihmisongelmia."
+    },
+    "marketing-manager": {
+      "title": "Markkinointipäällikkö",
+      "work": "Suunnittelee kampanjoita ja viestejä, jotka tavoittavat ja vakuuttavat oikean yleisön.",
+      "watchOut": "Jatkuva painostus lyödä numeroita – joustavuus ja suvaitsevaisuus monitulkintaisuuden suhteen ovat tärkeitä."
+    },
+    "sales-manager": {
+      "title": "Asiakaspäällikkö / myyntipäällikkö",
+      "work": "Rakentaa suhteita asiakkaisiin ja tekee sopimuksia, jotka täyttävät tulotavoitteet.",
+      "watchOut": "Hylkääminen kuuluu jokaiseen viikkoon – tarvitset paksun ihon ja tasaisen seurannan."
+    },
+    "accountant": {
+      "title": "Kirjanpitäjä",
+      "work": "Pitää talouskirjanpidon täsmällisenä ja valmistelee raportteja ja veroilmoituksia.",
+      "watchOut": "Toistuva yksityiskohtatyö ja kovat määräajat – lipsahdus maksaa aikaa korjata."
+    },
+    "financial-analyst": {
+      "title": "Talousanalyytikko",
+      "work": "Rakentaa malleja ja analyyseja budjettien ja investointipäätösten ohjaamiseksi.",
+      "watchOut": "Korkeat panokset jokaisessa numerossa – virheet näkyvät ja määräajat ovat tiukat."
+    },
+    "teacher": {
+      "title": "Opettaja",
+      "work": "Suunnittelee oppitunteja ja auttaa oppilaita ymmärtämään, harjoittelemaan ja kasvamaan.",
+      "watchOut": "Tunnetyö on jatkuvaa – kärsivällisyys ja selkeät rajat pitävät sinut liikkeellä."
+    },
+    "nurse": {
+      "title": "Rekisteröity sairaanhoitaja",
+      "work": "Hoitaa potilaita, seuraa heidän tilaansa ja koordinoi lääkäreiden kanssa.",
+      "watchOut": "Pitkät työvuorot ja suuri stressi – fyysinen kestävyys ja emotionaalinen rauhallisuus ovat tärkeitä."
+    },
+    "doctor": {
+      "title": "Lääkäri",
+      "work": "Diagnosoi tilat ja päättää hoidosta potilaiden ja kollegoiden kanssa.",
+      "watchOut": "Vuosien opiskelu ja elämästä tai kuolemasta tehdyt päätökset – jatkuva keskittyminen ja vastuu."
+    },
+    "lawyer": {
+      "title": "Lakimies",
+      "work": "Tutkii sääntöjä, rakentaa argumentteja ja edustaa asiakkaita riita-asioissa.",
+      "watchOut": "Pitkät työpäivät ja kilpaileva työ – tarkkuus ja joustavuus ovat tärkeitä."
+    },
+    "graphic-designer": {
+      "title": "Graafinen suunnittelija",
+      "work": "Luo visuaalia, ulkoasua ja brändejä, jotka välittävät viestin.",
+      "watchOut": "Asiakaspalaute voi tarkoittaa monia muutoksia – tarvitset paksun ihon ja selkeät alushousut."
+    },
+    "mechanical-engineer": {
+      "title": "koneinsinööri",
+      "work": "Suunnittelee, testaa ja parantaa koneita, tuotteita ja valmistusprosesseja.",
+      "watchOut": "Suunnitelmien on selviydyttävä todellisesta testauksesta – kärsivällisyyttä iteroinnin ja yksityiskohtien suhteen."
+    },
+    "civil-engineer": {
+      "title": "Rakennusinsinööri",
+      "work": "Suunnittelee ja valvoo teiden, siltojen ja rakennusten rakentamista.",
+      "watchOut": "Sekä turvallisuus että budjetit riippuvat tarkastuksistasi – kurinalaisuus ja paikallaolo ovat tärkeitä."
+    },
+    "social-worker": {
+      "title": "Sosiaalityöntekijä",
+      "work": "Tukee vaikeuksissa olevia ihmisiä ja yhdistää heidät palveluihin.",
+      "watchOut": "Raskaat emotionaaliset tapaukset – rajat ja itsehoito eivät ole valinnaisia."
+    },
+    "operations-manager": {
+      "title": "Toimintapäällikkö",
+      "work": "Pitää päivittäiset prosessit sujuvana ja tiimit koordinoituina.",
+      "watchOut": "Jatkuva palontorjunta moniin yksityiskohtiin – tarvitset rauhallisuutta ja priorisointia."
+    },
+    "research-scientist": {
+      "title": "Tutkija",
+      "work": "Suunnittelee tutkimuksia, suorittaa kokeita ja julkaisee todisteet.",
+      "watchOut": "Rahoitus ja pitkät aikajanat – sinnikkyys epäonnistumisen läpi on osa työtä."
+    },
+    "hr-specialist": {
+      "title": "HR / Henkilöstöasiantuntija",
+      "work": "Rekrytoi, tukee ja kehittää ihmisiä sekä hoitaa työpaikkapolitiikkaa.",
+      "watchOut": "Työntekijöiden tarpeiden ja yrityksen sääntöjen tasapainottaminen – oikeudenmukaisuus ja luottamuksellisuus ovat tärkeitä."
+    }
+  }
+}

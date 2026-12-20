@@ -1,0 +1,264 @@
+{
+  "slug": "communication-style",
+  "order": 5,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 4,
+  "perDim": {
+    "direct": 6,
+    "energetic": 6,
+    "supportive": 6,
+    "analytical": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Viestintätyylitesti",
+  "navTitle": "Viestintätyyli",
+  "tagline": "Katso, miten kohtaat työssä ja kotona",
+  "metaDescription": "Ilmainen 24 kysymyksen viestintätyylitesti. Selvitä, oletko suora, energinen, kannustava vai analyyttinen, ja avaa sitten koko opas hintaan 9,90 dollaria.",
+  "resultLabel": "Kommunikointityylisi",
+  "resultMeta": "Yksi neljästä tyylistä",
+  "barsTitle": "Neljä tyyliäsi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas viestintäasetuksista. Ihmiset mukautuvat kontekstiin, joten pidä tyyliäsi oletuksena, älä etikettinä.",
+  "locked": [
+    "Täysi tyyliprofiilisi: vahvuudet ja kuolleet kulmat",
+    "Miten muut tyylit kokevat sinut työssäsi",
+    "Kuinka käsitellä ristiriitoja kunkin tyylin kanssa",
+    "Mitä tarvitset kumppanilta tai joukkuetoverilta, jolla on erilainen tyyli",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Jokaisella on oletustapa puhua, kuunnella ja käsitellä erimielisyyksiä. Tämä 24 kysymyksen testi osoittaa, oletko suora, energinen, kannustava vai analyyttinen – ja mitä se tarkoittaa kokouksissa, kotona ja konflikteissa.",
+    "Saat ensisijaisen tyylisi ilmaiseksi. Avaa koko opas hintaan 9,90 dollaria, niin näet, miten muut kokevat sinut, kuinka puhua eri tyyleillä ja käytännön skriptejä vaikeisiin keskusteluihin."
+  ],
+  "highlights": [
+    "Suora – tulokset ensin, nopeat päätökset, lyhyet lauseet",
+    "Energinen – innostus, tarinoita, ideoita ja ihmisten energiaa",
+    "Tukeva – kuuntelu, harmonia, kärsivällisyys ja hoito",
+    "Analyyttinen – tosiasiat, yksityiskohdat, todisteet ja huolellinen pohdiskelu"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä DISC-testi?",
+      "a": "Ei. Tämä on itsenäinen nelityylinen viestintätesti, jossa on omat kysymyksemme. Se ei ole sidoksissa mihinkään tavaramerkkiarviointiin."
+    },
+    {
+      "q": "Onko tämä testi vain töihin?",
+      "a": "Ei. Se on hyödyllinen ryhmille ja esimiehille, mutta sama tyyli näkyy ystävyyssuhteissa ja ihmissuhteissa. Raportti kattaa molemmat."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: ensisijainen viestintätyylisi ja neljä pistemäärääsi. Maksullinen (9,90 dollaria, kerta): täydellinen opas, jossa on kuolleet kulmat, ristiriitakomentosarjat ja tyyliin sopivat vinkit."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "direct",
+      "name": "Suora"
+    },
+    {
+      "key": "energetic",
+      "name": "Energinen"
+    },
+    {
+      "key": "supportive",
+      "name": "Tukeva"
+    },
+    {
+      "key": "analytical",
+      "name": "Analyyttinen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "text": "Menen keskusteluissa suoraan asiaan."
+    },
+    {
+      "id": "d2",
+      "text": "Välitän enemmän päätöksestä kuin siitä, että kaikki tuntevat olonsa mukavaksi."
+    },
+    {
+      "id": "d3",
+      "text": "Kokouksissa vaadin selkeää lopputulosta ja seuraavia askeleita."
+    },
+    {
+      "id": "d4",
+      "text": "Voin kuulostaa tylsältä, vaikka en tarkoitakaan."
+    },
+    {
+      "id": "d5",
+      "text": "Teen mieluummin nopean päätöksen kuin odotan lisätietoja."
+    },
+    {
+      "id": "d6",
+      "text": "Haluan olla se, joka määrää suunnan."
+    },
+    {
+      "id": "e1",
+      "text": "Tuon keskusteluihin energiaa ja innostusta."
+    },
+    {
+      "id": "e2",
+      "text": "Ajattelen ääneen ja innostun, kun ideat lentävät."
+    },
+    {
+      "id": "e3",
+      "text": "Nautin tarinoiden kertomisesta ja ihmisten nauramisesta."
+    },
+    {
+      "id": "e4",
+      "text": "Pidän enemmän isoista, nopeatempoisista keskusteluista kuin yksityiskohtaisista."
+    },
+    {
+      "id": "e5",
+      "text": "Usein ansaitsen ihmisiä innostuneesti."
+    },
+    {
+      "id": "e6",
+      "text": "Olen kyllästynyt keskusteluihin, jotka pysyvät liian vakavina pitkään."
+    },
+    {
+      "id": "s1",
+      "text": "Kuuntelen enemmän kuin puhun keskustelussa."
+    },
+    {
+      "id": "s2",
+      "text": "Huomaan, kun joku ryhmässä on järkyttynyt ennen kuin muut."
+    },
+    {
+      "id": "s3",
+      "text": "Yritän välttää konflikteja ja etsiä kompromissia."
+    },
+    {
+      "id": "s4",
+      "text": "Kysyn, miltä ihmisistä tuntuu, ennen kuin siirryn seuraavaan aiheeseen."
+    },
+    {
+      "id": "s5",
+      "text": "Ihmiset tulevat luokseni, kun he tarvitsevat ilmaa."
+    },
+    {
+      "id": "s6",
+      "text": "Pidän parempana tasaista, rauhallista tahtia keskusteluissa."
+    },
+    {
+      "id": "a1",
+      "text": "Kysyn faktoja ja tietoja ennen mielipiteen muodostamista."
+    },
+    {
+      "id": "a2",
+      "text": "Tykkään miettiä asioita ennen kuin vastaan."
+    },
+    {
+      "id": "a3",
+      "text": "Huomaan virheitä ja epäjohdonmukaisuuksia siinä, mitä ihmiset sanovat."
+    },
+    {
+      "id": "a4",
+      "text": "Pidän parempana kirjallista, yksityiskohtaista viestintää kuin nopeaa keskustelua."
+    },
+    {
+      "id": "a5",
+      "text": "Haluan nähdä todisteet ennen kuin olen vakuuttunut."
+    },
+    {
+      "id": "a6",
+      "text": "Pidän tunteet poissa päätöksistä aina kun voin."
+    }
+  ],
+  "profiles": {
+    "direct": {
+      "name": "Suora",
+      "tagline": "Tulokset ensin. Sano mitä tarkoitat, tarkoita mitä sanot.",
+      "summary": "Arvostat selkeyttä ja vauhtia. Pääset asiaan, vaadit päätöksiä ja pidät parempana suoraa vastausta kuin pitkää tarinaa.",
+      "strengths": [
+        "Selkeä ja päättäväinen paineen alla",
+        "Hyvä leikkaamaan epämääräisen puheen",
+        "Ihmiset tietävät, missä ovat kanssasi"
+      ],
+      "growth": [
+        "Nopeutesi voi tuntua paineelta hitaampiin tyyleihin",
+        "Voit ohittaa \"miksi\"-kohdan ja menettää sisäänoston",
+        "Tylsyys voi osua kovemmin kuin aiot"
+      ],
+      "work": "Olet parhaimmillasi, kun on tehtävä päätöksiä ja jonkun on vietävä asioita eteenpäin. Anna ihmisille ensin otsikko ja sitten yksityiskohdat.",
+      "relationships": "Osoitat huolenpitoa korjaamalla asioita ja ottamalla vastuun. Pysähdy kysyäksesi, miltä toisesta tuntuu, ennen kuin tarjoat ratkaisun.",
+      "tips": [
+        "Johda otsikolla ja kysy sitten \"mitä mieltä olet?\"",
+        "Lisää yksirivinen \"miksi\" pyyntöihisi",
+        "Jännittyneessä puheessa sano ensin mitä ymmärrät ja sitten pointtisi"
+      ]
+    },
+    "energetic": {
+      "name": "Energinen",
+      "tagline": "Ideoita, tarinoita ja ihmisiä. Nostat huoneen.",
+      "summary": "Ajattelet ääneen, tartutat ihmisiä innostuksellasi ja yhdistät nopeasti. Suuri kuva ja monimuotoisuus pitävät sinut mukana; kuivat yksityiskohdat vievät sinut.",
+      "strengths": [
+        "Vakuuttava ja helppo puhua",
+        "Tuo energiaa ja optimismia joukkueisiin",
+        "Loistava aivoriihissä ja verkostoitumisessa"
+      ],
+      "growth": [
+        "Voit hypätä eteenpäin ennen kuin tarkistat tiedot",
+        "Pitkään kirjoitetut viestit voivat jäädä vastaamatta",
+        "Voit luvata liikaa tällä hetkellä"
+      ],
+      "work": "Loistat kentillä, aloituksissa ja saa ihmiset liikkeelle. Jatka suuria keskusteluja lyhyellä kirjallisella yhteenvedolla, jotta mikään ei katoa.",
+      "relationships": "Tuot hauskaa ja hellyyttä. Jätä tilaa myös hiljaisemmille keskusteluille – kaikki ei tarvitse lyöntiviivaa.",
+      "tips": [
+        "Lopeta jokainen pitch yhden rivin seuraavalla askeleella",
+        "Kirjoita muistiin tällä hetkellä antamasi lupaukset",
+        "Pyydä yksityiskohtaisesti ajattelevaa henkilöä tarkistamaan suunnitelmasi"
+      ]
+    },
+    "supportive": {
+      "name": "Tukeva",
+      "tagline": "Kuuntele ensin ja pidä tiimi koossa.",
+      "summary": "Huomaat ihmisten tunteen, kuuntelet syvästi ja pidät mieluummin tasaisista, kunnioittavista keskusteluista. Harmonialla on sinulle väliä, samoin kuin läsnäololla, kun sillä on merkitystä.",
+      "strengths": [
+        "Empaattinen kuuntelija luottaa",
+        "Potilas erilaisilla näkökulmilla",
+        "Rauhallinen läsnäolo jännittyneessä huoneessa"
+      ],
+      "growth": [
+        "Voit pidätellä omaa mielipidettäsi rauhan säilyttämiseksi",
+        "Suuret muutokset voivat tuntua ylivoimaisilta",
+        "Konfliktien välttäminen antaa ongelmien kasvaa"
+      ],
+      "work": "Olet tiimin liima: perehtyminen, asiakaspalvelu, kuuntelu ja konfliktien tasoitus. Sano näkemyksesi aikaisin kokouksissa sen sijaan, että odotat, että sinulta kysytään.",
+      "relationships": "Olet lämmin ja uskollinen. Muista, että myös tarpeesi ovat tärkeitä – ei sanominen on osa parisuhteesta huolehtimista.",
+      "tips": [
+        "Kerro mielipiteesi tapaamisen viiden ensimmäisen minuutin aikana",
+        "Pyydä lyhyt tauko ennen suuria päätöksiä",
+        "Kokeile yhtä suoraa, ystävällistä \"ei\" tällä viikolla"
+      ]
+    },
+    "analytical": {
+      "name": "Analyyttinen",
+      "tagline": "Faktaa, logiikkaa ja huolellista ajattelua.",
+      "summary": "Haluat todisteet ennen kuin sitoudut. Huomaat puutteita, joita muut kaipaavat, kysyt hyviä kysymyksiä ja mieluummin ajattelet aikaa ennen vastaamista.",
+      "strengths": [
+        "Varovainen ja tarkka",
+        "Kysymyksiä, jotka parantavat päätöksiä",
+        "Rauhallinen ja objektiivinen, kun muut reagoivat"
+      ],
+      "growth": [
+        "Saatat olla skeptinen tai etäinen",
+        "Analyysi voi viivyttää toimintaa",
+        "Ihmiset voivat jakaa ideoita vähemmän, jos he odottavat kritiikkiä"
+      ],
+      "work": "Pärjäät parhaiten siellä, missä laatu ja tarkkuus ratkaisevat. Jaa ajatuksesi varhaisessa vaiheessa karkeassa muodossa, jotta muut eivät pidä hiljaisuutta eri mieltä.",
+      "relationships": "Osoitat huolenpitoa olemalla luotettava ja huomaavainen. Tarjoa myös lämpöä – joskus ihmiset tarvitsevat \"kuulen sinut\" ennen ratkaisua.",
+      "tips": [
+        "Jaa perusteluluonnos, ei vain lopullinen tuomio",
+        "Kysy \"Onko meillä nyt tarpeeksi päätettävää?\"",
+        "Aloita palaute siitä, mikä on hyvää, ennen kuin se puuttuu"
+      ]
+    }
+  }
+}

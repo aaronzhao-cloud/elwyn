@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kiểm tra tính cách tiền bạc",
+  "navTitle": "Tính cách tiền bạc",
+  "tagline": "Hiểu cách bạn thực sự đưa ra quyết định chi tiêu",
+  "metaDescription": "Bài kiểm tra tính cách tiền bạc gồm 20 câu hỏi miễn phí. Tìm hiểu xem bạn là người tiết kiệm, người chi tiêu, người lập kế hoạch hay người cho đi, sau đó mở khóa hướng dẫn thói quen kiếm tiền đầy đủ của bạn với giá 5,90 đô la.",
+  "resultLabel": "Tính cách tiền bạc của bạn",
+  "resultMeta": "Một trong bốn thói quen tiền bạc",
+  "barsTitle": "Thói quen bốn tiền của bạn",
+  "disclaimer": "Báo cáo này là một hướng dẫn tự suy ngẫm về thói quen và tính cách tiền bạc. Đây không phải là lời khuyên về tài chính, thuế hay đầu tư. Đối với các quyết định tài chính quan trọng, hãy nói chuyện với một chuyên gia có trình độ.",
+  "locked": [
+    "Tính cách tiền bạc chính của bạn và điều gì thúc đẩy nó",
+    "Những yếu tố kích hoạt chi tiêu mà bạn có nhiều khả năng mắc phải nhất",
+    "Một thói quen đơn giản phù hợp với phong cách của bạn (không phải bài giảng về ngân sách)",
+    "Phong cách của bạn thể hiện như thế nào với đối tác hoặc gia đình",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Tại sao một số người cảm thấy khó chịu trừ khi tài khoản tiết kiệm đầy, trong khi những người khác lại vui vẻ chi tiêu cho những người xung quanh? Bài kiểm tra gồm 20 câu hỏi này xem xét bốn thói quen tiền bạc: tiết kiệm thận trọng, chi tiêu tự phát, lập kế hoạch và cho đi.",
+    "Xem miễn phí tính cách tiền chính của bạn. Mở khóa hướng dẫn đầy đủ của bạn với $5,90 để hiểu các yếu tố kích hoạt, thói quen phù hợp với phong cách của bạn và cách thói quen của bạn thể hiện trong các mối quan hệ."
+  ],
+  "highlights": [
+    "Tiết kiệm thận trọng - an toàn, đệm và theo dõi mọi dòng chảy ra",
+    "Người chi tiêu tự phát - tận hưởng ngay bây giờ và mua sắm theo cảm hứng",
+    "Người lập kế hoạch - ngân sách, mục tiêu và biết tiền đi đâu",
+    "Người cho đi hào phóng - đối xử với bạn bè và giúp đỡ những người bạn yêu thương"
+  ],
+  "faq": [
+    {
+      "q": "Điều này có đưa ra lời khuyên đầu tư không?",
+      "a": "Không. Nó chỉ mô tả thói quen tiền bạc và tính cách. Đây không phải là lời khuyên về tài chính, thuế hay đầu tư."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: tính cách kiếm tiền chính của bạn và bốn thanh điểm. Trả phí ($5,90, một lần): hướng dẫn đầy đủ về các yếu tố kích hoạt của bạn, một thói quen phù hợp với phong cách và các mẹo về mối quan hệ của bạn."
+    },
+    {
+      "q": "Các cặp đôi có thể mang nó cùng nhau?",
+      "a": "Có - so sánh tính cách tiền bạc là một trong những cách hữu ích nhất để sử dụng bài kiểm tra này. Lấy nó riêng biệt và so sánh các ghi chú."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Thận trọng tiết kiệm"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Người chi tiêu tự phát"
+    },
+    {
+      "key": "planner",
+      "name": "Người lập kế hoạch"
+    },
+    {
+      "key": "giver",
+      "name": "Người cho đi hào phóng"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Tôi cảm thấy lo lắng khi số tiền tiết kiệm của tôi thấp hơn bình thường."
+    },
+    {
+      "id": "s2",
+      "text": "Tôi muốn có một khoản tiền dự phòng cho những trường hợp khẩn cấp."
+    },
+    {
+      "id": "s3",
+      "text": "Tôi so sánh giá cả cẩn thận trước khi mua thứ gì đó."
+    },
+    {
+      "id": "s4",
+      "text": "Tôi thà tiết kiệm cho tương lai hơn là chi tiêu hiện tại."
+    },
+    {
+      "id": "s5",
+      "text": "Tôi theo dõi chặt chẽ những gì rời khỏi tài khoản ngân hàng của mình mỗi tháng."
+    },
+    {
+      "id": "p1",
+      "text": "Tôi thường mua thứ gì đó một cách bốc đồng chỉ vì cảm thấy nó tốt."
+    },
+    {
+      "id": "p2",
+      "text": "Tôi thích đối xử với bản thân mà không cần lên kế hoạch trước."
+    },
+    {
+      "id": "p3",
+      "text": "Tôi thà chi tiêu cho những trải nghiệm ngay bây giờ hơn là tiết kiệm cho sau này."
+    },
+    {
+      "id": "p4",
+      "text": "Tôi khó có thể cưỡng lại việc giảm giá và ưu đãi có giới hạn."
+    },
+    {
+      "id": "p5",
+      "text": "Đôi khi tôi chi tiêu nhiều hơn mức dự định cho một buổi đi chơi đêm hoặc một chuyến đi."
+    },
+    {
+      "id": "l1",
+      "text": "Tôi biết đại khái tiền của tôi đi đâu mỗi tháng."
+    },
+    {
+      "id": "l2",
+      "text": "Tôi đặt mục tiêu tiết kiệm và theo dõi tiến trình của mình."
+    },
+    {
+      "id": "l3",
+      "text": "Tôi lên kế hoạch mua sắm lớn trước."
+    },
+    {
+      "id": "l4",
+      "text": "Tôi thích có một ngân sách được viết ra."
+    },
+    {
+      "id": "l5",
+      "text": "Tôi xem lại chi tiêu của mình ít nhất mỗi tháng một lần."
+    },
+    {
+      "id": "g1",
+      "text": "Tôi thích trả tiền cho bạn bè hoặc gia đình khi có thể."
+    },
+    {
+      "id": "g2",
+      "text": "Tôi thường tặng những món quà đắt tiền một chút vào dịp này."
+    },
+    {
+      "id": "g3",
+      "text": "Tôi cảm thấy thật khó để không giúp đỡ khi người tôi quan tâm cần tiền."
+    },
+    {
+      "id": "g4",
+      "text": "Tôi cảm thấy vui khi có thể đối xử với những người xung quanh mình."
+    },
+    {
+      "id": "g5",
+      "text": "Đôi khi tôi cho những người tôi biết vay tiền."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Thận trọng tiết kiệm",
+      "tagline": "Bạn ngủ ngon hơn khi lưới an toàn đầy đủ.",
+      "summary": "Bạn cảm thấy khó chịu khi chỗ đệm mỏng và nhẹ nhõm khi số tiền tiết kiệm tăng lên. Bạn kiểm tra giá cả, cân nhắc mua hàng và muốn biết ngày mai sẽ có hàng.",
+      "strengths": [
+        "Kỷ luật với chi tiêu hàng ngày",
+        "Giỏi chuẩn bị cho những điều bất ngờ",
+        "Hiếm khi bị ảnh hưởng bởi việc mua sắm bốc đồng"
+      ],
+      "growth": [
+        "Bạn có thể cảm thấy tội lỗi ngay cả với những món ăn nhỏ",
+        "Sự lo lắng có thể khiến bạn níu kéo quá chặt",
+        "Tiết kiệm mà không được phép hưởng thụ có thể cảm thấy không vui"
+      ],
+      "relationships": "Bạn thể hiện sự quan tâm bằng cách có trách nhiệm. Nói chuyện cởi mở về nỗi lo lắng của bạn để đối tác không coi đó là sự kiểm soát.",
+      "tips": [
+        "Dành ra một khoản chi tiêu nhỏ “không cảm thấy tội lỗi” mỗi tháng",
+        "Viết ra một điều bạn đang tiết kiệm và tại sao",
+        "Kiểm tra bộ đệm của bạn hàng tháng để bạn có thể ngừng kiểm tra hàng ngày"
+      ]
+    },
+    "spontaneous": {
+      "name": "Người chi tiêu tự phát",
+      "tagline": "Bạn tin rằng cuộc sống là để sống - ngay bây giờ.",
+      "summary": "Bạn thích chi tiêu cho những trải nghiệm, chiêu đãi và những người bạn yêu thương. Những lời đề nghị và sự thôi thúc dễ dàng thu hút bạn, và sự hối tiếc đôi khi đến cùng với bản sao kê ngân hàng.",
+      "strengths": [
+        "Hào phóng với những trải nghiệm và thời gian vui vẻ",
+        "Nhanh chóng nói có với các cơ hội",
+        "Bạn tận hưởng cuộc sống hiện tại"
+      ],
+      "growth": [
+        "Số lượt mua ngẫu hứng tăng nhanh hơn bạn mong đợi",
+        "Tương lai-bạn cũng muốn có một cuộc bỏ phiếu",
+        "Cảm xúc có thể thúc đẩy nhiều quyết định hơn bạn nhận thấy"
+      ],
+      "relationships": "Bạn mang lại niềm vui và sự tự phát. Hãy thỏa thuận về một mức độ nhỏ 'không được hỏi' để cả hai bạn đều cảm thấy được tôn trọng.",
+      "tips": [
+        "Đợi 48 giờ trước khi thực hiện bất kỳ giao dịch mua không cần thiết nào với số tiền đã đặt",
+        "Tự động chuyển một khoản tiền nhỏ để tiết kiệm vào ngày lĩnh lương",
+        "Lưu ý những gì bạn đang cảm thấy trước lần mua sắm bốc đồng cuối cùng của bạn"
+      ]
+    },
+    "planner": {
+      "name": "Người lập kế hoạch",
+      "tagline": "Bạn muốn biết mỗi đô la sẽ đi đâu.",
+      "summary": "Bạn đặt mục tiêu, theo dõi chi tiêu và lên kế hoạch mua sắm lớn trước mắt. Bạn cảm thấy bình tĩnh khi những con số rõ ràng - và khó chịu khi mọi thứ mơ hồ.",
+      "strengths": [
+        "Có tổ chức và có mục tiêu",
+        "Tốt ở tư duy dài hạn",
+        "Bình tĩnh trong các quyết định tài chính"
+      ],
+      "growth": [
+        "Bạn có thể tối ưu hóa quá mức những điều nhỏ nhặt",
+        "Những điều ngạc nhiên có thể khiến bạn lo lắng",
+        "Một kế hoạch quá chặt chẽ thì khó có thể bám sát"
+      ],
+      "relationships": "Bạn là một đối tác ổn định. Hãy dành chỗ cho những mục tiêu chung thay vì chỉ có kế hoạch của riêng bạn.",
+      "tips": [
+        "Để lại một dòng 'linh hoạt' nhỏ trong ngân sách của bạn để có những điều bất ngờ",
+        "Xem lại kế hoạch của bạn hàng tháng thay vì hàng ngày",
+        "Chia sẻ một mục tiêu tài chính với người thân của bạn"
+      ]
+    },
+    "giver": {
+      "name": "Người cho đi hào phóng",
+      "tagline": "Bạn cảm thấy tốt nhất khi những người xung quanh bạn được chăm sóc.",
+      "summary": "Bạn thích trả tiền cho người khác, tặng những món quà chu đáo và giúp đỡ bạn bè khi gặp khó khăn. Đôi khi sự hào phóng của bạn đi xa hơn dự định của ví tiền của bạn.",
+      "strengths": [
+        "Hào phóng và chu đáo",
+        "Mọi người cảm thấy được chăm sóc xung quanh bạn",
+        "Bạn coi trọng các mối quan hệ hơn mọi thứ"
+      ],
+      "growth": [
+        "Nói đồng ý với mọi người còn tốn kém hơn cả tiền bạc",
+        "Bạn có thể cho từ số tiền bạn cần",
+        "Bạn xứng đáng nhận được sự tử tế như bạn đã trao đi"
+      ],
+      "relationships": "Bạn là một đối tác ấm áp. Nói về việc cấp ngân sách sớm để sự hào phóng không bao giờ biến thành sự oán giận.",
+      "tips": [
+        "Đặt số tiền quyên góp hàng tháng và duy trì trong đó",
+        "Hãy dành thời gian thay vì tiền bạc khi ngân sách eo hẹp",
+        "Hãy để ai đó đối xử với bạn một lần"
+      ]
+    }
+  }
+}

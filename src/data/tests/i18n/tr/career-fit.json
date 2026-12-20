@@ -1,0 +1,58 @@
+{
+  "slug": "career-fit",
+  "order": 1,
+  "engine": "career",
+  "priceUsd": 9.9,
+  "minutes": 8,
+  "showBars": true,
+  "title": "Kariyer Uyum Testi",
+  "navTitle": "Kariyer Uygunluğu",
+  "tagline": "Size gerçekten uygun olan kariyeri bulun",
+  "metaDescription": "Big Five kişiliği ve RIASEC ilgi alanlarını kullanan 56 soruluk ücretsiz kariyer uyumu testi. En iyi kariyer maçınızı ücretsiz görün; 9,90$ karşılığında tam raporun kilidini açın.",
+  "resultLabel": "En iyi eşleşmeniz",
+  "resultMeta": "Hollanda kodu (ilgi alanları)",
+  "barsTitle": "Puanlarınız",
+  "disclaimer": "Bu rapor, kendi cevaplarınızdan yola çıkarak oluşturulmuş bir öz değerlendirme aracıdır. Bu psikolojik bir teşhis değildir ve maç puanı iş başarısı vaadi değildir.",
+  "locked": [
+    "Tüm ayrıntılarıyla ilk 3 rol eşleşmesi",
+    "Her rol için güçlü yönleriniz ve eksiklikleriniz",
+    "90 günlük eylem planı",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "İşinizi mi değiştirmelisiniz yoksa kalmalısınız mı? Kariyer Uygunluk Testi, Beş Büyük kişilik profilini RIASEC ilgi değerlendirmesiyle birleştirerek hangi tür işlerin gerçekten sevdiğiniz düşünme ve çalışma şeklinize uygun olduğunu gösterir.",
+    "56 kısa soruyu yanıtlarsınız, en iyi kariyer karşılaşmanızı ücretsiz olarak görürsünüz ve en iyi 3 rolünüz, kapatılacak boşluklar ve tek seferlik, abonelik olmadan 9,90 $ karşılığında 90 günlük bir eylem planı içeren tam raporun kilidini açabilirsiniz."
+  ],
+  "highlights": [
+    "Kişilik: kamuya açık IPIP Beş Büyük öğesinden açıklık, vicdanlılık, dışadönüklük, uyumluluk ve duygusal tepkisellik",
+    "İlgi Alanları: Altı RIASEC alanı — Gerçekçi, Araştırmacı, Sanatsal, Sosyal, Girişimci ve Geleneksel",
+    "Teknoloji, sağlık hizmetleri, eğitim, işletme, hukuk ve yaratıcı çalışmalarda 26 rol için puanları eşleştirin",
+    "Hollanda kodu (üç harf) ve üst rolünüz serbest"
+  ],
+  "faq": [
+    {
+      "q": "Bu gerçek bir psikolojik test mi?",
+      "a": "Kamuya açık IPIP Big Five öğelerini ve RIASEC çerçevesinden ilham alan basit bir eşleştirme modelini kullanır. Bu bir kişisel değerlendirme aracıdır, klinik bir değerlendirme ya da iş garantisi değildir."
+    },
+    {
+      "q": "Ne kadar sürer?",
+      "a": "Yaklaşık 8 dakika. Her ekranda bir tane olmak üzere 56 soru ve istediğiniz zaman geri dönebilirsiniz."
+    },
+    {
+      "q": "Her seferinde aynı sorular mı soruluyor?",
+      "a": "Hayır. Her ziyarette yeni bir kişilik ve ilgi alanı öğeleri ortaya çıkar ve sıra karıştırılır, böylece tekrar girdiğinizde test güncel kalır."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: puan çubuklarınız, Hollanda kodunuz ve en iyi kariyer maçınız. Ücretli (bir defalık 9,90 ABD doları): ayrıntılı olarak ilk 3 rol, boşluklar ve 90 günlük plan."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlıdır. Ödeme Creem tarafından gerçekleştirilir."
+    },
+    {
+      "q": "Geri ödeme alabilir miyim?",
+      "a": "Rapor yüklenmezse veya bir şey bozulursa support@elwyn.app ile iletişime geçin, biz de sorunu düzeltelim. Ayrıntılar için Şartlar sayfasına bakın."
+    }
+  ]
+}

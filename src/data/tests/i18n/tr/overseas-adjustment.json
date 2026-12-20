@@ -1,0 +1,271 @@
+{
+  "slug": "overseas-adjustment",
+  "order": 7,
+  "engine": "bands",
+  "priceUsd": 7.9,
+  "minutes": 5,
+  "perDim": {
+    "belonging": 10,
+    "practical": 10,
+    "emotional": 10
+  },
+  "bands": [
+    {
+      "max": 33,
+      "key": "low"
+    },
+    {
+      "max": 66,
+      "key": "moderate"
+    },
+    {
+      "max": 100,
+      "key": "high"
+    }
+  ],
+  "showBars": true,
+  "title": "Yurtdışı Uyum Testi",
+  "navTitle": "Yurtdışı Düzenlemesi",
+  "tagline": "Yurt dışındaki hayata ne kadar iyi uyum sağladığınızı görün",
+  "metaDescription": "Öğrenciler, gurbetçiler ve yeni göçmenler için ücretsiz 30 soruluk yurt dışı uyum testi. Sosyal, pratik ve duygusal uyumunuzu kontrol edin, ardından 7,90 $ karşılığında tavsiyenin kilidini açın.",
+  "resultLabel": "Ayarlama düzeyiniz",
+  "resultMeta": "Aidiyet, günlük güven ve duygusal dengeye dayalı",
+  "barsTitle": "Üç puanınız",
+  "disclaimer": "Bu rapor yurtdışında yaşayan, okuyan veya çalışan insanlar için bir öz değerlendirme rehberidir. Bu bir akıl sağlığı tanısı değildir. Kendinizi sürekli olarak moraliniz bozuk, endişeli veya güvensiz hissediyorsanız, lütfen kalifiye bir profesyonel veya yerel destek servisiyle iletişime geçin.",
+  "locked": [
+    "Yerleştiğiniz yer ve sürtüşmenin olduğu yer",
+    "Üç puanınız yurtdışındaki günlük yaşamınız açısından ne anlama geliyor?",
+    "Arkadaşlar, dil ve günlük özgüven için pratik adımlar",
+    "Ev hasreti ve yalnız haftalarla nasıl başa çıkılır?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Yurt dışında yaşamak aynı zamanda heyecan verici ve yorucudur. Bu 30 soruluk test, alışmanın üç bölümünü inceliyor: buradaki insanlara ne kadar bağlı hissettiğiniz, günlük yaşamda kendinize ne kadar güvendiğiniz ve duygularınızın ne kadar dengeli olduğu.",
+    "Genel ayar seviyenizi ücretsiz alırsınız. İster uluslararası bir öğrenci olun, ister yabancı olun, ister yeni bir göçmen olun, anlaşmazlığın nerede olduğunu ve bu konuda ne yapmanız gerektiğini görmek için 7,90 $ karşılığında tam kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Sosyal aidiyet – arkadaşlar, topluluk ve insanlarla birlikte kendinizi evinizde hissetme",
+    "Gündelik güven — dil, görevler, sistemler ve günlük rutinler",
+    "Duygusal denge – ruh hali, vatan hasreti, başa çıkma ve umut",
+    "'Hala ayaklarınızı bulamıyor'dan 'yerleşik'e kadar genel bir ayarlama seviyesi"
+  ],
+  "faq": [
+    {
+      "q": "Bu test kimin için?",
+      "a": "Uluslararası öğrenciler, iş görevlerinde bulunan kişiler, yeni göçmenler ve son birkaç yılda yeni bir ülkeye taşınan herkes."
+    },
+    {
+      "q": "Yurt dışında yalnız hissetmek normal mi?",
+      "a": "Çok. Çoğu insan yurtdışına taşındıklarında yalnız veya sinir bozucu haftalar geçirir. Düşük puan bir başarısızlık değildir; desteğin veya yeni bir yaklaşımın en çok nerede yardımcı olabileceğini gösterir."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: genel ayar seviyeniz ve üç puan çubuğunuz. Ücretli (bir defalık 7,90 ABD doları): puanlarınızın ne anlama geldiğini, pratik adımları ve başa çıkma ipuçlarını içeren tam kılavuz."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "belonging",
+      "name": "Sosyal aidiyet"
+    },
+    {
+      "key": "practical",
+      "name": "Günlük güven"
+    },
+    {
+      "key": "emotional",
+      "name": "Duygusal denge"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "text": "Yardıma ihtiyacım olursa arayabileceğim en az bir kişi var."
+    },
+    {
+      "id": "b2",
+      "text": "Burada yabancılık çekmeden sosyal toplantılara nasıl katılacağımı biliyorum."
+    },
+    {
+      "id": "b3",
+      "text": "Kendimi şu an bulunduğum şehirde bir topluluğun parçası gibi hissediyorum."
+    },
+    {
+      "id": "b4",
+      "text": "Yerel insanlarla sohbet başlatmayı kolay buluyorum."
+    },
+    {
+      "id": "b5",
+      "text": "Birini kahveye ya da yemeğe davet ederken kendimi rahat hissederim."
+    },
+    {
+      "id": "b6",
+      "text": "İyi haberleri birlikte kutlayabileceğim insanlar var."
+    },
+    {
+      "id": "b7",
+      "text": "Buradaki sosyal ortamlarda kendimi yabancı hissediyorum."
+    },
+    {
+      "id": "b8",
+      "text": "Çoğu zaman kendimi içeriye bakan bir yabancı gibi hissediyorum."
+    },
+    {
+      "id": "b9",
+      "text": "Burada ilgi alanlarımı paylaşan insanlarla nerede tanışacağımı biliyorum."
+    },
+    {
+      "id": "b10",
+      "text": "Buradaki insanların yanında kendim olabiliyorum."
+    },
+    {
+      "id": "p1",
+      "text": "Burada kaybolmadan günlük işleri halledebiliyorum."
+    },
+    {
+      "id": "p2",
+      "text": "Yerel sistemlerin nasıl çalıştığını anlıyorum - ulaşım, bankacılık, sağlık hizmetleri, barınma."
+    },
+    {
+      "id": "p3",
+      "text": "Günlük durumlarda yerel dili kullanma konusunda kendime güveniyorum."
+    },
+    {
+      "id": "p4",
+      "text": "Bir şeyler ters gittiğinde - bir fatura, bir randevu, bir form - kime soracağımı veya nereye gideceğimi biliyorum."
+    },
+    {
+      "id": "p5",
+      "text": "Temel rutinimi burada sıraladım: alışveriş, ulaşım ve ev."
+    },
+    {
+      "id": "p6",
+      "text": "İhtiyacım olan bilgiyi yerel dilde çok fazla stres yaşamadan bulabiliyorum."
+    },
+    {
+      "id": "p7",
+      "text": "Buradaki günlük evrak işleri beni çaresiz hissettiriyor."
+    },
+    {
+      "id": "p8",
+      "text": "Yerel dili konuşmak zorunda olduğum durumlardan kaçınırım."
+    },
+    {
+      "id": "p9",
+      "text": "Buradaki günlük yaşam için hangi mağazaların, hizmetlerin ve uygulamaların en iyi sonucu verdiğini biliyorum."
+    },
+    {
+      "id": "p10",
+      "text": "Burada günlük hayatımın kontrolünün elimde olduğunu hissediyorum."
+    },
+    {
+      "id": "e1",
+      "text": "Buradaki yeni hayatıma yerleştiğimi hissediyorum."
+    },
+    {
+      "id": "e2",
+      "text": "Evimi özlesem bile burada hayatımın tadını çıkarabiliyorum."
+    },
+    {
+      "id": "e3",
+      "text": "Ruh halim çoğunlukla haftadan haftaya sabit kalıyor."
+    },
+    {
+      "id": "e4",
+      "text": "Evimi özlediğimde başa çıkmanın sağlıklı yollarım var."
+    },
+    {
+      "id": "e5",
+      "text": "Burada çoğu zaman kendimi yalnız hissediyorum."
+    },
+    {
+      "id": "e6",
+      "text": "Eski arkadaşlarımı ve ailemi özlemek beni burada bir hayat kurmaktan alıkoyuyor."
+    },
+    {
+      "id": "e7",
+      "text": "Buraya hiçbir zaman gerçekten uyum sağlayamayacağımdan sık sık endişeleniyorum."
+    },
+    {
+      "id": "e8",
+      "text": "İşler zorlaştığında biriyle konuşabilirim."
+    },
+    {
+      "id": "e9",
+      "text": "Çoğu hafta iyi uyuyorum ve dinleniyorum."
+    },
+    {
+      "id": "e10",
+      "text": "Buradaki hayatımdan umutluyum."
+    }
+  ],
+  "profiles": {
+    "high": {
+      "name": "Yerleşik",
+      "tagline": "Burada çoğunlukla işe yarayan bir hayat kurdunuz.",
+      "summary": "Günlük rutininizde kendinizi evinizde hissedersiniz, güvenebileceğiniz insanlara sahipsiniz ve daha zor haftaları, ayağınızı kaybetmeden halledebilirsiniz.",
+      "strengths": [
+        "Güçlü günlük rutinler ve yerel bilgi birikimi",
+        "Güvenebileceğiniz bir destek ağı",
+        "Ev özlemiyle baş etmenin sağlıklı yolları"
+      ],
+      "growth": [
+        "Arkadaşlıklara yatırım yapmaya devam edin; hâlâ bakıma ihtiyaçları var",
+        "Yeniliğin etkisi geçtiğinde 'ikinci düşüşe' dikkat edin",
+        "Sizden daha yeni olanlara yer açın"
+      ],
+      "relationships": "Daha derin yerel dostluklar kurmak için iyi bir yerdesiniz. Davetlere evet demeye devam edin ve ilk hamleyi siz yapın.",
+      "tips": [
+        "Haftada bir sosyal plan planlayın",
+        "Bir yerel geleneği ve diğerini evden koruyun",
+        "Buraya sizden daha yakın zamanda taşınan birini kontrol edin"
+      ]
+    },
+    "moderate": {
+      "name": "Yerleşme",
+      "tagline": "Ayaklarınızı buluyorsunuz; bazı kısımlar kolay geliyor, diğerleri ise hala çaba gerektiriyor.",
+      "summary": "İyi günleriniz ve zor günleriniz var. Buradaki yaşamın bazı kısımları zaten normal gibi gelirken, diğer alanlar (arkadaşlar, dil veya evrak işleri) hala iş gibi geliyor.",
+      "strengths": [
+        "Uyum sağlıyorsunuz ve görünmeye devam ediyorsunuz",
+        "Neyin zor neyin işe yaradığını zaten biliyorsun",
+        "Geldiğinden beri ilerleme kaydettin"
+      ],
+      "growth": [
+        "Yalnız veya sinir bozucu haftalar normaldir; başarısız olduğunuzun kanıtı değildir",
+        "Sizi en çok tüketen alanı hedefleyin",
+        "Ulaşmaya hazır olduğunuzu hissedene kadar beklemeyin"
+      ],
+      "relationships": "Zaten küçük bir çevreniz olabilir. Ortak ilgi alanlarına sahip insanlarla tanışmak için bu ay düşük stresli bir aktiviteyi (bir ders, bir hobi grubu, bir gönüllülük vardiyası) deneyin.",
+      "tips": [
+        "Üç puanınızdan en düşük olanı seçin ve bu hafta küçük bir eyleme geçin",
+        "Takvimde sabırsızlıkla beklediğiniz bir şeyin rezervasyonunu yapın",
+        "Evdeki bir kişiye gerçekte nasıl olduğunuzu söyleyin"
+      ]
+    },
+    "low": {
+      "name": "Hala Ayaklarını Buluyorsun",
+      "tagline": "Burada hayat şu anda zor geliyor ve bu durum insanların kabul ettiğinden daha yaygın.",
+      "summary": "Günlük görevler, arkadaş edinmek veya ruh haliniz şu anda bir mücadele gibi gelebilir. Pek çok kişi yurtdışına taşındıktan sonra bu aşamaya geldi; bu, yanlış hamle yaptığınız anlamına gelmez.",
+      "strengths": [
+        "İşlerin nasıl gittiği konusunda dürüstsün",
+        "Aynı anda çok şey taşıyorsun ve hala gidiyorsun",
+        "Küçük değişiklikler düşündüğünüzden daha büyük bir fark yaratabilir"
+      ],
+      "growth": [
+        "İzolasyon her şeyin daha kötü hissettirmesine neden olur; bağlantı ilk önceliktir",
+        "Büyük sorunları her seferinde küçük bir adıma bölün",
+        "Yalnızca işler kötüye gittiğinde değil, profesyonel veya toplumsal desteği erkenden düşünün"
+      ],
+      "relationships": "Bir kişiyle başlayın: bir sınıf arkadaşınız, bir meslektaşınız, bir komşunuz veya kendi ülkenizdeki çevrimiçi bir topluluk. Başlamak için haftada bir konuşma yeterlidir.",
+      "tips": [
+        "Mümkün olan en küçük adımı seçin: bir mesaj, bir yürüyüş, bir randevu",
+        "Öğrenci hizmetlerinden, topluluk merkezinden veya yerel yardım hattından yardım isteyin",
+        "Sürekli olarak kendinizi kötü veya güvensiz hissediyorsanız bir doktora veya ruh sağlığı uzmanına başvurun."
+      ]
+    }
+  }
+}

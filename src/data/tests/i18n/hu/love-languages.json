@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Szerelmi nyelv teszt",
+  "navTitle": "Szerelem Nyelvek",
+  "tagline": "Fedezze fel, hogyan érzi magát leginkább szeretettnek és törődésnek",
+  "metaDescription": "Ingyenes 30 kérdésből álló szerelmi nyelvi teszt pároknak és társkeresőknek. Találja meg a legjobb módja annak, hogyan érezheti magát szeretetben, majd tárja fel a teljes kapcsolati útmutatót 9,90 dollárért.",
+  "resultLabel": "A legjobb módja annak, hogy szeretve érezze magát",
+  "resultMeta": "A hat szerelmi preferencia egyike",
+  "barsTitle": "Az Ön hat preferenciája",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a szoros kapcsolatokban fennálló preferenciáinak megértéséhez. Ez nem diagnózis vagy párkapcsolati ítélet.",
+  "locked": [
+    "Az Ön elsődleges és másodlagos szerelmi preferenciái",
+    "Mitől érzed magad, hogy szeretsz – és ami csendesen kimerít",
+    "Hogyan kérheti azt, amire szüksége van anélkül, hogy igényesnek tűnne",
+    "Mit adjunk egy más stílusú partnernek",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Az emberek különböző módon érzik magukat szeretve: van akinek szavakra van szüksége, van akinek időre van szüksége, van akinek segítségre van szüksége a mosogatásban. Ez a 30 kérdésből álló teszt hat preferenciát mér – a bátorító szavaktól és az összpontosított időtől az átgondolt ajándékokig, a gyakorlati segítségig, a meleg közelségig és a közös növekedésig.",
+    "Tekintse meg elsődleges szerelmi stílusát ingyenesen. Nyissa meg a teljes útmutatót 9,90 USD-ért, hogy megértse másodlagos stílusát, azt, ami kimerít, és hogyan kérje el, amire szüksége van – akár randevúz, akár házas."
+  ],
+  "highlights": [
+    "Bátorító szavak – bókok, elismerés és őszinte dicséret",
+    "Összpontosított idő – osztatlan figyelem telefon nélkül",
+    "Átgondolt jelzők – apró ajándékok, amelyek megmutatják, hogy valaki emlékszik",
+    "Gyakorlati segítség – valaki megkönnyíti a napodat",
+    "Meleg közelség – ölelés, kézben tartás, testi kényelem",
+    "Közös növekedés – egy partner, aki támogatja céljait és növekedését"
+  ],
+  "faq": [
+    {
+      "q": "Ez az 5 szerelemnyelv?",
+      "a": "Nem. Ez egy független teszt hat preferenciaterülettel és saját kérdéseinkkel. Nem kapcsolódik semmilyen könyvhöz vagy védjegyes értékeléshez."
+    },
+    {
+      "q": "A párok együtt bírják?",
+      "a": "Igen – ez az egyik legjobb módja a használatának. Vedd külön-külön, majd hasonlítsd össze legjobb stílusaidat, és beszélgess arról, hogy melyikőtöknek melyikre van szüksége több."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a legjobb szerelmi stílusod és a hat pontszámod. Fizetős (9,90 USD, egyszer): a teljes útmutató a másodlagos stílusoddal, azzal, hogy mi zúdít le, hogyan kérd le igényeid és kompatibilitási tippeket."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Bátorító szavak"
+    },
+    {
+      "key": "time",
+      "name": "Fókuszált idő"
+    },
+    {
+      "key": "tokens",
+      "name": "Átgondolt jelzők"
+    },
+    {
+      "key": "help",
+      "name": "Gyakorlati segítség"
+    },
+    {
+      "key": "closeness",
+      "name": "Meleg közelség"
+    },
+    {
+      "key": "growth",
+      "name": "Közös növekedés"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "A legjobban akkor érzem magam, ha valaki azt mondja, hogy büszke rám."
+    },
+    {
+      "id": "w2",
+      "text": "Egy őszinte bók feldobhatja az egész napomat."
+    },
+    {
+      "id": "w3",
+      "text": "Hallanom kell, hogy „szeretlek” vagy „nagyra értékellek”, nem csak feltételeznem."
+    },
+    {
+      "id": "w4",
+      "text": "A bántó szavak sokáig velem maradnak."
+    },
+    {
+      "id": "w5",
+      "text": "Ha valaki megköszön valami apróságot, úgy érzem, őszintén látnak."
+    },
+    {
+      "id": "t1",
+      "text": "Egy lassú, telefon nélküli vacsora többet jelent számomra, mint egy drága ajándék."
+    },
+    {
+      "id": "t2",
+      "text": "Szeretve érzem magam, ha valaki teljes figyelmét rám fordítja."
+    },
+    {
+      "id": "t3",
+      "text": "A legtöbbet kihozom az együtt töltött időből, amikor csak mi ketten vagyunk."
+    },
+    {
+      "id": "t4",
+      "text": "A lemondott tervek jobban bántanak, mint azt az emberek gondolnák."
+    },
+    {
+      "id": "t5",
+      "text": "Egy séta és egy igazi beszélgetés az én elképzelésem egy tökéletes estéről."
+    },
+    {
+      "id": "g1",
+      "text": "Sokat jelent egy kis meglepetés, ami azt mutatja, hogy valakinek eszébe jutott valami rólam."
+    },
+    {
+      "id": "g2",
+      "text": "Évekig őrzöm az értelmes ajándékokat, jegyzeteket vagy emléktárgyakat."
+    },
+    {
+      "id": "g3",
+      "text": "Ha valaki visszahoz egy kis valamit egy utazásról, úgy érzem, törődnek velem."
+    },
+    {
+      "id": "g4",
+      "text": "Egy átgondolt ajándék többet mond: „Ismerlek”, mint egy drága ajándék."
+    },
+    {
+      "id": "g5",
+      "text": "Egy fontos randevú elfelejtése jobban csíp, mint ahogy azt általában elmondanám."
+    },
+    {
+      "id": "h1",
+      "text": "Szeretve érzem magam, ha valaki segít egy feladatban, amikor fáradt vagy elfoglalt vagyok."
+    },
+    {
+      "id": "h2",
+      "text": "A tettek többet jelentenek számomra, mint a szavak."
+    },
+    {
+      "id": "h3",
+      "text": "Amikor a partnerem olyan házimunkát végez, amelyet nem szeretek, úgy érzem, törődnek velem."
+    },
+    {
+      "id": "h4",
+      "text": "Sokat jelent, ha valaki észreveszi, hogy segítségre van szükségem, és megteszi."
+    },
+    {
+      "id": "h5",
+      "text": "Támogatást érzek, ha valaki kérés nélkül megkönnyíti a napomat."
+    },
+    {
+      "id": "c1",
+      "text": "Biztonságban és szeretve érzem magam, ha valaki megfogja a kezem vagy megölel."
+    },
+    {
+      "id": "c2",
+      "text": "A fizikai kényelem gyorsabban megnyugtat, mint a szavak."
+    },
+    {
+      "id": "c3",
+      "text": "Szeretek közel lenni ahhoz a személyhez, akit szeretek, miközben pihenek vagy nézek valamit."
+    },
+    {
+      "id": "c4",
+      "text": "Egy meleg ölelés egy nehéz nap végén igazi változást jelent számomra."
+    },
+    {
+      "id": "c5",
+      "text": "Ha szorosan egymás mellett ülök, akkor beszélgetés nélkül is úgy érzem, hogy összekapcsolódok."
+    },
+    {
+      "id": "d1",
+      "text": "A legjobban akkor érzem magam, ha valaki bátorít, hogy fejlődjek."
+    },
+    {
+      "id": "d2",
+      "text": "Olyan társat szeretnék, aki támogatja a céljaimat és ünnepli a fejlődésemet."
+    },
+    {
+      "id": "d3",
+      "text": "Valaki, aki meghallgatja az ötleteimet, és kihívást jelent, hogy új dolgokat próbáljak ki, úgy érzem, hogy megbecsülnek."
+    },
+    {
+      "id": "d4",
+      "text": "Úgy érzem, törődnek velem, ha valakinek időt szakít arra, hogy megtanulja, mi számít számomra."
+    },
+    {
+      "id": "d5",
+      "text": "A legjobb kapcsolatok segítenek abban, hogy önmagam jobb verziója legyek."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Bátorító szavak",
+      "tagline": "Szeretve érzed magad, ha hallod.",
+      "summary": "A bókok, az elismerés és az őszinte bátorítás mélyen megérinti Önt. Éveken át ismételgeti a kedves szavakat – és a bántó szavakat is.",
+      "strengths": [
+        "Észreveszi az erőfeszítést, és köszönetet mond",
+        "Jól tudod szurkolni az embereknek",
+        "Melegen és nyíltan kommunikálsz"
+      ],
+      "growth": [
+        "A szavak tovább maradhatnak veled, mint gondolnád",
+        "A csend rosszallásnak tűnhet számodra",
+        "Próbáld meg ne csak a hangosan kimondottakon mérni a szeretetet"
+      ],
+      "relationships": "Mondd meg a partnerednek egyértelműen: \"Hallnom kell, hogy értékelsz engem.\" Kérje meg őket, hogy mondják el pontosan, mit vettek észre, ne csak a „jó munkát”.",
+      "tips": [
+        "Kérjen egy konkrét bókot hetente",
+        "Figyeld meg, amikor a tettek szeretetet mutatnak, még akkor is, ha a szavak csendesek",
+        "Kezdjen egy beszélgetést egy őszinte köszönettel"
+      ]
+    },
+    "time": {
+      "name": "Fókuszált idő",
+      "tagline": "Szeretve érzed magad, ha valaki teljes figyelmét rád fordítja.",
+      "summary": "Egy telefon nélküli vacsora, egy hosszú séta, egy igazi beszélgetés – itt érzi magát a leginkább értékeltnek. A lemondott tervek és a félrehallgatás jobban fájt, mint azt az emberek gondolják.",
+      "strengths": [
+        "Teljesen jelen vagy az emberek között",
+        "Jelentős közös rituálékat hozol létre",
+        "Mélyen hallgatsz"
+      ],
+      "growth": [
+        "Még akkor is érezheti, hogy nem szeretik, ha valaki más módon próbálkozik",
+        "A mozgalmas hetek figyelmen kívül hagyhatják",
+        "Előfordulhat, hogy túlterheli a kompenzációt"
+      ],
+      "relationships": "Kérjen védett időt – heti randevút, telefonmentes órát – és védje meg mindkét irányba.",
+      "tips": [
+        "Állítson be egy ismétlődő telefonmentes órát valakivel, akit szeret",
+        "Mondja azt, hogy \"hiányzol, nemsokára valós időnk lesz?\" várakozás helyett",
+        "Próbáljon meg hetente egyszer egy 20 perces sétát együtt"
+      ]
+    },
+    "tokens": {
+      "name": "Átgondolt tokenek",
+      "tagline": "Szeretettnek érzed magad, ha valaki kicsit is emlékszik rád.",
+      "summary": "Egy kis meglepetés, egy jegyzet, egy emléktárgy egy utazásról – ez nem a pénzről szól. Ez a bizonyíték arra, hogy valaki gondolt rád, amikor nem voltál ott.",
+      "strengths": [
+        "Remekül tudsz emlékezni arra, amit az emberek szeretnek",
+        "Apró gesztusokkal megfontolt vagy",
+        "Részleteket vesz észre azokról az emberekről, akiket szeret"
+      ],
+      "growth": [
+        "Lehet, hogy túl sok mindent beleolvas egy elfelejtett randevúba",
+        "A költekezés és a törődés egyenlőségjelet tehet",
+        "Rendben van, ha célozgatás helyett azt mondod, amit szeretsz"
+      ],
+      "relationships": "Mondja el partnerének, mit jelent számodra ez a gesztus: \"Nem az ár, hanem az, hogy rám gondoltál.\"",
+      "tips": [
+        "Készítsen egy rövid listát azokról az apró dolgokról, amelyek boldoggá tesznek",
+        "Tippek helyett kérjen jegyzeteket vagy apró meglepetéseket",
+        "Készíts egy listát azokról az ingyenes ajándékokról is, amelyeket az emberek adnak neked"
+      ]
+    },
+    "help": {
+      "name": "Gyakorlati segítség",
+      "tagline": "Szeretve érzed magad, ha valaki megkönnyíti a napodat.",
+      "summary": "Észreveszi az erőfeszítést. Ha valaki levesz egy házimunkát a tányérodról, segít, ha fáradt vagy, vagy megjavít valamit kérés nélkül, az többet jelent virágoknál.",
+      "strengths": [
+        "Megbízható és praktikus vagy",
+        "Cselekvéssel mutatod ki a szeretetet",
+        "Értékeled az erőfeszítést és a követést"
+      ],
+      "growth": [
+        "Lehet, hogy nem veszi észre az édes szavakat, miközben cselekvésre vár",
+        "Magától értetődőnek érezheti magát, ha a segítség egyoldalú",
+        "Kérj segítséget, mielőtt kiégsz"
+      ],
+      "relationships": "Tegye konkrét és kedves kéréseit: \"Át tudná venni a vacsorát kedden?\" jobban működik, mint a „Soha nem segítesz”.",
+      "tips": [
+        "Kérjen egy konkrét feladatot ezen a héten",
+        "Köszönöm az embereknek a látott erőfeszítéseket",
+        "Mondja ki hangosan, hogy támogatásra van szüksége, mielőtt kimerül"
+      ]
+    },
+    "closeness": {
+      "name": "Meleg közelség",
+      "tagline": "Az érintés és a fizikai jelenlét által szeretve érzed magad.",
+      "summary": "Egy ölelés, egy kézen fogva, szorosan ülve a kanapén – a fizikai közelség megnyugtat, és biztonságban érzi magát. A távolság, még kis adagokban is, elutasításnak tűnhet.",
+      "strengths": [
+        "Természetes kényelmet adsz",
+        "Szerető és jelenlévő vagy",
+        "Megnyugtatod a körülötted élőket"
+      ],
+      "growth": [
+        "Elutasítottnak érezheti magát, ha valakinek nincs érzékeny hangulata",
+        "A fizikai távolság nagyobbnak tűnhet, mint amilyen",
+        "Beszéljen nyíltan az érintési preferenciákról"
+      ],
+      "relationships": "Oszd meg, amit szeretsz: egy ölelés, amikor hazaérsz, kézen fogva sétálva. Kérdezd meg azt is, hogy a partnered hogyan szereti, ha megérintik.",
+      "tips": [
+        "Kezdje a napot egy igazi öleléssel",
+        "Kérjen vigasztalást, amikor szüksége van rá, ahelyett, hogy alacsonynak érezné magát",
+        "Ellenőrizze partnere preferenciáit – az érintés mindkettőnknek jó érzés"
+      ]
+    },
+    "growth": {
+      "name": "Közös növekedés",
+      "tagline": "Szeretve érzed magad, ha valaki azt akarja, hogy a legjobb éned legyél.",
+      "summary": "Támogatás a céljaidhoz, az ötleteid iránti kíváncsiság és egy partner, aki melletted fejlődik – ez az, amitől úgy érzed, hogy megbecsülnek.",
+      "strengths": [
+        "Kíváncsi vagy és nyitott az új ötletekre",
+        "Támogatod az emberek céljait",
+        "Lendületet viszel a kapcsolatokba"
+      ],
+      "growth": [
+        "Elakadhat, ha partnere nem ambiciózus",
+        "Próbáld meg, hogy a szeretetet ne változtasd projektté",
+        "Hagyj pihenőnapokat magadnak és másoknak"
+      ],
+      "relationships": "Rendszeresen beszéljen a célokról és az álmokról – és hagyjon helyet a kisebb előrelépések és a nagy győzelmek ünneplésére.",
+      "tips": [
+        "Ossz meg egy célt, amiért izgatott vagy ezen a héten",
+        "Kérdezd meg egy partneredet, hogy mire készül",
+        "Ünnepelj egy kis győzelmet hangosan"
+      ]
+    }
+  }
+}

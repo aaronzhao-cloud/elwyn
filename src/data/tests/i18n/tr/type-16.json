@@ -1,0 +1,633 @@
+{
+  "slug": "type-16",
+  "order": 2,
+  "engine": "dichotomy",
+  "priceUsd": 9.9,
+  "minutes": 6,
+  "perDim": {
+    "E": 4,
+    "I": 4,
+    "S": 4,
+    "N": 4,
+    "T": 4,
+    "F": 4,
+    "J": 4,
+    "P": 4
+  },
+  "pairs": [
+    [
+      "E",
+      "I"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "T",
+      "F"
+    ],
+    [
+      "J",
+      "P"
+    ]
+  ],
+  "showBars": false,
+  "title": "16 Kişilik Tipleri Testi",
+  "navTitle": "16 Tür",
+  "tagline": "16 tip kişilik profilinizi bulun",
+  "metaDescription": "Ücretsiz 16 kişilik tipi testi: 32 kısa ifade size dört harfli bir tip verir. 9,90 $ karşılığında güçlü yönlerin, kariyerlerin ve ilişki içgörülerinin kilidini açın.",
+  "resultLabel": "Tipiniz",
+  "resultMeta": "16 tip kod",
+  "barsTitle": "Tercih puanlarınız",
+  "disclaimer": "Bu rapor bir öz değerlendirme aracıdır. Kişilik türleri tercihlerinizin anlık görüntüsüdür, yapabileceklerinize dair bir teşhis veya sınır değildir.",
+  "locked": [
+    "Tam profiliniz: güçlü yönleriniz ve kör noktalarınız",
+    "Uygun çalışma tarzı ve kariyer yönleri",
+    "İlişkilerde nasıl görünürsünüz",
+    "Pratik büyüme ipuçları",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "16 Kişilik Tipi Testi dört günlük tercih çiftine bakar: nasıl enerji topladığınız, bilgi aldığınız, kararlar verdiğiniz ve hayatınızı nasıl organize ettiğiniz. 32 kısa ifadeyi yanıtlayın ve alışkanlıklarınızı ve çalışma tarzınızı anlamak için kullanabileceğiniz dört harfli bir tür elde edin.",
+    "Türünüz ücretsizdir. Güçlü yönlerinizi, kör noktalarınızı, çalışma tarzınızı, ilişkilerinizi ve sonraki pratik adımları öğrenmek için 9,90 ABD doları karşılığında tam raporun kilidini açın."
+  ],
+  "highlights": [
+    "Dışadönüklük ve İçedönüklük — enerjinizi aldığınız yer",
+    "Algılama vs Sezgi - bilgiyi nasıl alırsınız",
+    "Düşünme vs Hissetme - nasıl karar verirsiniz",
+    "Yargılamak vs Algılamak — gününüzü nasıl planlıyorsunuz?"
+  ],
+  "faq": [
+    {
+      "q": "Bu resmi MBTI testi mi?",
+      "a": "Hayır. Bu, aynı dört tercih çiftinden ilham alan 16 tip bağımsız bir testtir. Sorular bize aittir ve bu sitenin herhangi bir ticari markalı değerlendirmeyle bağlantısı yoktur."
+    },
+    {
+      "q": "Türüm nasıl hesaplanır?",
+      "a": "Her ifade beş puanlık bir anlaşma ölçeğine göre puanlanır. Dört çiftin her biri için, daha yüksek puana sahip olan taraf bir harf verir (örneğin E veya I) ve dört harf sizin tipinizi oluşturur."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: dört harfli türünüz ve adı. Ücretli (bir defalık 9,90 ABD doları): güçlü yönleri, kör noktaları, çalışma tarzını, ilişkileri ve ipuçlarını içeren tam profil."
+    },
+    {
+      "q": "Tipim değişebilir mi?",
+      "a": "Tercih puanları genellikle ruh hali, yaş ve duruma göre biraz farklılık gösterir. Türünüzü sabit bir kutu olarak değil, kullanışlı bir anlık görüntü olarak değerlendirin."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "E",
+      "name": "Dışadönüklük"
+    },
+    {
+      "key": "I",
+      "name": "içe dönüklük"
+    },
+    {
+      "key": "S",
+      "name": "Algılama"
+    },
+    {
+      "key": "N",
+      "name": "Sezgi"
+    },
+    {
+      "key": "T",
+      "name": "Düşünme"
+    },
+    {
+      "key": "F",
+      "name": "duygu"
+    },
+    {
+      "key": "J",
+      "name": "yargılamak"
+    },
+    {
+      "key": "P",
+      "name": "Algılayan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1",
+      "text": "Bir grup insanla vakit geçirdikten sonra kendimi enerji dolu hissediyorum."
+    },
+    {
+      "id": "e2",
+      "text": "Yabancılarla fazla tereddüt etmeden sohbete başlıyorum."
+    },
+    {
+      "id": "e3",
+      "text": "Toplantılarda genellikle ilk konuşanlardan biri olurum."
+    },
+    {
+      "id": "e4",
+      "text": "Bir partide veya etkinlikte ilgi odağı olmaktan hoşlanırım."
+    },
+    {
+      "id": "e5",
+      "text": "Uzun süreli sosyalleşme bana enerji vermekten çok beni tüketiyor."
+    },
+    {
+      "id": "i1",
+      "text": "Bir şeyleri paylaşmadan önce sessizce düşünmeyi tercih ederim."
+    },
+    {
+      "id": "i2",
+      "text": "Bire bir sohbetleri büyük grup toplantılarına tercih ederim."
+    },
+    {
+      "id": "i3",
+      "text": "Yoğun bir günün ardından yeniden enerji toplamak için yalnız başıma bolca zamana ihtiyacım var."
+    },
+    {
+      "id": "i4",
+      "text": "Konuşmaları gerçekleştikten sonra sıklıkla kafamda yeniden canlandırırım."
+    },
+    {
+      "id": "i5",
+      "text": "Başkalarının yanında olmadığımda çabuk sıkılıyorum."
+    },
+    {
+      "id": "s1",
+      "text": "Gerçeklere ve uygulamalı deneyime teorilerden daha çok güveniyorum."
+    },
+    {
+      "id": "s2",
+      "text": "Çevremde başkalarının gözden kaçırdığı küçük detayları fark ediyorum."
+    },
+    {
+      "id": "s3",
+      "text": "Kanıtlanmış, pratik yöntemleri deneylere tercih ederim."
+    },
+    {
+      "id": "s4",
+      "text": "Açık ve adım adım talimatları severim."
+    },
+    {
+      "id": "s5",
+      "text": "Henüz belirgin bir faydası olmayan soyut fikirlerin içinde sıklıkla kayboluyorum."
+    },
+    {
+      "id": "n1",
+      "text": "Gelecekte her şeyin nasıl farklı olabileceğini sık sık düşünürüm."
+    },
+    {
+      "id": "n2",
+      "text": "Soyut fikirleri ve olasılıkları tartışmaktan hoşlanırım."
+    },
+    {
+      "id": "n3",
+      "text": "İlgisiz şeyler arasındaki kalıpları ve bağlantıları hızla görüyorum."
+    },
+    {
+      "id": "n4",
+      "text": "Rutinden sıkılıyorum ve işleri yapmanın yeni yollarını arıyorum."
+    },
+    {
+      "id": "n5",
+      "text": "Olabileceklerden ziyade şu anda olanlara odaklanmayı tercih ediyorum."
+    },
+    {
+      "id": "t1",
+      "text": "Duygulardan ziyade mantığa dayalı kararlar alıyorum."
+    },
+    {
+      "id": "t2",
+      "text": "Birisi benimle aynı fikirde olmadığında, ortamı hoş tutmaya değil, gerçeklere odaklanırım."
+    },
+    {
+      "id": "t3",
+      "text": "Çok fazla rahatsızlık duymadan eleştirel geri bildirim verebilirim."
+    },
+    {
+      "id": "t4",
+      "text": "Seçim yapmak zorunda kaldığımda adalete uyumdan daha çok değer veririm."
+    },
+    {
+      "id": "t5",
+      "text": "Bir karara varmadan önce sıklıkla kendimi başkalarının yerine koyarım."
+    },
+    {
+      "id": "f1",
+      "text": "Odadaki birinin rahatsız hissettiğini hemen fark ederim."
+    },
+    {
+      "id": "f2",
+      "text": "Rakamları tartmadan önce bir kararın insanları nasıl etkileyeceğini tartarım."
+    },
+    {
+      "id": "f3",
+      "text": "Ben olaya dahil olmasam bile insanların tartışması beni rahatsız ediyor."
+    },
+    {
+      "id": "f4",
+      "text": "Sık sık başkalarını överim ve ortamı sıcak tutmaya çalışırım."
+    },
+    {
+      "id": "f5",
+      "text": "Değer verdiğim insanları üzse bile bir karara vararak ilerleyebilirim."
+    },
+    {
+      "id": "j1",
+      "text": "Bir göreve başlamadan önce bir plan yapmayı severim."
+    },
+    {
+      "id": "j2",
+      "text": "İşlerin son dakikaya kadar açık kalması beni rahatsız ediyor."
+    },
+    {
+      "id": "j3",
+      "text": "Yapılacaklar listeleri hazırlıyorum ve çoğunlukla onları takip ediyorum."
+    },
+    {
+      "id": "j4",
+      "text": "Görevleri son teslim tarihinden önce bitiriyorum, böylece hiçbir şey beni rahatsız etmiyor."
+    },
+    {
+      "id": "j5",
+      "text": "Seçenekleri açık tutmayı ve daha sonra karar vermeyi tercih ederim."
+    },
+    {
+      "id": "p1",
+      "text": "Sabit bir planı takip etmek yerine, ilerledikçe uyum sağlamayı tercih ederim."
+    },
+    {
+      "id": "p2",
+      "text": "En iyi işlerimden bazılarını son teslim tarihine yakın yapıyorum."
+    },
+    {
+      "id": "p3",
+      "text": "Planları son dakikada değiştirmek hoşuma gider."
+    },
+    {
+      "id": "p4",
+      "text": "Her şey önceden planlandığında kendimi stresli hissediyorum."
+    },
+    {
+      "id": "p5",
+      "text": "Çalışma alanımı düzgün bir şekilde organize etmek yerine esnek tutuyorum."
+    }
+  ],
+  "profiles": {
+    "ISTJ": {
+      "name": "Sabit Organizatör",
+      "tagline": "Güvenilir, metodik ve sessizce güvenilir.",
+      "summary": "İşleri söylediğin şekilde halledeceksin. Gerçeklere, açık kurallara ve istikrarlı çabalara güvenirsiniz ve insanlar size güvenebileceklerini hızla öğrenirler.",
+      "strengths": [
+        "Güvenilir — başladığınız işi bitirirsiniz",
+        "Organize ve detay odaklı",
+        "Planlar suya düştüğünde baskı altında sakin olun"
+      ],
+      "growth": [
+        "Yeni yöntemlere yardımcı olsalar bile direnebilirler",
+        "Yetki vermek yerine çok fazla şey omuzlayabilir",
+        "Mantığınızı başkalarıyla daha açık bir şekilde paylaşabilirsiniz"
+      ],
+      "work": "Beklentilerin net olduğu, kalitenin önemli olduğu ve takiplere değer verildiğinde en iyisini yaparsınız.",
+      "relationships": "Sözlerden çok eylemleriniz ve sadakatinizle özen gösterirsiniz; güvenilir olmak, \"önemsiyorum\" demenizdir.",
+      "tips": [
+        "Tekrarlamak yerine basitleştirebileceğiniz bir süreç seçin",
+        "Bu hafta bir görevi devredin ve sonuca odaklanın",
+        "Haftada bir kez insanlarda neyi takdir ettiğinizi yüksek sesle söyleyin"
+      ]
+    },
+    "ISFJ": {
+      "name": "Sessiz Muhafız",
+      "tagline": "Sıcak, dikkatli ve sadık.",
+      "summary": "İnsanların neye ihtiyacı olduğunu fark edersiniz ve sessizce bunun yapıldığından emin olursunuz. İstikrara, net beklentilere ve derinden güvendiğiniz küçük bir çevreye değer veriyorsunuz.",
+      "strengths": [
+        "Başkalarının ihtiyaçlarına karşı düşünceli ve özenli",
+        "Ayrıntılara ve taahhütlere dikkat edin",
+        "İşler ters gittiğinde sabırlı ve istikrarlı"
+      ],
+      "growth": [
+        "Hayır demeyi veya yardım istemeyi zor buluyorum",
+        "Eleştiriyi kişisel olarak alabilirim",
+        "Faydası olsa bile değişiklikten kaçınabilir"
+      ],
+      "work": "İnsanları destekleyebildiğiniz veya önemli sistemlerin güvenilir bir şekilde çalışmasını sağlayabileceğiniz yerde başarılı olursunuz.",
+      "relationships": "Sevginizi küçük, tutarlı bakım eylemleriyle gösterirsiniz ve başkalarının unuttuğu ayrıntıları hatırlarsınız.",
+      "tips": [
+        "Başkalarının fark etmesini ummak yerine ihtiyacınız olan bir şeyi söyleyin",
+        "Erken yargılamadan bu ay küçük, yeni bir yaklaşımı deneyin",
+        "Genellikle tek başınıza halledeceğiniz bir görev için yardım isteyin"
+      ]
+    },
+    "INFJ": {
+      "name": "Özel İdealist",
+      "tagline": "Anlayışlı, ilkeli ve sessizce kararlı.",
+      "summary": "İnsanları ve durumları hızlı okuyorsunuz ve anlam, adalet ve işleri doğru yapmaya önem veriyorsunuz. En derin düşüncelerinizi yalnızca birkaç kişiyle paylaşırsınız.",
+      "strengths": [
+        "İnsanlara ve güdülere dair derin içgörü",
+        "Uzun vadeli anlam ve değerlere odaklı",
+        "Yaratıcı, özgün düşünme"
+      ],
+      "growth": [
+        "Mükemmeliyetçi olabilir ve sessizce yanabilir",
+        "Siz geri çekilene kadar eleştiriyi erteleyebilir",
+        "Yetki vermek zor olabilir"
+      ],
+      "work": "Bağımsız olarak ve derinlemesine düşünmek için zaman ayırarak, önemli sorunlar üzerinde en iyi şekilde çalışırsınız.",
+      "relationships": "Yakın, dürüst bağlantılar istersiniz ve birine güvendiğinizde çok şey verirsiniz.",
+      "tips": [
+        "Yarım kalmış bir fikri mükemmel hissetmeden önce paylaşın",
+        "Bu hafta net bir sınır belirleyin",
+        "Bir endişeyi tek başınıza çözmek yerine güvendiğiniz biriyle test edin"
+      ]
+    },
+    "INTJ": {
+      "name": "Bağımsız Mimar",
+      "tagline": "Stratejik, meraklı ve kendi kendini yöneten.",
+      "summary": "Sistemler ve planlarla düşünüyorsunuz ve zor sorunları kendi yönteminizle çözmeyi seviyorsunuz. Yetkinliğe ve sonuçlara küçük konuşmalardan daha çok değer veriyorsunuz.",
+      "strengths": [
+        "Büyük resmi ve ona giden yolu görür",
+        "Baskı altında bağımsız ve kararlı",
+        "Karmaşık konuları hızlı öğrenme"
+      ],
+      "growth": [
+        "Künt veya sabırsız görünebilir",
+        "Duyguları gürültü olarak görmezden gelebilir",
+        "Harekete geçmek yerine aşırı plan yapabilir"
+      ],
+      "work": "Karmaşık sorunlarla, özerklikle ve yüksek standartlarla en iyisini yaparsınız.",
+      "relationships": "Sorunları çözerek ve güvenilir olarak özen gösterirsiniz; alana ve saygıya ihtiyacınız var.",
+      "tips": [
+        "Bir kararın duyurulmasından önce insanlara nasıl ulaşacağını sorun",
+        "Rahat hissetmeden önce kaba bir versiyon gönderin",
+        "Her gün takdir edici bir şeyi yüksek sesle söyleyin"
+      ]
+    },
+    "ISTP": {
+      "name": "Uygulamalı Sorun Çözücü",
+      "tagline": "Pratik, sakin ve ayaklarınızın üzerinde hızlı.",
+      "summary": "İşlerin nasıl yürüdüğünü parçalara ayırarak anlamayı seviyorsunuz ve bir şeyler bozulduğunda sakin kalıyorsunuz. Yapmayı tartışmaya tercih edersiniz.",
+      "strengths": [
+        "Pratik problem çözme",
+        "Kriz anında sakin ve becerikli",
+        "Yaparak hızlı öğrenir"
+      ],
+      "growth": [
+        "Zorluk ortadan kalktığında ilgiyi kaybedebilir",
+        "Uzun vadeli planlardan ve taahhütlerden kaçınabilir",
+        "Konuşmak isteyen insanlara mesafeli görünebilir"
+      ],
+      "work": "Düzeltebileceğiniz, inşa edebileceğiniz veya sorun giderebileceğiniz uygulamalı, çeşitli işlerle başarılı olursunuz.",
+      "relationships": "Uzun duygusal konuşmalar yerine eylemleri ve ortak etkinlikleri önemsiyorsunuz.",
+      "tips": [
+        "Sürüklenmemek için üç aylık basit bir hedef yazın",
+        "Önemli birine neyi takdir ettiğinizi sade kelimelerle anlatın",
+        "Yeni bir şeye başlamadan önce bir görevi bitirin"
+      ]
+    },
+    "ISFP": {
+      "name": "Nazik Yapımcı",
+      "tagline": "Sıcak, dikkatli ve sessizce yaratıcı.",
+      "summary": "İnsanlarda ve anlarda güzelliği fark edersiniz ve başkalarının kurallarından çok kendi değerlerinizle yaşarsınız. Eylemlerle özen göstermeyi tercih ediyorsunuz.",
+      "strengths": [
+        "İnsanların ruh hallerine ve çevreye duyarlı",
+        "Güçlü kişisel zevke sahip yaratıcı",
+        "Uyarlanabilir ve etrafta olması kolay"
+      ],
+      "growth": [
+        "Çatışma oluşana kadar çatışmayı önleyebilir",
+        "Uzun vadeli planlama konusunda zorluk yaşayabilir",
+        "Çalışmalarınıza yönelik eleştirileri kişisel olarak algılayabilir"
+      ],
+      "work": "En iyi çalışmanızı, insanlar üzerindeki etkiyi yaratabileceğiniz ve görebileceğiniz destekleyici bir ortamda yaparsınız.",
+      "relationships": "Sadık ve naziksiniz ve başkalarının gözden kaçırdığı küçük jestleri fark ediyorsunuz.",
+      "tips": [
+        "Küçük bir endişeyi, kaymasına izin vermek yerine erkenden dile getirin",
+        "Bu ay önemsediğiniz bir şeyi planlayın ve ona zaman ayırın",
+        "Bitmiş parça yerine taslak hakkında geri bildirim isteyin"
+      ]
+    },
+    "INFP": {
+      "name": "İç Dünya Hayalperesti",
+      "tagline": "Yaratıcı, idealist ve son derece şefkatli.",
+      "summary": "Zengin bir iç dünyanız ve güçlü değerleriniz var ve yaptığınız işin bir anlam ifade etmesini istiyorsunuz. Başkalarına karşı naziksiniz ama çoğu zaman kendinize karşı sertsiniz.",
+      "strengths": [
+        "Yaratıcı ve açık fikirli",
+        "Son derece empatik ve kabul edici",
+        "Güçlü kişisel değerler tarafından yönlendirilen"
+      ],
+      "growth": [
+        "Kusurlu bir fikri bitirmek için mücadele edebilir",
+        "Eleştiriyi çok kişisel alabilir",
+        "Küçük kararları fazla düşünebilir"
+      ],
+      "work": "Odaklanabileceğiniz alan ve destekleyici bir ekiple anlamlı, yaratıcı çalışmalarda başarılı olursunuz.",
+      "relationships": "Özgünlük ve derin bağlantı istiyorsunuz ve güvendiğiniz insanlara çok şey veriyorsunuz.",
+      "tips": [
+        "Bir fikir seçin ve bu hafta küçük bir versiyonunu gönderin",
+        "Sizin durumunuzda bir arkadaşınıza ne söyleyeceğinizi yazın",
+        "Önceliklerinize uymayan tek bir isteğe hayır deyin"
+      ]
+    },
+    "INTP": {
+      "name": "Meraklı Analist",
+      "tagline": "Mantıksal, yaratıcı ve sonsuz meraklı.",
+      "summary": "İşlerin neden yürüdüğünü anlamayı ve fikirleri derinlemesine keşfetmeyi seviyorsunuz. Açık problemlerle en iyi durumdasınız ve rutinden sıkılıyorsunuz.",
+      "strengths": [
+        "Keskin analitik düşünme",
+        "Orijinal fikirler ve sağlıklı şüphecilik",
+        "Bağımsız öğrenci"
+      ],
+      "growth": [
+        "Fazla düşünebilir ve eylemi erteleyebilir",
+        "Müstakil olarak görünebilir",
+        "Son teslim tarihlerinin ve yöneticinin takibini kaybedebilir"
+      ],
+      "work": "Karmaşık, açık uçlu problemlerle ve bunları keşfetme özgürlüğüyle en iyisini yaparsınız.",
+      "relationships": "Fikirlerinizi paylaşarak ve bağımsızlığa saygı göstererek özen gösterirsiniz; Duygularınızı da ifade etmeyi unutmayın.",
+      "tips": [
+        "Bir sonraki fikriniz için bir son tarih ve kaba bir ilk versiyon belirleyin",
+        "Birine gününün nasıl geçtiğini sorun ve dinleyin",
+        "Her zaman unuttuğunuz yöneticiyi otomatikleştirin veya planlayın"
+      ]
+    },
+    "ESTP": {
+      "name": "Hızlı Hareket Eden Yapıcı",
+      "tagline": "Enerjik, doğrudan ve önce eylem.",
+      "summary": "Önce siz harekete geçin ve ilerledikçe uyum sağlayın; odayı okuma ve fırsatları yakalama konusunda iyisiniz. Uzun toplantılardan ve teorilerden sıkılırsınız.",
+      "strengths": [
+        "Kararlı ve hızlı hareket eden",
+        "Hızla değişen durumlarda sakin olun",
+        "İkna edici ve konuşması kolay"
+      ],
+      "growth": [
+        "Ayrıntıları ve uzun vadeli sonuçları hızla aşabilir",
+        "Rutinler yüzünden huzursuz olabilir",
+        "Yavaş insanlara karşı sabırsız olabilir"
+      ],
+      "work": "Aksiyonun, çeşitliliğin ve anında geri bildirimin olduğu yerde gelişirsiniz.",
+      "relationships": "Eğlenceli, cömert ve her şeye hazırsınız; Daha derin konuşmalar için de yavaşlayın.",
+      "tips": [
+        "Büyük dürtüsel kararlardan önce bir gün duraklayın",
+        "Bir sonrakine geçmeden önce başladığınız bir işi bitirin",
+        "Karar vermeden önce daha sessiz bir kişiye ne düşündüğünü sorun"
+      ]
+    },
+    "ESFP": {
+      "name": "Parlak Kıvılcım",
+      "tagline": "Kendiliğinden, sıcak ve anı yaşıyor.",
+      "summary": "Odaya enerji ve sıcaklık getiriyorsunuz ve insanların kendilerini rahat hissetmelerine yardımcı oluyorsunuz. En iyi şeyleri deneyerek öğrenirsiniz ve deneyimleri teorilere tercih edersiniz.",
+      "strengths": [
+        "Coşkulu ve teşvik edici",
+        "Etrafınızdaki insanlara pratik olarak yardımcı olur",
+        "Değişime hızla uyum sağlar"
+      ],
+      "growth": [
+        "Barışı korumak için çatışmayı önleyebilir",
+        "Uzun vadeli planlama konusunda zorluk yaşayabilir",
+        "Zamanınızın çoğunu başkalarına ayırabilirsiniz"
+      ],
+      "work": "Sonuçları hemen gördüğünüz, insanlarla yüz yüze, aktif çalışmalarda en iyisini yaparsınız.",
+      "relationships": "Sevecen ve hazırsınız; sıradan günlerin iyi hissetmesini sağlıyorsunuz.",
+      "tips": [
+        "Gerçekten istediğiniz bir şeyi kaydedin veya planlayın",
+        "Küçük bir konuyu henüz küçükken gündeme getirin",
+        "Haftada bir saatinizi sadece kendinize ayırın"
+      ]
+    },
+    "ENFP": {
+      "name": "Fikir Başlatıcı",
+      "tagline": "Meraklı, sıcak ve olasılıklarla dolu.",
+      "summary": "Her yerde kalıpları ve potansiyeli görüyorsunuz ve insanlara ve projelere kıvılcım katıyorsunuz. Bir şeylere başlamayı seviyorsunuz ve bitirmek için yardıma ihtiyacınız var.",
+      "strengths": [
+        "Yaratıcı ve sürekli meraklı",
+        "İnsanlarla sıcak ve hızlı bağlantı kurma",
+        "Başkalarının gözden kaçırdığı olasılıkları görür"
+      ],
+      "growth": [
+        "Bitirdiğinden daha fazlasını başlatabilirsin",
+        "Aksilikleri kişisel olarak alabilir",
+        "Yenilik kaybolduğunda ilgiyi kaybedebilir"
+      ],
+      "work": "Çeşitlilik, insanlar ve yaratıcı problem çözme ile gelişirsiniz; rutin sizi çabuk tüketir.",
+      "relationships": "Derin, gerçek bir bağlantı istiyorsunuz, şefkatli ve özenlisiniz; kendi ihtiyaçlarınıza da yer bırakın.",
+      "tips": [
+        "Aynı anda en fazla iki aktif projeyi tutun",
+        "Bir sonrakine başlamadan önce küçük bir işi bitirin",
+        "Önemli olan şeyleri gözden geçirmek için haftada 20 dakikayı ayırın"
+      ]
+    },
+    "ENTP": {
+      "name": "Keskin Tartışmacı",
+      "tagline": "Yaratıcı, hızlı zekalı ve meydan okumayı sever.",
+      "summary": "Fikirleri test etmekten, her iki tarafı da tartışmaktan ve işleri yapmanın daha akıllıca yollarını bulmaktan hoşlanıyorsunuz. Sorunları hızlı bir şekilde tespit edersiniz ve düşünme oyununun tadını çıkarırsınız.",
+      "strengths": [
+        "Hızlı, orijinal düşünür",
+        "Tartışma ve beyin fırtınasına güvenen",
+        "Planlardaki kusurları tespit etmede iyi"
+      ],
+      "growth": [
+        "Kazanmak adına tartışabilir",
+        "Rutin hale geldikten sonra projeleri bırakabilir",
+        "Duyarsız görünebilir"
+      ],
+      "work": "Zorlukların, değişimin ve deneyecek alanın olduğu yerde gelişirsiniz.",
+      "relationships": "Tartışma yoluyla bağlılığınızı gösterirsiniz; geri adım atabilecek ve buna gülebilecek insanlara ihtiyacınız var.",
+      "tips": [
+        "'Bu şimdi faydalı mı?' diye sorun. bir eleştiri sunmadan önce",
+        "Bir fikri sonuna kadar götürün",
+        "Ses tonunuzun daha sessiz insanlara nasıl ulaştığını kontrol edin"
+      ]
+    },
+    "ESTJ": {
+      "name": "Şarj Alma Müdürü",
+      "tagline": "Organize eder, yönlendirir ve işleri halleder.",
+      "summary": "Açık hedefleri, net rolleri ve işleri ileriye taşıyan kararları seviyorsunuz. Güvenilirsiniz ve başkaları tereddüt ettiğinde liderlik etmekten korkmuyorsunuz.",
+      "strengths": [
+        "Organize ve kararlı",
+        "Güçlü sorumluluk duygusu",
+        "Standartları belirleme ve bunları karşılama konusunda iyi"
+      ],
+      "growth": [
+        "'Doğru yol' konusunda esnek olmayabilir",
+        "İnsanların değişiklikler hakkında ne hissettiklerini sormayı unutabilir",
+        "Çok fazla kontrolü ele alabilir"
+      ],
+      "work": "Açık hedeflerin, otoritenin ve ölçülebilir sonuçların olduğu yerde en iyisini yaparsınız.",
+      "relationships": "Bir şeyleri ortaya çıkarıp düzenleyerek özen gösterirsiniz; Bazen insanlar çözüm değil dinlemek ister.",
+      "tips": [
+        "Karar vermeden önce bir alternatif isteyin",
+        "Bir anlaşmazlık durumunda gerçeklerin yanı sıra duyguları da dinleyin",
+        "Bir görevi tamamen devredin ve her ayrıntıyı kontrol etmeye direnin"
+      ]
+    },
+    "ESFJ": {
+      "name": "Sıcak Ev Sahibi",
+      "tagline": "İlgili, sosyal ve güvenilir.",
+      "summary": "Başkalarıyla iyi anlaşırsınız, faydalı olmaktan hoşlanırsınız ve herkesi mutlu edecek planlardan hoşlanırsınız. Ait olmaya ve uyuma değer veriyorsunuz.",
+      "strengths": [
+        "Sıcak, misafirperver ve güvenilmesi kolay",
+        "Organize ve güvenilir",
+        "İnsanları bir araya getirme konusunda iyi"
+      ],
+      "growth": [
+        "Başkalarının ne düşündüğünü çok fazla önemseyebilir",
+        "Acı verene kadar çatışmalardan kaçınabilir",
+        "Başkalarına yardım etme konusunda aşırı taahhütte bulunabilir"
+      ],
+      "work": "İlginize değer verilen, insanlarla yüz yüze, organize ortamlarda başarılı olursunuz.",
+      "relationships": "Cömert ve özenlisiniz ve çoğu zaman herkesi iletişim halinde tutan birisiniz.",
+      "tips": [
+        "Zamanınızı korumak için haftada bir isteğe hayır deyin",
+        "Başkalarının ne düşüneceğini sormadan önce ne istediğinizi sorun",
+        "Bir değişiklik için birinin size yardım etmesine izin verin"
+      ]
+    },
+    "ENFJ": {
+      "name": "Cesaretlendirici Kılavuz",
+      "tagline": "Sıcak, azimli ve insan odaklı.",
+      "summary": "İnsanların potansiyelini fark ediyorsunuz ve doğal olarak onları yönlendirmek ve teşvik etmek için öne çıkıyorsunuz. Uyuma ve birlikte anlamlı bir şeyler yapmaya önem veriyorsunuz.",
+      "strengths": [
+        "Empatik ve ilham verici",
+        "İnsanların ve planların doğal düzenleyicisi",
+        "Yardımcı olacak geri bildirim verme konusunda iyi"
+      ],
+      "growth": [
+        "Başkalarının sorunlarını kendi sorunlarınızmış gibi üstlenebilir",
+        "Eleştiri veya çatışma nedeniyle incinebilir",
+        "İnsanları hayal kırıklığına uğratan kararlardan kaçınabilir"
+      ],
+      "work": "İnsanları yetiştirdiğiniz ve ekibinizi anlamlı bir şeye doğru yönlendirdiğiniz yerde başarılı olursunuz.",
+      "relationships": "Cömertçe veriyorsunuz ve derin bir sadakat istiyorsunuz; başkalarının da sizin için görünmesine izin verin.",
+      "tips": [
+        "Başkasının enerjisini düzeltmeden önce kendi enerjinizi kontrol edin",
+        "Zor olanı ertelemek yerine nazikçe söyleyin",
+        "Bir şeye borçlu olduğunuzu hissetmeden yardımı kabul edin"
+      ]
+    },
+    "ENTJ": {
+      "name": "Kararlı Lider",
+      "tagline": "Cesur, stratejik ve hedef odaklı.",
+      "summary": "Neyin olması gerektiğini görüyorsunuz ve başkalarının da sizinle birlikte hareket etmesini istiyorsunuz. Kararlarınıza güveniyorsunuz ve boşa harcanan zaman konusunda sabırsızsınız.",
+      "strengths": [
+        "Stratejik ve kararlı",
+        "Baskı altında kendine güvenen",
+        "Planları sonuçlara dönüştürme konusunda iyi"
+      ],
+      "growth": [
+        "Baskın görünebilir",
+        "Sizin ve başkalarının duygularını ve tükenmişliğini gözden kaçırabilir",
+        "Daha yavaş süreçlere karşı sabırsız olabilir"
+      ],
+      "work": "Liderlik edebileceğiniz, iddialı hedefler koyabileceğiniz ve sonuçların ölçülebildiği yerde en iyisini yaparsınız.",
+      "relationships": "Sorumluluğu üstlenerek ve sorunları çözerek özen gösterirsiniz; Sonuçlarla ilgili olmayan konuşmalara yer bırakın.",
+      "tips": [
+        "'Neyi kaçırıyorum?' diye sorun planınızı zorlamadan önce",
+        "İptal etmeyeceğiniz aksama sürelerini planlayın",
+        "Kişinin hatasına değil gelişimine odaklanan geri bildirimde bulunun"
+      ]
+    }
+  }
+}

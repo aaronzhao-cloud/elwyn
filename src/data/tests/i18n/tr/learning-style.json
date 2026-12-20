@@ -1,0 +1,244 @@
+{
+  "slug": "learning-style",
+  "order": 6,
+  "engine": "top",
+  "priceUsd": 7.9,
+  "minutes": 3,
+  "perDim": {
+    "visual": 5,
+    "listening": 5,
+    "reading": 5,
+    "handson": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Öğrenme Stili Testi",
+  "navTitle": "Öğrenme Stili",
+  "tagline": "Yeni bilgileri en kolay şekilde nasıl alacağınızı görün",
+  "metaDescription": "Öğrenciler ve ebeveynler için ücretsiz 20 soruluk öğrenme stili testi. Tercih ettiğiniz çalışma yöntemini bulun, ardından 7,90 $ karşılığında ipuçlarının ve çalışma stratejilerinin kilidini açın.",
+  "resultLabel": "Öğrenme tercihiniz",
+  "resultMeta": "Dört çalışma tercihinden biri",
+  "barsTitle": "Dört tercihiniz",
+  "disclaimer": "Bu raporda yetenekler değil çalışma tercihleri ​​açıklanmaktadır. Araştırma, öğretimi bir stile göre eşleştirmenin notları yükselttiğini kanıtlamıyor; bunu bir sınır olarak değil, çalışma şeklinizi değiştirmenin bir yolu olarak kullanın.",
+  "locked": [
+    "Ana öğrenme tercihiniz ve bunun sınıfta nasıl göründüğü",
+    "Öğrenme şeklinize uygun çalışma teknikleri",
+    "Size uymayan yöntemlerde zaman kaybetmeden nasıl revizyon yapılır?",
+    "Her zamanki yaklaşımınız işe yaramazsa ne denemelisiniz?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Bazı insanlar bir diyagramı hatırlar, bazıları bir podcast'i, bazıları ise bir sayfalık notları veya işi kendileri yaptıklarını hatırlar. Bu 20 soruluk test, hangi bilgi edinme yollarının size en doğal geldiğini gösterir: görsel, dinleme, okuma veya uygulamalı.",
+    "Daha etkili ders çalışma alışkanlıkları isteyen öğrenciler ve ebeveynler için yazılmıştır. Ana tercihinizi ücretsiz görün; Çalışma tekniklerini içeren kılavuzun tamamını 7,90 dolara açın."
+  ],
+  "highlights": [
+    "Görsel — diyagramlar, çizelgeler, renk ve görsel ayrıntılar",
+    "Dinleme – dersler, tartışma ve yüksek sesle açıklama",
+    "Okuma ve Yazma - notlar, özetler ve yazılı kılavuzlar",
+    "Uygulamalı — yapmak, pratik yapmak ve deneyerek öğrenmek"
+  ],
+  "faq": [
+    {
+      "q": "Bunun notları yükselttiği bilimsel olarak kanıtlandı mı?",
+      "a": "Hayır. Araştırma, insanlara tercih ettikleri tarzda öğretmenin sonuçları artırdığını göstermiyor. Yardımcı olan, aktif pratik yapmak ve her görevi doğru yöntemle eşleştirmektir; bu test sizin için neyin daha kolay olduğunu keşfetmeniz için bir başlangıç ​​noktasıdır."
+    },
+    {
+      "q": "Çocuklar için mi yoksa yetişkinler için mi?",
+      "a": "İfadeler sade bir İngilizceyle yazılmıştır ve daha büyük öğrencilere ve yetişkinlere en uygunudur. Daha küçük öğrenciler ebeveynlerinin yardımıyla bu soruları cevaplayabilirler."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: ana öğrenme tercihiniz ve dört puan çubuğunuz. Ücretli (bir defalık 7,90 ABD doları): tercihinize göre çalışma teknikleri, stillerin nasıl birleştirileceği ve bir yöntem çalışmayı bıraktığında ne denenmesi gerektiği."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "visual",
+      "name": "Görsel"
+    },
+    {
+      "key": "listening",
+      "name": "Dinleme"
+    },
+    {
+      "key": "reading",
+      "name": "Okuma ve Yazma"
+    },
+    {
+      "key": "handson",
+      "name": "Uygulamalı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "v1",
+      "text": "Bazı şeyleri bir şema veya çizelgede gördüğümde daha iyi hatırlıyorum."
+    },
+    {
+      "id": "v2",
+      "text": "Birisi açıkladığında kafamda bir şeyler canlandırıyorum."
+    },
+    {
+      "id": "v3",
+      "text": "Resimli veya ekran görüntülü talimatları tercih ederim."
+    },
+    {
+      "id": "v4",
+      "text": "Renkli bir zihin haritası fikirleri organize etmeme yardımcı olur."
+    },
+    {
+      "id": "v5",
+      "text": "Düzeni ve görsel detayları çabuk fark ediyorum."
+    },
+    {
+      "id": "l1",
+      "text": "Bir derste veya podcast'te duyduklarımı okuduklarımdan daha iyi hatırlıyorum."
+    },
+    {
+      "id": "l2",
+      "text": "Birisi yüksek sesle açıkladığında yeni fikirleri daha iyi anlıyorum."
+    },
+    {
+      "id": "l3",
+      "text": "Bir sorunu çözmek için konuşmayı severim."
+    },
+    {
+      "id": "l4",
+      "text": "Şarkı sözlerini veya jingle'ları kolayca hatırlıyorum."
+    },
+    {
+      "id": "l5",
+      "text": "Yüksek sesle okumak, ne çalıştığımı hatırlamama yardımcı olur."
+    },
+    {
+      "id": "r1",
+      "text": "En iyi, açık notları veya iyi yazılmış bir kılavuzu okuyarak öğrenirim."
+    },
+    {
+      "id": "r2",
+      "text": "Ders çalışırken kendi cümlelerimle özetler yazmayı severim."
+    },
+    {
+      "id": "r3",
+      "text": "Bilgileri yazdıktan sonra daha iyi hatırlıyorum."
+    },
+    {
+      "id": "r4",
+      "text": "Yazılı talimatları video yerine tercih ederim."
+    },
+    {
+      "id": "r5",
+      "text": "Çizimler yerine tam cümleler halinde not alıyorum."
+    },
+    {
+      "id": "k1",
+      "text": "En iyi şeyleri kendim deneyerek öğrenirim."
+    },
+    {
+      "id": "k2",
+      "text": "Bir şeyi bir kez inşa ettiğimde veya yaptığımda anlıyorum."
+    },
+    {
+      "id": "k3",
+      "text": "Uzun bir açıklama yerine uygulamalı bir demoyu tercih ederim."
+    },
+    {
+      "id": "k4",
+      "text": "Düşünürken etrafta dolaşmayı veya bir şeylerle oynamayı severim."
+    },
+    {
+      "id": "k5",
+      "text": "Adımları uyguladıktan sonra, hakkında okuduktan sonra daha iyi hatırlıyorum."
+    }
+  ],
+  "profiles": {
+    "visual": {
+      "name": "Görsel",
+      "tagline": "Her şeyin birbirine nasıl uyduğunu görerek öğrenirsiniz.",
+      "summary": "Diyagramlar, çizelgeler, renkler ve düzen hafızanıza kazınır. Bir konuyu kafanızda canlandırabildiğinizde genellikle daha hızlı anlarsınız.",
+      "strengths": [
+        "Desenleri ve yapıyı hızla tespit eder",
+        "Süreçleri görselleştirmede iyi",
+        "Demolardan ve videolardan iyi öğrenir"
+      ],
+      "growth": [
+        "Tamamen sözlü dersleri takip etmek daha zor olabilir",
+        "Notların güzel görünmesi için çok fazla zaman harcayabilirsiniz",
+        "Sadece diyagramları yeniden okumayı değil, hatırlama alıştırmalarını da karıştırmayı deneyin"
+      ],
+      "work": "Notlarınızı tek sayfalık diyagramlara dönüştürün ve diyagramı başka birine öğretin. Ayrıntılara dalmadan önce büyük resmi çizin.",
+      "tips": [
+        "Bir bölümü hafızadan tek sayfalık bir zihin haritası olarak yeniden çizin",
+        "Yalnızca anahtar terimler için renk kullanın",
+        "Bir videoyu izledikten sonra kapatın ve hatırladıklarınızı çizin"
+      ]
+    },
+    "listening": {
+      "name": "Dinleme",
+      "tagline": "Duyarak, söyleyerek, tartışarak öğrenirsiniz.",
+      "summary": "Dersler, podcast'ler ve sohbetler aklınızdan çıkmayacak. Bir fikri yüksek sesle açıklamak onu anlamanıza ve hatırlamanıza yardımcı olur.",
+      "strengths": [
+        "Dinleme ve önemli noktaları yakalama konusunda iyi",
+        "Tartışma ve çalışma gruplarında iyi öğrenir",
+        "Güçlü sözel hafıza"
+      ],
+      "growth": [
+        "Sessiz okuma oturumları yavaş gelebilir",
+        "Bir şeyi gerçekten test etmeden önce bildiğinizi düşünebilirsiniz.",
+        "Gürültülü ortamlar odaklanmayı zorlaştırır"
+      ],
+      "work": "Kavramları sanki öğretiyormuş gibi yüksek sesle açıklayarak çalışın ve mümkün olan her yerde sesi kullanın. İnceleyebilmeniz için onu hızlı yazılı notlarla eşleştirin.",
+      "tips": [
+        "Bugünün konusunu iki dakika boyunca not almadan yüksek sesle açıklayın",
+        "Kısa bir sesli özet kaydedin ve daha sonra dinleyin",
+        "Bir partnerle çalışın ve her bölümü sırayla öğretin"
+      ]
+    },
+    "reading": {
+      "name": "Okuma ve Yazma",
+      "tagline": "Okuyarak, yazarak ve kendi kelimelerinizle ifade ederek öğrenirsiniz.",
+      "summary": "Açık yazılı açıklamalar, özetler ve notlar fikirlerin kalıcı olmasına yardımcı olur. Bir şeyleri yazmak nasıl düşündüğünüzdür.",
+      "strengths": [
+        "Bilgiyi yazılı olarak organize etmede iyi",
+        "Ders kitaplarından ve rehberlerden iyi öğrenir",
+        "Güçlü not alma alışkanlıkları"
+      ],
+      "growth": [
+        "Uzun süreli okuma pasif gözden geçirmeye sürüklenebilir",
+        "Kendi kendini test etmek yerine yeniden okumaya aşırı güvenebilirsiniz",
+        "Notları anlamadan kopyalamaya dikkat edin"
+      ],
+      "work": "Aktif olarak okuyun: Okumadan önce sorular sorun, ardından her bölümü kendi kelimelerinizle özetleyin ve kendinizi test edin.",
+      "tips": [
+        "Her sayfadan sonra kitabı kapatın ve üç önemli noktayı yazın.",
+        "Başlıkları sorulara dönüştürün ve cevaplayın",
+        "Notları başkası için kısa bir kılavuz olarak yeniden yazın"
+      ]
+    },
+    "handson": {
+      "name": "Uygulamalı",
+      "tagline": "Kendin yaparak öğrenirsin.",
+      "summary": "Bir şeyler denemek, pratik yapmak ve inşa etmek fikirleri sizin için gerçeğe dönüştürür. Pratik bir görevi olmayan uzun teori hızla sıkıcı hale gelir.",
+      "strengths": [
+        "Pratik yaparak hızlı öğrenir",
+        "Fikirleri gerçek sorunlara uygulama konusunda iyi",
+        "Adımları bir kez yaptıktan sonra hatırlar"
+      ],
+      "growth": [
+        "Temelleri atlayabilir ve bir şeyin neden işe yaradığını gözden kaçırabilirsiniz",
+        "Uzun derslerde hareketsiz oturmak zordur",
+        "Bazı konular pratikten çok teoriye ihtiyaç duyar"
+      ],
+      "work": "Çalıştığınız konuyu küçük bir göreve dönüştürün, inşa edin, test edin veya deneyin. Bilginin kalıcı olması için adımları açıklamak için duraklayın.",
+      "tips": [
+        "Bir teoriyi okuduktan sonra hemen küçük bir egzersiz deneyin",
+        "Tekrar okumak yerine Flashcards kullanın veya soru alıştırmaları yapın",
+        "Birine bunun nasıl yapılacağını adım adım öğretin"
+      ]
+    }
+  }
+}

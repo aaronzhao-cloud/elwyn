@@ -5,7 +5,7 @@
     "testsIndexTitle": "Tous les tests — Auto-évaluations gratuites",
     "testsIndexDescription": "Auto-évaluations gratuites avec des résultats honnêtes : adéquation professionnelle, 16 types de personnalité, style d'attachement, langages d'amour, style de communication, style d'apprentissage, contrôle d'épuisement professionnel, adaptation à l'étranger et personnalité financière.",
     "testTitle": "{title} – Gratuit, honnête, sans inscription",
-    "quizTitle": "{title} — Free Test",
+    "quizTitle": "{title} — Test gratuit",
     "reportTitle": "Votre rapport",
     "reportDescription": "Votre rapport Elwyn personnalisé."
   },
@@ -34,7 +34,7 @@
     "about": "À propos",
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d'utilisation",
-    "rights": "© {year} Elwyn. All rights reserved."
+    "rights": "© {year} Elwyn. Tous droits réservés."
   },
   "common": {
     "startFree": "Commencez gratuitement",
@@ -256,10 +256,10 @@
       "strengthLine": "{name} ({score}/100) : vous êtes {phrase}{suffix}",
       "strengthAbove": "– au-dessus de ce dont ce rôle a habituellement besoin.",
       "strengthClose": "– proche de ce dont ce rôle a habituellement besoin.",
-      "gapLine": "{name}: the role usually needs around {need}, your answers suggest {you}. To close the gap: {tip}",
+      "gapLine": "{name} : le rôle nécessite généralement environ {need}, vos réponses suggèrent {you}. Pour combler l'écart : {tip}",
       "noGaps": "Aucun angle mort majeur sur les caractéristiques qui intéressent ce rôle : continuez à le prouver sur de vrais projets.",
       "why": "{work} Votre profil d'intérêt correspond à {riasecFit} % à ce que les personnes occupant ce poste aiment faire, et vos réponses en matière de personnalité sont {traitFit} % proches du profil typique du poste.",
-      "plan1": "Start with one small, real task in this field (3–4 hours a week) and finish something you can show. {watchOut}",
+      "plan1": "Commencez par une petite et réelle tâche dans ce domaine (3 à 4 heures par semaine) et terminez quelque chose que vous pouvez montrer. {watchOut}",
       "plan2": "Travaillez d’abord sur le plus grand écart. {gap} Demandez à quelqu'un déjà en poste 20 minutes de retour sur votre travail.",
       "plan3": "Regroupez votre travail dans une courte étude de cas et mettez-la sur votre CV ou votre portfolio. Postulez à 5 postes ou entreprenez un projet connexe dans votre emploi actuel."
     },

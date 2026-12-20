@@ -1,0 +1,287 @@
+{
+  "slug": "attachment-style",
+  "order": 3,
+  "engine": "quadrant",
+  "priceUsd": 6.99,
+  "minutes": 5,
+  "perDim": {
+    "anxiety": 15,
+    "avoidance": 15
+  },
+  "axes": {
+    "x": "avoidance",
+    "y": "anxiety"
+  },
+  "quadrants": {
+    "low-low": "secure",
+    "low-high": "anxious",
+    "high-low": "avoidant",
+    "high-high": "fearful"
+  },
+  "showBars": true,
+  "title": "Bağlanma Stili Testi",
+  "navTitle": "Ek Stili",
+  "tagline": "Yakın ilişkilerde nasıl bağ kurduğunuzu anlayın",
+  "metaDescription": "Çiftler, flörtler ve arkadaşlıklar için ücretsiz 30 soruluk bağlanma stili testi. Güvenli, endişeli, kaçınmacı veya korkulu tarzınızı görün ve ardından 6,99 $ karşılığında tam kılavuzun kilidini açın.",
+  "resultLabel": "Bağlanma stiliniz",
+  "resultMeta": "Yakınlık kaygısı ve kaçınmaya dayalı",
+  "barsTitle": "İki puanınız",
+  "disclaimer": "Bu rapor bir kişisel değerlendirme rehberidir; bir teşhis veya terapinin yerine geçmez. Bir ilişki güvensiz geliyorsa veya kendinizi bunalmış hissediyorsanız, nitelikli bir profesyonelle iletişime geçin.",
+  "locked": [
+    "Bağlanma tarzınız günlük anlarda nasıl görünüyor?",
+    "Yakınlık veya mesafe zor geldiğinde ne yaparsınız?",
+    "Flörtlerde, çiftlerde ve yakın arkadaşlıklarda nasıl görünürsünüz?",
+    "Daha güvende hissetmek için pratik adımlar",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Yakınınızdaki insanlarla nasıl bağlantı kurduğunuz pek çok şeyi şekillendirir: geç bir cevaba nasıl tepki vereceğiniz, ne kadar çabuk güveneceğiniz ve bir ilişki zorlaştığında ne yapacağınız. Bu 30 soruluk test iki şeyi ölçer: yakınlık konusunda ne kadar endişelendiğiniz ve başkalarına yaslanmaktan ne kadar kaçındığınız.",
+    "İki puan birlikte sizi dört bağlanma modelinden birine yerleştirir: güvenli, endişeli, kaçınan veya korkulu. Deseninizi ücretsiz görün, ardından 6,99 $ karşılığında tam kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Bağlanma kaygısı: Yakınlığınızı ve onayınızı kaybetme konusunda ne kadar endişeleniyorsunuz?",
+    "Bağlanmadan kaçınma: başkalarına bağımlı olmayı ne kadar zor buluyorsunuz?",
+    "Tarzınız: Güvenli, Endişeli, Kaçınan veya Korkudan Kaçınan",
+    "Günlük yakın ilişkileri şekillendirmek için iki puanınız nasıl birleşiyor?"
+  ],
+  "faq": [
+    {
+      "q": "Bu çiftler için uygun mu?",
+      "a": "Evet. Genel olarak yakın ilişkiler, flörtler, uzun süreli çiftler ve yakın arkadaşlıklar için yazılmıştır. Onu tek başına alabilirsin; sonuçları bir partnerle karşılaştırmak isteğe bağlıdır."
+    },
+    {
+      "q": "Bu klinik bir test mi yoksa tanı mı?",
+      "a": "Hayır. Bağlanma araştırmalarından esinlenilmiştir ve günlük öz değerlendirme için yazılmıştır. Hiçbir şeyi teşhis etmez ve bir terapistin yerini tutmaz."
+    },
+    {
+      "q": "Bağlanma stilim değişebilir mi?",
+      "a": "Evet. Bağlanma kalıpları öğrenilir ve yeni deneyimler, ilişkiler ve çabalarla değişebilir; sonucunuz şu anın anlık bir görüntüsüdür, ömür boyu hapis cezası değil."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: bağlanma stiliniz ve iki puan çubuğunuz. Ücretli (bir defalık 6,99 ABD doları): kalıpları, ilişki üzerindeki etkisini ve pratik adımları içeren tam kılavuz."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anxiety",
+      "name": "Yakınlık kaygısı"
+    },
+    {
+      "key": "avoidance",
+      "name": "Yakınlıktan kaçınma"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Değer verdiğim insanların beni, benim onları önemsediğim kadar umursamamasından endişeleniyorum."
+    },
+    {
+      "id": "a2",
+      "text": "Partnerimin ya da yakın arkadaşlarımın beni hâlâ yanımda istediklerine dair güvenceye sıklıkla ihtiyaç duyarım."
+    },
+    {
+      "id": "a3",
+      "text": "Sevdiğim birinin cevap vermesi uzun sürdüğünde endişeleniyorum."
+    },
+    {
+      "id": "a4",
+      "text": "Bazen yakınımdaki insanların gitmesinden korkuyorum."
+    },
+    {
+      "id": "a5",
+      "text": "Birinin ses tonunda küçük değişiklikler fark ediyorum ve bir şeylerin ters gittiğinden endişeleniyorum."
+    },
+    {
+      "id": "a6",
+      "text": "Planlar kısa sürede değiştiğinde, diğer kişinin benden kaçındığından endişeleniyorum."
+    },
+    {
+      "id": "a7",
+      "text": "Yakınımla yaşadığım bir anlaşmazlıktan sonra sakinleşmekte zorlanıyorum."
+    },
+    {
+      "id": "a8",
+      "text": "İnsanların bana olan ilgilerini kaybetmelerini engellemenin yollarını düşünüyorum."
+    },
+    {
+      "id": "a9",
+      "text": "Özellikle stres altındayken kendimi muhtaç hissedebiliyorum."
+    },
+    {
+      "id": "a10",
+      "text": "İnsanların kaldıramayacağı kadar fazla olduğumdan endişeleniyorum."
+    },
+    {
+      "id": "a11",
+      "text": "Yakınımdaki insanların bana gerçekten önem verip vermediği konusunda nadiren endişelenirim."
+    },
+    {
+      "id": "a12",
+      "text": "Birisi sessiz olduğunda, genellikle onun sadece meşgul olduğunu varsayarım."
+    },
+    {
+      "id": "a13",
+      "text": "Bir arkadaşımın ya da partnerimin yanıt vermesi için bir süre beklemek zorunda kaldığımda sakin kalırım."
+    },
+    {
+      "id": "a14",
+      "text": "Kendimi güvende hissetmek için sık sık sevgi belirtilerine ihtiyacım var."
+    },
+    {
+      "id": "a15",
+      "text": "Bazen geri çekilerek veya kanıt isteyerek birisinin hâlâ umursayıp umursamadığını test ediyorum."
+    },
+    {
+      "id": "v1",
+      "text": "Kimseye güvenmemeyi tercih ederim, sevdiğim insanlara bile."
+    },
+    {
+      "id": "v2",
+      "text": "İşler çok yaklaştığında geri çekilme dürtüsü hissediyorum."
+    },
+    {
+      "id": "v3",
+      "text": "Yakınımdaki insanlarla duygularımı konuşmak benim için zordur."
+    },
+    {
+      "id": "v4",
+      "text": "Kişisel meselelerimi kendime saklamayı severim."
+    },
+    {
+      "id": "v5",
+      "text": "Birisi benim istediğimden daha fazla yakınlık isterse rahatsız olurum."
+    },
+    {
+      "id": "v6",
+      "text": "Başka birine yaslanmak yerine sorunlarla tek başıma uğraşmayı tercih ederim."
+    },
+    {
+      "id": "v7",
+      "text": "'Seni özledim' veya 'Sana ihtiyacım var' diyen ilk kişi olmaktan kaçınıyorum."
+    },
+    {
+      "id": "v8",
+      "text": "Bir ilişki çok çabuk ciddileştiğinde kendimi huzursuz hissediyorum."
+    },
+    {
+      "id": "v9",
+      "text": "İncindiğimde konuşmak yerine geri çekiliyorum."
+    },
+    {
+      "id": "v10",
+      "text": "Ben incinmeyeyim diye insanları kol mesafesinde tutuyorum."
+    },
+    {
+      "id": "v11",
+      "text": "Yakınımdaki insanlara güvenmeyi kolay buluyorum."
+    },
+    {
+      "id": "v12",
+      "text": "Endişelerimi partnerim veya yakın arkadaşımla rahatlıkla paylaşabilirim."
+    },
+    {
+      "id": "v13",
+      "text": "Desteğe ihtiyacım olduğunda fazla tereddüt etmeden ulaşıyorum."
+    },
+    {
+      "id": "v14",
+      "text": "Daha fazla duygusal yakınlık gerektiren ilişkilerden geri adım attım."
+    },
+    {
+      "id": "v15",
+      "text": "Sevdiğim insanlarla nasıl hissettiğimi açıklarken kendimi güvende hissediyorum."
+    }
+  ],
+  "profiles": {
+    "secure": {
+      "name": "Güvenli",
+      "tagline": "Yakınlık ve mekan konusunda rahat.",
+      "summary": "İnsanlara güvenmeyi ve ihtiyacınız olanı istemeyi oldukça kolay buluyorsunuz. Kendinizi kaybetmeden yakınlaşabilir ve ilişkinin solması endişesi taşımadan ayrı vakit geçirebilirsiniz.",
+      "strengths": [
+        "İhtiyaçlarınızı ima etmek yerine doğrudan iletirsiniz",
+        "Paniğe kapılmadan veya kapanmadan anlaşmazlığın üstesinden gelebilirsiniz",
+        "Skoru tutmadan destek verir ve kabul edersiniz"
+      ],
+      "growth": [
+        "Herkesin yakınlığı sizin kadar kolay bulduğunu varsaymayın",
+        "Sizinle yarı yolda buluşmaya hazır olmayan ortaklara aşırı verme konusunda dikkatli olun",
+        "Kontrol etmeye devam edin — güvenli olması hiçbir şeyin üzerinde çalışılması gerekmediği anlamına gelmez"
+      ],
+      "relationships": "Tutarlılık yoluyla güven oluşturursunuz ve çatışma sonrasında hızla onarırsınız. Genellikle bir ilişkide sakin dayanak noktasısınız.",
+      "tips": [
+        "Tahmin etmek yerine partnerinize kendisini güvende hissettiren şeyin ne olduğunu sorun",
+        "Daha büyük bir şikayete dönüşmeden önce bu hafta küçük bir ihtiyacınızı söyleyin",
+        "İlişkinizin yanı sıra kendi arkadaşlıklarınızı ve ilgi alanlarınızı da canlı tutun"
+      ]
+    },
+    "anxious": {
+      "name": "endişeli",
+      "tagline": "Derinden önemsiyorsunuz ve yakınlığınızı kaybetme konusunda endişeleniyorsunuz.",
+      "summary": "Yakın ilişkilerde olayları güçlü bir şekilde hissedersiniz ve küçük değişimleri hızla fark edersiniz. Birisi uzaklaştığında veya sessizleştiğinde, zihniniz boşluğu endişeyle doldurur ve daha fazlasına ulaşabilir, güvence isteyebilir veya sakinleşmekte zorlanabilirsiniz.",
+      "strengths": [
+        "İlişkiye derinden bağlı ve dikkatli",
+        "Bir şeyin kapalı olduğunu hemen fark edin",
+        "Sevgi ve çaba konusunda cömert"
+      ],
+      "growth": [
+        "Küçük sessizlikler her zaman bir uyarı işareti değildir",
+        "Güvence arayışı bir teste dönüşürse insanları uzaklaştırabilir",
+        "Değeriniz başkasının ruh haline göre belirlenmez"
+      ],
+      "relationships": "Seçilmiş hissetmek istiyorsunuz ve bunu yaptığınızda tam olarak ortaya çıkıyorsunuz. İhtiyaçlarla ilgili açık ve düzenli iletişim, ipuçları veya testlerden çok daha fazlasını yapmanıza yardımcı olur.",
+      "tips": [
+        "Yavaş bir cevaba tepki vermeden önce 20 dakika bekleyin ve dikkatinizi çekecek bir şey yapın",
+        "Test etmek yerine doğrudan neye ihtiyacınız olduğunu sorun ('Kısa bir mesaj yerleşmeme yardımcı olur')",
+        "Geri çekilme veya kovalama dürtüsü hissettiğinizde, önce bu duyguyu yazın"
+      ]
+    },
+    "avoidant": {
+      "name": "Kaçıngan",
+      "tagline": "Bağımsızlığa değer veriyorsunuz ve duygularınızı göğsünüze yakın tutuyorsunuz.",
+      "summary": "İşleri tek başınıza halletmeye alışkınsınız ve nefes alacak alanınız olduğunda kendinizi en rahat hissedersiniz. Bir ilişki daha fazla yakınlık veya duygu istediğinde içgüdünüz eğilmek yerine geri adım atmak olur.",
+      "strengths": [
+        "Baskı altında sakin ve yetenekli",
+        "Başkalarının bağımsızlığına saygılı",
+        "Sorunları drama yaratmadan çözer"
+      ],
+      "growth": [
+        "Uzaklaşmak umursamıyormuş gibi görünebilir",
+        "Duyguları ifade etmek bir beceridir; pratik yaptıkça kolaylaşır",
+        "Bağımsızlık hiç kimseye ihtiyaç duymamakla aynı şey değildir"
+      ],
+      "relationships": "Güvenilirlik ve pratik yardım yoluyla özen gösterirsiniz. Küçük duygularla başlayarak, insanları biraz içeri almak, sessizce isteyebileceğiniz yakınlığı oluşturur.",
+      "tips": [
+        "Güvendiğiniz biriyle günde bir dürüst duyguyu paylaşın",
+        "Biraz boşluk istediğinizde susmak yerine 'Bir saate ihtiyacım var, üzgün değilim' deyin",
+        "Geri çekilme ve odada fazladan bir dakika kalma dürtüsüne dikkat edin"
+      ]
+    },
+    "fearful": {
+      "name": "Korkulu-kaçıngan",
+      "tagline": "Yakınlık istiyorsunuz ve aynı zamanda kendinizi koruma dürtüsünü de hissediyorsunuz.",
+      "summary": "Derin bir bağ kurmaya can atıyorsunuz ama o yakınlaştığında kendinizi korumak için güçlü bir çekim hissediyorsunuz. Bu, heyecanlanıp sonra geri adım atmak, güvence istemek ve sonra ona güvenmeyi zor bulmak gibi görünebilir.",
+      "strengths": [
+        "Başkalarına karşı son derece şefkatli ve duyarlı",
+        "Bir şeylerin yolunda gitmediğine dair güçlü farkındalık",
+        "Kendinizi güvende hissettiğinizde gerçek anlamda büyüyebilirsiniz"
+      ],
+      "growth": [
+        "İtme-çekme sizin ve yakınınızdaki insanlar için kafa karıştırıcı olabilir",
+        "Hızlı güvenin ardından ani mesafe yavaşlamaya değer",
+        "Eski acılar şimdiki andan daha yüksek sesle konuşabilir"
+      ],
+      "relationships": "Sabırlı, öngörülebilir insanlarla ve açık anlaşmalarla en iyisini yaparsınız. İtme-çekme modeliniz hakkında yüksek sesle konuşmak, gücünü bir miktar azaltır.",
+      "tips": [
+        "Güvendiğiniz birine şunu söyleyin: 'Bazen gerçekten yakın olmak istediğimde uzaklaşıyorum'",
+        "Geri çekilme isteği duyduğunuzda bunu söyleyin ve giriş saati üzerinde anlaşın",
+        "Eski deneyimler sürekli tekrarlanıyorsa bir terapistten veya danışmandan destek alın"
+      ]
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "siteTitle": "Elwyn - Tes Mandiri yang Jujur dengan Hasil Gratis",
+    "siteDescription": "Penilaian mandiri gratis: kesesuaian karier, 16 tipe kepribadian, gaya keterikatan, bahasa cinta, gaya komunikasi, gaya belajar, pemeriksaan kelelahan, penyesuaian luar negeri, dan kepribadian uang. Lihat hasil Anda gratis; laporan lengkap adalah pembayaran satu kali.",
+    "testsIndexTitle": "Semua Tes — Penilaian Mandiri Gratis",
+    "testsIndexDescription": "Penilaian diri gratis dengan hasil jujur: kesesuaian karier, 16 tipe kepribadian, gaya keterikatan, bahasa cinta, gaya komunikasi, gaya belajar, pemeriksaan kelelahan, penyesuaian luar negeri, dan kepribadian uang.",
+    "testTitle": "{title} — Gratis, Jujur, Tanpa Mendaftar",
+    "quizTitle": "{title} — Tes Gratis",
+    "reportTitle": "Laporan Anda",
+    "reportDescription": "Laporan Elwyn pribadi Anda."
+  },
+  "nav": {
+    "home": "Rumah",
+    "tests": "Tes",
+    "howItWorks": "Bagaimana cara kerjanya",
+    "faq": "Pertanyaan Umum",
+    "cta": "Ikuti tes gratis",
+    "language": "Bahasa"
+  },
+  "footer": {
+    "tests": "Tes",
+    "elwyn": "Elwyn",
+    "company": "Perusahaan",
+    "allTests": "Semua tes",
+    "careerFit": "Tes kecocokan karir",
+    "type16": "16 tipe kepribadian",
+    "attachment": "Gaya lampiran",
+    "money": "Kepribadian uang",
+    "howItWorks": "Bagaimana cara kerjanya",
+    "faq": "Pertanyaan Umum",
+    "guides": "Panduan",
+    "shouldIChangeJobs": "Haruskah saya berganti pekerjaan?",
+    "whatCareerFitsMe": "Karier apa yang cocok untuk saya?",
+    "about": "Tentang",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan",
+    "rights": "© {year} Elwyn. Semua hak dilindungi undang-undang."
+  },
+  "common": {
+    "startFree": "Mulai gratis",
+    "details": "Detail",
+    "allTests": "Semua tes",
+    "retake": "Ikuti kembali tesnya",
+    "downloadPdf": "Unduh PDF",
+    "aboutTest": "← Tentang tes ini",
+    "questionsLine": "{n} pertanyaan · {min} menit · {price} laporan lengkap",
+    "testsIndexQuestionsLine": "{n} pertanyaan · {min} menit · hasil gratis · {price} laporan lengkap",
+    "questionCount": "{n} pertanyaan",
+    "minutesCount": "{min} mnt"
+  },
+  "home": {
+    "heroBadge": "Hasil gratis · Tidak perlu mendaftar",
+    "heroTagline": "Penilaian diri",
+    "heroTitleA": "Kenali diri Anda sedikit lebih baik.",
+    "heroTitleB": "Lihat hasil Anda gratis.",
+    "heroSubtitle": "Sembilan penilaian diri secara cepat — mulai dari kesesuaian karier dan tipe kepribadian hingga gaya keterikatan, komunikasi, kebiasaan keuangan, dan kelelahan. Jawab dengan jujur, lihat hasil Anda secara gratis, dan buka laporan lengkap hanya jika Anda menginginkan detailnya.",
+    "browseAll": "Jelajahi semua tes",
+    "careerFit": "Tes kecocokan karir",
+    "noteTitle": "Jujur menurut desain:",
+    "noteDesc": "Tidak diperlukan akun. Setiap tes membutuhkan waktu 3–8 menit. Ini adalah alat refleksi diri, bukan nasihat medis, psikologis atau keuangan.",
+    "testsEyebrow": "Tes",
+    "testsHeading": "Pilih tes",
+    "testsIntro": "Setiap tes memberi Anda hasil gratis. Laporan lengkapnya adalah pembayaran satu kali — tanpa berlangganan.",
+    "whyTagline": "Kenapa Elwyn",
+    "whyTitle": "Hasil sebenarnya bisa Anda gunakan",
+    "whySubtitle": "Tidak ada pembicaraan horoskop empat huruf. Jawaban yang jelas, batasan yang jujur, dan sesuatu untuk dicoba minggu ini.",
+    "features": [
+      {
+        "title": "Hasil gratis dulu",
+        "description": "Anda melihat jenis, level, atau kecocokan utama Anda sebelum membayar apa pun. Tidak ada gerbang email untuk melihat bagian gratis."
+      },
+      {
+        "title": "Bahasanya sederhana, tanpa jargon",
+        "description": "Skor dijelaskan dalam kata-kata sehari-hari, dengan langkah-langkah praktis selanjutnya - bukan istilah psikologi."
+      },
+      {
+        "title": "Harga satu kali, tanpa berlangganan",
+        "description": "Laporan lengkap berharga $5,90–$9,90 satu kali. Tanpa akun, tanpa biaya berulang, simpan sebagai PDF."
+      },
+      {
+        "title": "Jujur tentang batasan",
+        "description": "Kami mengatakan dengan jelas apa hasil masing-masing dan apa yang tidak. Tidak ada diagnosis klinis, tidak ada saran investasi, tidak ada klaim berlebihan."
+      }
+    ],
+    "stepsTagline": "Bagaimana cara kerjanya",
+    "stepsTitle": "Dari pertanyaan hingga wawasan bermanfaat dalam beberapa menit",
+    "stepsSubtitle": "Satu pertanyaan per layar. Kembali kapan saja.",
+    "steps": [
+      {
+        "title": "1. Pilih tes",
+        "description": "Sembilan tes meliputi pekerjaan, kepribadian, hubungan, pembelajaran, uang dan stres."
+      },
+      {
+        "title": "2. Jawablah dengan jujur",
+        "description": "3–8 menit. Pertanyaan digilir pada setiap kunjungan sehingga pengambilan ulang terasa segar."
+      },
+      {
+        "title": "3. Lihat hasil Anda gratis",
+        "description": "Jenis, kode, atau level Anda — ditambah bilah skor yang dapat membantu."
+      },
+      {
+        "title": "4. Buka kunci laporan lengkap jika Anda menginginkannya",
+        "description": "Pembayaran satu kali. Kekuatan, titik buta, tip praktis, dan PDF yang dapat Anda cetak."
+      }
+    ],
+    "stepsCta": "Jelajahi semua tes",
+    "faqTagline": "Pertanyaan Umum",
+    "faqTitle": "Pertanyaan, terjawab",
+    "faq": [
+      {
+        "q": "Tes apa yang bisa saya ikuti?",
+        "a": "Kesesuaian karir, 16 tipe kepribadian, gaya keterikatan, bahasa cinta, gaya komunikasi, gaya belajar, pemeriksaan diri kelelahan, penyesuaian diri di luar negeri, dan kepribadian uang."
+      },
+      {
+        "q": "Apakah ini diagnosis psikologis?",
+        "a": "Tidak. Setiap tes adalah alat refleksi diri yang dibangun dari jawaban Anda sendiri. Ini tidak mendiagnosis kondisi apa pun — jika Anda mengalami kesulitan, bicarakan dengan profesional yang berkualifikasi."
+      },
+      {
+        "q": "Apa yang gratis dan apa yang berbayar?",
+        "a": "Gratis: hasil utama Anda dan bilah skor jika relevan. Berbayar: laporan lengkap dengan bagian terperinci dan tip praktis. Setiap tes mencantumkan harganya sebelum Anda membayar."
+      },
+      {
+        "q": "Apakah saya memerlukan akun atau email?",
+        "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi. Pembayaran ditangani oleh Creem."
+      },
+      {
+        "q": "Apakah pertanyaan yang sama ditanyakan setiap saat?",
+        "a": "Tidak. Setiap kunjungan menghasilkan serangkaian pertanyaan baru yang seimbang dan mengacak urutannya, sehingga mengulang tes terasa segar."
+      },
+      {
+        "q": "Bisakah saya mendapatkan pengembalian dana?",
+        "a": "Jika laporan tidak dimuat atau ada yang rusak, hubungi support@elwyn.app dan kami akan memperbaikinya. Lihat halaman Persyaratan untuk detailnya."
+      }
+    ],
+    "ctaTitle": "Siap untuk memahami diri Anda sedikit lebih baik?",
+    "ctaSubtitle": "Hasil gratis di setiap tes. Laporan lengkap adalah pembayaran satu kali — tanpa berlangganan.",
+    "ctaBrowse": "Jelajahi semua tes",
+    "ctaHow": "Bagaimana cara kerjanya"
+  },
+  "tests": {
+    "eyebrow": "Tes",
+    "h1": "Penilaian mandiri gratis",
+    "intro": "Pilih tes, jawab dengan jujur, dan lihat hasilnya secara gratis. Setiap tes adalah alat refleksi diri — tanpa akun, tanpa berlangganan, dan laporan lengkap hanya dibayar satu kali jika Anda menginginkan detail lebih lanjut.",
+    "disclaimer": "Semua tes hanya untuk refleksi. Itu bukan nasihat medis, psikologis, keuangan atau hukum. Penilaian tim untuk tim kecil direncanakan nanti."
+  },
+  "testDetail": {
+    "breadcrumbHome": "Tes",
+    "startTest": "Mulai tes gratis",
+    "questionsLine": "{n} pertanyaan · tentang {min} mnt · tidak perlu akun",
+    "looksAt": "Apa yang dilihat dari tes ini",
+    "freeVsPaid": "Pratinjau gratis vs laporan lengkap",
+    "free": "Gratis",
+    "fullReport": "Laporan lengkap — {price} satu kali",
+    "oneTimeNote": "Pembayaran satu kali. Tidak ada langganan. Checkout ditangani dengan aman oleh Creem. Anda dapat menyimpan laporan sebagai PDF dari browser Anda.",
+    "pleaseNote": "Harap diperhatikan:",
+    "faq": "Pertanyaan Umum",
+    "tryFree": "Cobalah secara gratis",
+    "tryFreeText": "{n} pertanyaan, sekitar {min} menit. Lihat hasil Anda sebelum Anda memutuskan laporan lengkap.",
+    "otherTests": "Tes lainnya:",
+    "seeAll": "Lihat semua tes",
+    "barsFreeItem": "Bilah skor Anda untuk setiap area"
+  },
+  "quiz": {
+    "questionOf": "Pertanyaan {n} dari {total}",
+    "likertHint": "Seberapa akurat hal ini menggambarkan diri Anda?",
+    "choiceHint": "Pilih opsi yang paling cocok untuk Anda",
+    "back": "Kembali",
+    "startOver": "Mulai dari awal",
+    "scoringTitle": "Mencetak jawaban Anda…",
+    "scoringDesc": "Ini memerlukan waktu beberapa detik.",
+    "saveError": "Tidak dapat menyimpan jawaban Anda ({err}). Silakan periksa koneksi Anda dan pilih opsi terakhir lagi.",
+    "scale": [
+      "Sangat tidak setuju",
+      "Tidak setuju",
+      "Netral",
+      "Setuju",
+      "Sangat setuju"
+    ]
+  },
+  "report": {
+    "loadingTitle": "Memuat laporan Anda…",
+    "loadingDesc": "Jika Anda baru saja membayar, halaman ini mungkin disegarkan selama beberapa detik.",
+    "errorTitle": "Laporan tidak ditemukan",
+    "errorCta": "Ikuti tes gratis",
+    "notFound": "Tautan laporan ini tidak ada. Periksa tautannya, atau ikuti tes untuk membuat yang baru.",
+    "buildFail": "Terjadi masalah saat membuat laporan Anda. Harap segarkan halaman.",
+    "loadFail": "Tidak dapat memuat laporan Anda ({err}). Harap segarkan halaman.",
+    "missingLink": "Tautan laporan tidak ada. Ikuti tes untuk mendapatkan laporan Anda sendiri.",
+    "confirming": "Mengonfirmasi pembayaran Anda…",
+    "confirmingDesc": "Tunggu sebentar — ini biasanya memakan waktu beberapa detik.",
+    "freePreview": "Pratinjau gratis",
+    "previewIntro": "Inilah yang ditunjukkan oleh jawaban Anda. Buka kunci laporan lengkap untuk melihat detailnya.",
+    "unlockTitle": "Buka kunci laporan lengkap",
+    "unlockBtn": "Buka kunci laporan lengkap — {price}",
+    "unlockSub": "Pembayaran satu kali. Tidak ada langganan. Pembayaran oleh Creem.",
+    "lockedFallback": [
+      "Detail laporan lengkap",
+      "Langkah praktis selanjutnya",
+      "PDF bersih yang dapat Anda simpan"
+    ],
+    "yourResult": "Hasil Anda",
+    "yourScores": "Skor Anda",
+    "moreScores": "Skor lebih banyak",
+    "codeLabel": "Kode",
+    "paidEyebrow": "Laporan lengkap Anda",
+    "match": "{fit}% cocok",
+    "strengths": "Kekuatan",
+    "gaps": "Kesenjangan yang harus ditutup",
+    "plan": "rencana 90 hari",
+    "month": "Bulan {n}",
+    "top3": "3 pertandingan teratas Anda",
+    "otherRoles": "Peran dekat lainnya",
+    "openingCheckout": "Membuka pembayaran aman…",
+    "paymentsNotOpen": "Pembayaran untuk laporan ini belum dibuka. Harap segera periksa kembali.",
+    "checkoutUnavailable": "Pembayaran untuk sementara tidak tersedia. Silakan coba lagi sebentar lagi.",
+    "networkError": "kesalahan jaringan",
+    "downloadPdf": "Unduh PDF",
+    "retake": "Ikuti kembali tes",
+    "allTests": "Semua tes"
+  },
+  "server": {
+    "blockStrengths": "Kekuatan Anda",
+    "blockGrowth": "Di mana Anda bisa berkembang",
+    "blockWork": "Di tempat kerja",
+    "blockRelationships": "Dalam hubungan dekat",
+    "blockTips": "Langkah praktis selanjutnya",
+    "highestScore": "Skor tertinggi Anda adalah {name} ({score}%).",
+    "lowestScore": "Skor terendah Anda adalah {name} ({score}%).",
+    "defaultDisclaimer": "Laporan ini adalah alat refleksi diri yang dibangun dari jawaban Anda sendiri. Ini bukan diagnosis psikologis atau medis.",
+    "careerResultLabel": "Pertandingan karir terbaik Anda",
+    "careerResultMeta": "Kode Belanda (minat)",
+    "careerResultTagline": "Cocokkan skor 0–100, berdasarkan minat dan jawaban kepribadian Anda.",
+    "careerBarsTitle": "Profil kepribadian Anda",
+    "careerExtraBarsTitle": "Profil minat Anda (RIASEC)",
+    "traits": {
+      "O": "Keterbukaan",
+      "C": "Kehati-hatian",
+      "E": "Ekstraversi",
+      "A": "Keramahan",
+      "N": "Reaktivitas emosional"
+    },
+    "riasec": {
+      "R": "Realistis",
+      "I": "Investigasi",
+      "A": "Artistik",
+      "S": "Sosial",
+      "E": "Wirausaha",
+      "C": "Konvensional"
+    },
+    "careerFallback": {
+      "disclaimer": "Laporan ini adalah alat refleksi diri yang dibangun dari jawaban Anda sendiri. Ini bukanlah diagnosis psikologis, dan skor pertandingan bukanlah jaminan kesuksesan dalam pekerjaan.",
+      "headline": "Pasangan terkuat Anda: {name}",
+      "summary": "Jawaban Anda paling kuat menunjuk pada {first} ({firstFit}% cocok), diikuti oleh {second} ({secondFit}%) dan {third} ({thirdFit}%). Peran dekat lainnya: {others}. Sifat Anda yang paling jelas adalah {trait}: {phrase}.",
+      "othersItem": "{name} ({fit}%)",
+      "othersJoin": ", ",
+      "strengthLine": "{name} ({score}/100): Anda {phrase}{suffix}",
+      "strengthAbove": "— melebihi apa yang biasanya dibutuhkan peran ini.",
+      "strengthClose": "— mendekati apa yang biasanya dibutuhkan peran ini.",
+      "gapLine": "{name}: peran biasanya dibutuhkan sekitar {need}, jawaban Anda menyarankan {you}. Untuk menutup kesenjangan: {tip}",
+      "noGaps": "Tidak ada titik buta besar pada sifat-sifat yang menjadi perhatian peran ini — terus buktikan dalam proyek nyata.",
+      "why": "{work} Profil minat Anda sesuai {riasecFit}% dengan apa yang disukai orang-orang dalam peran ini, dan jawaban kepribadian Anda {traitFit}% mendekati profil umum peran tersebut.",
+      "plan1": "Mulailah dengan satu tugas kecil dan nyata di bidang ini (3–4 jam seminggu) dan selesaikan sesuatu yang dapat Anda tunjukkan. {watchOut}",
+      "plan2": "Kerjakan kesenjangan terbesar terlebih dahulu. {gap} Mintalah masukan selama 20 menit kepada seseorang yang sudah memegang peran tersebut mengenai pekerjaan Anda.",
+      "plan3": "Kemas pekerjaan Anda ke dalam studi kasus singkat dan masukkan ke dalam CV atau portofolio Anda. Lamar ke 5 peran, atau ambil proyek terkait dalam pekerjaan Anda saat ini."
+    },
+    "traitInfo": {
+      "O": {
+        "high": "rasa ingin tahu, imajinatif, dan terbuka terhadap ide-ide baru",
+        "low": "praktis, membumi dan lebih menyukai cara-cara yang sudah terbukti",
+        "tip": "pilih satu proyek sampingan kecil di area baru dan selesaikan."
+      },
+      "C": {
+        "high": "terorganisir, dapat diandalkan, dan tindak lanjut",
+        "low": "fleksibel dan spontan, tidak terikat oleh rutinitas",
+        "tip": "gunakan rencana mingguan sederhana dan lacak tenggat waktu hingga tindak lanjut menjadi otomatis."
+      },
+      "E": {
+        "high": "diberi energi oleh orang-orang dan percakapan",
+        "low": "nyaman bekerja dengan tenang dan mandiri",
+        "tip": "angkat bicara sekali dalam setiap rapat dan berikan kabar singkat kepada tim Anda setiap minggunya."
+      },
+      "A": {
+        "high": "kooperatif, empatik, dan berorientasi pada tim",
+        "low": "lugas, berpikiran keras, dan bersedia menantang orang lain",
+        "tip": "berlatihlah mendengarkan secara aktif dan mintalah umpan balik dari rekan satu tim tentang cara Anda menangani perselisihan."
+      },
+      "N": {
+        "high": "cepat merasakan tekanan dan waspada terhadap risiko",
+        "low": "tenang dan stabil di bawah tekanan",
+        "tip": "lindungi tidur dan olahraga, dan bagi tugas-tugas besar menjadi langkah-langkah kecil agar stres tetap terkendali."
+      }
+    }
+  }
+}

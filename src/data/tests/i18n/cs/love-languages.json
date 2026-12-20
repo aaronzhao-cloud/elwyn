@@ -1,0 +1,338 @@
+{
+  "slug": "love-languages",
+  "order": 4,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "words": 5,
+    "time": 5,
+    "tokens": 5,
+    "help": 5,
+    "closeness": 5,
+    "growth": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Jazykový test lásky",
+  "navTitle": "Jazyky lásky",
+  "tagline": "Zjistěte, jak se cítíte nejvíce milováni a opečováváni",
+  "metaDescription": "Zdarma 30otázkový jazykový test lásky pro páry a seznamky. Najděte svůj nejlepší způsob, jak se cítit milován, a poté odemkněte kompletního průvodce vztahem za 9,90 $.",
+  "resultLabel": "Váš nejlepší způsob, jak se cítit milován",
+  "resultMeta": "Jedna ze šesti milostných preferencí",
+  "barsTitle": "Tvých šest preferencí",
+  "disclaimer": "Tato zpráva je průvodcem sebereflexe pro pochopení vašich preferencí v blízkých vztazích. Není to diagnóza ani vztahový verdikt.",
+  "locked": [
+    "Vaše primární a sekundární preference lásky",
+    "Co ve vás vyvolává pocit, že jste milováni – a co vás tiše vyčerpává",
+    "Jak požádat o to, co potřebujete, aniž by to znělo náročně",
+    "Co dát partnerovi s jiným stylem",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Lidé se cítí milováni různými způsoby: někteří potřebují slova, někteří potřebují čas, někteří potřebují pomoci s nádobím. Tento test s 30 otázkami měří šest preferencí – od povzbudivých slov a soustředěného času po promyšlené dárky, praktickou pomoc, vřelou blízkost a sdílený růst.",
+    "Podívejte se na svůj primární styl lásky zdarma. Odemkněte si úplného průvodce za 9,90 $, abyste pochopili svůj druhotný styl, co vás vyčerpává a jak požádat o to, co potřebujete – ať už randíte nebo ženatý."
+  ],
+  "highlights": [
+    "Povzbuzující slova – komplimenty, uznání a upřímná chvála",
+    "Soustředěný čas — nerozdělená pozornost bez telefonu v ruce",
+    "Promyšlené žetony – malé dárky, které ukazují, že si někdo pamatuje",
+    "Praktická pomoc – někdo, kdo vám usnadní den",
+    "Vřelá blízkost – objetí, držení ruky, fyzické pohodlí",
+    "Sdílený růst — partner, který podporuje vaše cíle a růst"
+  ],
+  "faq": [
+    {
+      "q": "Je to „5 jazyků lásky“?",
+      "a": "Ne. Toto je nezávislý test se šesti preferenčními oblastmi a našimi vlastními otázkami. Není spojen s žádnou knihou ani hodnocením chráněným ochrannou známkou."
+    },
+    {
+      "q": "Zvládnou to páry společně?",
+      "a": "Ano – to je jeden z nejlepších způsobů, jak jej použít. Vezměte to samostatně, porovnejte své nejlepší styly a promluvte si o tom, co každý z vás potřebuje víc."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: váš nejlepší styl lásky a vašich šest skóre. Placené (9,90 $, jednorázově): úplný průvodce vaším sekundárním stylem, tím, co vás vyčerpává, jak se ptát na vaše potřeby a tipy na kompatibilitu."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "words",
+      "name": "Povzbuzující slova"
+    },
+    {
+      "key": "time",
+      "name": "Soustředěný čas"
+    },
+    {
+      "key": "tokens",
+      "name": "Promyšlené žetony"
+    },
+    {
+      "key": "help",
+      "name": "Praktická pomoc"
+    },
+    {
+      "key": "closeness",
+      "name": "Teplá blízkost"
+    },
+    {
+      "key": "growth",
+      "name": "Sdílený růst"
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "text": "Nejvíc se o mě zajímá, když mi někdo říká, že je na mě hrdý."
+    },
+    {
+      "id": "w2",
+      "text": "Upřímný kompliment mi může udělat celý den."
+    },
+    {
+      "id": "w3",
+      "text": "Potřebuji slyšet „miluji tě“ nebo „vážím si tě“, nejen to předpokládat."
+    },
+    {
+      "id": "w4",
+      "text": "Zraňující slova ve mně zůstávají dlouho."
+    },
+    {
+      "id": "w5",
+      "text": "Když mi někdo poděkuje za něco malého, cítím se skutečně vidět."
+    },
+    {
+      "id": "t1",
+      "text": "Pomalá večeře bez telefonu pro mě znamená víc než drahý dárek."
+    },
+    {
+      "id": "t2",
+      "text": "Cítím se milován, když mi někdo věnuje svou plnou pozornost."
+    },
+    {
+      "id": "t3",
+      "text": "Nejvíc trávím čas spolu, když jsme jen my dva."
+    },
+    {
+      "id": "t4",
+      "text": "Zrušené plány mě bolí víc, než si lidé uvědomují."
+    },
+    {
+      "id": "t5",
+      "text": "Procházka a skutečný rozhovor je moje představa dokonalého večera."
+    },
+    {
+      "id": "g1",
+      "text": "Malé překvapení, které ukazuje, že si o mně někdo něco pamatoval, znamená hodně."
+    },
+    {
+      "id": "g2",
+      "text": "Smysluplné dárky, poznámky nebo suvenýry schovávám roky."
+    },
+    {
+      "id": "g3",
+      "text": "Když mi někdo z výletu vrátí nějakou maličkost, cítím, že je o mě postaráno."
+    },
+    {
+      "id": "g4",
+      "text": "Promyšlený dárek říká „Já tě znám“ víc než drahý."
+    },
+    {
+      "id": "g5",
+      "text": "Zapomenutí na důležité rande zabolí víc, než si obvykle dávám najevo."
+    },
+    {
+      "id": "h1",
+      "text": "Cítím se milován, když mi někdo pomáhá s úkolem, když jsem unavený nebo zaneprázdněný."
+    },
+    {
+      "id": "h2",
+      "text": "Činy pro mě znamenají víc než slova."
+    },
+    {
+      "id": "h3",
+      "text": "Když můj partner zvládne práci, kterou nemám rád, cítím, že je o mě postaráno."
+    },
+    {
+      "id": "h4",
+      "text": "Znamená to hodně, když si někdo všimne, že potřebuji pomoc, a prostě to udělá."
+    },
+    {
+      "id": "h5",
+      "text": "Cítím podporu, když mi někdo usnadní den, aniž by o to byl požádán."
+    },
+    {
+      "id": "c1",
+      "text": "Cítím se v bezpečí a milován, když mě někdo drží za ruku nebo mě obejme."
+    },
+    {
+      "id": "c2",
+      "text": "Fyzické pohodlí mě uklidňuje rychleji než slova."
+    },
+    {
+      "id": "c3",
+      "text": "Mám rád blízko k osobě, kterou miluji, když relaxuji nebo se na něco dívám."
+    },
+    {
+      "id": "c4",
+      "text": "Vřelé objetí na konci náročného dne pro mě znamená skutečný rozdíl."
+    },
+    {
+      "id": "c5",
+      "text": "Když sedím blízko u sebe, cítím se propojený i bez mluvení."
+    },
+    {
+      "id": "d1",
+      "text": "Cítím se nejmilovanější, když mě někdo povzbuzuje k růstu."
+    },
+    {
+      "id": "d2",
+      "text": "Chci partnera, který podporuje mé cíle a oslavuje můj pokrok."
+    },
+    {
+      "id": "d3",
+      "text": "Někdo, kdo naslouchá mým nápadům a vyzývá mě, abych zkoušela nové věci, mi dává pocit, že si toho vážím."
+    },
+    {
+      "id": "d4",
+      "text": "Cítím se opečovávaná, když si někdo udělá čas, aby se dozvěděl o tom, na čem mi záleží."
+    },
+    {
+      "id": "d5",
+      "text": "Nejlepší vztahy mi pomáhají stát se lepší verzí sebe sama."
+    }
+  ],
+  "profiles": {
+    "words": {
+      "name": "Povzbuzující slova",
+      "tagline": "Cítíte se milováni, když to slyšíte.",
+      "summary": "Komplimenty, uznání a upřímné povzbuzení vám přistanou hluboce. Přehráváš si laskavá slova celé roky – a také ta zraňující.",
+      "strengths": [
+        "Všimnete si úsilí a poděkujete",
+        "Jste dobrý v povzbuzování lidí",
+        "Komunikujete vřele a otevřeně"
+      ],
+      "growth": [
+        "Slova s vámi mohou zůstat déle, než jste zamýšleli",
+        "Mlčení vám může připadat jako nesouhlas",
+        "Snažte se neměřit lásku pouze tím, co se říká nahlas"
+      ],
+      "relationships": "Řekněte svému partnerovi na rovinu: 'Potřebuji slyšet, že si mě vážíte.' Požádejte je, aby byli konkrétní – co si všimli, ne jen „dobrou práci“.",
+      "tips": [
+        "Požádejte o jeden konkrétní kompliment týdně",
+        "Všimněte si, když činy ukazují lásku, i když jsou slova tichá",
+        "Začněte jeden rozhovor upřímným poděkováním"
+      ]
+    },
+    "time": {
+      "name": "Soustředěný čas",
+      "tagline": "Cítíte se milováni, když vám někdo věnuje svou plnou pozornost.",
+      "summary": "Večeře bez telefonu, dlouhá procházka, skutečná konverzace – to je místo, kde se cítíte nejvíce cenění. Zrušené plány a poloviční naslouchání bolí víc, než si lidé uvědomují.",
+      "strengths": [
+        "Jste plně přítomni mezi lidmi",
+        "Vytváříte smysluplné sdílené rituály",
+        "Hluboce posloucháš"
+      ],
+      "growth": [
+        "Můžete se cítit nemilováni, i když se někdo snaží jinými způsoby",
+        "Rušné týdny vás mohou nechat ignorovat",
+        "Kompenzaci můžete naplánovat příliš dlouho"
+      ],
+      "relationships": "Požádejte o chráněný čas – týdenní datum, hodinu bez telefonu – a chraňte jej oběma způsoby.",
+      "tips": [
+        "Nastavte si jednu opakující se hodinu bez telefonu s někým, koho máte rádi",
+        "Řekněte: \"Chybíš mi, můžeme mít brzy skutečný čas?\" místo čekání",
+        "Zkuste jednou týdně 20minutovou společnou procházku"
+      ]
+    },
+    "tokens": {
+      "name": "Promyšlené žetony",
+      "tagline": "Cítíte se milováni, když si na vás někdo v maličkostech vzpomene.",
+      "summary": "Malé překvapení, poznámka, suvenýr z výletu — nejde o peníze. Je to důkaz, že na vás někdo myslel, když jste tam nebyli.",
+      "strengths": [
+        "Skvěle si pamatujete, co se lidem líbí",
+        "Jste přemýšlivý s malými gesty",
+        "Všímáte si detailů o lidech, které máte rádi"
+      ],
+      "growth": [
+        "V zapomenutém datu můžete příliš číst",
+        "Můžete dát rovnítko mezi utrácení a péči",
+        "Je v pořádku říct, co se vám líbí, místo narážky"
+      ],
+      "relationships": "Řekněte svému partnerovi, co pro vás toto gesto znamená: 'Nejde o cenu, jde o to, že jste na mě mysleli.'",
+      "tips": [
+        "Udělejte si krátký seznam maličkostí, které vám dělají radost",
+        "Požádejte o poznámky nebo malá překvapení místo toho, abyste upouštěli rady",
+        "Udělejte si seznam dárků zdarma, které vám lidé dávají"
+      ]
+    },
+    "help": {
+      "name": "Praktická nápověda",
+      "tagline": "Cítíte se milováni, když vám někdo usnadní den.",
+      "summary": "Všimnete si úsilí. Někdo vám sundá práci z talíře, pomůže, když jste unavení, nebo něco opraví, aniž byste o to byli požádáni, znamená víc než květiny.",
+      "strengths": [
+        "Jste spolehlivý a praktický",
+        "Lásku projevuješ konáním",
+        "Oceňujete úsilí a dotažení"
+      ],
+      "growth": [
+        "Při čekání na akci si možná nevšimnete sladkých slov",
+        "Pokud je pomoc jednostranná, můžete se cítit jako samozřejmost",
+        "Požádejte o pomoc, než vyhoříte"
+      ],
+      "relationships": "Požádejte konkrétně a laskavě: 'Mohl byste si vzít večeři v úterý?' funguje lépe než „Nikdy nepomůžeš“.",
+      "tips": [
+        "Požádejte tento týden o jeden konkrétní úkol",
+        "Děkuji lidem za snahu, kterou vidíte",
+        "Řekněte nahlas, že chcete podporu, než se vyčerpáte"
+      ]
+    },
+    "closeness": {
+      "name": "Teplá blízkost",
+      "tagline": "Cítíte se milováni prostřednictvím dotyku a fyzické přítomnosti.",
+      "summary": "Objetí, držení v ruce, sezení blízko na pohovce – fyzická blízkost vás uklidňuje a dává vám pocit bezpečí. Vzdálenost, i v malých dávkách, se může cítit jako odmítnutí.",
+      "strengths": [
+        "Přirozeně poskytujete pohodlí",
+        "Jste milující a přítomní",
+        "Uklidňujete lidi kolem sebe"
+      ],
+      "growth": [
+        "Můžete se cítit odmítnutí, když někdo není v náladě",
+        "Fyzická vzdálenost se může zdát větší, než je",
+        "Mluvte o preferencích dotyku otevřeně"
+      ],
+      "relationships": "Sdílejte, co se vám líbí: objetí, když se vrátíte domů, držení za ruce na procházce. Zeptejte se také, jak se váš partner rád dotýká.",
+      "tips": [
+        "Začněte den skutečným objetím",
+        "Požádejte o pohodlí, když ho potřebujete, místo toho, abyste se cítili nízko",
+        "Zkontrolujte preference svého partnera – dotyk by měl být dobrý pro oba"
+      ]
+    },
+    "growth": {
+      "name": "Sdílený růst",
+      "tagline": "Cítíte se milováni, když někdo chce, abyste se stali vaším nejlepším já.",
+      "summary": "Podpora pro vaše cíle, zvědavost na vaše nápady a partner, který roste s vámi – to je to, co vám dává pocit, že si toho vážíte.",
+      "strengths": [
+        "Jste zvědaví a otevření novým nápadům",
+        "Podporujete cíle lidí",
+        "Do vztahů vnášíte dynamiku"
+      ],
+      "growth": [
+        "Můžete se cítit zaseknutí, když partner není ambiciózní",
+        "Snažte se nedělat z lásky projekt",
+        "Dopřejte dny odpočinku sobě i ostatním"
+      ],
+      "relationships": "Mluvte pravidelně o cílech a snech – a udělejte si prostor na oslavu malých pokroků i velkých výher.",
+      "tips": [
+        "Podělte se o jeden cíl, který vás tento týden těší",
+        "Zeptejte se partnera, na čem pracují",
+        "Oslavte malou výhru nahlas"
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "money-personality",
+  "order": 9,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 3,
+  "perDim": {
+    "security": 5,
+    "spontaneous": 5,
+    "planner": 5,
+    "giver": 5
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de personalitate a banilor",
+  "navTitle": "Personalitatea Banilor",
+  "tagline": "Înțelegeți cum luați cu adevărat deciziile de cheltuieli",
+  "metaDescription": "Test de personalitate bani gratuit cu 20 de întrebări. Aflați dacă sunteți economisitor, cheltuitor, planificator sau donator, apoi deblocați ghidul complet de obiceiuri de bani pentru 5,90 USD.",
+  "resultLabel": "Personalitatea banilor tăi",
+  "resultMeta": "Unul din cele patru obiceiuri de bani",
+  "barsTitle": "Cele patru obiceiuri legate de bani",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție despre obiceiurile și personalitatea banilor. Nu este consiliere financiară, fiscală sau de investiții. Pentru decizii financiare majore, discutați cu un profesionist calificat.",
+  "locked": [
+    "Personalitatea ta principală a banilor și ceea ce o determină",
+    "Declanșatoarele de cheltuieli pentru care este cel mai probabil să te îndrăgostești",
+    "Un obicei simplu care se potrivește stilului tău (nu o prelegere privind bugetul)",
+    "Cum se arată stilul tău cu un partener sau cu o familie",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "De ce unii oameni se simt neliniștiți decât dacă contul de economii este plin, în timp ce alții cheltuiesc fericiți pentru oamenii din jurul lor? Acest test de 20 de întrebări analizează patru obiceiuri de bani: economisirea precaută, cheltuieli spontane, planificare și dăruire.",
+    "Vedeți-vă personalitatea principală a banilor gratuit. Deblocați-vă ghidul complet pentru 5,90 USD pentru a vă înțelege declanșatorii, un obicei care se potrivește stilului dvs. și cum apar obiceiurile dvs. în relații."
+  ],
+  "highlights": [
+    "Cautious Saver — siguranță, amortizare și urmărirea fiecărei scurgeri",
+    "Cheltuitor spontan — bucurându-se acum și cumpărând din impuls",
+    "Planificator — bugete, obiective și știi unde se duc banii",
+    "Dăruitor generos – tratați prietenii și ajutați oamenii pe care îi iubiți"
+  ],
+  "faq": [
+    {
+      "q": "Oferă acest lucru sfaturi de investiții?",
+      "a": "Nu. Descrie doar obiceiurile și personalitatea banilor. Nu este consiliere financiară, fiscală sau de investiții."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: personalitatea principală a banilor și patru bare de scor. Plătit (5,90 USD, o singură dată): ghidul complet cu declanșatoarele dvs., un obicei care se potrivește stilului dvs. și sfaturi de relație."
+    },
+    {
+      "q": "Pot cuplurile să o ia împreună?",
+      "a": "Da, compararea personalităților monetare este una dintre cele mai utile moduri de a folosi acest test. Luați-o separat și comparați notele."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "security",
+      "name": "Saver prudent"
+    },
+    {
+      "key": "spontaneous",
+      "name": "Cheltuitor spontan"
+    },
+    {
+      "key": "planner",
+      "name": "Planificator"
+    },
+    {
+      "key": "giver",
+      "name": "Dăruitor generos"
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "text": "Mă simt îngrijorat când contul meu de economii este mai mic decât de obicei."
+    },
+    {
+      "id": "s2",
+      "text": "Îmi place să am o pernă de bani pentru urgențe."
+    },
+    {
+      "id": "s3",
+      "text": "Compar prețurile cu atenție înainte de a cumpăra ceva."
+    },
+    {
+      "id": "s4",
+      "text": "Prefer să economisesc pentru viitor decât să cheltuiesc acum."
+    },
+    {
+      "id": "s5",
+      "text": "Urmăresc cu atenție ceea ce îmi părăsește contul bancar în fiecare lună."
+    },
+    {
+      "id": "p1",
+      "text": "Adesea cumpăr ceva din impuls doar pentru că mă simt bine."
+    },
+    {
+      "id": "p2",
+      "text": "Îmi place să mă tratez fără să plănuiesc din timp."
+    },
+    {
+      "id": "p3",
+      "text": "Prefer să cheltuiesc pe experiențe acum decât să păstrez pentru mai târziu."
+    },
+    {
+      "id": "p4",
+      "text": "Vânzările și ofertele limitate îmi sunt greu să rezist."
+    },
+    {
+      "id": "p5",
+      "text": "Uneori cheltuiesc mai mult decât mi-am propus să fac într-o noapte sau într-o excursie."
+    },
+    {
+      "id": "l1",
+      "text": "Știu unde se duc banii mei în fiecare lună."
+    },
+    {
+      "id": "l2",
+      "text": "Îmi stabilesc obiective de salvare și îmi urmăresc progresul."
+    },
+    {
+      "id": "l3",
+      "text": "Planificăm în avans achiziții mari."
+    },
+    {
+      "id": "l4",
+      "text": "Îmi place să am un buget notat."
+    },
+    {
+      "id": "l5",
+      "text": "Îmi revizuiesc cheltuielile cel puțin o dată pe lună."
+    },
+    {
+      "id": "g1",
+      "text": "Îmi place să plătesc pentru prieteni sau familie atunci când pot."
+    },
+    {
+      "id": "g2",
+      "text": "Ofer adesea cadouri care sunt puțin scumpe pentru ocazie."
+    },
+    {
+      "id": "g3",
+      "text": "Îmi este greu să nu ajut când cineva la care țin are nevoie de bani."
+    },
+    {
+      "id": "g4",
+      "text": "Mă simt bine când pot să tratez oamenii din jurul meu."
+    },
+    {
+      "id": "g5",
+      "text": "Uneori împrumut bani oamenilor pe care îi cunosc."
+    }
+  ],
+  "profiles": {
+    "security": {
+      "name": "Saver prudent",
+      "tagline": "Dormi mai bine când plasa de siguranță este plină.",
+      "summary": "Vă simțiți neliniștit când tamponul este subțire și ușurat când economiile cresc. Verificați prețurile, cântăriți achizițiile și doriți să știți că ziua de mâine este acoperită.",
+      "strengths": [
+        "Disciplinat cu cheltuielile de zi cu zi",
+        "Bun în pregătirea pentru surprize",
+        "Rareori influențat de cumpărături impulsive"
+      ],
+      "growth": [
+        "S-ar putea să te simți vinovat chiar și pentru micile răsfățuri",
+        "Anxietatea te poate face să te ții prea tare",
+        "Salvarea fără permisiunea de a vă bucura poate fi lipsită de bucurie"
+      ],
+      "relationships": "Dai dovadă de grijă fiind responsabil. Vorbește deschis despre îngrijorarea ta, astfel încât un partener să nu o citească drept controlant.",
+      "tips": [
+        "Pune deoparte o sumă mică de cheltuieli „fără vinovăție” în fiecare lună",
+        "Scrieți un lucru pentru care economisiți și de ce",
+        "Verificați-vă buffer-ul lunar, astfel încât să puteți opri verificarea zilnică"
+      ]
+    },
+    "spontaneous": {
+      "name": "Cheltuitor spontan",
+      "tagline": "Crezi că viața este pentru a trăi – chiar acum.",
+      "summary": "Îți place să cheltuiești pentru experiențe, răsfățări și oamenii pe care îi iubești. Ofertele și impulsurile te prind ușor, iar regretul vine uneori cu extrasul de cont.",
+      "strengths": [
+        "Generos cu experiențe și momente bune",
+        "Rapid să spui da oportunităților",
+        "Te bucuri de viață în momentul de față"
+      ],
+      "growth": [
+        "Cumpărăturile de impuls se adună mai repede decât vă așteptați",
+        "Viitorul - ai vrea si tu un vot",
+        "Emoțiile pot conduce la mai multe decizii decât observați"
+      ],
+      "relationships": "Aduci distracție și spontaneitate. Cadeți de acord asupra unei sume mici „fără întrebări”, astfel încât amândoi să vă simțiți respectați.",
+      "tips": [
+        "Așteptați 48 de ore înainte de orice achiziție neesențială peste o sumă stabilită",
+        "Mutați o mică sumă automată la economii în ziua de plată",
+        "Observați ce simțeai înainte de ultimul tău impuls de cumpărare"
+      ]
+    },
+    "planner": {
+      "name": "Planificatorul",
+      "tagline": "Îți place să știi unde se duce fiecare dolar.",
+      "summary": "Stabiliți obiective, urmăriți cheltuielile și planificați achiziții mari în viitor. Te simți calm când cifrele sunt clare - și neliniștit când lucrurile sunt vagi.",
+      "strengths": [
+        "Organizat și orientat spre obiective",
+        "Bun la gândirea pe termen lung",
+        "Calm în deciziile financiare"
+      ],
+      "growth": [
+        "Este posibil să supraoptimizați lucrurile mici",
+        "Surprizele te pot face anxios",
+        "Un plan prea strâns este greu de respectat"
+      ],
+      "relationships": "Ești un partener stabil. Fă loc pentru obiective comune, mai degrabă decât pentru propriul tău plan.",
+      "tips": [
+        "Lăsați o mică linie „flex” în bugetul dumneavoastră pentru surprize",
+        "Examinați-vă planul lunar, nu zilnic",
+        "Împărtășiți un obiectiv financiar cu cineva apropiat"
+      ]
+    },
+    "giver": {
+      "name": "Dăruitor generos",
+      "tagline": "Te simți cel mai bine atunci când oamenii din jurul tău sunt îngrijiți.",
+      "summary": "Îți place să plătești pentru alții, să oferi cadouri bine gândite și să ajuți prietenii care au nevoie. Uneori, generozitatea ta merge mai departe decât și-a propus portofelul.",
+      "strengths": [
+        "Generos si grijuliu",
+        "Oamenii se simt îngrijiți în jurul tău",
+        "Prețuiești relațiile în detrimentul lucrurilor"
+      ],
+      "growth": [
+        "A spune da tuturor costă mai mult decât bani",
+        "Puteți oferi din banii de care aveați nevoie",
+        "Meriți aceeași bunătate pe care o oferi"
+      ],
+      "relationships": "Ești un partener cald. Vorbește despre a oferi bugete devreme, astfel încât generozitatea să nu se transforme niciodată în resentimente.",
+      "tips": [
+        "Stabiliți o sumă de donație lunară și rămâneți în ea",
+        "Acordați timp în loc de bani când bugetul este strâns",
+        "Lasă pe cineva să te trateze din când în când"
+      ]
+    }
+  }
+}
