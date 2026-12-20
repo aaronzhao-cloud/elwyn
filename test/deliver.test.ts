@@ -77,6 +77,7 @@ class FakeDB {
       provider_id: string | null;
       error: string | null;
       attempts: number;
+      updated_at?: string;
     }
   >();
   sqlLog: string[] = [];
@@ -144,13 +145,45 @@ class FakeDB {
       }
       return { success: true };
     }
+    if (q.startsWith('INSERT OR IGNORE INTO report_emails')) {
+      const [sessionId, email, createdAt, updatedAt] = args as [string, string | null, string, string];
+      if (this.emails.has(sessionId)) return { success: true, meta: { changes: 0 } };
+      this.emails.set(sessionId, {
+        session_id: sessionId,
+        status: 'sending',
+        email,
+        provider_id: null,
+        error: null,
+        attempts: 1,
+        updated_at: updatedAt || createdAt,
+      });
+      return { success: true, meta: { changes: 1 } };
+    }
+    if (q.startsWith('UPDATE report_emails SET status =')) {
+      const [email, nowIso, sessionId, staleBefore] = args as [string | null, string, string, string];
+      const prev = this.emails.get(sessionId);
+      if (!prev) return { success: true, meta: { changes: 0 } };
+      const retryable =
+        prev.status === 'failed' ||
+        prev.status === 'not_configured' ||
+        (prev.status === 'sending' && (prev.updated_at ?? '') < staleBefore);
+      if (!retryable) return { success: true, meta: { changes: 0 } };
+      prev.status = 'sending';
+      prev.email = email ?? prev.email;
+      prev.error = null;
+      prev.attempts += 1;
+      prev.updated_at = nowIso;
+      return { success: true, meta: { changes: 1 } };
+    }
     if (q.startsWith('INSERT INTO report_emails')) {
-      const [sessionId, status, email, providerId, error] = args as [
+      const [sessionId, status, email, providerId, error, , updatedAt] = args as [
         string,
         string,
         string | null,
         string | null,
         string | null,
+        string,
+        string,
       ];
       const prev = this.emails.get(sessionId);
       this.emails.set(sessionId, {
@@ -159,9 +192,10 @@ class FakeDB {
         email: email ?? prev?.email ?? null,
         provider_id: providerId ?? prev?.provider_id ?? null,
         error,
-        attempts: (prev?.attempts ?? 0) + 1,
+        attempts: prev?.attempts ?? 1,
+        updated_at: updatedAt,
       });
-      return { success: true };
+      return { success: true, meta: { changes: 1 } };
     }
     throw new Error(`FakeDB: unhandled run: ${q}`);
   }
@@ -412,6 +446,35 @@ test('webhook: Resend failure is recorded and does not fail the response; next a
   assert.equal(ctx.calls.length, 2);
   assert.equal(db.emails.get(row.id)?.status, 'sent');
   assert.equal(db.emails.get(row.id)?.attempts, 2);
+});
+
+test('deliverReportEmail: webhook and report page racing at the same moment send only one email', async () => {
+  const db = new FakeDB();
+  const row = makeRow({
+    id: 'tok_race12345678',
+    paid: 1,
+    paid_at: new Date().toISOString(),
+    email: 'race@example.com',
+    report: storedGenericReport(),
+  });
+  db.sessions.set(row.id, row);
+  const { fake, calls } = makeFetchMock();
+  const env = makeEnv(db, { CREEM_WEBHOOK_SECRET: WEBHOOK_SECRET });
+
+  await withFetch(fake, async () => {
+    const results = await Promise.all([
+      deliverReportEmail(env, row.id),
+      deliverReportEmail(env, row.id),
+      deliverReportEmail(env, row.id),
+    ]);
+    const statuses = results.map((r) => r.status).sort();
+    assert.equal(statuses.filter((x) => x === 'sent').length, 1, 'exactly one delivery succeeds');
+    assert.equal(statuses.filter((x) => x === 'skipped').length, 2, 'the others skip');
+  });
+
+  assert.equal(calls.length, 1);
+  assert.equal(db.emails.get(row.id)?.status, 'sent');
+  assert.equal(db.emails.get(row.id)?.attempts, 1);
 });
 
 test('report endpoint: unpaid session never triggers an email', async () => {

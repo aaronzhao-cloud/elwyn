@@ -64,11 +64,47 @@ async function recordEmail(
        email = COALESCE(excluded.email, report_emails.email),
        provider_id = COALESCE(excluded.provider_id, report_emails.provider_id),
        error = excluded.error,
-       attempts = report_emails.attempts + 1,
        updated_at = excluded.updated_at`
   )
     .bind(token, status, email, providerId, error ? error.slice(0, 300) : null, now, now)
     .run();
+}
+
+function changedRows(res: { meta?: { changes?: number } } | undefined): number {
+  return Number(res?.meta?.changes ?? 0);
+}
+
+/**
+ * Atomically claims the right to send this session's email.
+ * The webhook and the report page can both try to deliver at the same moment
+ * (the page polls every 3s right after payment), so without a claim the buyer
+ * could receive two identical emails. Returns false when another attempt already
+ * holds the claim, or the email was sent.
+ */
+async function claimDelivery(env: Env, token: string, email: string): Promise<boolean> {
+  const now = new Date().toISOString();
+  const staleBefore = new Date(Date.now() - 2 * 60 * 1000).toISOString();
+  const inserted = await env.DB.prepare(
+    `INSERT OR IGNORE INTO report_emails (session_id, status, email, provider_id, error, attempts, created_at, updated_at)
+     VALUES (?, 'sending', ?, NULL, NULL, 1, ?, ?)`
+  )
+    .bind(token, email, now, now)
+    .run();
+  if (changedRows(inserted) > 0) return true;
+
+  const updated = await env.DB.prepare(
+    `UPDATE report_emails
+        SET status = 'sending',
+            email = COALESCE(?, email),
+            error = NULL,
+            attempts = attempts + 1,
+            updated_at = ?
+      WHERE session_id = ?
+        AND (status IN ('failed', 'not_configured') OR (status = 'sending' AND updated_at < ?))`
+  )
+    .bind(email, now, token, staleBefore)
+    .run();
+  return changedRows(updated) > 0;
 }
 
 /**
@@ -175,6 +211,8 @@ export async function deliverReportEmail(env: Env, token: string, opts: DeliverO
       return { status: 'not_configured' };
     }
 
+    if (!(await claimDelivery(env, token, to))) return { status: 'skipped' };
+
     const data = await ensurePaidReport(env, row);
     if (!data) {
       await recordEmail(env, token, 'failed', to, null, 'report_data_unavailable');
@@ -185,7 +223,7 @@ export async function deliverReportEmail(env: Env, token: string, opts: DeliverO
     const reportUrl = reportUrlFor(site, data.lang, token);
     const report = data.report;
     const resultName = data.isCareer
-      ? report.headline
+      ? (report as Report).roles?.[0]?.title || report.headline
       : resolveResult(data.test, data.scores as GenericScores).profile.name;
 
     const pdfModel = buildPdfModel({

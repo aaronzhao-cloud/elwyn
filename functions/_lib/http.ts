@@ -1,7 +1,7 @@
 export interface D1PreparedStatement {
   bind(...values: unknown[]): D1PreparedStatement;
   first<T = Record<string, unknown>>(): Promise<T | null>;
-  run<T = unknown>(): Promise<{ success?: boolean; results?: T[] }>;
+  run<T = unknown>(): Promise<{ success?: boolean; results?: T[]; meta?: { changes?: number } }>;
   all<T = Record<string, unknown>>(): Promise<{ results: T[] }>;
 }
 
