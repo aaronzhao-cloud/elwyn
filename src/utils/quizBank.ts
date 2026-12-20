@@ -3,7 +3,7 @@ import { publicQuestions } from '../data/tests/index.ts';
 import { getLocalizedQuestions } from '../data/tests/localized.ts';
 import { getMessages } from '../i18n/messages/index.ts';
 import { localePath, type SiteLang } from '../i18n/config.ts';
-import questions from '../data/questions.json' with { type: 'json' };
+import questions from '../data/questions.json';
 
 export const LIKERT_SCALE = [
   { value: 1, label: 'Strongly disagree' },

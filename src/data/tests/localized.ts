@@ -2,8 +2,8 @@ import type { SiteLang } from '../../i18n/config.ts';
 import { LOCALE_BUNDLES } from './i18n/index.ts';
 import { getTest } from './index.ts';
 import type { ProfileDef, TestDef } from './types.ts';
-import questionsEn from '../questions.json' with { type: 'json' };
-import jobsEn from '../jobs.json' with { type: 'json' };
+import questionsEn from '../questions.json';
+import jobsEn from '../jobs.json';
 
 type ProfileOverride = Partial<ProfileDef>;
 

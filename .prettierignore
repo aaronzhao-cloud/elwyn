@@ -6,3 +6,6 @@ node_modules
 src/data/tests/i18n
 src/i18n/messages
 public/google*.html
+
+# bundled tests (npm test)
+.test-bundle

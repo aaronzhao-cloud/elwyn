@@ -1,13 +1,13 @@
 import type { TestDef } from './types';
-import careerFit from './career-fit.json' with { type: 'json' };
-import type16 from './type-16.json' with { type: 'json' };
-import attachment from './attachment-style.json' with { type: 'json' };
-import love from './love-languages.json' with { type: 'json' };
-import communication from './communication-style.json' with { type: 'json' };
-import learning from './learning-style.json' with { type: 'json' };
-import overseas from './overseas-adjustment.json' with { type: 'json' };
-import burnout from './burnout-check.json' with { type: 'json' };
-import money from './money-personality.json' with { type: 'json' };
+import careerFit from './career-fit.json';
+import type16 from './type-16.json';
+import attachment from './attachment-style.json';
+import love from './love-languages.json';
+import communication from './communication-style.json';
+import learning from './learning-style.json';
+import overseas from './overseas-adjustment.json';
+import burnout from './burnout-check.json';
+import money from './money-personality.json';
 
 /** All tests, in display order. Add a new test by adding its JSON here. */
 export const TESTS: TestDef[] = (

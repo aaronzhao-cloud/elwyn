@@ -20,7 +20,7 @@
     "fix": "npm run fix:eslint && npm run fix:prettier",
     "fix:eslint": "eslint --fix .",
     "fix:prettier": "prettier -w .",
-    "test": "node --test test/*.test.ts"
+    "test": "esbuild test/*.test.ts --bundle --format=esm --platform=node --outdir=.test-bundle --out-extension:.js=.mjs --log-level=warning && node --test .test-bundle/*.test.mjs"
   },
   "dependencies": {
     "@astro-community/astro-embed-twitter": "^0.5.11",

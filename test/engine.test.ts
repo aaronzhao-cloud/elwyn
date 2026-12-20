@@ -18,8 +18,8 @@ import { cleanAnswers, rankRoles, riasecCode, scoreAnswers, RIASEC_CODES } from 
 import { checkoutProductFor, productIdFor } from '../functions/_lib/products.ts';
 import type { TestDef } from '../src/data/tests/types.ts';
 import type { Env } from '../functions/_lib/http.ts';
-import questions from '../src/data/questions.json' with { type: 'json' };
-import jobs from '../src/data/jobs.json' with { type: 'json' };
+import questions from '../src/data/questions.json';
+import jobs from '../src/data/jobs.json';
 
 const root = path.resolve(import.meta.dirname, '..');
 

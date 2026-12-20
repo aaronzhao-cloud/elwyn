@@ -1,5 +1,5 @@
-import questions from '../../src/data/questions.json' with { type: 'json' };
-import jobs from '../../src/data/jobs.json' with { type: 'json' };
+import questions from '../../src/data/questions.json';
+import jobs from '../../src/data/jobs.json';
 
 export type Trait = 'O' | 'C' | 'E' | 'A' | 'N';
 export type RiasecCode = 'R' | 'I' | 'A' | 'S' | 'E' | 'C';
