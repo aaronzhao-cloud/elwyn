@@ -72,12 +72,42 @@ const homeHref = localePath(language, '/');
   // Global click tracking for links that navigate away (test cards, "start test" CTAs, language switcher).
   // Pages can add data-track="event_name" data-track-foo="bar" to send a custom event.
   const onLinkClick = (ev: MouseEvent) => {
-    if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
     const target = ev.target as Element | null;
     const link = target?.closest?.('a[href]') as HTMLAnchorElement | null;
     if (!link) return;
+    const href = link.getAttribute('href') || '';
+    if (!href || href.startsWith('#')) return;
+    if (link.hasAttribute('download')) return;
+    let url: URL;
+    try {
+      url = new URL(link.href, window.location.origin);
+    } catch {
+      return;
+    }
+    if (url.protocol === 'blob:' || url.protocol === 'data:' || url.protocol === 'javascript:') return;
+
     const lang = (document.documentElement.lang || 'en').toLowerCase();
     const from = window.location.pathname;
+
+    // Generic navigation event: every link on the page, with link type, text and section.
+    let type: string;
+    if (url.protocol === 'mailto:') type = 'email';
+    else if (url.protocol === 'tel:') type = 'phone';
+    else if (url.origin !== window.location.origin) type = 'outbound';
+    else if (/\/quiz\/[^/]+\/?$/.test(url.pathname)) type = 'quiz';
+    else if (/\/tests\/[^/]+\/?$/.test(url.pathname)) type = 'test';
+    else type = 'page';
+    const section =
+      link.closest('[data-track-section]')?.getAttribute('data-track-section') ||
+      (link.closest('header')
+        ? 'header'
+        : link.closest('footer')
+          ? 'footer'
+          : link.closest('section[id]')?.id || 'content');
+    const to = type === 'outbound' ? url.host + url.pathname : url.pathname + url.search;
+    const text = (link.textContent || link.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+    track('link_click', { link_type: type, to: to.slice(0, 120), text, section, from, lang });
 
     const custom = link.dataset.track;
     if (custom) {
@@ -95,22 +125,17 @@ const homeHref = localePath(language, '/');
       return;
     }
 
-    let path: string;
-    try {
-      path = new URL(link.href, window.location.origin).pathname;
-    } catch {
-      return;
-    }
+    const path = url.pathname;
     const quiz = /\/quiz\/([^/]+)\/?$/.exec(path);
     if (quiz) {
-      const section = link.closest('section[id]')?.id || '';
-      track('test_start_click', { test: decodeURIComponent(quiz[1]), lang, from, placement: section || 'page' });
+      const placement = link.closest('section[id]')?.id || '';
+      track('test_start_click', { test: decodeURIComponent(quiz[1]), lang, from, placement: placement || 'page' });
       return;
     }
     const detail = /\/tests\/([^/]+)\/?$/.exec(path);
     if (detail) {
-      const section = link.closest('section[id]')?.id || '';
-      track('test_detail_click', { test: decodeURIComponent(detail[1]), lang, from, placement: section || 'page' });
+      const placement = link.closest('section[id]')?.id || '';
+      track('test_detail_click', { test: decodeURIComponent(detail[1]), lang, from, placement: placement || 'page' });
     }
   };
   document.addEventListener('click', onLinkClick);

@@ -3,21 +3,119 @@ import { ANALYTICS } from 'astrowind:config';
 
 const configId = ANALYTICS?.vendors?.googleAnalytics?.id ? String(ANALYTICS.vendors.googleAnalytics.id) : '';
 const id = ((import.meta.env.PUBLIC_GA_ID as string | undefined) || configId || '').trim();
-const partytown = !!ANALYTICS?.vendors?.googleAnalytics?.partytown;
-const scriptType = partytown ? 'text/partytown' : undefined;
+// NOTE: the Partytown integration is disabled (hasExternalScripts = false in astro.config.ts).
+// Never tag analytics scripts as text/partytown here: browsers skip unknown script types and
+// Google Tag would never load (window.gtag stays undefined, every track() call was a no-op).
+const scriptType = undefined;
 ---
 
 {id && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${id}`} type={scriptType} />}
 
 <script is:inline id="ga-init" data-id={id} type={id ? scriptType : undefined}>
-  if (document.getElementById('ga-init').dataset.id) {
-    var d = document.getElementById('ga-init').dataset.id;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () {
-      dataLayer.push(arguments);
+  (function () {
+    // GA4 content_group from the path, ignoring the /xx language prefix.
+    window.__elPageType = function (path) {
+      var p = String(path || location.pathname);
+      p = p.replace(/^\/[a-z]{2}(?=\/|$)/, '') || '/';
+      if (p.charAt(0) !== '/') p = '/' + p;
+      if (p === '/') return 'home';
+      if (/^\/tests\/?$/.test(p)) return 'tests';
+      if (/^\/tests\/[^/]+\/?$/.test(p)) return 'test';
+      if (/^\/quiz(\/|$)/.test(p)) return 'quiz';
+      if (/^\/report(\/|$)/.test(p)) return 'report';
+      if (/^\/sample-report(\/|$)/.test(p)) return 'sample';
+      if (/^\/guides(\/|$)/.test(p)) return 'guide';
+      return 'page';
     };
+    var type = window.__elPageType(location.pathname);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag =
+      window.gtag ||
+      function () {
+        window.dataLayer.push(arguments);
+      };
     window.gtag('js', new Date());
-    window.gtag('config', d);
-    window.gtag('set', 'user_properties', { site_language: document.documentElement.lang || 'en' });
-  }
+    if (document.getElementById('ga-init').dataset.id) {
+      var d = document.getElementById('ga-init').dataset.id;
+      window.gtag('config', d, { content_group: type });
+      window.gtag('set', 'user_properties', { site_language: document.documentElement.lang || 'en' });
+    }
+    // View Transitions: keep content_group in sync for the next automatically tracked page_view.
+    document.addEventListener('astro:page-load', function () {
+      try {
+        var next = window.__elPageType(location.pathname);
+        if (next !== type) {
+          type = next;
+          window.gtag('set', { content_group: next });
+        }
+      } catch (e) {}
+    });
+  })();
+</script>
+
+<script is:inline id="ga-errors">
+  (function () {
+    // Errors and slow pages → js_error / asset_error / page_slow (max 5 per page view; never breaks the page).
+    var MAX = 5;
+    var n = 0;
+    function lang() {
+      return (document.documentElement.lang || 'en').toLowerCase();
+    }
+    function send(name, params) {
+      try {
+        if (typeof window.gtag === 'function') window.gtag('event', name, params);
+      } catch (e) {}
+    }
+    function err(kind, msg, src, line) {
+      if (n >= MAX) return;
+      n++;
+      send('js_error', {
+        kind: kind,
+        page: location.pathname,
+        message: String(msg || 'Unknown error').slice(0, 150),
+        source: String(src || '')
+          .split('/')
+          .pop()
+          .slice(0, 80),
+        line: Number(line) || 0,
+        lang: lang(),
+      });
+    }
+    window.addEventListener(
+      'error',
+      function (e) {
+        var t = e.target;
+        if (t && t !== window && t.tagName) {
+          var tag = t.tagName;
+          if (tag !== 'IMG' && tag !== 'SCRIPT' && tag !== 'LINK') return;
+          var s = t.src || t.href || '';
+          if (!s || s.indexOf(location.origin) !== 0) return;
+          if (n >= MAX) return;
+          n++;
+          send('asset_error', {
+            page: location.pathname,
+            tag: tag,
+            url: s.replace(location.origin, '').slice(0, 120),
+            lang: lang(),
+          });
+          return;
+        }
+        err('error', e.message || 'Script error', e.filename, e.lineno);
+      },
+      true
+    );
+    window.addEventListener('unhandledrejection', function (e) {
+      var r = e.reason;
+      err('promise', r && r.message ? r.message : r, '', 0);
+    });
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        try {
+          var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+          var ms = nav ? Math.round(nav.duration) : 0;
+          if (ms > 4000) send('page_slow', { page: location.pathname, ms: ms, lang: lang() });
+        } catch (e) {}
+      }, 600);
+    });
+  })();
 </script>

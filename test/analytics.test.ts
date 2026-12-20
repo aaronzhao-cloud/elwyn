@@ -17,6 +17,8 @@ test('analytics: Analytics.astro prefers PUBLIC_GA_ID env and falls back to conf
   const src = read('src/components/common/Analytics.astro');
   assert.match(src, /import\.meta\.env\.PUBLIC_GA_ID/);
   assert.match(src, /googletagmanager\.com\/gtag\/js\?id=/);
+  // Partytown runtime is off: tagging scripts text/partytown would stop Google Tag from ever loading.
+  assert.doesNotMatch(src, /['"]text\/partytown['"]/);
 });
 
 test('analytics: key funnel events are wired in quiz and report pages', () => {
@@ -85,4 +87,42 @@ test('analytics: link clicks, CTA clicks and language switches are tracked globa
   assert.ok(helper.includes('export function trackOnce('));
   const ga = read('src/components/common/Analytics.astro');
   assert.ok(ga.includes('site_language'));
+});
+
+test('analytics: GA4 content_group is derived from the path (language prefix ignored)', () => {
+  const ga = read('src/components/common/Analytics.astro');
+  assert.match(ga, /content_group:\s*type/);
+  for (const frag of [
+    "return 'home'",
+    "return 'tests'",
+    "return 'test'",
+    "return 'quiz'",
+    "return 'report'",
+    "return 'guide'",
+    "return 'page'",
+  ]) {
+    assert.ok(ga.includes(frag), `Analytics.astro should classify ${frag}`);
+  }
+  assert.ok(ga.includes('window.__elPageType'));
+  assert.ok(ga.includes('astro:page-load'));
+});
+
+test('analytics: errors and slow pages are reported (js_error / asset_error / page_slow)', () => {
+  const ga = read('src/components/common/Analytics.astro');
+  for (const ev of ['js_error', 'asset_error', 'page_slow', 'unhandledrejection']) {
+    assert.ok(ga.includes(ev), `Analytics.astro should wire ${ev}`);
+  }
+  assert.ok(ga.includes('ga-errors'));
+});
+
+test('analytics: every link click sends generic link_click with section, and specific events still fire', () => {
+  const layout = read('src/layouts/PageLayout.astro');
+  assert.ok(layout.includes("track('link_click'"));
+  for (const key of ['link_type:', 'to:', 'text,', 'section,', 'from,', 'lang']) {
+    assert.ok(layout.includes(key), `link_click should carry ${key}`);
+  }
+  assert.ok(layout.includes("url.protocol === 'blob:'"));
+  assert.ok(layout.includes("track('test_start_click'"));
+  assert.ok(layout.includes("track('test_detail_click'"));
+  assert.ok(layout.includes("track('language_switch'"));
 });
