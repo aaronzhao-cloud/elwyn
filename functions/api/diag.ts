@@ -35,6 +35,37 @@ export async function onRequestGet(ctx: PageContext): Promise<Response> {
     };
 
     const step = url.searchParams.get('step');
+    if (step === 'echo502') {
+      return new Response(JSON.stringify({ hello: 'echo502' }), {
+        status: 502,
+        headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
+      });
+    }
+    if (step === 'creem') {
+      const api = (env.CREEM_API_URL || 'https://api.creem.io').trim().replace(/\/+$/, '');
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 9000);
+      try {
+        const res = await fetch(`${api}/v1/checkouts`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', 'x-api-key': key, 'user-agent': 'Elwyn/1.0 (+https://elwyn.app)' },
+          body: JSON.stringify({
+            product_id: rawPid.trim(),
+            request_id: `diag-${Date.now()}`,
+            success_url: 'https://elwyn.app/report/',
+            metadata: { diag: '1' },
+            custom_price: 990,
+          }),
+          signal: controller.signal,
+        });
+        const text = await res.text();
+        out.creem = { ok: res.ok, status: res.status, body: text.slice(0, 400) };
+      } catch (err) {
+        out.creem = { error: err instanceof Error ? `${err.name}: ${err.message}` : String(err) };
+      } finally {
+        clearTimeout(timer);
+      }
+    }
     if (step === 'fetch') {
       const api = (env.CREEM_API_URL || 'https://api.creem.io').trim().replace(/\/+$/, '');
       const controller = new AbortController();
