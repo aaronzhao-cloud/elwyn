@@ -1,5 +1,5 @@
 import { json, type PageContext, type SessionRow } from '../_lib/http';
-import { ensurePaidReport, reportUrlFor, siteBase } from '../_lib/deliver';
+import { ensurePaidReport, reportUrlFor, scheduleReportEmail, siteBase } from '../_lib/deliver';
 import { buildPdfModel } from '../_lib/reportPdf';
 import { renderReportPdf, siteFontLoader } from '../_lib/pdf';
 
@@ -9,7 +9,10 @@ import { renderReportPdf, siteFontLoader } from '../_lib/pdf';
  * so the "Download PDF" button does not depend on the browser's print dialog
  * (which adds date/URL headers and washes out colours).
  */
-export async function onRequestGet({ request, env }: PageContext): Promise<Response> {
+type WaitCtx = PageContext & { waitUntil?: (p: Promise<unknown>) => void };
+
+export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
+  const { request, env } = ctx;
   if (!env.DB) return json({ error: 'db_not_configured' }, 500);
   const url = new URL(request.url);
   const token = (url.searchParams.get('token') || '').trim();
@@ -18,6 +21,10 @@ export async function onRequestGet({ request, env }: PageContext): Promise<Respo
   const row = await env.DB.prepare('SELECT * FROM quiz_sessions WHERE id = ?').bind(token).first<SessionRow>();
   if (!row) return json({ error: 'not_found' }, 404);
   if (!row.paid) return json({ error: 'not_paid' }, 402);
+
+  // A failed delivery email is retried here too (throttled inside deliverReportEmail), so
+  // downloading the PDF is another chance to get the email out without the buyer doing anything.
+  if (row.email) scheduleReportEmail(ctx, env, token);
 
   const data = await ensurePaidReport(env, row);
   if (!data) return json({ error: 'not_found' }, 404);

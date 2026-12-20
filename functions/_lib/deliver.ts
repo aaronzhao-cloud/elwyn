@@ -84,6 +84,7 @@ function changedRows(res: { meta?: { changes?: number } } | undefined): number {
 async function claimDelivery(env: Env, token: string, email: string): Promise<boolean> {
   const now = new Date().toISOString();
   const staleBefore = new Date(Date.now() - 2 * 60 * 1000).toISOString();
+  const retryAfter = new Date(Date.now() - 15 * 1000).toISOString();
   const inserted = await env.DB.prepare(
     `INSERT OR IGNORE INTO report_emails (session_id, status, email, provider_id, error, attempts, created_at, updated_at)
      VALUES (?, 'sending', ?, NULL, NULL, 1, ?, ?)`
@@ -100,9 +101,11 @@ async function claimDelivery(env: Env, token: string, email: string): Promise<bo
             attempts = attempts + 1,
             updated_at = ?
       WHERE session_id = ?
-        AND (status IN ('failed', 'not_configured') OR (status = 'sending' AND updated_at < ?))`
+        AND (status = 'not_configured'
+             OR (status = 'failed' AND updated_at < ?)
+             OR (status = 'sending' AND updated_at < ?))`
   )
-    .bind(email, now, token, staleBefore)
+    .bind(email, now, token, retryAfter, staleBefore)
     .run();
   return changedRows(updated) > 0;
 }
@@ -287,4 +290,41 @@ export function scheduleReportEmail(
 /** Test helper: clears the per-isolate "table created" flag. */
 export function __resetEmailTableFlag(): void {
   tableReady = false;
+}
+
+/** Masks an email address for display, e.g. 596725659@qq.com -> 5***9@qq.com. */
+export function maskEmail(email: string): string {
+  const trimmed = (email || '').trim();
+  const at = trimmed.indexOf('@');
+  if (at <= 0) return '***';
+  const local = trimmed.slice(0, at);
+  const domain = trimmed.slice(at + 1);
+  const tail = local.length > 2 ? local.slice(-1) : '';
+  return `${local.slice(0, 1)}***${tail}@${domain}`;
+}
+
+export interface EmailDeliveryInfo {
+  status: 'sent' | 'sending' | 'failed' | 'none';
+  email: string | null;
+}
+
+/** Read-only view of the delivery state for the paid report page. Never throws. */
+export async function getEmailDelivery(
+  env: Env,
+  token: string,
+  fallbackEmail?: string | null
+): Promise<EmailDeliveryInfo> {
+  const raw = (fallbackEmail || '').trim();
+  try {
+    const r = await env.DB.prepare('SELECT status, email FROM report_emails WHERE session_id = ?')
+      .bind(token)
+      .first<{ status?: string; email?: string | null }>();
+    const email = (r?.email || raw || '').trim();
+    if (!email) return { status: 'none', email: null };
+    if (r?.status === 'sent') return { status: 'sent', email: maskEmail(email) };
+    if (r?.status === 'failed' || r?.status === 'not_configured') return { status: 'failed', email: maskEmail(email) };
+    return { status: 'sending', email: maskEmail(email) };
+  } catch {
+    return raw ? { status: 'sending', email: maskEmail(raw) } : { status: 'none', email: null };
+  }
 }

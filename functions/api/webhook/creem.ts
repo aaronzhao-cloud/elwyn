@@ -16,13 +16,23 @@ async function verifyHmacHex(secret: string, body: string, provided: string): Pr
   return diff === 0;
 }
 
+interface CreemRefundObject {
+  status?: string;
+  metadata?: { token?: string };
+  checkout?: { id?: string; metadata?: { token?: string } };
+  order?: { id?: string };
+  order_id?: string;
+  transaction?: { order?: string | { id?: string } };
+}
+
 interface CreemEvent {
   eventType?: string;
   type?: string;
-  object?: CreemCheckoutObject & {
-    request_id?: string;
-    order_id?: string;
-  };
+  object?: CreemCheckoutObject &
+    CreemRefundObject & {
+      request_id?: string;
+      order_id?: string;
+    };
 }
 
 /**
@@ -46,12 +56,51 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
   }
 
   const type = evt.eventType || evt.type;
+
+  // Refund or chargeback: take the paid access away again.
+  if (type === 'refund.created' || type === 'dispute.created') {
+    const obj = evt.object || {};
+    if (type === 'refund.created' && obj.status && obj.status !== 'succeeded') {
+      return json({ received: true, revoked: false, reason: 'refund_not_succeeded' });
+    }
+    const txOrder = typeof obj.transaction?.order === 'string' ? obj.transaction.order : obj.transaction?.order?.id;
+    const orderId = obj.order?.id || obj.order_id || txOrder || null;
+    const checkoutId = obj.checkout?.id || null;
+    let token = obj.checkout?.metadata?.token || obj.metadata?.token || obj.request_id || '';
+    if (!token && orderId) {
+      const hit = await env.DB.prepare('SELECT id FROM quiz_sessions WHERE creem_order_id = ?')
+        .bind(orderId)
+        .first<{ id: string }>();
+      token = hit?.id || '';
+    }
+    if (!token && checkoutId) {
+      const hit = await env.DB.prepare('SELECT id FROM quiz_sessions WHERE creem_checkout_id = ?')
+        .bind(checkoutId)
+        .first<{ id: string }>();
+      token = hit?.id || '';
+    }
+    if (!token) return json({ received: true, revoked: false, reason: 'session_not_found' });
+    await env.DB.prepare('UPDATE quiz_sessions SET paid = 0 WHERE id = ?').bind(token).run();
+    // Clear the email log so a genuine re-purchase sends the PDF again.
+    try {
+      await env.DB.prepare('DELETE FROM report_emails WHERE session_id = ?').bind(token).run();
+    } catch {
+      /* table may not exist yet */
+    }
+    return json({ received: true, revoked: true });
+  }
+
   let emailStatus: string | undefined;
   let ownerNotify: string | undefined;
   if (type === 'checkout.completed') {
     const obj = evt.object || {};
     const token = obj.metadata?.token || obj.request_id || '';
+    let firstPayment = true;
     if (token) {
+      const prev = await env.DB.prepare('SELECT paid FROM quiz_sessions WHERE id = ?')
+        .bind(token)
+        .first<{ paid?: number }>();
+      firstPayment = !prev?.paid;
       const email = obj.customer?.email || obj.customer_email || obj.email || null;
       const checkoutId = obj.id ?? null;
       const orderId = obj.order?.id ?? obj.order_id ?? null;
@@ -77,13 +126,17 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
       }
     }
 
-    // Tell the site owner about every completed payment. Never fail the webhook
-    // because of this (Creem would retry and could duplicate buyer emails).
-    try {
-      const r = await notifyOwnerPayment(env, obj);
-      ownerNotify = r.ok ? 'sent' : r.error || 'failed';
-    } catch {
-      ownerNotify = 'failed';
+    // Tell the site owner about a new payment once (not again when Creem replays the
+    // same event, which happens on retries). Never fail the webhook because of this.
+    if (firstPayment) {
+      try {
+        const r = await notifyOwnerPayment(env, obj);
+        ownerNotify = r.ok ? 'sent' : r.error || 'failed';
+      } catch {
+        ownerNotify = 'failed';
+      }
+    } else {
+      ownerNotify = 'skipped';
     }
   }
 

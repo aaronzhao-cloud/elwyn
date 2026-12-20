@@ -5,7 +5,7 @@ import { buildPreview, type GenericReport, type GenericScores } from '../../_lib
 import { buildCareerPreview, localizeRankedRoles, testInfo } from '../../_lib/preview';
 import { getLocalizedTest } from '../../../src/data/tests/localized';
 import { isSiteLang } from '../../../src/i18n/config';
-import { scheduleReportEmail } from '../../_lib/deliver';
+import { getEmailDelivery, scheduleReportEmail } from '../../_lib/deliver';
 
 /** GET /api/report/:token — free preview when unpaid, full report when paid (generated on first view). */
 type WaitCtx = PageContext & { waitUntil?: (p: Promise<unknown>) => void };
@@ -59,6 +59,7 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
     // Fallback delivery: if the webhook email failed (or never reached us), retry here.
     // Already-sent sessions are skipped inside deliverReportEmail, and this never blocks the response.
     if (row.email) scheduleReportEmail(ctx, env, token);
+    const emailDelivery = await getEmailDelivery(env, token, row.email);
 
     return json({
       token,
@@ -68,6 +69,7 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
       preview,
       scores,
       report,
+      emailDelivery,
       more: ranked.slice(3, 5).map((r) => ({ title: r.title, fit: r.fit })),
     });
   }
@@ -105,6 +107,7 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
   }
 
   if (row.email) scheduleReportEmail(ctx, env, token);
+  const emailDelivery = await getEmailDelivery(env, token, row.email);
 
-  return json({ token, paid: true, lang, test: info, preview, scores, report });
+  return json({ token, paid: true, lang, test: info, preview, scores, report, emailDelivery });
 }

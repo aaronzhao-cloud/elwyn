@@ -113,6 +113,22 @@ class FakeDB {
       const r = this.emails.get(String(args[0]));
       return r ? { status: r.status } : null;
     }
+    if (q.startsWith('SELECT status, email FROM report_emails WHERE session_id = ?')) {
+      const r = this.emails.get(String(args[0]));
+      return r ? { status: r.status, email: r.email } : null;
+    }
+    if (q.startsWith('SELECT paid FROM quiz_sessions WHERE id = ?')) {
+      const r = this.sessions.get(String(args[0]));
+      return r ? { paid: r.paid } : null;
+    }
+    if (q.startsWith('SELECT id FROM quiz_sessions WHERE creem_order_id = ?')) {
+      for (const r of this.sessions.values()) if (r.creem_order_id === args[0]) return { id: r.id };
+      return null;
+    }
+    if (q.startsWith('SELECT id FROM quiz_sessions WHERE creem_checkout_id = ?')) {
+      for (const r of this.sessions.values()) if (r.creem_checkout_id === args[0]) return { id: r.id };
+      return null;
+    }
     throw new Error(`FakeDB: unhandled first: ${q}`);
   }
 
@@ -159,14 +175,29 @@ class FakeDB {
       });
       return { success: true, meta: { changes: 1 } };
     }
+    if (q.startsWith('UPDATE quiz_sessions SET paid = 0 WHERE id = ?')) {
+      const row = this.sessions.get(String(args[0]));
+      if (row) row.paid = 0;
+      return { success: true, meta: { changes: row ? 1 : 0 } };
+    }
+    if (q.startsWith('DELETE FROM report_emails WHERE session_id = ?')) {
+      return { success: true, meta: { changes: this.emails.delete(String(args[0])) ? 1 : 0 } };
+    }
     if (q.startsWith('UPDATE report_emails SET status =')) {
-      const [email, nowIso, sessionId, staleBefore] = args as [string | null, string, string, string];
+      const [email, nowIso, sessionId, retryBefore, staleBefore] = args as [
+        string | null,
+        string,
+        string,
+        string,
+        string,
+      ];
       const prev = this.emails.get(sessionId);
       if (!prev) return { success: true, meta: { changes: 0 } };
+      const updatedAt = prev.updated_at ?? '';
       const retryable =
-        prev.status === 'failed' ||
         prev.status === 'not_configured' ||
-        (prev.status === 'sending' && (prev.updated_at ?? '') < staleBefore);
+        (prev.status === 'failed' && updatedAt < retryBefore) ||
+        (prev.status === 'sending' && updatedAt < staleBefore);
       if (!retryable) return { success: true, meta: { changes: 0 } };
       prev.status = 'sending';
       prev.email = email ?? prev.email;
@@ -429,6 +460,9 @@ test('webhook: Resend failure is recorded and does not fail the response; next a
     assert.equal(db.emails.get(row.id)?.status, 'failed');
     assert.match(db.emails.get(row.id)?.error || '', /resend_500/);
 
+    // Failed attempts are throttled for 15s; pretend that time has passed.
+    db.emails.get(row.id)!.updated_at = new Date(Date.now() - 20_000).toISOString();
+
     // Simulate the user opening the report page (fallback path via waitUntil).
     const pending: Promise<unknown>[] = [];
     const reportRes = await reportGet({
@@ -475,6 +509,106 @@ test('deliverReportEmail: webhook and report page racing at the same moment send
   assert.equal(calls.length, 1);
   assert.equal(db.emails.get(row.id)?.status, 'sent');
   assert.equal(db.emails.get(row.id)?.attempts, 1);
+});
+
+test('webhook: refund.created revokes paid access and clears the email log', async () => {
+  const db = new FakeDB();
+  const row = makeRow({
+    id: 'tok_refund1234567',
+    paid: 1,
+    paid_at: new Date().toISOString(),
+    email: 'buyer@example.com',
+    report: storedGenericReport(),
+  });
+  row.creem_order_id = 'ord_refund_1';
+  row.creem_checkout_id = 'ch_refund_1';
+  db.sessions.set(row.id, row);
+  db.emails.set(row.id, {
+    session_id: row.id,
+    status: 'sent',
+    email: 'buyer@example.com',
+    provider_id: 'email_1',
+    error: null,
+    attempts: 1,
+  });
+  const env = makeEnv(db, { CREEM_WEBHOOK_SECRET: WEBHOOK_SECRET });
+
+  const refund = {
+    eventType: 'refund.created',
+    object: {
+      id: 'ref_1',
+      status: 'succeeded',
+      checkout: { id: 'ch_other', metadata: { token: row.id } },
+      order: { id: 'ord_refund_1' },
+      transaction: { order: 'ord_refund_1' },
+    },
+  };
+  const res = await creemWebhook({ request: signedWebhookRequest(refund), env, params: {} });
+  assert.equal(res.status, 200);
+  assert.equal(((await res.json()) as { revoked: boolean }).revoked, true);
+  assert.equal(row.paid, 0);
+  assert.equal(db.emails.has(row.id), false);
+
+  // A refund event without metadata still finds the session by order id.
+  row.paid = 1;
+  const refundNoMeta = {
+    eventType: 'refund.created',
+    object: { id: 'ref_2', status: 'succeeded', order: { id: 'ord_refund_1' } },
+  };
+  const res2 = await creemWebhook({ request: signedWebhookRequest(refundNoMeta), env, params: {} });
+  assert.equal(((await res2.json()) as { revoked: boolean }).revoked, true);
+  assert.equal(row.paid, 0);
+});
+
+test('webhook: owner payment notice is sent once, not on replays', async () => {
+  const db = new FakeDB();
+  const row = makeRow({ id: 'tok_owner12345678', report: storedGenericReport() });
+  db.sessions.set(row.id, row);
+  const { fake, calls } = makeFetchMock();
+  const env = makeEnv(db, { CREEM_WEBHOOK_SECRET: WEBHOOK_SECRET, OWNER_NOTIFY_EMAIL: 'owner@example.com' });
+
+  await withFetch(fake, async () => {
+    const evt = checkoutCompleted({ token: row.id, email: 'buyer@example.com' });
+    const r1 = await creemWebhook({ request: signedWebhookRequest(evt), env, params: {} });
+    const o1 = (await r1.json()) as { owner_notify?: string; email?: string };
+    assert.equal(o1.owner_notify, 'sent');
+    assert.equal(o1.email, 'sent');
+
+    const r2 = await creemWebhook({ request: signedWebhookRequest(evt), env, params: {} });
+    const o2 = (await r2.json()) as { owner_notify?: string; email?: string };
+    assert.equal(o2.owner_notify, 'skipped');
+    assert.equal(o2.email, 'skipped');
+  });
+
+  const ownerCalls = calls.filter((c) => c.body.to[0] === 'owner@example.com');
+  assert.equal(ownerCalls.length, 1);
+  assert.equal(calls.length, 2);
+});
+
+test('report endpoint: exposes masked email delivery status after payment', async () => {
+  const db = new FakeDB();
+  const row = makeRow({
+    id: 'tok_mail123456789',
+    paid: 1,
+    paid_at: new Date().toISOString(),
+    email: 'buyer@example.com',
+    report: storedGenericReport(),
+  });
+  db.sessions.set(row.id, row);
+  const { fake } = makeFetchMock();
+  const env = makeEnv(db);
+
+  await withFetch(fake, async () => {
+    await deliverReportEmail(env, row.id);
+    const res = await reportGet({
+      request: new Request(`https://elwyn.app/api/report/${row.id}`),
+      env,
+      params: { token: row.id },
+      waitUntil: () => undefined,
+    });
+    const body = (await res.json()) as { emailDelivery?: { status: string; email: string | null } };
+    assert.deepEqual(body.emailDelivery, { status: 'sent', email: 'b***r@example.com' });
+  });
 });
 
 test('report endpoint: unpaid session never triggers an email', async () => {

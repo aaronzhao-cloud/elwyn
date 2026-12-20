@@ -110,8 +110,16 @@ const ui = {
       checkoutUnavailable: string;
       networkError: string;
       downloadPdf: string;
+      emailSent: string;
+      emailSending: string;
+      emailFailed: string;
       retake: string;
       allTests: string;
+    }
+
+    interface EmailDelivery {
+      status: 'sent' | 'sending' | 'failed' | 'none';
+      email: string | null;
     }
 
     const UI = JSON.parse(document.getElementById('report-ui')!.textContent || '{}') as ReportUi;
@@ -143,6 +151,20 @@ const ui = {
     const token = params.get('token') || '';
     const justPaid = params.get('paid') === '1';
     let reportViewTracked = false;
+    let currentEmailDelivery: EmailDelivery | null = null;
+    let emailPollCount = 0;
+
+    function emailNoteHtml(): string {
+      const e = currentEmailDelivery;
+      if (!e || !e.email) return '';
+      const text =
+        e.status === 'sent'
+          ? fill(UI.emailSent, { email: e.email })
+          : e.status === 'failed'
+            ? fill(UI.emailFailed, { email: e.email })
+            : fill(UI.emailSending, { email: e.email });
+      return `<p id="email-note" class="no-print mb-6 text-sm text-gray-700 dark:text-slate-300">${esc(text)}</p>`;
+    }
 
     function showError(msg: string) {
       loadingEl.classList.add('hidden');
@@ -444,6 +466,7 @@ const ui = {
           <a href="${esc(quizHref)}" class="btn btn-secondary" data-track="retake_click" data-track-test="${esc(slug)}">${esc(UI.retake)}</a>
           <a href="${esc(UI.testsPath)}" class="btn btn-secondary">${esc(UI.allTests)}</a>
         </div>
+        ${emailNoteHtml()}
 
         <div class="mb-8">
           <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.paidEyebrow)}</p>
@@ -520,6 +543,7 @@ const ui = {
           ${slug ? `<a href="${esc(quizHref)}" class="btn btn-secondary" data-track="retake_click" data-track-test="${esc(slug)}">${esc(UI.retake)}</a>` : ''}
           <a href="${esc(UI.testsPath)}" class="btn btn-secondary">${esc(UI.allTests)}</a>
         </div>
+        ${emailNoteHtml()}
 
         <div class="mb-8">
           <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.paidEyebrow)}</p>
@@ -657,8 +681,10 @@ const ui = {
           preview?: TestPreview;
           report?: CareerReport | GenericReport;
           more?: Array<{ title: string; fit: number }>;
+          emailDelivery?: EmailDelivery;
         };
         currentTest = data.test ?? null;
+        currentEmailDelivery = data.emailDelivery ?? null;
 
         if (!data.paid) {
           if (justPaid && poll < 40) {
@@ -697,6 +723,12 @@ const ui = {
             });
             // Drop the ?paid=1 flag from the address bar once the payment is confirmed.
             window.history.replaceState(null, '', `${UI.reportPath}?token=${encodeURIComponent(token)}`);
+            // Keep checking for a few seconds so the "PDF emailed to …" line flips to sent
+            // (each check also lets the server retry a failed delivery).
+            if (currentEmailDelivery?.email && currentEmailDelivery.status !== 'sent' && emailPollCount < 6) {
+              emailPollCount += 1;
+              window.setTimeout(() => void load(0), 4000);
+            }
           }
         } else {
           showError(UI.buildFail);
