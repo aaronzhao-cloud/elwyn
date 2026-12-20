@@ -1,0 +1,255 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
+import { getResultPage, resultPagesFor, RESULTS_UPDATED, type ResultPage } from '~/data/tests/results';
+
+export interface Props {
+  testSlug: string;
+  result: string;
+}
+
+const { testSlug, result } = Astro.props;
+const page = getResultPage(testSlug, result) as ResultPage;
+const c = page.content;
+const test = page.test;
+const profile = page.profile;
+const all = resultPagesFor(testSlug);
+const ctaHref = `/quiz/${test.slug}/`;
+const testHref = `/tests/${test.slug}/`;
+
+const metadata = {
+  title: c.title,
+  description: c.metaDescription,
+  robots: { index: true, follow: true },
+};
+
+const organization = { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app/' };
+const schema: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: c.title,
+    description: c.metaDescription,
+    inLanguage: 'en',
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://elwyn.app${page.path}` },
+    datePublished: RESULTS_UPDATED,
+    dateModified: RESULTS_UPDATED,
+    author: organization,
+    publisher: organization,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Elwyn', item: 'https://elwyn.app/' },
+      { '@type': 'ListItem', position: 2, name: 'Tests', item: 'https://elwyn.app/tests/' },
+      { '@type': 'ListItem', position: 3, name: test.navTitle || test.title, item: `https://elwyn.app${testHref}` },
+      { '@type': 'ListItem', position: 4, name: page.code, item: `https://elwyn.app${page.path}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: 'en',
+    mainEntity: c.faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+
+const updatedLabel = new Intl.DateTimeFormat('en', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+}).format(new Date(`${RESULTS_UPDATED}T00:00:00Z`));
+---
+
+<PageLayout metadata={metadata} language="en" path={page.path} languageSwitchPath={testHref} alternates={false}>
+  <StructuredData slot="head" schema={schema} />
+
+  <div class="relative isolate overflow-hidden">
+    <AmbientBlobs />
+    <article class="mx-auto max-w-3xl px-4 py-14 md:py-20">
+      <p class="mb-3 text-sm font-bold uppercase tracking-wide text-secondary">
+        <a class="hover:text-primary" href="/tests/">Tests</a> ·
+        <a class="hover:text-primary" href={testHref}>{test.navTitle}</a> · {page.code}
+      </p>
+
+      <div class="mb-4 flex items-center gap-4">
+        <span
+          class="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-violet-600 text-lg font-bold tracking-wide text-white shadow-lg shadow-primary/25 sm:inline-flex"
+          aria-hidden="true">{page.code}</span
+        >
+        <h1 class="text-3xl font-bold font-heading md:text-4xl">{c.title}</h1>
+      </div>
+      {profile.tagline ? <p class="mb-6 text-lg text-muted">{profile.tagline}</p> : null}
+
+      <div class="mb-8 rounded-2xl border border-primary/15 bg-primary/5 p-5">
+        <p class="mb-1 text-sm font-bold uppercase tracking-wide text-secondary">At a glance</p>
+        <p class="text-lg text-gray-900 dark:text-white">{profile.summary}</p>
+      </div>
+
+      <div class="space-y-5 text-lg text-muted">
+        {c.intro.map((para) => <p>{para}</p>)}
+      </div>
+
+      {
+        c.sections.map((s) => (
+          <section>
+            <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">{s.heading}</h2>
+            <div class="space-y-4 text-lg text-muted">
+              {s.paragraphs.map((para) => (
+                <p>{para}</p>
+              ))}
+            </div>
+          </section>
+        ))
+      }
+
+      {
+        profile.strengths?.length || profile.growth?.length ? (
+          <section id="strengths">
+            <h2 class="mt-10 mb-4 text-2xl font-bold font-heading">{page.code} strengths and watch-outs</h2>
+            <div class="grid gap-4 md:grid-cols-2">
+              {profile.strengths?.length ? (
+                <div class="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-5">
+                  <p class="mb-2 text-sm font-bold uppercase tracking-wide text-emerald-700 dark:text-emerald-400">
+                    Natural strengths
+                  </p>
+                  <ul class="list-disc space-y-1.5 pl-5 text-base text-muted">
+                    {profile.strengths.map((s) => (
+                      <li>{s}</li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+              {profile.growth?.length ? (
+                <div class="rounded-2xl border border-amber-500/20 bg-amber-500/5 p-5">
+                  <p class="mb-2 text-sm font-bold uppercase tracking-wide text-amber-700 dark:text-amber-400">
+                    Watch-outs
+                  </p>
+                  <ul class="list-disc space-y-1.5 pl-5 text-base text-muted">
+                    {profile.growth.map((s) => (
+                      <li>{s}</li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+            </div>
+          </section>
+        ) : null
+      }
+
+      {
+        profile.tips?.length ? (
+          <section>
+            <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">Small experiments to try</h2>
+            <ol class="list-decimal space-y-2 pl-6 text-lg text-muted">
+              {profile.tips.map((t) => (
+                <li>{t}</li>
+              ))}
+            </ol>
+          </section>
+        ) : null
+      }
+
+      <section>
+        <h2 class="mt-10 mb-4 text-2xl font-bold font-heading">{page.code} FAQ</h2>
+        <div class="space-y-4 text-lg text-muted">
+          {
+            c.faq.map((f) => (
+              <div>
+                <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
+                <p class="mt-1">{f.a}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <div
+        class="relative mt-10 overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-indigo-600 to-violet-600 p-6 text-white shadow-xl shadow-primary/20"
+      >
+        <p class="mb-2 text-lg font-bold text-white">Not sure this is your type?</p>
+        <p class="mb-4 text-white/85">
+          Take the free {test.navTitle} in about {test.minutes} minutes. You get a short free preview and can unlock the full
+          report for ${test.priceUsd.toFixed(2)} — one-time, no account needed.
+        </p>
+        <a
+          class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3.5 text-base font-semibold text-primary shadow transition hover:-translate-y-0.5 hover:bg-white/90"
+          href={ctaHref}
+          data-track="test_start_click"
+          data-track-test={test.slug}
+          data-track-result={page.code}
+          data-track-placement="result_page"
+        >
+          Take the free test
+        </a>
+      </div>
+
+      {
+        page.related.length ? (
+          <section id="related">
+            <h2 class="mt-12 mb-4 text-2xl font-bold font-heading">Related personality types</h2>
+            <div class="grid gap-4 sm:grid-cols-3">
+              {page.related.map((r) => (
+                <a
+                  class="group rounded-2xl border border-gray-200 bg-white/60 p-4 transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md dark:border-gray-700 dark:bg-gray-900/40"
+                  href={r.path}
+                >
+                  <span class="font-bold tracking-wide text-primary">{r.code}</span>
+                  <span class="mt-1 block font-heading font-bold text-gray-900 group-hover:text-primary dark:text-white">
+                    {r.name}
+                  </span>
+                  <span class="mt-1 block text-sm text-muted">{r.tagline}</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        ) : null
+      }
+
+      <section>
+        <h2 class="mt-12 mb-4 text-2xl font-bold font-heading">All 16 personality types</h2>
+        <div class="flex flex-wrap gap-2">
+          {
+            all.map((r) => (
+              <a
+                class:list={[
+                  'rounded-full border px-4 py-2 text-sm font-semibold transition',
+                  r.code === page.code
+                    ? 'border-primary bg-primary text-white'
+                    : 'border-gray-200 text-gray-700 hover:border-primary/50 hover:text-primary dark:border-gray-700 dark:text-gray-200',
+                ]}
+                href={r.path}
+                aria-current={r.code === page.code ? 'page' : undefined}
+              >
+                {r.code}
+              </a>
+            ))
+          }
+        </div>
+        <p class="mt-4 text-sm text-muted">
+          Want the test itself? <a class="underline" href={testHref}>Read about the {test.navTitle}</a> or
+          <a class="underline" href={ctaHref}> start it now</a>.
+        </p>
+      </section>
+
+      {
+        test.disclaimer ? (
+          <p class="mt-8 text-sm text-muted">
+            {test.disclaimer} Elwyn is an independent 16-type test and is not affiliated with any trademarked
+            assessment.
+          </p>
+        ) : null
+      }
+      <p class="mt-2 text-sm text-muted">
+        Last updated: <time datetime={RESULTS_UPDATED}>{updatedLabel}</time>
+      </p>
+    </article>
+  </div>
+</PageLayout>

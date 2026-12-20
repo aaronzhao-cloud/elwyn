@@ -15,16 +15,25 @@ export interface Props {
   language?: SiteLang;
   /** English path of this page, e.g. "/tests/career-fit/" (used for hreflang + language switcher). */
   path?: string;
+  /** Optional path used for the language switcher when this page only exists in English (e.g. a localized fallback). */
+  languageSwitchPath?: string;
   /** Set false on private pages (report) that must not advertise alternates. */
   alternates?: boolean;
   /** Show the language switcher in the header (default true). */
   showLanguageSwitcher?: boolean;
 }
 
-const { metadata, language = 'en', path = '/', alternates = false, showLanguageSwitcher = true } = Astro.props;
+const {
+  metadata,
+  language = 'en',
+  path = '/',
+  languageSwitchPath,
+  alternates = false,
+  showLanguageSwitcher = true,
+} = Astro.props;
 const headerData = getHeaderData(language);
 const footerData = getFooterData(language);
-const languageLinks = showLanguageSwitcher ? getLanguageLinks(language, path) : [];
+const languageLinks = showLanguageSwitcher ? getLanguageLinks(language, languageSwitchPath ?? path) : [];
 const languageLabel = getMessages(language).nav.language;
 const homeHref = localePath(language, '/');
 ---

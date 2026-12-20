@@ -1,0 +1,20 @@
+---
+import ResultPageView from '~/components/pages/ResultPageView.astro';
+import { RESULT_PAGES } from '~/data/tests/results';
+
+export function getStaticPaths() {
+  return RESULT_PAGES.map((p) => ({
+    params: { slug: p.testSlug, result: p.slug },
+    props: { testSlug: p.testSlug, result: p.slug },
+  }));
+}
+
+interface Props {
+  testSlug: string;
+  result: string;
+}
+
+const { testSlug, result } = Astro.props;
+---
+
+<ResultPageView testSlug={testSlug} result={result} />

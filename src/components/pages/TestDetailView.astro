@@ -5,6 +5,7 @@ import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
 import TestIcon from '~/components/common/TestIcon.astro';
 import { TESTS } from '~/data/tests/index';
 import { getLocalizedTest } from '~/data/tests/localized';
+import { resultPagesFor } from '~/data/tests/results';
 import type { TestDef } from '~/data/tests/types';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
@@ -23,6 +24,7 @@ const perSession = questionsPerSession(test);
 const price = formatPrice(test.priceUsd);
 const others = TESTS.filter((t) => t.slug !== test.slug).map((t) => getLocalizedTest(t.slug, lang) ?? t);
 const faq = test.faq ?? [];
+const resultPages = resultPagesFor(slug);
 
 const metadata = {
   title: fmt(m.meta.testTitle, { title: test.title }),
@@ -182,6 +184,28 @@ const freeItems = [resultLabel, ...(test.showBars !== false ? [m.testDetail.bars
                   <h3 class="font-bold text-gray-900 dark:text-white">{f.q}</h3>
                   <p class="mt-1">{f.a}</p>
                 </div>
+              ))}
+            </div>
+          </section>
+        ) : null
+      }
+
+      {
+        lang === 'en' && resultPages.length ? (
+          <section id="personality-types">
+            <h2 class="mt-10 mb-3 text-2xl font-bold font-heading">Explore the 16 personality types</h2>
+            <p class="mb-4 text-muted">
+              Each type has a full guide: what the letters mean, how the type works and relates, and where it gets
+              stuck.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              {resultPages.map((r) => (
+                <a
+                  class="rounded-full border border-gray-200 px-4 py-2 text-sm font-semibold text-gray-700 transition hover:border-primary/50 hover:text-primary dark:border-gray-700 dark:text-gray-200"
+                  href={r.path}
+                >
+                  {r.code} · {r.profile.name}
+                </a>
               ))}
             </div>
           </section>
