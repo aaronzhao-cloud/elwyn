@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF imprimível para guardar",
     "afterPay": "Check-out seguro por Creem. Você voltará diretamente para cá quando o pagamento for concluído.",
     "highestLabel": "Mais alto",
-    "lowestLabel": "Mais baixo"
+    "lowestLabel": "Mais baixo",
+    "topRolesTitle": "Suas 3 melhores partidas",
+    "sampleTitle": "Um vislumbre do seu relatório completo",
+    "sampleMore": "O restante desta seção – seus pontos fortes, lacunas a serem resolvidas e plano de 90 dias – está no relatório completo.",
+    "sampleReportLink": "Veja um exemplo de relatório completo →"
   },
   "server": {
     "blockStrengths": "Seus pontos fortes",
@@ -299,5 +303,17 @@
         "tip": "proteja o sono e os exercícios e divida grandes tarefas em pequenos passos para manter o estresse controlável."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Relatório de amostra - teste de adequação à carreira de Elwyn",
+    "metaDescription": "Veja a aparência de um relatório completo do Elwyn Career Fit: as três principais correspondências de funções, por que elas se enquadram, pontos fortes, lacunas a serem eliminadas e um plano de ação de 90 dias.",
+    "eyebrow": "Relatório de amostra",
+    "title": "Qual é a aparência de um relatório completo",
+    "intro": "Este é um exemplo real do relatório completo do Career Fit, gerado para um perfil de amostra. Seu próprio relatório usa suas respostas e suas três principais funções.",
+    "notice": "Apenas perfil de exemplo. Seu relatório é construído a partir de suas próprias respostas.",
+    "ctaTitle": "Quer ver seus três principais papéis?",
+    "ctaBtn": "Faça o teste Career Fit gratuitamente",
+    "ctaSub": "Resultado grátis em cerca de 8 minutos. O relatório completo é um {price} único — sem conta, sem assinatura.",
+    "sampleProfile": "Exemplo de perfil"
   }
 }

@@ -225,7 +225,11 @@
     "unlockTrust3": "Plik PDF do wydrukowania, który możesz zachować",
     "afterPay": "Bezpieczna płatność przez Creem. Wrócisz tutaj zaraz po zakończeniu płatności.",
     "highestLabel": "Najwyższy",
-    "lowestLabel": "Najniższy"
+    "lowestLabel": "Najniższy",
+    "topRolesTitle": "Twoje 3 najlepsze mecze",
+    "sampleTitle": "Rzut oka na pełny raport",
+    "sampleMore": "Pozostała część tej sekcji – Twoje mocne strony, braki do uzupełnienia i plan na 90 dni – znajduje się w pełnym raporcie.",
+    "sampleReportLink": "Zobacz pełny przykładowy raport →"
   },
   "server": {
     "blockStrengths": "Twoje mocne strony",
@@ -299,5 +303,17 @@
         "tip": "chroń sen i ćwiczenia oraz dziel duże zadania na małe kroki, aby opanować stres."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Przykładowy raport — Test dopasowania kariery Elwyn",
+    "metaDescription": "Zobacz, jak wygląda pełny raport Elwyn Career Fit: 3 najlepsze dopasowania ról, dlaczego pasują, mocne strony, luki do uzupełnienia i 90-dniowy plan działania.",
+    "eyebrow": "Przykładowy raport",
+    "title": "Jak wygląda pełny raport",
+    "intro": "To jest prawdziwy przykład pełnego raportu Career Fit, wygenerowanego dla przykładowego profilu. Twój własny raport wykorzystuje Twoje odpowiedzi i 3 najważniejsze role.",
+    "notice": "Tylko przykładowy profil. Twój raport składa się z Twoich własnych odpowiedzi.",
+    "ctaTitle": "Chcesz zobaczyć swoje 3 najlepsze role?",
+    "ctaBtn": "Weź udział w bezpłatnym teście Career Fit",
+    "ctaSub": "Bezpłatny wynik w ciągu około 8 minut. Pełny raport to jednorazowy {price} — bez konta, bez subskrypcji.",
+    "sampleProfile": "Przykładowy profil"
   }
 }

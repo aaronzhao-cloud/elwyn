@@ -225,7 +225,11 @@
     "unlockTrust3": "Printable PDF to keep",
     "afterPay": "Secure checkout by Creem. You'll come straight back here when payment completes.",
     "highestLabel": "Highest",
-    "lowestLabel": "Lowest"
+    "lowestLabel": "Lowest",
+    "topRolesTitle": "Your top 3 matches",
+    "sampleTitle": "A glimpse from your full report",
+    "sampleMore": "The rest of this section — your strengths, gaps to close and 90-day plan — is in the full report.",
+    "sampleReportLink": "See a full sample report →"
   },
   "server": {
     "blockStrengths": "Your strengths",
@@ -299,5 +303,17 @@
         "tip": "protect sleep and exercise, and break big tasks into small steps to keep stress manageable."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Sample Report — Elwyn Career Fit Test",
+    "metaDescription": "See what an Elwyn Career Fit full report looks like: top 3 role matches, why they fit, strengths, gaps to close and a 90-day action plan.",
+    "eyebrow": "Sample report",
+    "title": "What a full report looks like",
+    "intro": "This is a real example of the Career Fit full report, generated for a sample profile. Your own report uses your answers and your top 3 roles.",
+    "notice": "Example profile only. Your report is built from your own answers.",
+    "ctaTitle": "Want to see your own top 3 roles?",
+    "ctaBtn": "Take the Career Fit test free",
+    "ctaSub": "Free result in about 8 minutes. Full report is a one-time {price} — no account, no subscription.",
+    "sampleProfile": "Sample profile"
   }
 }

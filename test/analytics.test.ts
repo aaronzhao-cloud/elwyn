@@ -78,6 +78,8 @@ test('analytics: link clicks, CTA clicks and language switches are tracked globa
   }
   assert.ok(layout.includes('data-track'));
   assert.ok(layout.includes('dataset.track'));
+  const sample = read('src/components/pages/SampleReportView.astro');
+  assert.ok(sample.includes('data-track="sample_cta_click"'));
   const helper = read('src/utils/track.ts');
   assert.ok(helper.includes('export function track('));
   assert.ok(helper.includes('export function trackOnce('));

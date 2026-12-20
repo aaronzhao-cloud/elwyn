@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF yang dapat dicetak untuk disimpan",
     "afterPay": "Pembayaran aman oleh Creem. Anda akan langsung kembali ke sini setelah pembayaran selesai.",
     "highestLabel": "Tertinggi",
-    "lowestLabel": "Terendah"
+    "lowestLabel": "Terendah",
+    "topRolesTitle": "3 pertandingan teratas Anda",
+    "sampleTitle": "Sekilas dari laporan lengkap Anda",
+    "sampleMore": "Bagian selanjutnya — kekuatan Anda, kesenjangan yang harus diselesaikan, dan rencana 90 hari — ada dalam laporan lengkap.",
+    "sampleReportLink": "Lihat contoh laporan lengkap →"
   },
   "server": {
     "blockStrengths": "Kekuatan Anda",
@@ -299,5 +303,17 @@
         "tip": "lindungi tidur dan olahraga, dan bagi tugas-tugas besar menjadi langkah-langkah kecil agar stres tetap terkendali."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Contoh Laporan - Tes Kesesuaian Karir Elwyn",
+    "metaDescription": "Lihat seperti apa laporan lengkap Elwyn Career Fit: 3 kecocokan peran teratas, mengapa cocok, kekuatan, kesenjangan yang harus diselesaikan, dan rencana tindakan 90 hari.",
+    "eyebrow": "Contoh laporan",
+    "title": "Seperti apa laporan lengkapnya",
+    "intro": "Ini adalah contoh nyata dari laporan lengkap Career Fit, yang dibuat untuk profil sampel. Laporan Anda sendiri menggunakan jawaban Anda dan 3 peran teratas Anda.",
+    "notice": "Contoh profil saja. Laporan Anda dibuat dari jawaban Anda sendiri.",
+    "ctaTitle": "Ingin melihat 3 peran teratas Anda sendiri?",
+    "ctaBtn": "Ikuti tes Career Fit gratis",
+    "ctaSub": "Hasil gratis dalam waktu sekitar 8 menit. Laporan lengkap hanya sekali {price} — tanpa akun, tanpa berlangganan.",
+    "sampleProfile": "Contoh profil"
   }
 }

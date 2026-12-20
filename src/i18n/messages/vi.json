@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF có thể in để lưu giữ",
     "afterPay": "Thanh toán an toàn bởi Creem. Bạn sẽ quay lại đây ngay khi thanh toán hoàn tất.",
     "highestLabel": "Cao nhất",
-    "lowestLabel": "Thấp nhất"
+    "lowestLabel": "Thấp nhất",
+    "topRolesTitle": "3 trận đấu hàng đầu của bạn",
+    "sampleTitle": "Một cái nhìn thoáng qua từ báo cáo đầy đủ của bạn",
+    "sampleMore": "Phần còn lại của phần này - điểm mạnh của bạn, những khoảng trống cần hoàn thành và kế hoạch 90 ngày - nằm trong báo cáo đầy đủ.",
+    "sampleReportLink": "Xem báo cáo mẫu đầy đủ →"
   },
   "server": {
     "blockStrengths": "Điểm mạnh của bạn",
@@ -299,5 +303,17 @@
         "tip": "bảo vệ giấc ngủ và tập thể dục, đồng thời chia các nhiệm vụ lớn thành các bước nhỏ để kiểm soát căng thẳng."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Báo cáo mẫu - Bài kiểm tra mức độ phù hợp với nghề nghiệp của Elwyn",
+    "metaDescription": "Xem báo cáo đầy đủ của Elwyn Career Fit trông như thế nào: 3 vai trò phù hợp nhất, lý do họ phù hợp, điểm mạnh, khoảng trống cần thu hẹp và kế hoạch hành động trong 90 ngày.",
+    "eyebrow": "Báo cáo mẫu",
+    "title": "Một báo cáo đầy đủ trông như thế nào",
+    "intro": "Đây là ví dụ thực tế về báo cáo đầy đủ của Career Fit, được tạo cho một hồ sơ mẫu. Báo cáo của riêng bạn sử dụng câu trả lời và 3 vai trò hàng đầu của bạn.",
+    "notice": "Chỉ hồ sơ ví dụ. Báo cáo của bạn được xây dựng từ câu trả lời của riêng bạn.",
+    "ctaTitle": "Bạn muốn xem 3 vai trò hàng đầu của riêng bạn?",
+    "ctaBtn": "Làm bài kiểm tra Career Fit miễn phí",
+    "ctaSub": "Kết quả miễn phí trong khoảng 8 phút. Báo cáo đầy đủ là {price} một lần — không có tài khoản, không đăng ký.",
+    "sampleProfile": "Hồ sơ mẫu"
   }
 }

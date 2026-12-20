@@ -285,7 +285,18 @@ test('server reports: preview and fallback reports are localised and have no lef
   assert.equal(dePreview.resultName, deRanked[0].title);
   assert.equal(dePreview.bars.length, 5);
   assert.equal(dePreview.extraBars?.length, 6);
+  // Paid-value preview: top 3 matches, a real summary and a readable excerpt of role #1.
+  assert.equal(dePreview.topRoles?.length, 3);
+  assert.deepEqual(
+    dePreview.topRoles?.map((r) => r.name),
+    deRanked.slice(0, 3).map((r) => r.title)
+  );
+  assert.ok(dePreview.resultSummary && dePreview.resultSummary.length > 40);
+  assert.ok(dePreview.teaser && dePreview.teaser.text.length > 40);
+  assert.ok(dePreview.teaser?.heading.includes(deRanked[0].title));
   const deReport = buildFallbackReport(scores, deRanked, 'de');
+  assert.equal(dePreview.resultSummary, deReport.summary);
+  assert.equal(dePreview.teaser?.text, deReport.roles[0].why);
   assert.ok(deReport.headline.includes(deRanked[0].title));
   assert.ok(deReport.roles.length === 3);
   assert.doesNotMatch(JSON.stringify(deReport), /\{(name|score|work|gap|watchOut|phrase|suffix|need|you|tip)\}/);

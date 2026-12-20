@@ -225,7 +225,11 @@
     "unlockTrust3": "Tulostettava PDF säilytettäväksi",
     "afterPay": "Creemin suojattu kassalla. Palaat tänne heti, kun maksu on suoritettu.",
     "highestLabel": "Korkein",
-    "lowestLabel": "Alin"
+    "lowestLabel": "Alin",
+    "topRolesTitle": "3 parasta otteluasi",
+    "sampleTitle": "Katsaus koko raportistasi",
+    "sampleMore": "Loppuosa tästä osiosta – vahvuutesi, puutteet sulkemiseen ja 90 päivän suunnitelma – on kokonaisuudessaan raportissa.",
+    "sampleReportLink": "Katso täydellinen esimerkkiraportti →"
   },
   "server": {
     "blockStrengths": "Sinun vahvuutesi",
@@ -299,5 +303,17 @@
         "tip": "suojaa unta ja liikuntaa ja jaa suuret tehtävät pieniin osiin stressin hallintaan."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Näyteraportti — Elwynin uratesti",
+    "metaDescription": "Katso, miltä Elwyn Career Fit -raportti näyttää: 3 parasta rooliottelua, miksi ne sopivat, vahvuudet, korjattavat puutteet ja 90 päivän toimintasuunnitelma.",
+    "eyebrow": "Esimerkkiraportti",
+    "title": "Miltä täydellinen raportti näyttää",
+    "intro": "Tämä on todellinen esimerkki Career Fit -raportista, joka on luotu esimerkkiprofiilia varten. Omassa raportissasi käytetään vastauksiasi ja kolmea parasta rooliasi.",
+    "notice": "Vain esimerkkiprofiili. Raporttisi on rakennettu omista vastauksistasi.",
+    "ctaTitle": "Haluatko nähdä omat kolme parasta rooliasi?",
+    "ctaBtn": "Tee Career Fit -testi ilmaiseksi",
+    "ctaSub": "Ilmainen tulos noin 8 minuutissa. Koko raportti on kertaluonteinen {price} – ei tiliä, ei tilausta.",
+    "sampleProfile": "Esimerkkiprofiili"
   }
 }

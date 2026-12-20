@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF imprimible para conservar",
     "afterPay": "Pago seguro por Creem. Volverás aquí inmediatamente cuando se complete el pago.",
     "highestLabel": "más alto",
-    "lowestLabel": "Más bajo"
+    "lowestLabel": "Más bajo",
+    "topRolesTitle": "Tus 3 mejores partidos",
+    "sampleTitle": "Un vistazo a su informe completo",
+    "sampleMore": "El resto de esta sección (sus puntos fuertes, las deficiencias que debe cerrar y el plan de 90 días) se encuentra en el informe completo.",
+    "sampleReportLink": "Ver un informe de muestra completo →"
   },
   "server": {
     "blockStrengths": "Tus puntos fuertes",
@@ -299,5 +303,17 @@
         "tip": "proteja el sueño y el ejercicio, y divida las tareas grandes en pequeños pasos para mantener el estrés manejable."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Informe de muestra: prueba de aptitud profesional de Elwyn",
+    "metaDescription": "Vea cómo se ve un informe completo de Elwyn Career Fit: las 3 principales coincidencias de roles, por qué encajan, fortalezas, brechas que cerrar y un plan de acción de 90 días.",
+    "eyebrow": "Informe de muestra",
+    "title": "Cómo se ve un informe completo",
+    "intro": "Este es un ejemplo real del informe completo Career Fit, generado para un perfil de muestra. Su propio informe utiliza sus respuestas y sus 3 roles principales.",
+    "notice": "Sólo perfil de ejemplo. Su informe se construye a partir de sus propias respuestas.",
+    "ctaTitle": "¿Quieres ver tus 3 roles principales?",
+    "ctaBtn": "Realice la prueba Career Fit gratuita",
+    "ctaSub": "Resultado gratuito en unos 8 minutos. El informe completo es un {price} único: sin cuenta, sin suscripción.",
+    "sampleProfile": "Perfil de muestra"
   }
 }

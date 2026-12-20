@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF imprimable à conserver",
     "afterPay": "Paiement sécurisé par Creem. Vous reviendrez directement ici une fois le paiement terminé.",
     "highestLabel": "Le plus haut",
-    "lowestLabel": "Le plus bas"
+    "lowestLabel": "Le plus bas",
+    "topRolesTitle": "Vos 3 meilleurs matchs",
+    "sampleTitle": "Un aperçu de votre rapport complet",
+    "sampleMore": "Le reste de cette section – vos points forts, les lacunes à combler et votre plan sur 90 jours – se trouve dans le rapport complet.",
+    "sampleReportLink": "Voir un exemple de rapport complet →"
   },
   "server": {
     "blockStrengths": "Vos atouts",
@@ -299,5 +303,17 @@
         "tip": "protégez le sommeil et l’exercice, et divisez les grandes tâches en petites étapes pour garder le stress gérable."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Exemple de rapport — Test d’adéquation à la carrière d’Elwyn",
+    "metaDescription": "Découvrez à quoi ressemble un rapport complet d'Elwyn Career Fit : les 3 principales correspondances de rôle, les raisons pour lesquelles elles correspondent, les points forts, les lacunes à combler et un plan d'action sur 90 jours.",
+    "eyebrow": "Exemple de rapport",
+    "title": "À quoi ressemble un rapport complet",
+    "intro": "Ceci est un exemple réel du rapport complet Career Fit, généré pour un exemple de profil. Votre propre rapport utilise vos réponses et vos 3 principaux rôles.",
+    "notice": "Exemple de profil uniquement. Votre rapport est construit à partir de vos propres réponses.",
+    "ctaTitle": "Vous voulez voir vos trois principaux rôles ?",
+    "ctaBtn": "Passez le test Career Fit gratuitement",
+    "ctaSub": "Résultat gratuit en 8 minutes environ. Le rapport complet est un {price} unique — pas de compte, pas d'abonnement.",
+    "sampleProfile": "Exemple de profil"
   }
 }

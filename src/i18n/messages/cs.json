@@ -225,7 +225,11 @@
     "unlockTrust3": "Tisk PDF k uchování",
     "afterPay": "Bezpečná pokladna od Creem. Po dokončení platby se vrátíte přímo sem.",
     "highestLabel": "Nejvyšší",
-    "lowestLabel": "Nejnižší"
+    "lowestLabel": "Nejnižší",
+    "topRolesTitle": "Vaše 3 nejlepší zápasy",
+    "sampleTitle": "Letmý pohled z vaší úplné zprávy",
+    "sampleMore": "Zbytek této části – vaše silné stránky, mezery k odstranění a 90denní plán – je v úplné zprávě.",
+    "sampleReportLink": "Podívejte se na úplnou ukázkovou zprávu →"
   },
   "server": {
     "blockStrengths": "Vaše silné stránky",
@@ -299,5 +303,17 @@
         "tip": "chránit spánek a cvičení a rozdělovat velké úkoly na malé kroky, abyste udrželi stres zvládnutelný."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Ukázka zprávy — Elwyn Career Fit Test",
+    "metaDescription": "Podívejte se, jak vypadá kompletní zpráva Elwyn Career Fit: 3 nejlepší shody rolí, proč se hodí, silné stránky, mezery k odstranění a 90denní akční plán.",
+    "eyebrow": "Ukázka zprávy",
+    "title": "Jak vypadá úplná zpráva",
+    "intro": "Toto je skutečný příklad úplné zprávy Career Fit vytvořené pro vzorový profil. Vaše vlastní zpráva používá vaše odpovědi a vaše 3 hlavní role.",
+    "notice": "Pouze příklad profilu. Vaše zpráva je sestavena z vašich vlastních odpovědí.",
+    "ctaTitle": "Chcete vidět své vlastní top 3 role?",
+    "ctaBtn": "Udělejte si bezplatný test Career Fit",
+    "ctaSub": "Volný výsledek za cca 8 minut. Úplná zpráva je jednorázová {price} — žádný účet, žádné předplatné.",
+    "sampleProfile": "Ukázkový profil"
   }
 }

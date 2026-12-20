@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF imprimabil de păstrat",
     "afterPay": "Checkout securizat de către Creem. Vei reveni direct aici când plata se finalizează.",
     "highestLabel": "Cel mai înalt",
-    "lowestLabel": "Cel mai scăzut"
+    "lowestLabel": "Cel mai scăzut",
+    "topRolesTitle": "Top 3 meciuri ale tale",
+    "sampleTitle": "O privire din raportul dvs. complet",
+    "sampleMore": "Restul acestei secțiuni - punctele dvs. tari, lacune de eliminat și planul de 90 de zile - se află în raportul complet.",
+    "sampleReportLink": "Vedeți un exemplu de raport complet →"
   },
   "server": {
     "blockStrengths": "Atuurile tale",
@@ -299,5 +303,17 @@
         "tip": "protejați somnul și exercițiile fizice și împărțiți sarcinile mari în pași mici pentru a menține stresul controlabil."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Exemplu de raport — Elwyn Career Fit Test",
+    "metaDescription": "Vedeți cum arată un raport complet Elwyn Career Fit: top 3 potriviri de rol, de ce se potrivesc, punctele forte, lacune de eliminat și un plan de acțiune de 90 de zile.",
+    "eyebrow": "Exemplu de raport",
+    "title": "Cum arată un raport complet",
+    "intro": "Acesta este un exemplu real al raportului complet Career Fit, generat pentru un exemplu de profil. Propriul raport folosește răspunsurile tale și primele 3 roluri.",
+    "notice": "Numai un exemplu de profil. Raportul dumneavoastră este construit din propriile dumneavoastră răspunsuri.",
+    "ctaTitle": "Vrei să vezi propriile tale top 3 roluri?",
+    "ctaBtn": "Faceți gratuit testul Career Fit",
+    "ctaSub": "Rezultat gratuit in aproximativ 8 minute. Raportul complet este un {price} unic — fără cont, fără abonament.",
+    "sampleProfile": "Profilul eșantionului"
   }
 }

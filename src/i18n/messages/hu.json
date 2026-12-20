@@ -225,7 +225,11 @@
     "unlockTrust3": "Nyomtatható PDF megőrzésre",
     "afterPay": "Biztonságos fizetés a Creem által. A fizetés befejezése után azonnal visszatér ide.",
     "highestLabel": "Legmagasabb",
-    "lowestLabel": "Legalacsonyabb"
+    "lowestLabel": "Legalacsonyabb",
+    "topRolesTitle": "A legjobb 3 meccsed",
+    "sampleTitle": "Egy pillantás a teljes jelentésből",
+    "sampleMore": "A szakasz többi része – az Ön erősségei, hiányosságai a bezáráshoz és a 90 napos terv – a teljes jelentésben található.",
+    "sampleReportLink": "Tekintse meg a teljes mintajelentést →"
   },
   "server": {
     "blockStrengths": "Az erősségeid",
@@ -299,5 +303,17 @@
         "tip": "megóvja az alvást és a testmozgást, a nagy feladatokat pedig apró lépésekre bontja, hogy a stressz kezelhető legyen."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Mintajelentés – Elwyn Career Fit Test",
+    "metaDescription": "Tekintse meg, hogyan néz ki egy Elwyn Career Fit teljes jelentés: a 3 legjobb szerepmeccs, miért illenek össze, erősségek, bezárandó hiányosságok és egy 90 napos cselekvési terv.",
+    "eyebrow": "Jelentésminta",
+    "title": "Így néz ki egy teljes jelentés",
+    "intro": "Ez egy igazi példa a Career Fit teljes jelentésére, amely egy mintaprofilhoz készült. A saját jelentés az Ön válaszait és a 3 legfontosabb szerepét használja fel.",
+    "notice": "Csak példaprofil. A jelentés a saját válaszaiból épül fel.",
+    "ctaTitle": "Szeretnéd látni a saját top 3 szerepedet?",
+    "ctaBtn": "Töltse ki a Career Fit tesztet ingyenesen",
+    "ctaSub": "Ingyenes eredmény körülbelül 8 perc alatt. A teljes jelentés egyszeri {price} – nincs fiók, nincs előfizetés.",
+    "sampleProfile": "Mintaprofil"
   }
 }

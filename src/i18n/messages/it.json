@@ -225,7 +225,11 @@
     "unlockTrust3": "PDF stampabile da conservare",
     "afterPay": "Pagamento sicuro tramite Creem. Tornerai direttamente qui una volta completato il pagamento.",
     "highestLabel": "Il più alto",
-    "lowestLabel": "Il più basso"
+    "lowestLabel": "Il più basso",
+    "topRolesTitle": "Le tue prime 3 partite",
+    "sampleTitle": "Uno scorcio del tuo rapporto completo",
+    "sampleMore": "Il resto di questa sezione (i tuoi punti di forza, le lacune da colmare e il piano di 90 giorni) si trova nel rapporto completo.",
+    "sampleReportLink": "Visualizza un rapporto di esempio completo →"
   },
   "server": {
     "blockStrengths": "I tuoi punti di forza",
@@ -299,5 +303,17 @@
         "tip": "proteggere il sonno e l'esercizio fisico e suddividere i grandi compiti in piccoli passi per mantenere lo stress gestibile."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Rapporto di esempio: test di idoneità alla carriera di Elwyn",
+    "metaDescription": "Scopri come si presenta un rapporto completo Elwyn Career Fit: le 3 principali corrispondenze di ruolo, perché si adattano, punti di forza, lacune da colmare e un piano d'azione di 90 giorni.",
+    "eyebrow": "Rapporto di esempio",
+    "title": "Come si presenta un rapporto completo",
+    "intro": "Questo è un esempio reale del rapporto completo Career Fit, generato per un profilo di esempio. Il tuo report utilizza le tue risposte e i tuoi 3 ruoli principali.",
+    "notice": "Solo profilo di esempio. Il tuo report è costruito in base alle tue risposte.",
+    "ctaTitle": "Vuoi vedere i tuoi primi 3 ruoli?",
+    "ctaBtn": "Sostieni gratuitamente il test Career Fit",
+    "ctaSub": "Risultato gratuito in circa 8 minuti. Il rapporto completo è un {price} una tantum: nessun account, nessun abbonamento.",
+    "sampleProfile": "Profilo del campione"
   }
 }

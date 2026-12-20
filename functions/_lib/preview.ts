@@ -4,6 +4,7 @@ import { RIASEC_CODES, TRAITS, riasecCode, type RankedRole, type Scores } from '
 import { getLocalizedJobs } from '../../src/data/tests/localized.ts';
 import type { SiteLang } from '../../src/i18n/config.ts';
 import { getMessages } from '../../src/i18n/messages/index.ts';
+import { buildFallbackReport } from './report.ts';
 
 export interface TestInfo {
   slug: string;
@@ -45,6 +46,7 @@ export function localizeRankedRoles(ranked: RankedRole[], lang: SiteLang = 'en')
 export function buildCareerPreview(scores: Scores, ranked: RankedRole[], lang: SiteLang = 'en'): TestPreview {
   const srv = getMessages(lang).server;
   const top = ranked[0];
+  const fallback = buildFallbackReport(scores, ranked, lang);
   const traitBars: PreviewBar[] = TRAITS.map((t) => ({
     key: t,
     label: srv.traits[t] ?? t,
@@ -61,7 +63,12 @@ export function buildCareerPreview(scores: Scores, ranked: RankedRole[], lang: S
     resultMeta: srv.careerResultMeta,
     resultName: top?.title ?? '',
     resultTagline: srv.careerResultTagline,
+    resultSummary: fallback.summary,
     resultScore: top?.fit ?? 0,
+    topRoles: ranked.slice(0, 3).map((r) => ({ name: r.title, fit: r.fit })),
+    teaser: fallback.roles[0]
+      ? { heading: `${fallback.roles[0].title} · ${fallback.roles[0].fit}%`, text: fallback.roles[0].why }
+      : undefined,
     showBars: true,
     barsTitle: srv.careerBarsTitle,
     bars: traitBars,

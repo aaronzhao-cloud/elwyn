@@ -225,7 +225,11 @@
     "unlockTrust3": "Afdrukbare PDF om te bewaren",
     "afterPay": "Veilig afrekenen door Creem. U komt hier meteen terug wanneer de betaling is voltooid.",
     "highestLabel": "Hoogste",
-    "lowestLabel": "Laagste"
+    "lowestLabel": "Laagste",
+    "topRolesTitle": "Je top 3 wedstrijden",
+    "sampleTitle": "Een greep uit uw volledige rapport",
+    "sampleMore": "De rest van dit gedeelte – uw sterke punten, hiaten die moeten worden gedicht en een plan voor 90 dagen – staat in het volledige rapport.",
+    "sampleReportLink": "Bekijk een volledig voorbeeldrapport →"
   },
   "server": {
     "blockStrengths": "Jouw sterke punten",
@@ -299,5 +303,17 @@
         "tip": "bescherm slaap en lichaamsbeweging, en verdeel grote taken in kleine stappen om stress beheersbaar te houden."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Voorbeeldrapport — Elwyn Career Fit Test",
+    "metaDescription": "Bekijk hoe een volledig Elwyn Career Fit-rapport eruit ziet: top 3-rolmatches, waarom ze passen, sterke punten, gaten die moeten worden gedicht en een actieplan van 90 dagen.",
+    "eyebrow": "Voorbeeldrapport",
+    "title": "Hoe een volledig rapport eruit ziet",
+    "intro": "Dit is een echt voorbeeld van het volledige Career Fit-rapport, gegenereerd voor een voorbeeldprofiel. Uw eigen rapport gebruikt uw antwoorden en uw top 3 rollen.",
+    "notice": "Alleen voorbeeldprofiel. Uw rapport is opgebouwd uit uw eigen antwoorden.",
+    "ctaTitle": "Wil je je eigen top 3 rollen zien?",
+    "ctaBtn": "Doe gratis de Career Fit test",
+    "ctaSub": "Gratis resultaat in ongeveer 8 minuten. Het volledige rapport is eenmalig {price} — geen account, geen abonnement.",
+    "sampleProfile": "Voorbeeld profiel"
   }
 }

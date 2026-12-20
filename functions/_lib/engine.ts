@@ -127,6 +127,10 @@ export interface TestPreview {
   resultSummary?: string;
   /** Optional numeric score shown next to the result (career match %). */
   resultScore?: number | null;
+  /** Top 3 career matches shown free so the preview has real, personal value. */
+  topRoles?: Array<{ name: string; fit: number }>;
+  /** Short excerpt from the paid report (career): first role + its "why" paragraph. */
+  teaser?: { heading: string; text: string };
   showBars: boolean;
   barsTitle: string;
   bars: PreviewBar[];

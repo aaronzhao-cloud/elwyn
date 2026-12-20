@@ -225,7 +225,11 @@
     "unlockTrust3": "Saklanacak yazdırılabilir PDF",
     "afterPay": "Creem ile güvenli ödeme. Ödeme tamamlandığında doğrudan buraya geri döneceksiniz.",
     "highestLabel": "En yüksek",
-    "lowestLabel": "En düşük"
+    "lowestLabel": "En düşük",
+    "topRolesTitle": "İlk 3 maçınız",
+    "sampleTitle": "Raporun tamamından bir kesit",
+    "sampleMore": "Bu bölümün geri kalanı (güçlü yönleriniz, kapatılacak açıklarınız ve 90 günlük planınız) tam raporda yer almaktadır.",
+    "sampleReportLink": "Tam bir örnek rapora bakın →"
   },
   "server": {
     "blockStrengths": "Güçlü yönleriniz",
@@ -299,5 +303,17 @@
         "tip": "uykuyu ve egzersizi koruyun ve stresi yönetilebilir tutmak için büyük görevleri küçük adımlara bölün."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Örnek Rapor — Elwyn Kariyer Uyum Testi",
+    "metaDescription": "Elwyn Career Fit tam raporunun neye benzediğini görün: ilk 3 rol eşleşmesi, neden uygun oldukları, güçlü yönler, kapatılacak boşluklar ve 90 günlük eylem planı.",
+    "eyebrow": "Örnek rapor",
+    "title": "Tam bir rapor neye benziyor?",
+    "intro": "Bu, örnek bir profil için oluşturulan Kariyer Uygunluğu tam raporunun gerçek bir örneğidir. Kendi raporunuzda yanıtlarınız ve ilk 3 rolünüz kullanılır.",
+    "notice": "Yalnızca örnek profil. Raporunuz kendi cevaplarınızdan oluşturulmuştur.",
+    "ctaTitle": "Kendi ilk 3 rolünüzü görmek ister misiniz?",
+    "ctaBtn": "Kariyer Uyumluluğu testine ücretsiz katılın",
+    "ctaSub": "Yaklaşık 8 dakikada ücretsiz sonuç. Tam rapor tek seferlik {price} şeklindedir; hesap yok, abonelik yok.",
+    "sampleProfile": "Örnek profil"
   }
 }

@@ -225,7 +225,11 @@
     "unlockTrust3": "Druckbares PDF zum Aufbewahren",
     "afterPay": "Sicherer Checkout durch Creem. Sobald die Zahlung abgeschlossen ist, kehren Sie direkt hierher zurück.",
     "highestLabel": "Höchste",
-    "lowestLabel": "Am niedrigsten"
+    "lowestLabel": "Am niedrigsten",
+    "topRolesTitle": "Deine Top 3 Spiele",
+    "sampleTitle": "Ein Einblick in Ihren vollständigen Bericht",
+    "sampleMore": "Der Rest dieses Abschnitts – Ihre Stärken, zu schließende Lücken und der 90-Tage-Plan – finden Sie im vollständigen Bericht.",
+    "sampleReportLink": "Sehen Sie sich einen vollständigen Beispielbericht an →"
   },
   "server": {
     "blockStrengths": "Ihre Stärken",
@@ -299,5 +303,17 @@
         "tip": "Achten Sie auf Schlaf und Bewegung und teilen Sie große Aufgaben in kleine Schritte auf, um den Stress beherrschbar zu halten."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Beispielbericht – Elwyn Career Fit Test",
+    "metaDescription": "Sehen Sie, wie ein vollständiger Elwyn Career Fit-Bericht aussieht: Die drei besten Rollen passen, warum sie passen, Stärken, zu schließende Lücken und ein 90-Tage-Aktionsplan.",
+    "eyebrow": "Beispielbericht",
+    "title": "Wie ein vollständiger Bericht aussieht",
+    "intro": "Dies ist ein echtes Beispiel für den vollständigen Career Fit-Bericht, der für ein Beispielprofil erstellt wurde. Ihr eigener Bericht verwendet Ihre Antworten und Ihre drei wichtigsten Rollen.",
+    "notice": "Nur Beispielprofil. Ihr Bericht basiert auf Ihren eigenen Antworten.",
+    "ctaTitle": "Möchten Sie Ihre eigenen Top-3-Rollen sehen?",
+    "ctaBtn": "Machen Sie den Career Fit-Test kostenlos",
+    "ctaSub": "Kostenloses Ergebnis in ca. 8 Minuten. Der vollständige Bericht ist einmalig {price} – kein Konto, kein Abonnement.",
+    "sampleProfile": "Beispielprofil"
   }
 }

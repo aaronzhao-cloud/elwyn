@@ -225,7 +225,11 @@
     "unlockTrust3": "Utskrivbar PDF for å beholde",
     "afterPay": "Sikker utsjekking av Creem. Du kommer rett tilbake hit når betalingen er fullført.",
     "highestLabel": "Høyest",
-    "lowestLabel": "Laveste"
+    "lowestLabel": "Laveste",
+    "topRolesTitle": "Dine topp 3 kamper",
+    "sampleTitle": "Et glimt fra hele rapporten din",
+    "sampleMore": "Resten av denne delen - dine styrker, hull som må lukkes og 90-dagers plan - er i hele rapporten.",
+    "sampleReportLink": "Se en fullstendig eksempelrapport →"
   },
   "server": {
     "blockStrengths": "Dine styrker",
@@ -299,5 +303,17 @@
         "tip": "Beskytt søvn og trening, og del store oppgaver i små trinn for å holde stress håndterbart."
       }
     }
+  },
+  "sample": {
+    "metaTitle": "Eksempelrapport — Elwyn Career Fit Test",
+    "metaDescription": "Se hvordan en fullstendig rapport fra Elwyn Career Fit ser ut: topp 3 rollematcher, hvorfor de passer, styrker, hull som må lukkes og en 90-dagers handlingsplan.",
+    "eyebrow": "Eksempelrapport",
+    "title": "Hvordan en fullstendig rapport ser ut",
+    "intro": "Dette er et ekte eksempel på Career Fit-rapporten, generert for en prøveprofil. Din egen rapport bruker dine svar og dine topp 3 roller.",
+    "notice": "Kun eksempelprofil. Rapporten din er bygget opp fra dine egne svar.",
+    "ctaTitle": "Vil du se dine egne topp 3 roller?",
+    "ctaBtn": "Ta Career Fit-testen gratis",
+    "ctaSub": "Gratis resultat på ca 8 minutter. Hele rapporten er en engangs {price} - ingen konto, ingen abonnement.",
+    "sampleProfile": "Eksempelprofil"
   }
 }
