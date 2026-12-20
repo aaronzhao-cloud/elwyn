@@ -189,10 +189,10 @@
     "confirming": "Confirmando seu pagamento…",
     "confirmingDesc": "Aguarde — isso geralmente leva alguns segundos.",
     "freePreview": "Visualização gratuita",
-    "previewIntro": "Aqui está o que suas respostas mostram. Desbloqueie o relatório completo para ver os detalhes.",
+    "previewIntro": "Suas respostas estão disponíveis. Aqui está seu resultado gratuito - o relatório completo explica o que significa e o que fazer a seguir.",
     "unlockTitle": "Desbloqueie o relatório completo",
-    "unlockBtn": "Desbloqueie o relatório completo — {price}",
-    "unlockSub": "Pagamento único. Sem assinatura. Check-out por Creem.",
+    "unlockBtn": "Desbloqueie meu relatório completo — {price}",
+    "unlockSub": "Pagamento único · Sem assinatura · Desbloqueio instantâneo",
     "lockedFallback": [
       "Detalhes completos do relatório",
       "Próximos passos práticos",
@@ -216,7 +216,16 @@
     "networkError": "erro de rede",
     "downloadPdf": "Baixar PDF",
     "retake": "Refazer o teste",
-    "allTests": "Todos os testes"
+    "allTests": "Todos os testes",
+    "teaserLabel": "O que seu resultado significa",
+    "unlockHook": "Você obteve {result}. Veja o que significam suas pontuações, o que está impedindo você e o que fazer a seguir.",
+    "insideTitle": "O que há dentro do seu relatório",
+    "unlockTrust1": "Acesso instantâneo nesta página",
+    "unlockTrust2": "Explicações em inglês simples",
+    "unlockTrust3": "PDF imprimível para guardar",
+    "afterPay": "Check-out seguro por Creem. Você voltará diretamente para cá quando o pagamento for concluído.",
+    "highestLabel": "Mais alto",
+    "lowestLabel": "Mais baixo"
   },
   "server": {
     "blockStrengths": "Seus pontos fortes",

@@ -189,10 +189,10 @@
     "confirming": "Potwierdzam płatność…",
     "confirmingDesc": "Trzymaj się mocno — zwykle zajmuje to kilka sekund.",
     "freePreview": "Bezpłatny podgląd",
-    "previewIntro": "Oto, co pokazują Twoje odpowiedzi. Odblokuj pełny raport, aby zobaczyć szczegóły.",
+    "previewIntro": "Twoje odpowiedzi są już dostępne. Oto bezpłatny wynik — pełny raport wyjaśnia, co to oznacza i co dalej robić.",
     "unlockTitle": "Odblokuj pełny raport",
-    "unlockBtn": "Odblokuj pełny raport — {price}",
-    "unlockSub": "Płatność jednorazowa. Brak subskrypcji. Zamówienie przez Creem.",
+    "unlockBtn": "Odblokuj mój pełny raport — {price}",
+    "unlockSub": "Płatność jednorazowa · Brak subskrypcji · Odblokowuje się natychmiast",
     "lockedFallback": [
       "Pełne szczegóły raportu",
       "Praktyczne kolejne kroki",
@@ -216,7 +216,16 @@
     "networkError": "błąd sieci",
     "downloadPdf": "Pobierz PDF",
     "retake": "Powtórz test",
-    "allTests": "Wszystkie testy"
+    "allTests": "Wszystkie testy",
+    "teaserLabel": "Co oznacza twój wynik",
+    "unlockHook": "Masz {result}. Zobacz, co oznaczają Twoje wyniki, co Cię powstrzymuje i co robić dalej.",
+    "insideTitle": "Co znajduje się w Twoim raporcie",
+    "unlockTrust1": "Natychmiastowy dostęp na tej stronie",
+    "unlockTrust2": "Wyjaśnienia w prostym języku angielskim",
+    "unlockTrust3": "Plik PDF do wydrukowania, który możesz zachować",
+    "afterPay": "Bezpieczna płatność przez Creem. Wrócisz tutaj zaraz po zakończeniu płatności.",
+    "highestLabel": "Najwyższy",
+    "lowestLabel": "Najniższy"
   },
   "server": {
     "blockStrengths": "Twoje mocne strony",

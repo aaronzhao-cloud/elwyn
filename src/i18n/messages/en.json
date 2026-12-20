@@ -189,10 +189,10 @@
     "confirming": "Confirming your payment…",
     "confirmingDesc": "Hang tight — this usually takes a few seconds.",
     "freePreview": "Free preview",
-    "previewIntro": "Here is what your answers show. Unlock the full report to see the detail.",
+    "previewIntro": "Your answers are in. Here's your free result — the full report explains what it means and what to do next.",
     "unlockTitle": "Unlock the full report",
-    "unlockBtn": "Unlock the full report — {price}",
-    "unlockSub": "One-time payment. No subscription. Checkout by Creem.",
+    "unlockBtn": "Unlock my full report — {price}",
+    "unlockSub": "One-time payment · No subscription · Unlocks instantly",
     "lockedFallback": [
       "Full report details",
       "Practical next steps",
@@ -216,7 +216,16 @@
     "networkError": "network error",
     "downloadPdf": "Download PDF",
     "retake": "Retake test",
-    "allTests": "All tests"
+    "allTests": "All tests",
+    "teaserLabel": "What your result means",
+    "unlockHook": "You got {result}. See what your scores mean, what's holding you back, and what to do next.",
+    "insideTitle": "What's inside your report",
+    "unlockTrust1": "Instant access on this page",
+    "unlockTrust2": "Plain-English explanations",
+    "unlockTrust3": "Printable PDF to keep",
+    "afterPay": "Secure checkout by Creem. You'll come straight back here when payment completes.",
+    "highestLabel": "Highest",
+    "lowestLabel": "Lowest"
   },
   "server": {
     "blockStrengths": "Your strengths",

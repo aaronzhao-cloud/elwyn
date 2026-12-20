@@ -189,10 +189,10 @@
     "confirming": "Potvrzení platby…",
     "confirmingDesc": "Počkejte – obvykle to trvá několik sekund.",
     "freePreview": "Náhled zdarma",
-    "previewIntro": "Zde je to, co ukazují vaše odpovědi. Chcete-li zobrazit podrobnosti, odemkněte celý přehled.",
+    "previewIntro": "Vaše odpovědi jsou zde. Zde je váš bezplatný výsledek – celá zpráva vysvětluje, co to znamená a co dělat dál.",
     "unlockTitle": "Odemkněte celý přehled",
-    "unlockBtn": "Odemkněte celou zprávu — {price}",
-    "unlockSub": "Jednorázová platba. Žádné předplatné. Pokladna od Creem.",
+    "unlockBtn": "Odemkněte můj úplný přehled — {price}",
+    "unlockSub": "Jednorázová platba · Žádné předplatné · Okamžité odemknutí",
     "lockedFallback": [
       "Úplné podrobnosti zprávy",
       "Praktické další kroky",
@@ -216,7 +216,16 @@
     "networkError": "chyba sítě",
     "downloadPdf": "Stáhnout PDF",
     "retake": "Zopakujte test",
-    "allTests": "Všechny testy"
+    "allTests": "Všechny testy",
+    "teaserLabel": "Co znamená váš výsledek",
+    "unlockHook": "Máte {result}. Podívejte se, co vaše skóre znamenají, co vás brzdí a co dělat dál.",
+    "insideTitle": "Co je ve vaší zprávě",
+    "unlockTrust1": "Okamžitý přístup na tuto stránku",
+    "unlockTrust2": "Vysvětlení v jednoduché angličtině",
+    "unlockTrust3": "Tisk PDF k uchování",
+    "afterPay": "Bezpečná pokladna od Creem. Po dokončení platby se vrátíte přímo sem.",
+    "highestLabel": "Nejvyšší",
+    "lowestLabel": "Nejnižší"
   },
   "server": {
     "blockStrengths": "Vaše silné stránky",

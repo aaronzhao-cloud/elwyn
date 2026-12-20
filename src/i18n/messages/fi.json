@@ -189,10 +189,10 @@
     "confirming": "Vahvistetaan maksua…",
     "confirmingDesc": "Pidä kiinni – tämä kestää yleensä muutaman sekunnin.",
     "freePreview": "Ilmainen esikatselu",
-    "previewIntro": "Tässä on mitä vastauksesi osoittavat. Avaa koko raportti nähdäksesi yksityiskohdat.",
+    "previewIntro": "Vastauksesi ovat mukana. Tässä on ilmainen tuloksesi – täydellinen raportti selittää, mitä se tarkoittaa ja mitä tehdä seuraavaksi.",
     "unlockTitle": "Avaa koko raportti",
-    "unlockBtn": "Avaa koko raportti — {price}",
-    "unlockSub": "Kertamaksu. Ei tilausta. Kassalle Creem.",
+    "unlockBtn": "Avaa koko raporttini — {price}",
+    "unlockSub": "Kertamaksu · Ei tilausta · Avautuu heti",
     "lockedFallback": [
       "Raportin täydelliset tiedot",
       "Käytännön seuraavat vaiheet",
@@ -216,7 +216,16 @@
     "networkError": "verkkovirhe",
     "downloadPdf": "Lataa PDF",
     "retake": "Tee testi uudelleen",
-    "allTests": "Kaikki testit"
+    "allTests": "Kaikki testit",
+    "teaserLabel": "Mitä tuloksesi tarkoittaa",
+    "unlockHook": "Sinulla on {result}. Katso, mitä pisteesi merkitsevät, mikä estää sinua ja mitä tehdä seuraavaksi.",
+    "insideTitle": "Mitä raportissasi on",
+    "unlockTrust1": "Välitön pääsy tälle sivulle",
+    "unlockTrust2": "Selkeät englanninkieliset selitykset",
+    "unlockTrust3": "Tulostettava PDF säilytettäväksi",
+    "afterPay": "Creemin suojattu kassalla. Palaat tänne heti, kun maksu on suoritettu.",
+    "highestLabel": "Korkein",
+    "lowestLabel": "Alin"
   },
   "server": {
     "blockStrengths": "Sinun vahvuutesi",

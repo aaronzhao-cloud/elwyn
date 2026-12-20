@@ -261,13 +261,16 @@ test('preview never leaks paid profile fields', () => {
     const preview = buildPreview(t, scores);
     const resolved = resolveResult(t, scores);
     const json = JSON.stringify(preview);
-    for (const field of ['strengths', 'growth', 'tips', 'profile', 'summary']) {
+    assert.equal(preview.resultSummary, resolved.profile.summary, `${t.slug} preview shows result summary teaser`);
+    for (const field of ['strengths', 'growth', 'work', 'relationships', 'tips', 'profile', 'summary']) {
       assert.ok(!(field in preview), `${t.slug} preview leaks ${field}`);
     }
     for (const secret of [
-      resolved.profile.summary,
       ...(resolved.profile.strengths ?? []),
+      ...(resolved.profile.growth ?? []),
       ...(resolved.profile.tips ?? []),
+      ...(resolved.profile.work ? [resolved.profile.work] : []),
+      ...(resolved.profile.relationships ? [resolved.profile.relationships] : []),
     ]) {
       assert.ok(!json.includes(secret), `${t.slug} preview leaks paid profile copy`);
     }

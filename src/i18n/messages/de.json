@@ -189,10 +189,10 @@
     "confirming": "Bestätigen Sie Ihre Zahlung…",
     "confirmingDesc": "Bleib dran – das dauert normalerweise ein paar Sekunden.",
     "freePreview": "Kostenlose Vorschau",
-    "previewIntro": "Das zeigen Ihre Antworten. Schalten Sie den vollständigen Bericht frei, um die Details anzuzeigen.",
+    "previewIntro": "Ihre Antworten sind da. Hier ist Ihr kostenloses Ergebnis – der vollständige Bericht erklärt, was es bedeutet und was als nächstes zu tun ist.",
     "unlockTitle": "Schalten Sie den vollständigen Bericht frei",
-    "unlockBtn": "Vollständigen Bericht freischalten – {price}",
-    "unlockSub": "Einmalige Zahlung. Kein Abonnement. Kasse durch Creem.",
+    "unlockBtn": "Schalten Sie meinen vollständigen Bericht frei – {price}",
+    "unlockSub": "Einmalige Zahlung · Kein Abonnement · Sofortige Freischaltung",
     "lockedFallback": [
       "Vollständige Berichtsdetails",
       "Praktische nächste Schritte",
@@ -216,7 +216,16 @@
     "networkError": "Netzwerkfehler",
     "downloadPdf": "PDF herunterladen",
     "retake": "Prüfung wiederholen",
-    "allTests": "Alle Tests"
+    "allTests": "Alle Tests",
+    "teaserLabel": "Was Ihr Ergebnis bedeutet",
+    "unlockHook": "Du hast {result}. Sehen Sie, was Ihre Ergebnisse bedeuten, was Sie zurückhält und was als Nächstes zu tun ist.",
+    "insideTitle": "Was steht in Ihrem Bericht?",
+    "unlockTrust1": "Sofortiger Zugriff auf diese Seite",
+    "unlockTrust2": "Erklärungen in einfachem Englisch",
+    "unlockTrust3": "Druckbares PDF zum Aufbewahren",
+    "afterPay": "Sicherer Checkout durch Creem. Sobald die Zahlung abgeschlossen ist, kehren Sie direkt hierher zurück.",
+    "highestLabel": "Höchste",
+    "lowestLabel": "Am niedrigsten"
   },
   "server": {
     "blockStrengths": "Ihre Stärken",

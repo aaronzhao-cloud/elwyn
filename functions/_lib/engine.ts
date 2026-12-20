@@ -123,6 +123,8 @@ export interface TestPreview {
   resultMeta: string;
   resultName: string;
   resultTagline: string;
+  /** Free one-paragraph teaser of what the result means (paid sections stay locked). */
+  resultSummary?: string;
   /** Optional numeric score shown next to the result (career match %). */
   resultScore?: number | null;
   showBars: boolean;
@@ -145,6 +147,7 @@ export function buildPreview(test: TestDef, scores: GenericScores): TestPreview 
     resultMeta: test.resultMeta ?? '',
     resultName: resolved.profile.name,
     resultTagline: resolved.profile.tagline ?? '',
+    resultSummary: resolved.profile.summary ?? '',
     resultScore: null,
     showBars: test.showBars !== false,
     barsTitle: test.barsTitle || 'Your scores',

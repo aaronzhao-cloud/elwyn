@@ -29,3 +29,58 @@ test('analytics: key funnel events are wired in quiz and report pages', () => {
     assert.ok(report.includes(`track('${ev}'`), `report.astro should track ${ev}`);
   }
 });
+
+test('analytics: quiz funnel tracks view, resume, progress milestones, abandon, errors and language', () => {
+  const quiz = read('src/components/QuizRunner.astro');
+  for (const ev of [
+    'quiz_view',
+    'quiz_resume',
+    'quiz_start',
+    'quiz_progress',
+    'quiz_abandon',
+    'quiz_complete',
+    'quiz_submit_error',
+    'quiz_restart',
+  ]) {
+    assert.ok(quiz.includes(`'${ev}'`), `QuizRunner.astro should track ${ev}`);
+  }
+  assert.match(quiz, /const lang = bank\.lang \|\| 'en'/);
+  assert.match(quiz, /lang,\s*$/m);
+  assert.match(quiz, /visibilitychange/);
+  assert.match(quiz, /pagehide/);
+});
+
+test('analytics: report funnel tracks checkout, purchase, errors, pdf and retake with lang', () => {
+  const report = read('src/components/pages/ReportView.astro');
+  for (const ev of [
+    'report_preview_view',
+    'report_paid_view',
+    'begin_checkout',
+    'checkout_redirect',
+    'checkout_error',
+    'checkout_already_paid',
+    'purchase',
+    'pdf_download_click',
+    'retake_click',
+    'report_load_error',
+  ]) {
+    assert.ok(report.includes(ev), `ReportView.astro should track ${ev}`);
+  }
+  assert.ok(report.includes('trackOnce('), 'purchase must be deduplicated per token');
+  assert.match(report, /lang: UI\.lang/);
+  assert.ok(report.includes("import { track, trackOnce } from '~/utils/track'"));
+});
+
+test('analytics: link clicks, CTA clicks and language switches are tracked globally with lang', () => {
+  const layout = read('src/layouts/PageLayout.astro');
+  for (const ev of ['test_start_click', 'test_detail_click', 'language_switch']) {
+    assert.ok(layout.includes(`'${ev}'`), `PageLayout.astro should track ${ev}`);
+  }
+  assert.ok(layout.includes('data-track'));
+  assert.ok(layout.includes('dataset.track'));
+  const helper = read('src/utils/track.ts');
+  assert.ok(helper.includes('export function track('));
+  assert.ok(helper.includes('export function trackOnce('));
+  const ga = read('src/components/common/Analytics.astro');
+  assert.ok(ga.includes('site_language'));
+});

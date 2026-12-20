@@ -189,10 +189,10 @@
     "confirming": "Mengonfirmasi pembayaran Anda…",
     "confirmingDesc": "Tunggu sebentar — ini biasanya memakan waktu beberapa detik.",
     "freePreview": "Pratinjau gratis",
-    "previewIntro": "Inilah yang ditunjukkan oleh jawaban Anda. Buka kunci laporan lengkap untuk melihat detailnya.",
+    "previewIntro": "Jawaban Anda sudah masuk. Inilah hasil gratis Anda — laporan lengkap menjelaskan apa artinya dan apa yang harus dilakukan selanjutnya.",
     "unlockTitle": "Buka kunci laporan lengkap",
-    "unlockBtn": "Buka kunci laporan lengkap — {price}",
-    "unlockSub": "Pembayaran satu kali. Tidak ada langganan. Pembayaran oleh Creem.",
+    "unlockBtn": "Buka kunci laporan lengkap saya — {price}",
+    "unlockSub": "Pembayaran satu kali · Tanpa berlangganan · Buka kunci secara instan",
     "lockedFallback": [
       "Detail laporan lengkap",
       "Langkah praktis selanjutnya",
@@ -216,7 +216,16 @@
     "networkError": "kesalahan jaringan",
     "downloadPdf": "Unduh PDF",
     "retake": "Ikuti kembali tes",
-    "allTests": "Semua tes"
+    "allTests": "Semua tes",
+    "teaserLabel": "Apa arti hasil Anda",
+    "unlockHook": "Anda mendapatkan {result}. Lihat apa arti skor Anda, apa yang menghambat Anda, dan apa yang harus dilakukan selanjutnya.",
+    "insideTitle": "Apa yang ada di dalam laporan Anda",
+    "unlockTrust1": "Akses instan di halaman ini",
+    "unlockTrust2": "Penjelasan sederhana dalam bahasa Inggris",
+    "unlockTrust3": "PDF yang dapat dicetak untuk disimpan",
+    "afterPay": "Pembayaran aman oleh Creem. Anda akan langsung kembali ke sini setelah pembayaran selesai.",
+    "highestLabel": "Tertinggi",
+    "lowestLabel": "Terendah"
   },
   "server": {
     "blockStrengths": "Kekuatan Anda",

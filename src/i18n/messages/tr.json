@@ -189,10 +189,10 @@
     "confirming": "Ödemeniz onaylanıyor…",
     "confirmingDesc": "Sıkı durun; bu genellikle birkaç saniye sürer.",
     "freePreview": "Ücretsiz önizleme",
-    "previewIntro": "İşte cevaplarınız şunu gösteriyor. Ayrıntıları görmek için tam raporun kilidini açın.",
+    "previewIntro": "Cevaplarınız burada. İşte ücretsiz sonucunuz — raporun tamamı bunun ne anlama geldiğini ve bundan sonra ne yapılması gerektiğini açıklıyor.",
     "unlockTitle": "Raporun tamamının kilidini açın",
-    "unlockBtn": "Raporun tamamının kilidini açın — {price}",
-    "unlockSub": "Bir kerelik ödeme. Abonelik yok. Creem tarafından ödeme.",
+    "unlockBtn": "Raporumun tamamının kilidini açın — {price}",
+    "unlockSub": "Tek seferlik ödeme · Abonelik yok · Kilidi anında açılır",
     "lockedFallback": [
       "Tam rapor ayrıntıları",
       "Pratik sonraki adımlar",
@@ -216,7 +216,16 @@
     "networkError": "ağ hatası",
     "downloadPdf": "PDF'yi indir",
     "retake": "Testi tekrar yapın",
-    "allTests": "Tüm testler"
+    "allTests": "Tüm testler",
+    "teaserLabel": "Sonucunuz ne anlama geliyor?",
+    "unlockHook": "{result} aldın. Puanlarınızın ne anlama geldiğini, sizi geride tutan şeyin ne olduğunu ve bundan sonra ne yapmanız gerektiğini görün.",
+    "insideTitle": "Raporunuzda neler var?",
+    "unlockTrust1": "Bu sayfada anında erişim",
+    "unlockTrust2": "Sade İngilizce açıklamalar",
+    "unlockTrust3": "Saklanacak yazdırılabilir PDF",
+    "afterPay": "Creem ile güvenli ödeme. Ödeme tamamlandığında doğrudan buraya geri döneceksiniz.",
+    "highestLabel": "En yüksek",
+    "lowestLabel": "En düşük"
   },
   "server": {
     "blockStrengths": "Güçlü yönleriniz",

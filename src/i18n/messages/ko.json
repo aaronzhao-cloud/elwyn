@@ -189,10 +189,10 @@
     "confirming": "결제 확인 중…",
     "confirmingDesc": "잠시 기다려 주세요. 일반적으로 몇 초 정도 걸립니다.",
     "freePreview": "무료 미리보기",
-    "previewIntro": "귀하의 답변은 다음과 같습니다. 세부정보를 보려면 전체 보고서를 잠금 해제하세요.",
+    "previewIntro": "귀하의 답변이 여기에 있습니다. 무료 결과는 다음과 같습니다. 전체 보고서에는 해당 결과의 의미와 다음에 수행할 작업이 설명되어 있습니다.",
     "unlockTitle": "전체 보고서 잠금 해제",
-    "unlockBtn": "전체 보고서 잠금 해제 — {price}",
-    "unlockSub": "일회성 결제. 구독이 없습니다. Creem으로 결제하세요.",
+    "unlockBtn": "내 전체 보고서 잠금 해제 — {price}",
+    "unlockSub": "일회성 결제 · 구독 없음 · 즉시 잠금 해제",
     "lockedFallback": [
       "전체 보고서 세부정보",
       "실용적인 다음 단계",
@@ -216,7 +216,16 @@
     "networkError": "네트워크 오류",
     "downloadPdf": "PDF 다운로드",
     "retake": "시험 재응시",
-    "allTests": "모든 테스트"
+    "allTests": "모든 테스트",
+    "teaserLabel": "결과의 의미",
+    "unlockHook": "{result}을(를) 얻었습니다. 점수가 무엇을 의미하는지, 무엇이 방해가 되는지, 다음에 무엇을 해야 하는지 알아보세요.",
+    "insideTitle": "보고서 내용은 무엇입니까?",
+    "unlockTrust1": "이 페이지에 즉시 액세스",
+    "unlockTrust2": "일반 영어 설명",
+    "unlockTrust3": "인쇄 가능한 PDF로 보관",
+    "afterPay": "Creem의 안전한 결제. 결제가 완료되면 바로 여기로 돌아옵니다.",
+    "highestLabel": "최고",
+    "lowestLabel": "최저"
   },
   "server": {
     "blockStrengths": "당신의 강점",

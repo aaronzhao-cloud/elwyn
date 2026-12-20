@@ -189,10 +189,10 @@
     "confirming": "お支払いを確認しています…",
     "confirmingDesc": "しばらく待ってください。通常、これには数秒かかります。",
     "freePreview": "無料プレビュー",
-    "previewIntro": "あなたの答えが示すものは次のとおりです。詳細を確認するには、完全なレポートのロックを解除してください。",
+    "previewIntro": "あなたの答えはここにあります。無料の結果は次のとおりです。完全なレポートには、その意味と次に何をすべきかが説明されています。",
     "unlockTitle": "完全なレポートのロックを解除する",
     "unlockBtn": "完全なレポートのロックを解除します — {price}",
-    "unlockSub": "1回払い。購読はありません。 Creemによるチェックアウト。",
+    "unlockSub": "1 回限りの支払い · サブスクリプションなし · すぐにロック解除",
     "lockedFallback": [
       "レポートの完全な詳細",
       "実践的な次のステップ",
@@ -216,7 +216,16 @@
     "networkError": "ネットワークエラー",
     "downloadPdf": "PDFをダウンロード",
     "retake": "再受験",
-    "allTests": "すべてのテスト"
+    "allTests": "すべてのテスト",
+    "teaserLabel": "結果が意味するもの",
+    "unlockHook": "{result} を取得しました。スコアが何を意味するのか、何が妨げになっているのか、次に何をすべきかを確認してください。",
+    "insideTitle": "レポートの内容",
+    "unlockTrust1": "このページへの即時アクセス",
+    "unlockTrust2": "わかりやすい英語の説明",
+    "unlockTrust3": "印刷して保存できる PDF",
+    "afterPay": "Creem による安全なチェックアウト。支払いが完了したら、すぐにここに戻ってきます。",
+    "highestLabel": "最高",
+    "lowestLabel": "最低"
   },
   "server": {
     "blockStrengths": "あなたの強み",

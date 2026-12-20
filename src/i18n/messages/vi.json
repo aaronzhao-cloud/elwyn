@@ -189,10 +189,10 @@
     "confirming": "Đang xác nhận thanh toán của bạn…",
     "confirmingDesc": "Hãy chờ nhé - quá trình này thường mất vài giây.",
     "freePreview": "Xem trước miễn phí",
-    "previewIntro": "Đây là những gì câu trả lời của bạn hiển thị. Mở khóa báo cáo đầy đủ để xem chi tiết.",
+    "previewIntro": "Đã có câu trả lời của bạn. Đây là kết quả miễn phí của bạn — báo cáo đầy đủ giải thích ý nghĩa của kết quả đó và những việc cần làm tiếp theo.",
     "unlockTitle": "Mở khóa báo cáo đầy đủ",
-    "unlockBtn": "Mở khóa báo cáo đầy đủ — {price}",
-    "unlockSub": "Thanh toán một lần. Không có đăng ký. Thanh toán bằng Creem.",
+    "unlockBtn": "Mở khóa báo cáo đầy đủ của tôi — {price}",
+    "unlockSub": "Thanh toán một lần · Không cần đăng ký · Mở khóa ngay lập tức",
     "lockedFallback": [
       "Chi tiết báo cáo đầy đủ",
       "Các bước thực tế tiếp theo",
@@ -216,7 +216,16 @@
     "networkError": "lỗi mạng",
     "downloadPdf": "Tải xuống bản PDF",
     "retake": "Làm lại bài kiểm tra",
-    "allTests": "Tất cả các bài kiểm tra"
+    "allTests": "Tất cả các bài kiểm tra",
+    "teaserLabel": "Kết quả của bạn có ý nghĩa gì",
+    "unlockHook": "Bạn có {result}. Xem điểm số của bạn có ý nghĩa gì, điều gì đang cản trở bạn và phải làm gì tiếp theo.",
+    "insideTitle": "Có gì bên trong báo cáo của bạn",
+    "unlockTrust1": "Truy cập ngay vào trang này",
+    "unlockTrust2": "Giải thích bằng tiếng Anh đơn giản",
+    "unlockTrust3": "PDF có thể in để lưu giữ",
+    "afterPay": "Thanh toán an toàn bởi Creem. Bạn sẽ quay lại đây ngay khi thanh toán hoàn tất.",
+    "highestLabel": "Cao nhất",
+    "lowestLabel": "Thấp nhất"
   },
   "server": {
     "blockStrengths": "Điểm mạnh của bạn",

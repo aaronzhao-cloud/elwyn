@@ -189,10 +189,10 @@
     "confirming": "Conferma del pagamento...",
     "confirmingDesc": "Aspetta: in genere l'operazione richiede alcuni secondi.",
     "freePreview": "Anteprima gratuita",
-    "previewIntro": "Ecco cosa mostrano le tue risposte. Sblocca il rapporto completo per vedere i dettagli.",
+    "previewIntro": "Le tue risposte sono arrivate. Ecco il tuo risultato gratuito: il rapporto completo spiega cosa significa e cosa fare dopo.",
     "unlockTitle": "Sblocca il rapporto completo",
-    "unlockBtn": "Sblocca il rapporto completo: {price}",
-    "unlockSub": "Pagamento una tantum. Nessun abbonamento. Checkout tramite Creem.",
+    "unlockBtn": "Sblocca il mio rapporto completo — {price}",
+    "unlockSub": "Pagamento una tantum · Nessun abbonamento · Si sblocca istantaneamente",
     "lockedFallback": [
       "Dettagli completi del rapporto",
       "Prossimi passi pratici",
@@ -216,7 +216,16 @@
     "networkError": "errore di rete",
     "downloadPdf": "Scarica PDF",
     "retake": "Ripetere il test",
-    "allTests": "Tutti i test"
+    "allTests": "Tutti i test",
+    "teaserLabel": "Cosa significa il tuo risultato",
+    "unlockHook": "Hai ottenuto {result}. Scopri cosa significano i tuoi punteggi, cosa ti trattiene e cosa fare dopo.",
+    "insideTitle": "Cosa c'è nel tuo rapporto",
+    "unlockTrust1": "Accesso immediato a questa pagina",
+    "unlockTrust2": "Spiegazioni in inglese semplice",
+    "unlockTrust3": "PDF stampabile da conservare",
+    "afterPay": "Pagamento sicuro tramite Creem. Tornerai direttamente qui una volta completato il pagamento.",
+    "highestLabel": "Il più alto",
+    "lowestLabel": "Il più basso"
   },
   "server": {
     "blockStrengths": "I tuoi punti di forza",

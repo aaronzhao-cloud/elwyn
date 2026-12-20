@@ -189,10 +189,10 @@
     "confirming": "Confirmation de votre paiement…",
     "confirmingDesc": "Attendez bien – cela prend généralement quelques secondes.",
     "freePreview": "Aperçu gratuit",
-    "previewIntro": "Voici ce que montrent vos réponses. Débloquez le rapport complet pour voir les détails.",
+    "previewIntro": "Vos réponses sont là. Voici votre résultat gratuit : le rapport complet explique ce que cela signifie et ce qu'il faut faire ensuite.",
     "unlockTitle": "Débloquez le rapport complet",
-    "unlockBtn": "Débloquez le rapport complet – {price}",
-    "unlockSub": "Paiement unique. Pas d'abonnement. Paiement par Creem.",
+    "unlockBtn": "Débloquez mon rapport complet — {price}",
+    "unlockSub": "Paiement unique · Pas d'abonnement · Se débloque instantanément",
     "lockedFallback": [
       "Détails complets du rapport",
       "Prochaines étapes pratiques",
@@ -216,7 +216,16 @@
     "networkError": "erreur réseau",
     "downloadPdf": "Télécharger le PDF",
     "retake": "Refaire le test",
-    "allTests": "Tous les tests"
+    "allTests": "Tous les tests",
+    "teaserLabel": "Ce que signifie votre résultat",
+    "unlockHook": "Vous avez obtenu {result}. Découvrez ce que signifient vos scores, ce qui vous retient et que faire ensuite.",
+    "insideTitle": "Que contient votre rapport",
+    "unlockTrust1": "Accès instantané sur cette page",
+    "unlockTrust2": "Explications en anglais simple",
+    "unlockTrust3": "PDF imprimable à conserver",
+    "afterPay": "Paiement sécurisé par Creem. Vous reviendrez directement ici une fois le paiement terminé.",
+    "highestLabel": "Le plus haut",
+    "lowestLabel": "Le plus bas"
   },
   "server": {
     "blockStrengths": "Vos atouts",

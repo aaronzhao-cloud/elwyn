@@ -27,6 +27,23 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - [About](https://elwyn.app/about): how the scores work and what Elwyn is not
 - [Guides](https://elwyn.app/guides): articles on changing jobs and finding a career that fits
 
+## How scoring works
+
+- Every test is scored by fixed rules from your own answers — no login, no account.
+- 16 types: four preference pairs (E/I, S/N, T/F, J/P), 4 sampled questions per pair.
+- Attachment: two axes (anxiety, avoidance) → four styles. Love languages, communication, learning and money: highest-scoring dimension wins.
+- Burnout and overseas adjustment: three sub-scores averaged into an overall 0–100 score and a risk/level band.
+- Career fit: Big Five personality + RIASEC interest scores (55% interest cosine similarity, 45% personality closeness) across 26 roles.
+- Full reports can be written by an LLM from the structured scores, with a deterministic rule-based fallback. Final numbers are always computed by code, never by the model.
+
+## FAQ
+
+- Is Elwyn free? Yes — every test gives a free result; full reports are optional one-time purchases ($5.90–$9.90 USD).
+- Do I need an account or email? No. Your result is linked to a private report link.
+- Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
+- What languages are available? English plus 22 more (see Languages above), all using the same tests and scoring.
+- Last updated: 2026-12-20
+
 ## Key facts
 
 - Prices: free result on every test; full reports from $5.90 to $9.90 one time (USD), no subscription

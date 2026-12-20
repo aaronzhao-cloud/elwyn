@@ -65,3 +65,53 @@ const homeHref = localePath(language, '/');
     )
   }
 </Layout>
+
+<script>
+  import { track } from '~/utils/track';
+
+  // Global click tracking for links that navigate away (test cards, "start test" CTAs, language switcher).
+  // Pages can add data-track="event_name" data-track-foo="bar" to send a custom event.
+  const onLinkClick = (ev: MouseEvent) => {
+    if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    const target = ev.target as Element | null;
+    const link = target?.closest?.('a[href]') as HTMLAnchorElement | null;
+    if (!link) return;
+    const lang = (document.documentElement.lang || 'en').toLowerCase();
+    const from = window.location.pathname;
+
+    const custom = link.dataset.track;
+    if (custom) {
+      const params: Record<string, unknown> = { lang, from };
+      for (const [k, v] of Object.entries(link.dataset)) {
+        if (k.startsWith('track') && k !== 'track') params[k.slice(5).toLowerCase()] = v;
+      }
+      track(custom, params);
+      return;
+    }
+
+    const hreflang = link.getAttribute('hreflang');
+    if (hreflang) {
+      track('language_switch', { from: lang, to: hreflang.toLowerCase() });
+      return;
+    }
+
+    let path: string;
+    try {
+      path = new URL(link.href, window.location.origin).pathname;
+    } catch {
+      return;
+    }
+    const quiz = /\/quiz\/([^/]+)\/?$/.exec(path);
+    if (quiz) {
+      const section = link.closest('section[id]')?.id || '';
+      track('test_start_click', { test: decodeURIComponent(quiz[1]), lang, from, placement: section || 'page' });
+      return;
+    }
+    const detail = /\/tests\/([^/]+)\/?$/.exec(path);
+    if (detail) {
+      const section = link.closest('section[id]')?.id || '';
+      track('test_detail_click', { test: decodeURIComponent(detail[1]), lang, from, placement: section || 'page' });
+    }
+  };
+  document.addEventListener('click', onLinkClick);
+</script>

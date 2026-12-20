@@ -52,6 +52,7 @@ const { bank } = Astro.props;
 <script is:inline id="quiz-bank" type="application/json" set:html={JSON.stringify(bank)} />
 
 <script>
+  import { track } from '~/utils/track';
   type ScaleItem = { value: number; label: string };
   type BankQuestion = { id: string; text: string; [k: string]: unknown };
   type CareerBank = {
@@ -212,16 +213,34 @@ const { bank } = Astro.props;
 
   let state: Saved = load();
   let busy = false;
-  let startedTracked = false;
-
-  function track(name: string, params?: Record<string, unknown>) {
-    try {
-      const g = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
-      if (typeof g === 'function') g('event', name, params || {});
-    } catch {
-      /* ignore */
-    }
+  const lang = bank.lang || 'en';
+  let startedTracked = Object.keys(state.answers).length > 0;
+  let completed = false;
+  let abandonSent = false;
+  const milestonesSent = new Set<number>();
+  const milestones = [25, 50, 75];
+  if (startedTracked) {
+    track('quiz_resume', { test: bank.slug, lang, question: state.index + 1, total: state.questions.length });
   }
+  track('quiz_view', { test: bank.slug, lang, total: state.questions.length });
+
+  function sendAbandon() {
+    if (!startedTracked || completed || abandonSent) return;
+    abandonSent = true;
+    const total = state.questions.length;
+    const answered = Object.keys(state.answers).length;
+    track('quiz_abandon', {
+      test: bank.slug,
+      lang,
+      question: state.index + 1,
+      total,
+      percent: total ? Math.round((answered / total) * 100) : 0,
+    });
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') sendAbandon();
+  });
+  window.addEventListener('pagehide', sendAbandon);
 
   function showError(msg: string) {
     errorEl.textContent = msg;
@@ -275,13 +294,35 @@ const { bank } = Astro.props;
     if (busy) return;
     if (!startedTracked) {
       startedTracked = true;
-      track('quiz_start', { test: bank.slug });
+      track('quiz_start', {
+        test: bank.slug,
+        lang,
+        total: state.questions.length,
+        question: state.index + 1,
+      });
     }
     state.answers[id] = value;
     save(state);
 
-    const isLast = state.index === state.questions.length - 1;
+    const total = state.questions.length;
+    const answered = Object.keys(state.answers).length;
+    const pct = total ? Math.round((answered / total) * 100) : 0;
+    const isLast = state.index === total - 1;
+    if (!isLast) {
+      for (const m of milestones) {
+        if (pct >= m && !milestonesSent.has(m)) {
+          milestonesSent.add(m);
+          track('quiz_progress', { test: bank.slug, lang, percent: m, question: state.index + 1, total });
+        }
+      }
+    }
     if (isLast) {
+      for (const m of milestones) {
+        if (!milestonesSent.has(m)) {
+          milestonesSent.add(m);
+          track('quiz_progress', { test: bank.slug, lang, percent: m, question: state.index + 1, total });
+        }
+      }
       void submit();
       return;
     }
@@ -313,14 +354,22 @@ const { bank } = Astro.props;
       if (!res.ok || !data?.token) {
         throw new Error(data?.error || `http_${res.status}`);
       }
-      track('quiz_complete', { test: bank.slug, questions: state.questions.length });
+      completed = true;
+      track('quiz_complete', {
+        test: bank.slug,
+        lang,
+        questions: state.questions.length,
+        time_spent_sec: Math.max(0, Math.round((Date.now() - state.startedAt) / 1000)),
+      });
       sessionStorage.removeItem(STORAGE_KEY);
       window.location.href = `${bank.reportPath || '/report/'}?token=${encodeURIComponent(data.token)}`;
     } catch (err) {
+      const message = err instanceof Error ? err.message : labels.networkError;
+      track('quiz_submit_error', { test: bank.slug, lang, error: message });
       busy = false;
       done.classList.add('hidden');
       root.classList.remove('hidden');
-      showError(format(labels.saveError, { err: err instanceof Error ? err.message : labels.networkError }));
+      showError(format(labels.saveError, { err: message }));
     }
   }
 
@@ -332,8 +381,13 @@ const { bank } = Astro.props;
   });
 
   restartBtn.addEventListener('click', () => {
+    track('quiz_restart', { test: bank.slug, lang, question: state.index + 1 });
     state = buildSession();
     save(state);
+    startedTracked = false;
+    completed = false;
+    abandonSent = false;
+    milestonesSent.clear();
     render();
   });
 

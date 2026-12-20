@@ -189,10 +189,10 @@
     "confirming": "Confirmando su pago...",
     "confirmingDesc": "Espera, esto suele tardar unos segundos.",
     "freePreview": "Vista previa gratuita",
-    "previewIntro": "Esto es lo que muestran tus respuestas. Desbloquea el informe completo para ver los detalles.",
+    "previewIntro": "Ya tienes tus respuestas. Aquí tienes el resultado gratuito: el informe completo explica lo que significa y qué hacer a continuación.",
     "unlockTitle": "Desbloquea el informe completo",
-    "unlockBtn": "Desbloquear el informe completo: {price}",
-    "unlockSub": "Pago único. Sin suscripción. Pagar por Creem.",
+    "unlockBtn": "Desbloquear mi informe completo - {price}",
+    "unlockSub": "Pago único · Sin suscripción · Se desbloquea al instante",
     "lockedFallback": [
       "Detalles completos del informe",
       "Próximos pasos prácticos",
@@ -216,7 +216,16 @@
     "networkError": "error de red",
     "downloadPdf": "Descargar PDF",
     "retake": "Volver a tomar la prueba",
-    "allTests": "Todas las pruebas"
+    "allTests": "Todas las pruebas",
+    "teaserLabel": "¿Qué significa tu resultado?",
+    "unlockHook": "Tienes {result}. Vea lo que significan sus puntuaciones, qué lo detiene y qué hacer a continuación.",
+    "insideTitle": "¿Qué hay dentro de tu informe?",
+    "unlockTrust1": "Acceso instantáneo a esta página",
+    "unlockTrust2": "Explicaciones en inglés sencillo",
+    "unlockTrust3": "PDF imprimible para conservar",
+    "afterPay": "Pago seguro por Creem. Volverás aquí inmediatamente cuando se complete el pago.",
+    "highestLabel": "más alto",
+    "lowestLabel": "Más bajo"
   },
   "server": {
     "blockStrengths": "Tus puntos fuertes",

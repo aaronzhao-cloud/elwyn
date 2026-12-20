@@ -1,5 +1,6 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
 import { TESTS } from '~/data/tests/index';
 import { getLocalizedTest } from '~/data/tests/localized';
 import { localePath, type SiteLang } from '~/i18n/config';
@@ -20,9 +21,33 @@ const metadata = {
   description: m.meta.testsIndexDescription,
   robots: { index: true, follow: true },
 };
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: m.nav.home, item: `https://elwyn.app${p('/')}` },
+      { '@type': 'ListItem', position: 2, name: m.tests.h1, item: `https://elwyn.app${p('/tests/')}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: m.tests.h1,
+    inLanguage: lang,
+    itemListElement: tests.map((t, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: t.title,
+      url: `https://elwyn.app${p(`/tests/${t.slug}/`)}`,
+    })),
+  },
+];
 ---
 
 <PageLayout metadata={metadata} language={lang} path="/tests/" alternates>
+  <StructuredData slot="head" schema={schema} />
   <section class="mx-auto max-w-6xl px-4 py-14 md:py-20">
     <div class="mb-10 max-w-2xl">
       <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">{m.tests.eyebrow}</p>

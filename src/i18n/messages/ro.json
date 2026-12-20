@@ -189,10 +189,10 @@
     "confirming": "Se confirmă plata…",
     "confirmingDesc": "Stați bine - acest lucru durează de obicei câteva secunde.",
     "freePreview": "Previzualizare gratuită",
-    "previewIntro": "Iată ce arată răspunsurile tale. Deblocați raportul complet pentru a vedea detaliile.",
+    "previewIntro": "Răspunsurile tale sunt în. Iată rezultatul tău gratuit — raportul complet explică ce înseamnă și ce trebuie să faci în continuare.",
     "unlockTitle": "Deblocați raportul complet",
-    "unlockBtn": "Deblocați raportul complet — {price}",
-    "unlockSub": "Plată unică. Fără abonament. Checkout de către Creem.",
+    "unlockBtn": "Deblocați raportul meu complet — {price}",
+    "unlockSub": "Plată unică · Fără abonament · Se deblochează instantaneu",
     "lockedFallback": [
       "Detalii complete ale raportului",
       "Următorii pași practici",
@@ -216,7 +216,16 @@
     "networkError": "eroare de rețea",
     "downloadPdf": "Descărcați PDF",
     "retake": "Reluați testul",
-    "allTests": "Toate testele"
+    "allTests": "Toate testele",
+    "teaserLabel": "Ce înseamnă rezultatul tău",
+    "unlockHook": "Ai {result}. Vezi ce înseamnă scorurile tale, ce te împiedică și ce să faci în continuare.",
+    "insideTitle": "Ce se află în raportul tău",
+    "unlockTrust1": "Acces instantaneu pe această pagină",
+    "unlockTrust2": "Explicații în limba engleză",
+    "unlockTrust3": "PDF imprimabil de păstrat",
+    "afterPay": "Checkout securizat de către Creem. Vei reveni direct aici când plata se finalizează.",
+    "highestLabel": "Cel mai înalt",
+    "lowestLabel": "Cel mai scăzut"
   },
   "server": {
     "blockStrengths": "Atuurile tale",

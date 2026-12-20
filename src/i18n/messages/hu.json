@@ -189,10 +189,10 @@
     "confirming": "Befizetés megerősítése…",
     "confirmingDesc": "Kitartás – ez általában néhány másodpercet vesz igénybe.",
     "freePreview": "Ingyenes előnézet",
-    "previewIntro": "Íme, mit mutatnak a válaszaid. Nyissa fel a teljes jelentést a részletek megtekintéséhez.",
+    "previewIntro": "Megérkeztek a válaszai. Íme az ingyenes eredménye – a teljes jelentés elmagyarázza, mit jelent ez, és mi a teendő.",
     "unlockTitle": "Nyissa meg a teljes jelentést",
-    "unlockBtn": "Oldja fel a teljes jelentést — {price}",
-    "unlockSub": "Egyszeri fizetés. Nincs előfizetés. Pénztár a Creem által.",
+    "unlockBtn": "Feloldja a teljes jelentést – {price}",
+    "unlockSub": "Egyszeri fizetés · Nincs előfizetés · Azonnal felold",
     "lockedFallback": [
       "A jelentés teljes részletei",
       "Gyakorlati következő lépések",
@@ -216,7 +216,16 @@
     "networkError": "hálózati hiba",
     "downloadPdf": "PDF letöltése",
     "retake": "Tegye újra a tesztet",
-    "allTests": "Minden teszt"
+    "allTests": "Minden teszt",
+    "teaserLabel": "Mit jelent az eredményed",
+    "unlockHook": "Megvan a {result}. Nézze meg, mit jelentenek a pontszámok, mi tart vissza, és mi a következő lépés.",
+    "insideTitle": "Mi van a jelentésében",
+    "unlockTrust1": "Azonnali hozzáférés ezen az oldalon",
+    "unlockTrust2": "Egyszerű-angol magyarázatok",
+    "unlockTrust3": "Nyomtatható PDF megőrzésre",
+    "afterPay": "Biztonságos fizetés a Creem által. A fizetés befejezése után azonnal visszatér ide.",
+    "highestLabel": "Legmagasabb",
+    "lowestLabel": "Legalacsonyabb"
   },
   "server": {
     "blockStrengths": "Az erősségeid",

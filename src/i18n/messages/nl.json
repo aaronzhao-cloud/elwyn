@@ -189,10 +189,10 @@
     "confirming": "Bevestiging van uw betaling…",
     "confirmingDesc": "Wacht even – dit duurt meestal een paar seconden.",
     "freePreview": "Gratis voorproefje",
-    "previewIntro": "Dit is wat uw antwoorden laten zien. Ontgrendel het volledige rapport om de details te bekijken.",
+    "previewIntro": "Uw antwoorden zijn binnen. Hier is uw gratis resultaat. Het volledige rapport legt uit wat het betekent en wat u vervolgens moet doen.",
     "unlockTitle": "Ontgrendel het volledige rapport",
-    "unlockBtn": "Ontgrendel het volledige rapport — {price}",
-    "unlockSub": "Eenmalige betaling. Geen abonnement. Afrekenen via Creem.",
+    "unlockBtn": "Ontgrendel mijn volledige rapport — {price}",
+    "unlockSub": "Eenmalige betaling · Geen abonnement · Ontgrendelt onmiddellijk",
     "lockedFallback": [
       "Volledige rapportdetails",
       "Praktische vervolgstappen",
@@ -216,7 +216,16 @@
     "networkError": "netwerkfout",
     "downloadPdf": "PDF downloaden",
     "retake": "Test opnieuw afleggen",
-    "allTests": "Alle testen"
+    "allTests": "Alle testen",
+    "teaserLabel": "Wat uw resultaat betekent",
+    "unlockHook": "Je hebt {result}. Kijk wat uw scores betekenen, wat u tegenhoudt en wat u vervolgens moet doen.",
+    "insideTitle": "Wat staat er in uw rapport?",
+    "unlockTrust1": "Directe toegang op deze pagina",
+    "unlockTrust2": "Duidelijke Engelse uitleg",
+    "unlockTrust3": "Afdrukbare PDF om te bewaren",
+    "afterPay": "Veilig afrekenen door Creem. U komt hier meteen terug wanneer de betaling is voltooid.",
+    "highestLabel": "Hoogste",
+    "lowestLabel": "Laagste"
   },
   "server": {
     "blockStrengths": "Jouw sterke punten",

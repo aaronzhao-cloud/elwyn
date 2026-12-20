@@ -189,10 +189,10 @@
     "confirming": "Bekræfter din betaling...",
     "confirmingDesc": "Hold godt fast - dette tager normalt et par sekunder.",
     "freePreview": "Gratis forhåndsvisning",
-    "previewIntro": "Her er hvad dine svar viser. Lås op for hele rapporten for at se detaljerne.",
+    "previewIntro": "Dine svar er med. Her er dit gratis resultat - den fulde rapport forklarer, hvad det betyder, og hvad du skal gøre nu.",
     "unlockTitle": "Lås op for hele rapporten",
-    "unlockBtn": "Lås op for hele rapporten — {price}",
-    "unlockSub": "Engangsbetaling. Intet abonnement. Checkout af Creem.",
+    "unlockBtn": "Lås op for min fulde rapport — {price}",
+    "unlockSub": "Engangsbetaling · Intet abonnement · Låser op med det samme",
     "lockedFallback": [
       "Fuld rapport detaljer",
       "Praktiske næste skridt",
@@ -216,7 +216,16 @@
     "networkError": "netværksfejl",
     "downloadPdf": "Download PDF",
     "retake": "Gentag testen",
-    "allTests": "Alle prøver"
+    "allTests": "Alle prøver",
+    "teaserLabel": "Hvad betyder dit resultat",
+    "unlockHook": "Du har {result}. Se, hvad dine resultater betyder, hvad der holder dig tilbage, og hvad du skal gøre nu.",
+    "insideTitle": "Hvad er inde i din rapport",
+    "unlockTrust1": "Øjeblikkelig adgang på denne side",
+    "unlockTrust2": "Forklaringer på almindeligt engelsk",
+    "unlockTrust3": "Printbar PDF til at beholde",
+    "afterPay": "Sikker checkout fra Creem. Du kommer direkte tilbage hertil, når betalingen er gennemført.",
+    "highestLabel": "Højest",
+    "lowestLabel": "Laveste"
   },
   "server": {
     "blockStrengths": "Dine styrker",

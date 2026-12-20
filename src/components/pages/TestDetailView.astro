@@ -43,6 +43,20 @@ if (faq.length) {
 }
 schema.push({
   '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: m.nav.home, item: `https://elwyn.app${p('/')}` },
+    { '@type': 'ListItem', position: 2, name: m.tests.h1, item: `https://elwyn.app${p('/tests/')}` },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: test.navTitle || test.title,
+      item: `https://elwyn.app${p(`/tests/${test.slug}/`)}`,
+    },
+  ],
+});
+schema.push({
+  '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: `Elwyn ${test.title}`,
   applicationCategory: 'LifestyleApplication',
@@ -50,6 +64,9 @@ schema.push({
   inLanguage: lang,
   url: `https://elwyn.app${p(`/quiz/${test.slug}/`)}`,
   description: test.metaDescription,
+  brand: { '@type': 'Brand', name: 'Elwyn' },
+  publisher: { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app/' },
+  isPartOf: { '@type': 'WebSite', name: 'Elwyn', url: `https://elwyn.app${p('/')}` },
   offers: [
     { '@type': 'Offer', name: m.testDetail.free, price: '0', priceCurrency: 'USD' },
     {
