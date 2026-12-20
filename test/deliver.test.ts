@@ -6,7 +6,13 @@ import { fileURLToPath } from 'node:url';
 import { createHmac } from 'node:crypto';
 import { onRequestPost as creemWebhook } from '../functions/api/webhook/creem';
 import { onRequestGet as reportGet } from '../functions/api/report/[token]';
-import { deliverReportEmail, ensureReportEmailsTable, reportUrlFor, __resetEmailTableFlag, type DeliverOptions } from '../functions/_lib/deliver';
+import {
+  deliverReportEmail,
+  ensureReportEmailsTable,
+  reportUrlFor,
+  __resetEmailTableFlag,
+  type DeliverOptions,
+} from '../functions/_lib/deliver';
 import { fontFileName, type FontLoader } from '../functions/_lib/pdf';
 import { getLocalizedTest } from '../src/data/tests/localized';
 import type { Env, SessionRow } from '../functions/_lib/http';
@@ -29,7 +35,11 @@ function storedGenericReport(): string {
     headline: 'Steady and grounded',
     summary: 'You stay calm under pressure and value clear commitments.',
     blocks: [
-      { title: 'How you connect', paragraphs: ['You open up slowly but stay loyal.'], bullets: ['Listens first', 'Keeps promises'] },
+      {
+        title: 'How you connect',
+        paragraphs: ['You open up slowly but stay loyal.'],
+        bullets: ['Listens first', 'Keeps promises'],
+      },
       { title: 'What to do next', paragraphs: ['Set one small boundary this week.'] },
     ],
     disclaimer: 'This is a reflection tool, not a diagnosis.',
@@ -58,11 +68,22 @@ function makeRow(over: Partial<SessionRow> = {}): SessionRow {
 /** Minimal in-memory D1 double understanding only the SQL this feature issues. */
 class FakeDB {
   sessions = new Map<string, SessionRow>();
-  emails = new Map<string, { session_id: string; status: string; email: string | null; provider_id: string | null; error: string | null; attempts: number }>();
+  emails = new Map<
+    string,
+    {
+      session_id: string;
+      status: string;
+      email: string | null;
+      provider_id: string | null;
+      error: string | null;
+      attempts: number;
+    }
+  >();
   sqlLog: string[] = [];
 
   prepare(query: string) {
     const norm = query.replace(/\s+/g, ' ').trim();
+    // eslint-disable-next-line @typescript-eslint/no-this-alias -- methods of the returned statement object must reach the FakeDB owner
     const db = this;
     const make = (args: unknown[]) => ({
       bind(...next: unknown[]) {
@@ -97,7 +118,13 @@ class FakeDB {
   run(q: string, args: unknown[]) {
     if (q.startsWith('CREATE TABLE IF NOT EXISTS report_emails')) return { success: true };
     if (q.startsWith('UPDATE quiz_sessions SET paid = 1')) {
-      const [paidAt, email, checkoutId, orderId, token] = args as [string, string | null, string | null, string | null, string];
+      const [paidAt, email, checkoutId, orderId, token] = args as [
+        string,
+        string | null,
+        string | null,
+        string | null,
+        string,
+      ];
       const row = this.sessions.get(token);
       if (row) {
         row.paid = 1;
@@ -118,7 +145,13 @@ class FakeDB {
       return { success: true };
     }
     if (q.startsWith('INSERT INTO report_emails')) {
-      const [sessionId, status, email, providerId, error] = args as [string, string, string | null, string | null, string | null];
+      const [sessionId, status, email, providerId, error] = args as [
+        string,
+        string,
+        string | null,
+        string | null,
+        string | null,
+      ];
       const prev = this.emails.get(sessionId);
       this.emails.set(sessionId, {
         session_id: sessionId,
@@ -406,9 +439,21 @@ test('report endpoint: unpaid session never triggers an email', async () => {
 test('deliverReportEmail: paid session already sent is skipped; unpaid/no-email/unknown return early', async () => {
   const db = new FakeDB();
   db.sessions.set('tok_unknown12345', makeRow({ id: 'tok_unknown12345', paid: 0 }));
-  const pending = makeRow({ id: 'tok_skip12345678', paid: 1, email: 'skip@example.com', report: storedGenericReport() });
+  const pending = makeRow({
+    id: 'tok_skip12345678',
+    paid: 1,
+    email: 'skip@example.com',
+    report: storedGenericReport(),
+  });
   db.sessions.set(pending.id, pending);
-  db.emails.set(pending.id, { session_id: pending.id, status: 'sent', email: 'skip@example.com', provider_id: 'email_old', error: null, attempts: 1 });
+  db.emails.set(pending.id, {
+    session_id: pending.id,
+    status: 'sent',
+    email: 'skip@example.com',
+    provider_id: 'email_old',
+    error: null,
+    attempts: 1,
+  });
   const noEmail = makeRow({ id: 'tok_noemail12345', paid: 1, email: null, report: storedGenericReport() });
   db.sessions.set(noEmail.id, noEmail);
   const ctx = makeFetchMock();

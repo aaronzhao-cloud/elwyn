@@ -82,7 +82,10 @@ test('sendResendEmail posts base64 attachment + bearer key and returns provider 
   const calls: Array<{ url: string; init: RequestInit }> = [];
   const fake = (async (url: string | URL | Request, init?: RequestInit) => {
     calls.push({ url: String(url), init: init || {} });
-    return new Response(JSON.stringify({ id: 'email_123' }), { status: 200, headers: { 'content-type': 'application/json' } });
+    return new Response(JSON.stringify({ id: 'email_123' }), {
+      status: 200,
+      headers: { 'content-type': 'application/json' },
+    });
   }) as typeof fetch;
 
   await withFetch(fake, async () => {
@@ -140,7 +143,12 @@ test('sendResendEmail reports API errors and network failures without throwing',
     throw new Error('connection reset');
   }) as typeof fetch;
   await withFetch(fakeDown, async () => {
-    const res = await sendResendEmail(envWith({ RESEND_API_KEY: 're_x' }), { to: 'a@b.c', subject: 's', html: 'h', text: 't' });
+    const res = await sendResendEmail(envWith({ RESEND_API_KEY: 're_x' }), {
+      to: 'a@b.c',
+      subject: 's',
+      html: 'h',
+      text: 't',
+    });
     assert.equal(res.ok, false);
     assert.match(res.error || '', /resend_network/);
   });
@@ -155,12 +163,19 @@ test('sendResendEmail respects MAIL_FROM and RESEND_API_URL overrides', async ()
     return new Response(JSON.stringify({ id: 'x' }), { status: 200 });
   }) as typeof fetch;
   await withFetch(fake, async () => {
-    const res = await sendResendEmail(envWith({ RESEND_API_KEY: 'k', MAIL_FROM: 'Elwyn <hi@elwyn.app>', RESEND_API_URL: 'https://proxy.example.test/' }), {
-      to: 'a@b.c',
-      subject: 's',
-      html: 'h',
-      text: 't',
-    });
+    const res = await sendResendEmail(
+      envWith({
+        RESEND_API_KEY: 'k',
+        MAIL_FROM: 'Elwyn <hi@elwyn.app>',
+        RESEND_API_URL: 'https://proxy.example.test/',
+      }),
+      {
+        to: 'a@b.c',
+        subject: 's',
+        html: 'h',
+        text: 't',
+      }
+    );
     assert.equal(res.ok, true);
   });
   assert.equal(seenUrl, 'https://proxy.example.test/emails');

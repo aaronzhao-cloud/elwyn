@@ -7,7 +7,14 @@ import { PDFDocument } from '@cantoo/pdf-lib';
 import fontkit from '@cantoo/fontkit';
 import { LOCALE_DEFS, type SiteLang } from '../src/i18n/config';
 import { getMessages } from '../src/i18n/messages';
-import { wrapText, segmentGraphemes, renderReportPdf, fontFileName, type FontLoader, type PdfReportModel } from '../functions/_lib/pdf';
+import {
+  wrapText,
+  segmentGraphemes,
+  renderReportPdf,
+  fontFileName,
+  type FontLoader,
+  type PdfReportModel,
+} from '../functions/_lib/pdf';
 import { buildPdfModel } from '../functions/_lib/reportPdf';
 import { getLocalizedTest } from '../src/data/tests/localized';
 
@@ -35,7 +42,10 @@ function sampleModel(lang: SiteLang): PdfReportModel {
         children: [
           { label: m.report.strengths, bullets: [m.report.lockedFallback[0] ?? 'A'] },
           { label: m.report.gaps, bullets: [m.report.lockedFallback[1] ?? 'B'] },
-          { label: m.report.plan, bullets: [`${m.report.month.replace('{n}', '1')}: ${m.report.lockedFallback[2] ?? 'C'}`] },
+          {
+            label: m.report.plan,
+            bullets: [`${m.report.month.replace('{n}', '1')}: ${m.report.lockedFallback[2] ?? 'C'}`],
+          },
         ],
       },
       { title: m.report.yourResult, paragraphs: [m.report.notFound] },
@@ -86,11 +96,15 @@ test('segmentGraphemes keeps combining marks and emoji sequences together', () =
 
 test('every PDF font can draw a bullet or hyphen fallback (Thai/Devanagari fall back to "-")', () => {
   for (const name of new Set(LANGS.map(fontFileName))) {
-    const f = (fontkit as unknown as { create: (b: Buffer) => { hasGlyphForCodePoint: (cp: number) => boolean } }).create(
-      fs.readFileSync(path.join(FONT_DIR, name))
-    );
+    const f = (
+      fontkit as unknown as { create: (b: Buffer) => { hasGlyphForCodePoint: (cp: number) => boolean } }
+    ).create(fs.readFileSync(path.join(FONT_DIR, name)));
     assert.equal(f.hasGlyphForCodePoint(0x2d), true, `${name} lacks hyphen-minus`);
-    assert.equal(f.hasGlyphForCodePoint(0x2022) || f.hasGlyphForCodePoint(0x2d), true, `${name} has no bullet fallback`);
+    assert.equal(
+      f.hasGlyphForCodePoint(0x2022) || f.hasGlyphForCodePoint(0x2d),
+      true,
+      `${name} has no bullet fallback`
+    );
   }
 });
 
@@ -112,14 +126,27 @@ test('buildPdfModel maps career reports (roles → sections with strengths/gaps/
     ],
     disclaimer: 'Kein Gutachten.',
   };
-  const model = buildPdfModel({ lang: 'de', test: test_!, report, isCareer: true, reportUrl: 'https://elwyn.app/de/report/?token=x' });
+  const model = buildPdfModel({
+    lang: 'de',
+    test: test_!,
+    report,
+    isCareer: true,
+    reportUrl: 'https://elwyn.app/de/report/?token=x',
+  });
   assert.equal(model.eyebrow, getMessages('de').report.paidEyebrow);
   assert.equal(model.title, report.headline);
   assert.equal(model.sections.length, 1);
   assert.equal(model.sections[0].note, getMessages('de').report.match.replace('{fit}', '88'));
   const labels = model.sections[0].children!.map((c) => c.label);
-  assert.deepEqual(labels, [getMessages('de').report.strengths, getMessages('de').report.gaps, getMessages('de').report.plan]);
-  assert.equal(model.sections[0].children![2].bullets![0], `${getMessages('de').report.month.replace('{n}', '1')}: Grundlagen festigen`);
+  assert.deepEqual(labels, [
+    getMessages('de').report.strengths,
+    getMessages('de').report.gaps,
+    getMessages('de').report.plan,
+  ]);
+  assert.equal(
+    model.sections[0].children![2].bullets![0],
+    `${getMessages('de').report.month.replace('{n}', '1')}: Grundlagen festigen`
+  );
 });
 
 test('buildPdfModel maps generic reports (blocks → sections)', () => {

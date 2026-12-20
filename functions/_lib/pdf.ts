@@ -78,7 +78,14 @@ const COMBINING_MARK = /^\p{M}$/u;
 /** Splits text into user-perceived characters when Intl.Segmenter is available. */
 export function segmentGraphemes(text: string): string[] {
   try {
-    const Seg = (Intl as unknown as { Segmenter?: new (l: string, o: { granularity: string }) => { segment(s: string): Iterable<{ segment: string }> } }).Segmenter;
+    const Seg = (
+      Intl as unknown as {
+        Segmenter?: new (
+          l: string,
+          o: { granularity: string }
+        ) => { segment(s: string): Iterable<{ segment: string }> };
+      }
+    ).Segmenter;
     if (Seg) return Array.from(new Seg('en', { granularity: 'grapheme' }).segment(text), (x) => x.segment);
   } catch {
     /* fall through to the simple fallback */
@@ -205,7 +212,11 @@ export interface RenderPdfOptions {
 }
 
 /** Renders a full paid report as an A4 PDF in the user's language. */
-export async function renderReportPdf(model: PdfReportModel, lang: SiteLang, opts: RenderPdfOptions): Promise<Uint8Array> {
+export async function renderReportPdf(
+  model: PdfReportModel,
+  lang: SiteLang,
+  opts: RenderPdfOptions
+): Promise<Uint8Array> {
   const fontBytes = await opts.loadFont(lang);
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
@@ -244,7 +255,15 @@ export async function renderReportPdf(model: PdfReportModel, lang: SiteLang, opt
   };
 
   /** Draws wrapped text and advances y. Returns the number of lines drawn. */
-  const paragraph = (text: string, size: number, leading: number, x: number, maxWidth: number, color = INK, gapAfter = 8) => {
+  const paragraph = (
+    text: string,
+    size: number,
+    leading: number,
+    x: number,
+    maxWidth: number,
+    color = INK,
+    gapAfter = 8
+  ) => {
     const lines = wrapText(clean(text), font, size, maxWidth);
     for (const line of lines) {
       ensure(leading);
@@ -419,7 +438,8 @@ export async function renderReportPdf(model: PdfReportModel, lang: SiteLang, opt
 /** Reads glyph coverage from the fontkit font pdf-lib created internally. */
 function fontHasGlyph(font: PDFFont, codePoint: number): boolean {
   try {
-    const fk = (font as unknown as { embedder?: { font?: { hasGlyphForCodePoint?: (cp: number) => boolean } } }).embedder?.font;
+    const fk = (font as unknown as { embedder?: { font?: { hasGlyphForCodePoint?: (cp: number) => boolean } } })
+      .embedder?.font;
     if (fk?.hasGlyphForCodePoint) return fk.hasGlyphForCodePoint(codePoint);
   } catch {
     /* fall back to assuming coverage */

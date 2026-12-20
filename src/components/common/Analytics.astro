@@ -48,7 +48,9 @@ const scriptType = undefined;
           type = next;
           window.gtag('set', { content_group: next });
         }
-      } catch (e) {}
+      } catch {
+        // Analytics must never break the page.
+      }
     });
   })();
 </script>
@@ -64,7 +66,9 @@ const scriptType = undefined;
     function send(name, params) {
       try {
         if (typeof window.gtag === 'function') window.gtag('event', name, params);
-      } catch (e) {}
+      } catch {
+        // Analytics must never break the page.
+      }
     }
     function err(kind, msg, src, line) {
       if (n >= MAX) return;
@@ -114,7 +118,9 @@ const scriptType = undefined;
           var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
           var ms = nav ? Math.round(nav.duration) : 0;
           if (ms > 4000) send('page_slow', { page: location.pathname, ms: ms, lang: lang() });
-        } catch (e) {}
+        } catch {
+          // Analytics must never break the page.
+        }
       }, 600);
     });
   })();
