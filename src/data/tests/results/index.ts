@@ -2,6 +2,8 @@ import analysts from './type-16/analysts.json';
 import diplomats from './type-16/diplomats.json';
 import sentinels from './type-16/sentinels.json';
 import explorers from './type-16/explorers.json';
+import loveLanguages from './love-languages.json';
+import attachmentStyle from './attachment-style.json';
 import { getTest } from '../index';
 import type { ProfileDef, TestDef } from '../types';
 
@@ -55,6 +57,8 @@ const CONTENT: Record<string, ResultContent[]> = {
     ...(sentinels as ResultContent[]),
     ...(explorers as ResultContent[]),
   ],
+  'love-languages': loveLanguages as ResultContent[],
+  'attachment-style': attachmentStyle as ResultContent[],
 };
 
 function buildResultPages(): ResultPage[] {

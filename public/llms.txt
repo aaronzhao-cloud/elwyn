@@ -27,6 +27,8 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - [About](https://elwyn.app/about): how the scores work and what Elwyn is not
 - [Guides](https://elwyn.app/guides): articles on changing jobs and finding a career that fits
 - [16 personality type guides](https://elwyn.app/tests/type-16/infj/): one English page per type at /tests/type-16/<code>/ (e.g. intj, infj, enfp) — what the letters mean, how the type works and relates, blind spots, an FAQ and a free-test link
+- [Love language guides](https://elwyn.app/tests/love-languages/words/): one English page per result at /tests/love-languages/<style>/ (words, time, tokens, help, closeness, growth)
+- [Attachment style guides](https://elwyn.app/tests/attachment-style/secure/): one English page per style at /tests/attachment-style/<style>/ (secure, anxious, avoidant, fearful)
 
 ## How scoring works
 
