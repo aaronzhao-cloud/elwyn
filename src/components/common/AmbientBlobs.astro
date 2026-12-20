@@ -1,0 +1,97 @@
+---
+/**
+ * Soft, slowly drifting colour blobs for section backgrounds.
+ * Decorative only: hidden from screen readers, removed in print, animation disabled for
+ * users who prefer reduced motion. Parent needs `position: relative` (ideally `isolate`).
+ */
+export interface Props {
+  class?: string;
+  /** Add a third blob anchored to the bottom edge. Only use it on full-width sections whose bottom edge is a natural visual break. */
+  bottom?: boolean;
+}
+
+const { class: className, bottom = false } = Astro.props;
+---
+
+<div
+  aria-hidden="true"
+  class:list={['pointer-events-none absolute inset-0 -z-10 overflow-hidden select-none', className]}
+>
+  <span class="ambient-blob blob-a"></span>
+  <span class="ambient-blob blob-b"></span>
+  {bottom && <span class="ambient-blob blob-c" />}
+</div>
+
+<style>
+  .ambient-blob {
+    position: absolute;
+    display: block;
+    border-radius: 9999px;
+    filter: blur(72px);
+    opacity: 0.5;
+  }
+  :global(.dark) .ambient-blob {
+    opacity: 0.3;
+  }
+  .blob-a {
+    width: 24rem;
+    height: 24rem;
+    left: -8rem;
+    top: -9rem;
+    background: radial-gradient(circle at 35% 35%, rgb(129 140 248), transparent 70%);
+  }
+  .blob-b {
+    width: 22rem;
+    height: 22rem;
+    right: -7rem;
+    top: 2rem;
+    background: radial-gradient(circle at 60% 40%, rgb(232 121 249), transparent 70%);
+  }
+  .blob-c {
+    width: 22rem;
+    height: 22rem;
+    left: 30%;
+    bottom: -12rem;
+    background: radial-gradient(circle at 50% 50%, rgb(56 189 248), transparent 70%);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .blob-a {
+      animation: blobDriftA 22s ease-in-out infinite alternate;
+    }
+    .blob-b {
+      animation: blobDriftB 26s ease-in-out infinite alternate;
+    }
+    .blob-c {
+      animation: blobDriftC 30s ease-in-out infinite alternate;
+    }
+  }
+  @keyframes blobDriftA {
+    from {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    to {
+      transform: translate3d(2rem, 1.5rem, 0) scale(1.08);
+    }
+  }
+  @keyframes blobDriftB {
+    from {
+      transform: translate3d(0, 0, 0) scale(1.05);
+    }
+    to {
+      transform: translate3d(-2rem, 2rem, 0) scale(0.95);
+    }
+  }
+  @keyframes blobDriftC {
+    from {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    to {
+      transform: translate3d(1.5rem, -1.5rem, 0) scale(1.1);
+    }
+  }
+  @media print {
+    .ambient-blob {
+      display: none;
+    }
+  }
+</style>

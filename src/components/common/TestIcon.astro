@@ -1,0 +1,28 @@
+---
+import { Icon } from 'astro-icon/components';
+import { testVisual } from '~/data/tests/visuals';
+
+export interface Props {
+  slug: string;
+  /** Tile size. */
+  size?: 'sm' | 'md' | 'lg';
+  class?: string;
+}
+
+const { slug, size = 'md', class: className } = Astro.props;
+const v = testVisual(slug);
+const box = { sm: 'h-10 w-10 rounded-xl', md: 'h-12 w-12 rounded-2xl', lg: 'h-16 w-16 rounded-2xl' }[size];
+const glyph = { sm: 'h-5 w-5', md: 'h-6 w-6', lg: 'h-8 w-8' }[size];
+---
+
+<span
+  class:list={[
+    'inline-flex shrink-0 items-center justify-center bg-gradient-to-br shadow-sm ring-1 ring-inset ring-white/50 dark:ring-white/10',
+    v.tile,
+    box,
+    className,
+  ]}
+  aria-hidden="true"
+>
+  <Icon name={v.icon} class:list={['transition-transform duration-300', v.iconColor, glyph]} />
+</span>

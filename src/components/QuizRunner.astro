@@ -15,15 +15,25 @@ const { bank } = Astro.props;
   <div class="mb-6">
     <div class="mb-2 flex items-center justify-between text-sm text-muted">
       <span id="q-progress-text">Question 1</span>
-      <span id="q-progress-pct">0%</span>
+      <span
+        id="q-progress-pct"
+        class="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary dark:bg-primary/25 dark:text-blue-200"
+        >0%</span
+      >
     </div>
-    <div class="h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
-      <div id="q-progress-bar" class="h-full w-0 rounded-full bg-primary transition-all duration-300"></div>
+    <div class="h-2.5 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
+      <div
+        id="q-progress-bar"
+        class="relative h-full w-0 overflow-hidden rounded-full bg-gradient-to-r from-sky-400 via-primary to-violet-500 transition-all duration-500 ease-out"
+      >
+        <span class="q-bar-shine"></span>
+      </div>
     </div>
   </div>
 
   <div
-    class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-10 dark:border-slate-700 dark:bg-slate-900"
+    id="q-card"
+    class="rounded-3xl border border-gray-200 bg-white p-6 shadow-xl shadow-primary/5 md:p-10 dark:border-slate-700 dark:bg-slate-900"
   >
     <p id="q-hint" class="mb-3 text-sm font-semibold uppercase tracking-wide text-secondary"></p>
     <h2 id="q-text" class="mb-8 text-2xl font-bold font-heading md:text-3xl"></h2>
@@ -45,9 +55,68 @@ const { bank } = Astro.props;
 </div>
 
 <div id="quiz-done" class="hidden py-20 text-center">
+  <div class="q-spinner mx-auto mb-6" aria-hidden="true"></div>
   <h2 id="q-done-title" class="mb-2 text-2xl font-bold">Scoring your answers…</h2>
   <p id="q-done-text" class="text-muted">This takes a few seconds.</p>
 </div>
+
+<style>
+  .q-bar-shine {
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 45%), transparent);
+    transform: translateX(-100%);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .q-bar-shine {
+      animation: qShine 2s ease-in-out infinite;
+    }
+  }
+  @keyframes qShine {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(100%);
+    }
+  }
+  #q-card.q-pop {
+    animation: qPop 0.28s ease-out both;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #q-card.q-pop {
+      animation: none;
+    }
+  }
+  @keyframes qPop {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .q-spinner {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 9999px;
+    border: 4px solid rgb(79 110 247 / 20%);
+    border-top-color: var(--aw-color-primary);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .q-spinner {
+      animation: qSpin 0.9s linear infinite;
+    }
+  }
+  @keyframes qSpin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+</style>
 
 <script is:inline id="quiz-bank" type="application/json" set:html={JSON.stringify(bank)} />
 
@@ -103,6 +172,7 @@ const { bank } = Astro.props;
 
   const root = document.getElementById('quiz-root')!;
   const done = document.getElementById('quiz-done')!;
+  const card = document.getElementById('q-card')!;
   const progressText = document.getElementById('q-progress-text')!;
   const progressPct = document.getElementById('q-progress-pct')!;
   const progressBar = document.getElementById('q-progress-bar')!;
@@ -268,16 +338,37 @@ const { bank } = Astro.props;
     optionsEl.innerHTML = '';
     const current = state.answers[q.id];
 
+    // Soft transition whenever the question text changes (covers back / next moves).
+    card.classList.remove('q-pop');
+    void card.offsetWidth;
+    card.classList.add('q-pop');
+
     const addOption = (label: string, value: number) => {
       const btn = document.createElement('button');
       btn.type = 'button';
+      const selected = current === value;
       btn.className =
-        'w-full cursor-pointer rounded-xl border px-4 py-3 text-left transition hover:border-primary hover:bg-primary/5 dark:hover:bg-primary/15 ' +
-        (current === value
-          ? 'border-primary bg-primary/10 font-semibold'
+        'group/opt flex w-full cursor-pointer items-center gap-3 rounded-2xl border px-4 py-3.5 text-left transition duration-200 hover:-translate-y-0.5 hover:border-primary hover:bg-primary/5 hover:shadow-md hover:shadow-primary/10 active:translate-y-0 active:scale-[0.99] dark:hover:bg-primary/15 ' +
+        (selected
+          ? 'border-primary bg-primary/10 font-semibold shadow-sm shadow-primary/20'
           : 'border-gray-200 bg-white dark:border-slate-700 dark:bg-slate-900');
-      btn.setAttribute('aria-pressed', String(current === value));
-      btn.textContent = label;
+      btn.setAttribute('aria-pressed', String(selected));
+
+      const dot = document.createElement('span');
+      dot.className =
+        'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition ' +
+        (selected
+          ? 'border-primary bg-primary'
+          : 'border-gray-300 group-hover/opt:border-primary dark:border-slate-600');
+      if (selected) {
+        const inner = document.createElement('span');
+        inner.className = 'h-2 w-2 rounded-full bg-white';
+        dot.appendChild(inner);
+      }
+      const text = document.createElement('span');
+      text.textContent = label;
+      btn.appendChild(dot);
+      btn.appendChild(text);
       btn.addEventListener('click', () => choose(q.id, value));
       optionsEl.appendChild(btn);
     };

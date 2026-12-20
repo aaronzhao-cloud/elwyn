@@ -34,15 +34,25 @@ const {
           <div class="flex flex-col items-center mr-4 rtl:mr-0 rtl:ml-4">
             <div>
               <div class="flex items-center justify-center">
-                {(icon || defaultIcon) && (
+                {icon || defaultIcon ? (
                   <Icon
                     name={icon || defaultIcon}
-                    class={twMerge('w-10 h-10 p-2 rounded-full border-2', defaultIconClass, itemClasses?.icon)}
+                    class={twMerge(
+                      'w-10 h-10 p-2 rounded-full border-2 bg-primary/10 dark:bg-primary/20',
+                      defaultIconClass,
+                      itemClasses?.icon
+                    )}
                   />
+                ) : (
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-primary to-violet-500 text-sm font-bold text-white shadow-md shadow-primary/25">
+                    {index + 1}
+                  </span>
                 )}
               </div>
             </div>
-            {index !== items.length - 1 && <div class="w-px h-full bg-black/10 dark:bg-slate-400/50" />}
+            {index !== items.length - 1 && (
+              <div class="w-px h-full bg-gradient-to-b from-primary/40 to-transparent dark:from-primary/50" />
+            )}
           </div>
           <div class={`pt-1 ${index !== items.length - 1 ? 'pb-8' : ''}`}>
             {title && <p class={twMerge('text-xl font-bold', titleClass, itemClasses?.title)} set:html={title} />}

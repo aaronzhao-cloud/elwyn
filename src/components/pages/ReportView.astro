@@ -1,5 +1,8 @@
 ---
+import { getImage } from 'astro:assets';
 import PageLayout from '~/layouts/PageLayout.astro';
+import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
+import reportIllustration from '~/assets/images/elwyn/report-calm.png';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
 
@@ -16,9 +19,12 @@ const metadata = {
   robots: { index: false, follow: false },
 };
 
+const reportIllustrationImg = await getImage({ src: reportIllustration, width: 256, format: 'webp', quality: 85 });
+
 const ui = {
   ...m.report,
   lang,
+  illustration: reportIllustrationImg.src,
   testsPath: localePath(lang, '/tests/'),
   reportPath: localePath(lang, '/report/'),
   quizBase: localePath(lang, '/quiz/'),
@@ -27,27 +33,33 @@ const ui = {
 ---
 
 <PageLayout metadata={metadata} language={lang} path="/report/" alternates showLanguageSwitcher={false}>
-  <section class="mx-auto max-w-4xl px-4 py-10 md:py-16">
-    <div id="report-loading" class="py-20 text-center">
-      <h1 class="mb-2 text-2xl font-bold">{m.report.loadingTitle}</h1>
-      <p class="text-muted">{m.report.loadingDesc}</p>
-    </div>
+  <div class="relative isolate overflow-hidden">
+    <AmbientBlobs />
+    <section class="mx-auto max-w-4xl px-4 py-10 md:py-16">
+      <div id="report-loading" class="py-20 text-center">
+        <div class="report-spinner mx-auto mb-6" aria-hidden="true"></div>
+        <h1 class="mb-2 text-2xl font-bold">{m.report.loadingTitle}</h1>
+        <p class="text-muted">{m.report.loadingDesc}</p>
+      </div>
 
-    <div id="report-error" class="hidden py-20 text-center">
-      <h1 class="mb-2 text-2xl font-bold">{m.report.errorTitle}</h1>
-      <p id="report-error-text" class="mb-6 text-muted"></p>
-      <a class="btn btn-primary" href={ui.testsPath}>{m.report.errorCta}</a>
-    </div>
+      <div id="report-error" class="hidden py-20 text-center">
+        <h1 class="mb-2 text-2xl font-bold">{m.report.errorTitle}</h1>
+        <p id="report-error-text" class="mb-6 text-muted"></p>
+        <a class="btn btn-primary" href={ui.testsPath}>{m.report.errorCta}</a>
+      </div>
 
-    <div id="report-body" class="hidden"></div>
-  </section>
+      <div id="report-body" class="hidden"></div>
+    </section>
+  </div>
 
   <script is:inline id="report-ui" type="application/json" set:html={JSON.stringify(ui)} />
 
   <script>
     import { track, trackOnce } from '~/utils/track';
+    import { scoreRingHtml } from '~/utils/scoreRing';
     interface ReportUi {
       lang: string;
+      illustration: string;
       testsPath: string;
       reportPath: string;
       quizBase: string;
@@ -202,7 +214,7 @@ const ui = {
       return `$${Number(usd || 0).toFixed(2)}`;
     }
 
-    function barHtml(b: PreviewBar): string {
+    function barHtml(b: PreviewBar, index = 0): string {
       const v = Math.max(0, Math.min(100, Math.round(Number(b.value) || 0)));
       return `
         <div>
@@ -211,7 +223,7 @@ const ui = {
             <span class="text-muted">${v}/100</span>
           </div>
           <div class="h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
-            <div class="h-2 rounded-full bg-primary" style="width:${v}%"></div>
+            <div class="bar-fill h-2 rounded-full bg-gradient-to-r from-sky-400 via-primary to-violet-500" style="--w:${v}%;animation-delay:${index * 70}ms"></div>
           </div>
         </div>`;
     }
@@ -228,9 +240,9 @@ const ui = {
         }
       }
       return `
-        <div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-900">
+        <div class="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-900">
           <h2 class="mb-5 text-lg font-bold">${esc(title)}</h2>
-          <div class="space-y-4">${list.map(barHtml).join('')}</div>
+          <div class="space-y-4">${list.map((b, i) => barHtml(b, i)).join('')}</div>
           ${callout}
         </div>`;
     }
@@ -244,26 +256,20 @@ const ui = {
           ? `<p class="mt-1 text-sm text-muted">${esc(preview.resultMeta)}</p>`
           : '';
       return `
-        <div class="mb-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
-          <p class="mb-1 text-sm font-bold uppercase tracking-wide text-secondary">${esc(preview.resultLabel)}</p>
-          <div class="flex flex-wrap items-end justify-between gap-4">
-            <div>
+        <div class="relative mb-8 overflow-hidden rounded-3xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+          <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-sky-400 via-primary to-violet-500" aria-hidden="true"></div>
+          <div class="flex flex-wrap items-center justify-between gap-6">
+            <div class="min-w-0 flex-1">
+              <p class="mb-1 text-sm font-bold uppercase tracking-wide text-secondary">${esc(preview.resultLabel)}</p>
               <h2 class="text-2xl font-bold md:text-3xl">${esc(preview.resultName)}</h2>
               ${codeHtml}
+              ${preview.resultTagline ? `<p class="mt-3 text-muted">${esc(preview.resultTagline)}</p>` : ''}
             </div>
-            ${hasScore ? `<span class="text-4xl font-extrabold text-primary">${esc(score)}%</span>` : ''}
+            ${hasScore ? scoreRingHtml(score) : ''}
           </div>
           ${
-            hasScore
-              ? `<div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
-                   <div class="h-2 rounded-full bg-primary" style="width:${Math.max(0, Math.min(100, Number(score) || 0))}%"></div>
-                 </div>`
-              : ''
-          }
-          ${preview.resultTagline ? `<p class="mt-3 text-muted">${esc(preview.resultTagline)}</p>` : ''}
-          ${
             preview.resultSummary
-              ? `<div class="mt-4 rounded-xl bg-gray-50 p-4 dark:bg-slate-800/70">
+              ? `<div class="mt-5 rounded-2xl bg-gradient-to-br from-indigo-50 to-white p-4 ring-1 ring-indigo-100 dark:from-indigo-500/15 dark:to-slate-800/70 dark:ring-indigo-400/20">
                    <p class="mb-1 text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.teaserLabel)}</p>
                    <p class="text-sm leading-relaxed text-gray-800 dark:text-slate-200">${esc(preview.resultSummary)}</p>
                  </div>`
@@ -271,16 +277,16 @@ const ui = {
           }
           ${
             preview.topRoles && preview.topRoles.length > 1
-              ? `<div class="mt-4">
+              ? `<div class="mt-5">
                    <p class="mb-2 text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.topRolesTitle)}</p>
                    <ol class="space-y-2">
                      ${preview.topRoles
                        .map(
                          (r, i) =>
                            `<li class="flex items-center gap-3 text-sm">
-                              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">${i + 1}</span>
+                              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary to-violet-500 text-xs font-bold text-white shadow-sm">${i + 1}</span>
                               <span class="min-w-0 flex-1 truncate font-medium text-gray-900 dark:text-white">${esc(r.name)}</span>
-                              <span class="font-bold text-primary">${Math.round(Number(r.fit) || 0)}%</span>
+                              <span class="font-bold text-primary dark:text-indigo-300">${Math.round(Number(r.fit) || 0)}%</span>
                             </li>`
                        )
                        .join('')}
@@ -313,23 +319,31 @@ const ui = {
           : '';
 
       bodyEl.innerHTML = `
-        <div class="mb-8">
-          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.freePreview)}</p>
-          <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(title)}</h1>
-          <p class="mt-3 text-lg text-muted">${esc(UI.previewIntro)}</p>
+        <div class="mb-8 flex items-center justify-between gap-6">
+          <div>
+            <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">${esc(UI.freePreview)}</p>
+            <h1 class="text-3xl font-bold font-heading md:text-4xl">${esc(title)}</h1>
+            <p class="mt-3 text-lg text-muted">${esc(UI.previewIntro)}</p>
+          </div>
+          ${
+            UI.illustration
+              ? `<img src="${esc(UI.illustration)}" alt="" width="256" height="256" class="hidden h-28 w-28 shrink-0 object-contain drop-shadow-xl sm:block" />`
+              : ''
+          }
         </div>
 
         ${resultCardHtml(preview)}
 
-        <div class="grid gap-8 md:grid-cols-2">
+        <div class="grid items-start gap-8 md:grid-cols-2">
           ${barsBlock}
 
-          <div class="rounded-2xl border-2 border-primary/50 bg-white p-6 shadow-lg dark:border-primary/60 dark:bg-slate-900">
+          <div class="relative overflow-hidden rounded-3xl border-2 border-primary/40 bg-gradient-to-b from-white via-white to-indigo-50/70 p-6 shadow-xl shadow-primary/10 dark:border-primary/60 dark:from-slate-900 dark:via-slate-900 dark:to-indigo-950/40">
+            <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-sky-400 via-primary to-violet-500" aria-hidden="true"></div>
             <h2 class="text-xl font-bold md:text-2xl">${esc(UI.unlockTitle)}</h2>
             <p class="mt-2 text-sm text-muted">${esc(fill(UI.unlockHook, { result: preview.resultName }))}</p>
             ${
               preview.teaser
-                ? `<div class="mt-4 rounded-xl border border-gray-200 bg-gray-50 p-4 dark:border-slate-700 dark:bg-slate-800/70">
+                ? `<div class="mt-4 rounded-2xl border border-primary/15 bg-white/80 p-4 shadow-sm backdrop-blur-sm dark:border-primary/25 dark:bg-slate-800/70">
                      <p class="mb-1 text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.sampleTitle)}</p>
                      <p class="text-xs font-semibold text-gray-900 dark:text-white">${esc(preview.teaser.heading)}</p>
                      <p class="mt-1 text-sm leading-relaxed text-gray-700 dark:text-slate-300">${esc(preview.teaser.text)}</p>
@@ -339,7 +353,7 @@ const ui = {
             }
             <p class="mt-5 mb-2 text-sm font-bold">${esc(UI.insideTitle)}</p>
             ${lockedList(test)}
-            <button id="unlock-btn" type="button" class="mt-5 inline-flex w-full cursor-pointer items-center justify-center rounded-full bg-primary px-6 py-4 text-base font-bold text-white shadow-lg shadow-primary/30 transition hover:bg-secondary focus:ring-2 focus:ring-primary focus:ring-offset-2">${esc(fill(UI.unlockBtn, { price }))}</button>
+            <button id="unlock-btn" type="button" class="group mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary to-violet-500 px-6 py-4 text-base font-bold text-white shadow-lg shadow-primary/30 transition duration-200 hover:-translate-y-0.5 hover:from-secondary hover:to-violet-600 hover:shadow-xl hover:shadow-primary/40 focus:ring-2 focus:ring-primary focus:ring-offset-2 active:translate-y-0 disabled:cursor-wait disabled:opacity-70">${esc(fill(UI.unlockBtn, { price }))}</button>
             <ul class="mt-4 space-y-1 text-xs text-muted">
               <li class="flex items-center gap-2"><span class="font-bold text-primary" aria-hidden="true">✓</span>${esc(UI.unlockTrust1)}</li>
               <li class="flex items-center gap-2"><span class="font-bold text-primary" aria-hidden="true">✓</span>${esc(UI.unlockTrust2)}</li>
@@ -347,7 +361,7 @@ const ui = {
             </ul>
             <p class="mt-3 text-center text-xs text-muted">${esc(UI.unlockSub)}</p>
             <p class="mt-2 text-center text-[11px] text-muted">${esc(UI.afterPay)}</p>
-            <p class="mt-3 text-center text-xs font-semibold"><a class="text-primary underline hover:no-underline" href="${esc(UI.samplePath)}" target="_blank" rel="noopener">${esc(UI.sampleReportLink)}</a></p>
+            <p class="mt-3 text-center text-xs font-semibold"><a class="text-primary underline hover:no-underline dark:text-indigo-300" href="${esc(UI.samplePath)}" target="_blank" rel="noopener">${esc(UI.sampleReportLink)}</a></p>
             <p id="checkout-msg" class="mt-3 hidden text-center text-sm text-red-600 dark:text-red-400"></p>
           </div>
         </div>
@@ -389,13 +403,14 @@ const ui = {
       const roleCards = (report.roles || [])
         .map(
           (r, i) => `
-          <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+          <article class="relative overflow-hidden rounded-3xl border border-gray-200 bg-white p-6 shadow-sm transition duration-300 hover:shadow-lg md:p-8 dark:border-slate-700 dark:bg-slate-900">
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-sky-400 via-primary to-violet-500 opacity-80" aria-hidden="true"></div>
             <div class="flex flex-wrap items-center justify-between gap-3">
               <h3 class="text-xl font-bold md:text-2xl">${i + 1}. ${esc(r.title)}</h3>
-              <span class="rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary">${esc(fill(UI.match, { fit: r.fit }))}</span>
+              <span class="rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary dark:bg-primary/25 dark:text-indigo-200">${esc(fill(UI.match, { fit: r.fit }))}</span>
             </div>
             <div class="mt-4 h-2 overflow-hidden rounded-full bg-gray-200 dark:bg-slate-700">
-              <div class="h-2 rounded-full bg-primary" style="width:${Math.max(0, Math.min(100, Number(r.fit) || 0))}%"></div>
+              <div class="bar-fill h-2 rounded-full bg-gradient-to-r from-sky-400 via-primary to-violet-500" style="--w:${Math.max(0, Math.min(100, Number(r.fit) || 0))}%"></div>
             </div>
             <p class="mt-4 text-muted">${esc(r.why)}</p>
             <div class="mt-5 grid gap-5 md:grid-cols-2">
@@ -489,7 +504,8 @@ const ui = {
       const blocks = (report.blocks || [])
         .map(
           (b) => `
-          <section class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+          <section class="relative overflow-hidden rounded-3xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
+            <div class="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-sky-400 via-primary to-violet-500" aria-hidden="true"></div>
             <h2 class="mb-3 text-xl font-bold font-heading">${esc(b.title)}</h2>
             ${(b.paragraphs || []).map((p) => `<p class="mb-3 text-muted">${esc(p)}</p>`).join('')}
             ${
@@ -687,14 +703,64 @@ const ui = {
   </script>
 
   <style is:global>
+    .report-spinner {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 9999px;
+      border: 4px solid rgb(79 110 247 / 20%);
+      border-top-color: var(--aw-color-primary);
+      margin-inline: auto;
+    }
+    .bar-fill {
+      width: var(--w, 0%);
+    }
+    .score-ring-arc {
+      stroke-dashoffset: var(--ring-d);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .report-spinner {
+        animation: reportSpin 0.9s linear infinite;
+      }
+      .bar-fill {
+        animation: barGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .score-ring-arc {
+        animation: ringDraw 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      @keyframes reportSpin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @keyframes barGrow {
+        from {
+          width: 0%;
+        }
+        to {
+          width: var(--w, 0%);
+        }
+      }
+      @keyframes ringDraw {
+        from {
+          stroke-dashoffset: var(--ring-c);
+        }
+        to {
+          stroke-dashoffset: var(--ring-d);
+        }
+      }
+    }
     @media print {
       header,
       footer,
-      .no-print {
+      .no-print,
+      .report-spinner {
         display: none !important;
       }
       body {
         background: #fff !important;
+      }
+      .score-ring-arc {
+        animation: none !important;
       }
     }
   </style>
