@@ -32,11 +32,12 @@ interface CreemEvent {
  * Verifies the `creem-signature` HMAC-SHA256 header, then marks the session paid on `checkout.completed`.
  */
 export async function onRequestPost({ request, env }: PageContext): Promise<Response> {
-  if (!env.DB || !env.CREEM_WEBHOOK_SECRET) return json({ error: 'not_configured' }, 500);
+  const webhookSecret = (env.CREEM_WEBHOOK_SECRET || '').trim();
+  if (!env.DB || !webhookSecret) return json({ error: 'not_configured' }, 500);
 
   const raw = await request.text();
   const signature = request.headers.get('creem-signature') || '';
-  const valid = await verifyHmacHex(env.CREEM_WEBHOOK_SECRET, raw, signature);
+  const valid = await verifyHmacHex(webhookSecret, raw, signature);
   if (!valid) return json({ error: 'invalid_signature' }, 401);
 
   let evt: CreemEvent;

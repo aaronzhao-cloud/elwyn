@@ -32,13 +32,14 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
   const test = getTest(slug);
   if (!test) return json({ error: 'not_found' }, 404);
   const product = checkoutProductFor(env, slug, test.priceUsd);
+  const apiKey = (env.CREEM_API_KEY || '').trim();
 
-  if (!env.CREEM_API_KEY || !product) {
+  if (!apiKey || !product) {
     return json({ error: 'payments_not_configured' }, 503);
   }
 
-  const api = (env.CREEM_API_URL || 'https://api.creem.io').replace(/\/+$/, '');
-  const site = (env.SITE_URL || 'https://elwyn.app').replace(/\/+$/, '');
+  const api = (env.CREEM_API_URL || 'https://api.creem.io').trim().replace(/\/+$/, '');
+  const site = (env.SITE_URL || 'https://elwyn.app').trim().replace(/\/+$/, '');
   const lang = row.lang || 'en';
   const reportPath = lang && lang !== 'en' ? `/${encodeURIComponent(lang)}/report/` : '/report/';
 
@@ -51,20 +52,35 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
   if (product.customPrice !== undefined) payload.custom_price = product.customPrice;
 
   let res: Response;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12000);
   try {
     res = await fetch(`${api}/v1/checkouts`, {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
-        'x-api-key': env.CREEM_API_KEY,
+        'x-api-key': apiKey,
+        'user-agent': 'Elwyn/1.0 (+https://elwyn.app)',
       },
       body: JSON.stringify(payload),
+      signal: controller.signal,
     });
-  } catch {
-    return json({ error: 'checkout_unreachable' }, 502);
+  } catch (err) {
+    const detail = err instanceof Error ? `${err.name}: ${err.message}` : 'unknown';
+    return json({ error: 'checkout_unreachable', detail }, 502);
+  } finally {
+    clearTimeout(timer);
   }
 
-  if (!res.ok) return json({ error: 'checkout_failed', status: res.status }, 502);
+  if (!res.ok) {
+    const error =
+      res.status === 401 || res.status === 403
+        ? 'creem_auth_failed'
+        : res.status === 404
+          ? 'creem_product_not_found'
+          : 'checkout_failed';
+    return json({ error, status: res.status }, 502);
+  }
 
   const data = (await res.json().catch(() => null)) as { checkout_url?: string } | null;
   if (!data?.checkout_url) return json({ error: 'checkout_failed' }, 502);
