@@ -203,6 +203,104 @@ function normalizeReport(input: unknown, fallback: Report): Report {
   };
 }
 
+interface AiProvider {
+  baseUrl: string;
+  apiKey: string;
+  model: string;
+  extraBody?: string;
+}
+
+/** Providers configured for paid-report narration: primary, then optional fallback. */
+function aiProviders(env: Env): AiProvider[] {
+  const out: AiProvider[] = [];
+  const add = (baseUrl?: string, apiKey?: string, model?: string, extraBody?: string) => {
+    const b = (baseUrl || '').trim();
+    const k = (apiKey || '').trim();
+    const m = (model || '').trim();
+    if (b && k && m) out.push({ baseUrl: b, apiKey: k, model: m, extraBody });
+  };
+  add(env.AI_BASE_URL, env.AI_API_KEY, env.AI_MODEL, env.AI_EXTRA_BODY);
+  add(env.AI_FALLBACK_BASE_URL, env.AI_FALLBACK_API_KEY, env.AI_FALLBACK_MODEL);
+  return out;
+}
+
+/** Builds an OpenAI-compatible chat body. Aliyun / Ark default to a slow thinking pass; turn it off for reports. */
+function aiRequestBody(p: AiProvider, system: string, payload: unknown): Record<string, unknown> {
+  const host = p.baseUrl.toLowerCase();
+  const auto: Record<string, unknown> = host.includes('aliyuncs.com')
+    ? { enable_thinking: false }
+    : host.includes('volces.com')
+      ? { thinking: { type: 'disabled' } }
+      : {};
+  let extra: Record<string, unknown> = auto;
+  if (p.extraBody && p.extraBody.trim()) {
+    try {
+      const parsed = JSON.parse(p.extraBody) as unknown;
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+        extra = { ...auto, ...(parsed as Record<string, unknown>) };
+      }
+    } catch {
+      /* ignore malformed AI_EXTRA_BODY */
+    }
+  }
+  return {
+    ...extra,
+    model: p.model,
+    temperature: 0.6,
+    messages: [
+      { role: 'system', content: system },
+      { role: 'user', content: JSON.stringify(payload) },
+    ],
+  };
+}
+
+async function callAi(env: Env, p: AiProvider, system: string, payload: unknown): Promise<string> {
+  const rawTimeout = Number(env.AI_TIMEOUT_MS);
+  const timeoutMs = Number.isFinite(rawTimeout) && rawTimeout >= 1000 ? rawTimeout : 25000;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(`${p.baseUrl.replace(/\/+$/, '')}/chat/completions`, {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        authorization: `Bearer ${p.apiKey}`,
+      },
+      body: JSON.stringify(aiRequestBody(p, system, payload)),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) throw new Error(`ai_http_${res.status}`);
+    const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
+    const content = data?.choices?.[0]?.message?.content ?? '';
+    if (!content.trim()) throw new Error('ai_empty');
+    return content;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/**
+ * Tries each configured provider in order; normalizes the first usable answer.
+ * Falls back to the deterministic report when none work, so a paid report is never blocked.
+ */
+async function generateWithAi<T>(
+  env: Env,
+  system: string,
+  payload: unknown,
+  normalize: (content: string) => T,
+  fallback: T
+): Promise<{ value: T; model: string }> {
+  for (const p of aiProviders(env)) {
+    try {
+      const content = await callAi(env, p, system, payload);
+      return { value: normalize(content), model: p.model };
+    } catch {
+      /* try the next provider */
+    }
+  }
+  return { value: fallback, model: 'rules-v1' };
+}
+
 /**
  * Writes the narrative for the paid report. Uses an OpenAI-compatible chat model when
  * AI_BASE_URL / AI_API_KEY / AI_MODEL are set; otherwise (or on any failure) falls back
@@ -215,61 +313,44 @@ export async function generateReport(
   lang: SiteLang = 'en'
 ): Promise<{ report: Report; model: string }> {
   const fallback = buildFallbackReport(scores, ranked, lang);
-  if (!env.AI_BASE_URL || !env.AI_API_KEY || !env.AI_MODEL) {
-    return { report: fallback, model: 'rules-v1' };
-  }
+  if (!aiProviders(env).length) return { report: fallback, model: 'rules-v1' };
 
-  try {
-    const payload = {
-      bigFive: scores.bigfive,
-      interests: scores.riasec,
-      interestLabels: getLocalizedJobs(lang).riasecLabels,
-      topRoles: ranked.slice(0, 3).map((r) => ({
-        title: r.title,
-        fit: r.fit,
-        interestFit: r.riasecFit,
-        traitFit: r.traitFit,
-        work: r.work,
-        watchOut: r.watchOut,
-        typicalTraits: r.bigfive,
-      })),
-    };
+  const payload = {
+    bigFive: scores.bigfive,
+    interests: scores.riasec,
+    interestLabels: getLocalizedJobs(lang).riasecLabels,
+    topRoles: ranked.slice(0, 3).map((r) => ({
+      title: r.title,
+      fit: r.fit,
+      interestFit: r.riasecFit,
+      traitFit: r.traitFit,
+      work: r.work,
+      watchOut: r.watchOut,
+      typicalTraits: r.bigfive,
+    })),
+  };
 
-    const languageRule =
-      lang === 'en'
-        ? 'Write in plain English, second person ("you").'
-        : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, plain everyday language. Keep JSON keys in English. Keep role titles as given.`;
-    const system = [
-      `You write a concise, honest career-fit report. ${languageRule}`,
-      'Use ONLY the data supplied. Never invent scores, statistics or test results.',
-      'Do not give medical or psychological diagnoses. Be practical and specific.',
-      'Return ONLY valid JSON with this exact shape:',
-      '{"headline":string,"summary":string,"roles":[{"title":string,"fit":number,"why":string,"strengths":string[3],"gaps":string[2],"plan":[{"month":1,"focus":string},{"month":2,"focus":string},{"month":3,"focus":string}]}]}',
-      'roles must list the 3 topRoles in the same order and keep each fit value unchanged.',
-    ].join(' ');
+  const languageRule =
+    lang === 'en'
+      ? 'Write in plain English, second person ("you").'
+      : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, plain everyday language. Keep JSON keys in English. Keep role titles as given.`;
+  const system = [
+    `You write a concise, honest career-fit report. ${languageRule}`,
+    'Use ONLY the data supplied. Never invent scores, statistics or test results.',
+    'Do not give medical or psychological diagnoses. Be practical and specific.',
+    'Return ONLY valid JSON with this exact shape:',
+    '{"headline":string,"summary":string,"roles":[{"title":string,"fit":number,"why":string,"strengths":string[3],"gaps":string[2],"plan":[{"month":1,"focus":string},{"month":2,"focus":string},{"month":3,"focus":string}]}]}',
+    'roles must list the 3 topRoles in the same order and keep each fit value unchanged.',
+  ].join(' ');
 
-    const res = await fetch(`${env.AI_BASE_URL.replace(/\/+$/, '')}/chat/completions`, {
-      method: 'POST',
-      headers: {
-        'content-type': 'application/json',
-        authorization: `Bearer ${env.AI_API_KEY}`,
-      },
-      body: JSON.stringify({
-        model: env.AI_MODEL,
-        temperature: 0.6,
-        messages: [
-          { role: 'system', content: system },
-          { role: 'user', content: JSON.stringify(payload) },
-        ],
-      }),
-    });
-    if (!res.ok) throw new Error(`ai_http_${res.status}`);
-    const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
-    const content = data?.choices?.[0]?.message?.content ?? '';
-    return { report: normalizeReport(extractJson(content), fallback), model: env.AI_MODEL };
-  } catch {
-    return { report: fallback, model: 'rules-v1' };
-  }
+  const { value: report, model } = await generateWithAi(
+    env,
+    system,
+    payload,
+    (content) => normalizeReport(extractJson(content), fallback),
+    fallback
+  );
+  return { report, model };
 }
 
 function textList(v: unknown, max: number): string[] | undefined {
@@ -313,63 +394,46 @@ export async function generateGenericReport(
   lang: SiteLang = 'en'
 ): Promise<{ report: GenericReport; model: string }> {
   const fallback = buildGenericReport(test, scores, lang);
-  if (!env.AI_BASE_URL || !env.AI_API_KEY || !env.AI_MODEL) {
-    return { report: fallback, model: 'rules-v1' };
-  }
+  if (!aiProviders(env).length) return { report: fallback, model: 'rules-v1' };
 
-  try {
-    const resolved = resolveResult(test, scores);
-    const dims = (test.dimensions ?? []).map((d) => ({
-      name: d.name,
-      score: scores.dims[d.key] ?? 50,
-    }));
-    const payload = {
-      test: test.title,
-      result: resolved.profile.name,
-      code: resolved.code,
-      resultSummary: resolved.profile.summary,
-      resultStrengths: resolved.profile.strengths ?? [],
-      resultGrowth: resolved.profile.growth ?? [],
-      resultWork: resolved.profile.work ?? '',
-      resultRelationships: resolved.profile.relationships ?? '',
-      dimensions: dims,
-      disclaimerRequired: test.disclaimer ?? '',
-    };
+  const resolved = resolveResult(test, scores);
+  const dims = (test.dimensions ?? []).map((d) => ({
+    name: d.name,
+    score: scores.dims[d.key] ?? 50,
+  }));
+  const payload = {
+    test: test.title,
+    result: resolved.profile.name,
+    code: resolved.code,
+    resultSummary: resolved.profile.summary,
+    resultStrengths: resolved.profile.strengths ?? [],
+    resultGrowth: resolved.profile.growth ?? [],
+    resultWork: resolved.profile.work ?? '',
+    resultRelationships: resolved.profile.relationships ?? '',
+    dimensions: dims,
+    disclaimerRequired: test.disclaimer ?? '',
+  };
 
-    const languageRule =
-      lang === 'en'
-        ? 'Write in plain English, second person ("you").'
-        : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, warm but direct everyday language. Keep JSON keys in English and keep disclaimerRequired as given.`;
-    const system = [
-      `You write a concise, honest, warm but direct self-reflection report. ${languageRule}`,
-      'Use ONLY the data supplied. Never invent scores, statistics or test results.',
-      'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',
-      'Return ONLY valid JSON with this exact shape:',
-      '{"headline":string,"summary":string,"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
-      'Write 4 to 6 blocks covering: what this result means in plain words, strengths, where to grow, work/study or daily life, relationships (if relevant), and 2-4 practical next steps.',
-      'Each block needs a title plus paragraphs, bullets, or both. Keep every block under 80 words.',
-    ].join(' ');
+  const languageRule =
+    lang === 'en'
+      ? 'Write in plain English, second person ("you").'
+      : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, warm but direct everyday language. Keep JSON keys in English and keep disclaimerRequired as given.`;
+  const system = [
+    `You write a concise, honest, warm but direct self-reflection report. ${languageRule}`,
+    'Use ONLY the data supplied. Never invent scores, statistics or test results.',
+    'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',
+    'Return ONLY valid JSON with this exact shape:',
+    '{"headline":string,"summary":string,"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
+    'Write 4 to 6 blocks covering: what this result means in plain words, strengths, where to grow, work/study or daily life, relationships (if relevant), and 2-4 practical next steps.',
+    'Each block needs a title plus paragraphs, bullets, or both. Keep every block under 80 words.',
+  ].join(' ');
 
-    const res = await fetch(`${env.AI_BASE_URL.replace(/\/+$/, '')}/chat/completions`, {
-      method: 'POST',
-      headers: {
-        'content-type': 'application/json',
-        authorization: `Bearer ${env.AI_API_KEY}`,
-      },
-      body: JSON.stringify({
-        model: env.AI_MODEL,
-        temperature: 0.6,
-        messages: [
-          { role: 'system', content: system },
-          { role: 'user', content: JSON.stringify(payload) },
-        ],
-      }),
-    });
-    if (!res.ok) throw new Error(`ai_http_${res.status}`);
-    const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
-    const content = data?.choices?.[0]?.message?.content ?? '';
-    return { report: normalizeGenericReport(extractJson(content), fallback), model: env.AI_MODEL };
-  } catch {
-    return { report: fallback, model: 'rules-v1' };
-  }
+  const { value: report, model } = await generateWithAi(
+    env,
+    system,
+    payload,
+    (content) => normalizeGenericReport(extractJson(content), fallback),
+    fallback
+  );
+  return { report, model };
 }

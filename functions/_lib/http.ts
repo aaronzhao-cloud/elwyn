@@ -22,6 +22,14 @@ export interface Env {
   AI_BASE_URL?: string;
   AI_API_KEY?: string;
   AI_MODEL?: string;
+  /** Optional JSON merged into the primary AI request body (e.g. {"enable_thinking":false}). */
+  AI_EXTRA_BODY?: string;
+  /** Abort an AI request after this many ms (default 25000). */
+  AI_TIMEOUT_MS?: string;
+  /** Optional backup provider; used when the primary fails or returns unusable JSON. */
+  AI_FALLBACK_BASE_URL?: string;
+  AI_FALLBACK_API_KEY?: string;
+  AI_FALLBACK_MODEL?: string;
   /** Resend API key used to email the PDF report (see secrets/凭据.md). */
   RESEND_API_KEY?: string;
   /** Sender shown in the email, e.g. "Elwyn <reports@elwyn.app>". Defaults to reports@elwyn.app. */
