@@ -4,14 +4,19 @@ import { ANALYTICS } from 'astrowind:config';
 const configId = ANALYTICS?.vendors?.googleAnalytics?.id ? String(ANALYTICS.vendors.googleAnalytics.id) : '';
 const id = ((import.meta.env.PUBLIC_GA_ID as string | undefined) || configId || '').trim();
 // NOTE: the Partytown integration is disabled (hasExternalScripts = false in astro.config.ts).
-// Never tag analytics scripts as text/partytown here: browsers skip unknown script types and
-// Google Tag would never load (window.gtag stays undefined, every track() call was a no-op).
-const scriptType = undefined;
+// v54 Cookie 同意（百站中台统一组件 /cookie-consent.js）：默认全部拒绝；
+// gtag.js 不在这里直出，只有 analytics 同意后由 /cookie-consent.js 动态注入并按 __AV_GA4__ / __AV_GA_GROUP__ 做 config。
 ---
 
-{id && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${id}`} type={scriptType} />}
+<script is:inline>
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+  });
+</script>
 
-<script is:inline id="ga-init" data-id={id} type={id ? scriptType : undefined}>
+<script is:inline id="ga-init" data-id={id}>
   (function () {
     // GA4 content_group from the path, ignoring the /xx language prefix.
     window.__elPageType = function (path) {
@@ -34,10 +39,11 @@ const scriptType = undefined;
       function () {
         window.dataLayer.push(arguments);
       };
-    window.gtag('js', new Date());
     if (document.getElementById('ga-init').dataset.id) {
       var d = document.getElementById('ga-init').dataset.id;
-      window.gtag('config', d, { content_group: type });
+      // 交给 /cookie-consent.js：analytics 同意后才加载 gtag.js 并 gtag('config', d, { content_group })
+      window.__AV_GA4__ = d;
+      window.__AV_GA_GROUP__ = type;
       window.gtag('set', 'user_properties', { site_language: document.documentElement.lang || 'en' });
     }
     // View Transitions: keep content_group in sync for the next automatically tracked page_view.
@@ -46,6 +52,7 @@ const scriptType = undefined;
         var next = window.__elPageType(location.pathname);
         if (next !== type) {
           type = next;
+          if (window.__AV_GA4__) window.__AV_GA_GROUP__ = next;
           window.gtag('set', { content_group: next });
         }
       } catch {
@@ -54,6 +61,8 @@ const scriptType = undefined;
     });
   })();
 </script>
+
+<script is:inline src="/cookie-consent.js?v=4" defer></script>
 
 <script is:inline id="ga-errors">
   (function () {

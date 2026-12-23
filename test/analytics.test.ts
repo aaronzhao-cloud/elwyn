@@ -13,10 +13,19 @@ test('analytics: GA4 measurement ID is configured in config.yaml', () => {
   assert.match(m![1].trim(), /^G-[A-Z0-9]{6,}$/, 'GA4 ID should look like G-XXXXXXX');
 });
 
-test('analytics: Analytics.astro prefers PUBLIC_GA_ID env and falls back to config', () => {
+test('analytics: Analytics.astro prefers PUBLIC_GA_ID env and falls back to config (consent-gated v54)', () => {
   const src = read('src/components/common/Analytics.astro');
   assert.match(src, /import\.meta\.env\.PUBLIC_GA_ID/);
-  assert.match(src, /googletagmanager\.com\/gtag\/js\?id=/);
+  // v54: 不直出 gtag.js；默认 denied，同意后由 /cookie-consent.js 动态加载并 config(content_group)
+  assert.doesNotMatch(src, /<script[^>]+src=[^>]*googletagmanager\.com\/gtag\/js/);
+  assert.match(src, /gtag\('consent',\s*'default'/);
+  assert.match(src, /analytics_storage:\s*'denied'/);
+  assert.ok(src.includes('window.__AV_GA4__ = d'));
+  assert.ok(src.includes('window.__AV_GA_GROUP__ = type'));
+  assert.match(src, /\/cookie-consent\.js\?v=\d+/);
+  const consent = read('public/cookie-consent.js');
+  assert.match(consent, /googletagmanager\.com\/gtag\/js\?id=/);
+  assert.ok(consent.includes('content_group: group'));
   // Partytown runtime is off: tagging scripts text/partytown would stop Google Tag from ever loading.
   assert.doesNotMatch(src, /['"]text\/partytown['"]/);
 });
@@ -91,7 +100,9 @@ test('analytics: link clicks, CTA clicks and language switches are tracked globa
 
 test('analytics: GA4 content_group is derived from the path (language prefix ignored)', () => {
   const ga = read('src/components/common/Analytics.astro');
-  assert.match(ga, /content_group:\s*type/);
+  // v54: 初始分组经 __AV_GA_GROUP__ 交给 /cookie-consent.js 做 config；Spa 切换走 gtag('set', { content_group: next })
+  assert.match(ga, /__AV_GA_GROUP__\s*=\s*type/);
+  assert.match(ga, /content_group:\s*next/);
   for (const frag of [
     "return 'home'",
     "return 'tests'",
