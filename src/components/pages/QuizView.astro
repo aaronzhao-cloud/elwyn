@@ -1,5 +1,6 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
 import QuizRunner from '~/components/QuizRunner.astro';
 import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
 import TestIcon from '~/components/common/TestIcon.astro';
@@ -28,9 +29,40 @@ const metadata = {
   description: test.metaDescription,
   robots: { index: true, follow: true },
 };
+
+// 2026-12-24 GEO：quiz 页之前没有任何 JSON-LD，补 BreadcrumbList + WebApplication（与 tests 页一致的值，url 指向本页）
+const schema: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: m.nav.home, item: `https://elwyn.app${p('/')}` },
+      { '@type': 'ListItem', position: 2, name: m.tests.h1, item: `https://elwyn.app${p('/tests/')}` },
+      { '@type': 'ListItem', position: 3, name: test.navTitle || test.title, item: `https://elwyn.app${p(`/quiz/${test.slug}/`)}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: `Elwyn ${test.title}`,
+    applicationCategory: 'LifestyleApplication',
+    operatingSystem: 'Web',
+    inLanguage: lang,
+    url: `https://elwyn.app${p(`/quiz/${test.slug}/`)}`,
+    description: test.metaDescription,
+    brand: { '@type': 'Brand', name: 'Elwyn' },
+    publisher: { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app/' },
+    isPartOf: { '@type': 'WebSite', name: 'Elwyn', url: `https://elwyn.app${p('/')}` },
+    offers: [
+      { '@type': 'Offer', name: m.testDetail.free, price: '0', priceCurrency: 'USD' },
+      { '@type': 'Offer', name: m.testDetail.fullReport, price: test.priceUsd.toFixed(2), priceCurrency: 'USD' },
+    ],
+  },
+];
 ---
 
 <PageLayout metadata={metadata} language={lang} path={`/quiz/${slug}/`} alternates>
+  <StructuredData slot="head" schema={schema} />
   <div class="relative isolate overflow-hidden">
     <AmbientBlobs />
     <section class="mx-auto max-w-3xl px-4 py-10 md:py-16">

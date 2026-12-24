@@ -1,0 +1,16 @@
+---
+// 2026-12-24：GSC 报 /xx/quiz/ 404（如 /el/quiz/）。/xx/ 只有 /xx/tests/ 列表页，没有 quiz 列表页；
+// 这里给每个语种的 /xx/quiz/ 加一个跳转页，送到对应的 /xx/tests/，消除 404。
+import { LOCALES, localePath, type Locale } from '~/i18n/config';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+return Astro.redirect(localePath(lang, '/tests/'), 308);
+---
