@@ -16,6 +16,7 @@ export interface Props {
 const { lang = 'en' } = Astro.props;
 const m = getMessages(lang);
 const p = (path: string) => localePath(lang, path);
+const basePath = lang === 'en' ? '' : `/${lang}`;
 const tests = TESTS.map((t) => getLocalizedTest(t.slug, lang) ?? t);
 const bySlug = new Map(tests.map((t) => [t.slug, t]));
 
@@ -35,15 +36,39 @@ const secureProfile = attachment?.profiles?.secure;
 const jobs = getLocalizedJobs(lang);
 const roleTitle = (id: string) => jobs.roles.find((r) => r.id === id)?.title ?? id;
 const topRoles = [
-  { id: 'ux-designer', match: 90, bar: '#6161FF' },
-  { id: 'teacher', match: 82, bar: '#00CA72' },
-  { id: 'graphic-designer', match: 74, bar: '#FFA600' },
+  { id: 'ux-designer', match: 90, bar: '#8B8BFF' },
+  { id: 'teacher', match: 82, bar: '#34D399' },
+  { id: 'graphic-designer', match: 74, bar: '#FBBF24' },
 ].map((r) => ({ ...r, title: roleTitle(r.id) }));
 
 const featureIcons = ['tabler:eye', 'tabler:message-circle', 'tabler:receipt', 'tabler:shield-check'];
-const featureTiles = ['bg-tint-purple', 'bg-tint-yellow', 'bg-tint-green', 'bg-tint-pink'];
-const featureDots = ['bg-[#6161FF]', 'bg-[#FFA600]', 'bg-[#00A25B]', 'bg-[#E0219B]'];
-const stepBars = ['bg-[#6161FF]', 'bg-[#FF3D7F]', 'bg-[#FFA600]', 'bg-[#00CA72]'];
+const stepAccents = ['#A78BFA', '#F472B6', '#FBBF24', '#34D399'];
+
+// Real localized profiles shown in the interactive "see a real result" explorer.
+// No fabricated testimonials — every name, tagline and strength comes from the test data.
+const EXPLORER: Array<{ slug: string; keys?: string[] }> = [
+  { slug: 'type-16', keys: ['INFJ', 'INFP', 'INTJ', 'ENFP', 'ISTJ', 'ENTP'] },
+  { slug: 'attachment-style' },
+  { slug: 'love-languages' },
+  { slug: 'communication-style' },
+];
+const explorerData = EXPLORER.map(({ slug, keys }) => {
+  const t = bySlug.get(slug);
+  const all = t?.profiles ?? {};
+  const useKeys = (keys ?? Object.keys(all)).filter((k) => all[k]);
+  return {
+    slug,
+    navTitle: t?.navTitle ?? slug,
+    resultLabel: t?.resultLabel ?? '',
+    profiles: useKeys.map((k) => ({
+      key: k,
+      name: all[k].name,
+      tagline: all[k].tagline,
+      summary: all[k].summary,
+      strengths: (all[k].strengths ?? []).slice(0, 3),
+    })),
+  };
+});
 
 const stripHtml = (html = '') =>
   html
@@ -93,86 +118,110 @@ const homeSchema = [
 <PageLayout metadata={metadata} language={lang} path="/" alternates>
   <StructuredData slot="head" schema={homeSchema} />
 
-  <!-- Hero: left-aligned headline + pill test chips + CTA, stacked result preview cards on the right -->
-  <section class="relative overflow-hidden bg-page" data-track-section="hero">
+  <!-- ============ HERO: dark aurora stage + live result cards ============ -->
+  <section class="elwyn-hero relative isolate overflow-hidden" data-track-section="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow glow-a" aria-hidden="true"></div>
+    <div class="hero-glow glow-b" aria-hidden="true"></div>
+    <div class="hero-glow glow-c" aria-hidden="true"></div>
+    <div class="hero-noise" aria-hidden="true"></div>
+
     <div
-      class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-8 sm:px-6 md:pb-24 md:pt-14 lg:grid-cols-[1.05fr_0.95fr]"
+      class="relative mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-10 sm:px-6 md:pb-24 md:pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8"
     >
       <div class="max-w-2xl">
-        <h1
-          class="font-heading text-4xl font-bold leading-[1.08] tracking-tight text-heading sm:text-5xl lg:text-[56px]"
-        >
+        <span class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          {m.home.heroTagline}
+        </span>
+
+        <h1 class="mt-6 font-heading text-[40px] font-bold leading-[1.04] tracking-[-0.03em] text-white sm:text-6xl lg:text-[68px]">
           {m.home.heroTitleA}
-          <span class="block text-primary">{m.home.heroTitleB}</span>
+          <span class="hero-gradient-text block">{m.home.heroTitleB}</span>
         </h1>
-        <p class="mt-5 text-lg leading-relaxed text-muted md:text-xl">{m.home.heroSubtitle}</p>
 
-        <div class="mt-7 flex flex-wrap gap-2">
-          {
-            tests.map((t, i) => (
-              <a
-                href={p(`/tests/${t.slug}/`)}
-                class:list={[
-                  'inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-medium transition',
-                  i === 0
-                    ? 'border-primary/30 bg-tint-purple text-primary'
-                    : 'border-line bg-page text-default hover:border-primary/40 hover:text-primary',
-                ]}
-              >
-                {i === 0 && <span class="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />}
-                {t.navTitle}
-              </a>
-            ))
-          }
-        </div>
+        <p class="mt-6 max-w-xl text-base leading-relaxed text-white/70 md:text-lg">{m.home.heroSubtitle}</p>
 
-        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a
+            href={p('/quiz/type-16/')}
+            class="hero-cta-primary group inline-flex items-center justify-center rounded-full px-7 py-4 text-base font-bold text-[#15123A] transition duration-200"
+          >
+            {m.common.startFree}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5 transition-transform duration-200 group-hover:translate-x-0.5" />
+          </a>
           <a
             href={p('/tests/')}
-            class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 text-base font-semibold text-white transition hover:bg-secondary"
+            class="hero-cta-ghost inline-flex items-center justify-center rounded-full px-7 py-4 text-base font-semibold text-white transition duration-200"
           >
             {m.home.browseAll}
-            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
-          </a>
-          <a
-            href={p('/quiz/career-fit/')}
-            class="inline-flex items-center justify-center rounded-full border border-primary/40 bg-page px-7 py-3.5 text-base font-semibold text-primary transition hover:border-primary hover:bg-tint-purple"
-          >
-            {m.home.careerFit}
           </a>
         </div>
 
-        <p class="mt-5 flex items-start gap-2 text-sm leading-relaxed text-muted">
-          <Icon name="tabler:shield-check" class="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+        <p class="mt-6 flex items-start gap-2 text-sm leading-relaxed text-white/55">
+          <Icon name="tabler:shield-check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
           <span>
-            <strong class="font-semibold text-heading">{m.home.noteTitle}</strong>
+            <strong class="font-semibold text-white/85">{m.home.noteTitle}</strong>
             {' '}
             {m.home.noteDesc}
           </span>
         </p>
       </div>
 
-      <!-- Preview collage (desktop) / single card (mobile) -->
-      <div class="relative mx-auto w-full max-w-[300px] md:h-[470px] md:max-w-[540px] lg:max-w-none" aria-hidden="true">
-        <!-- Career fit card (back left) -->
-        <div
-          class="absolute left-0 top-6 hidden w-[200px] -rotate-3 rounded-2xl border border-line bg-page p-4 shadow-[0_24px_50px_-24px_rgba(24,27,52,0.35)] md:block"
-        >
+      <!-- Live result composition (decorative) -->
+      <div class="hero-stage relative mx-auto w-full max-w-[340px] sm:max-w-[440px] lg:max-w-[540px]" aria-hidden="true">
+        <div class="stage-ring ring-one"></div>
+        <div class="stage-ring ring-two"></div>
+
+        <!-- Main 16-type card -->
+        <div class="stage-card card-main">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <TestIcon slug="type-16" size="sm" />
+              <span class="text-sm font-semibold text-white/85">{type16?.navTitle}</span>
+            </div>
+            <span class="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-white/60">{type16?.resultLabel}</span>
+          </div>
+          <div class="mt-5 flex items-end gap-3">
+            <p class="font-heading text-6xl font-bold leading-none tracking-tight text-white">INFJ</p>
+            <span class="mb-1.5 inline-flex items-center gap-1 rounded-full bg-emerald-400/15 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+              {m.testDetail.free}
+            </span>
+          </div>
+          <p class="mt-2 text-base font-semibold text-[#B9B4FF]">{type16Profile?.name}</p>
+          <p class="mt-2 text-sm leading-relaxed text-white/60">{type16Profile?.tagline}</p>
+          <div class="mt-5 space-y-2.5">
+            {
+              ['I', 'N', 'F', 'J'].map((letter, i) => (
+                <div class="flex items-center gap-3">
+                  <span class="w-4 text-xs font-bold text-white/50">{letter}</span>
+                  <div class="h-1.5 flex-1 overflow-hidden rounded-full bg-white/10">
+                    <div class="pref-bar h-full rounded-full" style={`width:${[78, 71, 66, 63][i]}%;background:linear-gradient(90deg,#8B8BFF,#F0ABFC);animation-delay:${i * 0.12}s`} />
+                  </div>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+
+        <!-- Career fit card (floating back-left) -->
+        <div class="stage-card card-career">
           <div class="flex items-center gap-2.5">
             <TestIcon slug="career-fit" size="sm" />
-            <span class="text-sm font-semibold text-heading">{bySlug.get('career-fit')?.navTitle}</span>
+            <span class="text-sm font-semibold text-white/85">{bySlug.get('career-fit')?.navTitle}</span>
           </div>
-          <p class="mt-4 text-xs font-medium text-muted">{bySlug.get('career-fit')?.resultLabel}</p>
-          <p class="text-4xl font-bold tracking-tight text-primary">90%</p>
+          <p class="mt-3 text-xs font-medium text-white/50">{bySlug.get('career-fit')?.resultLabel}</p>
+          <p class="font-heading text-4xl font-bold tracking-tight text-[#A5B4FC]">90%</p>
           <ul class="mt-3 space-y-2.5">
             {
               topRoles.map((r) => (
                 <li>
-                  <div class="flex items-center justify-between gap-2 text-xs font-medium text-default">
+                  <div class="flex items-center justify-between gap-2 text-[11px] font-medium text-white/75">
                     <span class="truncate">{r.title}</span>
                     <span class="shrink-0 tabular-nums">{r.match}%</span>
                   </div>
-                  <div class="mt-1 h-1.5 overflow-hidden rounded-full bg-surface">
+                  <div class="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
                     <div class="h-1.5 rounded-full" style={`width:${r.match}%;background:${r.bar}`} />
                   </div>
                 </li>
@@ -181,83 +230,131 @@ const homeSchema = [
           </ul>
         </div>
 
-        <!-- Attachment style card (back right) -->
-        <div
-          class="absolute right-0 top-10 hidden w-[200px] rotate-3 rounded-2xl border border-line bg-page p-4 shadow-[0_24px_50px_-24px_rgba(24,27,52,0.35)] md:block"
-        >
+        <!-- Attachment card (floating back-right) -->
+        <div class="stage-card card-attach">
           <div class="flex items-center gap-2.5">
             <TestIcon slug="attachment-style" size="sm" />
-            <span class="text-sm font-semibold text-heading">{attachment?.navTitle}</span>
+            <span class="text-sm font-semibold text-white/85">{attachment?.navTitle}</span>
           </div>
-          <p class="mt-4 text-2xl font-bold tracking-tight text-[#FF3D7F]">{secureProfile?.name}</p>
-          <p class="mt-1.5 text-xs leading-relaxed text-muted">{secureProfile?.tagline}</p>
-          <div class="mt-4 flex gap-1.5">
-            <span class="h-2 w-8 rounded-full bg-[#FF3D7F]"></span>
-            <span class="h-2 w-4 rounded-full bg-[#FFCB00]"></span>
-            <span class="h-2 w-2 rounded-full bg-[#00CA72]"></span>
+          <p class="mt-3 text-2xl font-bold tracking-tight text-[#FDA4AF]">{secureProfile?.name}</p>
+          <p class="mt-1.5 text-xs leading-relaxed text-white/55">{secureProfile?.tagline}</p>
+          <div class="mt-4 flex items-center gap-1.5">
+            <span class="h-2 w-9 rounded-full bg-[#FB7185]"></span>
+            <span class="h-2 w-5 rounded-full bg-[#FBBF24]"></span>
+            <span class="h-2 w-2 rounded-full bg-[#34D399]"></span>
           </div>
         </div>
+      </div>
+    </div>
 
-        <!-- 16 types card (front) -->
-        <div
-          class="relative mx-auto w-full max-w-[300px] rounded-2xl border border-line bg-page p-6 shadow-[0_28px_60px_-24px_rgba(24,27,52,0.45)] md:absolute md:left-1/2 md:top-[190px] md:w-[260px] md:-translate-x-1/2"
-        >
-          <div class="flex items-center gap-2.5">
-            <TestIcon slug="type-16" />
-            <div class="min-w-0">
-              <p class="truncate text-xs font-medium text-muted">{type16?.resultLabel}</p>
-              <p class="truncate text-sm font-semibold text-heading">{type16?.navTitle}</p>
-            </div>
-          </div>
-          <p class="mt-5 text-5xl font-bold tracking-tight text-heading">INFJ</p>
-          <p class="mt-1 text-base font-semibold text-primary">{type16Profile?.name}</p>
-          <p class="mt-1.5 text-xs leading-relaxed text-muted">{type16Profile?.tagline}</p>
-        </div>
+    <!-- Test ticker: real localized test names -->
+    <div class="hero-ticker relative border-t border-white/10 py-4">
+      <div class="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 sm:flex-wrap sm:justify-center sm:px-6">
+        {
+          tests.map((t) => (
+            <a
+              href={p(`/quiz/${t.slug}/`)}
+              class="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2 text-[13px] font-medium text-white/70 transition hover:border-white/25 hover:bg-white/10 hover:text-white"
+            >
+              <TestIcon slug={t.slug} size="sm" class="!h-6 !w-6 !rounded-lg" />
+              {t.navTitle}
+            </a>
+          ))
+        }
       </div>
     </div>
   </section>
 
-  <!-- Tests grid -->
-  <section id="tests" class="bg-page" data-track-section="tests">
-    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="mx-auto mb-10 max-w-2xl text-center">
-        <h2 class="font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
+  <!-- ============ TESTS: filterable, colourful catalogue ============ -->
+  <section id="tests" class="relative overflow-hidden bg-page" data-track-section="tests">
+    <div class="mx-auto max-w-7xl px-4 pb-16 pt-16 sm:px-6 md:pb-24 md:pt-24">
+      <div class="mx-auto mb-8 max-w-2xl text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">{m.home.testsEyebrow}</p>
+        <h2 class="mt-3 font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
           {m.home.testsHeading}
         </h2>
         <p class="mt-3 text-lg text-muted">{m.home.testsIntro}</p>
       </div>
-      <div class="rounded-[32px] bg-surface p-3 sm:p-6 md:p-8">
-        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {tests.map((t) => <TestCard test={t} lang={lang} />)}
+
+      <div class="mb-9 flex flex-wrap items-center justify-center gap-2" role="tablist" aria-label={m.home.testsHeading}>
+        <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">
+          {m.common.allTests}
+        </button>
+        {
+          tests.map((t) => (
+            <button type="button" class="filter-chip" data-filter={t.slug} aria-pressed="false">
+              {t.navTitle}
+            </button>
+          ))
+        }
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-test-grid>
+        {tests.map((t) => <TestCard test={t} lang={lang} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULT EXPLORER: click through real profiles ============ -->
+  <section class="relative bg-page" data-track-section="result-explorer">
+    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="explorer-shell relative overflow-hidden rounded-[36px] px-5 py-12 sm:px-8 md:px-12 md:py-16">
+        <div class="explorer-glow" aria-hidden="true"></div>
+        <div class="explorer-grid" aria-hidden="true"></div>
+
+        <div class="relative mx-auto max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4B5FD]">{m.home.whyTagline}</p>
+          <h2 class="mt-3 font-heading text-3xl font-bold tracking-tight text-white md:text-[42px] md:leading-tight">
+            {m.home.whyTitle}
+          </h2>
+          <p class="mt-3 text-base text-white/65 md:text-lg">{m.home.whySubtitle}</p>
+        </div>
+
+        <div class="explorer" data-explorer data-locale-base={basePath} data-start-label={m.common.startFree} data-free-label={m.testDetail.free}>
+          <div class="mt-9 flex flex-wrap justify-center gap-2" data-explorer-tabs></div>
+
+          <div class="mt-8 grid gap-4 lg:grid-cols-[280px_1fr]">
+            <div class="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0" data-explorer-options></div>
+            <div class="explorer-detail" data-explorer-detail aria-live="polite"></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Why Elwyn -->
+  <!-- ============ WHY: bento ============ -->
   <section id="what-you-get" class="bg-page" data-track-section="what-you-get">
     <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="mx-auto mb-10 max-w-3xl text-center">
-        <p class="text-sm font-semibold uppercase tracking-wide text-primary">{m.home.whyTagline}</p>
-        <h2 class="mt-2 font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
-          {m.home.whyTitle}
-        </h2>
-        <p class="mt-3 text-lg text-muted">{m.home.whySubtitle}</p>
-      </div>
-      <div class="grid gap-5 md:grid-cols-2">
+      <div class="bento">
         {
           m.home.features.map((f, i) => (
-            <div class:list={['rounded-3xl p-7 md:p-8', featureTiles[i] ?? 'bg-surface']}>
-              <span
-                class:list={[
-                  'inline-flex h-12 w-12 items-center justify-center rounded-2xl text-white',
-                  featureDots[i] ?? 'bg-primary',
-                ]}
-              >
-                <Icon name={featureIcons[i] ?? 'tabler:check'} class="h-6 w-6" />
-              </span>
-              <h3 class="mt-5 text-xl font-bold text-heading">{f.title}</h3>
-              <p class="mt-2 leading-relaxed text-muted">{f.description}</p>
+            <div class:list={['bento-card', i === 0 ? 'bento-lead' : '']}>
+              {i === 0 && (
+                <div class="bento-gauge mb-8" aria-hidden="true">
+                  <div class="gauge-ring">
+                    <span class="gauge-num">90%</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55">
+                      {bySlug.get('career-fit')?.resultLabel}
+                    </p>
+                    <p class="mt-1 truncate text-base font-bold text-white">{topRoles[0]?.title}</p>
+                    <div class="mt-2 flex gap-1.5">
+                      <span class="h-1.5 w-10 rounded-full bg-white/80"></span>
+                      <span class="h-1.5 w-6 rounded-full bg-white/40"></span>
+                      <span class="h-1.5 w-3 rounded-full bg-white/25"></span>
+                    </div>
+                  </div>
+                </div>
+              )}
+              <div class="flex items-start justify-between gap-4">
+                <span class:list={['bento-icon', i === 0 ? 'bento-icon-lead' : '']}>
+                  <Icon name={featureIcons[i] ?? 'tabler:check'} class="h-6 w-6" />
+                </span>
+                <span class:list={['bento-num', i === 0 ? 'text-white/35' : '']}>0{i + 1}</span>
+              </div>
+              <h3 class:list={['mt-6 text-xl font-bold md:text-2xl', i === 0 ? 'text-white' : 'text-heading']}>{f.title}</h3>
+              <p class:list={['mt-3 leading-relaxed', i === 0 ? 'max-w-xl text-white/75' : 'text-muted']}>{f.description}</p>
             </div>
           ))
         }
@@ -265,42 +362,35 @@ const homeSchema = [
     </div>
   </section>
 
-  <!-- How it works -->
+  <!-- ============ HOW IT WORKS: dark timeline band ============ -->
   <section id="how-it-works" class="bg-page" data-track-section="how-it-works">
     <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="rounded-[32px] bg-surface px-5 py-12 sm:px-8 md:px-12 md:py-16">
-        <div class="mx-auto mb-10 max-w-2xl text-center">
-          <p class="text-sm font-semibold uppercase tracking-wide text-primary">{m.home.stepsTagline}</p>
-          <h2 class="mt-2 font-heading text-3xl font-bold tracking-tight text-heading md:text-[40px] md:leading-tight">
+      <div class="steps-band relative overflow-hidden rounded-[36px] px-5 py-14 sm:px-8 md:px-12 md:py-20">
+        <div class="steps-glow" aria-hidden="true"></div>
+        <div class="relative mx-auto mb-12 max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4B5FD]">{m.home.stepsTagline}</p>
+          <h2 class="mt-3 font-heading text-3xl font-bold tracking-tight text-white md:text-[40px] md:leading-tight">
             {m.home.stepsTitle}
           </h2>
-          <p class="mt-3 text-lg text-muted">{m.home.stepsSubtitle}</p>
+          <p class="mt-3 text-base text-white/65 md:text-lg">{m.home.stepsSubtitle}</p>
         </div>
-        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+
+        <ol class="relative grid gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {
             m.home.steps.map((s, i) => (
-              <div class="flex flex-col overflow-hidden rounded-2xl border border-line bg-page">
-                <div class:list={['h-2', stepBars[i] ?? 'bg-primary']} />
-                <div class="flex flex-1 flex-col p-6">
-                  <span
-                    class:list={[
-                      'flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold text-white',
-                      stepBars[i] ?? 'bg-primary',
-                    ]}
-                  >
-                    {i + 1}
-                  </span>
-                  <h3 class="mt-4 text-lg font-bold leading-snug text-heading">{s.title}</h3>
-                  <p class="mt-2 text-sm leading-relaxed text-muted">{s.description}</p>
-                </div>
-              </div>
+              <li class="step-item relative">
+                <span class="step-dot" style={`--dot:${stepAccents[i] ?? '#A78BFA'}`}>{i + 1}</span>
+                <h3 class="mt-5 text-lg font-bold leading-snug text-white">{s.title}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-white/60">{s.description}</p>
+              </li>
             ))
           }
-        </div>
-        <div class="mt-10 text-center">
+        </ol>
+
+        <div class="relative mt-12 text-center">
           <a
             href={p('/tests/')}
-            class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 text-base font-semibold text-white transition hover:bg-secondary"
+            class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-bold text-[#15123A] transition hover:bg-[#EDEDFF]"
           >
             {m.home.stepsCta}
             <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
@@ -310,53 +400,63 @@ const homeSchema = [
     </div>
   </section>
 
-  <!-- FAQ -->
+  <!-- ============ FAQ: two-column ============ -->
   <section id="faq" class="bg-page" data-track-section="faq">
-    <div class="mx-auto max-w-4xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="mb-8 text-center">
-        <p class="text-sm font-semibold uppercase tracking-wide text-primary">{m.home.faqTagline}</p>
-        <h2 class="mt-2 font-heading text-3xl font-bold tracking-tight text-heading md:text-[40px] md:leading-tight">
-          {m.home.faqTitle}
-        </h2>
-      </div>
-      <div class="space-y-3">
-        {
-          m.home.faq.map((f, i) => (
-            <details name="home-faq" open={i === 0} class="group rounded-2xl border border-line bg-page px-5 md:px-6">
-              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 outline-offset-4 [&::-webkit-details-marker]:hidden">
-                <h3 class="text-base font-semibold text-heading md:text-lg">{f.q}</h3>
-                <Icon
-                  name="tabler:plus"
-                  class="h-5 w-5 shrink-0 text-primary transition-transform duration-200 group-open:rotate-45"
-                />
-              </summary>
-              <p class="pb-5 pr-8 leading-relaxed text-muted rtl:pr-0 rtl:pl-8" set:html={f.a} />
-            </details>
-          ))
-        }
+    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+        <div class="lg:sticky lg:top-24 lg:self-start">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">{m.home.faqTagline}</p>
+          <h2 class="mt-3 font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
+            {m.home.faqTitle}
+          </h2>
+          <a
+            href={p('/quiz/type-16/')}
+            class="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-white transition hover:bg-secondary"
+          >
+            {m.common.startFree}
+            <Icon name="tabler:arrow-right" class="h-4 w-4" />
+          </a>
+        </div>
+        <div class="space-y-3">
+          {
+            m.home.faq.map((f, i) => (
+              <details name="home-faq" open={i === 0} class="faq-item group rounded-2xl border border-line bg-page px-5 transition hover:border-primary/30 md:px-6">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 outline-offset-4 [&::-webkit-details-marker]:hidden">
+                  <h3 class="text-base font-semibold text-heading md:text-lg">{f.q}</h3>
+                  <span class="faq-plus flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-tint-purple text-primary transition-transform duration-200 group-open:rotate-45">
+                    <Icon name="tabler:plus" class="h-4 w-4" />
+                  </span>
+                </summary>
+                <p class="pb-5 pr-8 leading-relaxed text-muted rtl:pr-0 rtl:pl-8" set:html={f.a} />
+              </details>
+            ))
+          }
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA banner -->
+  <!-- ============ CTA banner ============ -->
   <section class="bg-page" data-track-section="cta">
     <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="overflow-hidden rounded-[32px] bg-primary px-6 py-14 text-center text-white md:px-12 md:py-20">
-        <h2 class="mx-auto max-w-2xl font-heading text-3xl font-bold tracking-tight md:text-[44px] md:leading-tight">
+      <div class="cta-banner relative overflow-hidden rounded-[36px] px-6 py-16 text-center text-white md:px-12 md:py-24">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <div class="cta-grid" aria-hidden="true"></div>
+        <h2 class="relative mx-auto max-w-2xl font-heading text-3xl font-bold tracking-tight md:text-[46px] md:leading-[1.08]">
           {m.home.ctaTitle}
         </h2>
-        <p class="mx-auto mt-4 max-w-xl text-lg text-white/85">{m.home.ctaSubtitle}</p>
-        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <p class="relative mx-auto mt-4 max-w-xl text-base text-white/75 md:text-lg">{m.home.ctaSubtitle}</p>
+        <div class="relative mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
             href={p('/tests/')}
-            class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-semibold text-primary transition hover:bg-tint-purple"
+            class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-bold text-[#15123A] transition hover:bg-[#EDEDFF]"
           >
             {m.home.ctaBrowse}
             <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
           </a>
           <a
             href="#how-it-works"
-            class="inline-flex items-center justify-center rounded-full border border-white/60 px-7 py-3.5 text-base font-semibold text-white transition hover:border-white hover:bg-white/10"
+            class="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-base font-semibold text-white transition hover:border-white hover:bg-white/10"
           >
             {m.home.ctaHow}
           </a>
@@ -365,3 +465,711 @@ const homeSchema = [
     </div>
   </section>
 </PageLayout>
+
+<script>
+  // Test catalogue filter (pure show/hide — no data leaves the page).
+  function initFilter() {
+    const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.filter-chip'));
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-test-grid] [data-test-item]'));
+    if (!chips.length || !cards.length) return;
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const want = chip.dataset.filter || 'all';
+        chips.forEach((c) => {
+          const on = c === chip;
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', String(on));
+        });
+        cards.forEach((card) => {
+          const href = card.querySelector('a[href*="/quiz/"]')?.getAttribute('href') || '';
+          card.classList.toggle('is-filtered-out', want !== 'all' && !href.includes(`/quiz/${want}/`));
+        });
+      });
+    });
+  }
+
+  // Interactive real-result explorer.
+  function initExplorer() {
+    const root = document.querySelector<HTMLElement>('[data-explorer]');
+    const dataEl = document.getElementById('elwyn-explorer-data');
+    if (!root || !dataEl || root.dataset.ready === '1') return;
+    root.dataset.ready = '1';
+
+    type Profile = { key: string; name: string; tagline: string; summary: string; strengths: string[] };
+    type Group = { slug: string; navTitle: string; resultLabel: string; profiles: Profile[] };
+    let groups: Group[] = [];
+    try {
+      groups = JSON.parse(dataEl.textContent || '[]') as Group[];
+    } catch {
+      return;
+    }
+    if (!groups.length) return;
+
+    const tabs = root.querySelector<HTMLElement>('[data-explorer-tabs]')!;
+    const opts = root.querySelector<HTMLElement>('[data-explorer-options]')!;
+    const detail = root.querySelector<HTMLElement>('[data-explorer-detail]')!;
+    const startLabel = root.dataset.startLabel || 'Start free';
+    const base = root.dataset.localeBase || '';
+    const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] || c);
+
+    let gi = 0;
+    let pi = 0;
+
+    const render = () => {
+      const g = groups[gi];
+      const p = g.profiles[pi] ?? g.profiles[0];
+      tabs.innerHTML = groups
+        .map((x, i) => `<button type="button" class="explorer-tab${i === gi ? ' is-active' : ''}" data-gi="${i}" aria-pressed="${i === gi}">${esc(x.navTitle)}</button>`)
+        .join('');
+      opts.innerHTML = g.profiles
+        .map((x, i) => `<button type="button" class="explorer-opt${i === pi ? ' is-active' : ''}" data-pi="${i}" aria-pressed="${i === pi}"><span class="explorer-opt-name">${esc(x.name)}</span><span class="explorer-opt-tag">${esc(x.tagline)}</span></button>`)
+        .join('');
+      const strengths = p.strengths.map((s) => `<li>${esc(s)}</li>`).join('');
+      detail.innerHTML = `
+        <div class="explorer-detail-top">
+          <span class="explorer-label">${esc(g.resultLabel)}</span>
+          <span class="explorer-free">${esc(root.dataset.freeLabel || 'Free')}</span>
+        </div>
+        <p class="explorer-name">${esc(p.name)}</p>
+        <p class="explorer-tagline">${esc(p.tagline)}</p>
+        <p class="explorer-summary">${esc(p.summary)}</p>
+        ${strengths ? `<ul class="explorer-strengths">${strengths}</ul>` : ''}
+        <a class="explorer-cta" href="${base}/quiz/${esc(g.slug)}/">${esc(startLabel)} <span aria-hidden="true">→</span></a>
+      `;
+    };
+
+    tabs.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-gi]');
+      if (!b) return;
+      gi = Number(b.dataset.gi) || 0;
+      pi = 0;
+      render();
+    });
+    opts.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-pi]');
+      if (!b) return;
+      pi = Number(b.dataset.pi) || 0;
+      render();
+    });
+    render();
+  }
+
+  initFilter();
+  initExplorer();
+  document.addEventListener('astro:page-load', () => {
+    initFilter();
+    initExplorer();
+  });
+</script>
+
+<script type="application/json" id="elwyn-explorer-data" set:html={JSON.stringify(explorerData)} />
+
+<style>
+  /* ---------- Hero ---------- */
+  .elwyn-hero {
+    background:
+      radial-gradient(120% 90% at 12% 0%, #2b1d78 0%, transparent 55%),
+      radial-gradient(90% 80% at 92% 8%, #5b1a6e 0%, transparent 55%),
+      linear-gradient(180deg, #0b0a1f 0%, #100d2c 60%, #141034 100%);
+  }
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(80% 70% at 50% 30%, #000 20%, transparent 78%);
+    -webkit-mask-image: radial-gradient(80% 70% at 50% 30%, #000 20%, transparent 78%);
+  }
+  .hero-noise {
+    position: absolute;
+    inset: 0;
+    opacity: 0.18;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+  }
+  .hero-glow {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(90px);
+    pointer-events: none;
+  }
+  .glow-a {
+    width: 34rem;
+    height: 34rem;
+    left: -10rem;
+    top: -12rem;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.55), transparent 65%);
+  }
+  .glow-b {
+    width: 30rem;
+    height: 30rem;
+    right: -8rem;
+    top: -6rem;
+    background: radial-gradient(circle, rgba(217, 70, 239, 0.42), transparent 65%);
+  }
+  .glow-c {
+    width: 26rem;
+    height: 26rem;
+    left: 38%;
+    bottom: -16rem;
+    background: radial-gradient(circle, rgba(45, 212, 191, 0.3), transparent 65%);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .glow-a,
+    .glow-b,
+    .glow-c {
+      animation: heroFloat 18s ease-in-out infinite alternate;
+    }
+    .glow-b {
+      animation-duration: 24s;
+      animation-delay: -6s;
+    }
+    .glow-c {
+      animation-duration: 28s;
+      animation-delay: -12s;
+    }
+  }
+  @keyframes heroFloat {
+    from {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    to {
+      transform: translate3d(2.5rem, 2rem, 0) scale(1.1);
+    }
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.06);
+    padding: 0.4rem 0.9rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(8px);
+  }
+  .hero-dot {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 9999px;
+    background: #34d399;
+    box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18);
+  }
+  .hero-gradient-text {
+    background: linear-gradient(100deg, #ffffff 0%, #c4b5fd 38%, #f0abfc 70%, #fde68a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-cta-primary {
+    background: #ffffff;
+    box-shadow: 0 12px 34px -10px rgba(196, 181, 253, 0.65);
+  }
+  .hero-cta-primary:hover {
+    background: #ede9fe;
+    transform: translateY(-2px);
+  }
+  .hero-cta-ghost {
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .hero-cta-ghost:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+
+  /* Hero stage cards */
+  .hero-stage {
+    position: relative;
+    min-height: 480px;
+  }
+  .stage-ring {
+    position: absolute;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    pointer-events: none;
+  }
+  .ring-one {
+    inset: -6% -8% 6% -8%;
+  }
+  .ring-two {
+    inset: 6% -18% 16% -18%;
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+  .stage-card {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: linear-gradient(160deg, rgba(38, 34, 92, 0.92), rgba(20, 17, 54, 0.94));
+    box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+  }
+  .card-main {
+    position: relative;
+    z-index: 3;
+    margin: 0 auto;
+    width: min(300px, 100%);
+    padding: 1.5rem;
+    transform: rotate(-1.2deg);
+  }
+  .card-career {
+    position: absolute;
+    z-index: 1;
+    left: -8%;
+    top: 8%;
+    width: 200px;
+    padding: 1rem;
+    transform: rotate(-7deg);
+    opacity: 0.94;
+  }
+  .card-attach {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: -2%;
+    width: 196px;
+    padding: 1rem;
+    transform: rotate(5deg);
+  }
+  @media (max-width: 1023px) {
+    .card-career {
+      left: -2%;
+      top: 2%;
+      width: 168px;
+      padding: 0.8rem;
+    }
+    .card-attach {
+      right: 0;
+      bottom: -2%;
+      width: 168px;
+      padding: 0.8rem;
+    }
+    .card-main {
+      width: 260px;
+      padding: 1.25rem;
+    }
+  }
+  @media (max-width: 420px) {
+    .hero-stage {
+      min-height: 490px;
+      padding-top: 0.5rem;
+    }
+    .card-career {
+      left: -4%;
+      top: 0;
+      transform: rotate(-6deg) scale(0.9);
+      transform-origin: top left;
+    }
+    .card-attach {
+      right: 0;
+      bottom: 0;
+      transform: rotate(4deg) scale(0.9);
+      transform-origin: bottom right;
+    }
+    .card-main {
+      width: 240px;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .card-main {
+      animation: cardFloat 7s ease-in-out infinite alternate;
+    }
+    .card-career {
+      animation: cardFloat 9s ease-in-out infinite alternate-reverse;
+    }
+    .card-attach {
+      animation: cardFloat 8s ease-in-out infinite alternate;
+      animation-delay: -3s;
+    }
+    .pref-bar {
+      transform-origin: left;
+      animation: barGrow 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  }
+  @keyframes cardFloat {
+    from {
+      translate: 0 0;
+    }
+    to {
+      translate: 0 -10px;
+    }
+  }
+  @keyframes barGrow {
+    from {
+      scale: 0 1;
+    }
+    to {
+      scale: 1 1;
+    }
+  }
+
+  /* Filter chips */
+  .filter-chip {
+    cursor: pointer;
+    border-radius: 9999px;
+    border: 1px solid var(--aw-color-line);
+    background: var(--aw-color-bg-page);
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--aw-color-text-muted);
+    transition: all 0.18s ease;
+  }
+  .filter-chip:hover {
+    border-color: color-mix(in srgb, var(--aw-color-primary) 45%, transparent);
+    color: var(--aw-color-primary);
+  }
+  .filter-chip.is-active {
+    border-color: var(--aw-color-primary);
+    background: var(--aw-color-primary);
+    color: #fff;
+    box-shadow: 0 8px 22px -10px rgba(97, 97, 255, 0.7);
+  }
+  :global([data-test-grid] [data-test-item].is-filtered-out) {
+    display: none;
+  }
+
+  /* ---------- Explorer ---------- */
+  .explorer-shell,
+  .steps-band,
+  .cta-banner {
+    background:
+      radial-gradient(80% 90% at 8% 0%, #2e1e86 0%, transparent 55%),
+      radial-gradient(70% 80% at 96% 6%, #621d75 0%, transparent 55%),
+      linear-gradient(165deg, #0d0b24 0%, #151039 55%, #1b1247 100%);
+    box-shadow: 0 40px 90px -50px rgba(24, 20, 80, 0.7);
+  }
+  .explorer-glow,
+  .steps-glow,
+  .cta-glow {
+    position: absolute;
+    width: 32rem;
+    height: 32rem;
+    border-radius: 9999px;
+    filter: blur(100px);
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.4), transparent 65%);
+    left: 30%;
+    top: -14rem;
+  }
+  .explorer-grid,
+  .cta-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(70% 60% at 50% 40%, #000 10%, transparent 80%);
+    -webkit-mask-image: radial-gradient(70% 60% at 50% 40%, #000 10%, transparent 80%);
+    pointer-events: none;
+  }
+  .explorer :global(.explorer-tab) {
+    cursor: pointer;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.55rem 1.1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.68);
+    transition: all 0.18s ease;
+  }
+  .explorer :global(.explorer-tab:hover) {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+  .explorer :global(.explorer-tab.is-active) {
+    background: #fff;
+    border-color: #fff;
+    color: #17123d;
+  }
+  .explorer :global(.explorer-opt) {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    text-align: left;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.04);
+    padding: 0.85rem 1rem;
+    min-width: 190px;
+    transition: all 0.18s ease;
+  }
+  .explorer :global(.explorer-opt:hover) {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.24);
+  }
+  .explorer :global(.explorer-opt.is-active) {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.38), rgba(236, 72, 153, 0.22));
+    border-color: rgba(196, 181, 253, 0.65);
+    box-shadow: 0 14px 30px -18px rgba(167, 139, 250, 0.9);
+  }
+  .explorer :global(.explorer-opt-name) {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .explorer :global(.explorer-opt-tag) {
+    font-size: 0.72rem;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.55);
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .explorer :global(.explorer-detail) {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+    padding: 1.75rem;
+    min-height: 300px;
+    animation: detailIn 0.35s ease both;
+  }
+  @keyframes detailIn {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .explorer :global(.explorer-detail-top) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .explorer :global(.explorer-label) {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #c4b5fd;
+  }
+  .explorer :global(.explorer-free) {
+    border-radius: 9999px;
+    background: rgba(52, 211, 153, 0.15);
+    padding: 0.2rem 0.65rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #6ee7b7;
+  }
+  .explorer :global(.explorer-name) {
+    margin-top: 0.9rem;
+    font-family: var(--aw-font-heading);
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #fff;
+    line-height: 1.1;
+  }
+  .explorer :global(.explorer-tagline) {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #f0abfc;
+  }
+  .explorer :global(.explorer-summary) {
+    margin-top: 0.9rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.72);
+  }
+  .explorer :global(.explorer-strengths) {
+    margin-top: 1rem;
+    display: grid;
+    gap: 0.45rem;
+    padding: 0;
+    list-style: none;
+  }
+  .explorer :global(.explorer-strengths li) {
+    position: relative;
+    padding-left: 1.35rem;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  .explorer :global(.explorer-strengths li::before) {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.5rem;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 9999px;
+    background: #34d399;
+  }
+  .explorer :global(.explorer-cta) {
+    margin-top: 1.4rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 9999px;
+    background: #fff;
+    padding: 0.7rem 1.3rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #17123d;
+    transition: all 0.18s ease;
+  }
+  .explorer :global(.explorer-cta:hover) {
+    background: #ede9fe;
+    transform: translateY(-1px);
+  }
+
+  /* ---------- Bento "why" ---------- */
+  .bento {
+    display: grid;
+    gap: 1rem;
+  }
+  @media (min-width: 900px) {
+    .bento {
+      grid-template-columns: 1.25fr 1fr 1fr;
+      grid-template-rows: auto auto;
+    }
+    .bento-card {
+      grid-column: span 1;
+    }
+    .bento-lead {
+      grid-row: span 2;
+    }
+  }
+  .bento-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 26px;
+    border: 1px solid var(--aw-color-line);
+    background: var(--aw-color-bg-page);
+    padding: 1.75rem;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .bento-card:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--aw-color-primary) 30%, var(--aw-color-line));
+    box-shadow: 0 24px 50px -30px rgba(24, 27, 52, 0.4);
+  }
+  .bento-gauge {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .gauge-ring {
+    position: relative;
+    display: inline-flex;
+    width: 5.25rem;
+    height: 5.25rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background: conic-gradient(#ffffff 0 90%, rgba(255, 255, 255, 0.18) 90% 100%);
+  }
+  .gauge-ring::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border-radius: 9999px;
+    background: #5b3fe0;
+  }
+  .gauge-num {
+    position: relative;
+    font-family: var(--aw-font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .bento-lead {
+    border: none;
+    background:
+      radial-gradient(90% 80% at 90% 0%, rgba(240, 171, 252, 0.55) 0%, transparent 55%),
+      radial-gradient(80% 80% at 0% 100%, rgba(56, 189, 248, 0.4) 0%, transparent 55%),
+      linear-gradient(150deg, #4f46e5 0%, #7c3aed 55%, #a21caf 100%);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 230px;
+  }
+  .bento-lead:hover {
+    box-shadow: 0 30px 60px -28px rgba(109, 40, 217, 0.65);
+  }
+  .bento-icon {
+    display: inline-flex;
+    width: 3rem;
+    height: 3rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: var(--aw-color-tint-purple);
+    color: var(--aw-color-primary);
+  }
+  .bento-icon-lead {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    backdrop-filter: blur(8px);
+  }
+  .bento-num {
+    font-family: var(--aw-font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: color-mix(in srgb, var(--aw-color-text-muted) 35%, transparent);
+  }
+
+  /* ---------- Steps timeline ---------- */
+  .step-dot {
+    display: inline-flex;
+    width: 2.5rem;
+    height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #120f2e;
+    background: var(--dot);
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--dot) 22%, transparent);
+  }
+  @media (min-width: 1024px) {
+    .step-item::after {
+      content: '';
+      position: absolute;
+      top: 1.25rem;
+      left: 3.2rem;
+      right: -1.2rem;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.04));
+    }
+    .step-item:last-child::after {
+      display: none;
+    }
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-item[open] {
+    border-color: color-mix(in srgb, var(--aw-color-primary) 35%, var(--aw-color-line));
+    box-shadow: 0 18px 40px -30px rgba(24, 27, 52, 0.45);
+  }
+
+  @media print {
+    .hero-glow,
+    .hero-noise,
+    .explorer-grid,
+    .explorer-glow,
+    .steps-glow,
+    .cta-glow,
+    .cta-grid,
+    .stage-ring {
+      display: none;
+    }
+  }
+</style>
