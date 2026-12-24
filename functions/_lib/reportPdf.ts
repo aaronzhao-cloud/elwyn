@@ -41,19 +41,22 @@ export function buildPdfModel(opts: BuildPdfModelOptions): PdfReportModel {
       title: r.headline,
       meta,
       summary: r.summary,
-      sections: (r.roles ?? []).map((role) => ({
-        title: role.title,
-        note: fill(ui.match, { fit: role.fit }),
-        paragraphs: [role.why],
-        children: [
-          { label: ui.strengths, bullets: role.strengths ?? [] },
-          { label: ui.gaps, bullets: role.gaps ?? [] },
-          {
-            label: ui.plan,
-            bullets: (role.plan ?? []).map((p) => `${fill(ui.month, { n: p.month })}: ${p.focus}`),
-          },
-        ],
-      })),
+      sections: [
+        ...(r.roles ?? []).map((role) => ({
+          title: role.title,
+          note: fill(ui.match, { fit: role.fit }),
+          paragraphs: [role.why],
+          children: [
+            { label: ui.strengths, bullets: role.strengths ?? [] },
+            { label: ui.gaps, bullets: role.gaps ?? [] },
+            {
+              label: ui.plan,
+              bullets: (role.plan ?? []).map((p) => `${fill(ui.month, { n: p.month })}: ${p.focus}`),
+            },
+          ],
+        })),
+        ...(r.blocks ?? []).map((b) => ({ title: b.title, paragraphs: b.paragraphs, bullets: b.bullets })),
+      ],
       disclaimer: r.disclaimer,
       footerLines: opts.reportUrl ? [opts.reportUrl] : undefined,
     };

@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { generateReport, buildFallbackReport } from '../functions/_lib/report';
+import { generateReport, generateGenericReport, buildFallbackReport } from '../functions/_lib/report';
+import { GENERIC_REPORT_VERSION, buildGenericReport, type GenericScores } from '../functions/_lib/engine';
+import { getTest } from '../src/data/tests';
 import { rankRoles, type Scores } from '../functions/_lib/scoring';
 import type { Env } from '../functions/_lib/http';
 
@@ -28,6 +30,11 @@ function aiJson(headline: string): string {
         { month: 3, focus: 'AI p3' },
       ],
     })),
+    blocks: [
+      { title: 'Your AI Edge', paragraphs: ['AI edge paragraph'], bullets: ['Hand research to AI'] },
+      { title: 'Your Personal AI Prompt Pack', bullets: ['Act as my interview coach', 'Act as my weekly planner'] },
+      { title: 'Your 30-Day Kickstart Plan', bullets: ['Week 1: audit projects', 'Week 2: rebuild one project'] },
+    ],
   });
 }
 
@@ -78,6 +85,9 @@ test('AI: Aliyun-compatible endpoint → uses model output, disables thinking au
   assert.equal(out.model, 'qwen3.6-flash');
   assert.equal(out.report.headline, 'AI headline 阿里');
   assert.equal(out.report.roles[0].why, 'AI why');
+  assert.equal(out.report.blocks?.length, 3);
+  assert.equal(out.report.blocks?.[1].bullets?.[0], 'Act as my interview coach');
+  assert.ok(String(seen[0].body.messages && JSON.stringify(seen[0].body.messages)).includes('personal AI prompt pack'));
   assert.equal(seen.length, 1);
   assert.equal(seen[0].url, 'https://ws-test.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions');
   assert.equal(seen[0].auth, 'Bearer sk-test');
@@ -169,4 +179,32 @@ test('AI: slow provider is aborted after AI_TIMEOUT_MS and falls back', async ()
   const elapsed = Date.now() - t0;
   assert.equal(out.model, 'rules-v1');
   assert.ok(elapsed >= 900 && elapsed < 5000, `elapsed ${elapsed}ms`);
+});
+
+
+test('AI: generic report asks for AI-value blocks and keeps up to 10 normalized blocks', async () => {
+  const test = getTest('money-personality') ?? getTest('type-16');
+  assert.ok(test);
+  const scores: GenericScores = { dims: { security: 70, growth: 40, freedom: 55, status: 30 }, answered: 20 };
+  const fallback = buildGenericReport(test, scores, 'en');
+  const blocks = Array.from({ length: 10 }, (_, i) => ({
+    title: i === 5 ? 'Your AI Edge' : i === 6 ? 'Your Personal AI Prompt Pack' : `Block ${i + 1}`,
+    paragraphs: [`Paragraph ${i + 1}`],
+    bullets: [`Bullet ${i + 1}`],
+  }));
+  let prompt = '';
+  const fake = (async (_url: string | URL | Request, init?: RequestInit) => {
+    prompt = JSON.stringify(JSON.parse(String(init?.body)).messages);
+    return chatOk(JSON.stringify({ headline: 'AI headline', summary: 'AI summary', blocks }));
+  }) as typeof fetch;
+  const env = { AI_BASE_URL: 'https://x.example.com/v1', AI_API_KEY: 'k', AI_MODEL: 'm' } as Env;
+  const out = await withFetch(fake, () => generateGenericReport(env, test, scores, 'en'));
+  assert.equal(out.model, 'm');
+  assert.equal(out.report.version, GENERIC_REPORT_VERSION);
+  assert.equal(out.report.blocks.length, 10);
+  assert.ok(out.report.blocks.some((b) => b.title === 'Your Personal AI Prompt Pack'));
+  assert.equal(out.report.disclaimer, fallback.disclaimer);
+  assert.match(prompt, /AI edge/);
+  assert.match(prompt, /personal AI prompt pack/);
+  assert.match(prompt, /30-day action plan/);
 });

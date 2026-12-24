@@ -4,6 +4,7 @@ import { getLocalizedJobs } from '../../src/data/tests/localized.ts';
 import type { TestDef } from '../../src/data/tests/types.ts';
 import {
   buildGenericReport,
+  GENERIC_REPORT_VERSION,
   resolveResult,
   type GenericReport,
   type GenericScores,
@@ -32,10 +33,12 @@ export interface Report {
   headline: string;
   summary: string;
   roles: ReportRole[];
+  /** AI-value bonus sections (AI edge, personal prompt pack, 30-day kickstart). */
+  blocks?: ReportBlock[];
   disclaimer: string;
 }
 
-export const REPORT_VERSION = 3;
+export const REPORT_VERSION = 4;
 
 const DISCLAIMER =
   'This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.';
@@ -166,6 +169,23 @@ function strArray(v: unknown, fallback: string[]): string[] {
   return out.length ? out : fallback;
 }
 
+/** Normalizes AI-written bonus sections (AI edge / prompt pack / action plan). Invalid items are dropped. */
+function normalizeBlocks(raw: unknown, maxBlocks: number): ReportBlock[] {
+  if (!Array.isArray(raw)) return [];
+  const blocks: ReportBlock[] = [];
+  for (const item of raw) {
+    if (!item || typeof item !== 'object') continue;
+    const b = item as Record<string, unknown>;
+    const title = typeof b.title === 'string' && b.title.trim() ? b.title.trim() : '';
+    if (!title) continue;
+    const paragraphs = textList(b.paragraphs, 4);
+    const bullets = textList(b.bullets, 8);
+    if (!paragraphs && !bullets) continue;
+    blocks.push({ title, ...(paragraphs ? { paragraphs } : {}), ...(bullets ? { bullets } : {}) });
+  }
+  return blocks.slice(0, maxBlocks);
+}
+
 function normalizeReport(input: unknown, fallback: Report): Report {
   const obj = input && typeof input === 'object' ? (input as Record<string, unknown>) : null;
   if (!obj) return fallback;
@@ -194,11 +214,13 @@ function normalizeReport(input: unknown, fallback: Report): Report {
     };
   });
 
+  const blocks = normalizeBlocks(obj.blocks, 3);
   return {
     version: REPORT_VERSION,
     headline: typeof obj.headline === 'string' && obj.headline.trim() ? obj.headline.trim() : fallback.headline,
     summary: typeof obj.summary === 'string' && obj.summary.trim() ? obj.summary.trim() : fallback.summary,
     roles,
+    ...(blocks.length ? { blocks } : {}),
     disclaimer: fallback.disclaimer,
   };
 }
@@ -339,8 +361,13 @@ export async function generateReport(
     'Use ONLY the data supplied. Never invent scores, statistics or test results.',
     'Do not give medical or psychological diagnoses. Be practical and specific.',
     'Return ONLY valid JSON with this exact shape:',
-    '{"headline":string,"summary":string,"roles":[{"title":string,"fit":number,"why":string,"strengths":string[3],"gaps":string[2],"plan":[{"month":1,"focus":string},{"month":2,"focus":string},{"month":3,"focus":string}]}]}',
+    '{"headline":string,"summary":string,"roles":[{"title":string,"fit":number,"why":string,"strengths":string[3],"gaps":string[2],"plan":[{"month":1,"focus":string},{"month":2,"focus":string},{"month":3,"focus":string}]}],"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
     'roles must list the 3 topRoles in the same order and keep each fit value unchanged.',
+    'Also write exactly 3 premium bonus blocks in "blocks", specific to this person (use the bigFive, interests and topRoles data):',
+    '(1) An "AI edge" block: how AI tools change the day-to-day work of these roles, which tasks to hand to AI, which human strengths from this profile to double down on, and 2-3 pitfalls to avoid.',
+    '(2) A "personal AI prompt pack" block: 5 ready-to-paste prompts for an AI assistant, each bullet a complete prompt starting with "Act as ...", tailored to this profile and top role (e.g. interview practice, portfolio feedback, outreach message, weekly plan, skill-gap plan).',
+    '(3) A "30-day kickstart plan" block: 4 bullets, one per week, each with one concrete action and a visible deliverable.',
+    'Each block needs a short title and either paragraphs or bullets. Keep blocks practical and personal, not generic filler. Never promise a job or invent experience.',
   ].join(' ');
 
   const { value: report, model } = await generateWithAi(
@@ -375,9 +402,10 @@ function normalizeGenericReport(input: unknown, fallback: GenericReport): Generi
     blocks.push({ title, ...(paragraphs ? { paragraphs } : {}), ...(bullets ? { bullets } : {}) });
   }
   return {
+    version: GENERIC_REPORT_VERSION,
     headline: typeof obj.headline === 'string' && obj.headline.trim() ? obj.headline.trim() : fallback.headline,
     summary: typeof obj.summary === 'string' && obj.summary.trim() ? obj.summary.trim() : fallback.summary,
-    blocks: blocks.length ? blocks.slice(0, 6) : fallback.blocks,
+    blocks: blocks.length ? blocks.slice(0, 10) : fallback.blocks,
     // Disclaimer always comes from the test template, never from the model.
     disclaimer: fallback.disclaimer,
   };
@@ -424,8 +452,12 @@ export async function generateGenericReport(
     'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',
     'Return ONLY valid JSON with this exact shape:',
     '{"headline":string,"summary":string,"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
-    'Write 4 to 6 blocks covering: what this result means in plain words, strengths, where to grow, work/study or daily life, relationships (if relevant), and 2-4 practical next steps.',
-    'Each block needs a title plus paragraphs, bullets, or both. Keep every block under 80 words.',
+    'Write 8 blocks in this order (you may skip the relationships block if this test is not about people):',
+    '1) what this result means in plain words; 2) strengths; 3) blind spots and where to grow; 4) work/study or daily life; 5) relationships (if relevant);',
+    '6) an "AI edge" block: how AI tools help someone with this result, what to hand to AI, what human strength to keep, and 2 pitfalls to avoid;',
+    '7) a "personal AI prompt pack" block: 4-5 ready-to-paste prompts as bullets, each a complete prompt starting with "Act as ...", tailored to this result (e.g. coach, planner, difficult conversation rehearsal, learning tutor);',
+    '8) a "30-day action plan" block: 4 bullets, one per week, each with one concrete action and a visible deliverable.',
+    'Each block needs a title plus paragraphs, bullets, or both. Keep ordinary blocks under 80 words; prompt bullets may be up to 45 words each. Make the bonus blocks personal, specific and practical — never generic filler or empty hype.',
   ].join(' ');
 
   const { value: report, model } = await generateWithAi(

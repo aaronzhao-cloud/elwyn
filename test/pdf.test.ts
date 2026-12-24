@@ -124,6 +124,10 @@ test('buildPdfModel maps career reports (roles → sections with strengths/gaps/
         plan: [{ month: 1, focus: 'Grundlagen festigen' }],
       },
     ],
+    blocks: [
+      { title: 'Dein KI-Vorteil', paragraphs: ['KI übernimmt Routinearbeit.'] },
+      { title: 'Dein KI-Prompt-Paket', bullets: ['Act as my interview coach'] },
+    ],
     disclaimer: 'Kein Gutachten.',
   };
   const model = buildPdfModel({
@@ -135,8 +139,11 @@ test('buildPdfModel maps career reports (roles → sections with strengths/gaps/
   });
   assert.equal(model.eyebrow, getMessages('de').report.paidEyebrow);
   assert.equal(model.title, report.headline);
-  assert.equal(model.sections.length, 1);
+  assert.equal(model.sections.length, 3);
   assert.equal(model.sections[0].note, getMessages('de').report.match.replace('{fit}', '88'));
+  assert.equal(model.sections[1].title, 'Dein KI-Vorteil');
+  assert.equal(model.sections[2].title, 'Dein KI-Prompt-Paket');
+  assert.deepEqual(model.sections[2].bullets, ['Act as my interview coach']);
   const labels = model.sections[0].children!.map((c) => c.label);
   assert.deepEqual(labels, [
     getMessages('de').report.strengths,
@@ -155,12 +162,17 @@ test('buildPdfModel maps generic reports (blocks → sections)', () => {
   const report = {
     headline: 'Steady and secure',
     summary: 'A short summary.',
-    blocks: [{ title: 'How you connect', paragraphs: ['P1'], bullets: ['B1'] }],
+    blocks: [
+      { title: 'How you connect', paragraphs: ['P1'], bullets: ['B1'] },
+      { title: 'Your Personal AI Prompt Pack', bullets: ['Act as my coach'] },
+    ],
     disclaimer: 'Not a diagnosis.',
   };
   const model = buildPdfModel({ lang: 'en', test: test_!, report, isCareer: false });
   assert.equal(model.title, report.headline);
   assert.equal(model.sections[0].title, 'How you connect');
+  assert.equal(model.sections[1].title, 'Your Personal AI Prompt Pack');
+  assert.equal(model.sections.length, 2);
   assert.equal(model.footerLines, undefined);
 });
 

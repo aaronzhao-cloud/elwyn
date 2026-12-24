@@ -166,11 +166,16 @@ export interface ReportBlock {
 }
 
 export interface GenericReport {
+  /** Bump when the report prompt/structure changes so stored reports get rebuilt with the new content. */
+  version?: number;
   headline: string;
   summary: string;
   blocks: ReportBlock[];
   disclaimer: string;
 }
+
+/** Version of the paid generic report shape. Bump to regenerate reports stored under an older prompt. */
+export const GENERIC_REPORT_VERSION = 2;
 
 /** Deterministic report used when AI is not configured or fails. `test` should already be localised. */
 export function buildGenericReport(test: TestDef, scores: GenericScores, lang: SiteLang = 'en'): GenericReport {
@@ -196,6 +201,7 @@ export function buildGenericReport(test: TestDef, scores: GenericScores, lang: S
   }
   const headline = resolved.code ? `${p.name} (${resolved.code})` : p.name;
   return {
+    version: GENERIC_REPORT_VERSION,
     headline,
     summary,
     blocks,

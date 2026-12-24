@@ -32,6 +32,7 @@ function genericScoresJson(): string {
 
 function storedGenericReport(): string {
   return JSON.stringify({
+    version: 2,
     headline: 'Steady and grounded',
     summary: 'You stay calm under pressure and value clear commitments.',
     blocks: [
