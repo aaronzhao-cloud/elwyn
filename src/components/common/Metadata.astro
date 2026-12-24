@@ -39,6 +39,17 @@ const mergedOg: MetaDataOpenGraph = merge(
   { url: canonical, ...openGraph }
 );
 
+// Meta description 上限 160 字符（超出会被 Google 截断，且容易丢掉 "free"/"one-time" 等关键词）；按词边界截断
+function clampDescription(value?: string): string | undefined {
+  if (!value) return value;
+  const t = value.trim();
+  if (t.length <= 160) return t;
+  const cut = t.slice(0, 157);
+  const sp = cut.lastIndexOf(' ');
+  return `${(sp > 100 ? cut.slice(0, sp) : cut).replace(/[,;:.\s]+$/, '')}…`;
+}
+const metaDescription = clampDescription(description || METADATA?.description);
+
 const adaptedOg = await adaptOpenGraphImages(mergedOg, Astro.site);
 
 const firstImage = adaptedOg?.images?.[0];
@@ -57,7 +68,7 @@ function buildOpenGraph(og: MetaDataOpenGraph): SEOProps['openGraph'] | undefine
       url: og.url,
     },
     optional: {
-      description: description || METADATA?.description,
+      description: metaDescription,
       locale: og.locale,
       siteName: og.siteName,
     },
@@ -107,7 +118,7 @@ const seoProps: SEOProps = {
       : typeof METADATA?.robots?.follow !== 'undefined'
         ? !METADATA.robots.follow
         : true,
-  description: description || METADATA?.description,
+  description: metaDescription,
   openGraph: buildOpenGraph(adaptedOg),
   twitter: mergedTwitter,
   surpressWarnings: true,
