@@ -42,7 +42,6 @@ const topRoles = [
 ].map((r) => ({ ...r, title: roleTitle(r.id) }));
 
 const featureIcons = ['tabler:eye', 'tabler:message-circle', 'tabler:receipt', 'tabler:shield-check'];
-const stepAccents = ['#A78BFA', '#F472B6', '#FBBF24', '#34D399'];
 
 // Real localized profiles shown in the interactive "see a real result" explorer.
 // No fabricated testimonials — every name, tagline and strength comes from the test data.
@@ -70,12 +69,6 @@ const explorerData = EXPLORER.map(({ slug, keys }) => {
   };
 });
 
-const stripHtml = (html = '') =>
-  html
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-
 const homeSchema = [
   {
     '@context': 'https://schema.org',
@@ -101,15 +94,6 @@ const homeSchema = [
       position: i + 1,
       name: t.title,
       url: `https://elwyn.app${p(`/tests/${t.slug}/`)}`,
-    })),
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: m.home.faq.map((f) => ({
-      '@type': 'Question',
-      name: stripHtml(f.q),
-      acceptedAnswer: { '@type': 'Answer', text: stripHtml(f.a) },
     })),
   },
 ];
@@ -362,80 +346,6 @@ const homeSchema = [
     </div>
   </section>
 
-  <!-- ============ HOW IT WORKS: dark timeline band ============ -->
-  <section id="how-it-works" class="bg-page" data-track-section="how-it-works">
-    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="steps-band relative overflow-hidden rounded-[36px] px-5 py-14 sm:px-8 md:px-12 md:py-20">
-        <div class="steps-glow" aria-hidden="true"></div>
-        <div class="relative mx-auto mb-12 max-w-2xl text-center">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4B5FD]">{m.home.stepsTagline}</p>
-          <h2 class="mt-3 font-heading text-3xl font-bold tracking-tight text-white md:text-[40px] md:leading-tight">
-            {m.home.stepsTitle}
-          </h2>
-          <p class="mt-3 text-base text-white/65 md:text-lg">{m.home.stepsSubtitle}</p>
-        </div>
-
-        <ol class="relative grid gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          {
-            m.home.steps.map((s, i) => (
-              <li class="step-item relative">
-                <span class="step-dot" style={`--dot:${stepAccents[i] ?? '#A78BFA'}`}>{i + 1}</span>
-                <h3 class="mt-5 text-lg font-bold leading-snug text-white">{s.title}</h3>
-                <p class="mt-2 text-sm leading-relaxed text-white/60">{s.description}</p>
-              </li>
-            ))
-          }
-        </ol>
-
-        <div class="relative mt-12 text-center">
-          <a
-            href={p('/tests/')}
-            class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-bold text-[#15123A] transition hover:bg-[#EDEDFF]"
-          >
-            {m.home.stepsCta}
-            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FAQ: two-column ============ -->
-  <section id="faq" class="bg-page" data-track-section="faq">
-    <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
-      <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-        <div class="lg:sticky lg:top-24 lg:self-start">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">{m.home.faqTagline}</p>
-          <h2 class="mt-3 font-heading text-3xl font-bold tracking-tight text-heading md:text-[42px] md:leading-tight">
-            {m.home.faqTitle}
-          </h2>
-          <a
-            href={p('/quiz/type-16/')}
-            class="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-white transition hover:bg-secondary"
-          >
-            {m.common.startFree}
-            <Icon name="tabler:arrow-right" class="h-4 w-4" />
-          </a>
-        </div>
-        <div class="space-y-3">
-          {
-            m.home.faq.map((f, i) => (
-              <details name="home-faq" open={i === 0} class="faq-item group rounded-2xl border border-line bg-page px-5 transition hover:border-primary/30 md:px-6">
-                <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 outline-offset-4 [&::-webkit-details-marker]:hidden">
-                  <h3 class="text-base font-semibold text-heading md:text-lg">{f.q}</h3>
-                  <span class="faq-plus flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-tint-purple text-primary transition-transform duration-200 group-open:rotate-45">
-                    <Icon name="tabler:plus" class="h-4 w-4" />
-                  </span>
-                </summary>
-                <p class="pb-5 pr-8 leading-relaxed text-muted rtl:pr-0 rtl:pl-8" set:html={f.a} />
-              </details>
-            ))
-          }
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ CTA banner ============ -->
   <section class="bg-page" data-track-section="cta">
     <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 md:pb-24">
@@ -455,7 +365,7 @@ const homeSchema = [
             <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
           </a>
           <a
-            href="#how-it-works"
+            href={p('/how-it-works/')}
             class="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-base font-semibold text-white transition hover:border-white hover:bg-white/10"
           >
             {m.home.ctaHow}
@@ -836,7 +746,6 @@ const homeSchema = [
 
   /* ---------- Explorer ---------- */
   .explorer-shell,
-  .steps-band,
   .cta-banner {
     background:
       radial-gradient(80% 90% at 8% 0%, #2e1e86 0%, transparent 55%),
@@ -845,7 +754,6 @@ const homeSchema = [
     box-shadow: 0 40px 90px -50px rgba(24, 20, 80, 0.7);
   }
   .explorer-glow,
-  .steps-glow,
   .cta-glow {
     position: absolute;
     width: 32rem;
@@ -1125,47 +1033,11 @@ const homeSchema = [
     color: color-mix(in srgb, var(--aw-color-text-muted) 35%, transparent);
   }
 
-  /* ---------- Steps timeline ---------- */
-  .step-dot {
-    display: inline-flex;
-    width: 2.5rem;
-    height: 2.5rem;
-    align-items: center;
-    justify-content: center;
-    border-radius: 9999px;
-    font-weight: 700;
-    font-size: 0.95rem;
-    color: #120f2e;
-    background: var(--dot);
-    box-shadow: 0 0 0 6px color-mix(in srgb, var(--dot) 22%, transparent);
-  }
-  @media (min-width: 1024px) {
-    .step-item::after {
-      content: '';
-      position: absolute;
-      top: 1.25rem;
-      left: 3.2rem;
-      right: -1.2rem;
-      height: 1px;
-      background: linear-gradient(90deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.04));
-    }
-    .step-item:last-child::after {
-      display: none;
-    }
-  }
-
-  /* ---------- FAQ ---------- */
-  .faq-item[open] {
-    border-color: color-mix(in srgb, var(--aw-color-primary) 35%, var(--aw-color-line));
-    box-shadow: 0 18px 40px -30px rgba(24, 27, 52, 0.45);
-  }
-
   @media print {
     .hero-glow,
     .hero-noise,
     .explorer-grid,
     .explorer-glow,
-    .steps-glow,
     .cta-glow,
     .cta-grid,
     .stage-ring {

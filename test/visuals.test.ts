@@ -109,12 +109,36 @@ test('home (monday-style): hero preview uses real, localized test data', () => {
   assert.match(home, /profiles\?\.INFJ/);
   assert.match(home, /profiles\?\.secure/);
   assert.match(home, /topRoles/);
-  // FAQPage structured data stays on the homepage.
-  assert.match(home, /'@type': 'FAQPage'/);
+  // FAQ and How-it-works live on their own inner pages now.
+  assert.doesNotMatch(home, /'@type': 'FAQPage'/);
+  assert.ok(!home.includes('id="how-it-works"'), 'homepage should not embed how-it-works');
+  assert.ok(!home.includes('id="faq"'), 'homepage should not embed FAQ');
   // Every section still carries a tracking bucket for link_click.
-  for (const id of ['tests', 'what-you-get', 'how-it-works', 'faq']) {
+  for (const id of ['tests', 'what-you-get']) {
     assert.ok(home.includes(`id="${id}"`), `homepage section #${id} missing`);
   }
+});
+
+test('inner pages: FAQ and How it works are standalone, localized pages', () => {
+  const faq = read('src/components/pages/FaqView.astro');
+  assert.ok(faq.includes('id="faq"'), 'FAQ page should carry the #faq anchor');
+  assert.match(faq, /'@type': 'FAQPage'/);
+  assert.match(faq, /m\.home\.faq/);
+  assert.match(faq, /data-faq-tabs/);
+
+  const how = read('src/components/pages/HowItWorksView.astro');
+  assert.ok(how.includes('id={`step-${i + 1}`}'), 'How it works page should have step anchors');
+  assert.match(how, /m\.home\.steps/);
+  assert.match(how, /'@type': 'HowTo'/);
+  assert.match(how, /quiz-preview-opt/);
+
+  for (const f of ['src/pages/faq.astro', 'src/pages/how-it-works.astro', 'src/pages/[lang]/faq.astro', 'src/pages/[lang]/how-it-works.astro']) {
+    assert.ok(fs.existsSync(path.join(root, f)), `${f} missing`);
+  }
+  const nav = read('src/navigation.ts');
+  assert.doesNotMatch(nav, /#how-it-works|#faq/);
+  assert.match(nav, /'\/how-it-works\/'/);
+  assert.match(nav, /'\/faq\/'/);
 });
 
 test('theme (monday-style): Poppins font, violet #6161FF primary and surface tokens', () => {

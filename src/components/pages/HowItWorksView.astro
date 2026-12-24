@@ -1,0 +1,444 @@
+---
+/**
+ * Standalone "How it works" page (/how-it-works + /{lang}/how-it-works).
+ * Every step sits next to a real product preview built from the same localized
+ * data the product uses (test list, quiz question, result profile, report).
+ */
+import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import TestIcon from '~/components/common/TestIcon.astro';
+import { Icon } from 'astro-icon/components';
+import { TESTS } from '~/data/tests/index';
+import { getLocalizedTest, getLocalizedJobs } from '~/data/tests/localized';
+import { localePath, type SiteLang } from '~/i18n/config';
+import { getMessages } from '~/i18n/messages/index';
+
+export interface Props {
+  lang?: SiteLang;
+}
+
+const { lang = 'en' } = Astro.props;
+const m = getMessages(lang);
+const p = (path: string) => localePath(lang, path);
+const tests = TESTS.map((t) => getLocalizedTest(t.slug, lang) ?? t);
+const bySlug = new Map(tests.map((t) => [t.slug, t]));
+const previewTests = ['type-16', 'career-fit', 'attachment-style', 'love-languages']
+  .map((slug) => bySlug.get(slug))
+  .filter((t): t is NonNullable<typeof t> => Boolean(t));
+
+const type16 = bySlug.get('type-16');
+const type16Profile = type16?.profiles?.INFJ;
+const question = type16?.questions?.[0];
+const scale = m.quiz.scale;
+
+const jobs = getLocalizedJobs(lang);
+const roleTitle = (id: string) => jobs.roles.find((r) => r.id === id)?.title ?? id;
+const topRoles = [
+  { id: 'ux-designer', match: 90, bar: '#8B8BFF' },
+  { id: 'teacher', match: 82, bar: '#34D399' },
+  { id: 'graphic-designer', match: 74, bar: '#FBBF24' },
+].map((r) => ({ ...r, title: roleTitle(r.id) }));
+
+const stepAccents = ['#A78BFA', '#F472B6', '#FBBF24', '#34D399'];
+const stepTitle = (t: string) => t.replace(/^\d+\.\s*/, '');
+
+const metadata = {
+  title: m.nav.howItWorks,
+  description: `${m.home.stepsTitle} ${m.home.stepsSubtitle}`,
+  robots: { index: true, follow: true },
+};
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: m.nav.home, item: `https://elwyn.app${p('/')}` },
+      { '@type': 'ListItem', position: 2, name: m.nav.howItWorks, item: `https://elwyn.app${p('/how-it-works/')}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: m.home.stepsTitle,
+    description: m.home.stepsSubtitle,
+    inLanguage: lang,
+    step: m.home.steps.map((s, i) => ({
+      '@type': 'HowToStep',
+      position: i + 1,
+      name: stepTitle(s.title),
+      text: s.description,
+      url: `https://elwyn.app${p('/how-it-works/')}#step-${i + 1}`,
+    })),
+  },
+];
+---
+
+<PageLayout metadata={metadata} language={lang} path="/how-it-works/" alternates>
+  <StructuredData slot="head" schema={schema} />
+
+  <!-- Hero -->
+  <section class="hiw-hero relative isolate overflow-hidden" data-track-section="hero">
+    <div class="hiw-grid" aria-hidden="true"></div>
+    <div class="hiw-glow hiw-glow-a" aria-hidden="true"></div>
+    <div class="hiw-glow hiw-glow-b" aria-hidden="true"></div>
+    <div class="relative mx-auto max-w-4xl px-4 pb-14 pt-10 text-center sm:px-6 md:pb-20 md:pt-16">
+      <nav class="mb-7 flex items-center justify-center gap-2 text-xs font-medium text-white/45" aria-label="Breadcrumb">
+        <a href={p('/')} class="transition hover:text-white">{m.nav.home}</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-white/80">{m.nav.howItWorks}</span>
+      </nav>
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#C4B5FD]">{m.home.stepsTagline}</p>
+      <h1 class="mx-auto mt-4 max-w-3xl font-heading text-[34px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-5xl md:text-[56px]">
+        {m.home.stepsTitle}
+      </h1>
+      <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-white/65 md:text-lg">{m.home.stepsSubtitle}</p>
+      <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <a
+          href={p('/quiz/type-16/')}
+          class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-bold text-[#15123A] shadow-[0_12px_34px_-10px_rgba(196,181,253,0.65)] transition hover:-translate-y-0.5 hover:bg-[#EDEDFF]"
+        >
+          {m.common.startFree}
+          <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+        </a>
+        <a
+          href={p('/tests/')}
+          class="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/5 px-7 py-3.5 text-base font-semibold text-white transition hover:border-white/50 hover:bg-white/10"
+        >
+          {m.home.browseAll}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps: each step next to a real preview -->
+  <section class="bg-page" data-track-section="steps">
+    <ol class="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-12 sm:px-6 md:gap-8 md:py-16">
+      {
+        m.home.steps.map((s, i) => (
+          <li
+            id={`step-${i + 1}`}
+            class:list={[
+              'step-card group grid items-center gap-8 overflow-hidden rounded-[28px] border border-line bg-page p-6 md:p-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12',
+              i % 2 === 1 ? 'lg:[&>.step-visual]:order-first' : '',
+            ]}
+            style={`--accent:${stepAccents[i] ?? '#A78BFA'}`}
+          >
+            <div>
+              <span class="step-badge">{i + 1}</span>
+              <h2 class="mt-5 font-heading text-2xl font-bold leading-tight tracking-tight text-heading md:text-[32px]">
+                {stepTitle(s.title)}
+              </h2>
+              <p class="mt-3 text-base leading-relaxed text-muted md:text-lg">{s.description}</p>
+            </div>
+
+            <div class="step-visual relative">
+              {i === 0 && (
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="grid gap-3 sm:grid-cols-2">
+                    {previewTests.map((t) => (
+                      <a
+                        href={p(`/quiz/${t.slug}/`)}
+                        class="flex items-start gap-3 rounded-2xl border border-line bg-page p-3.5 transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg"
+                      >
+                        <TestIcon slug={t.slug} size="sm" />
+                        <span class="min-w-0">
+                          <span class="block truncate text-sm font-bold text-heading">{t.navTitle}</span>
+                          <span class="mt-0.5 line-clamp-2 block text-xs leading-relaxed text-muted">{t.tagline}</span>
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {i === 1 && question && (
+                <div class="mock-window" data-q-preview>
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">{m.quiz.likertHint}</p>
+                  <p class="mt-2 font-heading text-lg font-bold leading-snug text-heading">“{question.text}”</p>
+                  <div class="mt-4 grid gap-2" role="group" aria-label={m.quiz.likertHint}>
+                    {scale.map((label, si) => (
+                      <button
+                        type="button"
+                        class:list={['quiz-preview-opt', si === 3 ? 'is-active' : '']}
+                        aria-pressed={si === 3 ? 'true' : 'false'}
+                      >
+                        <span class="quiz-preview-dot" aria-hidden="true"></span>
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                  <a
+                    href={p('/quiz/type-16/')}
+                    class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-primary hover:text-secondary"
+                  >
+                    {m.common.startFree}
+                    <Icon name="tabler:arrow-right" class="h-4 w-4" />
+                  </a>
+                </div>
+              )}
+
+              {i === 2 && (
+                <div class="mock-window mock-dark">
+                  <div class="flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5">
+                      <TestIcon slug="type-16" size="sm" />
+                      <span class="text-sm font-semibold text-white/85">{type16?.navTitle}</span>
+                    </div>
+                    <span class="rounded-full bg-emerald-400/15 px-2.5 py-1 text-[11px] font-bold text-emerald-300">{m.testDetail.free}</span>
+                  </div>
+                  <p class="mt-4 font-heading text-5xl font-bold leading-none tracking-tight text-white">INFJ</p>
+                  <p class="mt-2 text-base font-semibold text-[#B9B4FF]">{type16Profile?.name}</p>
+                  <p class="mt-1.5 text-sm leading-relaxed text-white/60">{type16Profile?.tagline}</p>
+                  <div class="mt-5 rounded-2xl border border-white/10 bg-white/[0.05] p-4">
+                    <div class="flex items-center gap-2.5">
+                      <TestIcon slug="career-fit" size="sm" class="!h-8 !w-8 !rounded-lg" />
+                      <span class="text-xs font-semibold text-white/80">{bySlug.get('career-fit')?.navTitle}</span>
+                      <span class="ml-auto text-lg font-bold text-[#A5B4FC]">90%</span>
+                    </div>
+                    <div class="mt-3 space-y-2">
+                      {topRoles.map((r) => (
+                        <div>
+                          <div class="flex items-center justify-between gap-2 text-[11px] font-medium text-white/75">
+                            <span class="truncate">{r.title}</span>
+                            <span class="shrink-0 tabular-nums">{r.match}%</span>
+                          </div>
+                          <div class="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
+                            <div class="h-1.5 rounded-full" style={`width:${r.match}%;background:${r.bar}`} />
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {i === 3 && (
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">{m.report.paidEyebrow}</p>
+                  <p class="mt-2 font-heading text-xl font-bold text-heading">INFJ · {type16Profile?.name}</p>
+                  <ul class="mt-4 space-y-2.5">
+                    {[m.report.strengths, m.report.gaps, m.report.plan].map((label, ri) => (
+                      <li class="flex items-center gap-3 rounded-xl border border-line bg-page px-3.5 py-3">
+                        <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-tint-purple text-primary">
+                          <Icon name={['tabler:bolt', 'tabler:target-arrow', 'tabler:calendar-check'][ri]} class="h-4 w-4" />
+                        </span>
+                        <span class="text-sm font-semibold text-heading">{label}</span>
+                        <span class="ml-auto h-2 w-10 rounded-full bg-surface" aria-hidden="true"></span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div class="mt-4 flex flex-wrap items-center gap-3">
+                    <a
+                      href={p('/sample-report/')}
+                      class="inline-flex items-center gap-1 text-sm font-bold text-primary hover:text-secondary"
+                    >
+                      {m.sample.title}
+                      <Icon name="tabler:arrow-right" class="h-4 w-4" />
+                    </a>
+                  </div>
+                </div>
+              )}
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <!-- CTA banner -->
+  <section class="bg-page" data-track-section="cta">
+    <div class="mx-auto max-w-6xl px-4 pb-16 sm:px-6 md:pb-24">
+      <div class="hiw-cta relative overflow-hidden rounded-[36px] px-6 py-14 text-center text-white md:px-12 md:py-20">
+        <div class="hiw-glow hiw-glow-b" aria-hidden="true"></div>
+        <h2 class="relative mx-auto max-w-2xl font-heading text-3xl font-bold tracking-tight md:text-[44px] md:leading-[1.08]">
+          {m.home.ctaTitle}
+        </h2>
+        <p class="relative mx-auto mt-4 max-w-xl text-base text-white/75 md:text-lg">{m.home.ctaSubtitle}</p>
+        <div class="relative mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a
+            href={p('/tests/')}
+            class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-bold text-[#15123A] transition hover:bg-[#EDEDFF]"
+          >
+            {m.home.ctaBrowse}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+          <a
+            href={p('/faq/')}
+            class="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-base font-semibold text-white transition hover:border-white hover:bg-white/10"
+          >
+            {m.nav.faq}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</PageLayout>
+
+<script>
+  // Cosmetic preview on step 2: tapping an option moves the selected dot.
+  document.addEventListener('click', (ev) => {
+    const btn = (ev.target as HTMLElement | null)?.closest<HTMLButtonElement>('[data-q-preview] .quiz-preview-opt');
+    if (!btn) return;
+    const wrap = btn.closest('[data-q-preview]');
+    if (!wrap) return;
+    wrap.querySelectorAll<HTMLButtonElement>('.quiz-preview-opt').forEach((b) => {
+      const on = b === btn;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+  });
+</script>
+
+<style>
+  .hiw-hero,
+  .hiw-cta {
+    background:
+      radial-gradient(120% 90% at 12% 0%, #2b1d78 0%, transparent 55%),
+      radial-gradient(90% 80% at 92% 8%, #5b1a6e 0%, transparent 55%),
+      linear-gradient(180deg, #0b0a1f 0%, #100d2c 60%, #141034 100%);
+  }
+  .hiw-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(80% 75% at 50% 30%, #000 20%, transparent 80%);
+    -webkit-mask-image: radial-gradient(80% 75% at 50% 30%, #000 20%, transparent 80%);
+  }
+  .hiw-glow {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(90px);
+    pointer-events: none;
+  }
+  .hiw-glow-a {
+    width: 30rem;
+    height: 30rem;
+    left: -8rem;
+    top: -12rem;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.5), transparent 65%);
+  }
+  .hiw-glow-b {
+    width: 26rem;
+    height: 26rem;
+    right: -6rem;
+    top: -8rem;
+    background: radial-gradient(circle, rgba(217, 70, 239, 0.38), transparent 65%);
+  }
+  .step-card {
+    box-shadow: 0 24px 60px -46px rgba(24, 27, 52, 0.45);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .step-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--aw-color-line));
+    box-shadow: 0 30px 70px -46px rgba(40, 32, 120, 0.55);
+  }
+  .step-badge {
+    display: inline-flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    font-family: var(--aw-font-heading);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #120f2e;
+    background: var(--accent);
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 22%, transparent);
+  }
+  .step-visual {
+    position: relative;
+    border-radius: 24px;
+    padding: 1rem;
+    background:
+      radial-gradient(90% 80% at 100% 0%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 60%),
+      var(--aw-color-surface);
+  }
+  .mock-window {
+    border-radius: 18px;
+    border: 1px solid var(--aw-color-line);
+    background: var(--aw-color-bg-page);
+    padding: 1.25rem;
+    box-shadow: 0 18px 40px -28px rgba(24, 27, 52, 0.45);
+  }
+  .mock-dark {
+    border-color: rgba(255, 255, 255, 0.12);
+    background: linear-gradient(160deg, #231f5e, #141136);
+    box-shadow: 0 24px 50px -28px rgba(20, 16, 60, 0.8);
+  }
+  .mock-bar {
+    display: flex;
+    gap: 0.35rem;
+    margin-bottom: 0.9rem;
+  }
+  .mock-bar span {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: var(--aw-color-line);
+  }
+  .mock-bar span:nth-child(1) {
+    background: #f87171;
+  }
+  .mock-bar span:nth-child(2) {
+    background: #fbbf24;
+  }
+  .mock-bar span:nth-child(3) {
+    background: #34d399;
+  }
+  .quiz-preview-opt {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    gap: 0.65rem;
+    border-radius: 12px;
+    border: 1px solid var(--aw-color-line);
+    background: var(--aw-color-bg-page);
+    padding: 0.55rem 0.75rem;
+    text-align: left;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--aw-color-text-default);
+    transition: all 0.16s ease;
+  }
+  .quiz-preview-opt:hover {
+    border-color: color-mix(in srgb, var(--aw-color-primary) 45%, var(--aw-color-line));
+  }
+  .quiz-preview-opt.is-active {
+    border-color: var(--aw-color-primary);
+    background: color-mix(in srgb, var(--aw-color-primary) 12%, var(--aw-color-bg-page));
+    font-weight: 700;
+    color: var(--aw-color-primary);
+  }
+  .quiz-preview-dot {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    border-radius: 9999px;
+    border: 2px solid var(--aw-color-line);
+    transition: all 0.16s ease;
+  }
+  .quiz-preview-opt.is-active .quiz-preview-dot {
+    border-color: var(--aw-color-primary);
+    background: radial-gradient(circle, var(--aw-color-primary) 0 40%, transparent 45%);
+  }
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+</style>

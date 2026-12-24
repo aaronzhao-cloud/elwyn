@@ -27,8 +27,8 @@ export function getHeaderData(lang: SiteLang = 'en') {
     links: [
       { text: m.nav.home, href: localePath(lang, '/') },
       { text: m.nav.tests, href: localePath(lang, '/tests/') },
-      { text: m.nav.howItWorks, href: localePath(lang, '/#how-it-works') },
-      { text: m.nav.faq, href: localePath(lang, '/#faq') },
+      { text: m.nav.howItWorks, href: localePath(lang, '/how-it-works/') },
+      { text: m.nav.faq, href: localePath(lang, '/faq/') },
     ],
     actions: [{ variant: 'primary' as const, text: m.nav.cta, href: localePath(lang, '/tests/') }],
   };
@@ -54,8 +54,8 @@ export function getFooterData(lang: SiteLang = 'en') {
       {
         title: m.footer.elwyn,
         links: [
-          { text: m.footer.howItWorks, href: p('/#how-it-works') },
-          { text: m.footer.faq, href: p('/#faq') },
+          { text: m.footer.howItWorks, href: p('/how-it-works/') },
+          { text: m.footer.faq, href: p('/faq/') },
           { text: m.footer.guides, href: en('/guides') },
           { text: m.footer.shouldIChangeJobs, href: en('/guides/should-i-change-jobs') },
           { text: m.footer.whatCareerFitsMe, href: en('/guides/what-career-fits-me') },
