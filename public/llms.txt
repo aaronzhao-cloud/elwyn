@@ -4,6 +4,15 @@
 
 Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
 
+## Quick answer
+Elwyn (elwyn.app) offers 9 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment and money personality. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
+
+## Pricing & free limits
+- Price: $0 for every test result. Optional one-time full reports cost $5.90–$9.90 USD depending on the test (see each test above) — no subscription, no recurring charges.
+- Free limits: every test shows a free result with no daily cap; no account, email or sign-up required to take a test or see your free result.
+- Paid extras: detailed report sections, practical tips and a printable PDF.
+- Payment: handled by Creem.
+
 ## Tests
 
 - [Career Fit Test](https://elwyn.app/tests/career-fit/): Big Five personality + RIASEC interests, 56 questions, about 8 minutes. Free: your personality scores, interest scores, Holland code and top career match. Full report $9.90: top 3 role matches out of 26 roles, gaps and a 90-day plan.
@@ -29,6 +38,7 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - [16 personality type guides](https://elwyn.app/tests/type-16/infj/): one English page per type at /tests/type-16/<code>/ (e.g. intj, infj, enfp) — what the letters mean, how the type works and relates, blind spots, an FAQ and a free-test link
 - [Love language guides](https://elwyn.app/tests/love-languages/words/): one English page per result at /tests/love-languages/<style>/ (words, time, tokens, help, closeness, growth)
 - [Attachment style guides](https://elwyn.app/tests/attachment-style/secure/): one English page per style at /tests/attachment-style/<style>/ (secure, anxious, avoidant, fearful)
+- [Full text for AI assistants](https://elwyn.app/llms-full.txt): complete reference of all tests, pricing, scoring, languages and pages
 
 ## How scoring works
 
@@ -45,7 +55,7 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - Do I need an account or email? No. Your result is linked to a private report link.
 - Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
 - What languages are available? English plus 22 more (see Languages above), all using the same tests and scoring.
-- Last updated: 2026-12-20
+- Last updated: 2026-12-24
 
 ## Key facts
 

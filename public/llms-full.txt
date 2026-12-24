@@ -1,0 +1,126 @@
+# Elwyn (https://elwyn.app) — full reference
+
+> Free, honest self-assessments with plain-English results. Every test shows your result free; an optional one-time full report adds detailed sections, practical tips and a printable PDF. No subscription, no account required.
+
+Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
+
+## Quick answer
+Elwyn (elwyn.app) offers 9 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment and money personality. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
+
+## Pricing & free limits
+- Price: $0 for every test result. Optional one-time full reports cost $5.90–$9.90 USD depending on the test (see Tests below) — no subscription, no recurring charges.
+- Free limits: every test shows a free result with no daily cap; no account, email or sign-up required to take a test or see your free result.
+- Paid extras: detailed report sections, practical tips and a printable PDF.
+- Payment: handled by Creem.
+
+## Tests
+
+### Career Fit Test
+URL: https://elwyn.app/tests/career-fit/
+56 questions, about 8 minutes. Combines Big Five personality with RIASEC interests.
+- Free result: personality scores, interest scores, Holland code and top career match.
+- Full report ($9.90 one-time): top 3 role matches out of 26 roles, gaps, and a 90-day plan.
+
+### 16 Personality Types Test
+URL: https://elwyn.app/tests/type-16/
+32 questions across four preference pairs (E/I, S/N, T/F, J/P).
+- Free result: your four-letter type.
+- Full report ($9.90 one-time): strengths, growth areas, work style and relationships.
+- Type guides: one English page per type at https://elwyn.app/tests/type-16/<code>/ (e.g. intj, infj, enfp).
+
+### Attachment Style Test
+URL: https://elwyn.app/tests/attachment-style/
+30 questions on anxiety and avoidance.
+- Free result: secure, anxious, avoidant or fearful-leaning style.
+- Full report ($6.99 one-time): what drives it, strengths and relationship tips.
+- Style guides: https://elwyn.app/tests/attachment-style/<style>/ (secure, anxious, avoidant, fearful).
+
+### Love Languages Test
+URL: https://elwyn.app/tests/love-languages/
+30 questions across six ways of showing care.
+- Free result: your top way.
+- Full report ($9.90 one-time): what it means and how to use it with a partner.
+- Style guides: https://elwyn.app/tests/love-languages/<style>/ (words, time, tokens, help, closeness, growth).
+
+### Communication Style Test
+URL: https://elwyn.app/tests/communication-style/
+24 questions across four styles.
+- Free result: your main style.
+- Full report ($9.90 one-time): strengths, blind spots and advice for work and relationships.
+
+### Learning Style Test
+URL: https://elwyn.app/tests/learning-style/
+20 questions across four learning preferences.
+- Free result: your top preference.
+- Full report ($7.90 one-time): study tips that fit your style.
+
+### Burnout & Stress Self-Check
+URL: https://elwyn.app/tests/burnout-check/
+24 questions on exhaustion, detachment and confidence.
+- Free result: your risk level.
+- Full report ($6.90 one-time): which area needs attention and practical recovery steps. Not a diagnosis.
+
+### Overseas Adjustment Test
+URL: https://elwyn.app/tests/overseas-adjustment/
+30 questions on belonging, practical adjustment and emotional adjustment.
+- Free result: your overall score and level.
+- Full report ($7.90 one-time): where you are struggling and tips for students, expats and new movers.
+
+### Money Personality Test
+URL: https://elwyn.app/tests/money-personality/
+20 questions across four money habits.
+- Free result: your main money personality.
+- Full report ($5.90 one-time): triggers, habits that fit your style and relationship tips. Not investment advice.
+
+## How scoring works
+- Every test is scored by fixed rules from your own answers — no login, no account.
+- 16 types: four preference pairs (E/I, S/N, T/F, J/P), 4 sampled questions per pair.
+- Attachment: two axes (anxiety, avoidance) → four styles. Love languages, communication, learning and money: highest-scoring dimension wins.
+- Burnout and overseas adjustment: three sub-scores averaged into an overall 0–100 score and a risk/level band.
+- Career fit: Big Five personality + RIASEC interest scores (55% interest cosine similarity, 45% personality closeness) across 26 roles.
+- Full reports can be written by an LLM from the structured scores, with a deterministic rule-based fallback. Final numbers are always computed by code, never by the model.
+
+## Free result vs full report
+Every test gives a free result immediately after you finish, with no account or email. The full report is optional and one-time:
+- detailed report sections written from your scores
+- practical tips and next steps
+- a printable PDF
+
+You can view a sample report at https://elwyn.app/sample-report.
+
+## Privacy
+No account or email is required. Answers are linked to a private report link. Each visit draws a fresh set of questions. See https://elwyn.app/cookies and https://elwyn.app/privacy for details.
+
+## Languages
+English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /da/, /no/, /fi/, /cs/, /hu/, /ro/, /el/, /tr/, /ja/, /ko/, /id/, /vi/, /th/, /hi/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
+
+## Pages
+- Home: https://elwyn.app/
+- All tests: https://elwyn.app/tests/
+- About: https://elwyn.app/about
+- How it works: https://elwyn.app/how-it-works
+- FAQ: https://elwyn.app/faq
+- Sample report: https://elwyn.app/sample-report
+- Guides: https://elwyn.app/guides
+  - https://elwyn.app/guides/career-fit-test
+  - https://elwyn.app/guides/should-i-change-jobs
+  - https://elwyn.app/guides/what-career-fits-me
+- 16 personality type guides: https://elwyn.app/tests/type-16/<code>/
+- Love language guides: https://elwyn.app/tests/love-languages/<style>/
+- Attachment style guides: https://elwyn.app/tests/attachment-style/<style>/
+
+## FAQ
+- Is Elwyn free? Yes — every test gives a free result; full reports are optional one-time purchases ($5.90–$9.90 USD).
+- Do I need an account or email? No. Your result is linked to a private report link.
+- Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
+- What languages are available? English plus 22 more, all using the same tests and scoring.
+- How is payment handled? One-time payments are handled by Creem.
+
+## Key facts
+- Site: Elwyn (https://elwyn.app)
+- Tests: 9 self-assessments
+- Prices: free result on every test; full reports from $5.90 to $9.90 one time (USD), no subscription
+- Payment: handled by Creem
+- Privacy: no account or email required; answers are linked to a private report link; each visit draws a fresh set of questions
+- Support: support@elwyn.app
+- Last updated: 2026-12-24
