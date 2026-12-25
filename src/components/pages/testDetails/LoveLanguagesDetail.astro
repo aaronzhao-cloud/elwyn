@@ -1,0 +1,195 @@
+---
+import { Icon } from 'astro-icon/components';
+import TestIcon from '~/components/common/TestIcon.astro';
+import DetailBottom from './parts/DetailBottom.astro';
+import { detailData } from './_data';
+import type { SiteLang } from '~/i18n/config';
+
+export interface Props {
+  slug: string;
+  lang: SiteLang;
+}
+const { slug, lang } = Astro.props;
+const { test, m, p, answerLine, profilesList } = detailData(slug, lang);
+const ACTIVE = profilesList[0]?.key;
+const HEARTS = ['💌', '⏳', '🎁', '🤝', '🤗', '🌱'];
+---
+
+<div class="relative isolate overflow-hidden pb-24 md:pb-0">
+  <section class="love-hero relative isolate overflow-hidden">
+    <div class="love-blob b1" aria-hidden="true"></div>
+    <div class="love-blob b2" aria-hidden="true"></div>
+    <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 md:px-6 md:pb-20 md:pt-14 lg:grid-cols-[1.05fr_0.95fr]">
+      <div>
+        <p class="mb-4 text-xs font-bold uppercase tracking-wider text-pink-200/80">
+          <a class="hover:text-white" href={p('/tests/')}>{m.testDetail.breadcrumbHome}</a>
+          <span class="mx-1.5">·</span>{test.navTitle}
+        </p>
+        <div class="mb-4 flex items-center gap-4">
+          <TestIcon slug={test.slug} size="lg" class="hidden sm:inline-flex" />
+          <h1 class="font-heading text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-[44px]">{test.title}</h1>
+        </div>
+        <p class="mb-6 max-w-xl text-lg leading-relaxed text-white/80">{test.tagline}</p>
+        <div class="mb-5 flex flex-wrap items-center gap-4">
+          <a id="hero-cta" class="love-cta inline-flex items-center justify-center rounded-full px-7 py-3.5 text-base font-bold text-[#4a0d2c] transition" href={p(`/quiz/${test.slug}/`)}>
+            {m.testDetail.startTest}
+            <Icon name="tabler:heart" class="ml-1.5 h-5 w-5" />
+          </a>
+          <span class="text-sm text-white/70">{answerLine}</span>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          {profilesList.map((x, i) => (
+            <button type="button" class:list={['love-chip', x.key === ACTIVE ? 'is-active' : '']} data-love-tab={x.key}>
+              <span>{HEARTS[i % HEARTS.length]}</span> {x.prof.name}
+            </button>
+          ))}
+        </div>
+        <p class="mt-3 text-xs text-white/55">{m.testDetail.tapHint}</p>
+      </div>
+
+      <div class="love-card mx-auto w-full max-w-md">
+        {profilesList.map((x) => (
+          <div class:list={[x.key === ACTIVE ? '' : 'hidden']} data-love-panel={x.key}>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-pink-200">{test.resultLabel}</span>
+              <span class="text-3xl">{HEARTS[profilesList.indexOf(x) % HEARTS.length]}</span>
+            </div>
+            <h2 class="mt-3 font-heading text-3xl font-bold text-white">{x.prof.name}</h2>
+            {x.prof.tagline ? <p class="mt-1 text-sm font-medium text-pink-200">{x.prof.tagline}</p> : null}
+            <p class="mt-3 text-sm leading-relaxed text-white/75">{x.prof.summary}</p>
+            {x.prof.strengths?.length ? (
+              <ul class="mt-4 space-y-2">
+                {x.prof.strengths.slice(0, 3).map((s) => (
+                  <li class="flex items-start gap-2 text-sm text-white/85"><Icon name="tabler:heart-filled" class="mt-0.5 h-4 w-4 shrink-0 text-pink-300" /><span>{s}</span></li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <article class="mx-auto max-w-5xl px-4 pt-12">
+    {test.intro?.length ? (
+      <div class="space-y-4 text-lg leading-relaxed text-muted">
+        {test.intro.map((para) => <p>{para}</p>)}
+      </div>
+    ) : null}
+
+    <section class="mt-12">
+      <h2 class="mb-2 text-2xl font-bold font-heading md:text-3xl">{m.testDetail.loveHeading}</h2>
+      <p class="mb-5 text-muted">{m.testDetail.tapHint}</p>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {profilesList.map((x, i) => (
+          <div class="rounded-3xl border border-pink-200/60 bg-gradient-to-br from-pink-50/70 via-white to-amber-50/40 p-5 shadow-sm dark:border-pink-500/20 dark:from-pink-500/10 dark:via-slate-900 dark:to-amber-500/5">
+            <div class="mb-3 flex items-center justify-between">
+              <span class="text-2xl">{HEARTS[i % HEARTS.length]}</span>
+              <span class="rounded-full bg-pink-500/10 px-2 py-0.5 text-[11px] font-bold text-pink-700 dark:text-pink-300">{i + 1} / {profilesList.length}</span>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 dark:text-white">{x.prof.name}</h3>
+            <p class="mt-1 text-sm text-muted">{x.prof.tagline}</p>
+            {x.prof.growth?.length ? (
+              <p class="mt-3 flex items-start gap-1.5 text-xs leading-relaxed text-muted">
+                <Icon name="tabler:alert-circle" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-500" />
+                <span><strong class="text-gray-700 dark:text-slate-300">{m.testDetail.loveDrainHeading}:</strong> {x.prof.growth[0]}</span>
+              </p>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {test.highlights?.length ? (
+      <section class="mt-14">
+        <h2 class="mb-4 text-2xl font-bold font-heading md:text-3xl">{m.testDetail.looksAt}</h2>
+        <div class="grid gap-3 sm:grid-cols-2">
+          {test.highlights.map((h, i) => (
+            <div class="flex items-start gap-3 rounded-2xl border border-gray-200/80 bg-white/80 p-4 shadow-sm dark:border-slate-700 dark:bg-slate-900/60">
+              <span class="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-pink-500/12 text-xs font-bold text-pink-700 dark:text-pink-300">{i + 1}</span>
+              <p class="text-[15px] leading-relaxed text-gray-800 dark:text-slate-200">{h}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    ) : null}
+
+    <DetailBottom slug={slug} lang={lang} tone="pink" />
+  </article>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-love-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-love-tab');
+      document.querySelectorAll<HTMLButtonElement>('[data-love-tab]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      document.querySelectorAll<HTMLElement>('[data-love-panel]').forEach((p) => p.classList.toggle('hidden', p.getAttribute('data-love-panel') !== key));
+    });
+  });
+</script>
+
+<style>
+  .love-hero {
+    background:
+      radial-gradient(90% 90% at 88% 8%, rgba(244, 114, 182, 0.4), transparent 55%),
+      radial-gradient(85% 85% at 5% 10%, rgba(251, 191, 36, 0.25), transparent 55%),
+      linear-gradient(170deg, #2a0a24 0%, #43103a 55%, #4a1234 100%);
+  }
+  .love-blob {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(80px);
+    pointer-events: none;
+  }
+  .b1 {
+    width: 26rem;
+    height: 26rem;
+    right: -8rem;
+    top: -10rem;
+    background: radial-gradient(circle, rgba(244, 114, 182, 0.45), transparent 65%);
+  }
+  .b2 {
+    width: 22rem;
+    height: 22rem;
+    left: -8rem;
+    bottom: -12rem;
+    background: radial-gradient(circle, rgba(251, 191, 36, 0.3), transparent 65%);
+  }
+  .love-cta {
+    background: linear-gradient(135deg, #fce7f3 0%, #f9a8d4 60%, #fcd34d 100%);
+    box-shadow: 0 14px 34px -12px rgba(244, 114, 182, 0.55);
+  }
+  .love-cta:hover {
+    transform: translateY(-2px);
+  }
+  .love-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.45rem 0.85rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.06);
+    transition: all 0.15s ease;
+  }
+  .love-chip:hover {
+    border-color: rgba(249, 168, 212, 0.6);
+  }
+  .love-chip.is-active {
+    background: linear-gradient(135deg, #f472b6, #f59e0b);
+    border-color: transparent;
+    color: #fff;
+  }
+  .love-card {
+    border-radius: 1.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.03));
+    padding: 1.5rem;
+    box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+    min-height: 19rem;
+  }
+</style>

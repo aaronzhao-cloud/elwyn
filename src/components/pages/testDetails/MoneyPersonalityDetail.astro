@@ -1,0 +1,204 @@
+---
+import { Icon } from 'astro-icon/components';
+import TestIcon from '~/components/common/TestIcon.astro';
+import DetailBottom from './parts/DetailBottom.astro';
+import { detailData } from './_data';
+import type { SiteLang } from '~/i18n/config';
+
+export interface Props {
+  slug: string;
+  lang: SiteLang;
+}
+const { slug, lang } = Astro.props;
+const { test, m, p, answerLine, profilesList } = detailData(slug, lang);
+const ACTIVE = profilesList[0]?.key;
+const ICONS: Record<string, string> = {
+  security: 'tabler:shield-check',
+  spontaneous: 'tabler:sparkles',
+  planner: 'tabler:clipboard-list',
+  giver: 'tabler:gift',
+};
+const SHARES = ['42%', '21%', '27%', '16%'];
+const styleIcon = (k: string) => ICONS[k] ?? 'tabler:wallet';
+---
+
+<div class="relative isolate overflow-hidden pb-24 md:pb-0">
+  <section class="money-hero relative isolate overflow-hidden">
+    <div class="money-glow" aria-hidden="true"></div>
+    <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 md:px-6 md:pb-20 md:pt-14 lg:grid-cols-[1.02fr_0.98fr]">
+      <div>
+        <p class="mb-4 text-xs font-bold uppercase tracking-wider text-lime-200/80">
+          <a class="hover:text-white" href={p('/tests/')}>{m.testDetail.breadcrumbHome}</a>
+          <span class="mx-1.5">·</span>{test.navTitle}
+        </p>
+        <div class="mb-4 flex items-center gap-4">
+          <TestIcon slug={test.slug} size="lg" class="hidden sm:inline-flex" />
+          <h1 class="font-heading text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-[44px]">{test.title}</h1>
+        </div>
+        <p class="mb-6 max-w-xl text-lg leading-relaxed text-white/80">{test.tagline}</p>
+        <div class="mb-5 flex flex-wrap items-center gap-4">
+          <a id="hero-cta" class="money-cta inline-flex items-center justify-center rounded-full px-7 py-3.5 text-base font-bold text-[#052e16] transition" href={p(`/quiz/${test.slug}/`)}>
+            {m.testDetail.startTest}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+          <span class="text-sm text-white/65">{answerLine}</span>
+        </div>
+        <ul class="flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] text-white/70">
+          <li class="inline-flex items-center gap-1.5"><Icon name="tabler:bolt" class="h-4 w-4 text-lime-300" />{m.report.unlockTrust1}</li>
+          <li class="inline-flex items-center gap-1.5"><Icon name="tabler:file-type-pdf" class="h-4 w-4 text-lime-300" />{m.report.unlockTrust3}</li>
+        </ul>
+      </div>
+
+      <div class="money-card mx-auto w-full max-w-md">
+        <div class="mb-3 flex items-center justify-between gap-2">
+          <span class="text-sm font-semibold text-white/85">{m.testDetail.moneyHeading}</span>
+          <span class="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-lime-200">{test.resultLabel}</span>
+        </div>
+        <div class="space-y-2" role="tablist">
+          {profilesList.map((x, i) => (
+            <button type="button" class:list={['money-row', x.key === ACTIVE ? 'is-active' : '']} data-money-tab={x.key} aria-pressed={x.key === ACTIVE ? 'true' : 'false'}>
+              <span class="row-icon"><Icon name={styleIcon(x.key)} class="h-4 w-4" /></span>
+              <span class="min-w-0 flex-1 text-left">
+                <span class="block truncate text-sm font-bold text-white">{x.prof.name}</span>
+                <span class="row-bar mt-1.5 block h-1.5 overflow-hidden rounded-full bg-white/10"><span class="block h-full rounded-full" style={`width:${SHARES[i % SHARES.length]};background:linear-gradient(90deg,#bef264,#34d399)`}></span></span>
+              </span>
+            </button>
+          ))}
+        </div>
+        {profilesList.map((x) => (
+          <div class:list={['mt-3', x.key === ACTIVE ? '' : 'hidden']} data-money-panel={x.key}>
+            <p class="text-sm leading-relaxed text-white/80">{x.prof.summary}</p>
+          </div>
+        ))}
+        <p class="mt-2 text-[11px] text-white/45">{m.testDetail.tapHint}</p>
+      </div>
+    </div>
+  </section>
+
+  <article class="mx-auto max-w-5xl px-4 pt-12">
+    {test.intro?.length ? (
+      <div class="space-y-4 text-lg leading-relaxed text-muted">
+        {test.intro.map((para) => <p>{para}</p>)}
+      </div>
+    ) : null}
+
+    <section class="mt-12">
+      <div class="grid gap-3 sm:grid-cols-2">
+        {profilesList.map((x) => (
+          <div class="rounded-3xl border border-lime-200/60 bg-gradient-to-br from-lime-50/70 via-white to-emerald-50/40 p-5 shadow-sm dark:border-lime-500/20 dark:from-lime-500/10 dark:via-slate-900 dark:to-emerald-500/5">
+            <div class="mb-2 flex items-center gap-2.5">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-lime-500/15 text-lime-700 dark:text-lime-300">
+                <Icon name={styleIcon(x.key)} class="h-5 w-5" />
+              </span>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 dark:text-white">{x.prof.name}</h3>
+                <p class="text-xs text-muted">{x.prof.tagline}</p>
+              </div>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800 dark:text-slate-200">{x.prof.summary}</p>
+            {x.prof.growth?.length ? (
+              <p class="mt-3 flex items-start gap-1.5 text-xs leading-relaxed text-muted">
+                <Icon name="tabler:alert-circle" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-500" />
+                <span><strong class="text-gray-700 dark:text-slate-300">{m.testDetail.watchOut}:</strong> {x.prof.growth[0]}</span>
+              </p>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {test.highlights?.length ? (
+      <section class="mt-14">
+        <h2 class="mb-4 text-2xl font-bold font-heading md:text-3xl">{m.testDetail.looksAt}</h2>
+        <div class="grid gap-3 sm:grid-cols-2">
+          {test.highlights.map((h, i) => (
+            <div class="flex items-start gap-3 rounded-2xl border border-gray-200/80 bg-white/80 p-4 shadow-sm dark:border-slate-700 dark:bg-slate-900/60">
+              <span class="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-lime-500/12 text-xs font-bold text-lime-700 dark:text-lime-300">{i + 1}</span>
+              <p class="text-[15px] leading-relaxed text-gray-800 dark:text-slate-200">{h}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    ) : null}
+
+    <DetailBottom slug={slug} lang={lang} tone="lime" />
+  </article>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-money-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-money-tab');
+      document.querySelectorAll<HTMLButtonElement>('[data-money-tab]').forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+      document.querySelectorAll<HTMLElement>('[data-money-panel]').forEach((p) => p.classList.toggle('hidden', p.getAttribute('data-money-panel') !== key));
+    });
+  });
+</script>
+
+<style>
+  .money-hero {
+    background:
+      radial-gradient(95% 90% at 88% 8%, rgba(163, 230, 53, 0.34), transparent 55%),
+      radial-gradient(80% 80% at 6% 0%, rgba(16, 185, 129, 0.32), transparent 55%),
+      linear-gradient(170deg, #0a2a10 0%, #0e3315 55%, #123a17 100%);
+  }
+  .money-glow {
+    position: absolute;
+    width: 26rem;
+    height: 26rem;
+    right: -8rem;
+    top: -10rem;
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(163, 230, 53, 0.32), transparent 65%);
+    filter: blur(70px);
+    pointer-events: none;
+  }
+  .money-cta {
+    background: linear-gradient(135deg, #f7fee7 0%, #bef264 60%, #6ee7b7 100%);
+    box-shadow: 0 14px 34px -12px rgba(132, 204, 22, 0.55);
+  }
+  .money-cta:hover {
+    transform: translateY(-2px);
+  }
+  .money-card {
+    border-radius: 1.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+    padding: 1.5rem;
+    box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+  }
+  .money-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: 100%;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    padding: 0.65rem 0.8rem;
+    transition: all 0.15s ease;
+  }
+  .money-row:hover {
+    border-color: rgba(190, 242, 100, 0.55);
+  }
+  .money-row.is-active {
+    background: linear-gradient(120deg, rgba(163, 230, 53, 0.26), rgba(52, 211, 153, 0.16));
+    border-color: rgba(190, 242, 100, 0.7);
+  }
+  .row-icon {
+    display: inline-flex;
+    width: 2.1rem;
+    height: 2.1rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: #d9f99d;
+  }
+</style>

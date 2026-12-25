@@ -1,0 +1,203 @@
+---
+import { Icon } from 'astro-icon/components';
+import TestIcon from '~/components/common/TestIcon.astro';
+import DetailBottom from './parts/DetailBottom.astro';
+import { detailData } from './_data';
+import type { SiteLang } from '~/i18n/config';
+
+export interface Props {
+  slug: string;
+  lang: SiteLang;
+}
+const { slug, lang } = Astro.props;
+const { test, m, p, answerLine, profilesList } = detailData(slug, lang);
+const ACTIVE = profilesList[0]?.key;
+const ICONS: Record<string, string> = {
+  direct: 'tabler:target-arrow',
+  energetic: 'tabler:bolt',
+  supportive: 'tabler:heart-handshake',
+  analytical: 'tabler:chart-bar',
+};
+const styleIcon = (k: string) => ICONS[k] ?? 'tabler:message-circle';
+---
+
+<div class="relative isolate overflow-hidden pb-24 md:pb-0">
+  <section class="comm-hero relative isolate overflow-hidden">
+    <div class="comm-dots" aria-hidden="true"></div>
+    <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 md:px-6 md:pb-20 md:pt-14 lg:grid-cols-[1.02fr_0.98fr]">
+      <div>
+        <p class="mb-4 text-xs font-bold uppercase tracking-wider text-sky-200/80">
+          <a class="hover:text-white" href={p('/tests/')}>{m.testDetail.breadcrumbHome}</a>
+          <span class="mx-1.5">·</span>{test.navTitle}
+        </p>
+        <div class="mb-4 flex items-center gap-4">
+          <TestIcon slug={test.slug} size="lg" class="hidden sm:inline-flex" />
+          <h1 class="font-heading text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-[44px]">{test.title}</h1>
+        </div>
+        <p class="mb-6 max-w-xl text-lg leading-relaxed text-white/80">{test.tagline}</p>
+        <div class="mb-5 flex flex-wrap items-center gap-4">
+          <a id="hero-cta" class="comm-cta inline-flex items-center justify-center rounded-full px-7 py-3.5 text-base font-bold text-[#08243a] transition" href={p(`/quiz/${test.slug}/`)}>
+            {m.testDetail.startTest}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+          <span class="text-sm text-white/65">{answerLine}</span>
+        </div>
+        <ul class="flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] text-white/70">
+          <li class="inline-flex items-center gap-1.5"><Icon name="tabler:bolt" class="h-4 w-4 text-sky-300" />{m.report.unlockTrust1}</li>
+          <li class="inline-flex items-center gap-1.5"><Icon name="tabler:message-circle" class="h-4 w-4 text-sky-300" />{m.report.unlockTrust2}</li>
+        </ul>
+      </div>
+
+      <div class="chat-box mx-auto w-full max-w-md">
+        <div class="mb-3 flex items-center justify-between gap-2">
+          <span class="text-sm font-semibold text-white/85">{m.testDetail.commHeading}</span>
+          <span class="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-sky-200">{test.resultLabel}</span>
+        </div>
+        <div class="scenario-bubble">
+          <span class="text-[10px] font-bold uppercase tracking-wider text-white/45">{m.testDetail.commScenario}</span>
+        </div>
+        <div class="mt-3 flex flex-wrap gap-2">
+          {profilesList.map((x) => (
+            <button type="button" class:list={['comm-tab', x.key === ACTIVE ? 'is-active' : '']} data-comm-tab={x.key}>
+              <Icon name={styleIcon(x.key)} class="h-3.5 w-3.5" /> {x.prof.name}
+            </button>
+          ))}
+        </div>
+        {profilesList.map((x) => (
+          <div class:list={['mt-3', x.key === ACTIVE ? '' : 'hidden']} data-comm-panel={x.key}>
+            <div class="reply-bubble">
+              <p class="text-sm font-semibold text-sky-700 dark:text-sky-300">{x.prof.name}</p>
+              <p class="mt-1 text-sm leading-relaxed text-white/85">{x.prof.relationships || x.prof.summary}</p>
+            </div>
+            {x.prof.tagline ? <p class="mt-2 text-[11px] text-white/50">{x.prof.tagline}</p> : null}
+          </div>
+        ))}
+        <p class="mt-2 text-[11px] text-white/45">{m.testDetail.tapHint}</p>
+      </div>
+    </div>
+  </section>
+
+  <article class="mx-auto max-w-5xl px-4 pt-12">
+    {test.intro?.length ? (
+      <div class="space-y-4 text-lg leading-relaxed text-muted">
+        {test.intro.map((para) => <p>{para}</p>)}
+      </div>
+    ) : null}
+
+    <section class="mt-12">
+      <div class="grid gap-3 sm:grid-cols-2">
+        {profilesList.map((x) => (
+          <div class="rounded-3xl border border-sky-200/60 bg-gradient-to-br from-sky-50/70 via-white to-cyan-50/40 p-5 shadow-sm dark:border-sky-500/20 dark:from-sky-500/10 dark:via-slate-900 dark:to-cyan-500/5">
+            <div class="mb-2 flex items-center gap-2.5">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sky-500/15 text-sky-700 dark:text-sky-300">
+                <Icon name={styleIcon(x.key)} class="h-5 w-5" />
+              </span>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 dark:text-white">{x.prof.name}</h3>
+                <p class="text-xs text-muted">{x.prof.tagline}</p>
+              </div>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800 dark:text-slate-200">{x.prof.summary}</p>
+            {x.prof.tips?.length ? (
+              <p class="mt-3 flex items-start gap-1.5 text-xs leading-relaxed text-muted">
+                <Icon name="tabler:bulb" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-500" />
+                <span><strong class="text-gray-700 dark:text-slate-300">{m.testDetail.tryThis}:</strong> {x.prof.tips[0]}</span>
+              </p>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {test.highlights?.length ? (
+      <section class="mt-14">
+        <h2 class="mb-4 text-2xl font-bold font-heading md:text-3xl">{m.testDetail.looksAt}</h2>
+        <div class="grid gap-3 sm:grid-cols-2">
+          {test.highlights.map((h, i) => (
+            <div class="flex items-start gap-3 rounded-2xl border border-gray-200/80 bg-white/80 p-4 shadow-sm dark:border-slate-700 dark:bg-slate-900/60">
+              <span class="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-sky-500/12 text-xs font-bold text-sky-700 dark:text-sky-300">{i + 1}</span>
+              <p class="text-[15px] leading-relaxed text-gray-800 dark:text-slate-200">{h}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    ) : null}
+
+    <DetailBottom slug={slug} lang={lang} tone="sky" />
+  </article>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-comm-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-comm-tab');
+      document.querySelectorAll<HTMLButtonElement>('[data-comm-tab]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      document.querySelectorAll<HTMLElement>('[data-comm-panel]').forEach((p) => p.classList.toggle('hidden', p.getAttribute('data-comm-panel') !== key));
+    });
+  });
+</script>
+
+<style>
+  .comm-hero {
+    background:
+      radial-gradient(95% 90% at 88% 8%, rgba(56, 189, 248, 0.38), transparent 55%),
+      radial-gradient(80% 80% at 6% 0%, rgba(99, 102, 241, 0.32), transparent 55%),
+      linear-gradient(170deg, #08182b 0%, #0c2440 55%, #0e2c4f 100%);
+  }
+  .comm-dots {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+    background-size: 22px 22px;
+    mask-image: radial-gradient(75% 70% at 50% 30%, #000 15%, transparent 80%);
+    -webkit-mask-image: radial-gradient(75% 70% at 50% 30%, #000 15%, transparent 80%);
+  }
+  .comm-cta {
+    background: linear-gradient(135deg, #e0f2fe 0%, #7dd3fc 60%, #a5b4fc 100%);
+    box-shadow: 0 14px 34px -12px rgba(56, 189, 248, 0.55);
+  }
+  .comm-cta:hover {
+    transform: translateY(-2px);
+  }
+  .chat-box {
+    border-radius: 1.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+    padding: 1.5rem;
+    box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+  }
+  .scenario-bubble {
+    position: relative;
+    border-radius: 1rem 1rem 1rem 0.25rem;
+    background: rgba(255, 255, 255, 0.14);
+    padding: 0.85rem 1rem;
+    color: #fff;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .reply-bubble {
+    position: relative;
+    border-radius: 1rem 1rem 0.25rem 1rem;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(99, 102, 241, 0.24));
+    border: 1px solid rgba(125, 211, 252, 0.35);
+    padding: 0.85rem 1rem;
+  }
+  .comm-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.4rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 0.15s ease;
+  }
+  .comm-tab.is-active {
+    background: #38bdf8;
+    border-color: #38bdf8;
+    color: #08243a;
+  }
+</style>

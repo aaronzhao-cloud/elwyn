@@ -1,0 +1,198 @@
+---
+import { Icon } from 'astro-icon/components';
+import TestIcon from '~/components/common/TestIcon.astro';
+import DetailBottom from './parts/DetailBottom.astro';
+import { detailData } from './_data';
+import type { SiteLang } from '~/i18n/config';
+
+export interface Props {
+  slug: string;
+  lang: SiteLang;
+}
+const { slug, lang } = Astro.props;
+const { test, m, p, answerLine, profilesList, dims, sampleProfile } = detailData(slug, lang);
+const byKey = new Map(profilesList.map((x) => [x.key, x]));
+// axes: y = dims[0] (anxiety), x = dims[1] (avoidance); quadrant keys are `${x}-${y}`
+const TILES = [
+  { q: 'low-high', pos: 'top-left' },
+  { q: 'high-high', pos: 'top-right' },
+  { q: 'low-low', pos: 'bottom-left' },
+  { q: 'high-low', pos: 'bottom-right' },
+].map((t) => ({ ...t, key: test.quadrants?.[t.q], entry: test.quadrants?.[t.q] ? byKey.get(test.quadrants[t.q]) : undefined }));
+const firstKey = TILES.find((t) => t.entry)?.key ?? profilesList[0]?.key;
+const yAxis = dims[0]?.name ?? 'Anxiety';
+const xAxis = dims[1]?.name ?? 'Avoidance';
+---
+
+<div class="relative isolate overflow-hidden pb-24 md:pb-0">
+  <section class="attach-hero relative isolate overflow-hidden">
+    <div class="attach-glow" aria-hidden="true"></div>
+    <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 md:px-6 md:pb-20 md:pt-14 lg:grid-cols-[1.02fr_0.98fr]">
+      <div>
+        <p class="mb-4 text-xs font-bold uppercase tracking-wider text-rose-200/80">
+          <a class="hover:text-white" href={p('/tests/')}>{m.testDetail.breadcrumbHome}</a>
+          <span class="mx-1.5">·</span>{test.navTitle}
+        </p>
+        <div class="mb-4 flex items-center gap-4">
+          <TestIcon slug={test.slug} size="lg" class="hidden sm:inline-flex" />
+          <h1 class="font-heading text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-[44px]">{test.title}</h1>
+        </div>
+        <p class="mb-6 max-w-xl text-lg leading-relaxed text-white/75">{test.tagline}</p>
+        <div class="mb-5 flex flex-wrap items-center gap-4">
+          <a id="hero-cta" class="attach-cta inline-flex items-center justify-center rounded-full px-7 py-3.5 text-base font-bold text-[#4c0519] transition" href={p(`/quiz/${test.slug}/`)}>
+            {m.testDetail.startTest}
+            <Icon name="tabler:arrow-right" class="ml-1.5 h-5 w-5" />
+          </a>
+          <span class="text-sm text-white/65">{answerLine}</span>
+        </div>
+        <ul class="flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] text-white/70">
+          <li class="inline-flex items-center gap-1.5"><Icon name="tabler:bolt" class="h-4 w-4 text-rose-300" />{m.report.unlockTrust1}</li>
+          <li class="inline-flex items-center gap-1.5"><Icon name="tabler:file-type-pdf" class="h-4 w-4 text-rose-300" />{m.report.unlockTrust3}</li>
+        </ul>
+      </div>
+
+      <div class="attach-card mx-auto w-full max-w-md">
+        <div class="mb-4 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <TestIcon slug={test.slug} size="sm" />
+            <span class="text-sm font-semibold text-white/85">{m.testDetail.attachmentHeading}</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-[1.2rem_1fr] gap-2">
+          <span class="flex items-center justify-center text-[10px] font-bold uppercase tracking-wider text-rose-200/70 [writing-mode:vertical-rl] rotate-180">{yAxis}</span>
+          <div class="grid grid-cols-2 gap-2">
+            {TILES.map((t) => (
+              <button type="button" class:list={['quad-tile', t.key === firstKey ? 'is-active' : '']} data-quad={t.key} aria-pressed={t.key === firstKey ? 'true' : 'false'}>
+                <span class="text-base font-bold leading-tight">{t.entry?.prof.name}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+        <p class="mt-2 text-center text-[10px] font-bold uppercase tracking-wider text-rose-200/60">{xAxis} →</p>
+        <p class="mt-2 text-center text-[11px] text-white/45">{m.testDetail.tapHint}</p>
+      </div>
+    </div>
+  </section>
+
+  <article class="mx-auto max-w-4xl px-4 pt-12">
+    {test.intro?.length ? (
+      <div class="space-y-4 text-lg leading-relaxed text-muted">
+        {test.intro.map((para) => <p>{para}</p>)}
+      </div>
+    ) : null}
+
+    <section class="mt-12">
+      <div class="grid gap-3 sm:grid-cols-2" data-quad-panels>
+        {profilesList.map((x) => (
+          <div class:list={['quad-panel rounded-3xl border border-rose-200/60 bg-gradient-to-br from-rose-50/70 via-white to-orange-50/40 p-6 shadow-sm dark:border-rose-500/20 dark:from-rose-500/10 dark:via-slate-900 dark:to-orange-500/5', x.key === firstKey ? '' : 'hidden']} data-quad-panel={x.key}>
+            <div class="mb-2 flex items-center gap-2">
+              <span class="rounded-full bg-rose-500/10 px-2.5 py-0.5 text-[11px] font-bold text-rose-700 dark:text-rose-300">{test.resultLabel}</span>
+            </div>
+            <h3 class="text-2xl font-bold font-heading text-gray-900 dark:text-white">{x.prof.name}</h3>
+            {x.prof.tagline ? <p class="mt-1 text-sm font-medium text-rose-700/80 dark:text-rose-300">{x.prof.tagline}</p> : null}
+            <p class="mt-3 leading-relaxed text-gray-800 dark:text-slate-200">{x.prof.summary}</p>
+            {x.prof.strengths?.length ? (
+              <ul class="mt-4 space-y-1.5 text-sm text-gray-800 dark:text-slate-200">
+                {x.prof.strengths.slice(0, 4).map((s) => (
+                  <li class="flex items-start gap-2"><Icon name="tabler:check" class="mt-0.5 h-4 w-4 shrink-0 text-rose-500" /><span>{s}</span></li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {test.highlights?.length ? (
+      <section class="mt-14">
+        <h2 class="mb-4 text-2xl font-bold font-heading md:text-3xl">{m.testDetail.looksAt}</h2>
+        <div class="grid gap-3 sm:grid-cols-2">
+          {test.highlights.map((h, i) => (
+            <div class="flex items-start gap-3 rounded-2xl border border-gray-200/80 bg-white/80 p-4 shadow-sm dark:border-slate-700 dark:bg-slate-900/60">
+              <span class="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-rose-500/12 text-xs font-bold text-rose-700 dark:text-rose-300">{i + 1}</span>
+              <p class="text-[15px] leading-relaxed text-gray-800 dark:text-slate-200">{h}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    ) : null}
+
+    <DetailBottom slug={slug} lang={lang} tone="rose" />
+  </article>
+</div>
+
+<script>
+  const tiles = document.querySelectorAll<HTMLButtonElement>('[data-quad]');
+  tiles.forEach((tile) => {
+    tile.addEventListener('click', () => {
+      const key = tile.getAttribute('data-quad');
+      tiles.forEach((x) => {
+        const on = x === tile;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', String(on));
+      });
+      document.querySelectorAll<HTMLElement>('[data-quad-panel]').forEach((panel) => {
+        panel.classList.toggle('hidden', panel.getAttribute('data-quad-panel') !== key);
+      });
+      if (window.matchMedia('(max-width: 1023px)').matches) {
+        document.querySelector('[data-quad-panels]')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+  });
+</script>
+
+<style>
+  .attach-hero {
+    background:
+      radial-gradient(95% 90% at 88% 8%, rgba(251, 113, 133, 0.38), transparent 55%),
+      radial-gradient(80% 80% at 6% 0%, rgba(251, 146, 60, 0.25), transparent 55%),
+      linear-gradient(170deg, #2a0a14 0%, #3b0f1f 55%, #451226 100%);
+  }
+  .attach-glow {
+    position: absolute;
+    width: 26rem;
+    height: 26rem;
+    right: -8rem;
+    bottom: -12rem;
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(251, 113, 133, 0.35), transparent 65%);
+    filter: blur(70px);
+    pointer-events: none;
+  }
+  .attach-cta {
+    background: linear-gradient(135deg, #ffe4e6 0%, #fda4af 60%, #fdba74 100%);
+    box-shadow: 0 14px 34px -12px rgba(251, 113, 133, 0.55);
+  }
+  .attach-cta:hover {
+    transform: translateY(-2px);
+  }
+  .attach-card {
+    border-radius: 1.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+    padding: 1.5rem;
+    box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+  }
+  .quad-tile {
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.85rem;
+    text-align: left;
+    color: #fff;
+    transition: all 0.15s ease;
+    min-height: 4.4rem;
+  }
+  .quad-tile:hover {
+    border-color: rgba(253, 164, 175, 0.6);
+  }
+  .quad-tile.is-active {
+    background: linear-gradient(135deg, #fb7185, #f97316);
+    border-color: transparent;
+    box-shadow: 0 14px 30px -14px rgba(251, 113, 133, 0.8);
+  }
+  .quad-tile.is-active span {
+    color: #fff !important;
+  }
+</style>

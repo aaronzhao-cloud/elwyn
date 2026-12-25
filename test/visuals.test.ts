@@ -90,14 +90,55 @@ test('visuals: key pages use the shared visual components', () => {
   for (const f of [
     'src/components/pages/HomeView.astro',
     'src/components/pages/TestsIndexView.astro',
-    'src/components/pages/TestDetailView.astro',
+    'src/components/pages/testDetails/CareerFitDetail.astro',
     'src/components/pages/QuizView.astro',
   ]) {
     assert.match(read(f), /TestIcon|TestCard/, `${f} should use TestIcon or TestCard`);
   }
-  const detail = read('src/components/pages/TestDetailView.astro');
-  for (const marker of ['hero-card', 'peek-opt', 'resultsHeading', 'sticky-cta', 'sampleProfile']) {
-    assert.ok(detail.includes(marker), `TestDetailView should include ${marker}`);
+  // Every test has its own bespoke detail template, dispatched by TestDetailView.
+  const router = read('src/components/pages/TestDetailView.astro');
+  const slugs = [
+    'career-fit',
+    'type-16',
+    'attachment-style',
+    'love-languages',
+    'communication-style',
+    'learning-style',
+    'overseas-adjustment',
+    'burnout-check',
+    'money-personality',
+    'major-fit',
+    'friendship-style',
+    'study-habits',
+    'toxic-friendship',
+  ];
+  for (const slug of slugs) {
+    assert.ok(router.includes(`'${slug}':`), `TestDetailView should dispatch ${slug} to its own template`);
+  }
+  assert.match(router, /<Detail slug=\{slug\} lang=\{lang\} \/>/);
+  for (const f of [
+    'src/components/pages/testDetails/CareerFitDetail.astro',
+    'src/components/pages/testDetails/Type16Detail.astro',
+    'src/components/pages/testDetails/AttachmentStyleDetail.astro',
+    'src/components/pages/testDetails/LoveLanguagesDetail.astro',
+    'src/components/pages/testDetails/CommunicationStyleDetail.astro',
+    'src/components/pages/testDetails/LearningStyleDetail.astro',
+    'src/components/pages/testDetails/OverseasAdjustmentDetail.astro',
+    'src/components/pages/testDetails/BurnoutCheckDetail.astro',
+    'src/components/pages/testDetails/MoneyPersonalityDetail.astro',
+    'src/components/pages/testDetails/MajorFitDetail.astro',
+    'src/components/pages/testDetails/FriendshipStyleDetail.astro',
+    'src/components/pages/testDetails/StudyHabitsDetail.astro',
+    'src/components/pages/testDetails/ToxicFriendshipDetail.astro',
+  ]) {
+    const src = read(f);
+    for (const marker of ['id="hero-cta"', 'DetailBottom', 'detailData(slug, lang)']) {
+      assert.ok(src.includes(marker), `${f} should include ${marker}`);
+    }
+  }
+  const bottom = read('src/components/pages/testDetails/parts/DetailBottom.astro');
+  for (const marker of ['sticky-cta', 'faq', 'otherTests', 'what-you-get']) {
+    assert.ok(bottom.includes(marker), `DetailBottom should include ${marker}`);
   }
   assert.match(read('src/components/pages/ReportView.astro'), /scoreRingHtml/);
   assert.match(read('src/components/pages/QuizView.astro'), /quiz-calm\.png/);
