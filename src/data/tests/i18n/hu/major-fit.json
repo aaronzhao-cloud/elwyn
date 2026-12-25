@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Főiskolai Kvíz",
+  "navTitle": "főiskolai őrnagy",
+  "tagline": "Találja meg azt a tanulmányi területet, amely megfelel az Ön gondolkodásának",
+  "metaDescription": "Ingyenes, 32 kérdésből álló főiskolai vetélkedő diákoknak. Találja meg az Önnek megfelelő tanulmányi területet – technológia, egészségügy, üzlet, művészetek, oktatás, tudomány, jog vagy média –, és 9,90 USD-ért nyissa meg a teljes főbb útmutatót.",
+  "resultLabel": "A legmegfelelőbb területed",
+  "resultMeta": "A nyolc tanulmányi terület egyike",
+  "barsTitle": "Az Ön szakterületi érdeklődése",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a tanulmányi érdeklődéshez. Ez nem tanulmányi értékelés vagy felvételi tanács. Használja kiindulópontként, és beszéljen egy tanárral, tanácsadóval vagy a területen dolgozókkal, mielőtt a szak mellett dönt.",
+  "locked": [
+    "Az Ön számára legmegfelelőbb terület, és mit mond el arról, hogyan szeret dolgozni",
+    "Mely szakok és képzések felelnek meg a legjobban az Ön szakterületének",
+    "Hasznos karrierleírások az Ön szakterületéhez (és milyen is valójában a napi munka)",
+    "Hogyan tesztelheti ezt a területet, mielőtt elkötelezi magát egy diploma megszerzése érdekében",
+    "Tiszta PDF, amelyet megőrizhet és megbeszélhet egy szülővel vagy tanácsadóval"
+  ],
+  "intro": [
+    "A tanulnivaló kiválasztása olyan tesztnek tűnhet, amelyen nem szabad megbukni. Ez a 32 kérdésből álló főiskolai kvíz nyolc szélesebb tanulmányi területet vizsgál meg: technológia és mérnöki munka, egészségügy és orvostudomány, üzlet és pénzügy, művészet és design, oktatás és szociális munka, tudomány és környezetvédelem, jog és közpolitika, valamint média és kommunikáció.",
+    "Tekintse meg ingyenesen a legmegfelelőbb mezőt. Nyissa meg a teljes fő útmutatót 9,90 USD-ért, hogy megtekinthesse a megfelelő szakokat és tanfolyamokat, a másik oldalon a karrierlehetőségeket, és hogyan tesztelheti a területet, mielőtt elkötelezi magát."
+  ],
+  "highlights": [
+    "Technológia és tervezés – építés, rögzítés, kódolás és rendszerek",
+    "Egészségügy és orvostudomány – segít az embereknek, hogy egészségesek maradjanak",
+    "Üzlet és pénzügy – pénz, piacok, csapatok és ötletek",
+    "Arts & Design – olyan dolgok létrehozása, amelyeket az emberek láthatnak, hallhatnak és érezhetnek",
+    "Oktatás és szociális munka – emberek tanítása, felkészítése és támogatása",
+    "Tudomány és környezet – kutatás, kísérletek és a természeti világ",
+    "Jog, politika és közpolitika – szabályok, tisztesség és nyilvános döntések",
+    "Média és kommunikáció – történetek, üzenetek és közönség"
+  ],
+  "faq": [
+    {
+      "q": "Ez ugyanaz, mint egy karrierteszt?",
+      "a": "Kapcsolódó, de ez a kvíz a tanulmányi területet választó diákokat célozza meg. Leszűkíti az érdeklődési körének megfelelő tanulmányi területeket, majd összekapcsolja azokat a szakokkal és a lehetséges karrierekkel."
+    },
+    {
+      "q": "Mennyire pontos egy ingyenes nagyobb kvíz?",
+      "a": "Ez egy reflexió eszköz, nem garancia. Megmutatja a legerősebb érdeklődési köreit és mintáit. Használja kiindulási pontként az eredményt, majd ellenőrizze egy kis projekttel, vagy beszéljen olyan emberekkel, akik az adott területet tanulmányozzák."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a legmegfelelőbb mezőny és a nyolc pontsor. Fizetett (9,90 USD, egyszer): a teljes fő útmutató a megfelelő szakokkal, karrierleírásokkal és a jelentkezés előtti tesztelési módszerekkel."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    },
+    {
+      "q": "Az eredmények az Egyesült Államokon kívül működnek?",
+      "a": "Igen. A szakterületek és szakok szélesek, és a javaslatokat hozzárendelheti a lakóhelyén elérhető fokozatokhoz és belépési útvonalakhoz."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Technológia és mérnöki munka"
+    },
+    {
+      "key": "health",
+      "name": "Egészség és orvostudomány"
+    },
+    {
+      "key": "business",
+      "name": "Üzlet és pénzügyek"
+    },
+    {
+      "key": "arts",
+      "name": "Arts & Design"
+    },
+    {
+      "key": "social",
+      "name": "Oktatás és szociális munka"
+    },
+    {
+      "key": "science",
+      "name": "Tudomány és környezet"
+    },
+    {
+      "key": "law",
+      "name": "Jog és közpolitika"
+    },
+    {
+      "key": "media",
+      "name": "Média és kommunikáció"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Szeretek kitalálni, hogyan működnek a szoftverek, alkalmazások vagy gépek."
+    },
+    {
+      "id": "tc2",
+      "text": "Szeretem a problémákat lépésről lépésre megoldani, amíg végre nem sikerül valami."
+    },
+    {
+      "id": "tc3",
+      "text": "Örülnék, ha egyszerű alkalmazást, weboldalt vagy robotot építenék."
+    },
+    {
+      "id": "tc4",
+      "text": "Kényelmesen töltöm az időt számokkal, logikával és technikai rendszerekkel."
+    },
+    {
+      "id": "he1",
+      "text": "Nagyon érdekel, hogy segítsek az embereknek jobban érezni magukat testben vagy elmében."
+    },
+    {
+      "id": "he2",
+      "text": "Érdekel az emberi test és a betegség működése."
+    },
+    {
+      "id": "he3",
+      "text": "Nyugodt maradnék, ha segítenék valakinek, aki beteg vagy sérült."
+    },
+    {
+      "id": "he4",
+      "text": "Egy klinikán, kórházban vagy egészségügyi laborban végzett munka jelentőségteljesnek tűnik számomra."
+    },
+    {
+      "id": "bu1",
+      "text": "Szeretem megtalálni a pénzmegtakarítási, pénzkereseti vagy valami jobb működési módokat."
+    },
+    {
+      "id": "bu2",
+      "text": "Szeretek egy csapatot vezetni vagy ötletet adni."
+    },
+    {
+      "id": "bu3",
+      "text": "Kíváncsi vagyok a cégek, a piacok és a pénz működésére."
+    },
+    {
+      "id": "bu4",
+      "text": "Élvezném a saját kisvállalkozásomat vagy egy költségvetéssel rendelkező projektet."
+    },
+    {
+      "id": "ar1",
+      "text": "Szeretek olyan dolgokat készíteni, amelyek szépnek tűnnek, hangzanak vagy éreznek."
+    },
+    {
+      "id": "ar2",
+      "text": "A mindennapi dolgokban észreveszem a dizájnt, a színt és a stílust."
+    },
+    {
+      "id": "ar3",
+      "text": "Szeretek rajzolni, szerkeszteni, tervezni vagy alkotni, hogy kifejezzem egy ötletet."
+    },
+    {
+      "id": "ar4",
+      "text": "Kreatív munkából szeretnék portfóliót építeni."
+    },
+    {
+      "id": "so1",
+      "text": "Élvezem a dolgok magyarázatát, amíg valaki végre meg nem érti."
+    },
+    {
+      "id": "so2",
+      "text": "Szeretek segíteni az embereknek problémáik és terveik megoldásában."
+    },
+    {
+      "id": "so3",
+      "text": "Láthattam magam, amint tanítok, tanítok vagy támogatok gyerekeket vagy felnőtteket."
+    },
+    {
+      "id": "so4",
+      "text": "Energiát ad, ha meghallgatom az embereket, és éreztetem velük, hogy befogadnak."
+    },
+    {
+      "id": "sc1",
+      "text": "Szeretném megérteni, hogyan működik valójában a természet, az anyag vagy az univerzum."
+    },
+    {
+      "id": "sc2",
+      "text": "Szeretek kísérleteket vagy kutatásokat végezni egy ötlet tesztelése érdekében."
+    },
+    {
+      "id": "sc3",
+      "text": "Szeretem azokat a témákat, ahol megkérdezed, miért, és bizonyítékokat keresel."
+    },
+    {
+      "id": "sc4",
+      "text": "A laborban, a terepen vagy a kutatásban végzett munka izgalmasan hangzik."
+    },
+    {
+      "id": "la1",
+      "text": "Szeretek körültekintően vitatkozni, és mindkét oldalt megvizsgálni."
+    },
+    {
+      "id": "la2",
+      "text": "Észreveszem, ha valami igazságtalan, és szeretném kijavítani a mögötte álló szabályt."
+    },
+    {
+      "id": "la3",
+      "text": "Szívesen olvasok a törvényekről, a politikáról vagy a nyilvános döntések meghozataláról."
+    },
+    {
+      "id": "la4",
+      "text": "El tudnám képzelni, hogy egy vitában vagy hivatalos keretek között beszéljek másokért."
+    },
+    {
+      "id": "me1",
+      "text": "Szeretek olyan történeteket mesélni, amiket az emberek szeretnének megnézni vagy elolvasni."
+    },
+    {
+      "id": "me2",
+      "text": "Szeretek bejegyzéseket, videókat, podcastokat vagy cikkeket készíteni a közönség számára."
+    },
+    {
+      "id": "me3",
+      "text": "Észreveszem, mi készteti az embereket egy-egy üzenetre, hogy rákattanjanak és törődnek vele."
+    },
+    {
+      "id": "me4",
+      "text": "Szívesen írnék, filmeznék vagy kampányt vezetnék egy márka vagy ügy érdekében."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Technológia és mérnöki munka",
+      "tagline": "Szeretsz működő dolgokat építeni.",
+      "summary": "Vonzanak a rendszerek, a logika és a dolgok működése. Szereted a világos válaszokkal kapcsolatos problémákat, és élvezed a kísérletezést, amíg végre sikerül valami.",
+      "strengths": [
+        "Logikus problémamegoldás és kitartás, ha valami nem sikerül",
+        "Kényelmes tanulási technikai eszközök és rendszerek",
+        "Jó egy ötletet működővé alakítani",
+        "Kíváncsi, hogyan épülnek fel alatta a dolgok"
+      ],
+      "growth": [
+        "Rohanhat az építkezésbe, mielőtt megvizsgálná, mire van szükségük az embereknek",
+        "Türelmetlen lehetsz a nyitott végű, érzelmi problémákkal szemben",
+        "A kommunikáció és a csapatmunka ugyanolyan fontos, mint a kód vagy a gépek"
+      ],
+      "work": "Megtekintendő szakok: számítástechnika, szoftverfejlesztés, adattudomány, információs rendszerek, elektro- vagy gépészet. Tipikus irányok: szoftverfejlesztő, adatelemző, mérnök, terméképítő és műszaki támogatás. A napi munka sok koncentrált problémamegoldás, tesztelés és fejlesztés.",
+      "tips": [
+        "Építsen fel egy apró projektet ebben a hónapban – egy egyszerű webhelyet, forgatókönyvet vagy javítást",
+        "Próbáljon ki egy bevezető programozási, mérnöki vagy adattanfolyamot, mielőtt elkötelezi magát",
+        "Beszéljen egy tanulóval vagy dolgozóval a terepen egy átlagos hétről",
+        "Ellenőrizze a kívánt diplomák matematikai követelményeit"
+      ]
+    },
+    "health": {
+      "name": "Egészség és orvostudomány",
+      "tagline": "Azt szeretnéd, hogy a munkád segítsen valakinek jobban érezni magad.",
+      "summary": "Gondoskodó vagy, gyakorlatias vagy a nyomás alatt, és érdeklődsz az emberek működése iránt. Szereted a munka gondolatát, amely láthatóan befolyásolja valaki egészségét vagy jólétét.",
+      "strengths": [
+        "Kitartó és gondoskodó a nehézségekkel küzdő emberekkel",
+        "Jól követi a részletes folyamatokat",
+        "Hajlandó kemény tartalmat tanulni, ami később kifizetődik",
+        "Erős felelősségérzet másokért"
+      ],
+      "growth": [
+        "Előbbre helyezheti mások szükségleteit, mint saját energiáját",
+        "Egyes egészségügyi útvonalak hosszúak és versenyképesek – tervezd meg a hosszú játékot",
+        "Rendben kell lennie a vérrel, a nyomással és a nehéz beszélgetésekkel"
+      ],
+      "work": "Megtekintendő szakok: ápolás, orvostudomány, közegészségügy, gyógyszerészet, gyógytorna, orvosbiológia. A tipikus irányok közé tartozik az ápolónő, a klinikus, a gyógyszerész, az egészségügyi kutató vagy az egészségügyi rendszergazda. A napi munkában keveredik az emberek felé irányuló gondoskodás, a tudomány és a szigorú eljárások.",
+      "tips": [
+        "Önkéntes vagy részmunkaidős gondozással kapcsolatos környezetben",
+        "Vedd komolyan a biológiát vagy a kémiát – ezek nyitva tartják az egészségügyi végzettségeket",
+        "Beszéljen egy nővérrel, gyógyszerészsel vagy orvossal a munka unalmas részeiről",
+        "Nézze meg a diplomák hosszát és költségét az Ön országában"
+      ]
+    },
+    "business": {
+      "name": "Üzlet és pénzügyek",
+      "tagline": "Szereted, hogy a dolgok jól menjenek – és fejlődjenek.",
+      "summary": "Kíváncsi vagy a pénzre, a piacokra és a szervezetek működésére. Szeretsz döntéseket hozni, összehívni az embereket, és látni, ahogy egy terv valódi eredményekké válik.",
+      "strengths": [
+        "Jó a lehetőségek felfedezésében és a kompromisszumok mérlegelésében",
+        "Kényelmes átvenni a vezetést, ha egy csoportnak irányításra van szüksége",
+        "Praktikus számokkal, pénzzel és tervekkel",
+        "Jól elmagyarázni egy ötletet másoknak"
+      ],
+      "growth": [
+        "Hajszolhatja a következő lehetőséget, és elveszítheti türelmét a részletek miatt",
+        "Nem minden probléma verseny – figyelje a morált",
+        "Az etika és a hosszú távú bizalom többet jelent, mint a gyors győzelem"
+      ],
+      "work": "Megnézendő szakok: ügyvitel, pénzügy, számvitel, közgazdaságtan, marketing, nemzetközi üzlet. A tipikus irányok közé tartozik az elemző, a könyvelő, az üzemeltetési vezető, az értékesítés, a tanácsadó vagy az alapító. A napi munka találkozók, számok, döntések és az emberekkel való beszélgetés.",
+      "tips": [
+        "Futtasson egy kis pénzes projektet: költségvetést, viszonteladási oldalt vagy klub költségvetését",
+        "Próbáljon ki egy táblázatkezelési és számviteli alapismereti kurzust",
+        "Csatlakozz egy üzleti vagy pénzügyi klubhoz az iskolában vagy az egyetemen",
+        "Készítsen interjút valakivel, aki helyi vállalkozást vezet a héttel kapcsolatban"
+      ]
+    },
+    "arts": {
+      "name": "Arts & Design",
+      "tagline": "Képben, formában és hangban látja a világot.",
+      "summary": "Te vizuális vagy, eredeti és a legboldogabb dolgokat készítesz. Észreveszed a szépséget és a dizájnt a mindennapokban, és szereted a munkát, ahol a saját ízlésed számít.",
+      "strengths": [
+        "Erős vizuális vagy kreatív szem",
+        "Eredeti ötletek és kísérletezési hajlandóság",
+        "Jó érzések és üzenetek kifejezésében a munkán keresztül",
+        "Fegyelmezett, ha törődik egy projekttel"
+      ],
+      "growth": [
+        "A következetes gyakorlás helyett várhat az ihletre",
+        "A kreatív elutasítás csípős lehet – alakíts ki rutint a folytatáshoz",
+        "Tanuljon eleget a költségvetésről és az ügyfelekről, hogy megvédje munkáját"
+      ],
+      "work": "Megtekintendő szakok: grafikai tervezés, építészet, illusztráció, divat, ipari formatervezés, film vagy animáció. Tipikus irányok: tervező, illusztrátor, építész, animátor vagy kreatív igazgató. A napi munka a készítés, a szerkesztés, a kritika és az ötletek bemutatása.",
+      "tips": [
+        "Indítson el egy kis portfóliót három kész darabbal",
+        "Próbáljon ki egy ingyenes tervezési vagy rajztanfolyamot egy hétig",
+        "Kérdezzen meg egy dolgozó tervezőt, hogyan szerezte meg az első fizetett állását",
+        "Ellenőrizze, hogy milyen portfólióra vagy felvételi tesztekre van szüksége a választott kurzusának"
+      ]
+    },
+    "social": {
+      "name": "Oktatás és szociális munka",
+      "tagline": "Szeretsz segíteni az embereknek önmagukba való fejlődésben.",
+      "summary": "Türelmes, bátorító és jól olvasod az embereket. Energiát kapsz abból, ha elmagyarázol, meghallgatsz és segítesz valakinek átvészelni egy nehéz pillanatot.",
+      "strengths": [
+        "Jól érthető, türelmes nyelven magyarázza el a dolgokat",
+        "Meleg és nyugodt a különböző hátterű emberekkel",
+        "Észreveszi, ha valaki kimarad vagy küzd",
+        "Jó az idő múlásával bizalmat építeni"
+      ],
+      "growth": [
+        "Hazaviheti mások problémáit",
+        "Meg kell védened a saját idődet és korlátokat kell szabnod",
+        "Nem mindenki akar változtatni – tanuljon meg visszalépni"
+      ],
+      "work": "Megtekintendő szakok: oktatás, szociális munka, kisgyermekkori nevelés, tanácsadás, szociológia vagy pszichológia. A tipikus irányok közé tartozik a tanár, a szociális munkás, a tanácsadó, az ifjúsági munkás vagy az emberközpontú szerepek a HR-ben. A napi munka az emberek, a tervezés és a nehéz beszélgetések.",
+      "tips": [
+        "Néhány hétig oktasson egy fiatalabb diákot, vagy önkénteskedjen gyerekekkel",
+        "Látogassa meg vagy árnyékolja be egy osztálytermet vagy közösségi központot",
+        "Ellenőrizze a tanárok minősítési és engedélyezési követelményeit az Ön területén",
+        "Olvass el egy rövid bevezetőt a pszichológiáról vagy a gyermekfejlődésről"
+      ]
+    },
+    "science": {
+      "name": "Tudomány és környezet",
+      "tagline": "Meg akarod érteni, hogyan működnek a dolgok valójában.",
+      "summary": "Megkérdezed, miért, szereted a bizonyítékokat, és szívesen belemélyedsz egy témába. Meg akarja érteni a természeti világot, vagy megfelelően tesztelni szeretné az ötleteket.",
+      "strengths": [
+        "Erős kíváncsiság és türelem a részletek iránt",
+        "Jó a tesztek megtervezésében és a bizonyítékok figyelmes elolvasásában",
+        "Örülök, hogy időt tölthetek mély tudásanyag elsajátításával",
+        "Őszinte arról, hogy az adatok mit mutatnak és mit nem"
+      ],
+      "growth": [
+        "Előnyben részesítheti a kutatást, mint a rendetlen valós döntéseket",
+        "A hosszú projekteknek rutinokra van szükségük, hogy ne akadjanak el",
+        "Ha elmagyarázod a munkádat a nem tudósoknak, érdemes fejleszteni"
+      ],
+      "work": "Megnézendő szakok: biológia, kémia, fizika, matematika, környezettudomány, földtudomány vagy mezőgazdaság. Tipikus irányok: kutató, laboráns, környezetvédelmi szakember, adattudós vagy természettudományos tanár. A napi munka kísérletezés, elemzés, terepmunka vagy modellezés.",
+      "tips": [
+        "Végezzen otthon egy kis kísérletet vagy polgári tudományos projektet",
+        "Vedd komolyan a matematikát – ez nyitja meg a legtöbb tudományos fokozatot",
+        "Beszéljen egy kutatóval vagy laboratóriumi dolgozóval a napjukról",
+        "Próbáljon ki egy ingyenes online tudományos vagy statisztikai tanfolyamot"
+      ]
+    },
+    "law": {
+      "name": "Jog és közpolitika",
+      "tagline": "Téged érdekel, hogy mi a tisztességes, és hogyan hozzák meg a döntéseket.",
+      "summary": "Szereted a világos szabályokat, az erős érveket és azon gondolkodsz, hogyan bánjanak egymással az emberek. Észreveszi, ha valami igazságtalan, és segíteni szeretne a rendszer javításában.",
+      "strengths": [
+        "Jól mérlegeli az érv mindkét oldalát",
+        "Óvatosan a megfogalmazással és a részletekkel",
+        "Hajlandó megszólalni, ha valami igazságtalan",
+        "Kíváncsi a hatalomra, a szabályokra és a közéletre"
+      ],
+      "growth": [
+        "Belerándulhat olyan vitákba, amelyek nem számítanak",
+        "Nem kell minden nézeteltérést megnyerni",
+        "A lassú intézmények próbára teszik a türelmedet"
+      ],
+      "work": "Megtekintendő szakok: jog, politológia, közpolitika, nemzetközi kapcsolatok vagy kriminológia. A tipikus irányok közé tartozik a jogász, a szakpolitikai elemző, a köztisztviselő, a megfelelésért felelős tiszt vagy egy civil szervezet ügyvédje. A napi munka olvasás, írás, vita és tárgyalás.",
+      "tips": [
+        "Kövessen egy helyi bírósági ügyet vagy politikai vitát, és írjon egy rövid összefoglalót",
+        "Csatlakozz egy vitaklubhoz vagy próbapróbához, ha az iskoládban van ilyen",
+        "Beszéljen egy ügyvéddel vagy a közszféra dolgozójával az unalmas részekről",
+        "Ellenőrizze a jogi diplomák vizsga- vagy belépési követelményeit, ahol él"
+      ]
+    },
+    "media": {
+      "name": "Média és kommunikáció",
+      "tagline": "El kell mesélned egy történetet – és tudod, hogyan érd el az embereket.",
+      "summary": "Kíváncsi vagy az emberekre és az üzenetekre. Szeretsz írni, filmezni, posztolni vagy beszélni, és észreveszed, mi készteti a közönség figyelmét.",
+      "strengths": [
+        "Jól tudja megragadni az ötletet úgy, ahogyan mások szeretnék nézni vagy olvasni",
+        "Kényelmes közönség elé tárni a munkáját",
+        "Gyorsan megtanul új platformokat és formátumokat",
+        "Jó egy történetet különböző emberekhez igazítani"
+      ],
+      "growth": [
+        "Sok a zaj – a következetesség többet számít, mint a viralitás",
+        "Összetévesztheti a figyelmet a minőséggel",
+        "Tanulja meg az üzleti oldalt, hogy munkája támogassa Önt"
+      ],
+      "work": "Megtekintendő szakok: újságírás, kommunikáció, reklám vagy PR, film és média, vagy digitális marketing. Tipikus irányok: újságíró, tartalomstratégia, PR-szakember, szövegíró, videó producer vagy közösségi média menedzser. A napi munka a kutatás, az alkotás, a publikálás és annak mérése.",
+      "tips": [
+        "Indítson el egy kis csatornát, blogot vagy podcastot, és tegye közzé háromszor",
+        "Készítsen interjút három emberrel az Ön által érdekesnek talált területen",
+        "Futtasson egy kis kampányt egy iskolai klub vagy ügy érdekében",
+        "Ellenőrizze, hogy mely kurzusok tartalmaznak valódi portfóliókat vagy szakmai gyakorlatokat"
+      ]
+    }
+  }
+}

@@ -56,7 +56,7 @@
     "heroTagline": "Öz değerlendirmeler",
     "heroTitleA": "Kendinizi biraz daha iyi tanıyın.",
     "heroTitleB": "Sonucunuzu ücretsiz görün.",
-    "heroSubtitle": "Kariyer uyumu ve kişilik türünden bağlanma tarzı, iletişim, para alışkanlıkları ve tükenmişliğe kadar dokuz hızlı öz değerlendirme. Dürüstçe yanıt verin, sonucunuzu ücretsiz görün ve yalnızca ayrıntıyı istiyorsanız tam raporun kilidini açın.",
+    "heroSubtitle": "Hızlı öz değerlendirmeler - kariyer uyumu ve kişilik türünden bağlanma tarzına, arkadaşlığa, çalışmaya, para alışkanlıklarına ve tükenmişliğe kadar. Dürüstçe yanıt verin, sonucunuzu ücretsiz görün ve yalnızca ayrıntıyı istiyorsanız tam raporun kilidini açın.",
     "browseAll": "Tüm testlere göz atın",
     "careerFit": "Kariyer uyumu testi",
     "noteTitle": "Tasarım gereği dürüst:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Bir test seçin",
-        "description": "İşi, kişiliği, ilişkileri, öğrenmeyi, parayı ve stresi kapsayan dokuz test."
+        "description": "İşi, kişiliği, ilişkileri, arkadaşlığı, çalışmayı, öğrenmeyi, parayı ve stresi kapsayan testler."
       },
       {
         "title": "2. Dürüstçe cevap verin",

@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de style d'amitié",
+  "navTitle": "Style d'amitié",
+  "tagline": "Découvrez quel genre d'ami vous êtes - et l'ami dont vous avez besoin",
+  "metaDescription": "Test d'amitié gratuit de 24 questions. Découvrez si vous êtes l'ancre, l'étincelle, l'auditeur ou le tireur droit, puis débloquez votre guide d'amitié complet pour 5,90 $.",
+  "resultLabel": "Votre style d'amitié",
+  "resultMeta": "Un des quatre styles d'amis",
+  "barsTitle": "Vos quatre styles d'amitié",
+  "disclaimer": "Ce rapport est un guide d'auto-réflexion sur les habitudes d'amitié et de communication. Ce n’est ni une thérapie ni un diagnostic. Si une amitié vous semble dangereuse ou émotionnellement nocive, parlez-en à une personne de confiance ou à un professionnel qualifié.",
+  "locked": [
+    "Votre principal style d’amitié et ce qui le motive",
+    "Ce que vos amis apprécient le plus chez vous et ce qui pourrait leur manquer",
+    "Comment vous apparaissez dans les amitiés proches et les discussions de groupe",
+    "Comment être un meilleur ami sans se perdre",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Certains amis sont ceux qui se souviennent de votre anniversaire et se présentent le jour du déménagement. Certains transforment un mardi ennuyeux en histoire. Certains écoutent sans juger. Certains vous disent la vérité quand vous avez besoin de l’entendre. Ce test de 24 questions examine quatre styles d'amitié : l'ancre, l'étincelle, l'auditeur et le tireur droit.",
+    "Découvrez gratuitement votre style d'amitié principal. Débloquez le guide complet pour 5,90 $ pour comprendre comment votre style se manifeste dans les amitiés proches, où il peut heurter les gens dans le mauvais sens et comment devenir un ami plus stable."
+  ],
+  "highlights": [
+    "The Anchor – fiable, loyal et toujours là quand ça compte",
+    "The Spark – amusant, énergique et idéal pour rassembler les gens",
+    "L'auditeur - calme, empathique et facile à ouvrir",
+    "The Straight Shooter – honnête, direct et doué pour donner de vrais conseils"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce un test pour une seule personne ou pour des amis à passer ensemble ?",
+      "a": "Cette version est destinée à une seule personne : elle décrit le genre d'ami que vous êtes. Prenez-le vous-même, puis comparez votre résultat avec celui d'un ami ou de votre meilleur ami."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre style d'amitié principal et les quatre barres de score. Payant (5,90 $, une fois) : le guide complet avec ce que vos amis apprécient chez vous, les angles morts et des conseils pratiques pour des amitiés plus étroites."
+    },
+    {
+      "q": "Est-ce la même chose qu'un quiz de meilleur ami ?",
+      "a": "Non. Un quiz sur les meilleurs amis vérifie généralement qui sait quelles réponses. Ce test examine comment vous vous présentez naturellement en tant qu'ami, le résultat est donc utile avec tous vos amis."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    },
+    {
+      "q": "Les hommes peuvent-ils également passer ce test ?",
+      "a": "Oui. Il est écrit pour tout le monde, même s’il est particulièrement populaire auprès des femmes et des groupes d’amis proches."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "L'ancre"
+    },
+    {
+      "key": "spark",
+      "name": "L'étincelle"
+    },
+    {
+      "key": "listener",
+      "name": "L'auditeur"
+    },
+    {
+      "key": "straight",
+      "name": "Le tireur droit"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Je me souviens des petits détails que mes amis me racontent sur leur vie."
+    },
+    {
+      "id": "a2",
+      "text": "Mes amis savent qu’ils peuvent compter sur moi pour être présent lorsque je dis que je le ferai."
+    },
+    {
+      "id": "a3",
+      "text": "Je prends contact avec mes amis lorsqu'ils ont quelque chose de stressant à venir."
+    },
+    {
+      "id": "a4",
+      "text": "J'entretiens des amitiés même lorsque nous ne parlons pas tous les jours."
+    },
+    {
+      "id": "a5",
+      "text": "Lorsqu’un ami est en difficulté, je suis l’une des premières personnes qu’il appelle."
+    },
+    {
+      "id": "a6",
+      "text": "Je prends du temps pour mes amis même lorsque mon emploi du temps est chargé."
+    },
+    {
+      "id": "s1",
+      "text": "C'est généralement moi qui propose un plan pour le week-end."
+    },
+    {
+      "id": "s2",
+      "text": "Je peux facilement parler à de nouvelles personnes et les intégrer au groupe."
+    },
+    {
+      "id": "s3",
+      "text": "J'aime faire rire mes amis lorsqu'ils se sentent déprimés."
+    },
+    {
+      "id": "s4",
+      "text": "J'aime surprendre mes amis avec des idées spontanées ou de petites aventures."
+    },
+    {
+      "id": "s5",
+      "text": "J'apporte de l'énergie dans une pièce et j'aide un groupe à se détendre."
+    },
+    {
+      "id": "s6",
+      "text": "Je n’hésite pas à célébrer les bonnes nouvelles avec mes amis."
+    },
+    {
+      "id": "l1",
+      "text": "Des amis viennent me voir lorsqu'ils ont besoin de discuter de quelque chose."
+    },
+    {
+      "id": "l2",
+      "text": "Je remarque quand l'humeur d'un ami change avant tout le monde."
+    },
+    {
+      "id": "l3",
+      "text": "Je laisse mes amis finir leur histoire au lieu de donner des conseils tout de suite."
+    },
+    {
+      "id": "l4",
+      "text": "Je pose des questions de suivi qui aident les amis à se sentir compris."
+    },
+    {
+      "id": "l5",
+      "text": "Je peux passer la mauvaise journée d'un ami sans essayer de tout réparer."
+    },
+    {
+      "id": "l6",
+      "text": "Les gens me disent que je suis facile à ouvrir."
+    },
+    {
+      "id": "t1",
+      "text": "Je dis la vérité à mes amis même si ce n’est pas ce qu’ils veulent entendre."
+    },
+    {
+      "id": "t2",
+      "text": "Je peux signaler une mauvaise relation ou une mauvaise décision sans provoquer de drame."
+    },
+    {
+      "id": "t3",
+      "text": "Je suis direct lorsque les plans ou les promesses échouent."
+    },
+    {
+      "id": "t4",
+      "text": "Je préfère être honnête maintenant plutôt que contrarié plus tard."
+    },
+    {
+      "id": "t5",
+      "text": "Je donne des conseils spécifiques et pratiques au lieu de simplement de la sympathie."
+    },
+    {
+      "id": "t6",
+      "text": "Je fixe des limites claires lorsque mes amis m'en demandent trop."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "L'ancre",
+      "tagline": "Vous êtes l’ami que les gens appellent quand cela compte vraiment.",
+      "summary": "Vous vous présentez. Vous vous souvenez de ce que vos amis vous disent, tenez parole et restez en contact pendant les saisons chargées. Les gens se détendent autour de vous parce qu’ils savent que vous n’allez nulle part.",
+      "strengths": [
+        "Fiable : vous faites ce que vous avez dit que vous feriez",
+        "Fidèle sur le long terme, pas seulement lorsque cela vous convient",
+        "Bon pour remarquer ce dont un ami a besoin avant de le demander",
+        "Stable en cas de crise quand les autres paniquent"
+      ],
+      "growth": [
+        "Vous pouvez tranquillement en transporter trop et ne jamais demander d'aide en retour",
+        "Votre stabilité peut ressembler à du contrôle lorsque vous planifiez pour tout le monde",
+        "Vous pourriez rester dans des amitiés à sens unique plus longtemps que vous ne le devriez"
+      ],
+      "relationships": "Les amis vous confient de vrais problèmes. Assurez-vous de leur dire quand c’est vous qui avez besoin de soutien – ils veulent généralement se présenter aussi pour vous.",
+      "tips": [
+        "Dites à un ami une chose avec laquelle vous avez du mal cette semaine",
+        "Demandez une faveur spécifique au lieu de faire allusion",
+        "Dites oui moins souvent pour que votre oui reste significatif",
+        "Planifiez un Hangout sans effort où personne n'a besoin d'être organisé"
+      ]
+    },
+    "spark": {
+      "name": "L'étincelle",
+      "tagline": "Vous transformez un après-midi ordinaire en une bonne histoire.",
+      "summary": "Vous apportez de l'énergie, des idées et du rire. C'est souvent vous qui élaborez le plan, qui présentez les gens et faites sortir tout le monde de la maison. Les amis vous associent au plaisir et à l’élan.",
+      "strengths": [
+        "Facile à parler et doué pour faire en sorte que les gens se sentent inclus",
+        "Excellent pour remonter le moral lorsqu'un groupe s'effondre",
+        "Hâte de célébrer la bonne nouvelle des autres",
+        "Bon pour transformer une idée en un plan que les gens mettent réellement en œuvre"
+      ],
+      "growth": [
+        "Vous pouvez vous ennuyer à cause des aspects lents et ennuyeux de l'amitié.",
+        "Vos amis ne réalisent peut-être pas que vous avez besoin de soutien parce que vous semblez bien",
+        "Une surréservation peut vous amener à annuler des personnes"
+      ],
+      "relationships": "Vous êtes l’ami qui fait que les gens se sentent vivants. Approfondissez-le en passant des moments en tête-à-tête plus calmes et en posant des questions au lieu de continuer le spectacle.",
+      "tips": [
+        "Faites le suivi d'une chose personnelle qu'un ami a mentionnée la semaine dernière",
+        "Prendre un café lent sans plan ni groupe",
+        "Parlez à un ami proche lorsque vous êtes fatigué, pas seulement drôle",
+        "Laissez une soirée de week-end gratuite à un ami qui a besoin d'un auditeur"
+      ]
+    },
+    "listener": {
+      "name": "L'auditeur",
+      "tagline": "Vous êtes l'espace sûr où vos amis reviennent.",
+      "summary": "Vous êtes patient, observateur et facile à ouvrir. Les amis vous apportent des inquiétudes à moitié formées parce que vous ne passez pas directement au jugement ou à une conférence.",
+      "strengths": [
+        "Très doué pour entendre ce que quelqu'un veut dire, pas seulement ce qu'il dit",
+        "Calme et patient avec les sentiments désordonnés des autres",
+        "Se souvient des détails et les évoque doucement plus tard",
+        "Permet aux gens de se sentir acceptés sans essayer de les réparer"
+      ],
+      "growth": [
+        "Vous pouvez absorber le stress de vos amis et vous sentir épuisé par la suite.",
+        "Vous pouvez rester silencieux sur vos propres besoins pour maintenir la paix",
+        "Les amis peuvent s'appuyer sur vous sans s'en rendre compte, c'est beaucoup"
+      ],
+      "relationships": "Les amis se sentent entendus avec vous. Protégez ce cadeau en partageant également vos propres histoires : pour des amitiés plus étroites, les deux personnes doivent parler.",
+      "tips": [
+        "Partagez une chose qui vous inquiète cette semaine",
+        "Demandez de la compagnie à un ami lorsque vous vous sentez déprimé",
+        "Fixez une limite douce lorsqu'une longue conversation vous laisse épuisé",
+        "Laissez quelqu'un prendre soin de vous pour changer"
+      ]
+    },
+    "straight": {
+      "name": "Le tireur droit",
+      "tagline": "Vous dites la vérité et sauvez les gens de mauvaises décisions.",
+      "summary": "Vous êtes direct, honnête et pratique. Vous ne faites pas de fausse politesse et vos amis savent que lorsque vous dites quelque chose, ils peuvent vous faire confiance.",
+      "strengths": [
+        "Honnête même lorsque la conversation est inconfortable",
+        "Bon pour repérer les signaux d'alarme et les mauvais plans dès le début",
+        "Donne des conseils clairs et utiles sur lesquels les gens peuvent réellement agir",
+        "Maintient des limites saines avec ses amis et les autres"
+      ],
+      "growth": [
+        "Le bon message peut être trop dur s’il est précipité",
+        "Vous pouvez paraître direct lorsque vous voulez aider",
+        "Certains amis peuvent vous cacher des problèmes s'ils s'attendent à des critiques"
+      ],
+      "relationships": "Vous gagnez une vraie confiance. Adoucissez le timing en demandant d'abord si un ami veut des conseils ou une oreille attentive.",
+      "tips": [
+        "Demandez : « Voulez-vous des conseils ou simplement vous défouler ? » avant de parler",
+        "Associez chaque point honnête à quelque chose que vous appréciez vraiment",
+        "Donnez un feedback à la fois",
+        "Laisser passer une petite chose une fois par semaine"
+      ]
+    }
+  }
+}

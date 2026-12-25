@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Vriendschapsstijltest",
+  "navTitle": "Vriendschapsstijl",
+  "tagline": "Ontdek wat voor soort vriend je bent en welke vriend je nodig hebt",
+  "metaDescription": "Gratis vriendschapstest met 24 vragen. Ontdek of jij de Anchor, de Spark, de Listener of de Straight Shooter bent en ontgrendel vervolgens je volledige vriendschapsgids voor $ 5,90.",
+  "resultLabel": "Jouw vriendschapsstijl",
+  "resultMeta": "Een van de vier vriendstijlen",
+  "barsTitle": "Jouw vier vriendschapsstijlen",
+  "disclaimer": "Dit rapport is een gids voor zelfreflectie over vriendschapsgewoonten en communicatie. Het is geen therapie of een diagnose. Als een vriendschap onveilig of emotioneel schadelijk aanvoelt, praat dan met iemand die u vertrouwt of met een gekwalificeerde professional.",
+  "locked": [
+    "Je belangrijkste vriendschapsstijl en wat deze drijft",
+    "Wat vrienden het meest aan jou waarderen - en wat ze misschien missen",
+    "Hoe je opduikt in hechte vriendschappen en groepschats",
+    "Hoe je een betere vriend kunt zijn zonder jezelf te verliezen",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Sommige vrienden zijn degenen die zich je verjaardag herinneren en op de verhuisdag verschijnen. Sommigen maken van een saaie dinsdag een verhaal. Sommigen luisteren zonder te oordelen. Sommigen vertellen je de waarheid als je die moet horen. Deze test met 24 vragen kijkt naar vier vriendschapsstijlen: de Anker, de Spark, de Luisteraar en de Rechte Schutter.",
+    "Bekijk gratis je belangrijkste vriendschapsstijl. Ontgrendel de volledige gids voor $ 5,90 om te begrijpen hoe jouw stijl naar voren komt in hechte vriendschappen, waar het mensen op het verkeerde been kan zetten en hoe je een vastere vriend kunt worden."
+  ],
+  "highlights": [
+    "The Anchor – betrouwbaar, loyaal en altijd aanwezig als het erop aankomt",
+    "The Spark — leuk, energiek en goed in het samenbrengen van mensen",
+    "De luisteraar: kalm, empathisch en gemakkelijk om voor open te staan",
+    "The Straight Shooter – eerlijk, direct en goed in het geven van echt advies"
+  ],
+  "faq": [
+    {
+      "q": "Is dit een test voor één persoon of voor vrienden om samen te doen?",
+      "a": "Deze versie is voor één persoon: het beschrijft het soort vriend dat je bent. Doe het zelf en vergelijk uw resultaat met een vriend of uw beste vriend."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: je belangrijkste vriendschapsstijl en de vier scorebalken. Betaald ($ 5,90, eenmalig): de volledige gids met wat vrienden aan jou waarderen, blinde vlekken en praktische tips voor hechtere vriendschappen."
+    },
+    {
+      "q": "Is dit hetzelfde als een beste vriendenquiz?",
+      "a": "Nee. Bij een beste vriendenquiz wordt meestal gecontroleerd wie wiens antwoorden weet. Bij deze test wordt gekeken hoe je van nature als vriend verschijnt, dus het resultaat is bruikbaar voor elke vriend die je hebt."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    },
+    {
+      "q": "Kunnen mannen deze test ook doen?",
+      "a": "Ja. Het is voor iedereen geschreven, ook al is het vooral populair bij vrouwen en goede vriendengroepen."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Het Anker"
+    },
+    {
+      "key": "spark",
+      "name": "De vonk"
+    },
+    {
+      "key": "listener",
+      "name": "De luisteraar"
+    },
+    {
+      "key": "straight",
+      "name": "De rechte schutter"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Ik herinner me de kleine details die mijn vrienden me over hun leven vertellen."
+    },
+    {
+      "id": "a2",
+      "text": "Vrienden weten dat ze erop kunnen vertrouwen dat ik kom als ik dat zeg."
+    },
+    {
+      "id": "a3",
+      "text": "Ik kijk bij vrienden als er iets stressvols op komst is."
+    },
+    {
+      "id": "a4",
+      "text": "Ik houd vriendschappen gaande, zelfs als we niet elke dag praten."
+    },
+    {
+      "id": "a5",
+      "text": "Als een vriend in de problemen zit, ben ik een van de eerste mensen die ze bellen."
+    },
+    {
+      "id": "a6",
+      "text": "Ik maak tijd voor mijn vrienden, zelfs als mijn agenda druk is."
+    },
+    {
+      "id": "s1",
+      "text": "Meestal ben ik degene die een plan voor het weekend voorstelt."
+    },
+    {
+      "id": "s2",
+      "text": "Ik kan gemakkelijk met nieuwe mensen praten en ze in de groep brengen."
+    },
+    {
+      "id": "s3",
+      "text": "Ik vind het leuk om mijn vrienden aan het lachen te maken als ze zich somber voelen."
+    },
+    {
+      "id": "s4",
+      "text": "Ik hou ervan om vrienden te verrassen met spontane ideeën of kleine avonturen."
+    },
+    {
+      "id": "s5",
+      "text": "Ik breng energie in een ruimte en help een groep los te komen."
+    },
+    {
+      "id": "s6",
+      "text": "Ik vier snel goed nieuws met mijn vrienden."
+    },
+    {
+      "id": "l1",
+      "text": "Vrienden komen naar mij toe als ze iets willen bespreken."
+    },
+    {
+      "id": "l2",
+      "text": "Ik merk het als de stemming van een vriend verandert voordat iemand anders dat doet."
+    },
+    {
+      "id": "l3",
+      "text": "Ik laat vrienden hun verhaal afmaken in plaats van meteen advies te geven."
+    },
+    {
+      "id": "l4",
+      "text": "Ik stel vervolgvragen waardoor vrienden zich begrepen voelen."
+    },
+    {
+      "id": "l5",
+      "text": "Ik kan de slechte dag van een vriend doorstaan ​​zonder te proberen alles op te lossen."
+    },
+    {
+      "id": "l6",
+      "text": "Mensen zeggen dat ik gemakkelijk open ben."
+    },
+    {
+      "id": "t1",
+      "text": "Ik vertel vrienden de waarheid, zelfs als dat niet is wat ze willen horen."
+    },
+    {
+      "id": "t2",
+      "text": "Ik kan wijzen op een slechte relatie of een slechte beslissing zonder drama te veroorzaken."
+    },
+    {
+      "id": "t3",
+      "text": "Ik ben direct als plannen of beloften niet uitkomen."
+    },
+    {
+      "id": "t4",
+      "text": "Ik ben liever nu eerlijk dan later boos."
+    },
+    {
+      "id": "t5",
+      "text": "Ik geef specifiek, praktisch advies in plaats van alleen maar sympathie."
+    },
+    {
+      "id": "t6",
+      "text": "Ik stel duidelijke grenzen als vrienden te veel van mij vragen."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Het Anker",
+      "tagline": "Jij bent de vriend die mensen bellen als het er echt toe doet.",
+      "summary": "Jij komt opdagen. Je onthoudt wat vrienden je vertellen, houdt je aan je woord en houdt contact tijdens drukke seizoenen. Mensen ontspannen om je heen omdat ze weten dat je nergens heen gaat.",
+      "strengths": [
+        "Betrouwbaar: je doet wat je zei dat je zou doen",
+        "Loyaal op de lange termijn, niet alleen wanneer het u uitkomt",
+        "Goed in het opmerken van wat een vriend nodig heeft voordat hij erom vraagt",
+        "Stabiel in een crisis wanneer andere mensen in paniek raken"
+      ],
+      "growth": [
+        "Het kan zijn dat u stilletjes te veel met u meedraagt en nooit om hulp terugvraagt",
+        "Uw standvastigheid kan op controle lijken als u voor iedereen plannen maakt",
+        "Het kan zijn dat je langer in eenzijdige vriendschappen blijft dan zou moeten"
+      ],
+      "relationships": "Vrienden vertrouwen je met echte problemen. Zorg ervoor dat u hen vertelt wanneer u degene bent die ondersteuning nodig heeft; meestal willen zij ook voor u opdagen.",
+      "tips": [
+        "Vertel een vriend(in) één ding waar je deze week mee worstelt",
+        "Vraag om een specifieke gunst in plaats van hints te geven",
+        "Zeg minder vaak ja, zodat uw ja zinvol blijft",
+        "Plan een eenvoudige ontmoetingsplaats waar niemand georganiseerd hoeft te worden"
+      ]
+    },
+    "spark": {
+      "name": "De vonk",
+      "tagline": "Jij maakt van een gewone middag een goed verhaal.",
+      "summary": "Je brengt energie, ideeën en gelach. Vaak ben jij degene die het plan maakt, mensen voorstelt en iedereen het huis uit krijgt. Vrienden associëren je met plezier en momentum.",
+      "strengths": [
+        "Makkelijk om mee te praten en goed in het zorgen dat mensen zich betrokken voelen",
+        "Geweldig om de stemming te verbeteren wanneer een groep plat gaat",
+        "Snel om het goede nieuws van anderen te vieren",
+        "Goed in het omzetten van een idee in een plan dat mensen daadwerkelijk uitvoeren"
+      ],
+      "growth": [
+        "Je kunt je vervelen door de langzame, saaie delen van vriendschap",
+        "Vrienden realiseren zich misschien niet dat je steun nodig hebt, omdat je er goed uitziet",
+        "Als u zelf te veel boekt, kunt u voor mensen annuleren"
+      ],
+      "relationships": "Jij bent de vriend die mensen het gevoel geeft dat ze leven. Verdiep het door rustiger één-op-één te zijn en vragen te stellen in plaats van de show gaande te houden.",
+      "tips": [
+        "Ga verder met één persoonlijk ding dat een vriend vorige week noemde",
+        "Drink een slow coffee zonder plan of groep",
+        "Vertel een goede vriend of vriendin wanneer je moe bent, en niet alleen maar grappig",
+        "Laat een weekendavond vrij voor een vriend die een luisteraar nodig heeft"
+      ]
+    },
+    "listener": {
+      "name": "De luisteraar",
+      "tagline": "Jij bent de veilige ruimte waar vrienden naar terugkeren.",
+      "summary": "Je bent geduldig, opmerkzaam en gemakkelijk in de omgang. Vrienden brengen je halfgevormde zorgen omdat je niet meteen overgaat tot een oordeel of een lezing.",
+      "strengths": [
+        "Zeer goed in het horen wat iemand bedoelt, niet alleen wat hij of zij zegt",
+        "Kalm en geduldig met de rommelige gevoelens van anderen",
+        "Onthoudt details en brengt ze later zachtjes ter sprake",
+        "Zorgt ervoor dat mensen zich geaccepteerd voelen zonder te proberen ze op te lossen"
+      ],
+      "growth": [
+        "Het kan zijn dat je de stress van vrienden absorbeert en je daarna uitgeput voelt",
+        "Je kunt stil blijven over je eigen behoeften om de vrede te bewaren",
+        "Vrienden kunnen op je leunen zonder te beseffen dat het veel is"
+      ],
+      "relationships": "Vrienden voelen zich bij jou gehoord. Bescherm dat geschenk door ook uw eigen verhalen te delen; voor nauwere vriendschappen moeten beide mensen praten.",
+      "tips": [
+        "Deel één ding waar u zich deze week zorgen over maakt",
+        "Vraag een vriend om gezelschap als je je somber voelt",
+        "Stel een zachte limiet in als u na een lang gesprek uitgeput raakt",
+        "Laat iemand voor de verandering eens voor je zorgen"
+      ]
+    },
+    "straight": {
+      "name": "De rechte schutter",
+      "tagline": "Je vertelt de waarheid – en redt mensen van slechte beslissingen.",
+      "summary": "Je bent direct, eerlijk en praktisch. Je doet niet aan valse beleefdheid, en vrienden weten dat als je iets zegt, ze erop kunnen vertrouwen.",
+      "strengths": [
+        "Eerlijk, zelfs als het gesprek ongemakkelijk is",
+        "Goed in het vroegtijdig opmerken van waarschuwingssignalen en slechte plannen",
+        "Geeft duidelijk, nuttig advies waar mensen daadwerkelijk actie op kunnen ondernemen",
+        "Houdt gezonde grenzen vast met vrienden en anderen"
+      ],
+      "growth": [
+        "De juiste boodschap kan te hard aankomen als deze gehaast wordt uitgevoerd",
+        "Het kan zijn dat u bot overkomt als u wilt helpen",
+        "Sommige vrienden kunnen problemen voor je verbergen als ze kritiek verwachten"
+      ],
+      "relationships": "Je verdient echt vertrouwen. Verzacht de timing door eerst te vragen of een vriend advies of een luisterend oor wil.",
+      "tips": [
+        "Vraag 'wil je advies of gewoon even je hart luchten?' voordat je spreekt",
+        "Koppel elk eerlijk punt aan iets dat je oprecht waardeert",
+        "Geef één stukje feedback tegelijk",
+        "Laat één keer per week iets kleins los"
+      ]
+    }
+  }
+}

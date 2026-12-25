@@ -56,7 +56,7 @@
     "heroTagline": "Selbsteinschätzungen",
     "heroTitleA": "Erkenne dich selbst ein wenig besser.",
     "heroTitleB": "Sehen Sie sich Ihr Ergebnis kostenlos an.",
-    "heroSubtitle": "Neun schnelle Selbsteinschätzungen – von beruflicher Eignung und Persönlichkeitstyp bis hin zu Bindungsstil, Kommunikation, Geldgewohnheiten und Burnout. Antworten Sie ehrlich, sehen Sie Ihr Ergebnis kostenlos und schalten Sie den vollständigen Bericht nur frei, wenn Sie die Details wissen möchten.",
+    "heroSubtitle": "Schnelle Selbsteinschätzungen – von beruflicher Eignung und Persönlichkeitstyp bis hin zu Bindungsstil, Freundschaft, Studium, Geldgewohnheiten und Burnout. Antworten Sie ehrlich, sehen Sie Ihr Ergebnis kostenlos und schalten Sie den vollständigen Bericht nur frei, wenn Sie die Details wissen möchten.",
     "browseAll": "Durchsuchen Sie alle Tests",
     "careerFit": "Eignungstest für die Karriere",
     "noteTitle": "Ehrlich durch Design:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Wählen Sie einen Test aus",
-        "description": "Neun Tests zu den Themen Arbeit, Persönlichkeit, Beziehungen, Lernen, Geld und Stress."
+        "description": "Tests zu den Themen Arbeit, Persönlichkeit, Beziehungen, Freundschaft, Studium, Lernen, Geld und Stress."
       },
       {
         "title": "2. Antworten Sie ehrlich",

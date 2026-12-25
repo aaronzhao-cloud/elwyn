@@ -56,7 +56,7 @@
     "heroTagline": "Itsearvioinnit",
     "heroTitleA": "Tunne itsesi hieman paremmin.",
     "heroTitleB": "Katso tuloksesi ilmaiseksi.",
-    "heroSubtitle": "Yhdeksän nopeaa itsearviointia – uran sopivuudesta ja persoonallisuustyypistä kiintymystyyliin, viestintään, rahatottumuksiin ja loppuunpalamiseen. Vastaa rehellisesti, näet tuloksesi ilmaiseksi ja avaa koko raportti vain, jos haluat lisätietoja.",
+    "heroSubtitle": "Nopeat itsearvioinnit – uran sopivuudesta ja persoonallisuuden tyypistä kiintymystyyliin, ystävyyteen, opiskeluun, rahankäyttötottumuksiin ja loppuunpalamiseen. Vastaa rehellisesti, näet tuloksesi ilmaiseksi ja avaa koko raportti vain, jos haluat lisätietoja.",
     "browseAll": "Selaa kaikkia testejä",
     "careerFit": "Sopivuustesti uralle",
     "noteTitle": "Suunnittelultaan rehellinen:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Valitse testi",
-        "description": "Yhdeksän testiä, jotka kattavat työn, persoonallisuuden, ihmissuhteet, oppimisen, rahan ja stressin."
+        "description": "Testit kattavat työn, persoonallisuuden, ihmissuhteet, ystävyyden, opiskelun, oppimisen, rahan ja stressin."
       },
       {
         "title": "2. Vastaa rehellisesti",

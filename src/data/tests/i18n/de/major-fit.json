@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "College-Major-Quiz",
+  "navTitle": "College-Major",
+  "tagline": "Finden Sie den Studienbereich, der zu Ihren tatsächlichen Vorstellungen passt",
+  "metaDescription": "Kostenloses College-Hauptfachquiz mit 32 Fragen für Studenten. Finden Sie das Studienfach, das zu Ihnen passt – Technik, Gesundheit, Wirtschaft, Kunst, Bildung, Naturwissenschaften, Recht oder Medien – und schalten Sie Ihren vollständigen Studienführer für 9,90 $ frei.",
+  "resultLabel": "Ihr am besten geeignetes Fachgebiet",
+  "resultMeta": "Eines von acht Studienfeldern",
+  "barsTitle": "Ihre Interessen",
+  "disclaimer": "Dieser Bericht ist ein Leitfaden zur Selbstreflexion über Studieninteressen. Es handelt sich nicht um eine akademische Beurteilung oder Zulassungsberatung. Nutzen Sie es als Ausgangspunkt und sprechen Sie mit einem Lehrer, Berater oder Fachleuten, bevor Sie sich für ein Hauptfach entscheiden.",
+  "locked": [
+    "Ihr am besten geeignetes Fachgebiet und was es darüber aussagt, wie Sie gerne arbeiten",
+    "Welche Hauptfächer und Kurse am besten zu Ihrem Fachgebiet passen?",
+    "Nützliche Berufsrichtungen für Ihren Fachbereich (und wie die tägliche Arbeit wirklich aussieht)",
+    "So testen Sie dieses Feld, bevor Sie sich für einen Abschluss entscheiden",
+    "Ein sauberes PDF, das Sie aufbewahren und mit einem Elternteil oder Berater besprechen können"
+  ],
+  "intro": [
+    "Die Entscheidung, was man studieren möchte, kann sich wie ein Test anfühlen, bei dem man nicht durchfallen darf. Dieses 32 Fragen umfassende College-Hauptquiz befasst sich mit acht breiten Studienbereichen – Technologie und Ingenieurwesen, Gesundheit und Medizin, Wirtschaft und Finanzen, Kunst und Design, Bildung und Sozialarbeit, Wissenschaft und Umwelt, Recht und öffentliche Ordnung sowie Medien und Kommunikation.",
+    "Sehen Sie sich kostenlos Ihr am besten geeignetes Feld an. Schalten Sie den vollständigen Hauptfachführer für 9,90 $ frei, um die passenden Hauptfächer und Kurse, die Berufsrichtungen auf der anderen Seite und zu sehen, wie Sie das Fachgebiet testen können, bevor Sie sich verpflichten."
+  ],
+  "highlights": [
+    "Technologie und Ingenieurwesen – Bauen, Reparieren, Kodieren und Systeme",
+    "Gesundheit und Medizin – Menschen helfen, gesund zu werden und zu bleiben",
+    "Wirtschaft und Finanzen – Geld, Märkte, Teams und Ideen",
+    "Kunst und Design – Dinge schaffen, die Menschen sehen, hören und fühlen können",
+    "Bildung und Sozialarbeit – Menschen unterrichten, coachen und unterstützen",
+    "Wissenschaft und Umwelt – Forschung, Experimente und die Natur",
+    "Recht, Politik und öffentliche Ordnung – Regeln, Fairness und öffentliche Entscheidungen",
+    "Medien und Kommunikation – Geschichten, Botschaften und Zielgruppen"
+  ],
+  "faq": [
+    {
+      "q": "Ist das dasselbe wie ein Berufstest?",
+      "a": "Es hängt damit zusammen, aber dieses Quiz richtet sich an Studierende, die sich für ein Studienfach entscheiden. Es grenzt die Studienbereiche ein, die Ihren Interessen entsprechen, und verbindet sie dann mit Hauptfächern und möglichen Karrieren."
+    },
+    {
+      "q": "Wie genau ist ein kostenloses Hauptquiz?",
+      "a": "Es handelt sich um ein Reflexionstool, nicht um eine Garantie. Es zeigt Ihre stärksten Interessen und Muster. Nutzen Sie das Ergebnis als Ausgangspunkt und überprüfen Sie es dann, indem Sie ein kleines Projekt ausprobieren oder mit Leuten sprechen, die sich mit diesem Fachgebiet befassen."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr am besten passendes Feld und die acht Punktebalken. Kostenpflichtig (9,90 $, einmalig): der vollständige Hauptfachführer mit passenden Hauptfächern, Berufsrichtungen und Möglichkeiten, das Fachgebiet vor der Bewerbung zu testen."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    },
+    {
+      "q": "Funktionieren die Ergebnisse außerhalb der USA?",
+      "a": "Ja. Die Fächer und Hauptfächer sind breit gefächert, und Sie können die Vorschläge den Abschlüssen und Einstiegswegen zuordnen, die an Ihrem Wohnort verfügbar sind."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Technologie & Ingenieurwesen"
+    },
+    {
+      "key": "health",
+      "name": "Gesundheit & Medizin"
+    },
+    {
+      "key": "business",
+      "name": "Wirtschaft und Finanzen"
+    },
+    {
+      "key": "arts",
+      "name": "Kunst & Design"
+    },
+    {
+      "key": "social",
+      "name": "Bildung und Sozialarbeit"
+    },
+    {
+      "key": "science",
+      "name": "Wissenschaft und Umwelt"
+    },
+    {
+      "key": "law",
+      "name": "Recht und öffentliche Ordnung"
+    },
+    {
+      "key": "media",
+      "name": "Medien & Kommunikation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Es macht mir Spaß herauszufinden, wie Software, Apps oder Maschinen funktionieren."
+    },
+    {
+      "id": "tc2",
+      "text": "Ich mag es, Probleme Schritt für Schritt zu lösen, bis endlich etwas läuft."
+    },
+    {
+      "id": "tc3",
+      "text": "Es würde mir Spaß machen, eine einfache App, Website oder einen Roboter zu erstellen."
+    },
+    {
+      "id": "tc4",
+      "text": "Ich verbringe gerne Zeit mit Zahlen, Logik und technischen Systemen."
+    },
+    {
+      "id": "he1",
+      "text": "Es liegt mir sehr am Herzen, Menschen dabei zu helfen, sich körperlich und geistig besser zu fühlen."
+    },
+    {
+      "id": "he2",
+      "text": "Mich interessiert, wie der menschliche Körper und Krankheiten funktionieren."
+    },
+    {
+      "id": "he3",
+      "text": "Ich würde ruhig bleiben und jemandem helfen, der krank oder verletzt ist."
+    },
+    {
+      "id": "he4",
+      "text": "Ein Job in einer Klinik, einem Krankenhaus oder einem Gesundheitslabor klingt für mich sinnvoll."
+    },
+    {
+      "id": "bu1",
+      "text": "Ich finde gerne Möglichkeiten, Geld zu sparen, Geld zu verdienen oder etwas besser zu machen."
+    },
+    {
+      "id": "bu2",
+      "text": "Es macht mir Spaß, ein Team zu leiten oder eine Idee vorzustellen."
+    },
+    {
+      "id": "bu3",
+      "text": "Ich bin neugierig, wie Unternehmen, Märkte und Geld funktionieren."
+    },
+    {
+      "id": "bu4",
+      "text": "Ich würde gerne mein eigenes kleines Unternehmen oder ein Projekt mit einem Budget leiten."
+    },
+    {
+      "id": "ar1",
+      "text": "Ich mag es, Dinge zu erschaffen, die schön aussehen, klingen oder sich schön anfühlen."
+    },
+    {
+      "id": "ar2",
+      "text": "Design, Farbe und Stil fallen mir bei alltäglichen Dingen auf."
+    },
+    {
+      "id": "ar3",
+      "text": "Ich genieße es, zu zeichnen, zu bearbeiten, zu entwerfen oder zu kreieren, um eine Idee auszudrücken."
+    },
+    {
+      "id": "ar4",
+      "text": "Ich möchte ein Portfolio kreativer Arbeiten aufbauen."
+    },
+    {
+      "id": "so1",
+      "text": "Es macht mir Spaß, Dinge zu erklären, bis sie endlich jemand versteht."
+    },
+    {
+      "id": "so2",
+      "text": "Ich helfe gerne Menschen bei der Lösung ihrer Probleme und Pläne."
+    },
+    {
+      "id": "so3",
+      "text": "Ich könnte mir vorstellen, Kinder oder Erwachsene zu unterrichten, zu coachen oder zu unterstützen."
+    },
+    {
+      "id": "so4",
+      "text": "Den Menschen zuzuhören und ihnen das Gefühl zu geben, einbezogen zu werden, gibt mir Energie."
+    },
+    {
+      "id": "sc1",
+      "text": "Ich möchte verstehen, wie die Natur, die Materie oder das Universum tatsächlich funktionieren."
+    },
+    {
+      "id": "sc2",
+      "text": "Ich genieße es, Experimente durchzuführen oder zu recherchieren, um eine Idee zu testen."
+    },
+    {
+      "id": "sc3",
+      "text": "Ich mag Themen, bei denen man nach dem Warum fragt und nach Beweisen sucht."
+    },
+    {
+      "id": "sc4",
+      "text": "Ein Job in einem Labor, vor Ort oder in der Forschung klingt spannend."
+    },
+    {
+      "id": "la1",
+      "text": "Ich mag es, einen Punkt sorgfältig zu diskutieren und beide Seiten zu betrachten."
+    },
+    {
+      "id": "la2",
+      "text": "Ich merke, wenn etwas ungerecht ist, und möchte die dahinter stehende Regel festlegen."
+    },
+    {
+      "id": "la3",
+      "text": "Ich lese gerne über Gesetze, Politik oder darüber, wie öffentliche Entscheidungen getroffen werden."
+    },
+    {
+      "id": "la4",
+      "text": "Ich könnte mir vorstellen, in einer Debatte oder einem offiziellen Rahmen für andere einzutreten."
+    },
+    {
+      "id": "me1",
+      "text": "Es macht mir Spaß, Geschichten zu erzählen, die die Leute sehen oder lesen wollen."
+    },
+    {
+      "id": "me2",
+      "text": "Ich erstelle gerne Beiträge, Videos, Podcasts oder Artikel für ein Publikum."
+    },
+    {
+      "id": "me3",
+      "text": "Ich merke, was Menschen dazu bringt, auf eine Nachricht zu klicken und sich für sie zu interessieren."
+    },
+    {
+      "id": "me4",
+      "text": "Es macht mir Spaß, für eine Marke oder ein Anliegen zu schreiben, zu filmen oder eine Kampagne durchzuführen."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Technologie & Ingenieurwesen",
+      "tagline": "Du liebst es, Dinge zu bauen, die funktionieren.",
+      "summary": "Sie fühlen sich zu Systemen, Logik und der Fähigkeit, Dinge zum Laufen zu bringen, hingezogen. Du magst Probleme mit einer klaren Antwort und experimentierst gerne, bis etwas endlich klappt.",
+      "strengths": [
+        "Logische Problemlösung und Beharrlichkeit, wenn etwas fehlschlägt",
+        "Bequemes Erlernen technischer Werkzeuge und Systeme",
+        "Gut darin, eine Idee in etwas umzusetzen, das funktioniert",
+        "Neugierig, wie die Dinge darunter aufgebaut sind"
+      ],
+      "growth": [
+        "Möglicherweise stürzen Sie sich in den Bau, bevor Sie geprüft haben, was die Leute tatsächlich brauchen",
+        "Bei offenen, emotionalen Problemen kann man ungeduldig werden",
+        "Kommunikation und Teamarbeit sind genauso wichtig wie Code oder Maschinen"
+      ],
+      "work": "Zu berücksichtigende Hauptfächer: Informatik, Softwaretechnik, Datenwissenschaft, Informationssysteme, Elektrotechnik oder Maschinenbau. Typische Tätigkeitsbereiche sind Softwareentwickler, Datenanalyst, Ingenieur, Produktentwickler und technischer Support. Die tägliche Arbeit besteht aus viel gezielter Problemlösung, Tests und Verbesserungen.",
+      "tips": [
+        "Erstellen Sie diesen Monat ein kleines Projekt – eine einfache Website, ein Skript oder eine Reparatur",
+        "Probieren Sie einen Einführungskurs in Programmierung, Technik oder Daten aus, bevor Sie sich verpflichten",
+        "Sprechen Sie mit einem Studenten oder Arbeiter vor Ort über eine normale Woche",
+        "Überprüfen Sie die Mathematikanforderungen für die von Ihnen in Betracht gezogenen Studiengänge"
+      ]
+    },
+    "health": {
+      "name": "Gesundheit & Medizin",
+      "tagline": "Sie möchten, dass Ihre Arbeit jemandem hilft, sich besser zu fühlen.",
+      "summary": "Sie sind fürsorglich, praktisch unter Druck und daran interessiert, wie Menschen arbeiten. Ihnen gefällt die Idee einer Arbeit, die einen sichtbaren Unterschied zur Gesundheit oder zum Wohlbefinden eines Menschen macht.",
+      "strengths": [
+        "Beständig und fürsorglich im Umgang mit Menschen, die Schwierigkeiten haben",
+        "Gut darin, detaillierte Prozesse durchzuhalten",
+        "Bereit, harte Inhalte zu lernen, die sich später auszahlen",
+        "Starkes Verantwortungsbewusstsein für andere"
+      ],
+      "growth": [
+        "Möglicherweise stellen Sie die Bedürfnisse anderer Menschen über Ihre eigene Energie",
+        "Einige Gesundheitsrouten sind langwierig und wettbewerbsintensiv – planen Sie den langen Weg",
+        "Sie müssen mit Blut, Druck und schwierigen Gesprächen klarkommen"
+      ],
+      "work": "Zu berücksichtigende Hauptfächer: Krankenpflege, Medizin, öffentliche Gesundheit, Pharmazie, Physiotherapie, biomedizinische Wissenschaft. Typische Richtungen umfassen Krankenschwester, Kliniker, Apotheker, Gesundheitsforscher oder Gesundheitsverwalter. Die tägliche Arbeit verbindet menschennahe Pflege, Wissenschaft und strenge Verfahren.",
+      "tips": [
+        "Engagieren Sie sich ehrenamtlich oder in Teilzeit in einem pflegebezogenen Umfeld",
+        "Nehmen Sie Biologie oder Chemie ernst – sie halten Gesundheitsabschlüsse offen",
+        "Sprechen Sie mit einer Krankenschwester, einem Apotheker oder einem Arzt über die langweiligen Aspekte des Jobs",
+        "Informieren Sie sich über die Dauer und Kosten der Abschlüsse in Ihrem Land"
+      ]
+    },
+    "business": {
+      "name": "Wirtschaft und Finanzen",
+      "tagline": "Es gefällt Ihnen, dass die Dinge gut laufen – und dass sie wachsen.",
+      "summary": "Sie interessieren sich für Geld, Märkte und die Funktionsweise von Organisationen. Sie treffen gerne Entscheidungen, mobilisieren Menschen und sehen gerne, wie aus einem Plan echte Ergebnisse werden.",
+      "strengths": [
+        "Gut darin, Chancen zu erkennen und Kompromisse abzuwägen",
+        "Fühlt sich wohl, die Führung zu übernehmen, wenn eine Gruppe Orientierung braucht",
+        "Praktischer Umgang mit Zahlen, Geld und Plänen",
+        "Gut darin, anderen Menschen eine Idee zu erklären"
+      ],
+      "growth": [
+        "Sie können der nächsten Gelegenheit nachjagen und dabei die Geduld mit den Details verlieren",
+        "Nicht jedes Problem ist ein Wettbewerb – achten Sie auf die Moral",
+        "Ethik und langfristiges Vertrauen sind wichtiger als ein schneller Erfolg"
+      ],
+      "work": "Zu berücksichtigende Hauptfächer: Betriebswirtschaft, Finanzen, Rechnungswesen, Wirtschaftswissenschaften, Marketing, internationales Geschäft. Typische Richtungen sind Analyst, Buchhalter, Betriebsleiter, Vertrieb, Berater oder Gründer. Die tägliche Arbeit besteht aus Meetings, Zahlen, Entscheidungen und Gesprächen mit Menschen.",
+      "tips": [
+        "Führen Sie ein kleines Geldprojekt durch: ein Budget, eine Nebensache für den Wiederverkauf oder ein Clubbudget",
+        "Versuchen Sie es mit einem Grundlagenkurs zu Tabellenkalkulation und Buchhaltung",
+        "Treten Sie einem Wirtschafts- oder Finanzclub in der Schule oder Universität bei",
+        "Interviewen Sie jemanden, der ein lokales Unternehmen betreibt, über seine Woche"
+      ]
+    },
+    "arts": {
+      "name": "Kunst & Design",
+      "tagline": "Sie sehen die Welt in Bildern, Formen und Tönen.",
+      "summary": "Du bist visuell, originell und machst am liebsten Dinge. Sie bemerken Schönheit und Design im Alltag und arbeiten gerne, bei denen Ihr eigener Geschmack zählt.",
+      "strengths": [
+        "Starkes visuelles oder kreatives Auge",
+        "Originelle Ideen und die Bereitschaft zum Experimentieren",
+        "Gut darin, Gefühle und Botschaften durch Arbeit auszudrücken",
+        "Diszipliniert, wenn Ihnen ein Projekt am Herzen liegt"
+      ],
+      "growth": [
+        "Möglicherweise warten Sie auf Inspiration, anstatt konsequent zu üben",
+        "Kreative Ablehnung kann schmerzen – bauen Sie eine Routine auf, um weiterzumachen",
+        "Erfahren Sie genug über Budgets und Kunden, um Ihre Arbeit zu schützen"
+      ],
+      "work": "Schwerpunkte: Grafikdesign, Architektur, Illustration, Mode, Industriedesign, Film oder Animation. Typische Richtungen sind Designer, Illustrator, Architekt, Animator oder Kreativdirektor. Die tägliche Arbeit besteht darin, Ideen zu entwickeln, zu bearbeiten, zu kritisieren und zu präsentieren.",
+      "tips": [
+        "Beginnen Sie ein kleines Portfolio mit drei fertigen Stücken",
+        "Probieren Sie eine Woche lang einen kostenlosen Design- oder Zeichenkurs aus",
+        "Fragen Sie einen arbeitenden Designer, wie er zu seinem ersten bezahlten Job gekommen ist",
+        "Prüfen Sie, welches Portfolio oder welche Aufnahmetests Ihr gewählter Kurs erfordert"
+      ]
+    },
+    "social": {
+      "name": "Bildung und Sozialarbeit",
+      "tagline": "Es gefällt Ihnen, Menschen dabei zu helfen, in sich selbst hineinzuwachsen.",
+      "summary": "Sie sind geduldig, ermutigend und können Menschen gut lesen. Sie gewinnen Energie, wenn Sie jemandem erklären, zuhören und ihm helfen, schwierige Momente zu überstehen.",
+      "strengths": [
+        "Gut darin, Dinge in klarer, geduldiger Sprache zu erklären",
+        "Herzlich und ruhig mit Menschen unterschiedlicher Herkunft",
+        "Nimmt wahr, wenn jemand außen vor bleibt oder Schwierigkeiten hat",
+        "Gut darin, im Laufe der Zeit Vertrauen aufzubauen"
+      ],
+      "growth": [
+        "Sie können die Probleme anderer Menschen mit nach Hause nehmen",
+        "Sie müssen Ihre eigene Zeit schützen und Grenzen setzen",
+        "Nicht jeder möchte sich ändern – lernen Sie, einen Schritt zurückzutreten"
+      ],
+      "work": "Zu berücksichtigende Hauptfächer sind: Pädagogik, Sozialarbeit, frühkindliche Bildung, Beratung, Soziologie oder Psychologie. Zu den typischen Richtungen gehören Lehrer, Sozialarbeiter, Berater, Jugendarbeiter oder personenorientierte Rollen in der Personalabteilung. Die tägliche Arbeit besteht aus Menschen, Planung und schwierigen Gesprächen.",
+      "tips": [
+        "Geben Sie einem jüngeren Schüler oder einer Freiwilligen für ein paar Wochen Nachhilfe mit Kindern",
+        "Besuchen oder begleiten Sie ein Klassenzimmer oder ein Gemeindezentrum",
+        "Informieren Sie sich über die Zertifizierungs- und Lizenzanforderungen für Lehrer in Ihrer Region",
+        "Lesen Sie eine kurze Einführung in die Psychologie oder die kindliche Entwicklung"
+      ]
+    },
+    "science": {
+      "name": "Wissenschaft und Umwelt",
+      "tagline": "Sie möchten verstehen, wie die Dinge wirklich funktionieren.",
+      "summary": "Sie fragen sich, warum, Sie mögen Beweise und gehen gerne tief in ein Thema ein. Sie möchten die Natur verstehen oder Ideen richtig testen.",
+      "strengths": [
+        "Starke Neugier und Geduld für Details",
+        "Gut darin, Tests zu entwerfen und Beweise sorgfältig zu lesen",
+        "Ich freue mich, Zeit damit zu verbringen, einen umfassenden Wissensschatz zu erlernen",
+        "Seien Sie ehrlich darüber, was die Daten bewirken und was nicht"
+      ],
+      "growth": [
+        "Möglicherweise bevorzugen Sie Recherche gegenüber chaotischen Entscheidungen in der realen Welt",
+        "Lange Projekte brauchen Routinen, damit Sie nicht ins Stocken geraten",
+        "Es ist eine Fähigkeit, die es wert ist, dass man Nicht-Wissenschaftlern seine Arbeit erklärt"
+      ],
+      "work": "Schwerpunkte: Biologie, Chemie, Physik, Mathematik, Umweltwissenschaften, Geowissenschaften oder Landwirtschaft. Typische Richtungen umfassen Forscher, Labortechniker, Umweltspezialisten, Datenwissenschaftler oder Lehrer für Naturwissenschaften. Die tägliche Arbeit besteht aus Experimenten, Analysen, Feldarbeiten oder Modellierungen.",
+      "tips": [
+        "Machen Sie zu Hause ein kleines Experiment oder ein Citizen-Science-Projekt",
+        "Nehmen Sie Mathematik ernst – es öffnet die meisten naturwissenschaftlichen Abschlüsse",
+        "Sprechen Sie mit einem Forscher oder Labormitarbeiter über seinen Tag",
+        "Probieren Sie einen kostenlosen Online-Wissenschafts- oder Statistikkurs aus"
+      ]
+    },
+    "law": {
+      "name": "Recht und öffentliche Ordnung",
+      "tagline": "Es ist Ihnen wichtig, was fair ist und wie Entscheidungen getroffen werden.",
+      "summary": "Du magst klare Regeln, starke Argumente und das Nachdenken darüber, wie Menschen miteinander umgehen sollen. Sie merken, wenn etwas ungerecht ist, und möchten dabei helfen, das System zu reparieren.",
+      "strengths": [
+        "Gut darin, beide Seiten eines Arguments abzuwägen",
+        "Seien Sie vorsichtig mit Formulierungen und Details",
+        "Bereit, sich zu äußern, wenn etwas unfair ist",
+        "Neugierig auf Macht, Regeln und das öffentliche Leben"
+      ],
+      "growth": [
+        "Man kann in Debatten verwickelt werden, die keine Rolle spielen",
+        "Nicht jede Meinungsverschiedenheit muss gewonnen werden",
+        "Langsame Institutionen werden Ihre Geduld auf die Probe stellen"
+      ],
+      "work": "Zu berücksichtigende Hauptfächer: Recht, Politikwissenschaft, öffentliche Ordnung, internationale Beziehungen oder Kriminologie. Typische Tätigkeitsbereiche sind Anwalt, Politikanalyst, Beamter, Compliance-Beauftragter oder Anwalt einer NGO. Die tägliche Arbeit besteht aus Lesen, Schreiben, Streiten und Verhandeln.",
+      "tips": [
+        "Verfolgen Sie einen Fall vor Ort oder eine politische Debatte und schreiben Sie eine kurze Zusammenfassung",
+        "Treten Sie einem Debattenclub oder einer Probeverhandlung bei, falls Ihre Schule einen hat",
+        "Sprechen Sie mit einem Anwalt oder einem Mitarbeiter des öffentlichen Dienstes über die langweiligen Teile",
+        "Informieren Sie sich über die Prüfungs- oder Zulassungsvoraussetzungen für Jurastudiengänge an Ihrem Wohnort"
+      ]
+    },
+    "media": {
+      "name": "Medien & Kommunikation",
+      "tagline": "Sie haben eine Geschichte zu erzählen – und Sie wissen, wie Sie Menschen erreichen.",
+      "summary": "Du bist neugierig auf Menschen und Nachrichten. Es macht Ihnen Spaß, zu schreiben, zu filmen, zu posten oder zu reden, und Sie bemerken, was die Aufmerksamkeit eines Publikums erregt.",
+      "strengths": [
+        "Gut darin, eine Idee so festzuhalten, dass andere sie sehen oder lesen möchten",
+        "Präsentieren Sie Ihre Arbeit bequem einem Publikum",
+        "Schnelles Erlernen neuer Plattformen und Formate",
+        "Gut darin, eine Geschichte für verschiedene Menschen anzupassen"
+      ],
+      "growth": [
+        "Es gibt viel Lärm – Konsistenz ist wichtiger als Viralität",
+        "Aufmerksamkeit kann man mit Qualität verwechseln",
+        "Lernen Sie die geschäftliche Seite kennen, damit Ihre Arbeit Sie unterstützen kann"
+      ],
+      "work": "Zu berücksichtigende Schwerpunkte: Journalismus, Kommunikation, Werbung oder Öffentlichkeitsarbeit, Film und Medien oder digitales Marketing. Typische Richtungen sind Journalist, Content-Stratege, PR-Spezialist, Texter, Videoproduzent oder Social-Media-Manager. Die tägliche Arbeit besteht darin, zu recherchieren, zu erstellen, zu veröffentlichen und zu messen, wie es landet.",
+      "tips": [
+        "Starten Sie einen kleinen Kanal, Blog oder Podcast und posten Sie dreimal",
+        "Befragen Sie drei Personen aus dem Bereich, den Sie interessant finden",
+        "Führen Sie eine kleine Kampagne für einen Schulclub oder einen guten Zweck durch",
+        "Prüfen Sie, welche Kurse echte Portfolios oder Praktika beinhalten"
+      ]
+    }
+  }
+}

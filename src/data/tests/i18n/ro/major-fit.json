@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Chestionar pentru facultate",
+  "navTitle": "Maior de facultate",
+  "tagline": "Găsiți domeniul de studiu care se potrivește cu modul în care gândiți de fapt",
+  "metaDescription": "Test gratuit cu 32 de întrebări pentru studenți. Găsiți domeniul de studiu care vi se potrivește - tehnologie, sănătate, afaceri, arte, educație, știință, drept sau mass-media - și deblocați ghidul dvs. major pentru 9,90 USD.",
+  "resultLabel": "Domeniul tău cel mai potrivit",
+  "resultMeta": "Unul dintre cele opt domenii de studiu",
+  "barsTitle": "Interesele dvs. de domeniu",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție pentru a studia interesele. Nu este o evaluare academică sau un sfat de admitere. Folosiți-l ca punct de plecare și discutați cu un profesor, consilier sau oameni care lucrează în domeniu înainte de a vă decide asupra unei specializări.",
+  "locked": [
+    "Domeniul tău cel mai potrivit și ce spune despre cum îți place să lucrezi",
+    "Care specializări și cursuri se potrivesc cel mai bine domeniului dvs",
+    "Direcții utile de carieră pentru domeniul tău (și cum este cu adevărat munca zilnică)",
+    "Cum să testați acest domeniu înainte de a vă angaja la o diplomă",
+    "Un PDF curat pe care îl puteți păstra și discuta cu un părinte sau un consilier"
+  ],
+  "intro": [
+    "A alege ce să studiezi poate fi un test pe care nu ai voie să-l pierzi. Acest test major de 32 de întrebări pentru colegiu analizează opt domenii largi de studiu - tehnologie și inginerie, sănătate și medicină, afaceri și finanțe, arte și design, educație și asistență socială, știință și mediu, drept și politici publice, precum și mass-media și comunicare.",
+    "Vedeți gratuit câmpul cel mai potrivit. Deblocați ghidul principal complet pentru 9,90 USD pentru a vedea specializările și cursurile care se potrivesc, direcțiile de carieră pe cealaltă parte și cum să testați domeniul înainte de a vă angaja."
+  ],
+  "highlights": [
+    "Tehnologie și inginerie — construcție, reparare, codificare și sisteme",
+    "Sănătate și medicină — ajutând oamenii să se simtă bine și să rămână bine",
+    "Afaceri și finanțe — bani, piețe, echipe și idei",
+    "Artă și design — faceți lucruri pe care oamenii le pot vedea, auzi și simți",
+    "Educație și asistență socială — predarea, instruirea și sprijinirea oamenilor",
+    "Știință și mediu - cercetare, experimente și lumea naturală",
+    "Drept, politică și politici publice — reguli, corectitudine și decizii publice",
+    "Media și comunicare — povești, mesaje și audiențe"
+  ],
+  "faq": [
+    {
+      "q": "Este același lucru cu un test de carieră?",
+      "a": "Este legat, dar acest test se adresează studenților care aleg un domeniu de studiu. Restrânge domeniile de studiu care se potrivesc intereselor tale, apoi le conectează la specializări și cariere posibile."
+    },
+    {
+      "q": "Cât de precis este un test major gratuit?",
+      "a": "Este un instrument de reflecție, nu o garanție. Vă arată cele mai puternice interese și modele. Utilizați rezultatul ca punct de plecare, apoi verificați încercând un proiect mic sau vorbind cu oameni care studiază domeniul respectiv."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: terenul cel mai potrivit și cele opt bare de scor. Plătit (9,90 USD, o singură dată): ghidul major complet cu specializări potrivite, direcții de carieră și modalități de a testa domeniul înainte de a aplica."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    },
+    {
+      "q": "Rezultatele funcționează în afara SUA?",
+      "a": "Da. Domeniile și specializările sunt largi și puteți mapa sugestiile la grade și rutele de intrare disponibile acolo unde locuiți."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Tehnologie și inginerie"
+    },
+    {
+      "key": "health",
+      "name": "Sănătate și Medicină"
+    },
+    {
+      "key": "business",
+      "name": "Afaceri și finanțe"
+    },
+    {
+      "key": "arts",
+      "name": "Artă și Design"
+    },
+    {
+      "key": "social",
+      "name": "Educație și asistență socială"
+    },
+    {
+      "key": "science",
+      "name": "Știință și Mediu"
+    },
+    {
+      "key": "law",
+      "name": "Drept și politici publice"
+    },
+    {
+      "key": "media",
+      "name": "Media & Comunicare"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Îmi face plăcere să aflu cum funcționează software-ul, aplicațiile sau mașinile."
+    },
+    {
+      "id": "tc2",
+      "text": "Îmi place să rezolv problemele pas cu pas până când ceva merge în sfârșit."
+    },
+    {
+      "id": "tc3",
+      "text": "Mi-ar plăcea să construiesc o aplicație simplă, un site web sau un robot."
+    },
+    {
+      "id": "tc4",
+      "text": "Mă simt confortabil să petrec timpul cu numerele, logica și sistemele tehnice."
+    },
+    {
+      "id": "he1",
+      "text": "Îmi pasă profund să îi ajut pe oameni să se simtă mai bine în trup sau minte."
+    },
+    {
+      "id": "he2",
+      "text": "Sunt interesat de modul în care funcționează corpul uman și boala."
+    },
+    {
+      "id": "he3",
+      "text": "Aș sta calm ajutând pe cineva bolnav sau rănit."
+    },
+    {
+      "id": "he4",
+      "text": "Un loc de muncă într-o clinică, spital sau laborator de sănătate mi se pare semnificativ."
+    },
+    {
+      "id": "bu1",
+      "text": "Îmi place să găsesc modalități de a economisi bani, de a câștiga bani sau de a conduce ceva mai bun."
+    },
+    {
+      "id": "bu2",
+      "text": "Îmi place să conduc o echipă sau să prezint o idee."
+    },
+    {
+      "id": "bu3",
+      "text": "Sunt curios despre cum funcționează companiile, piețele și banii."
+    },
+    {
+      "id": "bu4",
+      "text": "Mi-ar plăcea să-mi conduc propria afacere mică sau un proiect cu un buget."
+    },
+    {
+      "id": "ar1",
+      "text": "Îmi place să fac lucruri care arată, sună sau se simt frumoase."
+    },
+    {
+      "id": "ar2",
+      "text": "Observ design, culoare și stil în lucrurile de zi cu zi."
+    },
+    {
+      "id": "ar3",
+      "text": "Îmi place să desenez, să editez, să proiectez sau să creez ca o modalitate de a exprima o idee."
+    },
+    {
+      "id": "ar4",
+      "text": "Aș dori să construiesc un portofoliu de lucrări creative."
+    },
+    {
+      "id": "so1",
+      "text": "Îmi place să explic lucrurile până când cineva le înțelege în sfârșit."
+    },
+    {
+      "id": "so2",
+      "text": "Îmi place să ajut oamenii să-și rezolve problemele și planurile."
+    },
+    {
+      "id": "so3",
+      "text": "Mă puteam vedea predând, antrenând sau susținând copii sau adulți."
+    },
+    {
+      "id": "so4",
+      "text": "A asculta oamenii și a-i face să se simtă incluși îmi dă energie."
+    },
+    {
+      "id": "sc1",
+      "text": "Vreau să înțeleg cum funcționează de fapt natura, materia sau universul."
+    },
+    {
+      "id": "sc2",
+      "text": "Îmi place să fac experimente sau cercetări pentru a testa o idee."
+    },
+    {
+      "id": "sc3",
+      "text": "Îmi plac subiectele în care întrebi de ce și cauți dovezi."
+    },
+    {
+      "id": "sc4",
+      "text": "Un loc de muncă care lucrează într-un laborator, în domeniu sau în cercetare sună interesant."
+    },
+    {
+      "id": "la1",
+      "text": "Îmi place să argumentez un punct cu atenție și să privesc ambele părți."
+    },
+    {
+      "id": "la2",
+      "text": "Observ când ceva este nedrept și vreau să repar regula din spatele lui."
+    },
+    {
+      "id": "la3",
+      "text": "Îmi place să citesc despre legi, politică sau cum sunt luate deciziile publice."
+    },
+    {
+      "id": "la4",
+      "text": "Mi-aș putea imagina că vorbesc în numele altora într-o dezbatere sau într-un cadru oficial."
+    },
+    {
+      "id": "me1",
+      "text": "Îmi place să spun povești pe care oamenii vor să le vadă sau să le citească."
+    },
+    {
+      "id": "me2",
+      "text": "Îmi place să creez postări, videoclipuri, podcasturi sau articole pentru un public."
+    },
+    {
+      "id": "me3",
+      "text": "Observ ce îi face pe oameni să dea clic și să le pese de un mesaj."
+    },
+    {
+      "id": "me4",
+      "text": "Mi-ar plăcea să scriu, să filmez sau să conduc o campanie pentru o marcă sau o cauză."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Tehnologie și inginerie",
+      "tagline": "Îți place să construiești lucruri care funcționează.",
+      "summary": "Sunteți atras de sisteme, de logică și de a face lucrurile să funcționeze. Îți plac problemele cu un răspuns clar și îți place să experimentezi până când ceva funcționează în sfârșit.",
+      "strengths": [
+        "Rezolvarea logică a problemelor și persistența atunci când ceva eșuează",
+        "Instrumente și sisteme tehnice de învățare confortabile",
+        "Bun în a transforma o idee în ceva care funcționează",
+        "Sunt curios cum sunt construite lucrurile dedesubt"
+      ],
+      "growth": [
+        "Vă puteți grăbi să construiți înainte de a verifica ce au nevoie oamenii de fapt",
+        "Poți deveni nerăbdător cu probleme emoționale nelimitate",
+        "Comunicarea și munca în echipă contează la fel de mult ca codul sau mașinile"
+      ],
+      "work": "Specializări la care trebuie să te uiți: informatică, inginerie software, știința datelor, sisteme informatice, inginerie electrică sau mecanică. Direcțiile tipice includ dezvoltator de software, analist de date, inginer, constructor de produse și suport tehnic. Munca zilnică este o mulțime de rezolvare a problemelor, testare și îmbunătățire.",
+      "tips": [
+        "Construiți un mic proiect luna aceasta - un site simplu, un script sau o reparație",
+        "Încercați un curs introductiv de programare, inginerie sau date înainte de a vă angaja",
+        "Discutați cu un student sau lucrător în domeniu despre o săptămână normală",
+        "Verificați cerințele de matematică pentru diplomele pe care le aveți în vedere"
+      ]
+    },
+    "health": {
+      "name": "Sănătate și Medicină",
+      "tagline": "Vrei ca munca ta să ajute pe cineva să se simtă mai bine.",
+      "summary": "Sunteți grijuliu, practic sub presiune și interesat de modul în care lucrează oamenii. Îți place ideea de muncă care face o diferență vizibilă pentru sănătatea sau bunăstarea cuiva.",
+      "strengths": [
+        "Stabil și grijuliu cu oamenii care se luptă",
+        "Bine să urmărească procesele detaliate",
+        "Doresc să învețe conținut greu care se plătește mai târziu",
+        "Simț puternic de responsabilitate pentru ceilalți"
+      ],
+      "growth": [
+        "Poți pune nevoile altora înaintea propriei tale energie",
+        "Unele rute de sănătate sunt lungi și competitive - planifică pentru jocul lung",
+        "Trebuie să fii în regulă cu sângele, presiunea și conversațiile dificile"
+      ],
+      "work": "Specializări la care trebuie să te uiți: asistență medicală, medicină, sănătate publică, farmacie, fizioterapie, știință biomedicală. Direcțiile tipice includ asistentă medicală, clinician, farmacist, cercetător în domeniul sănătății sau administrator de asistență medicală. Munca zilnică combină îngrijire orientată către oameni, știință și proceduri stricte.",
+      "tips": [
+        "Faceți voluntariat sau lucrați cu jumătate de normă într-un cadru legat de îngrijire",
+        "Luați în serios biologia sau chimia - ele mențin diplomele de sănătate deschise",
+        "Discutați cu o asistentă, un farmacist sau un medic despre părțile plictisitoare ale jobului",
+        "Căutați durata și costul diplomelor din țara dvs"
+      ]
+    },
+    "business": {
+      "name": "Afaceri și finanțe",
+      "tagline": "Îți place să faci lucrurile să meargă bine – și să le faci să crească.",
+      "summary": "Sunteți curios despre bani, piețe și cum funcționează organizațiile. Îți place să iei decizii, să mobilizezi oamenii și să vezi că un plan se transformă în rezultate reale.",
+      "strengths": [
+        "Este bun la identificarea oportunităților și la cântărirea compromisurilor",
+        "Confortabil să preia conducerea atunci când un grup are nevoie de îndrumare",
+        "Practic cu numere, bani și planuri",
+        "Bun în a explica o idee altor oameni"
+      ],
+      "growth": [
+        "Puteți urmări următoarea oportunitate și puteți pierde răbdarea cu detaliile",
+        "Nu orice problemă este o competiție – urmăriți moralul",
+        "Etica și încrederea pe termen lung contează mai mult decât o victorie rapidă"
+      ],
+      "work": "Specializări la care trebuie să te uiți: administrarea afacerilor, finanțe, contabilitate, economie, marketing, afaceri internaționale. Direcțiile tipice includ analist, contabil, manager de operațiuni, vânzări, consultant sau fondator. Munca zilnică este întâlniri, numere, decizii și discuții cu oamenii.",
+      "tips": [
+        "Rulați un proiect cu bani mici: un buget, o chestie de revânzare sau un buget de club",
+        "Încercați un curs de calcul de bază și de contabilitate",
+        "Alăturați-vă unui club de afaceri sau financiar la școală sau universitate",
+        "Intervievați cuiva care conduce o afacere locală despre săptămâna sa"
+      ]
+    },
+    "arts": {
+      "name": "Artă și Design",
+      "tagline": "Vedeți lumea în imagini, forme și sunet.",
+      "summary": "Ești vizual, original și cel mai fericit să faci lucruri. Observi frumusețea și designul în viața de zi cu zi și îți place munca în care propriul tău gust contează.",
+      "strengths": [
+        "Ochi vizual sau creativ puternic",
+        "Idei originale și dorința de a experimenta",
+        "Bun în exprimarea sentimentelor și a mesajelor prin muncă",
+        "Disciplinat atunci când îți pasă de un proiect"
+      ],
+      "growth": [
+        "Este posibil să așteptați inspirație în loc să exersați în mod constant",
+        "Respingerea creativă poate ustura — construiește o rutină pentru a continua",
+        "Aflați suficient despre bugete și clienți pentru a vă proteja munca"
+      ],
+      "work": "Specializări la care trebuie să te uiți: design grafic, arhitectură, ilustrație, modă, design industrial, film sau animație. Direcțiile tipice includ designer, ilustrator, arhitect, animator sau director de creație. Munca zilnică este crearea, editarea, critica și prezentarea ideilor.",
+      "tips": [
+        "Începeți un portofoliu mic cu trei piese finisate",
+        "Încercați un curs gratuit de design sau desen timp de o săptămână",
+        "Întrebați un designer care lucrează cum și-a găsit primul loc de muncă plătit",
+        "Verificați de ce portofoliu sau teste de admitere are nevoie cursul ales"
+      ]
+    },
+    "social": {
+      "name": "Educație și asistență socială",
+      "tagline": "Îți place să ajuți oamenii să crească în ei înșiși.",
+      "summary": "Ești răbdător, încurajator și bun la citirea oamenilor. Obții energie explicând, ascultând și ajutând pe cineva să treacă printr-un moment dificil.",
+      "strengths": [
+        "Se pricepe să explice lucrurile într-un limbaj simplu și răbdător",
+        "Calm și calm cu oameni din medii diferite",
+        "Observă când cineva este lăsat deoparte sau se luptă",
+        "Bun la construirea încrederii în timp"
+      ],
+      "growth": [
+        "Poți lua cu tine problemele altora acasă",
+        "Trebuie să-ți protejezi propriul timp și să stabilești limite",
+        "Nu toată lumea vrea să se schimbe – învață să dai înapoi"
+      ],
+      "work": "Specializări la care trebuie să te uiți: educație, asistență socială, educație timpurie, consiliere, sociologie sau psihologie. Direcțiile tipice includ profesor, asistent social, consilier, lucrător pentru tineret sau roluri concentrate pe oameni în HR. Munca zilnică este oameni, planificare și conversații dificile.",
+      "tips": [
+        "Îndrumați un student mai tânăr sau un voluntar cu copii timp de câteva săptămâni",
+        "Vizitați sau umbră o sală de clasă sau un centru comunitar",
+        "Verificați cerințele de certificare și licență pentru profesorii din zona dvs",
+        "Citiți o scurtă introducere în psihologie sau dezvoltarea copilului"
+      ]
+    },
+    "science": {
+      "name": "Știință și Mediu",
+      "tagline": "Vrei să înțelegi cum funcționează cu adevărat lucrurile.",
+      "summary": "Te întrebi de ce, îți plac probele și ești fericit să aprofundezi un subiect. Vrei să înțelegi lumea naturală sau să testezi corect ideile.",
+      "strengths": [
+        "Curiozitate puternică și răbdare pentru detalii",
+        "Este bun la proiectarea testelor și la citirea cu atenție a dovezilor",
+        "Bucură-te să petreci timp învățând un corp profund de cunoștințe",
+        "Sincer despre ceea ce arată și ce nu arată datele"
+      ],
+      "growth": [
+        "Este posibil să preferați cercetarea decât deciziile dezordonate din lumea reală",
+        "Proiectele lungi au nevoie de rutine, astfel încât să nu blocați",
+        "Explicarea muncii tale celor care nu sunt oameni de știință este o abilitate care merită dezvoltată"
+      ],
+      "work": "Specializări la care trebuie să te uiți: biologie, chimie, fizică, matematică, științe ale mediului, științe ale pământului sau agricultură. Direcțiile tipice includ cercetător, tehnician de laborator, specialist în mediu, cercetător de date sau profesor de științe. Munca zilnică este experimente, analize, lucru pe teren sau modelare.",
+      "tips": [
+        "Faceți acasă un mic experiment sau un proiect de știință cetățeană",
+        "Luați matematica în serios - deschide majoritatea diplomelor de știință",
+        "Discutați cu un cercetător sau un lucrător de laborator despre ziua lor",
+        "Încercați un curs online gratuit de știință sau statistică"
+      ]
+    },
+    "law": {
+      "name": "Drept și politici publice",
+      "tagline": "Îți pasă de ceea ce este corect și de cum sunt luate deciziile.",
+      "summary": "Îți plac regulile clare, argumentele puternice și să te gândești la modul în care oamenii ar trebui să se trateze unii pe alții. Observați când ceva este incorect și doriți să ajutați la repararea sistemului.",
+      "strengths": [
+        "Bun la cântărirea ambelor părți ale unui argument",
+        "Atenție la redactare și detalii",
+        "Este dispus să vorbească când ceva este nedrept",
+        "Curios despre putere, reguli și viața publică"
+      ],
+      "growth": [
+        "Poți fi atras în dezbateri care nu contează",
+        "Nu orice dezacord trebuie câștigat",
+        "Instituțiile lente îți vor testa răbdarea"
+      ],
+      "work": "Specializări la care trebuie să te uiți: drept, științe politice, politici publice, relații internaționale sau criminologie. Direcțiile tipice includ avocat, analist de politici, funcționar public, ofițer de conformitate sau avocat pentru un ONG. Munca zilnică este citirea, scrierea, cearta și negocierea.",
+      "tips": [
+        "Urmărește un caz în instanță locală sau o dezbatere politică și scrie un scurt rezumat",
+        "Alăturați-vă unui club de dezbateri sau unui proces simulat, dacă școala dvs. are unul",
+        "Discutați cu un avocat sau un lucrător din sectorul public despre părțile plictisitoare",
+        "Verificați examenul sau cerințele de intrare pentru diplomele de drept unde locuiți"
+      ]
+    },
+    "media": {
+      "name": "Media & Comunicare",
+      "tagline": "Ai o poveste de spus și știi cum să ajungi la oameni.",
+      "summary": "Ești curios de oameni și mesaje. Îți place să scrii, să filmezi, să postezi sau să vorbești și observi ceea ce face ca publicul să fie atent.",
+      "strengths": [
+        "Este bun la captarea unei idei într-un mod pe care alții doresc să o vizioneze sau să citească",
+        "Confortabil să-ți pui munca în fața unui public",
+        "Învățați rapid platforme și formate noi",
+        "Bun la adaptarea unei povești pentru oameni diferiți"
+      ],
+      "growth": [
+        "Există mult zgomot - consistența contează mai mult decât viralitatea",
+        "Puteți confunda atenția cu calitatea",
+        "Învață partea de afaceri, astfel încât munca ta să te poată sprijini"
+      ],
+      "work": "Specializări la care trebuie să te uiți: jurnalism, comunicare, publicitate sau relații publice, film și media sau marketing digital. Direcțiile tipice includ jurnalist, strateg de conținut, specialist în PR, copywriter, producător video sau manager de social media. Munca zilnică este cercetarea, crearea, publicarea și măsurarea modului în care ajunge.",
+      "tips": [
+        "Începeți un mic canal, blog sau podcast și postați de trei ori",
+        "Intervievați trei persoane din domeniul care vi se pare interesant",
+        "Rulați o mică campanie pentru un club sau o cauză școlară",
+        "Verificați ce cursuri includ portofolii reale sau stagii"
+      ]
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test stylu przyjaźni",
+  "navTitle": "Styl przyjaźni",
+  "tagline": "Zobacz, jakim jesteś przyjacielem i jakiego potrzebujesz",
+  "metaDescription": "Bezpłatny test przyjaźni składający się z 24 pytań. Dowiedz się, czy jesteś Kotwicą, Iskrą, Słuchaczem czy Prostym Strzelcem, a następnie odblokuj pełny przewodnik po przyjaźni za 5,90 USD.",
+  "resultLabel": "Twój styl przyjaźni",
+  "resultMeta": "Jeden z czterech stylów przyjaciół",
+  "barsTitle": "Twoje cztery style przyjaźni",
+  "disclaimer": "Ten raport jest przewodnikiem do autorefleksji na temat nawyków związanych z przyjaźnią i komunikacją. To nie jest terapia ani diagnoza. Jeśli przyjaźń wydaje się niebezpieczna lub szkodliwa emocjonalnie, porozmawiaj z zaufaną osobą lub wykwalifikowanym specjalistą.",
+  "locked": [
+    "Twój główny styl przyjaźni i co go napędza",
+    "Co przyjaciele cenią w Tobie najbardziej i za czym mogą tęsknić",
+    "Jak pojawiasz się w bliskich przyjaźniach i czatach grupowych",
+    "Jak być lepszym przyjacielem, nie tracąc siebie",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Niektórzy przyjaciele to ci, którzy pamiętają Twoje urodziny i pojawiają się w dniu przeprowadzki. Niektórzy zamieniają nudny wtorek w historię. Niektórzy słuchają bez oceniania. Niektórzy mówią ci prawdę, kiedy chcesz ją usłyszeć. Ten test składający się z 24 pytań sprawdza cztery style przyjaźni: Kotwica, Iskra, Słuchacz i Prosty Strzelec.",
+    "Zobacz swój główny styl przyjaźni za darmo. Odblokuj pełny przewodnik za 5,90 USD, aby dowiedzieć się, jak Twój styl objawia się w bliskich przyjaźniach, gdzie może zirytować ludzi i jak stać się stabilniejszym przyjacielem."
+  ],
+  "highlights": [
+    "Kotwica — niezawodna, lojalna i zawsze tam, gdzie to się liczy",
+    "The Spark — zabawny, energiczny i świetnie łączy ludzi",
+    "Słuchacz — spokojny, empatyczny i łatwo się przed nim otworzyć",
+    "Prosty strzelec — szczery, bezpośredni i dobry w udzielaniu prawdziwych rad"
+  ],
+  "faq": [
+    {
+      "q": "Czy jest to test dla jednej osoby, czy dla znajomych?",
+      "a": "Ta wersja jest przeznaczona dla jednej osoby — opisuje, jakim przyjacielem jesteś. Zrób to sam, a następnie porównaj swój wynik z przyjacielem lub najlepszym przyjacielem."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twój główny styl przyjaźni i cztery paski wyników. Płatne (5,90 USD, jednorazowo): pełny przewodnik zawierający informacje o tym, co cenią w Tobie przyjaciele, słabe punkty i praktyczne wskazówki dotyczące bliższych przyjaźni."
+    },
+    {
+      "q": "Czy to to samo, co quiz o najlepszym przyjacielu?",
+      "a": "Nie. Quiz o najlepszym przyjacielu zazwyczaj sprawdza, kto zna czyje odpowiedzi. Ten test sprawdza, jak naturalnie okazujesz się przyjacielem, więc wynik będzie przydatny w przypadku każdego znajomego, którego masz."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    },
+    {
+      "q": "Czy mężczyźni również mogą przystąpić do tego testu?",
+      "a": "Tak. Jest napisana dla każdego, chociaż jest szczególnie popularna wśród kobiet i grup bliskich przyjaciół."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Kotwica"
+    },
+    {
+      "key": "spark",
+      "name": "Iskra"
+    },
+    {
+      "key": "listener",
+      "name": "Słuchacz"
+    },
+    {
+      "key": "straight",
+      "name": "Prosty strzelec"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Pamiętam drobne szczegóły, które moi przyjaciele opowiadali mi o swoim życiu."
+    },
+    {
+      "id": "a2",
+      "text": "Przyjaciele wiedzą, że mogą na mnie polegać, jeśli powiem, że to zrobię."
+    },
+    {
+      "id": "a3",
+      "text": "Zaglądam do znajomych, gdy zbliża się dla nich coś stresującego."
+    },
+    {
+      "id": "a4",
+      "text": "Podtrzymuję przyjaźnie, nawet jeśli nie rozmawiamy codziennie."
+    },
+    {
+      "id": "a5",
+      "text": "Kiedy przyjaciel ma kłopoty, jestem jedną z pierwszych osób, do których dzwoni."
+    },
+    {
+      "id": "a6",
+      "text": "Nawet gdy mój grafik jest napięty, znajduję czas dla przyjaciół."
+    },
+    {
+      "id": "s1",
+      "text": "Zwykle to ja podpowiadam plan na weekend."
+    },
+    {
+      "id": "s2",
+      "text": "Łatwo nawiązuję kontakt z nowymi osobami i włączam je do grupy."
+    },
+    {
+      "id": "s3",
+      "text": "Lubię rozśmieszać moich przyjaciół, gdy czują się przygnębieni."
+    },
+    {
+      "id": "s4",
+      "text": "Uwielbiam zaskakiwać znajomych spontanicznymi pomysłami lub małymi przygodami."
+    },
+    {
+      "id": "s5",
+      "text": "Wprowadzam energię do pomieszczenia i pomagam grupie się zrelaksować."
+    },
+    {
+      "id": "s6",
+      "text": "Szybko świętuję dobre wieści z przyjaciółmi."
+    },
+    {
+      "id": "l1",
+      "text": "Przyjaciele przychodzą do mnie, gdy chcą o czymś porozmawiać."
+    },
+    {
+      "id": "l2",
+      "text": "Zauważam, kiedy nastrój przyjaciela zmienia się wcześniej niż ktokolwiek inny."
+    },
+    {
+      "id": "l3",
+      "text": "Pozwalam przyjaciołom dokończyć swoją historię, zamiast od razu dawać rady."
+    },
+    {
+      "id": "l4",
+      "text": "Zadaję pytania uzupełniające, dzięki którym przyjaciele czują się zrozumiani."
+    },
+    {
+      "id": "l5",
+      "text": "Potrafię przeczekać zły dzień przyjaciela, nie próbując wszystkiego naprawić."
+    },
+    {
+      "id": "l6",
+      "text": "Ludzie mówią mi, że łatwo się na mnie otworzyć."
+    },
+    {
+      "id": "t1",
+      "text": "Mówię przyjaciołom prawdę, nawet jeśli nie jest to to, co chcą usłyszeć."
+    },
+    {
+      "id": "t2",
+      "text": "Potrafię wskazać zły związek lub złą decyzję, nie powodując dramatu."
+    },
+    {
+      "id": "t3",
+      "text": "Jestem bezpośredni, gdy plany lub obietnice się nie powiodą."
+    },
+    {
+      "id": "t4",
+      "text": "Wolę być szczera teraz, niż później się denerwować."
+    },
+    {
+      "id": "t5",
+      "text": "Zamiast tylko współczuć, udzielam konkretnych, praktycznych rad."
+    },
+    {
+      "id": "t6",
+      "text": "Stawiam jasne granice, gdy przyjaciele proszą mnie o zbyt wiele."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Kotwica",
+      "tagline": "Jesteś przyjacielem, do którego ludzie dzwonią, gdy jest to naprawdę ważne.",
+      "summary": "Pojawiasz się. Pamiętasz, co mówią Ci przyjaciele, dotrzymujesz słowa i pozostajesz w kontakcie w pracowitych porach roku. Ludzie relaksują się wokół ciebie, bo wiedzą, że nigdzie się nie wybierasz.",
+      "strengths": [
+        "Niezawodny — robisz to, co obiecałeś",
+        "Lojalność na dłuższą metę, a nie tylko wtedy, gdy jest to wygodne",
+        "Dobrze dostrzegasz potrzeby przyjaciela, zanim o to poprosi",
+        "Zachowaj stabilność w kryzysie, gdy inni ludzie wpadają w panikę"
+      ],
+      "growth": [
+        "Możesz po cichu unieść za dużo i nigdy nie poprosić o pomoc",
+        "Twoja stałość może wyglądać jak kontrola, jeśli planujesz dla wszystkich",
+        "Możesz pozostać w jednostronnych przyjaźniach dłużej, niż powinieneś"
+      ],
+      "relationships": "Przyjaciele powierzają Ci prawdziwe problemy. Pamiętaj, aby powiedzieć im, kiedy to Ty potrzebujesz wsparcia — oni zazwyczaj też chcą się z Tobą skontaktować.",
+      "tips": [
+        "Powiedz jednemu przyjacielowi o jednej rzeczy, z którą zmagasz się w tym tygodniu",
+        "Zamiast sugerować, poproś o konkretną przysługę",
+        "Mów „tak” rzadziej, aby Twoje „tak” pozostało znaczące",
+        "Zaplanuj jedno niewymagające wysiłku spotkanie, podczas którego nikt nie będzie musiał się organizować"
+      ]
+    },
+    "spark": {
+      "name": "Iskra",
+      "tagline": "Zmieniasz zwykłe popołudnie w dobrą historię.",
+      "summary": "Wnosicie energię, pomysły i śmiech. Często to ty tworzysz plan, przedstawiasz ludzi i wyrzucasz wszystkich z domu. Znajomi kojarzą Cię z zabawą i rozmachem.",
+      "strengths": [
+        "Łatwo się z nim rozmawia i dobrze potrafi sprawiać, że ludzie czują się włączeni",
+        "Świetnie poprawia nastrój, gdy w grupie panuje spadek nastroju",
+        "Szybko świętuj dobre wieści od innych",
+        "Dobrze potrafisz przekształcić pomysł w plan, który ludzie faktycznie realizują"
+      ],
+      "growth": [
+        "Powolne i nudne momenty przyjaźni mogą Cię znudzić",
+        "Przyjaciele mogą nie zdawać sobie sprawy, że potrzebujesz wsparcia, ponieważ wydajesz się w porządku",
+        "Samodzielne przekroczenie rezerwacji może spowodować anulowanie rezerwacji w przypadku niektórych osób"
+      ],
+      "relationships": "Jesteś przyjacielem, dzięki któremu ludzie czują, że żyją. Pogłębij to, spokojnie rozmawiając sam na sam i zadając pytania, zamiast kontynuować przedstawienie.",
+      "tips": [
+        "Kontynuuj jedną osobistą rzecz, o której wspomniał znajomy w zeszłym tygodniu",
+        "Wypij jedną powolną kawę bez planu i grupy",
+        "Powiedz bliskiemu przyjacielowi, kiedy jesteś zmęczony, a nie tylko zabawny",
+        "Zostaw jeden weekendowy wieczór wolny dla przyjaciela, który potrzebuje słuchacza"
+      ]
+    },
+    "listener": {
+      "name": "Słuchacz",
+      "tagline": "Jesteś bezpieczną przestrzenią, do której przyjaciele wracają.",
+      "summary": "Jesteś cierpliwy, spostrzegawczy i łatwo się przed tobą otworzyć. Przyjaciele przynoszą ci na wpół uformowane zmartwienia, ponieważ nie od razu rzucasz się na osąd lub pouczenie.",
+      "strengths": [
+        "Bardzo dobrze słyszy, co ktoś ma na myśli, a nie tylko to, co mówi",
+        "Spokojny i cierpliwy wobec nieporządnych uczuć innych ludzi",
+        "Zapamiętuje szczegóły i delikatnie je później przywołuje",
+        "Sprawia, że ludzie czują się akceptowani, nie próbując ich naprawiać"
+      ],
+      "growth": [
+        "Możesz absorbować stres przyjaciół i czuć się potem wyczerpany",
+        "Możesz milczeć o swoich potrzebach, aby zachować spokój",
+        "Przyjaciele mogą na Tobie polegać, nie zdając sobie sprawy, że to dużo"
+      ],
+      "relationships": "Przyjaciele czują się przy Tobie wysłuchani. Chroń ten dar, dzieląc się także własnymi historiami — bliższa przyjaźń wymaga rozmowy obu osób.",
+      "tips": [
+        "Podziel się jedną rzeczą, o którą martwisz się w tym tygodniu",
+        "Poproś przyjaciela o towarzystwo, gdy czujesz się przygnębiony",
+        "Ustaw delikatny limit, gdy długa rozmowa Cię wyczerpa",
+        "Pozwól komuś dla odmiany się tobą zaopiekować"
+      ]
+    },
+    "straight": {
+      "name": "Prosty strzelec",
+      "tagline": "Mówisz prawdę — i ratujesz ludzi przed złymi decyzjami.",
+      "summary": "Jesteś bezpośredni, uczciwy i praktyczny. Nie zachowujesz się jak udawana uprzejmość, a przyjaciele wiedzą, że gdy coś powiesz, mogą temu zaufać.",
+      "strengths": [
+        "Szczery, nawet jeśli rozmowa jest niewygodna",
+        "Dobrze potrafi wcześnie dostrzec czerwone flagi i złe plany",
+        "Daje jasne i przydatne rady, zgodnie z którymi ludzie mogą faktycznie podjąć działania",
+        "Trzyma zdrowe granice z przyjaciółmi i innymi osobami"
+      ],
+      "growth": [
+        "Właściwy komunikat może wylądować zbyt mocno, jeśli zostanie napisany w pośpiechu",
+        "Kiedy chcesz pomóc, możesz wydawać się tępy",
+        "Niektórzy przyjaciele mogą ukrywać przed tobą problemy, jeśli oczekują krytyki"
+      ],
+      "relationships": "Zdobywasz prawdziwe zaufanie. Złagodź wyczucie czasu, pytając najpierw, czy przyjaciel chce rady, czy wysłuchania.",
+      "tips": [
+        "Zapytaj: „Chcesz rady, czy po prostu chcesz się wygadać?” zanim powiesz",
+        "Połącz każdy szczery punkt z czymś, co naprawdę doceniasz",
+        "Przekazuj jedną informację zwrotną na raz",
+        "Raz w tygodniu pozwól małej rzeczy odejść"
+      ]
+    }
+  }
+}

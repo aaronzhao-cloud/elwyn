@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Freundschaftsstiltest",
+  "navTitle": "Freundschaftsstil",
+  "tagline": "Sehen Sie, was für ein Freund Sie sind – und den Freund, den Sie brauchen",
+  "metaDescription": "Kostenloser 24-Fragen-Freundschaftstest. Finden Sie heraus, ob Sie der Anker, der Funke, der Zuhörer oder der Straight Shooter sind, und schalten Sie dann Ihren vollständigen Freundschaftsführer für 5,90 $ frei.",
+  "resultLabel": "Dein Freundschaftsstil",
+  "resultMeta": "Einer von vier Freundesstilen",
+  "barsTitle": "Deine vier Freundschaftsstile",
+  "disclaimer": "Dieser Bericht ist ein Leitfaden zur Selbstreflexion über Freundschaftsgewohnheiten und Kommunikation. Es handelt sich weder um eine Therapie noch um eine Diagnose. Wenn sich eine Freundschaft unsicher oder emotional schädlich anfühlt, sprechen Sie mit jemandem, dem Sie vertrauen, oder mit einer qualifizierten Fachkraft.",
+  "locked": [
+    "Ihr wichtigster Freundschaftsstil und was ihn antreibt",
+    "Was Freunde an Ihnen am meisten schätzen – und was sie möglicherweise vermissen",
+    "Wie Sie in engen Freundschaften und Gruppenchats auftauchen",
+    "Wie man ein besserer Freund wird, ohne sich selbst zu verlieren",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Einige Freunde erinnern sich an Ihren Geburtstag und kommen am Umzugstag vorbei. Manche machen aus einem langweiligen Dienstag eine Geschichte. Manche hören zu, ohne zu urteilen. Manche sagen Ihnen die Wahrheit, wenn Sie sie hören müssen. Dieser 24-Fragen-Test befasst sich mit vier Freundschaftsstilen: dem Anker, dem Funken, dem Zuhörer und dem Straight Shooter.",
+    "Sehen Sie sich Ihren wichtigsten Freundschaftsstil kostenlos an. Schalten Sie den vollständigen Leitfaden für 5,90 $ frei, um zu verstehen, wie sich Ihr Stil in engen Freundschaften zeigt, wo er andere auf die Palme bringen kann und wie Sie ein treuerer Freund werden."
+  ],
+  "highlights": [
+    "Der Anker – zuverlässig, loyal und immer da, wenn es darauf ankommt",
+    "The Spark – lustig, energiegeladen und großartig darin, Menschen zusammenzubringen",
+    "Der Zuhörer – ruhig, einfühlsam und leicht zu öffnen",
+    "Der Straight Shooter – ehrlich, direkt und gut darin, echte Ratschläge zu geben"
+  ],
+  "faq": [
+    {
+      "q": "Ist das ein Test für eine Person oder für Freunde, den man gemeinsam machen kann?",
+      "a": "Diese Version ist für eine Person – sie beschreibt die Art von Freund, die Sie sind. Nehmen Sie es selbst und vergleichen Sie Ihr Ergebnis dann mit einem Freund oder Ihrem besten Freund."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr Hauptfreundschaftsstil und die vier Punktebalken. Kostenpflichtig (5,90 $, einmalig): der vollständige Leitfaden mit dem, was Freunde an Ihnen schätzen, blinden Flecken und praktischen Tipps für engere Freundschaften."
+    },
+    {
+      "q": "Ist das dasselbe wie ein Beste-Freunde-Quiz?",
+      "a": "Nein. Bei einem Best-Friends-Quiz wird normalerweise geprüft, wer wessen Antworten kennt. Bei diesem Test wird untersucht, wie Sie auf natürliche Weise als Freund auftreten. Das Ergebnis ist also für jeden Ihrer Freunde nützlich."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    },
+    {
+      "q": "Können Männer diesen Test auch machen?",
+      "a": "Ja. Es ist für jedermann geschrieben, obwohl es besonders bei Frauen und engen Freundeskreisen beliebt ist."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Der Anker"
+    },
+    {
+      "key": "spark",
+      "name": "Der Funke"
+    },
+    {
+      "key": "listener",
+      "name": "Der Zuhörer"
+    },
+    {
+      "key": "straight",
+      "name": "Der Straight-Shooter"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Ich erinnere mich an die kleinen Details, die mir meine Freunde aus ihrem Leben erzählten."
+    },
+    {
+      "id": "a2",
+      "text": "Freunde wissen, dass sie sich darauf verlassen können, dass ich auftauche, wenn ich es sage."
+    },
+    {
+      "id": "a3",
+      "text": "Ich melde mich bei Freunden, wenn ihnen etwas Stressiges bevorsteht."
+    },
+    {
+      "id": "a4",
+      "text": "Ich halte Freundschaften aufrecht, auch wenn wir nicht jeden Tag reden."
+    },
+    {
+      "id": "a5",
+      "text": "Wenn ein Freund in Schwierigkeiten ist, bin ich einer der Ersten, die er anruft."
+    },
+    {
+      "id": "a6",
+      "text": "Ich nehme mir Zeit für meine Freunde, auch wenn mein Terminkalender voll ist."
+    },
+    {
+      "id": "s1",
+      "text": "Normalerweise bin ich derjenige, der einen Plan für das Wochenende vorschlägt."
+    },
+    {
+      "id": "s2",
+      "text": "Ich kann problemlos mit neuen Leuten reden und sie in die Gruppe integrieren."
+    },
+    {
+      "id": "s3",
+      "text": "Ich genieße es, meine Freunde zum Lachen zu bringen, wenn es ihnen schlecht geht."
+    },
+    {
+      "id": "s4",
+      "text": "Ich liebe es, Freunde mit spontanen Ideen oder kleinen Abenteuern zu überraschen."
+    },
+    {
+      "id": "s5",
+      "text": "Ich bringe Energie in einen Raum und helfe einer Gruppe, sich zu entspannen."
+    },
+    {
+      "id": "s6",
+      "text": "Ich bin schnell dabei, gute Nachrichten mit meinen Freunden zu feiern."
+    },
+    {
+      "id": "l1",
+      "text": "Freunde kommen zu mir, wenn sie etwas besprechen müssen."
+    },
+    {
+      "id": "l2",
+      "text": "Ich merke, wenn sich die Stimmung eines Freundes ändert, bevor es jemand anderes tut."
+    },
+    {
+      "id": "l3",
+      "text": "Ich lasse Freunde ihre Geschichte zu Ende erzählen, anstatt gleich Ratschläge zu geben."
+    },
+    {
+      "id": "l4",
+      "text": "Ich stelle Folgefragen, die meinen Freunden das Gefühl geben, verstanden zu werden."
+    },
+    {
+      "id": "l5",
+      "text": "Ich kann den schlechten Tag eines Freundes überstehen, ohne zu versuchen, alles wieder in Ordnung zu bringen."
+    },
+    {
+      "id": "l6",
+      "text": "Die Leute sagen mir, dass ich mich leicht öffnen kann."
+    },
+    {
+      "id": "t1",
+      "text": "Ich sage Freunden die Wahrheit, auch wenn es nicht das ist, was sie hören wollen."
+    },
+    {
+      "id": "t2",
+      "text": "Ich kann auf eine schlechte Beziehung oder eine schlechte Entscheidung hinweisen, ohne dass es zu Dramatik kommt."
+    },
+    {
+      "id": "t3",
+      "text": "Ich bin direkt, wenn Pläne oder Versprechen scheitern."
+    },
+    {
+      "id": "t4",
+      "text": "Ich wäre jetzt lieber ehrlich, als mich später aufzuregen."
+    },
+    {
+      "id": "t5",
+      "text": "Ich gebe konkrete, praktische Ratschläge statt nur Sympathie."
+    },
+    {
+      "id": "t6",
+      "text": "Ich setze klare Grenzen, wenn Freunde zu viel von mir verlangen."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Der Anker",
+      "tagline": "Du bist der Freund, den die Leute anrufen, wenn es wirklich darauf ankommt.",
+      "summary": "Du tauchst auf. Sie erinnern sich daran, was Ihre Freunde Ihnen sagen, halten Ihr Wort und bleiben auch in arbeitsreichen Zeiten in Kontakt. Die Menschen entspannen sich um dich herum, weil sie wissen, dass du nirgendwohin gehst.",
+      "strengths": [
+        "Zuverlässig – Sie tun, was Sie versprochen haben",
+        "Langfristig treu bleiben, nicht nur dann, wenn es Ihnen passt",
+        "Gut darin, zu erkennen, was ein Freund braucht, bevor er danach fragt",
+        "Stabil in einer Krise, wenn andere Menschen in Panik geraten"
+      ],
+      "growth": [
+        "Möglicherweise tragen Sie stillschweigend zu viel und bitten niemals um Hilfe",
+        "Ihre Stabilität kann wie Kontrolle aussehen, wenn Sie für alle planen",
+        "Möglicherweise bleiben Sie länger in einseitigen Freundschaften, als Sie sollten"
+      ],
+      "relationships": "Freunde vertrauen dir bei echten Problemen an. Stellen Sie sicher, dass Sie ihnen sagen, wann Sie derjenige sind, der Unterstützung benötigt – normalerweise möchten sie auch für Sie da sein.",
+      "tips": [
+        "Erzählen Sie einem Freund etwas, mit dem Sie diese Woche zu kämpfen haben",
+        "Bitten Sie um einen bestimmten Gefallen, anstatt nur Andeutungen zu machen",
+        "Sagen Sie seltener Ja, damit Ihr Ja bedeutungsvoll bleibt",
+        "Planen Sie einen Treffpunkt mit geringem Aufwand, bei dem niemand organisiert werden muss"
+      ]
+    },
+    "spark": {
+      "name": "Der Funke",
+      "tagline": "Sie verwandeln einen gewöhnlichen Nachmittag in eine gute Geschichte.",
+      "summary": "Du bringst Energie, Ideen und Lachen mit. Sie sind oft derjenige, der den Plan macht, die Leute vorstellt und alle aus dem Haus holt. Freunde verbinden dich mit Spaß und Schwung.",
+      "strengths": [
+        "Man kann leicht mit ihm reden und schafft es gut, den Menschen das Gefühl zu geben, einbezogen zu werden",
+        "Toll, um die Stimmung zu heben, wenn es einer Gruppe schlecht geht",
+        "Schnell die guten Nachrichten anderer Leute feiern",
+        "Gut darin, eine Idee in einen Plan umzusetzen, den die Leute tatsächlich umsetzen"
+      ],
+      "growth": [
+        "Die langsamen, langweiligen Aspekte einer Freundschaft können einem langweilig werden",
+        "Freunde merken vielleicht nicht, dass Sie Unterstützung brauchen, weil es Ihnen scheinbar gut geht",
+        "Wenn Sie selbst zu viel buchen, kann dies dazu führen, dass Sie Personen stornieren"
+      ],
+      "relationships": "Du bist der Freund, der den Menschen das Gefühl gibt, lebendig zu sein. Vertiefen Sie es, indem Sie ruhigere Einzelgespräche führen und Fragen stellen, anstatt die Show am Laufen zu halten.",
+      "tips": [
+        "Gehen Sie einer persönlichen Sache nach, die ein Freund letzte Woche erwähnt hat",
+        "Trinken Sie einen langsamen Kaffee ohne Plan oder Gruppe",
+        "Erzählen Sie einem engen Freund, wenn Sie müde sind, und nicht nur lustig",
+        "Lassen Sie einen Abend am Wochenende frei für einen Freund, der Zuhörer braucht"
+      ]
+    },
+    "listener": {
+      "name": "Der Zuhörer",
+      "tagline": "Du bist der sichere Raum, in den Freunde zurückkehren.",
+      "summary": "Sie sind geduldig, aufmerksam und offen gegenüber. Freunde bereiten einem nur halbherzige Sorgen, weil man nicht direkt zu einem Urteil oder einer Belehrung übergeht.",
+      "strengths": [
+        "Sehr gut darin zu hören, was jemand meint, nicht nur, was er sagt",
+        "Ruhig und geduldig mit den unangenehmen Gefühlen anderer Menschen umgehen",
+        "Erinnert sich an Details und bringt sie später behutsam zur Sprache",
+        "Gibt den Menschen das Gefühl, akzeptiert zu werden, ohne zu versuchen, sie zu reparieren"
+      ],
+      "growth": [
+        "Möglicherweise absorbieren Sie den Stress Ihrer Freunde und fühlen sich danach ausgelaugt",
+        "Sie können über Ihre eigenen Bedürfnisse schweigen, um den Frieden zu wahren",
+        "Freunde können sich auf dich stützen, ohne zu merken, dass es viel ist"
+      ],
+      "relationships": "Freunde fühlen sich bei dir gehört. Schützen Sie dieses Geschenk, indem Sie auch Ihre eigenen Geschichten teilen – für engere Freundschaften müssen beide Menschen reden.",
+      "tips": [
+        "Teilen Sie eine Sache mit, worüber Sie sich diese Woche Sorgen machen",
+        "Bitten Sie einen Freund um Gesellschaft, wenn Sie sich schlecht fühlen",
+        "Setzen Sie eine sanfte Grenze, wenn Sie nach einem langen Gespräch erschöpft sind",
+        "Lassen Sie sich zur Abwechslung einmal von jemandem betreuen"
+      ]
+    },
+    "straight": {
+      "name": "Der Straight-Shooter",
+      "tagline": "Sie sagen die Wahrheit – und bewahren Menschen vor Fehlentscheidungen.",
+      "summary": "Du bist direkt, ehrlich und praktisch. Du übst keine vorgetäuschte Höflichkeit und Freunde wissen, dass sie dir vertrauen können, wenn du etwas sagst.",
+      "strengths": [
+        "Ehrlich, auch wenn das Gespräch unangenehm ist",
+        "Gut darin, Warnsignale und schlechte Pläne frühzeitig zu erkennen",
+        "Gibt klare, nützliche Ratschläge, die Menschen tatsächlich umsetzen können",
+        "Hält gesunde Grenzen zu Freunden und anderen"
+      ],
+      "growth": [
+        "Die richtige Botschaft kann zu hart ankommen, wenn sie überstürzt erfolgt",
+        "Es könnte sein, dass Sie unverblümt wirken, wenn Sie helfen wollen",
+        "Manche Freunde verbergen möglicherweise Probleme vor Ihnen, wenn sie Kritik erwarten"
+      ],
+      "relationships": "Sie verdienen echtes Vertrauen. Entspanne das Timing, indem du zuerst fragst, ob ein Freund Rat oder ein offenes Ohr möchte.",
+      "tips": [
+        "Fragen Sie: „Möchten Sie Rat oder wollen Sie einfach mal Luft schnappen?“ bevor du sprichst",
+        "Kombinieren Sie jeden ehrlichen Punkt mit etwas, das Sie wirklich schätzen",
+        "Geben Sie jeweils nur ein Feedback",
+        "Lassen Sie einmal pro Woche eine Kleinigkeit los"
+      ]
+    }
+  }
+}

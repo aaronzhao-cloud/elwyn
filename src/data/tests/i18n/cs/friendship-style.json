@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test stylu přátelství",
+  "navTitle": "Styl přátelství",
+  "tagline": "Podívejte se, jaký jste přítel – a přítel, kterého potřebujete",
+  "metaDescription": "Zdarma 24otázkový test přátelství. Zjistěte, zda jste Anchor, Spark, Listener nebo Straight Shooter, a poté odemkněte svého úplného průvodce přátelstvím za 5,90 $.",
+  "resultLabel": "Váš styl přátelství",
+  "resultMeta": "Jeden ze čtyř stylů přátel",
+  "barsTitle": "Vaše čtyři styly přátelství",
+  "disclaimer": "Tato zpráva je průvodcem sebereflexe o přátelských návycích a komunikaci. Není to terapie ani diagnóza. Pokud se přátelství necítí bezpečně nebo emocionálně škodlivé, promluvte si s někým, komu důvěřujete, nebo s kvalifikovaným odborníkem.",
+  "locked": [
+    "Váš hlavní styl přátelství a to, co ho řídí",
+    "Čeho si na vás přátelé nejvíce cení – a co jim může chybět",
+    "Jak se projevujete v blízkých přátelstvích a skupinových chatech",
+    "Jak být lepším přítelem, aniž byste ztratili sami sebe",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Někteří přátelé jsou ti, kteří si pamatují vaše narozeniny a objeví se v den stěhování. Někteří promění nudné úterý v příběh. Někteří poslouchají, aniž by soudili. Někteří vám řeknou pravdu, když ji potřebujete slyšet. Tento test s 24 otázkami se zabývá čtyřmi styly přátelství: Anchor, Jiskra, Listener a Straight Shooter.",
+    "Podívejte se na svůj hlavní styl přátelství zdarma. Odemkněte si úplného průvodce za 5,90 $, abyste pochopili, jak se váš styl projevuje v blízkých přátelstvích, kde může lidi dráždit a jak se stát pevným přítelem."
+  ],
+  "highlights": [
+    "The Anchor — spolehlivá, loajální a vždy tam, kde se to počítá",
+    "The Spark — zábavná, energická a skvělá ve sbližování lidí",
+    "Posluchač — klidný, empatický a snadno se mu otevřete",
+    "Straight Shooter — čestný, přímý a dobrý v poskytování skutečných rad"
+  ],
+  "faq": [
+    {
+      "q": "Je to test pro jednu osobu, nebo pro přátele, které mají absolvovat společně?",
+      "a": "Tato verze je pro jednu osobu – popisuje druh přítele, kterým jste. Vezměte si to sami a porovnejte svůj výsledek s přítelem nebo nejlepším přítelem."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: váš hlavní styl přátelství a čtyři ukazatele skóre. Placené (5,90 $, jednorázově): kompletní průvodce s tím, co na vás přátelé oceňují, slepá místa a praktické tipy pro bližší přátelství."
+    },
+    {
+      "q": "Je to stejné jako kvíz o nejlepším příteli?",
+      "a": "Ne. Kvíz o nejlepším příteli obvykle kontroluje, kdo ví, čí odpovědi. Tento test se zabývá tím, jak se přirozeně projevujete jako přítel, takže výsledek je užitečný u každého přítele, kterého máte."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    },
+    {
+      "q": "Mohou tento test podstoupit i muži?",
+      "a": "Ano. Je napsána pro každého, i když je oblíbená zejména u žen a skupin blízkých přátel."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Kotva"
+    },
+    {
+      "key": "spark",
+      "name": "Jiskra"
+    },
+    {
+      "key": "listener",
+      "name": "Posluchač"
+    },
+    {
+      "key": "straight",
+      "name": "Přímý střelec"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Pamatuji si drobné detaily, které mi moji přátelé vyprávějí o svém životě."
+    },
+    {
+      "id": "a2",
+      "text": "Přátelé vědí, že se na mě mohou spolehnout, že se ukážu, když řeknu."
+    },
+    {
+      "id": "a3",
+      "text": "Kontroluji přátele, když je čeká něco stresujícího."
+    },
+    {
+      "id": "a4",
+      "text": "Udržuji přátelství, i když spolu nemluvíme každý den."
+    },
+    {
+      "id": "a5",
+      "text": "Když má přítel potíže, jsem jedním z prvních, komu volají."
+    },
+    {
+      "id": "a6",
+      "text": "Na své přátele si udělám čas, i když mám nabitý program."
+    },
+    {
+      "id": "s1",
+      "text": "Obvykle jsem ten, kdo navrhne plán na víkend."
+    },
+    {
+      "id": "s2",
+      "text": "Mohu snadno mluvit s novými lidmi a přivést je do skupiny."
+    },
+    {
+      "id": "s3",
+      "text": "Baví mě rozesmát své přátele, když se cítí na dně."
+    },
+    {
+      "id": "s4",
+      "text": "Miluji překvapivé přátele spontánními nápady nebo malými dobrodružstvími."
+    },
+    {
+      "id": "s5",
+      "text": "Přináším energii do místnosti a pomáhám skupině uvolnit se."
+    },
+    {
+      "id": "s6",
+      "text": "Rychle slavím dobré zprávy se svými přáteli."
+    },
+    {
+      "id": "l1",
+      "text": "Přátelé za mnou chodí, když si potřebují něco promluvit."
+    },
+    {
+      "id": "l2",
+      "text": "Všímám si, když se nálada přítele změní dříve než kdokoli jiný."
+    },
+    {
+      "id": "l3",
+      "text": "Nechávám přátele dokončit svůj příběh místo toho, abych jim rovnou radil."
+    },
+    {
+      "id": "l4",
+      "text": "Ptám se na doplňující otázky, které pomáhají přátelům cítit se pochopeny."
+    },
+    {
+      "id": "l5",
+      "text": "Dokážu sedět přes špatný den přítele, aniž bych se snažil všechno napravit."
+    },
+    {
+      "id": "l6",
+      "text": "Lidé mi říkají, že se snadno otevřu."
+    },
+    {
+      "id": "t1",
+      "text": "Říkám přátelům pravdu, i když to není to, co chtějí slyšet."
+    },
+    {
+      "id": "t2",
+      "text": "Mohu poukázat na špatný vztah nebo špatné rozhodnutí, aniž bych způsobil drama."
+    },
+    {
+      "id": "t3",
+      "text": "Jsem přímý, když plány nebo sliby selžou."
+    },
+    {
+      "id": "t4",
+      "text": "Raději budu upřímný hned, než abych se později rozčiloval."
+    },
+    {
+      "id": "t5",
+      "text": "Dávám konkrétní, praktické rady místo pouhého soucitu."
+    },
+    {
+      "id": "t6",
+      "text": "Stanovuji si jasné hranice, když ode mě přátelé žádají příliš mnoho."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Kotva",
+      "tagline": "Jste přítel, kterému lidé říkají, když na tom opravdu záleží.",
+      "summary": "Ty se objevíš. Pamatujete si, co vám říkají přátelé, dodržujte slovo a zůstaňte v kontaktu i během náročných období. Lidé kolem vás odpočívají, protože vědí, že nikam nejdete.",
+      "strengths": [
+        "Spolehlivý – děláte, co jste řekli, že budete dělat",
+        "Dlouhodobě loajální, nejen když se to hodí",
+        "Dobře si všimnete, co přítel potřebuje, než se zeptá",
+        "Ustálit se v krizi, kdy ostatní lidé panikaří"
+      ],
+      "growth": [
+        "Může se stát, že toho unesete příliš mnoho a nikdy nepožádáte o pomoc zpět",
+        "Vaše stabilita může vypadat jako kontrola, když plánujete pro každého",
+        "Možná zůstanete v jednostranném přátelství déle, než byste měli"
+      ],
+      "relationships": "Přátelé vám věří se skutečnými problémy. Ujistěte se, že jim řeknete, když jste to vy, kdo potřebuje podporu – obvykle se chtějí ukázat i za vás.",
+      "tips": [
+        "Řekněte jednomu příteli jednu věc, se kterou tento týden bojujete",
+        "Požádejte o konkrétní laskavost místo narážky",
+        "Říkejte ano méně často, aby vaše ano zůstalo smysluplné",
+        "Naplánujte si jedno nenáročné setkání, kde nikdo nemusí být organizován"
+      ]
+    },
+    "spark": {
+      "name": "Jiskra",
+      "tagline": "Proměníte obyčejné odpoledne v dobrý příběh.",
+      "summary": "Přinášíte energii, nápady a smích. Často jste to vy, kdo dělá plán, představuje lidi a všechny dostane z domu. Přátelé si vás spojují se zábavou a hybností.",
+      "strengths": [
+        "Snadno se s nimi mluví a je dobré, aby se lidé cítili součástí",
+        "Skvěle zvedne náladu, když se skupina zhroutí",
+        "Rychle oslavit dobré zprávy ostatních lidí",
+        "Dobré v přeměně nápadu na plán, který lidé skutečně dělají"
+      ],
+      "growth": [
+        "Pomalé, nudné části přátelství vás mohou nudit",
+        "Přátelé si možná neuvědomují, že potřebujete podporu, protože vypadáte dobře",
+        "Nadměrná rezervace vás může přimět zrušit u lidí"
+      ],
+      "relationships": "Jsi přítel, díky kterému se lidé cítí naživu. Prohloubte to tím, že budete mít klidnější osobní čas a budete se ptát, místo abyste pokračovali v pořadu.",
+      "tips": [
+        "Navazujte na jednu osobní věc, kterou přítel zmínil minulý týden",
+        "Dejte si jednu pomalou kávu bez plánu nebo skupiny",
+        "Řekněte blízkému příteli, když jste unavení, nejen vtipní",
+        "Nechte jeden víkendový večer volný pro kamaráda, který potřebuje posluchače"
+      ]
+    },
+    "listener": {
+      "name": "Posluchač",
+      "tagline": "Jste bezpečný prostor, kam se přátelé vracejí.",
+      "summary": "Jste trpěliví, pozorní a snadno se otevřete. Přátelé vám přinášejí napůl zformované starosti, protože neskočíte rovnou na soud nebo na přednášku.",
+      "strengths": [
+        "Velmi dobře slyší, co kdo myslí, nejen co říká",
+        "Klidný a trpělivý s chaotickými pocity jiných lidí",
+        "Pamatuje si detaily a později je jemně vybaví",
+        "Dává lidem pocit, že jsou přijímáni, aniž by se je snažili napravit"
+      ],
+      "growth": [
+        "Můžete absorbovat stres přátel a cítit se poté vyčerpaní",
+        "Můžete mlčet o svých vlastních potřebách, abyste zachovali klid",
+        "Přátelé se na vás mohou spolehnout, aniž by si uvědomovali, že je to hodně"
+      ],
+      "relationships": "Přátelé jsou s vámi slyšet. Chraňte tento dar sdílením svých vlastních příběhů – bližší přátelství vyžadují, aby oba lidé mluvili.",
+      "tips": [
+        "Podělte se o jednu věc, která vás tento týden trápí",
+        "Požádejte přítele o společnost, když se cítíte špatně",
+        "Nastavte si mírný limit, když vás dlouhý chat vyčerpá",
+        "Nechte někoho, aby se o vás pro změnu postaral"
+      ]
+    },
+    "straight": {
+      "name": "Přímý střelec",
+      "tagline": "Řeknete pravdu – a zachráníte lidi před špatnými rozhodnutími.",
+      "summary": "Jste přímý, upřímný a praktický. Neděláte falešnou zdvořilost a přátelé vědí, že když něco řeknete, mohou tomu věřit.",
+      "strengths": [
+        "Upřímný, i když je rozhovor nepříjemný",
+        "Dobrý v odhalování červených vlajek a špatných plánů brzy",
+        "Poskytuje jasné a užitečné rady, podle kterých mohou lidé skutečně jednat",
+        "Udržuje zdravé hranice s přáteli a ostatními"
+      ],
+      "growth": [
+        "Správná zpráva může přistát příliš tvrdě, pokud je uspěchaná",
+        "Může se vám zdát, že jste neomalení, když chcete pomoci",
+        "Někteří přátelé před vámi mohou skrývat problémy, pokud očekávají kritiku"
+      ],
+      "relationships": "Získáte skutečnou důvěru. Zmírněte načasování tím, že se nejprve zeptáte, zda chce přítel radu, nebo naslouchání.",
+      "tips": [
+        "Zeptejte se 'chcete poradit nebo se jen vyvětrat?' než promluvíš",
+        "Spárujte každý upřímný bod s něčím, čeho si skutečně vážíte",
+        "Poskytujte zpětnou vazbu po jedné",
+        "Jednou týdně pusťte malou věc"
+      ]
+    }
+  }
+}

@@ -56,7 +56,7 @@
     "heroTagline": "Self-assessments",
     "heroTitleA": "Know yourself a little better.",
     "heroTitleB": "See your result free.",
-    "heroSubtitle": "Nine quick self-assessments — from career fit and personality type to attachment style, communication, money habits and burnout. Answer honestly, see your result free, and unlock the full report only if you want the detail.",
+    "heroSubtitle": "Quick self-assessments — from career fit and personality type to attachment style, friendship, study, money habits and burnout. Answer honestly, see your result free, and unlock the full report only if you want the detail.",
     "browseAll": "Browse all tests",
     "careerFit": "Career fit test",
     "noteTitle": "Honest by design:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Pick a test",
-        "description": "Nine tests covering work, personality, relationships, learning, money and stress."
+        "description": "Tests covering work, personality, relationships, friendship, study, learning, money and stress."
       },
       {
         "title": "2. Answer honestly",

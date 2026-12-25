@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Barátságstílus teszt",
+  "navTitle": "Barátság stílus",
+  "tagline": "Nézze meg, milyen barát vagy – és milyen barátra van szüksége",
+  "metaDescription": "Ingyenes, 24 kérdésből álló barátsági teszt. Tudja meg, hogy Ön a horgony, a szikra, a hallgató vagy az egyenes lövöldöző, majd 5,90 dollárért nyisd meg a teljes baráti útmutatót.",
+  "resultLabel": "A baráti stílusod",
+  "resultMeta": "A négy baráti stílus egyike",
+  "barsTitle": "A négy baráti stílusod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a baráti szokásokról és a kommunikációról. Ez nem terápia vagy diagnózis. Ha egy barátság nem biztonságos vagy érzelmileg káros, beszéljen valakivel, akiben megbízik, vagy egy képzett szakemberrel.",
+  "locked": [
+    "A fő baráti stílusod, és mi mozgatja",
+    "Amit a barátaid a legjobban értékelnek benned – és mi hiányozhat nekik",
+    "Hogyan jelenik meg szoros barátságokban és csoportos csevegésekben",
+    "Hogyan lehetsz jobb barát anélkül, hogy elveszted magad",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Egyes barátok azok, akik emlékeznek a születésnapodra, és megjelennek a költözés napján. Vannak, akik egy unalmas keddet történetté változtatnak. Vannak, akik ítélkezés nélkül hallgatnak. Vannak, akik elmondják az igazat, amikor hallani kell. Ez a 24 kérdésből álló teszt négy baráti stílust vizsgál: a horgony, a szikra, a figyelő és az egyenes lövöldözőt.",
+    "Tekintse meg fő baráti stílusát ingyenesen. Nyissa meg a teljes útmutatót 5,90 USD-ért, hogy megértse, hogyan jelenik meg stílusa szoros barátságokban, hol dörzsölheti meg az embereket, és hogyan válhat szilárdabb baráttá."
+  ],
+  "highlights": [
+    "A Horgony – megbízható, hűséges és mindig ott van, amikor számít",
+    "A Spark – szórakoztató, energikus és nagyszerűen összehozza az embereket",
+    "A Hallgató – nyugodt, empatikus és könnyen nyitható",
+    "Az egyenes lövöldözős – őszinte, közvetlen és jó a valódi tanácsadásban"
+  ],
+  "faq": [
+    {
+      "q": "Ez egy teszt egy személynek vagy a barátoknak?",
+      "a": "Ez a verzió egy személynek szól – leírja, milyen barát vagy. Vedd meg magad, majd hasonlítsd össze az eredményt egy barátoddal vagy a legjobb barátoddal."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a fő baráti stílusod és a négy pontsáv. Fizetett (5,90 USD, egyszer): a teljes útmutató arról, hogy mit értékelnek a barátaid, a vak foltok és gyakorlati tippek a szorosabb barátsághoz."
+    },
+    {
+      "q": "Ez ugyanaz, mint egy legjobb barát kvíz?",
+      "a": "Nem. A legjobb barát kvíz általában azt vizsgálja, hogy ki tudja, kinek a válaszait. Ez a teszt azt vizsgálja, hogyan jelenik meg természetesen barátként, így az eredmény minden barátja számára hasznos lesz."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    },
+    {
+      "q": "A férfiak is vállalhatják ezt a tesztet?",
+      "a": "Igen. Bárki számára íródott, bár különösen népszerű a nők és a közeli baráti társaságok körében."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "A Horgony"
+    },
+    {
+      "key": "spark",
+      "name": "A Szikra"
+    },
+    {
+      "key": "listener",
+      "name": "A Hallgató"
+    },
+    {
+      "key": "straight",
+      "name": "Az egyenes lövő"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Emlékszem az apró részletekre, amelyeket a barátaim mesélnek az életükről."
+    },
+    {
+      "id": "a2",
+      "text": "A barátok tudják, hogy számíthatnak rám, hogy megjelenjek, amikor azt mondom."
+    },
+    {
+      "id": "a3",
+      "text": "Felkeresem a barátaimat, ha valami stresszes dolog jön."
+    },
+    {
+      "id": "a4",
+      "text": "A barátságokat akkor is fenntartom, ha nem beszélünk minden nap."
+    },
+    {
+      "id": "a5",
+      "text": "Ha egy barátom bajban van, én vagyok az egyik első ember, akit felhívnak."
+    },
+    {
+      "id": "a6",
+      "text": "Akkor is szakítok időt a barátaimra, ha elfoglalt az időbeosztásom."
+    },
+    {
+      "id": "s1",
+      "text": "Általában én vagyok az, aki tervet javasol a hétvégére."
+    },
+    {
+      "id": "s2",
+      "text": "Könnyen tudok új emberekkel beszélgetni és behozni őket a csoportba."
+    },
+    {
+      "id": "s3",
+      "text": "Szeretem megnevettetni a barátaimat, amikor rosszul érzik magukat."
+    },
+    {
+      "id": "s4",
+      "text": "Szeretem meglepni a barátokat spontán ötletekkel vagy apró kalandokkal."
+    },
+    {
+      "id": "s5",
+      "text": "Energiát viszek egy szobába, és segítek egy csoportnak fellazulni."
+    },
+    {
+      "id": "s6",
+      "text": "Gyorsan megünnepelem a jó hírt a barátaimmal."
+    },
+    {
+      "id": "l1",
+      "text": "A barátok hozzám jönnek, ha valamit meg kell beszélniük."
+    },
+    {
+      "id": "l2",
+      "text": "Észreveszem, ha egy barát hangulata mindenki más előtt megváltozik."
+    },
+    {
+      "id": "l3",
+      "text": "Hagytam, hogy a barátaim befejezzék a történetüket, ahelyett, hogy azonnal tanácsot adnék."
+    },
+    {
+      "id": "l4",
+      "text": "Olyan kérdéseket teszek fel, amelyek segítik a barátaimat, hogy megértsék."
+    },
+    {
+      "id": "l5",
+      "text": "Át tudom ülni egy barátom rossz napját anélkül, hogy megpróbálnék mindent megjavítani."
+    },
+    {
+      "id": "l6",
+      "text": "Az emberek azt mondják nekem, hogy könnyű megnyílnom."
+    },
+    {
+      "id": "t1",
+      "text": "A barátaimnak akkor is elmondom az igazat, ha nem azt akarják hallani."
+    },
+    {
+      "id": "t2",
+      "text": "Rá tudok mutatni egy rossz kapcsolatra vagy egy rossz döntésre anélkül, hogy drámát okoznék."
+    },
+    {
+      "id": "t3",
+      "text": "Közvetlen vagyok, amikor a tervek vagy ígéretek meghiúsulnak."
+    },
+    {
+      "id": "t4",
+      "text": "Inkább most őszinte leszek, mint később ideges."
+    },
+    {
+      "id": "t5",
+      "text": "Csak szimpátia helyett konkrét, gyakorlatias tanácsokat adok."
+    },
+    {
+      "id": "t6",
+      "text": "Világos határokat szabok ki, amikor a barátaim túl sokat kérnek tőlem."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "A Horgony",
+      "tagline": "Te vagy az a barát, akit az emberek hívnak, amikor az igazán számít.",
+      "summary": "Megjelenik. Emlékszel arra, amit a barátaid mondtak, tartsd be a szavad, és maradj kapcsolatban a mozgalmas évszakokon keresztül. Az emberek pihennek körülötted, mert tudják, hogy nem mész sehova.",
+      "strengths": [
+        "Megbízható – azt teszed, amit ígértél",
+        "Hűséges hosszú távon, nem csak akkor, amikor kényelmes",
+        "Jó, ha észreveszi, mire van szüksége egy barátjának, mielőtt megkérdezné",
+        "Állandóan a válságban, amikor mások pánikba esnek"
+      ],
+      "growth": [
+        "Lehet, hogy csendben túl sokat viszel, és soha nem kérsz vissza segítséget",
+        "Állhatatossága irányításnak tűnhet, ha mindenkinek tervez",
+        "Lehet, hogy tovább marad egyoldalú barátságban, mint kellene"
+      ],
+      "relationships": "A barátok valódi problémákat bíznak rád. Ügyeljen arra, hogy elmondja nekik, mikor van szüksége támogatásra – általában ők is meg akarnak jelenni neked.",
+      "tips": [
+        "Mondj el egy barátodnak egy dolgot, amivel küszködsz ezen a héten",
+        "Kérj konkrét szívességet célzás helyett",
+        "Mondj igent ritkábban, hogy az igened értelmes maradjon",
+        "Tervezz egy kis erőfeszítéssel járó társalgót, ahol senkit sem kell szervezni"
+      ]
+    },
+    "spark": {
+      "name": "A Szikra",
+      "tagline": "Egy hétköznapi délutánból jó sztorit csinálsz.",
+      "summary": "Energiát, ötleteket és nevetést hozol. Gyakran Ön készíti el a tervet, bemutatja az embereket, és mindenkit kiszabadít a házból. A barátok jókedvvel és lendülettel társítják Önt.",
+      "strengths": [
+        "Könnyű beszélgetni, és jól érzi magát az emberekben",
+        "Remekül feldobja a hangulatot, amikor egy csoport elromlik",
+        "Gyorsan megünnepeljük mások jó hírét",
+        "Jó, ha egy ötletből olyan tervet csinálnak, amelyet az emberek ténylegesen megvalósítanak"
+      ],
+      "growth": [
+        "Meg lehet unni a barátság lassú, unalmas részeit",
+        "Lehet, hogy a barátok nem veszik észre, hogy támogatásra van szükséged, mert jól látszol",
+        "Ha túlfoglalja magát, akkor lemondhatja a foglalást"
+      ],
+      "relationships": "Te vagy az a barát, akitől az emberek úgy érzik, hogy élnek. Mélyítse el azáltal, hogy csendesebb egy-egy alkalom, és kérdéseket tesz fel, ahelyett, hogy folytatná a műsort.",
+      "tips": [
+        "Kövess egy személyes dolgot, amit egy barátod említett a múlt héten",
+        "Igyon meg egy lassú kávét terv vagy csoport nélkül",
+        "Mondd el egy közeli barátodnak, ha fáradt vagy, ne csak viccesen",
+        "Hagyjon szabadon egy hétvégi estét egy barátjának, akinek hallgatóra van szüksége"
+      ]
+    },
+    "listener": {
+      "name": "A Hallgató",
+      "tagline": "Te vagy az a biztonságos tér, ahová a barátaid visszatérnek.",
+      "summary": "Türelmes vagy, figyelmes és könnyen megnyílsz. A barátok félig-meddig kialakult aggodalmakat hoznak rád, mert nem ugrasz rögtön ítéletre vagy előadásra.",
+      "strengths": [
+        "Nagyon jól hallja, hogy valaki mit gondol, nem csak azt, amit mond",
+        "Nyugodt és türelmes mások zavaros érzéseivel szemben",
+        "Megjegyzi a részleteket, és később finoman felhozza őket",
+        "Elfogadottnak érzi az embereket anélkül, hogy megpróbálná megjavítani őket"
+      ],
+      "growth": [
+        "Elnyelheti a barátok stresszét, és utána kimerültnek érezheti magát",
+        "A béke megőrzése érdekében csendben maradhat saját szükségleteiről",
+        "A barátok támaszkodhatnak rád anélkül, hogy észrevennék, hogy ez sok"
+      ],
+      "relationships": "A barátok úgy érzik, hogy meghallják veled. Védje meg ezt az ajándékot azáltal, hogy megosztja saját történeteit is – a szorosabb barátsághoz mindkét félnek beszélnie kell.",
+      "tips": [
+        "Ossz meg egy dolgot, ami miatt aggódsz ezen a héten",
+        "Kérj egy barátod társaságot, ha rosszul érzed magad",
+        "Állítson be egy enyhe határt, amikor egy hosszú csevegés kimerít",
+        "Hagyd, hogy valaki vigyázzon rád a változás kedvéért"
+      ]
+    },
+    "straight": {
+      "name": "Az egyenes lövő",
+      "tagline": "Igazat mond – és megmenti az embereket a rossz döntésektől.",
+      "summary": "Közvetlen, őszinte és gyakorlatias vagy. Nem tesz hamis udvariasságot, és a barátok tudják, hogy ha mondasz valamit, abban megbízhatnak.",
+      "strengths": [
+        "Őszinte akkor is, ha a beszélgetés kényelmetlen",
+        "Jó abban, hogy korán észreveszi a vörös zászlókat és a rossz terveket",
+        "Világos, hasznos tanácsokat ad, amelyek alapján az emberek ténylegesen cselekedhetnek",
+        "Egészséges határokat tart a barátokkal és másokkal"
+      ],
+      "growth": [
+        "A megfelelő üzenet túl keményen landolhat, ha elsietik",
+        "Lehet, hogy nyersnek tűnsz, amikor segíteni akarsz",
+        "Egyes barátok eltitkolhatják előled a problémákat, ha kritikát várnak"
+      ],
+      "relationships": "Igazi bizalmat szerez. Lágyítsa az időzítést azzal, hogy először megkérdezi, hogy egy barátja tanácsot vagy hallgató fület szeretne-e.",
+      "tips": [
+        "Kérdezd meg: \"Tanácsot akarsz, vagy csak szellőztetni?\" mielőtt megszólal",
+        "Párosítson minden őszinte pontot valamivel, amit igazán értékel",
+        "Egyszerre egy visszajelzést adjon meg",
+        "Hetente egyszer engedj el egy apróságot"
+      ]
+    }
+  }
+}

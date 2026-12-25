@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Główny quiz uniwersytecki",
+  "navTitle": "Major uczelni",
+  "tagline": "Znajdź kierunek studiów, który odpowiada Twojemu sposobowi myślenia",
+  "metaDescription": "Bezpłatny quiz dla studentów składający się z 32 pytań. Znajdź dziedzinę studiów, która Ci odpowiada – technologia, zdrowie, biznes, sztuka, edukacja, nauka, prawo lub media – i odblokuj pełny główny przewodnik za 9,90 USD.",
+  "resultLabel": "Twoje najlepiej dopasowane pole",
+  "resultMeta": "Jeden z ośmiu kierunków studiów",
+  "barsTitle": "Twoje zainteresowania terenowe",
+  "disclaimer": "Niniejszy raport jest przewodnikiem do autorefleksji na temat zainteresowań studyjnych. Nie jest to ocena akademicka ani porada dotycząca przyjęcia na studia. Wykorzystaj go jako punkt wyjścia i porozmawiaj z nauczycielem, doradcą lub osobami pracującymi w terenie, zanim zdecydujesz się na specjalizację.",
+  "locked": [
+    "Twoja najlepiej dopasowana dziedzina i co to mówi o tym, jak lubisz pracować",
+    "Które kierunki i kursy najlepiej pasują do Twojej dziedziny",
+    "Przydatne kierunki kariery w Twojej branży (i jak naprawdę wygląda codzienna praca)",
+    "Jak przetestować to pole, zanim zdecydujesz się na stopień",
+    "Czysty plik PDF, który możesz zachować i omówić z rodzicem lub doradcą"
+  ],
+  "intro": [
+    "Wybór kierunku studiów może wydawać się testem, którego nie możesz oblać. Ten składający się z 32 pytań quiz dla uczelni obejmuje osiem szerokich dziedzin nauki — technologię i inżynierię, zdrowie i medycynę, biznes i finanse, sztukę i projektowanie, edukację i pracę socjalną, naukę i środowisko, prawo i politykę publiczną oraz media i komunikację.",
+    "Zobacz swoje najlepiej dopasowane pole za darmo. Odblokuj pełny główny przewodnik za 9,90 USD, aby zobaczyć pasujące kierunki i kursy, kierunki kariery po drugiej stronie i dowiedzieć się, jak przetestować pole przed podjęciem decyzji."
+  ],
+  "highlights": [
+    "Technologia i inżynieria — budowanie, naprawianie, kodowanie i systemy",
+    "Zdrowie i medycyna — pomaganie ludziom w uzyskaniu i utrzymaniu zdrowia",
+    "Biznes i finanse — pieniądze, rynki, zespoły i pomysły",
+    "Sztuka i projektowanie — tworzenie rzeczy, które ludzie mogą zobaczyć, usłyszeć i poczuć",
+    "Edukacja i praca socjalna — nauczanie, coaching i wspieranie ludzi",
+    "Nauka i Środowisko — badania, eksperymenty i świat przyrody",
+    "Prawo, polityka i porządek publiczny — zasady, sprawiedliwość i decyzje publiczne",
+    "Media i komunikacja — historie, przesłania i odbiorcy"
+  ],
+  "faq": [
+    {
+      "q": "Czy to to samo, co test kariery?",
+      "a": "Jest to powiązane, ale ten quiz jest skierowany do studentów wybierających kierunek studiów. Zawęża kierunki studiów, które odpowiadają Twoim zainteresowaniom, a następnie łączy je z kierunkami i możliwymi karierami."
+    },
+    {
+      "q": "Jak dokładny jest bezpłatny duży quiz?",
+      "a": "Jest to narzędzie do refleksji, a nie gwarancja. Pokazuje Twoje najsilniejsze zainteresowania i wzorce. Wykorzystaj wynik jako punkt wyjścia, a następnie zweryfikuj go, wypróbowując mały projekt lub rozmawiając z osobami studiującymi tę dziedzinę."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: najlepiej dopasowane pole i osiem słupków wyniku. Płatne (9,90 USD, jednorazowo): pełny główny przewodnik z pasującymi kierunkami, kierunkami kariery i sposobami przetestowania pola przed złożeniem wniosku."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    },
+    {
+      "q": "Czy wyniki działają poza USA?",
+      "a": "Tak. Dziedziny i kierunki są szerokie, a sugestie można przypisać do stopni i dróg wejściowych dostępnych w miejscu zamieszkania."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Technologia i inżynieria"
+    },
+    {
+      "key": "health",
+      "name": "Zdrowie i medycyna"
+    },
+    {
+      "key": "business",
+      "name": "Biznes i finanse"
+    },
+    {
+      "key": "arts",
+      "name": "Sztuka i projektowanie"
+    },
+    {
+      "key": "social",
+      "name": "Edukacja i praca socjalna"
+    },
+    {
+      "key": "science",
+      "name": "Nauka i środowisko"
+    },
+    {
+      "key": "law",
+      "name": "Prawo i polityka publiczna"
+    },
+    {
+      "key": "media",
+      "name": "Media i komunikacja"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Lubię odkrywać, jak działają oprogramowanie, aplikacje i maszyny."
+    },
+    {
+      "id": "tc2",
+      "text": "Lubię rozwiązywać problemy krok po kroku, aż w końcu coś zadziała."
+    },
+    {
+      "id": "tc3",
+      "text": "Chętnie zbuduję prostą aplikację, stronę internetową lub robota."
+    },
+    {
+      "id": "tc4",
+      "text": "Dobrze czuję się spędzając czas z liczbami, logiką i systemami technicznymi."
+    },
+    {
+      "id": "he1",
+      "text": "Bardzo zależy mi na tym, aby pomóc ludziom poczuć się lepiej na ciele i umyśle."
+    },
+    {
+      "id": "he2",
+      "text": "Interesuje mnie jak działa ludzkie ciało i choroby."
+    },
+    {
+      "id": "he3",
+      "text": "Zachowałbym spokój, pomagając komuś, kto jest chory lub zraniony."
+    },
+    {
+      "id": "he4",
+      "text": "Praca w klinice, szpitalu lub laboratorium zdrowia wydaje mi się sensowna."
+    },
+    {
+      "id": "bu1",
+      "text": "Lubię szukać sposobów na zaoszczędzenie pieniędzy, zarabianie pieniędzy lub prowadzenie czegoś lepszego."
+    },
+    {
+      "id": "bu2",
+      "text": "Lubię kierować zespołem lub przedstawiać pomysły."
+    },
+    {
+      "id": "bu3",
+      "text": "Ciekawi mnie, jak działają firmy, rynki i pieniądze."
+    },
+    {
+      "id": "bu4",
+      "text": "Chętnie poprowadzę własną małą firmę lub projekt z ograniczonym budżetem."
+    },
+    {
+      "id": "ar1",
+      "text": "Lubię tworzyć rzeczy, które wyglądają, brzmią i sprawiają wrażenie pięknych."
+    },
+    {
+      "id": "ar2",
+      "text": "W codziennych rzeczach dostrzegam design, kolor i styl."
+    },
+    {
+      "id": "ar3",
+      "text": "Lubię rysować, edytować, projektować lub tworzyć, aby wyrazić pomysł."
+    },
+    {
+      "id": "ar4",
+      "text": "Chciałbym zbudować portfolio prac twórczych."
+    },
+    {
+      "id": "so1",
+      "text": "Lubię wyjaśniać różne rzeczy, dopóki ktoś w końcu ich nie zrozumie."
+    },
+    {
+      "id": "so2",
+      "text": "Lubię pomagać ludziom w rozwiązywaniu ich problemów i planów."
+    },
+    {
+      "id": "so3",
+      "text": "Widziałbym siebie nauczającego, trenowającego lub wspierającego dzieci i dorosłych."
+    },
+    {
+      "id": "so4",
+      "text": "Słuchanie ludzi i sprawianie, że czują się włączeni, dodaje mi energii."
+    },
+    {
+      "id": "sc1",
+      "text": "Chcę zrozumieć, jak faktycznie działa przyroda, materia i wszechświat."
+    },
+    {
+      "id": "sc2",
+      "text": "Lubię przeprowadzać eksperymenty lub badania, aby przetestować pomysł."
+    },
+    {
+      "id": "sc3",
+      "text": "Lubię tematy, w których pytasz dlaczego i szukasz dowodów."
+    },
+    {
+      "id": "sc4",
+      "text": "Praca w laboratorium, w terenie lub przy badaniach wydaje się ekscytująca."
+    },
+    {
+      "id": "la1",
+      "text": "Lubię uważnie argumentować i patrzeć na obie strony."
+    },
+    {
+      "id": "la2",
+      "text": "Zauważam, kiedy coś jest niesprawiedliwe i chcę naprawić kryjącą się za tym zasadę."
+    },
+    {
+      "id": "la3",
+      "text": "Lubię czytać o prawie, polityce i sposobach podejmowania decyzji publicznych."
+    },
+    {
+      "id": "la4",
+      "text": "Mogę sobie wyobrazić wypowiadanie się w imieniu innych podczas debaty lub w oficjalnych okolicznościach."
+    },
+    {
+      "id": "me1",
+      "text": "Lubię opowiadać historie, które ludzie chcą oglądać lub czytać."
+    },
+    {
+      "id": "me2",
+      "text": "Lubię tworzyć posty, filmy, podcasty lub artykuły dla odbiorców."
+    },
+    {
+      "id": "me3",
+      "text": "Zauważam, co sprawia, że ​​ludzie klikają i interesują się przekazem."
+    },
+    {
+      "id": "me4",
+      "text": "Chętnie napiszę, nakręcę film lub poprowadzę kampanię dla marki lub sprawy."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Technologia i inżynieria",
+      "tagline": "Lubisz budować rzeczy, które działają.",
+      "summary": "Przyciągają Cię systemy, logika i sprawianie, że wszystko działa. Lubisz problemy z jasną odpowiedzią i lubisz eksperymentować, aż w końcu coś zadziała.",
+      "strengths": [
+        "Logiczne rozwiązywanie problemów i wytrwałość, gdy coś się nie powiedzie",
+        "Wygodna nauka narzędzi i systemów technicznych",
+        "Dobrze potrafisz przekształcić pomysł w coś, co działa",
+        "Ciekawi mnie, jak rzeczy są zbudowane pod spodem"
+      ],
+      "growth": [
+        "Możesz spieszyć się do budowy, zanim sprawdzisz, czego ludzie naprawdę potrzebują",
+        "Możesz stać się niecierpliwy w przypadku otwartych problemów emocjonalnych",
+        "Komunikacja i praca zespołowa są równie ważne jak kod czy maszyny"
+      ],
+      "work": "Kierunki, na których warto się skupić: informatyka, inżynieria oprogramowania, analityka danych, systemy informacyjne, inżynieria elektryczna lub mechaniczna. Typowe kierunki obejmują programistę, analityka danych, inżyniera, konstruktora produktu i wsparcie techniczne. Codzienna praca polega na skupieniu się na rozwiązywaniu problemów, testowaniu i ulepszaniu.",
+      "tips": [
+        "Zbuduj w tym miesiącu jeden mały projekt — prostą witrynę, skrypt lub naprawę",
+        "Przed podjęciem decyzji wypróbuj kurs programowania wstępnego, inżynierii lub danych",
+        "Porozmawiaj z jednym uczniem lub pracownikiem w terenie o normalnym tygodniu",
+        "Sprawdź wymagania matematyczne dla stopni, które rozważasz"
+      ]
+    },
+    "health": {
+      "name": "Zdrowie i medycyna",
+      "tagline": "Chcesz, żeby Twoja praca pomogła komuś poczuć się lepiej.",
+      "summary": "Jesteś troskliwy, praktyczny pod presją i interesujesz się tym, jak pracują ludzie. Podoba Ci się pomysł pracy, która w widoczny sposób wpływa na czyjeś zdrowie i samopoczucie.",
+      "strengths": [
+        "Stały i troskliwy wobec ludzi, którzy mają trudności",
+        "Dobrze radzi sobie ze szczegółowymi procesami",
+        "Chęć uczenia się trudnych treści, które procentują później",
+        "Silne poczucie odpowiedzialności za innych"
+      ],
+      "growth": [
+        "Możesz przedkładać potrzeby innych ludzi nad własną energię",
+        "Niektóre ścieżki zdrowia są długie i konkurencyjne — planuj na dłuższą metę",
+        "Musisz pogodzić się z krwią, ciśnieniem i trudnymi rozmowami"
+      ],
+      "work": "Kierunki, na których warto się skupić: pielęgniarstwo, medycyna, zdrowie publiczne, farmacja, fizjoterapia, nauki biomedyczne. Typowe kierunki obejmują pielęgniarkę, klinicystę, farmaceutę, badacza zdrowia lub administratora opieki zdrowotnej. Codzienna praca łączy w sobie opiekę nad ludźmi, naukę i rygorystyczne procedury.",
+      "tips": [
+        "Zostań wolontariuszem lub pracuj w niepełnym wymiarze godzin w placówce opiekuńczej",
+        "Traktuj biologię lub chemię poważnie – dzięki nim możliwe jest uzyskanie stopni zdrowotnych",
+        "Porozmawiaj z pielęgniarką, farmaceutą lub lekarzem o nudnych częściach pracy",
+        "Sprawdź czas trwania i koszt stopni naukowych w swoim kraju"
+      ]
+    },
+    "business": {
+      "name": "Biznes i finanse",
+      "tagline": "Lubisz sprawiać, by wszystko dobrze działało i sprawiać, że się rozwija.",
+      "summary": "Ciekawią Cię pieniądze, rynki i sposób działania organizacji. Lubisz podejmować decyzje, skupiać ludzi i widzieć, jak plan przekłada się na realne rezultaty.",
+      "strengths": [
+        "Dobry w dostrzeganiu okazji i rozważaniu kompromisów",
+        "Swobodnie przewodzić, gdy grupa potrzebuje wskazówek",
+        "Praktyczne w posługiwaniu się liczbami, pieniędzmi i planami",
+        "Dobry w wyjaśnianiu pomysłów innym osobom"
+      ],
+      "growth": [
+        "Możesz gonić za kolejną szansą i tracić cierpliwość do szczegółów",
+        "Nie każdy problem jest konkurencją — obserwuj morale",
+        "Etyka i długoterminowe zaufanie są ważniejsze niż szybkie zwycięstwo"
+      ],
+      "work": "Kierunki, na które warto zwrócić uwagę: administracja biznesowa, finanse, księgowość, ekonomia, marketing, biznes międzynarodowy. Typowe kierunki obejmują analityka, księgowego, kierownika operacyjnego, sprzedaży, konsultanta lub założyciela. Codzienna praca to spotkania, liczby, decyzje i rozmowy z ludźmi.",
+      "tips": [
+        "Zrealizuj mały projekt finansowy: budżet, element odsprzedaży lub budżet klubu",
+        "Wypróbuj kurs arkusza kalkulacyjnego i podstaw rachunkowości",
+        "Dołącz do klubu biznesowego lub finansowego w szkole lub na uniwersytecie",
+        "Przeprowadź wywiad z osobą prowadzącą lokalną firmę na temat jej tygodnia"
+      ]
+    },
+    "arts": {
+      "name": "Sztuka i projektowanie",
+      "tagline": "Widzisz świat w obrazach, kształtach i dźwięku.",
+      "summary": "Jesteś wizualny, oryginalny i sprawia Ci najwięcej radości tworzenie rzeczy. W życiu codziennym dostrzegasz piękno i design, lubisz pracę, w której liczy się Twój gust.",
+      "strengths": [
+        "Silne oko wizualne lub kreatywne",
+        "Oryginalne pomysły i chęć eksperymentowania",
+        "Potrafi wyrażać uczucia i wiadomości poprzez pracę",
+        "Zdyscyplinowany, gdy zależy Ci na projekcie"
+      ],
+      "growth": [
+        "Zamiast konsekwentnie ćwiczyć, możesz poczekać na inspirację",
+        "Twórcze odrzucenie może boleć — wypracuj sobie rutynę, dzięki której będziesz mógł dalej działać",
+        "Dowiedz się wystarczająco dużo o budżetach i klientach, aby chronić swoją pracę"
+      ],
+      "work": "Kierunki, na których warto się skupić: projektowanie graficzne, architektura, ilustracja, moda, wzornictwo przemysłowe, film lub animacja. Typowe kierunki to projektant, ilustrator, architekt, animator lub dyrektor kreatywny. Codzienna praca polega na tworzeniu, redagowaniu, krytykowaniu i prezentowaniu pomysłów.",
+      "tips": [
+        "Rozpocznij małe portfolio z trzema gotowymi elementami",
+        "Wypróbuj bezpłatny kurs projektowania lub rysunku przez tydzień",
+        "Zapytaj pracującego projektanta, jak dostał pierwszą płatną pracę",
+        "Sprawdź, jakiego portfolio lub testów wstępnych potrzebuje wybrany kurs"
+      ]
+    },
+    "social": {
+      "name": "Edukacja i praca socjalna",
+      "tagline": "Lubisz pomagać ludziom wzrastać w siebie.",
+      "summary": "Jesteś cierpliwy, zachęcający i dobrze czytasz ludzi. Energię czerpiesz z wyjaśniania, słuchania i pomagania komuś przetrwać trudny moment.",
+      "strengths": [
+        "Potrafi wytłumaczyć wszystko prostym i cierpliwym językiem",
+        "Ciepło i spokojnie w towarzystwie ludzi z różnych środowisk",
+        "Zauważa, gdy ktoś jest pominięty lub ma problemy",
+        "Dobrze buduje zaufanie z biegiem czasu"
+      ],
+      "growth": [
+        "Możesz zabrać ze sobą problemy innych ludzi do domu",
+        "Trzeba chronić swój czas i wyznaczać granice",
+        "Nie każdy chce się zmienić — naucz się wycofywać"
+      ],
+      "work": "Kierunki, na które warto zwrócić uwagę: edukacja, praca socjalna, edukacja wczesnoszkolna, poradnictwo, socjologia lub psychologia. Typowe kierunki obejmują nauczyciela, pracownika socjalnego, doradcę, pracownika młodzieżowego lub role skupione na ludziach w HR. Codzienna praca to ludzie, planowanie i trudne rozmowy.",
+      "tips": [
+        "Udziel korepetycji młodszemu uczniowi lub zostań wolontariuszem z dziećmi przez kilka tygodni",
+        "Odwiedź lub obserwuj klasę lub dom kultury",
+        "Sprawdź wymagania dotyczące certyfikacji i licencji obowiązujące nauczycieli w Twojej okolicy",
+        "Przeczytaj jedno krótkie wprowadzenie do psychologii lub rozwoju dziecka"
+      ]
+    },
+    "science": {
+      "name": "Nauka i środowisko",
+      "tagline": "Chcesz zrozumieć, jak to naprawdę działa.",
+      "summary": "Pytasz dlaczego, lubisz dowody i chętnie zagłębiasz się w temat. Chcesz zrozumieć świat przyrody lub właściwie przetestować pomysły.",
+      "strengths": [
+        "Silna ciekawość i cierpliwość do szczegółów",
+        "Dobry w projektowaniu testów i uważnym czytaniu dowodów",
+        "Chętnie spędzam czas na zdobywaniu głębokiej wiedzy",
+        "Szczerze mówiąc, co dane pokazują, a czego nie"
+      ],
+      "growth": [
+        "Być może wolisz badania niż chaotyczne decyzje podejmowane w świecie rzeczywistym",
+        "Długie projekty wymagają rutyny, aby nie utknąć w martwym punkcie",
+        "Wyjaśnianie swojej pracy osobom niebędącym naukowcami to umiejętność, którą warto rozwijać"
+      ],
+      "work": "Kierunki, na które warto zwrócić uwagę: biologia, chemia, fizyka, matematyka, nauki o środowisku, nauki o ziemi lub rolnictwo. Typowe kierunki obejmują badacza, technika laboratoryjnego, specjalistę ds. środowiska, analityka danych lub nauczyciela przedmiotów ścisłych. Codzienna praca to eksperymenty, analizy, prace terenowe czy modelowanie.",
+      "tips": [
+        "Przeprowadź w domu mały eksperyment lub projekt z zakresu nauki obywatelskiej",
+        "Traktuj matematykę poważnie – otwiera ona większość stopni naukowych",
+        "Porozmawiaj z badaczem lub pracownikiem laboratorium o tym, jak minął im dzień",
+        "Wypróbuj bezpłatny kurs online z zakresu nauk ścisłych lub statystyki"
+      ]
+    },
+    "law": {
+      "name": "Prawo i polityka publiczna",
+      "tagline": "Dbasz o to, co jest sprawiedliwe i jak podejmowane są decyzje.",
+      "summary": "Lubisz jasne zasady, mocne argumenty i myślenie o tym, jak ludzie powinni się nawzajem traktować. Zauważasz, kiedy coś jest niesprawiedliwe i chcesz pomóc naprawić system.",
+      "strengths": [
+        "Dobrze ocenia obie strony sporu",
+        "Ostrożnie z sformułowaniami i szczegółami",
+        "Chętnie zabieram głos, gdy coś jest niesprawiedliwe",
+        "Ciekawi władzy, zasad i życia publicznego"
+      ],
+      "growth": [
+        "Można dać się wciągnąć w dyskusje, które nie mają żadnego znaczenia",
+        "Nie każdy spór trzeba wygrać",
+        "Powolne instytucje wystawią na próbę Twoją cierpliwość"
+      ],
+      "work": "Kierunki, na których warto się skupić: prawo, politologia, polityka publiczna, stosunki międzynarodowe lub kryminologia. Typowe kierunki obejmują prawnika, analityka politycznego, urzędnika służby cywilnej, specjalistę ds. zgodności lub rzecznika organizacji pozarządowej. Codzienna praca to czytanie, pisanie, kłótnie i negocjacje.",
+      "tips": [
+        "Śledź jedną lokalną sprawę sądową lub debatę polityczną i napisz krótkie podsumowanie",
+        "Dołącz do klubu dyskusyjnego lub próbnego procesu, jeśli Twoja szkoła taki posiada",
+        "Porozmawiaj z jednym prawnikiem lub pracownikiem sektora publicznego o nudnych fragmentach",
+        "Sprawdź wymagania egzaminacyjne lub wstępne na studia prawnicze w swoim miejscu zamieszkania"
+      ]
+    },
+    "media": {
+      "name": "Media i komunikacja",
+      "tagline": "Masz historię do opowiedzenia i wiesz, jak dotrzeć do ludzi.",
+      "summary": "Jesteś ciekawy ludzi i wiadomości. Lubisz pisać, filmować, publikować posty lub przemawiać i zauważasz, co przyciąga uwagę publiczności.",
+      "strengths": [
+        "Dobrze potrafisz uchwycić pomysł w taki sposób, w jaki inni chcą go oglądać lub czytać",
+        "Komfortowe prezentowanie swojej pracy publiczności",
+        "Szybko uczę się nowych platform i formatów",
+        "Dobry w dostosowywaniu jednej historii dla różnych ludzi"
+      ],
+      "growth": [
+        "Jest dużo hałasu – ważniejsza jest spójność niż wirusowość",
+        "Można pomylić uwagę z jakością",
+        "Poznaj stronę biznesową, aby Twoja praca mogła Cię wspierać"
+      ],
+      "work": "Kierunki, na których warto się skupić: dziennikarstwo, komunikacja, reklama lub public relations, film i media lub marketing cyfrowy. Typowe kierunki to dziennikarz, specjalista ds. strategii treści, specjalista ds. PR, copywriter, producent wideo lub menedżer mediów społecznościowych. Codzienna praca polega na badaniu, tworzeniu, publikowaniu i mierzeniu, jak coś ląduje.",
+      "tips": [
+        "Załóż mały kanał, blog lub podcast i opublikuj trzy posty",
+        "Przeprowadź wywiad z trzema osobami z dziedziny, którą uważasz za interesującą",
+        "Przeprowadź małą kampanię na rzecz szkolnego klubu lub sprawy",
+        "Sprawdź, które kursy obejmują realne portfolio lub staże"
+      ]
+    }
+  }
+}

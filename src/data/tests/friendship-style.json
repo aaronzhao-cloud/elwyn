@@ -1,0 +1,296 @@
+{
+ "slug": "friendship-style",
+ "order": 11,
+ "engine": "top",
+ "title": "Friendship Style Test",
+ "navTitle": "Friendship Style",
+ "tagline": "See what kind of friend you are — and the friend you need",
+ "metaDescription": "Free 24-question friendship test. Find out whether you are the Anchor, the Spark, the Listener or the Straight Shooter, then unlock your full friendship guide for $5.90.",
+ "priceUsd": 5.9,
+ "minutes": 4,
+ "resultLabel": "Your friendship style",
+ "resultMeta": "One of four friend styles",
+ "barsTitle": "Your four friendship styles",
+ "showBars": true,
+ "count": 1,
+ "locked": [
+  "Your main friendship style and what drives it",
+  "What friends appreciate most about you — and what they may miss",
+  "How you show up in close friendships and group chats",
+  "How to be a better friend without losing yourself",
+  "A clean PDF you can keep"
+ ],
+ "disclaimer": "This report is a self-reflection guide about friendship habits and communication. It is not therapy or a diagnosis. If a friendship feels unsafe or emotionally harmful, talk to someone you trust or a qualified professional.",
+ "intro": [
+  "Some friends are the ones who remember your birthday and show up on moving day. Some turn a boring Tuesday into a story. Some listen without judging. Some tell you the truth when you need to hear it. This 24-question test looks at four friendship styles: the Anchor, the Spark, the Listener and the Straight Shooter.",
+  "See your main friendship style free. Unlock the full guide for $5.90 to understand how your style shows up in close friendships, where it can rub people the wrong way and how to become a steadier friend."
+ ],
+ "highlights": [
+  "The Anchor — dependable, loyal and always there when it counts",
+  "The Spark — fun, energetic and great at bringing people together",
+  "The Listener — calm, empathetic and easy to open up to",
+  "The Straight Shooter — honest, direct and good at giving real advice"
+ ],
+ "faq": [
+  {
+   "q": "Is this a test for one person or for friends to take together?",
+   "a": "This version is for one person — it describes the kind of friend you are. Take it yourself, then compare your result with a friend or your best friend."
+  },
+  {
+   "q": "What is free and what is paid?",
+   "a": "Free: your main friendship style and the four score bars. Paid ($5.90, one time): the full guide with what friends appreciate about you, blind spots, and practical tips for closer friendships."
+  },
+  {
+   "q": "Is this the same as a best friend quiz?",
+   "a": "No. A best friend quiz usually checks who knows whose answers. This test looks at how you naturally show up as a friend, so the result is useful with every friend you have."
+  },
+  {
+   "q": "Do I need an account or email?",
+   "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+  },
+  {
+   "q": "Can men take this test too?",
+   "a": "Yes. It is written for anyone, even though it is especially popular with women and close friend groups."
+  }
+ ],
+ "dimensions": [
+  {
+   "key": "anchor",
+   "name": "The Anchor"
+  },
+  {
+   "key": "spark",
+   "name": "The Spark"
+  },
+  {
+   "key": "listener",
+   "name": "The Listener"
+  },
+  {
+   "key": "straight",
+   "name": "The Straight Shooter"
+  }
+ ],
+ "perDim": {
+  "anchor": 6,
+  "spark": 6,
+  "listener": 6,
+  "straight": 6
+ },
+ "questions": [
+  {
+   "id": "a1",
+   "dim": "anchor",
+   "text": "I remember the small details my friends tell me about their lives."
+  },
+  {
+   "id": "a2",
+   "dim": "anchor",
+   "text": "Friends know they can rely on me to show up when I say I will."
+  },
+  {
+   "id": "a3",
+   "dim": "anchor",
+   "text": "I check in on friends when they have something stressful coming up."
+  },
+  {
+   "id": "a4",
+   "dim": "anchor",
+   "text": "I keep friendships going even when we do not talk every day."
+  },
+  {
+   "id": "a5",
+   "dim": "anchor",
+   "text": "When a friend is in trouble, I am one of the first people they call."
+  },
+  {
+   "id": "a6",
+   "dim": "anchor",
+   "text": "I make time for my friends even when my schedule is busy."
+  },
+  {
+   "id": "s1",
+   "dim": "spark",
+   "text": "I am usually the one who suggests a plan for the weekend."
+  },
+  {
+   "id": "s2",
+   "dim": "spark",
+   "text": "I can talk to new people easily and bring them into the group."
+  },
+  {
+   "id": "s3",
+   "dim": "spark",
+   "text": "I enjoy making my friends laugh when they are feeling down."
+  },
+  {
+   "id": "s4",
+   "dim": "spark",
+   "text": "I love surprising friends with spontaneous ideas or little adventures."
+  },
+  {
+   "id": "s5",
+   "dim": "spark",
+   "text": "I bring energy to a room and help a group loosen up."
+  },
+  {
+   "id": "s6",
+   "dim": "spark",
+   "text": "I am quick to celebrate good news with my friends."
+  },
+  {
+   "id": "l1",
+   "dim": "listener",
+   "text": "Friends come to me when they need to talk something through."
+  },
+  {
+   "id": "l2",
+   "dim": "listener",
+   "text": "I notice when a friend's mood changes before anyone else does."
+  },
+  {
+   "id": "l3",
+   "dim": "listener",
+   "text": "I let friends finish their story instead of giving advice straight away."
+  },
+  {
+   "id": "l4",
+   "dim": "listener",
+   "text": "I ask follow-up questions that help friends feel understood."
+  },
+  {
+   "id": "l5",
+   "dim": "listener",
+   "text": "I can sit through a friend's bad day without trying to fix everything."
+  },
+  {
+   "id": "l6",
+   "dim": "listener",
+   "text": "People tell me I am easy to open up to."
+  },
+  {
+   "id": "t1",
+   "dim": "straight",
+   "text": "I tell friends the truth even when it is not what they want to hear."
+  },
+  {
+   "id": "t2",
+   "dim": "straight",
+   "text": "I can point out a bad relationship or a bad decision without causing drama."
+  },
+  {
+   "id": "t3",
+   "dim": "straight",
+   "text": "I am direct when plans or promises fall through."
+  },
+  {
+   "id": "t4",
+   "dim": "straight",
+   "text": "I would rather be honest now than upset later."
+  },
+  {
+   "id": "t5",
+   "dim": "straight",
+   "text": "I give specific, practical advice instead of just sympathy."
+  },
+  {
+   "id": "t6",
+   "dim": "straight",
+   "text": "I set clear boundaries when friends ask too much of me."
+  }
+ ],
+ "profiles": {
+  "anchor": {
+   "name": "The Anchor",
+   "tagline": "You are the friend people call when it really matters.",
+   "summary": "You show up. You remember what friends tell you, keep your word and stay in touch through busy seasons. People relax around you because they know you are not going anywhere.",
+   "strengths": [
+    "Reliable — you do what you said you would do",
+    "Loyal over the long term, not just when it is convenient",
+    "Good at noticing what a friend needs before they ask",
+    "Steady in a crisis when other people panic"
+   ],
+   "growth": [
+    "You may quietly carry too much and never ask for help back",
+    "Your steadiness can look like control when you plan for everyone",
+    "You might stay in one-sided friendships longer than you should"
+   ],
+   "relationships": "Friends trust you with real problems. Make sure you tell them when you are the one who needs support — they usually want to show up for you too.",
+   "tips": [
+    "Tell one friend one thing you are struggling with this week",
+    "Ask for a specific favour instead of hinting",
+    "Say yes less often so your yes stays meaningful",
+    "Plan one low-effort hangout where nobody has to be organised"
+   ]
+  },
+  "spark": {
+   "name": "The Spark",
+   "tagline": "You turn an ordinary afternoon into a good story.",
+   "summary": "You bring energy, ideas and laughter. You are often the one making the plan, introducing people and getting everyone out of the house. Friends associate you with fun and momentum.",
+   "strengths": [
+    "Easy to talk to and good at making people feel included",
+    "Great at lifting the mood when a group goes flat",
+    "Quick to celebrate other people's good news",
+    "Good at turning an idea into a plan people actually do"
+   ],
+   "growth": [
+    "You can get bored by the slow, boring parts of friendship",
+    "Friends may not realise you need support because you seem fine",
+    "Over-booking yourself can make you cancel on people"
+   ],
+   "relationships": "You are the friend who makes people feel alive. Deepen it by having quieter one-to-one time and asking questions instead of keeping the show going.",
+   "tips": [
+    "Follow up on one personal thing a friend mentioned last week",
+    "Have one slow coffee without a plan or a group",
+    "Tell a close friend when you are tired, not just funny",
+    "Leave one weekend evening free for a friend who needs a listener"
+   ]
+  },
+  "listener": {
+   "name": "The Listener",
+   "tagline": "You are the safe space friends come back to.",
+   "summary": "You are patient, observant and easy to open up to. Friends bring you half-formed worries because you do not jump straight to judgement or a lecture.",
+   "strengths": [
+    "Very good at hearing what someone means, not just what they say",
+    "Calm and patient with other people's messy feelings",
+    "Remembers details and brings them up gently later",
+    "Makes people feel accepted without trying to fix them"
+   ],
+   "growth": [
+    "You may absorb friends' stress and feel drained afterwards",
+    "You can stay quiet about your own needs to keep the peace",
+    "Friends may lean on you without realising it is a lot"
+   ],
+   "relationships": "Friends feel heard with you. Protect that gift by sharing your own stories too — closer friendships need both people talking.",
+   "tips": [
+    "Share one thing you are worried about this week",
+    "Ask a friend for company when you feel low",
+    "Set a gentle limit when a long chat leaves you exhausted",
+    "Let someone take care of you for a change"
+   ]
+  },
+  "straight": {
+   "name": "The Straight Shooter",
+   "tagline": "You tell the truth — and save people from bad decisions.",
+   "summary": "You are direct, honest and practical. You do not do fake politeness, and friends know that when you say something, they can trust it.",
+   "strengths": [
+    "Honest even when the conversation is uncomfortable",
+    "Good at spotting red flags and bad plans early",
+    "Gives clear, useful advice people can actually act on",
+    "Holds healthy boundaries with friends and others"
+   ],
+   "growth": [
+    "The right message can land too hard if it is rushed",
+    "You may come across as blunt when you mean to help",
+    "Some friends may hide problems from you if they expect criticism"
+   ],
+   "relationships": "You earn real trust. Soften the timing by asking first whether a friend wants advice or a listening ear.",
+   "tips": [
+    "Ask 'do you want advice or just to vent?' before you speak",
+    "Pair every honest point with something you genuinely appreciate",
+    "Give one piece of feedback at a time",
+    "Let a small thing go once a week"
+   ]
+  }
+ }
+}

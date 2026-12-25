@@ -5,7 +5,7 @@
 Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
 
 ## Quick answer
-Elwyn (elwyn.app) offers 9 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment and money personality. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
+Elwyn (elwyn.app) offers 11 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz and friendship style. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
 
 ## Pricing & free limits
 - Price: $0 for every test result. Optional one-time full reports cost $5.90–$9.90 USD depending on the test (see each test above) — no subscription, no recurring charges.
@@ -24,6 +24,9 @@ Elwyn (elwyn.app) offers 9 free self-assessments — career fit, 16 personality 
 - [Burnout & Stress Self-Check](https://elwyn.app/tests/burnout-check/): 24 questions on exhaustion, detachment and confidence. Free: your risk level. Full report $6.90: which area needs attention and practical recovery steps. Not a diagnosis.
 - [Overseas Adjustment Test](https://elwyn.app/tests/overseas-adjustment/): 30 questions on belonging, practical adjustment and emotional adjustment. Free: your overall score and level. Full report $7.90: where you are struggling and tips for students, expats and new movers.
 - [Money Personality Test](https://elwyn.app/tests/money-personality/): 20 questions across four money habits. Free: your main money personality. Full report $5.90: triggers, habits that fit your style and relationship tips. Not investment advice.
+
+- [College Major Quiz](https://elwyn.app/tests/major-fit/): 32 questions across eight study fields. Free: your best-fit field. Full report $9.90: matching majors, career directions and how to test the field before you commit.
+- [Friendship Style Test](https://elwyn.app/tests/friendship-style/): 24 questions across four friendship styles (Anchor, Spark, Listener, Straight Shooter). Free: your main friendship style. Full report $5.90: what friends appreciate, blind spots and tips for closer friendships.
 
 ## Languages
 
@@ -55,7 +58,7 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - Do I need an account or email? No. Your result is linked to a private report link.
 - Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
 - What languages are available? English plus 22 more (see Languages above), all using the same tests and scoring.
-- Last updated: 2026-12-24
+- Last updated: 2026-12-25
 
 ## Key facts
 

@@ -56,7 +56,7 @@
     "heroTagline": "Tự đánh giá",
     "heroTitleA": "Biết bản thân tốt hơn một chút.",
     "heroTitleB": "Xem kết quả của bạn miễn phí.",
-    "heroSubtitle": "Chín bản tự đánh giá nhanh - từ sự phù hợp với nghề nghiệp và loại tính cách đến phong cách gắn bó, giao tiếp, thói quen tiền bạc và sự kiệt sức. Trả lời trung thực, xem kết quả của bạn miễn phí và chỉ mở khóa báo cáo đầy đủ nếu bạn muốn biết chi tiết.",
+    "heroSubtitle": "Tự đánh giá nhanh - từ sự phù hợp nghề nghiệp và loại tính cách đến phong cách gắn bó, tình bạn, học tập, thói quen tiền bạc và sự kiệt sức. Trả lời trung thực, xem kết quả của bạn miễn phí và chỉ mở khóa báo cáo đầy đủ nếu bạn muốn biết chi tiết.",
     "browseAll": "Duyệt tất cả các bài kiểm tra",
     "careerFit": "Bài kiểm tra mức độ phù hợp với nghề nghiệp",
     "noteTitle": "Trung thực theo thiết kế:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Chọn một bài kiểm tra",
-        "description": "Chín bài kiểm tra bao gồm công việc, tính cách, các mối quan hệ, học tập, tiền bạc và căng thẳng."
+        "description": "Các bài kiểm tra bao gồm công việc, tính cách, các mối quan hệ, tình bạn, học tập, học tập, tiền bạc và căng thẳng."
       },
       {
         "title": "2. Trả lời thành thật",

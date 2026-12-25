@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "College Major Quiz",
+  "navTitle": "College major",
+  "tagline": "Find den studieretning, der passer til, hvordan du rent faktisk tænker",
+  "metaDescription": "Gratis 32-spørgsmål college store quiz for studerende. Find det studieområde, der passer til dig - teknologi, sundhed, forretning, kunst, uddannelse, videnskab, jura eller medier - og lås op for hele din store guide for $9,90.",
+  "resultLabel": "Dit felt, der passer bedst",
+  "resultMeta": "En af otte studieretninger",
+  "barsTitle": "Dine feltinteresser",
+  "disclaimer": "Denne rapport er en selvreflekterende guide til studieinteresser. Det er ikke en faglig vurdering eller optagelsesråd. Brug det som udgangspunkt, og tal med en lærer, rådgiver eller folk, der arbejder i feltet, før du beslutter dig for et hovedfag.",
+  "locked": [
+    "Dit felt, der passer bedst, og hvad det siger om, hvordan du kan lide at arbejde",
+    "Hvilke hovedfag og kurser passer bedst til dit felt",
+    "Nyttige karrierevejledninger for dit felt (og hvordan det daglige arbejde virkelig er)",
+    "Sådan tester du dette felt, før du forpligter dig til en grad",
+    "En ren PDF, du kan beholde og diskutere med en forælder eller rådgiver"
+  ],
+  "intro": [
+    "At vælge, hvad man skal studere, kan føles som en prøve, man ikke må bestå. Denne store college-quiz med 32 spørgsmål ser på otte brede studieområder - teknologi og teknik, sundhed og medicin, forretning og finans, kunst og design, uddannelse og socialt arbejde, videnskab og miljø, jura og offentlig politik og medier og kommunikation.",
+    "Se dit bedst passende felt gratis. Lås op for den fulde hovedguide for $9,90 for at se de store og kurser, der passer, karrierevejledningen på den anden side, og hvordan du tester feltet, før du forpligter dig."
+  ],
+  "highlights": [
+    "Teknologi og teknik — bygning, fastgørelse, kodning og systemer",
+    "Sundhed og medicin — hjælper folk med at få det og blive raske",
+    "Business & Finance - penge, markeder, teams og ideer",
+    "Kunst og design — at gøre ting, folk kan se, høre og føle",
+    "Uddannelse og socialt arbejde — undervisning, coaching og støtte til mennesker",
+    "Videnskab og miljø — forskning, eksperimenter og den naturlige verden",
+    "Lov, politik og offentlig politik — regler, retfærdighed og offentlige beslutninger",
+    "Medier og kommunikation — historier, budskaber og publikum"
+  ],
+  "faq": [
+    {
+      "q": "Er dette det samme som en karrieretest?",
+      "a": "Det hænger sammen, men denne quiz er rettet mod studerende, der vælger studieretning. Det indsnævrer de studieretninger, der passer til dine interesser, og forbinder dem derefter med hovedfag og mulige karrierer."
+    },
+    {
+      "q": "Hvor præcis er en gratis større quiz?",
+      "a": "Det er et reflektionsværktøj, ikke en garanti. Det viser dine stærkeste interesser og mønstre. Brug resultatet som udgangspunkt, og bekræft derefter ved at prøve et lille projekt eller tale med folk, der studerer dette felt."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: dit felt, der passer bedst, og de otte scorebjælker. Betalt ($9,90, én gang): den fulde hovedguide med matchende hovedfag, karrierevejledninger og måder at teste feltet på, før du ansøger."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    },
+    {
+      "q": "Virker resultaterne uden for USA?",
+      "a": "Ja. Felterne og hovedfaget er brede, og du kan kortlægge forslagene til de grader og adgangsveje, der er tilgængelige, hvor du bor."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Teknologi & Engineering"
+    },
+    {
+      "key": "health",
+      "name": "Sundhed & Medicin"
+    },
+    {
+      "key": "business",
+      "name": "Erhverv & Finans"
+    },
+    {
+      "key": "arts",
+      "name": "Kunst & Design"
+    },
+    {
+      "key": "social",
+      "name": "Uddannelse og socialt arbejde"
+    },
+    {
+      "key": "science",
+      "name": "Videnskab & Miljø"
+    },
+    {
+      "key": "law",
+      "name": "Lov og offentlig politik"
+    },
+    {
+      "key": "media",
+      "name": "Medier & Kommunikation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Jeg nyder at finde ud af, hvordan software, apps eller maskiner fungerer."
+    },
+    {
+      "id": "tc2",
+      "text": "Jeg kan godt lide at løse problemer trin for trin, indtil noget endelig kører."
+    },
+    {
+      "id": "tc3",
+      "text": "Jeg ville nyde at bygge en simpel app, hjemmeside eller robot."
+    },
+    {
+      "id": "tc4",
+      "text": "Jeg er tryg ved at bruge tid på tal, logik og tekniske systemer."
+    },
+    {
+      "id": "he1",
+      "text": "Jeg går meget op i at hjælpe folk med at få det bedre i krop eller sind."
+    },
+    {
+      "id": "he2",
+      "text": "Jeg er interesseret i, hvordan den menneskelige krop og sygdom fungerer."
+    },
+    {
+      "id": "he3",
+      "text": "Jeg ville forblive rolig ved at hjælpe en, der er syg eller såret."
+    },
+    {
+      "id": "he4",
+      "text": "Et job på en klinik, et hospital eller et sundhedslaboratorium lyder meningsfuldt for mig."
+    },
+    {
+      "id": "bu1",
+      "text": "Jeg kan godt lide at se måder at spare penge på, tjene penge eller drive noget bedre."
+    },
+    {
+      "id": "bu2",
+      "text": "Jeg nyder at lede et team eller pitche en idé."
+    },
+    {
+      "id": "bu3",
+      "text": "Jeg er nysgerrig på, hvordan virksomheder, markeder og penge fungerer."
+    },
+    {
+      "id": "bu4",
+      "text": "Jeg ville nyde at drive min egen lille virksomhed eller et projekt med et budget."
+    },
+    {
+      "id": "ar1",
+      "text": "Jeg kan godt lide at lave ting, der ser ud, lyder eller føles smukke."
+    },
+    {
+      "id": "ar2",
+      "text": "Jeg lægger mærke til design, farve og stil i hverdagens ting."
+    },
+    {
+      "id": "ar3",
+      "text": "Jeg nyder at tegne, redigere, designe eller skabe som en måde at udtrykke en idé på."
+    },
+    {
+      "id": "ar4",
+      "text": "Jeg vil gerne bygge en portefølje af kreativt arbejde."
+    },
+    {
+      "id": "so1",
+      "text": "Jeg nyder at forklare ting, indtil nogen endelig forstår dem."
+    },
+    {
+      "id": "so2",
+      "text": "Jeg kan godt lide at hjælpe folk med at løse deres problemer og planer."
+    },
+    {
+      "id": "so3",
+      "text": "Jeg kunne se mig selv undervise, coache eller støtte børn eller voksne."
+    },
+    {
+      "id": "so4",
+      "text": "At lytte til mennesker og få dem til at føle sig inkluderet giver mig energi."
+    },
+    {
+      "id": "sc1",
+      "text": "Jeg vil gerne forstå, hvordan naturen, stoffet eller universet faktisk fungerer."
+    },
+    {
+      "id": "sc2",
+      "text": "Jeg nyder at lave eksperimenter eller researche for at teste en idé."
+    },
+    {
+      "id": "sc3",
+      "text": "Jeg kan godt lide emner, hvor man spørger hvorfor og leder efter beviser."
+    },
+    {
+      "id": "sc4",
+      "text": "Et job, der arbejder i et laboratorium, i felten eller med forskning, lyder spændende."
+    },
+    {
+      "id": "la1",
+      "text": "Jeg kan godt lide at argumentere omhyggeligt og se på begge sider."
+    },
+    {
+      "id": "la2",
+      "text": "Jeg lægger mærke til, når noget er uretfærdigt og vil rette reglen bag det."
+    },
+    {
+      "id": "la3",
+      "text": "Jeg nyder at læse om love, politik eller hvordan offentlige beslutninger træffes."
+    },
+    {
+      "id": "la4",
+      "text": "Jeg kunne forestille mig at tale andres sag i en debat eller officielle rammer."
+    },
+    {
+      "id": "me1",
+      "text": "Jeg nyder at fortælle historier, som folk gerne vil se eller læse."
+    },
+    {
+      "id": "me2",
+      "text": "Jeg kan godt lide at skabe indlæg, videoer, podcasts eller artikler til et publikum."
+    },
+    {
+      "id": "me3",
+      "text": "Jeg bemærker, hvad der får folk til at klikke og bekymre sig om en besked."
+    },
+    {
+      "id": "me4",
+      "text": "Jeg ville nyde at skrive, filme eller køre en kampagne for et brand eller en sag."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Teknologi & Engineering",
+      "tagline": "Du kan lide at bygge ting, der virker.",
+      "summary": "Du bliver tiltrukket af systemer, logik og at få tingene til at køre. Du kan lide problemer med et klart svar, og du nyder at eksperimentere, indtil noget endelig virker.",
+      "strengths": [
+        "Logisk problemløsning og vedholdenhed, når noget fejler",
+        "Komfortable læringstekniske værktøjer og systemer",
+        "God til at omsætte en idé til noget, der virker",
+        "Nysgerrig efter, hvordan tingene er bygget nedenunder"
+      ],
+      "growth": [
+        "Du kan skynde dig ind i bygningen, før du tjekker, hvad folk rent faktisk har brug for",
+        "Du kan blive utålmodig med åbne, følelsesmæssige problemer",
+        "Kommunikation og teamwork betyder lige så meget som kode eller maskiner"
+      ],
+      "work": "Majorer at se på: datalogi, softwareteknik, datavidenskab, informationssystemer, elektro- eller maskinteknik. Typiske retninger omfatter softwareudvikler, dataanalytiker, ingeniør, produktbygger og teknisk support. Det daglige arbejde er en masse fokuseret problemløsning, test og forbedring.",
+      "tips": [
+        "Byg et lille projekt i denne måned - et simpelt websted, et script eller en reparation",
+        "Prøv et introprogrammering, ingeniør- eller datakursus, før du forpligter dig",
+        "Tal med en studerende eller arbejder i marken om en normal uge",
+        "Tjek matematikkravene for de grader, du overvejer"
+      ]
+    },
+    "health": {
+      "name": "Sundhed & Medicin",
+      "tagline": "Du vil have dit arbejde til at hjælpe nogen til at føle sig bedre.",
+      "summary": "Du er omsorgsfuld, praktisk under pres og interesseret i, hvordan mennesker arbejder. Du kan lide tanken om arbejde, der gør en synlig forskel for en persons helbred eller velvære.",
+      "strengths": [
+        "Stabil og omsorgsfuld med mennesker, der har det svært",
+        "God til at følge detaljerede processer",
+        "Villig til at lære hårdt indhold, der betaler sig senere",
+        "Stærk ansvarsfølelse for andre"
+      ],
+      "growth": [
+        "Du kan sætte andre menneskers behov foran din egen energi",
+        "Nogle sundhedsruter er lange og konkurrencedygtige - planlæg for det lange spil",
+        "Du skal være okay med blod, tryk og svære samtaler"
+      ],
+      "work": "Majors at se på: sygepleje, medicin, folkesundhed, apotek, fysioterapi, biomedicinsk videnskab. Typiske retninger omfatter sygeplejerske, kliniker, farmaceut, sundhedsforsker eller sundhedsadministrator. Det daglige arbejde blander menneskevendt pleje, videnskab og stramme procedurer.",
+      "tips": [
+        "Bliv frivillig eller deltid i et omsorgsrelateret miljø",
+        "Tag biologi eller kemi alvorligt - de holder sundhedsgrader åbne",
+        "Tal med en sygeplejerske, farmaceut eller læge om de kedelige dele af jobbet",
+        "Slå op på længden og prisen på graderne i dit land"
+      ]
+    },
+    "business": {
+      "name": "Erhverv & Finans",
+      "tagline": "Du kan lide at få tingene til at køre godt - og få dem til at vokse.",
+      "summary": "Du er nysgerrig på penge, markeder og hvordan organisationer fungerer. Du kan lide at tage beslutninger, samle folk og se en plan blive til rigtige resultater.",
+      "strengths": [
+        "God til at spotte muligheder og afveje afvejninger",
+        "Behagelig at tage føringen, når en gruppe har brug for retning",
+        "Praktisk med tal, penge og planer",
+        "God til at forklare en idé til andre mennesker"
+      ],
+      "growth": [
+        "Du kan jagte den næste mulighed og miste tålmodigheden med detaljer",
+        "Ikke alle problemer er en konkurrence - se moralen",
+        "Etik og langsigtet tillid betyder mere end en hurtig sejr"
+      ],
+      "work": "Majors at se på: virksomhedsadministration, finans, regnskab, økonomi, marketing, international forretning. Typiske retninger omfatter analytiker, revisor, driftsleder, salg, konsulent eller grundlægger. Det daglige arbejde er møder, tal, beslutninger og at tale med mennesker.",
+      "tips": [
+        "Kør et lille pengeprojekt: et budget, en gensalgsside eller et klubbudget",
+        "Prøv et regneark og et grundlæggende kursus i regnskab",
+        "Tilmeld dig en virksomheds- eller finansklub på skolen eller universitetet",
+        "Interview en person, der driver en lokal virksomhed, om deres uge"
+      ]
+    },
+    "arts": {
+      "name": "Kunst & Design",
+      "tagline": "Du ser verden i billeder, former og lyd.",
+      "summary": "Du er visuel, original og glad for at lave ting. Du mærker skønhed og design i hverdagen, og du kan lide arbejde, hvor din egen smag betyder noget.",
+      "strengths": [
+        "Stærkt visuelt eller kreativt øje",
+        "Originale ideer og vilje til at eksperimentere",
+        "God til at udtrykke følelser og budskaber gennem arbejdet",
+        "Disciplineret, når du interesserer dig for et projekt"
+      ],
+      "growth": [
+        "Du kan vente på inspiration i stedet for at øve dig konsekvent",
+        "Kreativ afvisning kan svie - opbyg en rutine for at fortsætte",
+        "Lær nok om budgetter og kunder til at beskytte dit arbejde"
+      ],
+      "work": "Majors at se på: grafisk design, arkitektur, illustration, mode, industrielt design, film eller animation. Typiske retninger omfatter designer, illustrator, arkitekt, animator eller kreativ direktør. Det daglige arbejde består i at lave, redigere, kritisere og præsentere ideer.",
+      "tips": [
+        "Start en lille portefølje med tre færdige stykker",
+        "Prøv et gratis design- eller tegnekursus i en uge",
+        "Spørg en arbejdende designer, hvordan de fik deres første betalte job",
+        "Tjek, hvilken portfolio eller optagelsestest dit valgte kursus har brug for"
+      ]
+    },
+    "social": {
+      "name": "Uddannelse og socialt arbejde",
+      "tagline": "Du kan lide at hjælpe folk med at vokse ind i sig selv.",
+      "summary": "Du er tålmodig, opmuntrende og god til at læse mennesker. Du får energi af at forklare, lytte og hjælpe nogen med at komme igennem et hårdt øjeblik.",
+      "strengths": [
+        "God til at forklare tingene i et tydeligt, tålmodigt sprog",
+        "Varmt og roligt med mennesker med forskellige baggrunde",
+        "Lægger mærke til, når nogen er udeladt eller kæmper",
+        "God til at skabe tillid over tid"
+      ],
+      "growth": [
+        "Du kan tage andres problemer med dig hjem",
+        "Du skal beskytte din egen tid og sætte grænser",
+        "Ikke alle ønsker at ændre sig - lær at træde tilbage"
+      ],
+      "work": "Majors at se på: uddannelse, socialt arbejde, førskoleundervisning, rådgivning, sociologi eller psykologi. Typiske retninger omfatter lærer, socialrådgiver, rådgiver, ungdomsmedarbejder eller personfokuserede roller i HR. Det daglige arbejde er mennesker, planlægning og svære samtaler.",
+      "tips": [
+        "Underviser en yngre studerende eller frivillig med børn i et par uger",
+        "Besøg eller skygge et klasseværelse eller et samfundscenter",
+        "Tjek certificerings- og licenskravene for lærere i dit område",
+        "Læs en kort introduktion til psykologi eller børns udvikling"
+      ]
+    },
+    "science": {
+      "name": "Videnskab & Miljø",
+      "tagline": "Du vil gerne forstå, hvordan tingene virkelig fungerer.",
+      "summary": "Du spørger hvorfor, du kan lide beviser, og du er glad for at gå dybt ind i et emne. Du vil forstå den naturlige verden eller afprøve ideer ordentligt.",
+      "strengths": [
+        "Stærk nysgerrighed og tålmodighed for detaljer",
+        "God til at designe tests og læse beviser omhyggeligt",
+        "Glad for at bruge tid på at lære en dyb viden",
+        "Ærlig om, hvad dataene gør og ikke viser"
+      ],
+      "growth": [
+        "Du foretrækker måske forskning frem for rodede beslutninger i den virkelige verden",
+        "Lange projekter kræver rutiner, så du ikke går i stå",
+        "At forklare dit arbejde til ikke-videnskabsmænd er en færdighed, der er værd at opbygge"
+      ],
+      "work": "Majors at se på: biologi, kemi, fysik, matematik, miljøvidenskab, geovidenskab eller landbrug. Typiske retninger omfatter forsker, laboratorietekniker, miljøspecialist, dataforsker eller naturvidenskabslærer. Det daglige arbejde er eksperimenter, analyse, feltarbejde eller modellering.",
+      "tips": [
+        "Lav et lille eksperiment eller et borgervidenskabsprojekt derhjemme",
+        "Tag matematik seriøst - det åbner de fleste naturvidenskabelige grader",
+        "Tal med en forsker eller laboratoriemedarbejder om deres dag",
+        "Prøv et gratis online videnskabs- eller statistikkursus"
+      ]
+    },
+    "law": {
+      "name": "Lov og offentlig politik",
+      "tagline": "Du bekymrer dig om, hvad der er retfærdigt, og hvordan beslutninger træffes.",
+      "summary": "Du kan lide klare regler, stærke argumenter og at tænke over, hvordan folk skal behandle hinanden. Du lægger mærke til, når noget er uretfærdigt, og du vil hjælpe med at rette op på systemet.",
+      "strengths": [
+        "God til at veje begge sider af et argument",
+        "Omhyggelig med formuleringer og detaljer",
+        "Villig til at sige fra, når noget er uretfærdigt",
+        "Nysgerrig på magt, regler og det offentlige liv"
+      ],
+      "growth": [
+        "Du kan blive trukket ind i debatter, der er ligegyldige",
+        "Ikke enhver uenighed skal vindes",
+        "Langsomme institutioner vil teste din tålmodighed"
+      ],
+      "work": "Majors at se på: jura, statskundskab, offentlig orden, internationale relationer eller kriminologi. Typiske retninger omfatter advokat, politikanalytiker, embedsmand, compliance officer eller advokat for en NGO. Det daglige arbejde er at læse, skrive, skændes og forhandle.",
+      "tips": [
+        "Følg en lokal retssag eller politisk debat og skriv et kort resumé",
+        "Tilmeld dig en debatklub eller en spottprøve, hvis din skole har en",
+        "Tal med en advokat eller en offentlig ansat om de kedelige dele",
+        "Tjek eksamen eller adgangskrav til jurauddannelser, hvor du bor"
+      ]
+    },
+    "media": {
+      "name": "Medier & Kommunikation",
+      "tagline": "Du har en historie at fortælle - og du ved, hvordan du når ud til folk.",
+      "summary": "Du er nysgerrig på mennesker og budskaber. Du nyder at skrive, filme, poste eller tale, og du lægger mærke til, hvad der får et publikum til at være opmærksomme.",
+      "strengths": [
+        "God til at fange en idé på en måde, som andre gerne vil se eller læse",
+        "Komfortabelt at sætte dit arbejde foran et publikum",
+        "Hurtig til at lære nye platforme og formater",
+        "God til at tilpasse én historie til forskellige mennesker"
+      ],
+      "growth": [
+        "Der er meget støj - konsistens betyder mere end viralitet",
+        "Du kan forveksle opmærksomhed med kvalitet",
+        "Lær den forretningsmæssige side, så dit arbejde kan støtte dig"
+      ],
+      "work": "Majors at se på: journalistik, kommunikation, reklame eller public relations, film og medier eller digital markedsføring. Typiske retninger omfatter journalist, indholdsstrateg, PR-specialist, tekstforfatter, videoproducent eller social media manager. Det daglige arbejde er at undersøge, skabe, udgive og måle, hvordan det lander.",
+      "tips": [
+        "Start en lillebitte kanal, blog eller podcast og post tre gange",
+        "Interview tre personer i det felt, du finder interessant",
+        "Kør en lille kampagne for en skoleklub eller et formål",
+        "Tjek, hvilke kurser der inkluderer rigtige porteføljer eller praktikophold"
+      ]
+    }
+  }
+}

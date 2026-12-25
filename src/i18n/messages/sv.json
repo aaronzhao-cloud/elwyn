@@ -56,7 +56,7 @@
     "heroTagline": "Självbedömningar",
     "heroTitleA": "Känn dig själv lite bättre.",
     "heroTitleB": "Se ditt resultat gratis.",
-    "heroSubtitle": "Nio snabba självbedömningar — från karriärpassform och personlighetstyp till anknytningsstil, kommunikation, pengavanor och utbrändhet. Svara ärligt, se ditt resultat gratis och lås upp hela rapporten bara om du vill ha detaljerna.",
+    "heroSubtitle": "Snabba självbedömningar — från karriärpassform och personlighetstyp till anknytningsstil, vänskap, studier, pengavanor och utbrändhet. Svara ärligt, se ditt resultat gratis och lås upp hela rapporten bara om du vill ha detaljerna.",
     "browseAll": "Bläddra bland alla tester",
     "careerFit": "Karriärpassformstest",
     "noteTitle": "Ärlig design:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Välj ett test",
-        "description": "Nio tester som täcker arbete, personlighet, relationer, lärande, pengar och stress."
+        "description": "Tester som täcker arbete, personlighet, relationer, vänskap, studier, lärande, pengar och stress."
       },
       {
         "title": "2. Svara ärligt",

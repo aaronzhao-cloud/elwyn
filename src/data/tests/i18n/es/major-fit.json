@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Prueba universitaria principal",
+  "navTitle": "Mayor universitario",
+  "tagline": "Encuentra el campo de estudio que se ajuste a tu forma de pensar",
+  "metaDescription": "Cuestionario universitario gratuito de 32 preguntas para estudiantes. Encuentre el campo de estudio que más le convenga (tecnología, salud, negocios, artes, educación, ciencia, derecho o medios) y desbloquee su guía principal completa por $9,90.",
+  "resultLabel": "Tu campo más adecuado",
+  "resultMeta": "Uno de los ocho campos de estudio.",
+  "barsTitle": "Tus intereses de campo",
+  "disclaimer": "Este informe es una guía de autorreflexión sobre los intereses de estudio. No es una evaluación académica ni un consejo de admisión. Úselo como punto de partida y hable con un maestro, consejero o personas que trabajen en el campo antes de decidirse por una especialización.",
+  "locked": [
+    "Su campo más adecuado y lo que dice sobre cómo le gusta trabajar",
+    "Qué especialidades y cursos se adaptan mejor a tu campo",
+    "Direcciones profesionales útiles para su campo (y cómo es realmente el trabajo diario)",
+    "Cómo probar este campo antes de comprometerte con un título",
+    "Un PDF limpio que puede conservar y discutir con sus padres o un consejero"
+  ],
+  "intro": [
+    "Elegir qué estudiar puede parecer una prueba que no puedes reprobar. Este cuestionario universitario de 32 preguntas analiza ocho amplios campos de estudio: tecnología e ingeniería, salud y medicina, negocios y finanzas, artes y diseño, educación y trabajo social, ciencia y medio ambiente, derecho y políticas públicas, y medios y comunicación.",
+    "Vea su campo más adecuado de forma gratuita. Desbloquee la guía principal completa por $9.90 para ver las especialidades y cursos que encajan, las direcciones profesionales en el otro lado y cómo probar el campo antes de comprometerse."
+  ],
+  "highlights": [
+    "Tecnología e ingeniería: construcción, reparación, codificación y sistemas",
+    "Salud y medicina: ayudar a las personas a mejorar y mantenerse saludables",
+    "Negocios y finanzas: dinero, mercados, equipos e ideas",
+    "Arte y diseño: crear cosas que la gente pueda ver, oír y sentir",
+    "Educación y trabajo social: enseñar, entrenar y apoyar a las personas",
+    "Ciencia y Medio Ambiente: investigación, experimentos y el mundo natural.",
+    "Derecho, política y políticas públicas: reglas, equidad y decisiones públicas",
+    "Medios y comunicación: historias, mensajes y audiencias"
+  ],
+  "faq": [
+    {
+      "q": "¿Es esto lo mismo que una prueba de carrera?",
+      "a": "Está relacionado, pero este cuestionario está dirigido a estudiantes que eligen un campo de estudio. Reduce los campos de estudio que se ajustan a tus intereses y luego los conecta con especialidades y posibles carreras."
+    },
+    {
+      "q": "¿Qué tan preciso es un cuestionario principal gratuito?",
+      "a": "Es una herramienta de reflexión, no una garantía. Muestra tus intereses y patrones más fuertes. Utilice el resultado como punto de partida y luego verifíquelo probando un proyecto pequeño o hablando con personas que estudian ese campo."
+    },
+    {
+      "q": "¿Qué es gratis y qué es de pago?",
+      "a": "Gratis: tu campo de mejor ajuste y las ocho barras de puntuación. Pagado ($9,90, una vez): la guía principal completa con carreras coincidentes, direcciones profesionales y formas de probar el campo antes de presentar la solicitud."
+    },
+    {
+      "q": "¿Necesito una cuenta o un correo electrónico?",
+      "a": "No se necesita cuenta. Sus respuestas están vinculadas a un enlace de informe privado y Creem se encarga del pago."
+    },
+    {
+      "q": "¿Los resultados funcionan fuera de EE. UU.?",
+      "a": "Sí. Los campos y especialidades son amplios y puede asignar las sugerencias a los títulos y rutas de ingreso disponibles donde vive."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Tecnología e ingeniería"
+    },
+    {
+      "key": "health",
+      "name": "Salud y medicina"
+    },
+    {
+      "key": "business",
+      "name": "Negocios y Finanzas"
+    },
+    {
+      "key": "arts",
+      "name": "Artes y diseño"
+    },
+    {
+      "key": "social",
+      "name": "Educación y trabajo social"
+    },
+    {
+      "key": "science",
+      "name": "Ciencia y Medio Ambiente"
+    },
+    {
+      "key": "law",
+      "name": "Derecho y políticas públicas"
+    },
+    {
+      "key": "media",
+      "name": "Medios y comunicación"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Disfruto descubriendo cómo funcionan el software, las aplicaciones o las máquinas."
+    },
+    {
+      "id": "tc2",
+      "text": "Me gusta resolver problemas paso a paso hasta que finalmente algo funciona."
+    },
+    {
+      "id": "tc3",
+      "text": "Me encantaría crear una aplicación, un sitio web o un robot sencillo."
+    },
+    {
+      "id": "tc4",
+      "text": "Me siento cómodo pasando tiempo con números, lógica y sistemas técnicos."
+    },
+    {
+      "id": "he1",
+      "text": "Me preocupo profundamente por ayudar a las personas a sentirse mejor en cuerpo o mente."
+    },
+    {
+      "id": "he2",
+      "text": "Me interesa cómo funcionan el cuerpo humano y las enfermedades."
+    },
+    {
+      "id": "he3",
+      "text": "Mantendría la calma ayudando a alguien que está enfermo o herido."
+    },
+    {
+      "id": "he4",
+      "text": "Un trabajo en una clínica, hospital o laboratorio de salud me parece significativo."
+    },
+    {
+      "id": "bu1",
+      "text": "Me gusta encontrar formas de ahorrar dinero, ganar dinero o gestionar algo mejor."
+    },
+    {
+      "id": "bu2",
+      "text": "Disfruto liderando un equipo o lanzando una idea."
+    },
+    {
+      "id": "bu3",
+      "text": "Tengo curiosidad por saber cómo funcionan las empresas, los mercados y el dinero."
+    },
+    {
+      "id": "bu4",
+      "text": "Me encantaría administrar mi propia pequeña empresa o un proyecto con un presupuesto."
+    },
+    {
+      "id": "ar1",
+      "text": "Me gusta hacer cosas que se vean, suenen o se sientan hermosas."
+    },
+    {
+      "id": "ar2",
+      "text": "Noto diseño, color y estilo en las cosas cotidianas."
+    },
+    {
+      "id": "ar3",
+      "text": "Disfruto dibujar, editar, diseñar o crear como una forma de expresar una idea."
+    },
+    {
+      "id": "ar4",
+      "text": "Me gustaría crear un portafolio de trabajos creativos."
+    },
+    {
+      "id": "so1",
+      "text": "Disfruto explicando las cosas hasta que finalmente alguien las entiende."
+    },
+    {
+      "id": "so2",
+      "text": "Me gusta ayudar a las personas a resolver sus problemas y planes."
+    },
+    {
+      "id": "so3",
+      "text": "Podría verme enseñando, entrenando o apoyando a niños o adultos."
+    },
+    {
+      "id": "so4",
+      "text": "Escuchar a las personas y hacerlas sentir incluidas me da energía."
+    },
+    {
+      "id": "sc1",
+      "text": "Quiero entender cómo funciona realmente la naturaleza, la materia o el universo."
+    },
+    {
+      "id": "sc2",
+      "text": "Disfruto haciendo experimentos o investigando para probar una idea."
+    },
+    {
+      "id": "sc3",
+      "text": "Me gustan los temas en los que preguntas por qué y buscas pruebas."
+    },
+    {
+      "id": "sc4",
+      "text": "Un trabajo en un laboratorio, en el campo o en una investigación suena emocionante."
+    },
+    {
+      "id": "la1",
+      "text": "Me gusta discutir un punto con cuidado y mirar a ambos lados."
+    },
+    {
+      "id": "la2",
+      "text": "Me doy cuenta cuando algo es injusto y quiero corregir la regla detrás de ello."
+    },
+    {
+      "id": "la3",
+      "text": "Disfruto leyendo sobre leyes, política o cómo se toman las decisiones públicas."
+    },
+    {
+      "id": "la4",
+      "text": "Me imagino hablando en nombre de otros en un debate o en un entorno oficial."
+    },
+    {
+      "id": "me1",
+      "text": "Disfruto contando historias que la gente quiere ver o leer."
+    },
+    {
+      "id": "me2",
+      "text": "Me gusta crear publicaciones, videos, podcasts o artículos para una audiencia."
+    },
+    {
+      "id": "me3",
+      "text": "Noto lo que hace que la gente haga clic y se interese por un mensaje."
+    },
+    {
+      "id": "me4",
+      "text": "Me encantaría escribir, filmar o realizar una campaña para una marca o causa."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Tecnología e ingeniería",
+      "tagline": "Te gusta construir cosas que funcionen.",
+      "summary": "Te atraen los sistemas, la lógica y hacer que las cosas funcionen. Te gustan los problemas con una respuesta clara y disfrutas experimentando hasta que algo finalmente funcione.",
+      "strengths": [
+        "Resolución de problemas lógicos y persistencia cuando algo falla.",
+        "Herramientas y sistemas técnicos de aprendizaje cómodos.",
+        "Bueno para convertir una idea en algo que funciona.",
+        "Curiosidad sobre cómo se construyen las cosas debajo."
+      ],
+      "growth": [
+        "Puede apresurarse a construir antes de comprobar lo que la gente realmente necesita.",
+        "Puede impacientarse con los problemas emocionales abiertos.",
+        "La comunicación y el trabajo en equipo importan tanto como el código o las máquinas"
+      ],
+      "work": "Especialidades a considerar: ciencias de la computación, ingeniería de software, ciencia de datos, sistemas de información, ingeniería eléctrica o mecánica. Las direcciones típicas incluyen desarrollador de software, analista de datos, ingeniero, creador de productos y soporte técnico. El trabajo diario consiste en mucha resolución de problemas, pruebas y mejoras.",
+      "tips": [
+        "Cree un pequeño proyecto este mes: un sitio, un script o una reparación sencillos",
+        "Pruebe un curso de introducción a la programación, la ingeniería o los datos antes de comprometerse",
+        "Habla con un estudiante o trabajador en el campo sobre una semana normal.",
+        "Consulta los requisitos de matemáticas para las carreras que estás considerando"
+      ]
+    },
+    "health": {
+      "name": "Salud y medicina",
+      "tagline": "Quieres que tu trabajo ayude a alguien a sentirse mejor.",
+      "summary": "Eres cariñoso, práctico bajo presión y estás interesado en cómo trabaja la gente. Le gusta la idea de un trabajo que marque una diferencia visible en la salud o el bienestar de alguien.",
+      "strengths": [
+        "Estable y afectuoso con las personas que están pasando apuros.",
+        "Bueno para seguir procesos detallados",
+        "Dispuesto a aprender contenido difícil que valga la pena más adelante.",
+        "Fuerte sentido de responsabilidad hacia los demás."
+      ],
+      "growth": [
+        "Puedes anteponer las necesidades de otras personas a tu propia energía.",
+        "Algunas rutas de salud son largas y competitivas: planifique a largo plazo",
+        "Necesitas estar bien con la sangre, la presión y las conversaciones difíciles."
+      ],
+      "work": "Especialidades a tener en cuenta: enfermería, medicina, salud pública, farmacia, fisioterapia, ciencias biomédicas. Las direcciones típicas incluyen enfermera, médico, farmacéutico, investigador de salud o administrador de atención médica. El trabajo diario combina atención orientada a las personas, ciencia y procedimientos estrictos.",
+      "tips": [
+        "Ser voluntario o trabajar a tiempo parcial en un entorno relacionado con el cuidado.",
+        "Tómese en serio la biología o la química: mantienen abiertas las carreras de salud",
+        "Habla con una enfermera, un farmacéutico o un médico sobre las partes aburridas del trabajo.",
+        "Consulta la duración y el coste de las carreras en tu país."
+      ]
+    },
+    "business": {
+      "name": "Negocios y Finanzas",
+      "tagline": "Le gusta hacer que las cosas funcionen bien y hacerlas crecer.",
+      "summary": "Tienes curiosidad sobre el dinero, los mercados y cómo funcionan las organizaciones. Te gusta tomar decisiones, movilizar a la gente y ver cómo un plan se convierte en resultados reales.",
+      "strengths": [
+        "Bueno para detectar oportunidades y sopesar compensaciones",
+        "Se siente cómodo tomando la iniciativa cuando un grupo necesita dirección.",
+        "Práctico con números, dinero y planes.",
+        "Bueno para explicar una idea a otras personas."
+      ],
+      "growth": [
+        "Puedes perseguir la próxima oportunidad y perder la paciencia con los detalles.",
+        "No todos los problemas son una competencia: observe la moral",
+        "La ética y la confianza a largo plazo importan más que una victoria rápida"
+      ],
+      "work": "Especialidades a considerar: administración de empresas, finanzas, contabilidad, economía, marketing, negocios internacionales. Las direcciones típicas incluyen analista, contador, gerente de operaciones, ventas, consultor o fundador. El trabajo diario son reuniones, números, decisiones y hablar con la gente.",
+      "tips": [
+        "Ejecute un proyecto de poco dinero: un presupuesto, una reventa o un presupuesto de club.",
+        "Pruebe un curso básico de hojas de cálculo y contabilidad",
+        "Únase a un club de negocios o finanzas en la escuela o universidad",
+        "Entrevista a alguien que dirige una empresa local sobre su semana."
+      ]
+    },
+    "arts": {
+      "name": "Artes y diseño",
+      "tagline": "Ves el mundo en imágenes, formas y sonidos.",
+      "summary": "Eres visual, original y más feliz haciendo cosas. Notas la belleza y el diseño en la vida cotidiana y te gusta el trabajo en el que importa tu propio gusto.",
+      "strengths": [
+        "Ojo visual o creativo fuerte.",
+        "Ideas originales y ganas de experimentar.",
+        "Bueno para expresar sentimientos y mensajes a través del trabajo.",
+        "Disciplinado cuando te preocupas por un proyecto."
+      ],
+      "growth": [
+        "Puede que esperes la inspiración en lugar de practicar constantemente.",
+        "El rechazo creativo puede doler: cree una rutina para seguir adelante",
+        "Aprenda lo suficiente sobre presupuestos y clientes para proteger su trabajo"
+      ],
+      "work": "Majors a tener en cuenta: diseño gráfico, arquitectura, ilustración, moda, diseño industrial, cine o animación. Las direcciones típicas incluyen diseñador, ilustrador, arquitecto, animador o director creativo. El trabajo diario es realizar, editar, criticar y presentar ideas.",
+      "tips": [
+        "Comience un pequeño portafolio con tres piezas terminadas.",
+        "Prueba un curso gratuito de diseño o dibujo durante una semana",
+        "Pregúntele a un diseñador en activo cómo consiguió su primer trabajo remunerado.",
+        "Consulta qué portafolios o pruebas de acceso necesita el curso elegido"
+      ]
+    },
+    "social": {
+      "name": "Educación y trabajo social",
+      "tagline": "Te gusta ayudar a las personas a crecer en sí mismas.",
+      "summary": "Eres paciente, alentador y bueno leyendo a la gente. Obtienes energía al explicar, escuchar y ayudar a alguien a superar un momento difícil.",
+      "strengths": [
+        "Bueno para explicar las cosas en un lenguaje sencillo y paciente.",
+        "Cálido y tranquilo con personas de diferentes orígenes.",
+        "Se da cuenta cuando alguien se queda afuera o tiene dificultades",
+        "Bueno para generar confianza con el tiempo"
+      ],
+      "growth": [
+        "Puedes llevarte los problemas de otras personas a casa contigo",
+        "Necesitas proteger tu propio tiempo y establecer límites",
+        "No todo el mundo quiere cambiar: aprende a dar un paso atrás"
+      ],
+      "work": "Especialidades a tener en cuenta: educación, trabajo social, educación infantil, asesoramiento, sociología o psicología. Las direcciones típicas incluyen docente, trabajador social, consejero, trabajador juvenil o roles centrados en las personas en RRHH. El trabajo diario son personas, planificación y conversaciones difíciles.",
+      "tips": [
+        "Sea tutor de un estudiante más joven o sea voluntario con niños durante algunas semanas.",
+        "Visite o siga un salón de clases o un centro comunitario.",
+        "Consulte los requisitos de certificación y licencia para profesores en su área",
+        "Lea una breve introducción a la psicología o el desarrollo infantil."
+      ]
+    },
+    "science": {
+      "name": "Ciencia y Medio Ambiente",
+      "tagline": "Quieres entender cómo funcionan realmente las cosas.",
+      "summary": "Preguntas por qué, te gustan las pruebas y estás feliz de profundizar en un tema. Quiere comprender el mundo natural o probar ideas correctamente.",
+      "strengths": [
+        "Gran curiosidad y paciencia para los detalles.",
+        "Bueno para diseñar pruebas y leer evidencia cuidadosamente.",
+        "Feliz de pasar tiempo aprendiendo un profundo conjunto de conocimientos.",
+        "Honesto sobre lo que los datos muestran y lo que no muestran."
+      ],
+      "growth": [
+        "Quizás prefieras la investigación a las decisiones confusas del mundo real",
+        "Los proyectos largos necesitan rutinas para no estancarse",
+        "Explicar su trabajo a personas que no son científicas es una habilidad que vale la pena desarrollar"
+      ],
+      "work": "Especialidades a considerar: biología, química, física, matemáticas, ciencias ambientales, ciencias de la tierra o agricultura. Las direcciones típicas incluyen investigador, técnico de laboratorio, especialista ambiental, científico de datos o profesor de ciencias. El trabajo diario son experimentos, análisis, trabajo de campo o modelización.",
+      "tips": [
+        "Haz un pequeño experimento o proyecto de ciencia ciudadana en casa.",
+        "Tómese las matemáticas en serio: abre la mayoría de las carreras de ciencias",
+        "Habla con un investigador o trabajador de laboratorio sobre su día.",
+        "Pruebe un curso gratuito de ciencias o estadística en línea"
+      ]
+    },
+    "law": {
+      "name": "Derecho y políticas públicas",
+      "tagline": "Le importa lo que es justo y cómo se toman las decisiones.",
+      "summary": "Le gustan las reglas claras, los argumentos sólidos y pensar en cómo las personas deben tratarse entre sí. Te das cuenta cuando algo es injusto y quieres ayudar a arreglar el sistema.",
+      "strengths": [
+        "Bueno para sopesar ambos lados de un argumento.",
+        "Cuidado con la redacción y los detalles.",
+        "Dispuesto a hablar cuando algo es injusto.",
+        "Curioso por el poder, las reglas y la vida pública."
+      ],
+      "growth": [
+        "Puedes verte arrastrado a debates que no importan",
+        "No es necesario ganar todos los desacuerdos",
+        "Las instituciones lentas pondrán a prueba tu paciencia"
+      ],
+      "work": "Especialidades a considerar: derecho, ciencias políticas, políticas públicas, relaciones internacionales o criminología. Las direcciones típicas incluyen abogado, analista de políticas, funcionario público, oficial de cumplimiento o defensor de una ONG. El trabajo diario es leer, escribir, discutir y negociar.",
+      "tips": [
+        "Siga un caso judicial local o un debate político y escriba un breve resumen.",
+        "Únase a un club de debate o a un juicio simulado si su escuela tiene uno",
+        "Hable con un abogado o trabajador del sector público sobre las partes aburridas",
+        "Consulta el examen o requisitos de acceso a las carreras de Derecho en el lugar donde vives"
+      ]
+    },
+    "media": {
+      "name": "Medios y comunicación",
+      "tagline": "Tienes una historia que contar y sabes cómo llegar a la gente.",
+      "summary": "Tienes curiosidad por las personas y los mensajes. Disfrutas escribir, filmar, publicar o hablar y notas qué es lo que hace que la audiencia preste atención.",
+      "strengths": [
+        "Bueno para capturar una idea de una manera que otros quieran ver o leer.",
+        "Cómodo al exponer tu trabajo frente a una audiencia.",
+        "Rápido para aprender nuevas plataformas y formatos.",
+        "Bueno adaptando una historia para diferentes personas."
+      ],
+      "growth": [
+        "Hay mucho ruido: la coherencia importa más que la viralidad",
+        "Puedes confundir atención con calidad",
+        "Aprende el lado empresarial para que tu trabajo te apoye"
+      ],
+      "work": "Majors a tener en cuenta: periodismo, comunicación, publicidad o relaciones públicas, cine y medios, o marketing digital. Las direcciones típicas incluyen periodista, estratega de contenidos, especialista en relaciones públicas, redactor publicitario, productor de vídeos o administrador de redes sociales. El trabajo diario es investigar, crear, publicar y medir cómo aterriza.",
+      "tips": [
+        "Inicie un pequeño canal, blog o podcast y publíquelo tres veces.",
+        "Entreviste a tres personas en el campo que le parezcan interesantes.",
+        "Realizar una pequeña campaña para un club escolar o una causa.",
+        "Consulta qué cursos incluyen portafolios reales o pasantías"
+      ]
+    }
+  }
+}

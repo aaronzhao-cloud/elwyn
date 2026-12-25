@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Arkadaşlık Tarzı Testi",
+  "navTitle": "Arkadaşlık Tarzı",
+  "tagline": "Nasıl bir arkadaş olduğunuzu ve ihtiyacınız olan arkadaşı görün",
+  "metaDescription": "Ücretsiz 24 soruluk arkadaşlık testi. Çapa, Kıvılcım, Dinleyici veya Heteroseksüel Nişancı olup olmadığınızı öğrenin ve ardından 5,90 $ karşılığında tam arkadaşlık rehberinizin kilidini açın.",
+  "resultLabel": "Arkadaşlık tarzınız",
+  "resultMeta": "Dört arkadaş tarzından biri",
+  "barsTitle": "Dört arkadaşlık stiliniz",
+  "disclaimer": "Bu rapor arkadaşlık alışkanlıkları ve iletişim hakkında bir öz değerlendirme rehberidir. Bu bir tedavi veya teşhis değildir. Eğer bir arkadaşlık güvensiz veya duygusal açıdan zararlı geliyorsa, güvendiğiniz biriyle veya kalifiye bir profesyonelle konuşun.",
+  "locked": [
+    "Ana arkadaşlık tarzınız ve onu yönlendiren şey",
+    "Arkadaşlarınızın sizin hakkınızda en çok takdir ettiği şeyler ve neyi özleyebilecekleri",
+    "Yakın arkadaşlıklarda ve grup sohbetlerinde nasıl görünürsünüz?",
+    "Kendinizi kaybetmeden nasıl daha iyi bir arkadaş olunur?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Bazı arkadaşlar doğum gününüzü hatırlayıp taşınma gününde ortaya çıkanlardır. Bazıları sıkıcı bir Salı gününü hikayeye dönüştürür. Bazıları yargılamadan dinler. Bazıları duymanız gerektiğinde size gerçeği söyler. Bu 24 soruluk test dört arkadaşlık stilini inceliyor: Çapa, Kıvılcım, Dinleyici ve Düz Nişancı.",
+    "Ana arkadaşlık tarzınızı ücretsiz görün. Tarzınızın yakın arkadaşlıklarda nasıl ortaya çıktığını, insanları yanlış yola nasıl sürükleyebileceğini ve nasıl daha istikrarlı bir arkadaş olabileceğinizi anlamak için kılavuzun tamamını 5,90 $ karşılığında açın."
+  ],
+  "highlights": [
+    "Çapa — güvenilir, sadık ve gerektiğinde her zaman orada",
+    "Spark — eğlenceli, enerjik ve insanları bir araya getirme konusunda harika",
+    "Dinleyici — sakin, empatik ve açılması kolay",
+    "The Straight Shooter — dürüst, doğrudan ve gerçek tavsiye vermede iyi"
+  ],
+  "faq": [
+    {
+      "q": "Bu bir kişi için mi yoksa arkadaşların birlikte gireceği bir test mi?",
+      "a": "Bu versiyon tek kişi içindir; nasıl bir arkadaş olduğunuzu anlatır. Kendiniz alın ve sonucunuzu bir arkadaşınızla veya en iyi arkadaşınızla karşılaştırın."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: Ana arkadaşlık tarzınız ve dört puan çubuğu. Ücretli (bir defalık 5,90 ABD doları): Arkadaşlarınızın sizin hakkınızda neleri takdir ettiğini, kör noktaları ve daha yakın arkadaşlıklar için pratik ipuçlarını içeren tam kılavuz."
+    },
+    {
+      "q": "Bu en iyi arkadaş sınavıyla aynı mı?",
+      "a": "Hayır. En iyi arkadaş testi genellikle kimin kimin cevabını bildiğini kontrol eder. Bu test, doğal olarak nasıl arkadaş olarak göründüğünüze bakar, dolayısıyla sonuç, sahip olduğunuz her arkadaşınız için faydalıdır."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    },
+    {
+      "q": "Erkekler de bu sınava girebilir mi?",
+      "a": "Evet. Özellikle kadınlar ve yakın arkadaş grupları arasında popüler olsa da herkes için yazılmıştır."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Çapa"
+    },
+    {
+      "key": "spark",
+      "name": "Kıvılcım"
+    },
+    {
+      "key": "listener",
+      "name": "Dinleyici"
+    },
+    {
+      "key": "straight",
+      "name": "Düz Atıcı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Arkadaşlarımın bana hayatlarıyla ilgili anlattığı küçük detayları hatırlıyorum."
+    },
+    {
+      "id": "a2",
+      "text": "Arkadaşlar, yapacağımı söylediğimde geleceğim konusunda bana güvenebileceklerini biliyorlar."
+    },
+    {
+      "id": "a3",
+      "text": "Arkadaşlarım stresli bir şeylerle karşılaştıklarında onları kontrol ediyorum."
+    },
+    {
+      "id": "a4",
+      "text": "Her gün konuşmasak bile arkadaşlıklarımı sürdürüyorum."
+    },
+    {
+      "id": "a5",
+      "text": "Bir arkadaşımın başı dertte olduğunda ilk aradıkları insanlardan biriyim."
+    },
+    {
+      "id": "a6",
+      "text": "Programım yoğun olsa bile arkadaşlarıma zaman ayırıyorum."
+    },
+    {
+      "id": "s1",
+      "text": "Genellikle hafta sonu için plan öneren kişi benim."
+    },
+    {
+      "id": "s2",
+      "text": "Yeni insanlarla kolayca konuşabiliyorum ve onları gruba dahil edebiliyorum."
+    },
+    {
+      "id": "s3",
+      "text": "Arkadaşlarım kendilerini kötü hissettiklerinde onları güldürmeyi seviyorum."
+    },
+    {
+      "id": "s4",
+      "text": "Spontane fikirleri olan veya küçük maceraları olan, sürpriz yapan arkadaşlara bayılırım."
+    },
+    {
+      "id": "s5",
+      "text": "Bir odaya enerji getiriyorum ve grubun gevşemesine yardımcı oluyorum."
+    },
+    {
+      "id": "s6",
+      "text": "İyi haberleri arkadaşlarımla kutlamak için acele ediyorum."
+    },
+    {
+      "id": "l1",
+      "text": "Arkadaşlarım bir şeyi konuşmaları gerektiğinde bana gelirler."
+    },
+    {
+      "id": "l2",
+      "text": "Bir arkadaşımın ruh halinin herkesten önce değiştiğini fark ederim."
+    },
+    {
+      "id": "l3",
+      "text": "Hemen tavsiye vermek yerine arkadaşlarımın hikayelerini bitirmelerine izin verdim."
+    },
+    {
+      "id": "l4",
+      "text": "Arkadaşlarımın anlaşıldığını hissetmelerine yardımcı olacak tamamlayıcı sorular sorarım."
+    },
+    {
+      "id": "l5",
+      "text": "Bir arkadaşımın kötü gününü her şeyi düzeltmeye çalışmadan geçirebilirim."
+    },
+    {
+      "id": "l6",
+      "text": "People tell me I am easy to open up to."
+    },
+    {
+      "id": "t1",
+      "text": "Arkadaşlarıma duymak istedikleri şey olmasa bile gerçeği söylüyorum."
+    },
+    {
+      "id": "t2",
+      "text": "Dramatize etmeden kötü bir ilişkiye veya kötü bir karara dikkat çekebilirim."
+    },
+    {
+      "id": "t3",
+      "text": "Planlar ya da sözler suya düştüğünde doğrudan davranırım."
+    },
+    {
+      "id": "t4",
+      "text": "I would rather be honest now than upset later."
+    },
+    {
+      "id": "t5",
+      "text": "Sadece sempati duymak yerine spesifik, pratik tavsiyeler veriyorum."
+    },
+    {
+      "id": "t6",
+      "text": "Arkadaşlarım benden çok fazla şey istediğinde net sınırlar koyarım."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Çapa",
+      "tagline": "Siz insanların gerçekten önemli olduğunda aradıkları arkadaşsınız.",
+      "summary": "Sen ortaya çık. Arkadaşlarınızın size söylediklerini hatırlar, sözünüzü tutar ve yoğun sezonlarda iletişim halinde kalırsınız. İnsanlar senin etrafında rahatlar çünkü hiçbir yere gitmeyeceğini biliyorlar.",
+      "strengths": [
+        "Reliable — you do what you said you would do",
+        "Sadece uygun olduğunda değil, uzun vadede sadık",
+        "Bir arkadaşının neye ihtiyacı olduğunu onlar sormadan önce fark etmekte iyidir",
+        "Başkalarının paniğe kapıldığı bir krizde sabit kalmak"
+      ],
+      "growth": [
+        "Sessizce çok fazla şey taşıyabilir ve asla yardım istemeyebilirsiniz.",
+        "Herkes için plan yaptığınızda kararlılığınız kontrol gibi görünebilir",
+        "Tek taraflı arkadaşlıklarda olması gerekenden daha uzun süre kalabilirsin"
+      ],
+      "relationships": "Arkadaşlar gerçek sorunlarda size güvenirler. Desteğe ihtiyacı olan kişi siz olduğunuzda onlara bunu söylediğinizden emin olun; genellikle onlar da sizin için gelmek isterler.",
+      "tips": [
+        "Bir arkadaşınıza bu hafta uğraştığınız bir şeyi söyleyin",
+        "İpucu vermek yerine belirli bir iyilik isteyin",
+        "Evet'inizin anlamlı kalması için daha az evet deyin",
+        "Kimsenin organize edilmesine gerek olmayan, az çaba gerektiren bir Hangout planlayın"
+      ]
+    },
+    "spark": {
+      "name": "Kıvılcım",
+      "tagline": "Sıradan bir öğleden sonrayı güzel bir hikayeye dönüştürüyorsunuz.",
+      "summary": "Enerji, fikir ve kahkaha getirirsiniz. Çoğu zaman planı yapan, insanları tanıştıran ve herkesi evden çıkaran siz olursunuz. Arkadaşlar sizi eğlence ve momentumla ilişkilendirir.",
+      "strengths": [
+        "Konuşması kolay ve insanların kendilerini dahil hissetmelerini sağlama konusunda iyi",
+        "Bir grup başarısız olduğunda morali yükseltme konusunda harikadır",
+        "Başkalarının iyi haberlerini hızlıca kutlamak",
+        "Bir fikri insanların gerçekten yaptığı bir plana dönüştürme konusunda iyi"
+      ],
+      "growth": [
+        "Arkadaşlığın yavaş ve sıkıcı kısımlarından sıkılabilirsin",
+        "Arkadaşlarınız iyi göründüğünüz için desteğe ihtiyacınız olduğunu fark etmeyebilir",
+        "Kendinize fazla rezervasyon yaptırmanız insanları iptal etmenize neden olabilir"
+      ],
+      "relationships": "Sen insanlara yaşadığını hissettiren dostsun. Gösteriyi sürdürmek yerine daha sessiz bire bir görüşmeler yaparak ve sorular sorarak bunu derinleştirin.",
+      "tips": [
+        "Geçen hafta bir arkadaşınızın bahsettiği kişisel bir konuyu takip edin",
+        "Bir plan veya grup olmadan yavaş bir kahve iç",
+        "Sadece komik değil, yorulduğunuzda yakın bir arkadaşınıza söyleyin",
+        "Dinleyiciye ihtiyacı olan bir arkadaşınız için bir hafta sonu akşamını ücretsiz bırakın"
+      ]
+    },
+    "listener": {
+      "name": "Dinleyici",
+      "tagline": "Siz arkadaşların geri döndüğü güvenli alansınız.",
+      "summary": "Sabırlı, gözlemci ve açılması kolay birisiniz. Arkadaşlar size yarım yamalak endişeler getirir çünkü doğrudan yargılamaya ya da ders vermeye atlamazsınız.",
+      "strengths": [
+        "Birinin sadece ne söylediğini değil ne demek istediğini duymakta çok iyi",
+        "Başkalarının karmaşık duygularına karşı sakin ve sabırlı",
+        "Ayrıntıları hatırlar ve daha sonra bunları nazikçe gündeme getirir",
+        "İnsanların onları düzeltmeye çalışmadan kabul edilmiş hissetmelerini sağlar"
+      ],
+      "growth": [
+        "Arkadaşlarınızın stresini absorbe edebilir ve sonrasında bitkin hissedebilirsiniz.",
+        "Huzuru korumak için kendi ihtiyaçlarınız konusunda sessiz kalabilirsiniz",
+        "Arkadaşlar, bunun çok fazla olduğunu fark etmeden size güvenebilirler"
+      ],
+      "relationships": "Arkadaşlar sizinle birlikte seslerinin duyulduğunu hissederler. Bu hediyeyi kendi hikayelerinizi de paylaşarak koruyun; daha yakın arkadaşlıklar, her iki kişinin de konuşmasına ihtiyaç duyar.",
+      "tips": [
+        "Bu hafta endişelendiğiniz bir şeyi paylaşın",
+        "Moraliniz bozulduğunda bir arkadaşınızdan arkadaşlık isteyin",
+        "Uzun bir sohbet sizi bitkin bıraktığında hafif bir sınır belirleyin",
+        "Bir değişiklik olsun diye birisinin seninle ilgilenmesine izin ver"
+      ]
+    },
+    "straight": {
+      "name": "Düz Atıcı",
+      "tagline": "Gerçeği söylersiniz ve insanları kötü kararlardan kurtarırsınız.",
+      "summary": "Doğrudan, dürüst ve pratiksiniz. Sahte nezaket göstermezsiniz ve arkadaşlarınız bir şey söylediğinizde ona güvenebileceklerini bilirler.",
+      "strengths": [
+        "Konuşma rahatsız edici olsa bile dürüst",
+        "Tehlike işaretlerini ve kötü planları erkenden fark etme konusunda iyidir",
+        "İnsanların gerçekten uygulayabileceği net ve yararlı tavsiyeler verir",
+        "Arkadaşlarıyla ve başkalarıyla sağlıklı sınırlara sahiptir"
+      ],
+      "growth": [
+        "Aceleye getirilirse doğru mesaj çok zor gelebilir",
+        "Yardım etmek istediğinde küstah görünebilirsin",
+        "Bazı arkadaşlar eleştiri bekliyorlarsa sorunları sizden gizleyebilirler"
+      ],
+      "relationships": "Gerçek güven kazanırsınız. Önce bir arkadaşınızın tavsiye mi, yoksa dinleyen bir kulak mı istediğini sorarak zamanlamayı yumuşatın.",
+      "tips": [
+        "'Tavsiye mi istiyorsun yoksa sadece kendini boşaltmak mı istiyorsun?' diye sorun. konuşmadan önce",
+        "Her dürüst noktayı gerçekten takdir ettiğiniz bir şeyle eşleştirin",
+        "Tek seferde tek bir geri bildirim verin",
+        "Haftada bir kez küçük bir şeyin gitmesine izin verin"
+      ]
+    }
+  }
+}

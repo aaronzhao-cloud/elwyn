@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Yliopiston päätietokilpailu",
+  "navTitle": "Yliopistomajuri",
+  "tagline": "Löydä opiskeluala, joka sopii sinulle todellisuudessa ajatteluasi",
+  "metaDescription": "Ilmainen 32 kysymyksen korkeakoulun tietokilpailu opiskelijoille. Löydä sinulle sopiva opintoala – tekniikka, terveys, liiketoiminta, taide, koulutus, tiede, laki tai media – ja avaa koko pääoppaasi hintaan 9,90 dollaria.",
+  "resultLabel": "Paras alasi",
+  "resultMeta": "Yksi kahdeksasta opintoalasta",
+  "barsTitle": "Alasi kiinnostuksen kohteesi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas opiskelun kiinnostuksen kohteille. Se ei ole akateeminen arviointi tai pääsyneuvonta. Käytä sitä lähtökohtana ja keskustele opettajan, ohjaajan tai alalla työskentelevien kanssa ennen kuin päätät pääaineen.",
+  "locked": [
+    "Sopiva alasi ja mitä se kertoo siitä, miten pidät työskentelystä",
+    "Mitkä pääaineet ja kurssit sopivat alallesi parhaiten",
+    "Hyödyllisiä uraohjeita alallesi (ja millaista arkityö todella on)",
+    "Kuinka testata tätä alaa ennen kuin sitoudut tutkintoon",
+    "Puhdas PDF, jonka voit säilyttää ja keskustella vanhemman tai ohjaajan kanssa"
+  ],
+  "intro": [
+    "Opiskelun valinta voi tuntua kokeelta, jossa et saa epäonnistua. Tämä korkeakoulun 32 kysymyksestä koostuva tietokilpailu tarkastelee kahdeksaa laajaa opiskelualaa: tekniikka ja tekniikka, terveys ja lääketiede, liike-elämä ja rahoitus, taide ja muotoilu, koulutus ja sosiaalityö, tiede ja ympäristö, laki ja julkinen politiikka sekä media ja viestintä.",
+    "Katso parhaiten sopiva alasi ilmaiseksi. Avaa täydellinen pääopas 9,90 dollarilla nähdäksesi sopivat pääaineet ja kurssit, uraohjeet toisella puolella ja kuinka testata alaa ennen sitoutumista."
+  ],
+  "highlights": [
+    "Tekniikka ja suunnittelu – rakentaminen, kiinnitys, koodaus ja järjestelmät",
+    "Terveys ja lääketiede – auttaa ihmisiä saamaan ja pysymään terveenä",
+    "Liiketoiminta ja rahoitus – rahaa, markkinat, tiimit ja ideat",
+    "Arts & Design – luo asioita, joita ihmiset voivat nähdä, kuulla ja tuntea",
+    "Koulutus ja sosiaalityö — ihmisten opettaminen, valmennus ja tukeminen",
+    "Tiede ja ympäristö – tutkimus, kokeet ja luonto",
+    "Laki, politiikka ja julkinen politiikka – säännöt, oikeudenmukaisuus ja julkiset päätökset",
+    "Media ja viestintä – tarinoita, viestejä ja yleisöä"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä sama kuin urakoe?",
+      "a": "Se liittyy asiaan, mutta tämä tietokilpailu on suunnattu opiskelijoille, jotka valitsevat opintoalan. Se kaventaa kiinnostuksen kohteisiisi sopivia opintoaloja ja yhdistää ne sitten pääaineisiin ja mahdollisiin ammatteihin."
+    },
+    {
+      "q": "Kuinka tarkka ilmainen suuri tietokilpailu on?",
+      "a": "Se on heijastustyökalu, ei takuu. Se näyttää vahvimmat kiinnostuksen kohteesi ja mallisi. Käytä tulosta lähtökohtana ja varmista sitten kokeilemalla pientä projektia tai puhumalla tätä alaa opiskeleville ihmisille."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: parhaiten soveltuva kenttäsi ja kahdeksan tulospalkkia. Maksullinen (9,90 dollaria, kerta): täydellinen pääopas, jossa on vastaavat pääaineet, uraohjeet ja tapoja testata alaa ennen hakemista."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    },
+    {
+      "q": "Toimivatko tulokset Yhdysvaltojen ulkopuolella?",
+      "a": "Kyllä. Kentät ja pääaineet ovat laajoja, ja voit kartoittaa ehdotukset asuinpaikkasi tutkintoihin ja sisääntuloreitteihin."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Tekniikka ja tekniikka"
+    },
+    {
+      "key": "health",
+      "name": "Terveys & Lääketiede"
+    },
+    {
+      "key": "business",
+      "name": "Liiketoiminta ja rahoitus"
+    },
+    {
+      "key": "arts",
+      "name": "Taide ja muotoilu"
+    },
+    {
+      "key": "social",
+      "name": "Koulutus ja sosiaalityö"
+    },
+    {
+      "key": "science",
+      "name": "Tiede ja ympäristö"
+    },
+    {
+      "key": "law",
+      "name": "Laki ja yleinen politiikka"
+    },
+    {
+      "key": "media",
+      "name": "Media & Viestintä"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Nautin siitä, miten ohjelmistot, sovellukset tai koneet toimivat."
+    },
+    {
+      "id": "tc2",
+      "text": "Pidän ongelmien ratkaisemisesta askel askeleelta, kunnes jotain vihdoin tapahtuu."
+    },
+    {
+      "id": "tc3",
+      "text": "Haluaisin rakentaa yksinkertaisen sovelluksen, verkkosivuston tai robotin."
+    },
+    {
+      "id": "tc4",
+      "text": "Olen mukava viettää aikaa numeroiden, logiikan ja teknisten järjestelmien parissa."
+    },
+    {
+      "id": "he1",
+      "text": "Välitän syvästi ihmisten auttamisesta tuntemaan olonsa paremmaksi kehossa tai mielessä."
+    },
+    {
+      "id": "he2",
+      "text": "Olen kiinnostunut siitä, miten ihmiskeho ja sairaudet toimivat."
+    },
+    {
+      "id": "he3",
+      "text": "Pysyisin rauhallisena auttaessani sairasta tai loukkaantunutta."
+    },
+    {
+      "id": "he4",
+      "text": "Työ klinikalla, sairaalassa tai terveyslaboratoriossa kuulostaa minusta merkitykselliseltä."
+    },
+    {
+      "id": "bu1",
+      "text": "Tykkään löytää tapoja säästää rahaa, ansaita rahaa tai ajaa jotain parempaa."
+    },
+    {
+      "id": "bu2",
+      "text": "Nautin joukkueen johtamisesta tai idean esittämisestä."
+    },
+    {
+      "id": "bu3",
+      "text": "Olen utelias siitä, miten yritykset, markkinat ja raha toimivat."
+    },
+    {
+      "id": "bu4",
+      "text": "Haluaisin pyörittää omaa pienyritystäni tai projektia budjetilla."
+    },
+    {
+      "id": "ar1",
+      "text": "Tykkään tehdä asioita, jotka näyttävät, kuulostavat tai tuntuvat kauniilta."
+    },
+    {
+      "id": "ar2",
+      "text": "Huomaan arkisissa asioissa designia, värejä ja tyyliä."
+    },
+    {
+      "id": "ar3",
+      "text": "Nautin piirtämisestä, muokkaamisesta, suunnittelusta tai luomisesta tapana ilmaista idea."
+    },
+    {
+      "id": "ar4",
+      "text": "Haluaisin rakentaa portfoliota luovista töistä."
+    },
+    {
+      "id": "so1",
+      "text": "Nautin asioiden selittämisestä, kunnes joku vihdoin ymmärtää ne."
+    },
+    {
+      "id": "so2",
+      "text": "Pidän ihmisten auttamisesta ratkaisemaan ongelmansa ja suunnitelmansa."
+    },
+    {
+      "id": "so3",
+      "text": "Saatoin nähdä itseni opettamassa, valmentamassa tai tukemassa lapsia tai aikuisia."
+    },
+    {
+      "id": "so4",
+      "text": "Ihmisten kuunteleminen ja heidän mukaansa saaminen antaa minulle energiaa."
+    },
+    {
+      "id": "sc1",
+      "text": "Haluan ymmärtää, miten luonto, aine tai maailmankaikkeus todella toimii."
+    },
+    {
+      "id": "sc2",
+      "text": "Nautin kokeilujen tai tutkimuksen tekemisestä idean testaamiseksi."
+    },
+    {
+      "id": "sc3",
+      "text": "Pidän aiheista, joissa kysytään miksi ja etsitään todisteita."
+    },
+    {
+      "id": "sc4",
+      "text": "Laboratoriossa, kentällä tai tutkimuksen parissa työskentelevä työ kuulostaa jännittävältä."
+    },
+    {
+      "id": "la1",
+      "text": "Pidän siitä, että kiistellään asiasta huolellisesti ja katson molempia osapuolia."
+    },
+    {
+      "id": "la2",
+      "text": "Huomaan, kun jokin on epäreilua ja haluan korjata sen takana olevan säännön."
+    },
+    {
+      "id": "la3",
+      "text": "Nautin lukemisesta laeista, politiikasta tai siitä, miten julkisia päätöksiä tehdään."
+    },
+    {
+      "id": "la4",
+      "text": "Voisin kuvitella puhuvani muiden puolesta keskustelussa tai virallisessa ympäristössä."
+    },
+    {
+      "id": "me1",
+      "text": "Nautin tarinoiden kertomisesta, joita ihmiset haluavat katsoa tai lukea."
+    },
+    {
+      "id": "me2",
+      "text": "Pidän julkaisujen, videoiden, podcastien tai artikkeleiden luomisesta yleisölle."
+    },
+    {
+      "id": "me3",
+      "text": "Huomaan, mikä saa ihmiset napsauttamaan ja välittämään viestistä."
+    },
+    {
+      "id": "me4",
+      "text": "Haluaisin kirjoittaa, kuvata tai toteuttaa kampanjaa brändin tai asian puolesta."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Tekniikka ja tekniikka",
+      "tagline": "Tykkäät rakentaa asioita, jotka toimivat.",
+      "summary": "Vetoat järjestelmiin, logiikkaan ja asioiden ajamiseen. Pidät ongelmista selkeän vastauksen kanssa ja nautit kokeilemisesta, kunnes jokin lopulta toimii.",
+      "strengths": [
+        "Looginen ongelmanratkaisu ja sinnikkyys, kun jokin epäonnistuu",
+        "Mukavat oppimisen tekniset työkalut ja järjestelmät",
+        "Hyvä muuttaa idea toimivaksi",
+        "Kiinnostaa kuinka asiat rakennetaan alle"
+      ],
+      "growth": [
+        "Voit kiirehtiä rakentamaan ennen kuin tarkistat, mitä ihmiset todella tarvitsevat",
+        "Voit olla kärsimätön avoimien, tunne-elämän ongelmien kanssa",
+        "Viestintä ja tiimityö ovat yhtä tärkeitä kuin koodi tai koneet"
+      ],
+      "work": "Pääaineet, joita kannattaa tarkastella: tietojenkäsittelytiede, ohjelmistotekniikka, tietotiede, tietojärjestelmät, sähkö- tai konetekniikka. Tyypillisiä ohjeita ovat ohjelmistokehittäjä, data-analyytikko, insinööri, tuotekehittäjä ja tekninen tuki. Päivittäinen työ on paljon kohdennettua ongelmanratkaisua, testaamista ja parantamista.",
+      "tips": [
+        "Rakenna yksi pieni projekti tässä kuussa – yksinkertainen sivusto, käsikirjoitus tai korjaus",
+        "Kokeile ohjelmointi-, suunnittelu- tai datakurssia ennen sitoutumista",
+        "Keskustele yhdelle alan opiskelijalle tai työntekijälle tavallisesta viikosta",
+        "Tarkista harkitsemiesi tutkintojen matematiikan vaatimukset"
+      ]
+    },
+    "health": {
+      "name": "Terveys & Lääketiede",
+      "tagline": "Haluat työsi auttaa jonkun tuntemaan olonsa paremmaksi.",
+      "summary": "Olet välittävä, käytännöllinen paineen alla ja kiinnostunut ihmisten työskentelystä. Pidät ajatuksesta työstä, jolla on näkyvä vaikutus jonkun terveyteen tai hyvinvointiin.",
+      "strengths": [
+        "Vakaa ja välittävä ihmisten kanssa, jotka kamppailevat",
+        "Hyvä seuraamaan yksityiskohtaisia prosesseja",
+        "Halukas oppimaan kovaa sisältöä, joka kannattaa myöhemmin",
+        "Vahva vastuuntunto toisista"
+      ],
+      "growth": [
+        "Voit asettaa muiden ihmisten tarpeet oman energiasi edelle",
+        "Jotkut terveysreitit ovat pitkiä ja kilpailukykyisiä – suunnittele pitkää peliä",
+        "Sinun täytyy kestää veren, paineen ja vaikeiden keskustelujen kanssa"
+      ],
+      "work": "Tärkeimmät tutkittavat: hoitotyö, lääketiede, kansanterveys, apteekki, fysioterapia, biolääketiede. Tyypillisiä ohjeita ovat sairaanhoitaja, kliinikko, apteekkihenkilökunta, terveydenhuollon tutkija tai terveydenhuollon ylläpitäjä. Päivittäisessä työssä sekoittuvat ihmisille kohdistettu hoito, tiede ja tiukat menettelytavat.",
+      "tips": [
+        "Tee vapaaehtoistyötä tai työskentele osa-aikaisesti hoitoon liittyvässä ympäristössä",
+        "Ota biologia tai kemia vakavasti – ne pitävät terveystutkinnot auki",
+        "Keskustele sairaanhoitajan, apteekkihenkilökunnan tai lääkärin kanssa työn tylsistä osista",
+        "Tarkista maasi tutkintojen pituus ja hinta"
+      ]
+    },
+    "business": {
+      "name": "Liiketoiminta ja rahoitus",
+      "tagline": "Pidät siitä, että asiat sujuvat hyvin – ja saavat ne kasvamaan.",
+      "summary": "Olet utelias rahasta, markkinoista ja organisaatioiden toiminnasta. Tykkäät tehdä päätöksiä, koota ihmisiä ja nähdä suunnitelman muuttuvan todellisiksi tuloksiksi.",
+      "strengths": [
+        "Hyvä havaitsemaan mahdollisuuksia ja punnitsemaan kompromisseja",
+        "Mukava ottaa johto, kun ryhmä tarvitsee ohjausta",
+        "Käytännöllinen numeroiden, rahan ja suunnitelmien kanssa",
+        "Hyvä selittämään idea muille ihmisille"
+      ],
+      "growth": [
+        "Voit tavoitella seuraavaa tilaisuutta ja menettää kärsivällisyyden yksityiskohtien suhteen",
+        "Kaikki ongelmat eivät ole kilpailua – katso moraalia",
+        "Etiikka ja pitkäaikainen luottamus ovat tärkeämpiä kuin nopea voitto"
+      ],
+      "work": "Pääaineet katsottavaksi: liiketalous, talous, kirjanpito, taloustiede, markkinointi, kansainvälinen liiketoiminta. Tyypillisiä suuntauksia ovat analyytikko, kirjanpitäjä, toimintapäällikkö, myynti, konsultti tai perustaja. Päivittäistä työtä on tapaamisia, numeroita, päätöksiä ja ihmisten kanssa puhumista.",
+      "tips": [
+        "Suorita pieni rahaprojekti: budjetti, jälleenmyynnin sivuasia tai seuran budjetti",
+        "Kokeile laskentataulukon ja kirjanpidon perusteiden kurssia",
+        "Liity yritys- tai rahoituskerhoon koulussa tai yliopistossa",
+        "Haastattele jotakuta, joka johtaa paikallista yritystä hänen viikosta"
+      ]
+    },
+    "arts": {
+      "name": "Taide ja muotoilu",
+      "tagline": "Näet maailman kuvissa, muodoissa ja äänessä.",
+      "summary": "Olet visuaalinen, omaperäinen ja onnellisin tekemässä asioita. Huomaat kauneuden ja muotoilun arjessa ja pidät työstä, jossa omalla maullasi on väliä.",
+      "strengths": [
+        "Vahva visuaalinen tai luova silmä",
+        "Omaperäisiä ideoita ja halukkuutta kokeilla",
+        "Hyvä ilmaisemaan tunteita ja viestejä työn kautta",
+        "Kurinalainen, kun välität projektista"
+      ],
+      "growth": [
+        "Voit odottaa inspiraatiota johdonmukaisen harjoittelun sijaan",
+        "Luova hylkääminen voi pistää – rakenna rutiini jatkaaksesi",
+        "Opi tarpeeksi budjeteista ja asiakkaista työsi suojaamiseksi"
+      ],
+      "work": "Tärkeimmät huomiot: graafinen suunnittelu, arkkitehtuuri, kuvitus, muoti, teollinen muotoilu, elokuva tai animaatio. Tyypillisiä ohjeita ovat suunnittelija, kuvittaja, arkkitehti, animaattori tai luova johtaja. Päivittäistä työtä on tekeminen, editointi, kritiikki ja ideoiden esittäminen.",
+      "tips": [
+        "Aloita pieni portfolio kolmella valmiilla kappaleella",
+        "Kokeile ilmaista suunnittelu- tai piirustuskurssia viikon ajan",
+        "Kysy työskentelevältä suunnittelijalta, kuinka he saivat ensimmäisen palkatun työnsä",
+        "Tarkista, mitä portfoliota tai pääsykokeita valitsemasi kurssi tarvitsee"
+      ]
+    },
+    "social": {
+      "name": "Koulutus ja sosiaalityö",
+      "tagline": "Pidät ihmisten auttamisesta kasvamaan itsestään.",
+      "summary": "Olet kärsivällinen, kannustava ja hyvä lukemaan ihmisiä. Saat energiaa selittämällä, kuuntelemalla ja auttamalla jotakuta selviytymään vaikeasta hetkestä.",
+      "strengths": [
+        "Hyvä selittämään asiat selkeällä, kärsivällisellä kielellä",
+        "Lämmin ja rauhallinen eri taustoista tulevien ihmisten kanssa",
+        "Huomaa, kun joku on jätetty ulkopuolelle tai kamppailee",
+        "Hyvä rakentamaan luottamusta ajan myötä"
+      ],
+      "growth": [
+        "Voit ottaa muiden ihmisten ongelmat kotiin mukaasi",
+        "Sinun on suojattava omaa aikaasi ja asetettava rajoituksia",
+        "Kaikki eivät halua muuttua – opettele astumaan taaksepäin"
+      ],
+      "work": "Tärkeimmät tutkittavat: koulutus, sosiaalityö, varhaiskasvatus, neuvonta, sosiologia tai psykologia. Tyypillisiä suuntauksia ovat opettaja, sosiaalityöntekijä, ohjaaja, nuorisotyöntekijä tai ihmiskeskeiset roolit HR:ssä. Jokapäiväinen työ on ihmisiä, suunnittelua ja vaikeita keskusteluja.",
+      "tips": [
+        "Ohjaa nuorempaa opiskelijaa tai vapaaehtoistyötä lasten kanssa muutaman viikon ajan",
+        "Vieraile luokkahuoneessa tai yhteisökeskuksessa tai varjosta niitä",
+        "Tarkista alueesi opettajien sertifiointi- ja lupavaatimukset",
+        "Lue lyhyt johdatus psykologiaan tai lapsen kehitykseen"
+      ]
+    },
+    "science": {
+      "name": "Tiede ja ympäristö",
+      "tagline": "Haluat ymmärtää, miten asiat todella toimivat.",
+      "summary": "Kysyt miksi, pidät todisteista ja olet onnellinen, kun menet syvälle aiheeseen. Haluat ymmärtää luontoa tai testata ideoita oikein.",
+      "strengths": [
+        "Vahvaa uteliaisuutta ja kärsivällisyyttä yksityiskohtiin",
+        "Hyvä suunnittelemaan testejä ja lukemaan todisteita huolellisesti",
+        "On ilo viettää aikaa syvällisen tiedon oppimiseen",
+        "Rehellinen siitä, mitä data näyttää ja mitä ei näy"
+      ],
+      "growth": [
+        "Saatat mieluummin tehdä tutkimusta sotkuisten tosielämän päätösten sijaan",
+        "Pitkät projektit tarvitsevat rutiineja, jotta et jumiudu",
+        "Työsi selittäminen muille kuin tiedemiehille on rakentamisen arvoinen taito"
+      ],
+      "work": "Tutkittavat pääaineet: biologia, kemia, fysiikka, matematiikka, ympäristötieteet, maatieteet tai maatalous. Tyypillisiä suuntauksia ovat tutkija, laboratorioteknikko, ympäristöasiantuntija, datatieteilijä tai luonnontieteiden opettaja. Päivittäistä työtä on kokeiluja, analysointia, kenttätyötä tai mallintamista.",
+      "tips": [
+        "Tee kotona pieni kokeilu tai kansalaistieteen projekti",
+        "Ota matematiikka vakavasti - se avaa useimmat luonnontieteiden tutkinnot",
+        "Keskustele tutkijan tai laboratoriotyöntekijän kanssa heidän päivästään",
+        "Kokeile ilmaista tiede- tai tilastokurssia verkossa"
+      ]
+    },
+    "law": {
+      "name": "Laki ja yleinen politiikka",
+      "tagline": "Välität siitä, mikä on oikeudenmukaista ja miten päätökset tehdään.",
+      "summary": "Pidät selkeistä säännöistä, vahvoista argumenteista ja pohtimisesta, kuinka ihmisten tulisi kohdella toisiaan. Huomaat, kun jokin on epäreilua, ja haluat auttaa järjestelmän korjaamisessa.",
+      "strengths": [
+        "Hyvä punnitsemaan väitteen molempia puolia",
+        "Varovainen sanamuodon ja yksityiskohtien kanssa",
+        "Valmis puhumaan, kun jokin on epäreilua",
+        "Utelias vallasta, säännöistä ja julkisesta elämästä"
+      ],
+      "growth": [
+        "Voit joutua mukaan keskusteluihin, joilla ei ole merkitystä",
+        "Kaikkia erimielisyyksiä ei tarvitse voittaa",
+        "Hitaat laitokset koettelevat kärsivällisyyttäsi"
+      ],
+      "work": "Pääaineet, joita kannattaa tarkastella: oikeustiede, valtiotiede, julkinen politiikka, kansainväliset suhteet tai kriminologia. Tyypillisiä ohjeita ovat lakimies, politiikan analyytikko, virkamies, sääntöjen noudattamisesta vastaava virkamies tai kansalaisjärjestön puolestapuhuja. Päivittäinen työ on lukemista, kirjoittamista, riitelyä ja neuvottelemista.",
+      "tips": [
+        "Seuraa yhtä paikallista oikeusjuttua tai politiikkaa koskevaa keskustelua ja kirjoita lyhyt yhteenveto",
+        "Liity keskusteluklubiin tai kokeiluun, jos koulussasi on sellainen",
+        "Keskustele yhden asianajajan tai julkisen sektorin työntekijän kanssa tylsistä osista",
+        "Tarkista asuinpaikkasi lakitutkintojen tentti- tai pääsyvaatimukset"
+      ]
+    },
+    "media": {
+      "name": "Media & Viestintä",
+      "tagline": "Sinulla on tarina kerrottavana – ja tiedät kuinka tavoittaa ihmiset.",
+      "summary": "Olet utelias ihmisistä ja viesteistä. Nautit kirjoittamisesta, kuvaamisesta, julkaisemisesta tai puhumisesta ja huomaat, mikä saa yleisön kiinnittämään huomiota.",
+      "strengths": [
+        "Hyvä vangitsemaan idea tavalla, jota muut haluavat katsella tai lukea",
+        "Mukava esitellä työsi yleisön edessä",
+        "Nopeasti oppimaan uusia alustoja ja formaatteja",
+        "Hyvä mukauttaa yksi tarina eri ihmisille"
+      ],
+      "growth": [
+        "Melua on paljon – johdonmukaisuus on tärkeämpää kuin viraalisuus",
+        "Voit sekoittaa huomion laatuun",
+        "Opi bisnespuoli, jotta työsi voi tukea sinua"
+      ],
+      "work": "Tärkeimmät huomiot: journalismi, viestintä, mainonta tai suhdetoiminta, elokuva ja media tai digitaalinen markkinointi. Tyypillisiä ohjeita ovat toimittaja, sisältöstrategi, PR-asiantuntija, copywriter, videotuottaja tai sosiaalisen median johtaja. Päivittäistä työtä on tutkia, luoda, julkaista ja mitata, miten se laskeutuu.",
+      "tips": [
+        "Aloita pieni kanava, blogi tai podcast ja julkaise kolme kertaa",
+        "Haastattele kolmea henkilöä kiinnostavalta alalta",
+        "Järjestä pieni kampanja koulun kerholle tai asialle",
+        "Tarkista, mitkä kurssit sisältävät oikeita portfolioita tai harjoittelupaikkoja"
+      ]
+    }
+  }
+}

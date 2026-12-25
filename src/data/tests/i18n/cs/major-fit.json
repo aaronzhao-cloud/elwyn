@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Vysokoškolský hlavní kvíz",
+  "navTitle": "College Major",
+  "tagline": "Najděte si studijní obor, který odpovídá tomu, jak skutečně uvažujete",
+  "metaDescription": "Zdarma 32-otázkový vysokoškolský hlavní kvíz pro studenty. Najděte studijní obor, který vám vyhovuje – technika, zdraví, obchod, umění, vzdělávání, věda, právo nebo média – a odemkněte si kompletního hlavního průvodce za 9,90 $.",
+  "resultLabel": "Váš nejvhodnější obor",
+  "resultMeta": "Jeden z osmi studijních oborů",
+  "barsTitle": "Vaše zájmy v oboru",
+  "disclaimer": "Tato zpráva je průvodcem pro sebereflexi studijních zájmů. Nejedná se o akademické hodnocení nebo doporučení pro přijetí. Použijte jej jako výchozí bod a než se rozhodnete pro obor, promluvte si s učitelem, poradcem nebo lidmi pracujícími v oboru.",
+  "locked": [
+    "Váš nejlepší obor a co vypovídá o tom, jak rádi pracujete",
+    "Které obory a kurzy nejlépe vyhovují vašemu oboru",
+    "Užitečné kariérní pokyny pro váš obor (a jaká je opravdu každodenní práce)",
+    "Jak otestovat tento obor, než se zavážete k diplomu",
+    "Čisté PDF, které si můžete ponechat a prodiskutovat s rodičem nebo poradcem"
+  ],
+  "intro": [
+    "Výběr toho, co chcete studovat, vám může připadat jako test, ve kterém nesmíte selhat. Tento vysokoškolský hlavní kvíz o 32 otázkách se zaměřuje na osm širokých studijních oborů – technologie a inženýrství, zdraví a lékařství, obchod a finance, umění a design, vzdělávání a sociální práce, věda a životní prostředí, právo a veřejná politika a média a komunikace.",
+    "Podívejte se zdarma na své nejvhodnější pole. Odemkněte si úplného hlavního průvodce za 9,90 $, abyste viděli, jaké obory a kurzy se hodí, kariérní směry na druhé straně a jak otestovat pole, než se zavážete."
+  ],
+  "highlights": [
+    "Technology & Engineering — stavba, upevnění, kódování a systémy",
+    "Zdraví a medicína — pomáháme lidem dostat se a zůstat zdraví",
+    "Obchod a finance — peníze, trhy, týmy a nápady",
+    "Umění a design – vytváření věcí, které lidé mohou vidět, slyšet a cítit",
+    "Education & Social Work — výuka, koučování a podpora lidí",
+    "Science & Environment — výzkum, experimenty a přírodní svět",
+    "Právo, politika a veřejná politika — pravidla, spravedlnost a veřejná rozhodnutí",
+    "Média a komunikace — příběhy, zprávy a publikum"
+  ],
+  "faq": [
+    {
+      "q": "Je to stejné jako kariérní test?",
+      "a": "Souvisí to, ale tento kvíz je zaměřen na studenty, kteří si vybírají studijní obor. Zužuje studijní obory, které vyhovují vašim zájmům, a následně je propojuje s obory a možnými kariérami."
+    },
+    {
+      "q": "Jak přesný je bezplatný hlavní kvíz?",
+      "a": "Je to odrazový nástroj, nikoli záruka. Ukazuje vaše nejsilnější zájmy a vzorce. Použijte výsledek jako výchozí bod a poté si jej ověřte vyzkoušením malého projektu nebo mluvením s lidmi, kteří daný obor studují."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše nejlepší pole a osm skóre. Placené (9,90 $, jednorázově): úplný hlavní průvodce s odpovídajícími obory, kariérními směry a způsoby, jak otestovat obor, než se přihlásíte."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    },
+    {
+      "q": "Fungují výsledky mimo USA?",
+      "a": "Ano. Obory a hlavní obory jsou široké a návrhy můžete mapovat podle stupňů a vstupních tras dostupných v místě, kde žijete."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Technologie a inženýrství"
+    },
+    {
+      "key": "health",
+      "name": "Zdraví a lékařství"
+    },
+    {
+      "key": "business",
+      "name": "Obchod a finance"
+    },
+    {
+      "key": "arts",
+      "name": "Umění a design"
+    },
+    {
+      "key": "social",
+      "name": "Vzdělávání a sociální práce"
+    },
+    {
+      "key": "science",
+      "name": "Věda a životní prostředí"
+    },
+    {
+      "key": "law",
+      "name": "Právo a veřejná politika"
+    },
+    {
+      "key": "media",
+      "name": "Média a komunikace"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Baví mě zjišťovat, jak funguje software, aplikace nebo stroje."
+    },
+    {
+      "id": "tc2",
+      "text": "Rád řeším problémy krok za krokem, až se konečně něco rozběhne."
+    },
+    {
+      "id": "tc3",
+      "text": "Bavilo by mě vytvářet jednoduchou aplikaci, web nebo robota."
+    },
+    {
+      "id": "tc4",
+      "text": "Baví mě trávit čas s čísly, logikou a technickými systémy."
+    },
+    {
+      "id": "he1",
+      "text": "Hluboce mi záleží na tom, aby se lidé cítili lépe na těle i na duchu."
+    },
+    {
+      "id": "he2",
+      "text": "Zajímá mě, jak funguje lidské tělo a nemoc."
+    },
+    {
+      "id": "he3",
+      "text": "Zůstal bych v klidu a pomohl někomu, kdo je nemocný nebo zraněný."
+    },
+    {
+      "id": "he4",
+      "text": "Práce na klinice, v nemocnici nebo ve zdravotní laboratoři mi přijde smysluplná."
+    },
+    {
+      "id": "bu1",
+      "text": "Rád hledám způsoby, jak ušetřit peníze, vydělat peníze nebo provozovat něco lepšího."
+    },
+    {
+      "id": "bu2",
+      "text": "Baví mě vést tým nebo navrhnout nápad."
+    },
+    {
+      "id": "bu3",
+      "text": "Jsem zvědavý, jak fungují společnosti, trhy a peníze."
+    },
+    {
+      "id": "bu4",
+      "text": "Bavilo by mě provozovat vlastní malou firmu nebo projekt s rozpočtem."
+    },
+    {
+      "id": "ar1",
+      "text": "Líbí se mi dělat věci, které vypadají, znějí nebo vypadají krásně."
+    },
+    {
+      "id": "ar2",
+      "text": "U běžných věcí si všímám designu, barev a stylu."
+    },
+    {
+      "id": "ar3",
+      "text": "Baví mě kreslit, upravovat, navrhovat nebo tvořit jako způsob, jak vyjádřit myšlenku."
+    },
+    {
+      "id": "ar4",
+      "text": "Rád bych si vybudoval portfolio kreativních prací."
+    },
+    {
+      "id": "so1",
+      "text": "Baví mě věci vysvětlovat, dokud je konečně někdo nepochopí."
+    },
+    {
+      "id": "so2",
+      "text": "Rád pomáhám lidem řešit jejich problémy a plány."
+    },
+    {
+      "id": "so3",
+      "text": "Viděl jsem, jak učím, trénuji nebo podporuji děti nebo dospělé."
+    },
+    {
+      "id": "so4",
+      "text": "Naslouchat lidem a přimět je, aby se cítili součástí, mi dodává energii."
+    },
+    {
+      "id": "sc1",
+      "text": "Chci pochopit, jak příroda, hmota nebo vesmír vlastně fungují."
+    },
+    {
+      "id": "sc2",
+      "text": "Baví mě dělat experimenty nebo výzkumy, abych otestoval nápad."
+    },
+    {
+      "id": "sc3",
+      "text": "Mám rád předměty, kde se ptáte proč a hledáte důkazy."
+    },
+    {
+      "id": "sc4",
+      "text": "Práce v laboratoři, v terénu nebo ve výzkumu zní vzrušující."
+    },
+    {
+      "id": "la1",
+      "text": "Líbí se mi pečlivě argumentovat a dívat se na obě strany."
+    },
+    {
+      "id": "la2",
+      "text": "Všímám si, když je něco nespravedlivé, a chci za tím opravit pravidlo."
+    },
+    {
+      "id": "la3",
+      "text": "Baví mě číst o zákonech, politice nebo o tom, jak se přijímají veřejná rozhodnutí."
+    },
+    {
+      "id": "la4",
+      "text": "Dovedu si představit, že bych se v debatě nebo oficiálním prostředí mluvil za ostatní."
+    },
+    {
+      "id": "me1",
+      "text": "Baví mě vyprávět příběhy, které lidé chtějí vidět nebo číst."
+    },
+    {
+      "id": "me2",
+      "text": "Rád vytvářím příspěvky, videa, podcasty nebo články pro publikum."
+    },
+    {
+      "id": "me3",
+      "text": "Všímám si toho, co lidi nutí klikat a zajímat se o zprávu."
+    },
+    {
+      "id": "me4",
+      "text": "Bavilo by mě psát, natáčet nebo vést kampaň pro značku nebo věc."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Technologie a inženýrství",
+      "tagline": "Rád stavíš věci, které fungují.",
+      "summary": "Jste přitahováni k systémům, logice a řízení věcí. Máte rádi problémy s jasnou odpovědí a baví vás experimentovat, dokud se konečně něco nepovede.",
+      "strengths": [
+        "Logické řešení problémů a vytrvalost, když něco selže",
+        "Pohodlné výukové technické nástroje a systémy",
+        "Dobré v přeměně nápadu na něco, co funguje",
+        "Zajímá mě, jak se věci staví pod tím"
+      ],
+      "growth": [
+        "Než zkontrolujete, co lidé skutečně potřebují, můžete se vrhnout do stavby",
+        "Můžete být netrpěliví s otevřenými emocionálními problémy",
+        "Komunikace a týmová práce jsou stejně důležité jako kód nebo stroje"
+      ],
+      "work": "Hlavní obory: informatika, softwarové inženýrství, datová věda, informační systémy, elektrotechnika nebo strojírenství. Mezi typické směry patří vývojář softwaru, datový analytik, inženýr, tvůrce produktů a technická podpora. Každodenní práce je hodně zaměřená na řešení problémů, testování a zlepšování.",
+      "tips": [
+        "Postavte tento měsíc jeden malý projekt – jednoduchý web, skript nebo opravu",
+        "Než se zapojíte, vyzkoušejte si úvodní programovací, inženýrský nebo datový kurz",
+        "Promluvte si s jedním studentem nebo pracovníkem v terénu o běžném týdnu",
+        "Zkontrolujte matematické požadavky na tituly, o kterých uvažujete"
+      ]
+    },
+    "health": {
+      "name": "Zdraví a lékařství",
+      "tagline": "Chcete, aby vaše práce pomohla někomu cítit se lépe.",
+      "summary": "Jste starostlivý, praktický pod tlakem a zajímáte se o to, jak lidé pracují. Líbí se vám myšlenka práce, která viditelně ovlivňuje něčí zdraví nebo pohodu.",
+      "strengths": [
+        "Stálý a starostlivý s lidmi, kteří bojují",
+        "Je dobré sledovat podrobné procesy",
+        "Ochota učit se tvrdý obsah, který se později vyplatí",
+        "Silný smysl pro zodpovědnost za druhé"
+      ],
+      "growth": [
+        "Můžete upřednostnit potřeby jiných lidí před svou vlastní energií",
+        "Některé zdravotní cesty jsou dlouhé a soutěživé – plán na dlouhou hru",
+        "Musíte být v pořádku s krví, tlakem a obtížnými rozhovory"
+      ],
+      "work": "Hlavní obory, na které je třeba se podívat: ošetřovatelství, medicína, veřejné zdraví, farmacie, fyzioterapie, biomedicína. Mezi typické směry patří zdravotní sestra, lékař, lékárník, výzkumník v oblasti zdraví nebo správce zdravotní péče. V každodenní práci se mísí péče o lidi, věda a přísné postupy.",
+      "tips": [
+        "Staňte se dobrovolníkem nebo pracujte na částečný úvazek v prostředí souvisejícím s péčí",
+        "Berte biologii nebo chemii vážně – udržují zdravotní tituly otevřené",
+        "Promluvte si se sestrou, lékárníkem nebo lékařem o nudných částech práce",
+        "Vyhledejte si délku a cenu titulů ve vaší zemi"
+      ]
+    },
+    "business": {
+      "name": "Obchod a finance",
+      "tagline": "Líbí se vám dělat věci dobře – a nechat je růst.",
+      "summary": "Jste zvědaví na peníze, trhy a jak fungují organizace. Rádi děláte rozhodnutí, spojujete lidi a vidíte, jak se plán proměňuje ve skutečné výsledky.",
+      "strengths": [
+        "Dobře rozpoznává příležitosti a zvažuje kompromisy",
+        "Pohodlné převzetí vedení, když skupina potřebuje směr",
+        "Praktické s čísly, penězi a plány",
+        "Dobře vysvětlit myšlenku ostatním lidem"
+      ],
+      "growth": [
+        "Můžete se chytit další příležitosti a ztratit trpělivost s detaily",
+        "Ne každý problém je soutěž – sledujte morálku",
+        "Etika a dlouhodobá důvěra jsou důležitější než rychlé vítězství"
+      ],
+      "work": "Hlavní obory: obchodní administrativa, finance, účetnictví, ekonomika, marketing, mezinárodní obchod. Mezi typické směry patří analytik, účetní, provozní manažer, prodej, konzultant nebo zakladatel. Každodenní práce jsou porady, čísla, rozhodování a povídání s lidmi.",
+      "tips": [
+        "Spusťte projekt s malými penězi: rozpočet, věc na další prodej nebo rozpočet klubu",
+        "Vyzkoušejte kurz tabulkového procesoru a základů účetnictví",
+        "Vstupte do obchodního nebo finančního klubu ve škole nebo na univerzitě",
+        "Rozhovor s někým, kdo provozuje místní firmu, o svém týdnu"
+      ]
+    },
+    "arts": {
+      "name": "Umění a design",
+      "tagline": "Vidíte svět v obrazech, tvarech a zvuku.",
+      "summary": "Jste vizuální, originální a nejšťastnější děláte věci. Všímáte si krásy a designu v každodenním životě a máte rádi práci, kde záleží na vašem vkusu.",
+      "strengths": [
+        "Silné vizuální nebo kreativní oko",
+        "Originální nápady a ochota experimentovat",
+        "Dobrý ve vyjadřování pocitů a zpráv prostřednictvím práce",
+        "Disciplinovaní, když vám na projektu záleží"
+      ],
+      "growth": [
+        "Místo důsledného cvičení můžete čekat na inspiraci",
+        "Kreativní odmítnutí může bodnout – vytvořte si rutinu, abyste mohli pokračovat",
+        "Naučte se dostatečně o rozpočtech a klientech, abyste ochránili svou práci"
+      ],
+      "work": "Hlavní obory: grafický design, architektura, ilustrace, móda, průmyslový design, film nebo animace. Mezi typické směry patří designér, ilustrátor, architekt, animátor nebo kreativní ředitel. Každodenní prací je tvorba, editace, kritika a prezentace nápadů.",
+      "tips": [
+        "Začněte malé portfolio se třemi hotovými kusy",
+        "Vyzkoušejte na týden bezplatný kurz designu nebo kreslení",
+        "Zeptejte se pracujícího designéra, jak se dostali ke své první placené práci",
+        "Zkontrolujte, jaké portfolio nebo vstupní testy váš vybraný kurz potřebuje"
+      ]
+    },
+    "social": {
+      "name": "Vzdělávání a sociální práce",
+      "tagline": "Rád pomáháš lidem růst do sebe.",
+      "summary": "Jste trpělivý, povzbuzující a umíte číst lidi. Energii získáváte z vysvětlování, naslouchání a pomáhání někomu překonat těžké chvíle.",
+      "strengths": [
+        "Dobře vysvětlovat věci srozumitelným a trpělivým jazykem",
+        "Teplý a klidný s lidmi z různých prostředí",
+        "Všimne si, když je někdo vynechán nebo má problémy",
+        "Dobré v budování důvěry v průběhu času"
+      ],
+      "growth": [
+        "Problémy ostatních si můžete vzít s sebou domů",
+        "Musíte chránit svůj vlastní čas a nastavit limity",
+        "Ne každý se chce změnit – naučte se ustoupit"
+      ],
+      "work": "Hlavní oblasti, na které je třeba se podívat: vzdělávání, sociální práce, vzdělávání v raném dětství, poradenství, sociologie nebo psychologie. Mezi typické směry patří učitel, sociální pracovník, poradce, pracovník s mládeží nebo role zaměřené na lidi v HR. Každodenní prací jsou lidé, plánování a složité rozhovory.",
+      "tips": [
+        "Doučujte mladšího studenta nebo dobrovolníka s dětmi po dobu několika týdnů",
+        "Navštivte nebo stínujte třídu nebo komunitní centrum",
+        "Zkontrolujte certifikaci a licenční požadavky pro učitele ve vaší oblasti",
+        "Přečtěte si jeden krátký úvod do psychologie nebo vývoje dítěte"
+      ]
+    },
+    "science": {
+      "name": "Věda a životní prostředí",
+      "tagline": "Chcete pochopit, jak věci skutečně fungují.",
+      "summary": "Ptáte se proč, máte rádi důkazy a jste rádi, že jdete hluboko do tématu. Chcete porozumět přirozenému světu nebo řádně otestovat nápady.",
+      "strengths": [
+        "Silná zvědavost a trpělivost pro detail",
+        "Dobrý v navrhování testů a pečlivém čtení důkazů",
+        "Jsem rád, že trávím čas učením se hlubokého souboru znalostí",
+        "Upřímně řečeno, co data dělají a neukazují"
+      ],
+      "growth": [
+        "Možná dáte přednost výzkumu před chaotickými rozhodnutími v reálném světě",
+        "Dlouhé projekty vyžadují rutiny, abyste se nezastavili",
+        "Vysvětlit svou práci nevědcům je dovednost, kterou stojí za to vybudovat"
+      ],
+      "work": "Hlavní obory: biologie, chemie, fyzika, matematika, environmentální vědy, vědy o Zemi nebo zemědělství. Mezi typické směry patří výzkumník, laboratorní technik, specialista na životní prostředí, datový vědec nebo učitel přírodních věd. Každodenní prací jsou experimenty, analýzy, práce v terénu nebo modelování.",
+      "tips": [
+        "Udělejte si doma malý experiment nebo občansko-vědecký projekt",
+        "Berte matematiku vážně – otevírá většinu vědeckých titulů",
+        "Promluvte si s výzkumníkem nebo pracovníkem laboratoře o jejich dni",
+        "Vyzkoušejte bezplatný online kurz vědy nebo statistiky"
+      ]
+    },
+    "law": {
+      "name": "Právo a veřejná politika",
+      "tagline": "Záleží vám na tom, co je spravedlivé a jak se rozhodují.",
+      "summary": "Máte rádi jasná pravidla, pádné argumenty a přemýšlení o tom, jak by se k sobě lidé měli chovat. Všimnete si, když je něco nefér a chcete pomoci opravit systém.",
+      "strengths": [
+        "Dobře zváží obě strany sporu",
+        "Pozor na znění a detaily",
+        "Ochota ozvat se, když je něco nespravedlivé",
+        "Zajímá mě moc, pravidla a veřejný život"
+      ],
+      "growth": [
+        "Můžete se nechat vtáhnout do debat, na kterých nezáleží",
+        "Ne každou neshodu je třeba vyhrát",
+        "Pomalé instituce prověří vaši trpělivost"
+      ],
+      "work": "Hlavní obory: právo, politologie, veřejná politika, mezinárodní vztahy nebo kriminologie. Typické pokyny zahrnují právníka, analytika, státního úředníka, úředníka pro dodržování předpisů nebo advokáta nevládní organizace. Každodenní práce je čtení, psaní, hádky a vyjednávání.",
+      "tips": [
+        "Sledujte jeden místní soudní případ nebo politickou debatu a napište krátké shrnutí",
+        "Připojte se k debatnímu klubu nebo simulačnímu procesu, pokud ho vaše škola má",
+        "Promluvte si s jedním právníkem nebo pracovníkem veřejného sektoru o nudných částech",
+        "Ověřte si požadavky na zkoušku nebo vstup do právnických titulů tam, kde žijete"
+      ]
+    },
+    "media": {
+      "name": "Média a komunikace",
+      "tagline": "Máte příběh, který chcete vyprávět – a víte, jak oslovit lidi.",
+      "summary": "Jste zvědaví na lidi a zprávy. Baví vás psát, natáčet, zveřejňovat příspěvky nebo mluvit a všímáte si, co nutí publikum věnovat pozornost.",
+      "strengths": [
+        "Dobré v zachycení myšlenky způsobem, který chtějí ostatní sledovat nebo číst",
+        "Pohodlné uvedení své práce před publikum",
+        "Rychle se učit nové platformy a formáty",
+        "Dobré v adaptaci jednoho příběhu pro různé lidi"
+      ],
+      "growth": [
+        "Je tam hodně hluku – na konzistenci záleží víc než na virálnosti",
+        "Můžete si splést pozornost s kvalitou",
+        "Naučte se obchodní stránku, aby vás vaše práce mohla podporovat"
+      ],
+      "work": "Hlavní oblasti, na které je třeba se podívat: žurnalistika, komunikace, reklama nebo public relations, film a média nebo digitální marketing. Mezi typické směry patří novinář, obsahový stratég, PR specialista, copywriter, producent videa nebo manažer sociálních sítí. Každodenní prací je zkoumání, tvorba, publikování a měření toho, jak to dopadne.",
+      "tips": [
+        "Založte si malý kanál, blog nebo podcast a zveřejněte ho třikrát",
+        "Rozhovor se třemi lidmi v oboru, který vás zajímá",
+        "Spusťte malou kampaň pro školní klub nebo věc",
+        "Zkontrolujte, které kurzy zahrnují skutečná portfolia nebo stáže"
+      ]
+    }
+  }
+}

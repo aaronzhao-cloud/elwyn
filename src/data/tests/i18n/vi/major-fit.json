@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Câu đố chuyên ngành đại học",
+  "navTitle": "chuyên ngành đại học",
+  "tagline": "Tìm lĩnh vực học tập phù hợp với suy nghĩ thực sự của bạn",
+  "metaDescription": "Bài kiểm tra chuyên ngành đại học gồm 32 câu hỏi miễn phí dành cho sinh viên. Tìm lĩnh vực nghiên cứu phù hợp với bạn — công nghệ, y tế, kinh doanh, nghệ thuật, giáo dục, khoa học, luật hoặc truyền thông — và mở khóa hướng dẫn chuyên ngành đầy đủ của bạn với giá 9,90 đô la.",
+  "resultLabel": "Lĩnh vực phù hợp nhất của bạn",
+  "resultMeta": "Một trong tám lĩnh vực nghiên cứu",
+  "barsTitle": "Lĩnh vực quan tâm của bạn",
+  "disclaimer": "Báo cáo này là một hướng dẫn tự phản ánh về sở thích nghiên cứu. Nó không phải là một đánh giá học tập hoặc tư vấn tuyển sinh. Hãy sử dụng nó làm điểm khởi đầu và nói chuyện với giáo viên, cố vấn hoặc những người làm việc trong lĩnh vực này trước khi quyết định chọn chuyên ngành.",
+  "locked": [
+    "Lĩnh vực phù hợp nhất của bạn và nó nói lên điều gì về cách bạn thích làm việc",
+    "Những chuyên ngành và khóa học nào phù hợp nhất với lĩnh vực của bạn",
+    "Những định hướng nghề nghiệp hữu ích cho lĩnh vực của bạn (và công việc hàng ngày thực sự như thế nào)",
+    "Cách kiểm tra lĩnh vực này trước khi bạn cam kết lấy bằng",
+    "Một bản PDF rõ ràng mà bạn có thể giữ và thảo luận với phụ huynh hoặc nhân viên tư vấn"
+  ],
+  "intro": [
+    "Việc lựa chọn học gì có thể giống như một bài kiểm tra mà bạn không được phép trượt. Bài kiểm tra chuyên ngành đại học gồm 32 câu hỏi này xem xét tám lĩnh vực nghiên cứu rộng - công nghệ và kỹ thuật, y tế và y học, kinh doanh và tài chính, nghệ thuật và thiết kế, giáo dục và công tác xã hội, khoa học và môi trường, luật và chính sách công, truyền thông và truyền thông.",
+    "Xem miễn phí lĩnh vực phù hợp nhất của bạn. Mở khóa hướng dẫn chuyên ngành đầy đủ với giá 9,90 đô la để xem các chuyên ngành và khóa học phù hợp, mặt khác, định hướng nghề nghiệp và cách kiểm tra lĩnh vực này trước khi bạn cam kết."
+  ],
+  "highlights": [
+    "Công nghệ & Kỹ thuật - xây dựng, sửa chữa, mã hóa và hệ thống",
+    "Sức khỏe & Y học - giúp mọi người có được và sống khỏe mạnh",
+    "Kinh doanh & Tài chính - tiền bạc, thị trường, đội ngũ và ý tưởng",
+    "Nghệ thuật & Thiết kế - tạo ra những thứ mọi người có thể nhìn, nghe và cảm nhận",
+    "Giáo dục & Công tác xã hội - giảng dạy, huấn luyện và hỗ trợ mọi người",
+    "Khoa học & Môi trường - nghiên cứu, thí nghiệm và thế giới tự nhiên",
+    "Luật, Chính trị & Chính sách công - các quy tắc, sự công bằng và các quyết định công",
+    "Truyền thông & Truyền thông — câu chuyện, thông điệp và khán giả"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là bài kiểm tra nghề nghiệp không?",
+      "a": "Có liên quan nhưng bài kiểm tra này nhằm vào việc sinh viên chọn ngành học. Nó thu hẹp các lĩnh vực nghiên cứu phù hợp với sở thích của bạn, sau đó kết nối chúng với các chuyên ngành và nghề nghiệp khả thi."
+    },
+    {
+      "q": "Bài kiểm tra chuyên ngành miễn phí có độ chính xác như thế nào?",
+      "a": "Nó là một công cụ phản ánh, không phải là một sự đảm bảo. Nó cho thấy sở thích và mô hình mạnh mẽ nhất của bạn. Sử dụng kết quả làm điểm khởi đầu, sau đó xác minh bằng cách thử một dự án nhỏ hoặc nói chuyện với những người nghiên cứu lĩnh vực đó."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: trường phù hợp nhất của bạn và tám thanh điểm. Được trả phí ($9,90, một lần): hướng dẫn chuyên ngành đầy đủ với các chuyên ngành phù hợp, định hướng nghề nghiệp và cách kiểm tra lĩnh vực này trước khi bạn nộp đơn."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    },
+    {
+      "q": "Kết quả có hoạt động bên ngoài Hoa Kỳ không?",
+      "a": "Đúng. Các lĩnh vực và chuyên ngành rất rộng và bạn có thể đưa ra các đề xuất theo các cấp độ và lộ trình đầu vào có sẵn ở nơi bạn sống."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Công nghệ & Kỹ thuật"
+    },
+    {
+      "key": "health",
+      "name": "Sức khỏe & Y học"
+    },
+    {
+      "key": "business",
+      "name": "Kinh doanh & Tài chính"
+    },
+    {
+      "key": "arts",
+      "name": "Nghệ thuật & Thiết kế"
+    },
+    {
+      "key": "social",
+      "name": "Giáo dục & Công tác xã hội"
+    },
+    {
+      "key": "science",
+      "name": "Khoa học & Môi trường"
+    },
+    {
+      "key": "law",
+      "name": "Luật & Chính sách công"
+    },
+    {
+      "key": "media",
+      "name": "Truyền thông & Truyền thông"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Tôi thích tìm hiểu cách thức hoạt động của phần mềm, ứng dụng hoặc máy móc."
+    },
+    {
+      "id": "tc2",
+      "text": "Tôi thích giải quyết vấn đề từng bước một cho đến khi giải quyết được vấn đề."
+    },
+    {
+      "id": "tc3",
+      "text": "Tôi thích xây dựng một ứng dụng, trang web hoặc robot đơn giản."
+    },
+    {
+      "id": "tc4",
+      "text": "Tôi cảm thấy thoải mái khi dành thời gian với những con số, logic và hệ thống kỹ thuật."
+    },
+    {
+      "id": "he1",
+      "text": "Tôi quan tâm sâu sắc đến việc giúp mọi người cảm thấy tốt hơn về thể chất hoặc tinh thần."
+    },
+    {
+      "id": "he2",
+      "text": "Tôi quan tâm đến cách hoạt động của cơ thể con người và bệnh tật."
+    },
+    {
+      "id": "he3",
+      "text": "Tôi sẽ bình tĩnh giúp đỡ người bị bệnh hoặc bị thương."
+    },
+    {
+      "id": "he4",
+      "text": "Đối với tôi, một công việc ở phòng khám, bệnh viện hoặc phòng thí nghiệm y tế nghe có vẻ có ý nghĩa."
+    },
+    {
+      "id": "bu1",
+      "text": "Tôi thích tìm ra những cách để tiết kiệm tiền, kiếm tiền hoặc điều hành điều gì đó tốt hơn."
+    },
+    {
+      "id": "bu2",
+      "text": "Tôi thích lãnh đạo một nhóm hoặc đưa ra một ý tưởng."
+    },
+    {
+      "id": "bu3",
+      "text": "Tôi tò mò về cách thức hoạt động của các công ty, thị trường và tiền bạc."
+    },
+    {
+      "id": "bu4",
+      "text": "Tôi thích điều hành doanh nghiệp nhỏ của riêng mình hoặc một dự án có ngân sách."
+    },
+    {
+      "id": "ar1",
+      "text": "Tôi thích làm ra những thứ có hình dáng, âm thanh hoặc cảm giác đẹp đẽ."
+    },
+    {
+      "id": "ar2",
+      "text": "Tôi chú ý đến thiết kế, màu sắc và phong cách trong những vật dụng hàng ngày."
+    },
+    {
+      "id": "ar3",
+      "text": "Tôi thích vẽ, chỉnh sửa, thiết kế hoặc sáng tạo như một cách để thể hiện ý tưởng."
+    },
+    {
+      "id": "ar4",
+      "text": "Tôi muốn xây dựng một danh mục các tác phẩm sáng tạo."
+    },
+    {
+      "id": "so1",
+      "text": "Tôi thích giải thích mọi thứ cho đến khi cuối cùng có ai đó hiểu được chúng."
+    },
+    {
+      "id": "so2",
+      "text": "Tôi thích giúp mọi người giải quyết các vấn đề và kế hoạch của họ."
+    },
+    {
+      "id": "so3",
+      "text": "Tôi có thể thấy mình đang giảng dạy, huấn luyện hoặc hỗ trợ trẻ em hoặc người lớn."
+    },
+    {
+      "id": "so4",
+      "text": "Lắng nghe mọi người và khiến họ cảm thấy được hòa nhập mang lại cho tôi năng lượng."
+    },
+    {
+      "id": "sc1",
+      "text": "Tôi muốn hiểu tự nhiên, vật chất hay vũ trụ thực sự hoạt động như thế nào."
+    },
+    {
+      "id": "sc2",
+      "text": "Tôi thích làm thí nghiệm hoặc nghiên cứu để kiểm tra một ý tưởng."
+    },
+    {
+      "id": "sc3",
+      "text": "Tôi thích những chủ đề mà bạn hỏi tại sao và tìm kiếm bằng chứng."
+    },
+    {
+      "id": "sc4",
+      "text": "Một công việc làm việc trong phòng thí nghiệm, ngoài hiện trường hoặc nghiên cứu nghe có vẻ thú vị."
+    },
+    {
+      "id": "la1",
+      "text": "Tôi thích tranh luận một quan điểm một cách cẩn thận và nhìn vào cả hai phía."
+    },
+    {
+      "id": "la2",
+      "text": "Tôi nhận thấy khi có điều gì đó không công bằng và muốn sửa lại quy tắc đằng sau nó."
+    },
+    {
+      "id": "la3",
+      "text": "Tôi thích đọc về luật pháp, chính trị hoặc cách các quyết định công được đưa ra."
+    },
+    {
+      "id": "la4",
+      "text": "Tôi có thể tưởng tượng việc lên tiếng thay mặt người khác trong một cuộc tranh luận hoặc bối cảnh chính thức."
+    },
+    {
+      "id": "me1",
+      "text": "Tôi thích kể những câu chuyện mà mọi người muốn xem hoặc đọc."
+    },
+    {
+      "id": "me2",
+      "text": "Tôi thích tạo bài đăng, video, podcast hoặc bài viết cho khán giả."
+    },
+    {
+      "id": "me3",
+      "text": "Tôi nhận thấy điều gì khiến mọi người nhấp vào và quan tâm đến tin nhắn."
+    },
+    {
+      "id": "me4",
+      "text": "Tôi thích viết lách, quay phim hoặc thực hiện một chiến dịch cho một thương hiệu hoặc một mục đích nào đó."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Công nghệ & Kỹ thuật",
+      "tagline": "Bạn thích xây dựng những thứ có thể hoạt động được.",
+      "summary": "Bạn bị thu hút bởi hệ thống, tính logic và khả năng vận hành mọi thứ. Bạn thích những vấn đề có câu trả lời rõ ràng và bạn thích thử nghiệm cho đến khi điều gì đó cuối cùng thành công.",
+      "strengths": [
+        "Giải quyết vấn đề logic và kiên trì khi có sự cố xảy ra",
+        "Thoải mái học tập các công cụ và hệ thống kỹ thuật",
+        "Giỏi biến ý tưởng thành thứ gì đó có hiệu quả",
+        "Tò mò về cách mọi thứ được xây dựng bên dưới"
+      ],
+      "growth": [
+        "Bạn có thể lao vào xây dựng trước khi kiểm tra xem mọi người thực sự cần gì",
+        "Bạn có thể mất kiên nhẫn với những vấn đề cảm xúc, không có hồi kết",
+        "Giao tiếp và làm việc nhóm cũng quan trọng như mã hoặc máy móc"
+      ],
+      "work": "Các chuyên ngành cần theo học: khoa học máy tính, kỹ thuật phần mềm, khoa học dữ liệu, hệ thống thông tin, kỹ thuật điện hoặc cơ khí. Các hướng điển hình bao gồm nhà phát triển phần mềm, nhà phân tích dữ liệu, kỹ sư, người xây dựng sản phẩm và hỗ trợ kỹ thuật. Công việc hàng ngày tập trung rất nhiều vào việc giải quyết vấn đề, thử nghiệm và cải tiến.",
+      "tips": [
+        "Xây dựng một dự án nhỏ trong tháng này — một trang web, tập lệnh hoặc sửa chữa đơn giản",
+        "Hãy thử một khóa học giới thiệu về lập trình, kỹ thuật hoặc dữ liệu trước khi cam kết",
+        "Nói chuyện với một sinh viên hoặc công nhân tại hiện trường về một tuần bình thường",
+        "Kiểm tra các yêu cầu toán học cho bằng cấp bạn đang xem xét"
+      ]
+    },
+    "health": {
+      "name": "Sức khỏe & Y học",
+      "tagline": "Bạn muốn công việc của mình giúp ai đó cảm thấy tốt hơn.",
+      "summary": "Bạn là người quan tâm, thực tế dưới áp lực và quan tâm đến cách mọi người làm việc. Bạn thích ý tưởng về công việc có thể tạo ra sự khác biệt rõ ràng đối với sức khỏe hoặc hạnh phúc của ai đó.",
+      "strengths": [
+        "Vững vàng và quan tâm đến những người đang gặp khó khăn",
+        "Tốt trong việc theo dõi các quy trình chi tiết",
+        "Sẵn sàng học những nội dung khó để mang lại kết quả sau này",
+        "Có tinh thần trách nhiệm cao với người khác"
+      ],
+      "growth": [
+        "Bạn có thể đặt nhu cầu của người khác lên trên năng lượng của chính mình",
+        "Một số con đường sức khỏe rất dài và có tính cạnh tranh — hãy lên kế hoạch cho cuộc chơi lâu dài",
+        "Bạn cần phải ổn với máu, áp lực và những cuộc trò chuyện khó khăn"
+      ],
+      "work": "Các chuyên ngành cần theo học: điều dưỡng, y học, y tế công cộng, dược, vật lý trị liệu, khoa học y sinh. Các hướng dẫn điển hình bao gồm y tá, bác sĩ lâm sàng, dược sĩ, nhà nghiên cứu sức khỏe hoặc quản trị viên chăm sóc sức khỏe. Công việc hàng ngày kết hợp giữa việc chăm sóc con người, khoa học và các quy trình nghiêm ngặt.",
+      "tips": [
+        "Tình nguyện hoặc làm việc bán thời gian trong môi trường liên quan đến chăm sóc",
+        "Hãy coi trọng sinh học hoặc hóa học - chúng luôn mở rộng mức độ sức khỏe",
+        "Nói chuyện với y tá, dược sĩ hoặc bác sĩ về những phần nhàm chán của công việc",
+        "Tra cứu độ dài và chi phí của các bằng cấp ở nước bạn"
+      ]
+    },
+    "business": {
+      "name": "Kinh doanh & Tài chính",
+      "tagline": "Bạn thích làm cho mọi thứ hoạt động tốt - và làm cho chúng phát triển.",
+      "summary": "Bạn tò mò về tiền bạc, thị trường và cách thức hoạt động của các tổ chức. Bạn thích đưa ra quyết định, tập hợp mọi người và thấy kế hoạch biến thành kết quả thực sự.",
+      "strengths": [
+        "Giỏi phát hiện các cơ hội và cân nhắc sự đánh đổi",
+        "Thoải mái dẫn đầu khi một nhóm cần sự hướng dẫn",
+        "Thực tế với những con số, tiền bạc và kế hoạch",
+        "Giỏi giải thích ý tưởng cho người khác"
+      ],
+      "growth": [
+        "Bạn có thể theo đuổi cơ hội tiếp theo và mất kiên nhẫn với chi tiết",
+        "Không phải mọi vấn đề đều là sự cạnh tranh — hãy xem tinh thần",
+        "Đạo đức và niềm tin lâu dài quan trọng hơn một chiến thắng chóng vánh"
+      ],
+      "work": "Các chuyên ngành cần theo học: quản trị kinh doanh, tài chính, kế toán, kinh tế, tiếp thị, kinh doanh quốc tế. Các hướng điển hình bao gồm nhà phân tích, kế toán, quản lý hoạt động, bán hàng, tư vấn hoặc người sáng lập. Công việc hàng ngày là họp, đánh số, quyết định và nói chuyện với mọi người.",
+      "tips": [
+        "Thực hiện một dự án kiếm tiền nhỏ: ngân sách, một khoản bán lại hoặc ngân sách câu lạc bộ",
+        "Hãy thử khóa học cơ bản về bảng tính và kế toán",
+        "Tham gia câu lạc bộ kinh doanh hoặc tài chính ở trường hoặc trường đại học",
+        "Phỏng vấn người điều hành một doanh nghiệp địa phương về tuần của họ"
+      ]
+    },
+    "arts": {
+      "name": "Nghệ thuật & Thiết kế",
+      "tagline": "Bạn nhìn thế giới bằng hình ảnh, hình dạng và âm thanh.",
+      "summary": "Bạn là người trực quan, độc đáo và hạnh phúc nhất khi làm mọi việc. Bạn chú ý đến vẻ đẹp và thiết kế trong cuộc sống hàng ngày, đồng thời bạn thích công việc mà sở thích của bạn quan trọng.",
+      "strengths": [
+        "Con mắt trực quan hoặc sáng tạo mạnh mẽ",
+        "Ý tưởng ban đầu và sẵn sàng thử nghiệm",
+        "Giỏi thể hiện cảm xúc, thông điệp qua công việc",
+        "Kỷ luật khi bạn quan tâm đến một dự án"
+      ],
+      "growth": [
+        "Bạn có thể chờ đợi cảm hứng thay vì luyện tập kiên trì",
+        "Sự từ chối sáng tạo có thể gây nhức nhối – hãy xây dựng thói quen để tiếp tục",
+        "Tìm hiểu đầy đủ về ngân sách và khách hàng để bảo vệ công việc của bạn"
+      ],
+      "work": "Các chuyên ngành cần theo đuổi: thiết kế đồ họa, kiến trúc, minh họa, thời trang, thiết kế công nghiệp, phim ảnh hoặc hoạt hình. Các hướng điển hình bao gồm nhà thiết kế, họa sĩ minh họa, kiến ​​trúc sư, họa sĩ hoạt hình hoặc giám đốc sáng tạo. Công việc hàng ngày là đưa ra, biên tập, phê bình và trình bày ý tưởng.",
+      "tips": [
+        "Bắt đầu một danh mục đầu tư nhỏ với ba phần đã hoàn thành",
+        "Hãy thử một khóa học thiết kế hoặc vẽ miễn phí trong một tuần",
+        "Hỏi một nhà thiết kế đang làm việc xem họ có được công việc được trả lương đầu tiên như thế nào",
+        "Kiểm tra danh mục đầu tư hoặc bài kiểm tra đầu vào mà khóa học bạn chọn cần"
+      ]
+    },
+    "social": {
+      "name": "Giáo dục & Công tác xã hội",
+      "tagline": "Bạn thích giúp đỡ mọi người phát triển bản thân.",
+      "summary": "Bạn là người kiên nhẫn, khích lệ và giỏi đọc vị mọi người. Bạn có được năng lượng từ việc giải thích, lắng nghe và giúp đỡ ai đó vượt qua thời điểm khó khăn.",
+      "strengths": [
+        "Giỏi giải thích mọi thứ bằng ngôn ngữ đơn giản và kiên nhẫn",
+        "Ấm áp và bình tĩnh với những người có hoàn cảnh khác nhau",
+        "Thông báo khi ai đó bị bỏ rơi hoặc gặp khó khăn",
+        "Tốt trong việc xây dựng niềm tin theo thời gian"
+      ],
+      "growth": [
+        "Bạn có thể mang vấn đề của người khác về nhà",
+        "Bạn cần bảo vệ thời gian của chính mình và đặt ra giới hạn",
+        "Không phải ai cũng muốn thay đổi - hãy học cách lùi lại"
+      ],
+      "work": "Các chuyên ngành cần xem xét: giáo dục, công tác xã hội, giáo dục mầm non, tư vấn, xã hội học hoặc tâm lý học. Các hướng điển hình bao gồm giáo viên, nhân viên xã hội, cố vấn, nhân viên thanh niên hoặc các vai trò tập trung vào con người trong bộ phận nhân sự. Công việc hàng ngày là con người, lập kế hoạch và những cuộc trò chuyện khó khăn.",
+      "tips": [
+        "Dạy kèm cho một học sinh nhỏ tuổi hơn hoặc tình nguyện chăm sóc trẻ em trong vài tuần",
+        "Thăm hoặc theo dõi một lớp học hoặc trung tâm cộng đồng",
+        "Kiểm tra các yêu cầu về chứng nhận và cấp phép dành cho giáo viên trong khu vực của bạn",
+        "Đọc một đoạn giới thiệu ngắn về tâm lý học hoặc sự phát triển của trẻ"
+      ]
+    },
+    "science": {
+      "name": "Khoa học & Môi trường",
+      "tagline": "Bạn muốn hiểu mọi thứ thực sự hoạt động như thế nào.",
+      "summary": "Bạn hỏi tại sao, bạn thích bằng chứng và bạn vui vẻ đi sâu vào một chủ đề. Bạn muốn hiểu thế giới tự nhiên hoặc thử nghiệm các ý tưởng một cách đúng đắn.",
+      "strengths": [
+        "Sự tò mò mạnh mẽ và kiên nhẫn để biết chi tiết",
+        "Giỏi thiết kế bài kiểm tra và đọc bằng chứng cẩn thận",
+        "Hạnh phúc khi dành thời gian học hỏi một khối kiến thức sâu sắc",
+        "Trung thực về những gì dữ liệu thể hiện và không hiển thị"
+      ],
+      "growth": [
+        "Bạn có thể thích nghiên cứu hơn là các quyết định lộn xộn trong thế giới thực",
+        "Các dự án dài cần có thói quen để bạn không bị đình trệ",
+        "Giải thích công việc của bạn cho những người không phải là nhà khoa học là một kỹ năng đáng được xây dựng"
+      ],
+      "work": "Các chuyên ngành cần theo học: sinh học, hóa học, vật lý, toán học, khoa học môi trường, khoa học trái đất hoặc nông nghiệp. Các hướng điển hình bao gồm nhà nghiên cứu, kỹ thuật viên phòng thí nghiệm, chuyên gia môi trường, nhà khoa học dữ liệu hoặc giáo viên khoa học. Công việc hàng ngày là thí nghiệm, phân tích, thực địa hoặc làm mô hình.",
+      "tips": [
+        "Thực hiện một thí nghiệm nhỏ hoặc dự án khoa học công dân ở nhà",
+        "Học toán một cách nghiêm túc - nó mở ra hầu hết các bằng cấp khoa học",
+        "Nói chuyện với một nhà nghiên cứu hoặc nhân viên phòng thí nghiệm về ngày của họ",
+        "Hãy thử một khóa học thống kê hoặc khoa học trực tuyến miễn phí"
+      ]
+    },
+    "law": {
+      "name": "Luật & Chính sách công",
+      "tagline": "Bạn quan tâm đến điều gì là công bằng và cách đưa ra quyết định.",
+      "summary": "Bạn thích những quy tắc rõ ràng, những lập luận mạnh mẽ và suy nghĩ về cách mọi người nên đối xử với nhau. Bạn nhận thấy có điều gì đó không công bằng và bạn muốn giúp sửa chữa hệ thống.",
+      "strengths": [
+        "Giỏi cân nhắc cả hai mặt của một cuộc tranh luận",
+        "Cẩn thận với từ ngữ và chi tiết",
+        "Sẵn sàng lên tiếng khi có điều gì đó không công bằng",
+        "Tò mò về quyền lực, luật lệ và đời sống công cộng"
+      ],
+      "growth": [
+        "Bạn có thể bị lôi kéo vào những cuộc tranh luận không quan trọng",
+        "Không phải mọi bất đồng đều cần phải thắng",
+        "Thể chế chậm chạp sẽ thử thách sự kiên nhẫn của bạn"
+      ],
+      "work": "Các chuyên ngành cần theo học: luật, khoa học chính trị, chính sách công, quan hệ quốc tế hoặc tội phạm học. Những hướng dẫn điển hình bao gồm luật sư, nhà phân tích chính sách, công chức, nhân viên tuân thủ hoặc người bào chữa cho một tổ chức phi chính phủ. Công việc hàng ngày là đọc, viết, tranh luận và đàm phán.",
+      "tips": [
+        "Theo dõi một vụ kiện tại tòa án địa phương hoặc cuộc tranh luận về chính sách và viết một bản tóm tắt ngắn",
+        "Tham gia câu lạc bộ tranh luận hoặc phiên tòa giả định nếu trường của bạn có câu lạc bộ này",
+        "Nói chuyện với một luật sư hoặc nhân viên khu vực công về những phần nhàm chán",
+        "Kiểm tra các yêu cầu về kỳ thi hoặc đầu vào để lấy bằng luật tại nơi bạn sinh sống"
+      ]
+    },
+    "media": {
+      "name": "Truyền thông & Truyền thông",
+      "tagline": "Bạn có một câu chuyện để kể — và bạn biết cách tiếp cận mọi người.",
+      "summary": "Bạn tò mò về mọi người và tin nhắn. Bạn thích viết lách, quay phim, đăng bài hoặc diễn thuyết và bạn nhận thấy điều gì khiến khán giả chú ý.",
+      "strengths": [
+        "Giỏi nắm bắt ý tưởng theo cách người khác muốn xem hoặc đọc",
+        "Thoải mái trình bày tác phẩm của bạn trước khán giả",
+        "Nhanh chóng tìm hiểu các nền tảng và định dạng mới",
+        "Giỏi chuyển thể một câu chuyện cho những người khác nhau"
+      ],
+      "growth": [
+        "Có rất nhiều tiếng ồn - tính nhất quán quan trọng hơn tính lan truyền",
+        "Bạn có thể nhầm lẫn sự chú ý với chất lượng",
+        "Tìm hiểu khía cạnh kinh doanh để công việc của bạn có thể hỗ trợ bạn"
+      ],
+      "work": "Các chuyên ngành cần theo học: báo chí, truyền thông, quảng cáo hoặc quan hệ công chúng, phim ảnh và truyền thông, hoặc tiếp thị kỹ thuật số. Những hướng đi điển hình bao gồm nhà báo, nhà chiến lược nội dung, chuyên gia PR, người viết quảng cáo, nhà sản xuất video hoặc người quản lý phương tiện truyền thông xã hội. Công việc hàng ngày là nghiên cứu, sáng tạo, xuất bản và đo lường cách nó tiếp cận.",
+      "tips": [
+        "Bắt đầu một kênh, blog hoặc podcast nhỏ và đăng ba lần",
+        "Phỏng vấn ba người trong lĩnh vực bạn thấy thú vị",
+        "Chạy một chiến dịch nhỏ cho một câu lạc bộ hoặc hoạt động của trường",
+        "Kiểm tra những khóa học nào bao gồm danh mục đầu tư thực tế hoặc thực tập"
+      ]
+    }
+  }
+}

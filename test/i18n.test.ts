@@ -116,7 +116,7 @@ test('messages: every locale has a complete dictionary with translated UI string
   }
 });
 
-test('tests: every locale has an override for all 9 tests with the same shape', () => {
+test('tests: every locale has an override for every test with the same shape', () => {
   for (const lang of LOCALES) {
     let translatedTitles = 0;
     for (const t of TESTS) {

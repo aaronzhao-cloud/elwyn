@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "College Major Quiz",
+  "navTitle": "College Major",
+  "tagline": "Hitta det studieområde som passar hur du faktiskt tänker",
+  "metaDescription": "Gratis 32-frågor college stora frågesport för studenter. Hitta det studieområde som passar dig – teknik, hälsa, affärer, konst, utbildning, vetenskap, juridik eller media – och lås upp hela din stora guide för $9,90.",
+  "resultLabel": "Ditt fält som passar bäst",
+  "resultMeta": "Ett av åtta studieområden",
+  "barsTitle": "Dina fältintressen",
+  "disclaimer": "Denna rapport är en självreflektionsguide för studieintressen. Det är inte en akademisk bedömning eller antagningsråd. Använd det som utgångspunkt och prata med en lärare, kurator eller personer som arbetar inom fältet innan du bestämmer dig för ett huvudämne.",
+  "locked": [
+    "Ditt område som passar bäst och vad det säger om hur du gillar att arbeta",
+    "Vilka huvudämnen och kurser passar ditt område bäst",
+    "Användbara karriäranvisningar för ditt område (och hur det dagliga arbetet verkligen är)",
+    "Hur man testar det här fältet innan du förbinder dig till en examen",
+    "En ren PDF som du kan behålla och diskutera med en förälder eller kurator"
+  ],
+  "intro": [
+    "Att välja vad man ska studera kan kännas som ett prov man inte får misslyckas med. Detta stora frågesport med 32 frågor tittar på åtta breda studieområden - teknik och ingenjörsvetenskap, hälsa och medicin, affärer och finans, konst och design, utbildning och socialt arbete, vetenskap och miljö, juridik och offentlig politik samt media och kommunikation.",
+    "Se ditt fält som passar bäst. Lås upp hela huvudguiden för 9,90 USD för att se vilka huvudämnen och kurser som passar, karriäranvisningarna på andra sidan och hur du testar fältet innan du bestämmer dig."
+  ],
+  "highlights": [
+    "Teknik & Engineering — bygga, fixa, koda och system",
+    "Hälsa och medicin — hjälpa människor att må och må bra",
+    "Business & Finance — pengar, marknader, team och idéer",
+    "Konst och design — att göra saker som människor kan se, höra och känna",
+    "Utbildning & socialt arbete — lära ut, coacha och stödja människor",
+    "Vetenskap och miljö — forskning, experiment och den naturliga världen",
+    "Juridik, politik och offentlig politik — regler, rättvisa och offentliga beslut",
+    "Media & kommunikation — berättelser, budskap och publik"
+  ],
+  "faq": [
+    {
+      "q": "Är detta samma sak som ett karriärtest?",
+      "a": "Det är relaterat, men det här frågesporten vänder sig till studenter som väljer studieområde. Det begränsar de studieområden som passar dina intressen och kopplar dem sedan till huvudämnen och möjliga karriärer."
+    },
+    {
+      "q": "Hur exakt är ett gratis stort frågesport?",
+      "a": "Det är ett reflektionsverktyg, inte en garanti. Det visar dina starkaste intressen och mönster. Använd resultatet som utgångspunkt och verifiera sedan genom att prova ett litet projekt eller prata med personer som studerar det området."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: ditt fält som passar bäst och de åtta poängstaplarna. Betald ($9,90, en gång): hela huvudguiden med matchande majors, karriäranvisningar och sätt att testa fältet innan du ansöker."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    },
+    {
+      "q": "Fungerar resultaten utanför USA?",
+      "a": "Ja. Fälten och huvudämnena är breda och du kan kartlägga förslagen till de grader och infartsvägar som finns där du bor."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Teknik & Engineering"
+    },
+    {
+      "key": "health",
+      "name": "Hälsa & Medicin"
+    },
+    {
+      "key": "business",
+      "name": "Affärer & Finans"
+    },
+    {
+      "key": "arts",
+      "name": "Konst & Design"
+    },
+    {
+      "key": "social",
+      "name": "Utbildning & Socialt arbete"
+    },
+    {
+      "key": "science",
+      "name": "Vetenskap & Miljö"
+    },
+    {
+      "key": "law",
+      "name": "Lag och offentlig politik"
+    },
+    {
+      "key": "media",
+      "name": "Media & Kommunikation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Jag tycker om att ta reda på hur mjukvara, appar eller maskiner fungerar."
+    },
+    {
+      "id": "tc2",
+      "text": "Jag gillar att lösa problem steg för steg tills något äntligen fungerar."
+    },
+    {
+      "id": "tc3",
+      "text": "Jag skulle älska att bygga en enkel app, webbplats eller robot."
+    },
+    {
+      "id": "tc4",
+      "text": "Jag är bekväm med att spendera tid med siffror, logik och tekniska system."
+    },
+    {
+      "id": "he1",
+      "text": "Jag bryr mig djupt om att hjälpa människor att må bättre i kropp eller själ."
+    },
+    {
+      "id": "he2",
+      "text": "Jag är intresserad av hur människokroppen och sjukdomar fungerar."
+    },
+    {
+      "id": "he3",
+      "text": "Jag skulle vara lugn och hjälpa någon som är sjuk eller skadad."
+    },
+    {
+      "id": "he4",
+      "text": "Ett jobb på en klinik, sjukhus eller hälsolabb låter meningsfullt för mig."
+    },
+    {
+      "id": "bu1",
+      "text": "Jag gillar att hitta sätt att spara pengar, tjäna pengar eller driva något bättre."
+    },
+    {
+      "id": "bu2",
+      "text": "Jag tycker om att leda ett team eller pitcha en idé."
+    },
+    {
+      "id": "bu3",
+      "text": "Jag är nyfiken på hur företag, marknader och pengar fungerar."
+    },
+    {
+      "id": "bu4",
+      "text": "Jag skulle trivas med att driva ett eget litet företag eller ett projekt med en budget."
+    },
+    {
+      "id": "ar1",
+      "text": "Jag gillar att göra saker som ser ut, låter eller känns vackra."
+    },
+    {
+      "id": "ar2",
+      "text": "Jag lägger märke till design, färg och stil i vardagliga saker."
+    },
+    {
+      "id": "ar3",
+      "text": "Jag tycker om att rita, redigera, designa eller skapa som ett sätt att uttrycka en idé."
+    },
+    {
+      "id": "ar4",
+      "text": "Jag skulle vilja bygga en portfölj av kreativt arbete."
+    },
+    {
+      "id": "so1",
+      "text": "Jag tycker om att förklara saker tills någon äntligen förstår dem."
+    },
+    {
+      "id": "so2",
+      "text": "Jag gillar att hjälpa människor att reda ut sina problem och planer."
+    },
+    {
+      "id": "so3",
+      "text": "Jag kunde se mig själv undervisa, coacha eller stödja barn eller vuxna."
+    },
+    {
+      "id": "so4",
+      "text": "Att lyssna på människor och få dem att känna sig inkluderade ger mig energi."
+    },
+    {
+      "id": "sc1",
+      "text": "Jag vill förstå hur naturen, materien eller universum faktiskt fungerar."
+    },
+    {
+      "id": "sc2",
+      "text": "Jag tycker om att göra experiment eller forskning för att testa en idé."
+    },
+    {
+      "id": "sc3",
+      "text": "Jag gillar ämnen där man frågar varför och letar efter bevis."
+    },
+    {
+      "id": "sc4",
+      "text": "Ett jobb som arbetar i ett labb, på fältet eller med forskning låter spännande."
+    },
+    {
+      "id": "la1",
+      "text": "Jag gillar att argumentera en sak noggrant och titta på båda sidor."
+    },
+    {
+      "id": "la2",
+      "text": "Jag märker när något är orättvist och vill fixa regeln bakom det."
+    },
+    {
+      "id": "la3",
+      "text": "Jag tycker om att läsa om lagar, politik eller hur offentliga beslut fattas."
+    },
+    {
+      "id": "la4",
+      "text": "Jag skulle kunna tänka mig att tala för andra i en debatt eller officiell miljö."
+    },
+    {
+      "id": "me1",
+      "text": "Jag tycker om att berätta historier som folk vill se eller läsa."
+    },
+    {
+      "id": "me2",
+      "text": "Jag gillar att skapa inlägg, videor, poddar eller artiklar för en publik."
+    },
+    {
+      "id": "me3",
+      "text": "Jag märker vad som får folk att klicka och bry sig om ett meddelande."
+    },
+    {
+      "id": "me4",
+      "text": "Jag skulle älska att skriva, filma eller driva en kampanj för ett varumärke eller en sak."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Teknik & Engineering",
+      "tagline": "Du gillar att bygga saker som fungerar.",
+      "summary": "Du dras till system, logik och att få saker att fungera. Du gillar problem med ett tydligt svar och tycker om att experimentera tills något äntligen fungerar.",
+      "strengths": [
+        "Logisk problemlösning och uthållighet när något misslyckas",
+        "Bekvämt att lära sig tekniska verktyg och system",
+        "Bra på att omvandla en idé till något som fungerar",
+        "Nyfiken på hur saker är byggda under"
+      ],
+      "growth": [
+        "Du kan rusa in i byggnaden innan du kontrollerar vad folk faktiskt behöver",
+        "Du kan bli otålig med öppna, känslomässiga problem",
+        "Kommunikation och lagarbete betyder lika mycket som kod eller maskiner"
+      ],
+      "work": "Majors att titta på: datavetenskap, programvaruteknik, datavetenskap, informationssystem, el- eller maskinteknik. Typiska riktningar inkluderar mjukvaruutvecklare, dataanalytiker, ingenjör, produktbyggare och teknisk support. Det dagliga arbetet är mycket fokuserad problemlösning, testning och förbättring.",
+      "tips": [
+        "Bygg ett litet projekt den här månaden – en enkel sajt, manus eller reparation",
+        "Prova en introprogrammering, ingenjörs- eller datakurs innan du bestämmer dig",
+        "Prata med en student eller arbetare på fältet om en vanlig vecka",
+        "Kontrollera mattekraven för de examina du funderar på"
+      ]
+    },
+    "health": {
+      "name": "Hälsa & Medicin",
+      "tagline": "Du vill att ditt arbete ska hjälpa någon att må bättre.",
+      "summary": "Du är omtänksam, praktisk under press och intresserad av hur människor fungerar. Du gillar tanken på arbete som gör en synlig skillnad för någons hälsa eller välbefinnande.",
+      "strengths": [
+        "Stadig och omtänksam med människor som har det kämpigt",
+        "Bra på att följa detaljerade processer",
+        "Villig att lära sig hårt innehåll som lönar sig senare",
+        "Stark ansvarskänsla för andra"
+      ],
+      "growth": [
+        "Du kanske sätter andra människors behov före din egen energi",
+        "Vissa hälsovägar är långa och konkurrenskraftiga - planera för det långa spelet",
+        "Du måste ha det bra med blod, tryck och svåra samtal"
+      ],
+      "work": "Huvudämnen att titta på: omvårdnad, medicin, folkhälsa, apotek, sjukgymnastik, biomedicinsk vetenskap. Typiska riktningar inkluderar sjuksköterska, kliniker, farmaceut, hälsoforskare eller vårdadministratör. Det dagliga arbetet blandar vård mot människor, vetenskap och strikta rutiner.",
+      "tips": [
+        "Volontär eller arbeta deltid i en vårdrelaterad miljö",
+        "Ta biologi eller kemi på allvar - de håller hälsograder öppna",
+        "Prata med en sjuksköterska, farmaceut eller läkare om de tråkiga delarna av jobbet",
+        "Slå upp längden och kostnaden för graderna i ditt land"
+      ]
+    },
+    "business": {
+      "name": "Affärer & Finans",
+      "tagline": "Du gillar att få saker att fungera - och få dem att växa.",
+      "summary": "Du är nyfiken på pengar, marknader och hur organisationer fungerar. Du gillar att fatta beslut, samla människor och se en plan bli verkliga resultat.",
+      "strengths": [
+        "Bra på att upptäcka möjligheter och väga avvägningar",
+        "Bekväm att ta ledningen när en grupp behöver vägledning",
+        "Praktiskt med siffror, pengar och planer",
+        "Bra på att förklara en idé för andra"
+      ],
+      "growth": [
+        "Du kan jaga nästa möjlighet och tappa tålamodet med detaljer",
+        "Alla problem är inte en tävling - titta på moralen",
+        "Etik och långsiktigt förtroende betyder mer än en snabb vinst"
+      ],
+      "work": "Majors att titta på: företagsekonomi, ekonomi, redovisning, ekonomi, marknadsföring, internationella affärer. Typiska riktningar inkluderar analytiker, revisor, verksamhetschef, försäljning, konsult eller grundare. Det dagliga arbetet är möten, siffror, beslut och att prata med människor.",
+      "tips": [
+        "Kör ett projekt med små pengar: en budget, en återförsäljning eller en klubbbudget",
+        "Prova en grundkurs i kalkylblad och redovisning",
+        "Gå med i en företags- eller finansklubb på skolan eller universitetet",
+        "Intervjua någon som driver ett lokalt företag om sin vecka"
+      ]
+    },
+    "arts": {
+      "name": "Konst & Design",
+      "tagline": "Du ser världen i bilder, former och ljud.",
+      "summary": "Du är visuell, originell och gladast att göra saker. Du märker skönhet och design i vardagen, och du gillar arbete där din egen smak spelar roll.",
+      "strengths": [
+        "Starkt visuellt eller kreativt öga",
+        "Ursprungliga idéer och en vilja att experimentera",
+        "Bra på att uttrycka känslor och budskap genom jobbet",
+        "Disciplinerad när du bryr dig om ett projekt"
+      ],
+      "growth": [
+        "Du kanske väntar på inspiration istället för att öva konsekvent",
+        "Kreativt avslag kan svida - bygg upp en rutin för att fortsätta",
+        "Lär dig tillräckligt mycket om budgetar och kunder för att skydda ditt arbete"
+      ],
+      "work": "Majors att titta på: grafisk design, arkitektur, illustration, mode, industriell design, film eller animation. Typiska riktningar inkluderar designer, illustratör, arkitekt, animatör eller kreativ regissör. Det dagliga arbetet är att skapa, redigera, kritisera och presentera idéer.",
+      "tips": [
+        "Starta en liten portfolio med tre färdiga bitar",
+        "Prova en gratis design- eller ritkurs i en vecka",
+        "Fråga en arbetande designer hur de fick sitt första betalda jobb",
+        "Kontrollera vilka portfölj- eller inträdestest din valda kurs behöver"
+      ]
+    },
+    "social": {
+      "name": "Utbildning & Socialt arbete",
+      "tagline": "Du gillar att hjälpa människor att växa in i sig själva.",
+      "summary": "Du är tålmodig, uppmuntrande och bra på att läsa människor. Du får energi av att förklara, lyssna och hjälpa någon att ta sig igenom en svår stund.",
+      "strengths": [
+        "Bra på att förklara saker på ett enkelt och tålmodigt språk",
+        "Varmt och lugnt med människor från olika bakgrunder",
+        "Märker när någon lämnas utanför eller kämpar",
+        "Bra på att bygga förtroende över tid"
+      ],
+      "growth": [
+        "Du kan ta med dig andras problem hem",
+        "Du måste skydda din egen tid och sätta gränser",
+        "Alla vill inte förändras – lär dig att ta ett steg tillbaka"
+      ],
+      "work": "Majors att titta på: utbildning, socialt arbete, förskoleutbildning, rådgivning, sociologi eller psykologi. Typiska inriktningar inkluderar lärare, socialarbetare, kurator, ungdomsarbetare eller personfokuserade roller inom HR. Det dagliga arbetet är människor, planering och svåra samtal.",
+      "tips": [
+        "Handleda en yngre student eller volontär med barn under några veckor",
+        "Besök eller skugga ett klassrum eller ett gemenskapscenter",
+        "Kontrollera certifierings- och licenskraven för lärare i ditt område",
+        "Läs en kort introduktion till psykologi eller barns utveckling"
+      ]
+    },
+    "science": {
+      "name": "Vetenskap & Miljö",
+      "tagline": "Du vill förstå hur saker och ting verkligen fungerar.",
+      "summary": "Du frågar varför, du gillar bevis och du är glad att gå djupt in i ett ämne. Du vill förstå den naturliga världen eller testa idéer ordentligt.",
+      "strengths": [
+        "Stark nyfikenhet och tålamod för detaljer",
+        "Bra på att utforma tester och läsa bevis noggrant",
+        "Glad att spendera tid på att lära sig en djup kunskapsmassa",
+        "Ärlig om vad data gör och inte visar"
+      ],
+      "growth": [
+        "Du kanske föredrar forskning framför röriga verkliga beslut",
+        "Långa projekt kräver rutiner så att du inte stannar",
+        "Att förklara sitt arbete för icke-vetenskapsmän är en färdighet värd att bygga upp"
+      ],
+      "work": "Majors att titta på: biologi, kemi, fysik, matematik, miljövetenskap, geovetenskap eller jordbruk. Typiska riktningar inkluderar forskare, labbtekniker, miljöspecialist, datavetare eller naturvetenskapslärare. Det dagliga arbetet är experiment, analys, fältarbete eller modellering.",
+      "tips": [
+        "Gör ett litet experiment eller medborgarvetenskapligt projekt hemma",
+        "Ta matematik på allvar – det öppnar de flesta naturvetenskapliga examina",
+        "Prata med en forskare eller labbarbetare om deras dag",
+        "Prova en gratis onlinekurs i vetenskap eller statistik"
+      ]
+    },
+    "law": {
+      "name": "Lag och offentlig politik",
+      "tagline": "Du bryr dig om vad som är rättvist och hur beslut fattas.",
+      "summary": "Du gillar tydliga regler, starka argument och att tänka på hur människor ska behandla varandra. Du märker när något är orättvist och du vill hjälpa till att fixa systemet.",
+      "strengths": [
+        "Bra på att väga båda sidor av ett argument",
+        "Noggrann med formuleringar och detaljer",
+        "Vill säga ifrån när något är orättvist",
+        "Nyfiken på makt, regler och det offentliga livet"
+      ],
+      "growth": [
+        "Du kan dras in i debatter som inte spelar någon roll",
+        "Inte varje oenighet behöver vinnas",
+        "Långsamma institutioner kommer att testa ditt tålamod"
+      ],
+      "work": "Majors att titta på: juridik, statsvetenskap, allmän ordning, internationella relationer eller kriminologi. Typiska riktningar inkluderar advokat, policyanalytiker, tjänsteman, compliance officer eller förespråkare för en icke-statlig organisation. Det dagliga arbetet är att läsa, skriva, argumentera och förhandla.",
+      "tips": [
+        "Följ ett lokalt rättsfall eller policydebatt och skriv en kort sammanfattning",
+        "Gå med i en debattklubb eller skenrättegång om din skola har en",
+        "Prata med en advokat eller offentlig anställd om de tråkiga delarna",
+        "Kontrollera examen eller behörighetskrav för juristexamen där du bor"
+      ]
+    },
+    "media": {
+      "name": "Media & Kommunikation",
+      "tagline": "Du har en historia att berätta – och du vet hur du når människor.",
+      "summary": "Du är nyfiken på människor och budskap. Du tycker om att skriva, filma, posta eller prata, och du märker vad som får en publik att uppmärksamma.",
+      "strengths": [
+        "Bra på att fånga en idé på ett sätt som andra vill se eller läsa",
+        "Bekvämt att sätta ditt arbete inför publik",
+        "Snabbt att lära sig nya plattformar och format",
+        "Bra på att anpassa en berättelse för olika människor"
+      ],
+      "growth": [
+        "Det finns mycket buller — konsistens är viktigare än viralitet",
+        "Du kan förväxla uppmärksamhet med kvalitet",
+        "Lär dig affärssidan så att ditt arbete kan stödja dig"
+      ],
+      "work": "Majors att titta på: journalistik, kommunikation, reklam eller PR, film och media eller digital marknadsföring. Typiska riktningar inkluderar journalist, innehållsstrateg, PR-specialist, copywriter, videoproducent eller social media manager. Det dagliga arbetet är att forska, skapa, publicera och mäta hur det landar.",
+      "tips": [
+        "Starta en liten kanal, blogg eller podcast och posta tre gånger",
+        "Intervjua tre personer inom området du tycker är intressanta",
+        "Kör en liten kampanj för en skolklubb eller ett ändamål",
+        "Kontrollera vilka kurser som innehåller riktiga portfolios eller praktikplatser"
+      ]
+    }
+  }
+}

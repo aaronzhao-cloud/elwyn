@@ -56,7 +56,7 @@
     "heroTagline": "Auto-évaluations",
     "heroTitleA": "Connaissez-vous un peu mieux.",
     "heroTitleB": "Consultez votre résultat gratuitement.",
-    "heroSubtitle": "Neuf auto-évaluations rapides – de l’adéquation professionnelle et du type de personnalité au style d’attachement, à la communication, aux habitudes financières et à l’épuisement professionnel. Répondez honnêtement, consultez votre résultat gratuitement et débloquez le rapport complet uniquement si vous souhaitez obtenir des détails.",
+    "heroSubtitle": "Auto-évaluations rapides – de l’adéquation professionnelle et du type de personnalité au style d’attachement, à l’amitié, aux études, aux habitudes financières et à l’épuisement professionnel. Répondez honnêtement, consultez votre résultat gratuitement et débloquez le rapport complet uniquement si vous souhaitez obtenir des détails.",
     "browseAll": "Parcourez tous les tests",
     "careerFit": "Test d'adéquation à la carrière",
     "noteTitle": "Honnête par conception :",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Choisissez un test",
-        "description": "Neuf tests couvrant le travail, la personnalité, les relations, l'apprentissage, l'argent et le stress."
+        "description": "Tests couvrant le travail, la personnalité, les relations, l'amitié, les études, l'apprentissage, l'argent et le stress."
       },
       {
         "title": "2. Répondez honnêtement",

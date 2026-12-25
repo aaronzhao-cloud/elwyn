@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Üniversite Binbaşı Sınavı",
+  "navTitle": "Üniversite Binbaşı",
+  "tagline": "Gerçekte nasıl düşündüğünüze uyan çalışma alanını bulun",
+  "metaDescription": "Öğrenciler için ücretsiz 32 soruluk üniversite ana sınavı. Size uygun çalışma alanını bulun (teknoloji, sağlık, işletme, sanat, eğitim, bilim, hukuk veya medya) ve ana rehberinizin tamamını 9,90 $ karşılığında açın.",
+  "resultLabel": "En uygun alanınız",
+  "resultMeta": "Sekiz çalışma alanından biri",
+  "barsTitle": "İlgi alanlarınız",
+  "disclaimer": "Bu rapor, çalışma ilgi alanlarına yönelik bir öz değerlendirme kılavuzudur. Akademik bir değerlendirme veya kabul tavsiyesi değildir. Bunu bir başlangıç ​​noktası olarak kullanın ve ana dalınıza karar vermeden önce bir öğretmenle, danışmanla veya bu alanda çalışan kişilerle konuşun.",
+  "locked": [
+    "En uygun alanınız ve nasıl çalışmayı sevdiğinizle ilgili söyledikleri",
+    "Hangi ana dallar ve kurslar alanınıza en uygun?",
+    "Alanınız için faydalı kariyer talimatları (ve günlük çalışmanın gerçekte nasıl olduğu)",
+    "Bir dereceye kadar taahhütte bulunmadan önce bu alanı nasıl test edersiniz?",
+    "Saklayabileceğiniz ve bir ebeveyn veya danışmanla tartışabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Ne çalışacağınızı seçmek, başarısız olmanıza izin verilmeyen bir sınav gibi gelebilir. Bu 32 soruluk üniversite ana sınavı sekiz geniş çalışma alanını ele alıyor: teknoloji ve mühendislik, sağlık ve tıp, işletme ve finans, sanat ve tasarım, eğitim ve sosyal hizmet, bilim ve çevre, hukuk ve kamu politikası ve medya ve iletişim.",
+    "En uygun alanınızı ücretsiz görün. Uygun ana dalları ve kursları, diğer tarafta kariyer yönlerini ve taahhütte bulunmadan önce alanı nasıl test edeceğinizi görmek için 9,90 $ karşılığında tam ana kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Teknoloji ve Mühendislik — inşa, tamir, kodlama ve sistemler",
+    "Sağlık ve Tıp — insanların iyileşmesine ve iyileşmesine yardımcı olmak",
+    "İşletme ve Finans - para, piyasalar, ekipler ve fikirler",
+    "Sanat ve Tasarım — insanların görebileceği, duyabileceği ve hissedebileceği şeyler yapmak",
+    "Eğitim ve Sosyal Hizmet - insanlara öğretmek, koçluk yapmak ve desteklemek",
+    "Bilim ve Çevre — araştırma, deneyler ve doğal dünya",
+    "Hukuk, Politika ve Kamu Politikası - kurallar, adalet ve kamu kararları",
+    "Medya ve İletişim — hikayeler, mesajlar ve hedef kitleler"
+  ],
+  "faq": [
+    {
+      "q": "Bu kariyer testiyle aynı şey mi?",
+      "a": "İlgilidir ancak bu test, bir çalışma alanı seçen öğrencilere yöneliktir. İlgi alanlarınıza uygun çalışma alanlarını daraltır, ardından bunları ana dallara ve olası kariyerlere bağlar."
+    },
+    {
+      "q": "Ücretsiz ana dal sınavı ne kadar doğrudur?",
+      "a": "Bu bir yansıma aracıdır, bir garanti değildir. En güçlü ilgi alanlarınızı ve kalıplarınızı gösterir. Sonucu bir başlangıç ​​noktası olarak kullanın, ardından küçük bir proje deneyerek veya o alanda çalışan kişilerle konuşarak doğrulayın."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: en uygun sahanız ve sekiz puan çubuğu. Ücretli (bir defalık 9,90 ABD doları): eşleşen ana dalları, kariyer yönlerini ve başvurmadan önce alanı test etmenin yollarını içeren tam ana kılavuz."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    },
+    {
+      "q": "Sonuçlar ABD dışında işe yarıyor mu?",
+      "a": "Evet. Alanlar ve ana dallar geniştir ve önerileri, yaşadığınız yerdeki derecelere ve giriş yollarına göre haritalandırabilirsiniz."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Teknoloji ve Mühendislik"
+    },
+    {
+      "key": "health",
+      "name": "Sağlık ve Tıp"
+    },
+    {
+      "key": "business",
+      "name": "İşletme ve Finans"
+    },
+    {
+      "key": "arts",
+      "name": "Sanat ve Tasarım"
+    },
+    {
+      "key": "social",
+      "name": "Eğitim ve Sosyal Hizmet"
+    },
+    {
+      "key": "science",
+      "name": "Bilim ve Çevre"
+    },
+    {
+      "key": "law",
+      "name": "Hukuk ve Kamu Politikası"
+    },
+    {
+      "key": "media",
+      "name": "Medya ve İletişim"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Yazılımların, uygulamaların veya makinelerin nasıl çalıştığını öğrenmek hoşuma gider."
+    },
+    {
+      "id": "tc2",
+      "text": "Sonunda bir şeyler çalışana kadar sorunları adım adım çözmeyi seviyorum."
+    },
+    {
+      "id": "tc3",
+      "text": "Basit bir uygulama, web sitesi veya robot oluşturmaktan keyif alırım."
+    },
+    {
+      "id": "tc4",
+      "text": "Sayılarla, mantıkla ve teknik sistemlerle vakit geçirmekten rahatım."
+    },
+    {
+      "id": "he1",
+      "text": "İnsanların bedenen veya zihinsel olarak daha iyi hissetmelerine yardımcı olmayı çok önemsiyorum."
+    },
+    {
+      "id": "he2",
+      "text": "İnsan vücudunun ve hastalıkların nasıl çalıştığıyla ilgileniyorum."
+    },
+    {
+      "id": "he3",
+      "text": "Hasta ya da yaralı birine yardım ederken sakin kalırdım."
+    },
+    {
+      "id": "he4",
+      "text": "Klinik, hastane veya sağlık laboratuvarındaki bir iş bana anlamlı geliyor."
+    },
+    {
+      "id": "bu1",
+      "text": "Para biriktirmenin, para kazanmanın veya bir şeyi daha iyi yürütmenin yollarını bulmayı seviyorum."
+    },
+    {
+      "id": "bu2",
+      "text": "Bir ekibe liderlik etmekten veya bir fikir ortaya atmaktan hoşlanırım."
+    },
+    {
+      "id": "bu3",
+      "text": "Şirketlerin, piyasaların ve paranın nasıl çalıştığını merak ediyorum."
+    },
+    {
+      "id": "bu4",
+      "text": "Kendi küçük işletmemi veya bütçeli bir projeyi yürütmekten keyif alırım."
+    },
+    {
+      "id": "ar1",
+      "text": "Güzel görünen, ses veren veya hissettiren şeyler yapmayı seviyorum."
+    },
+    {
+      "id": "ar2",
+      "text": "Gündelik eşyalarda tasarımı, rengi ve stili fark ediyorum."
+    },
+    {
+      "id": "ar3",
+      "text": "Bir fikri ifade etmenin bir yolu olarak çizmeyi, düzenlemeyi, tasarlamayı veya yaratmayı seviyorum."
+    },
+    {
+      "id": "ar4",
+      "text": "Yaratıcı çalışmalardan oluşan bir portföy oluşturmak istiyorum."
+    },
+    {
+      "id": "so1",
+      "text": "Birisi nihayet anlayana kadar bir şeyleri açıklamaktan hoşlanırım."
+    },
+    {
+      "id": "so2",
+      "text": "İnsanların sorunlarını ve planlarını çözmelerine yardımcı olmayı seviyorum."
+    },
+    {
+      "id": "so3",
+      "text": "Kendimi çocuklara veya yetişkinlere ders verirken, koçluk yaparken veya desteklerken görebiliyordum."
+    },
+    {
+      "id": "so4",
+      "text": "İnsanları dinlemek ve onlara dahil olduklarını hissettirmek bana enerji veriyor."
+    },
+    {
+      "id": "sc1",
+      "text": "Doğanın, maddenin veya evrenin gerçekte nasıl çalıştığını anlamak istiyorum."
+    },
+    {
+      "id": "sc2",
+      "text": "Bir fikri test etmek için deney yapmaktan veya araştırma yapmaktan hoşlanırım."
+    },
+    {
+      "id": "sc3",
+      "text": "Neden diye sorduğunuz, kanıt aradığınız konuları seviyorum."
+    },
+    {
+      "id": "sc4",
+      "text": "Laboratuvarda, sahada veya araştırmada çalışmak heyecan verici geliyor."
+    },
+    {
+      "id": "la1",
+      "text": "Bir konuyu dikkatlice tartışmayı ve her iki tarafa da bakmayı seviyorum."
+    },
+    {
+      "id": "la2",
+      "text": "Bir şeyin adil olmadığını fark ediyorum ve bunun arkasındaki kuralı düzeltmek istiyorum."
+    },
+    {
+      "id": "la3",
+      "text": "Kanunlar, politika veya kamusal kararların nasıl alındığı hakkında okumaktan hoşlanırım."
+    },
+    {
+      "id": "la4",
+      "text": "Bir tartışmada veya resmi bir ortamda başkaları adına konuştuğumu hayal edebiliyorum."
+    },
+    {
+      "id": "me1",
+      "text": "İnsanların izlemek veya okumak isteyeceği hikayeler anlatmaktan hoşlanıyorum."
+    },
+    {
+      "id": "me2",
+      "text": "Hedef kitleye yönelik gönderiler, videolar, podcast'ler veya makaleler oluşturmayı seviyorum."
+    },
+    {
+      "id": "me3",
+      "text": "İnsanların bir mesajı tıklamasına ve önemsemesine neyin sebep olduğunu fark ediyorum."
+    },
+    {
+      "id": "me4",
+      "text": "Bir marka veya amaç için yazmaktan, filme almaktan veya kampanya yürütmekten keyif alırım."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Teknoloji ve Mühendislik",
+      "tagline": "İşe yarayan şeyler inşa etmeyi seviyorsunuz.",
+      "summary": "Sistemlere, mantığa ve işleri yürütmeye ilgi duyuyorsunuz. Açık bir cevabı olan problemleri seviyorsunuz ve sonunda bir şeyler işe yarayana kadar denemeler yapmaktan hoşlanıyorsunuz.",
+      "strengths": [
+        "Mantıksal problem çözme ve bir şey başarısız olduğunda ısrar etme",
+        "Rahat öğrenme teknik araçları ve sistemleri",
+        "Bir fikri işe yarayan bir şeye dönüştürme konusunda iyi",
+        "Altındaki şeylerin nasıl inşa edildiğini merak ediyorum"
+      ],
+      "growth": [
+        "İnsanların gerçekte neye ihtiyacı olduğunu kontrol etmeden önce aceleyle inşaata başlayabilirsiniz",
+        "Açık uçlu, duygusal sorunlar karşısında sabırsızlanabilirsiniz.",
+        "İletişim ve ekip çalışması kod veya makineler kadar önemlidir"
+      ],
+      "work": "Bakılacak bölümler: bilgisayar bilimi, yazılım mühendisliği, veri bilimi, bilgi sistemleri, elektrik veya makine mühendisliği. Tipik talimatlar arasında yazılım geliştiricisi, veri analisti, mühendis, ürün oluşturucu ve teknik destek yer alır. Günlük iş, problem çözmeye, test etmeye ve geliştirmeye odaklanmıştır.",
+      "tips": [
+        "Bu ay küçük bir proje oluşturun: basit bir site, komut dosyası veya onarım",
+        "Taahhüt etmeden önce bir giriş programlama, mühendislik veya veri kursu deneyin",
+        "Sahadaki bir öğrenci veya çalışanla normal bir hafta hakkında konuşun",
+        "Düşündüğünüz derecelerin matematik gereksinimlerini kontrol edin"
+      ]
+    },
+    "health": {
+      "name": "Sağlık ve Tıp",
+      "tagline": "Çalışmanızın birinin daha iyi hissetmesine yardımcı olmasını istiyorsunuz.",
+      "summary": "İlgili, baskı altında pratik ve insanların nasıl çalıştığıyla ilgileniyorsunuz. Birinin sağlığı veya refahı üzerinde gözle görülür bir fark yaratan iş fikri hoşunuza gidiyor.",
+      "strengths": [
+        "Mücadele eden insanlarla istikrarlı ve şefkatli",
+        "Ayrıntılı süreçleri takip etme konusunda iyi",
+        "Daha sonra karşılığını verecek zor içerikleri öğrenmeye istekli",
+        "Başkalarına karşı güçlü sorumluluk duygusu"
+      ],
+      "growth": [
+        "Başkalarının ihtiyaçlarını kendi enerjinizin önüne koyabilirsiniz",
+        "Bazı sağlık yolları uzun ve rekabetçidir; uzun vadeli bir oyun planlayın",
+        "Kana, baskıya ve zor konuşmalara razı olmanız gerekiyor"
+      ],
+      "work": "Bakılacak dallar: hemşirelik, tıp, halk sağlığı, eczacılık, fizyoterapi, biyomedikal bilimi. Tipik talimatlar arasında hemşire, klinisyen, eczacı, sağlık araştırmacısı veya sağlık yöneticisi yer alır. Günlük işler insanlarla yüz yüze bakım, bilim ve katı prosedürleri bir araya getiriyor.",
+      "tips": [
+        "Bakımla ilgili bir ortamda gönüllü olun veya yarı zamanlı çalışın",
+        "Biyolojiyi veya kimyayı ciddiye alın; sağlık derecelerini açık tutuyorlar",
+        "İşin sıkıcı kısımları hakkında bir hemşire, eczacı veya doktorla konuşun",
+        "Ülkenizdeki derecelerin süresine ve maliyetine bakın"
+      ]
+    },
+    "business": {
+      "name": "İşletme ve Finans",
+      "tagline": "İşlerin iyi yürümesini ve büyümelerini sağlamayı seviyorsunuz.",
+      "summary": "Parayı, piyasaları ve organizasyonların nasıl çalıştığını merak ediyorsunuz. Karar vermeyi, insanları bir araya getirmeyi ve bir planın gerçek sonuçlara dönüşmesini görmeyi seviyorsunuz.",
+      "strengths": [
+        "Fırsatları tespit etme ve ödünleri değerlendirme konusunda iyi",
+        "Bir grubun yönlendirilmeye ihtiyacı olduğunda liderliği üstlenmek rahattır",
+        "Sayılar, para ve planlarla ilgili pratik",
+        "Bir fikri diğer insanlara açıklama konusunda iyi"
+      ],
+      "growth": [
+        "Bir sonraki fırsatı kovalayabilir ve detaylar konusunda sabrınızı kaybedebilirsiniz",
+        "Her sorun bir rekabet değildir — morale dikkat edin",
+        "Etik ve uzun vadeli güven, hızlı bir kazançtan daha önemlidir"
+      ],
+      "work": "Bakılacak bölümler: işletme yönetimi, finans, muhasebe, ekonomi, pazarlama, uluslararası işletme. Tipik talimatlar arasında analist, muhasebeci, operasyon yöneticisi, satış, danışman veya kurucu yer alır. Günlük işler toplantılar, sayılar, kararlar ve insanlarla konuşmaktır.",
+      "tips": [
+        "Küçük parayla bir proje yürütün: bir bütçe, yeniden satış tarafı veya kulüp bütçesi",
+        "Bir elektronik tablo ve muhasebe temelleri kursunu deneyin",
+        "Okulda veya üniversitede bir işletme veya finans kulübüne katılın",
+        "Yerel bir işletmeyi yöneten biriyle haftası hakkında röportaj yapın"
+      ]
+    },
+    "arts": {
+      "name": "Sanat ve Tasarım",
+      "tagline": "Dünyayı resimler, şekiller ve seslerle görüyorsunuz.",
+      "summary": "Görsel, özgün ve bir şeyler yapmak sizi mutlu ediyor. Günlük yaşamda güzelliği ve tasarımı fark ediyorsunuz ve kendi zevkinizin önemli olduğu işlerden hoşlanıyorsunuz.",
+      "strengths": [
+        "Güçlü görsel veya yaratıcı göz",
+        "Orijinal fikirler ve deneme isteği",
+        "İş yoluyla duygu ve mesajları ifade etme konusunda iyi",
+        "Bir projeye önem verdiğinizde disiplinli olursunuz"
+      ],
+      "growth": [
+        "Sürekli pratik yapmak yerine ilham gelmesini bekleyebilirsiniz",
+        "Yaratıcı reddedilme acı verebilir; devam etmek için bir rutin oluşturun",
+        "Çalışmanızı korumak için bütçeler ve müşteriler hakkında yeterince bilgi edinin"
+      ],
+      "work": "Bakılacak dallar: grafik tasarım, mimari, illüstrasyon, moda, endüstriyel tasarım, film veya animasyon. Tipik yönlendirmeler arasında tasarımcı, illüstratör, mimar, animatör veya yaratıcı yönetmen yer alır. Günlük işler fikirleri oluşturmak, düzenlemek, eleştirmek ve sunmaktır.",
+      "tips": [
+        "Üç tamamlanmış parçayla küçük bir portföy başlatın",
+        "Bir hafta boyunca ücretsiz tasarım veya çizim kursunu deneyin",
+        "Çalışan bir tasarımcıya ilk ücretli işini nasıl aldığını sorun",
+        "Seçtiğiniz kursun hangi portföy veya giriş testlerine ihtiyacı olduğunu kontrol edin"
+      ]
+    },
+    "social": {
+      "name": "Eğitim ve Sosyal Hizmet",
+      "tagline": "İnsanların kendilerine gelmelerine yardımcı olmayı seviyorsunuz.",
+      "summary": "Sabırlısınız, cesaret vericisiniz ve insanları okuma konusunda iyisiniz. Açıklamaktan, dinlemekten ve birinin zor bir anı atlatmasına yardım etmekten enerji alırsınız.",
+      "strengths": [
+        "Olayları sade ve sabırlı bir dille açıklama konusunda iyi",
+        "Farklı kökenden gelen insanlarla sıcak ve sakin",
+        "Birisi dışarıda bırakıldığında veya zor durumda kaldığında bunu fark eder",
+        "Zaman içinde güven oluşturma konusunda iyi"
+      ],
+      "growth": [
+        "Başkalarının sorunlarını evinize götürebilirsiniz",
+        "Kendi zamanınızı korumalı ve sınırlar koymalısınız",
+        "Herkes değişmek istemez; geri adım atmayı öğrenin"
+      ],
+      "work": "Bakılacak bölümler: eğitim, sosyal hizmet, erken çocukluk eğitimi, danışmanlık, sosyoloji veya psikoloji. Tipik yönlendirmeler arasında öğretmen, sosyal hizmet uzmanı, danışman, gençlik çalışanı veya İK'da insan odaklı roller yer alır. Günlük işler insanlar, planlama ve zorlu konuşmalardır.",
+      "tips": [
+        "Birkaç hafta boyunca daha genç bir öğrenciye veya çocuklarla gönüllü olarak ders verin",
+        "Bir sınıfı veya topluluk merkezini ziyaret edin veya gölgeleyin",
+        "Bölgenizdeki öğretmenler için sertifika ve lisans gerekliliklerini kontrol edin",
+        "Psikoloji veya çocuk gelişimine kısa bir giriş okuyun"
+      ]
+    },
+    "science": {
+      "name": "Bilim ve Çevre",
+      "tagline": "İşlerin gerçekte nasıl yürüdüğünü anlamak istiyorsunuz.",
+      "summary": "Neden diye soruyorsunuz, kanıtları seviyorsunuz ve bir konunun derinliklerine inmekten mutlu oluyorsunuz. Doğal dünyayı anlamak veya fikirleri doğru şekilde test etmek istiyorsunuz.",
+      "strengths": [
+        "Detaylara karşı güçlü merak ve sabır",
+        "Test tasarlama ve kanıtları dikkatlice okuma konusunda iyi",
+        "Derin bir bilgi birikimini öğrenerek zaman geçirmekten mutluluk duyuyorum",
+        "Verilerin neyi gösterip neyi göstermediği konusunda dürüst"
+      ],
+      "growth": [
+        "Gerçek dünyadaki karmaşık kararlar yerine araştırmayı tercih edebilirsiniz",
+        "Uzun projelerin rutinlere ihtiyacı vardır, böylece oyalanmazsınız",
+        "Çalışmanızı bilim insanı olmayanlara açıklamak, geliştirmeye değer bir beceridir"
+      ],
+      "work": "Bakılacak ana dallar: biyoloji, kimya, fizik, matematik, çevre bilimi, yer bilimleri veya tarım. Tipik talimatlar arasında araştırmacı, laboratuvar teknisyeni, çevre uzmanı, veri bilimci veya fen bilgisi öğretmeni bulunur. Günlük işler deneyler, analizler, saha çalışmaları veya modellemedir.",
+      "tips": [
+        "Evde küçük bir deney veya vatandaş bilimi projesi yapın",
+        "Matematiği ciddiye alın; fen bilimlerinin çoğunun önünü açar",
+        "Bir araştırmacı veya laboratuvar çalışanıyla günleri hakkında konuşun",
+        "Ücretsiz çevrimiçi bilim veya istatistik kursunu deneyin"
+      ]
+    },
+    "law": {
+      "name": "Hukuk ve Kamu Politikası",
+      "tagline": "Neyin adil olduğunu ve kararların nasıl alındığını önemsiyorsunuz.",
+      "summary": "Açık kuralları, güçlü tartışmaları ve insanların birbirlerine nasıl davranması gerektiğini düşünmeyi seviyorsunuz. Bir şeyin adil olmadığını fark edersiniz ve sistemi düzeltmeye yardımcı olmak istersiniz.",
+      "strengths": [
+        "Bir tartışmanın her iki tarafını da tartmakta iyidir",
+        "İfadelere ve ayrıntılara dikkat edin",
+        "Adil olmayan bir şey olduğunda konuşmaya istekli olmak",
+        "Güç, kurallar ve kamusal yaşam hakkında meraklı"
+      ],
+      "growth": [
+        "Önemsiz tartışmalara girebilirsiniz",
+        "Her anlaşmazlığın kazanılması gerekmez",
+        "Yavaş kurumlar sabrınızı test edecek"
+      ],
+      "work": "Bakılacak dallar: hukuk, siyaset bilimi, kamu politikası, uluslararası ilişkiler veya kriminoloji. Tipik talimatlar arasında avukat, politika analisti, memur, uyum görevlisi veya bir STK'nın savunucusu yer alır. Günlük işler okumak, yazmak, tartışmak ve müzakere etmektir.",
+      "tips": [
+        "Bir yerel mahkeme davasını veya politika tartışmasını takip edin ve kısa bir özet yazın",
+        "Okulunuzda varsa bir tartışma kulübüne katılın veya deneme denemesine katılın",
+        "Sıkıcı kısımlar hakkında bir avukat veya kamu sektörü çalışanıyla konuşun",
+        "Yaşadığınız yerdeki hukuk dereceleri için sınav veya giriş koşullarını kontrol edin"
+      ]
+    },
+    "media": {
+      "name": "Medya ve İletişim",
+      "tagline": "Anlatacak bir hikayeniz var ve insanlara nasıl ulaşacağınızı biliyorsunuz.",
+      "summary": "İnsanları ve mesajları merak ediyorsunuz. Yazmaktan, filme çekmekten, yayınlamaktan veya konuşmaktan hoşlanıyorsunuz ve izleyicinin dikkatini neyin çektiğini fark ediyorsunuz.",
+      "strengths": [
+        "Bir fikri başkalarının izlemek veya okumak isteyeceği şekilde yakalama konusunda iyi",
+        "Çalışmanızı izleyicinin önüne koymanın rahatlığı",
+        "Yeni platformları ve formatları hızlı öğrenme",
+        "Bir hikayeyi farklı insanlara uyarlama konusunda iyi"
+      ],
+      "growth": [
+        "Çok fazla gürültü var; tutarlılık virallikten daha önemli",
+        "Dikkati kaliteyle karıştırabilirsiniz",
+        "İşinizin sizi destekleyebilmesi için iş tarafını öğrenin"
+      ],
+      "work": "Bakılacak dallar: gazetecilik, iletişim, reklamcılık veya halkla ilişkiler, film ve medya veya dijital pazarlama. Tipik talimatlar arasında gazeteci, içerik stratejisti, halkla ilişkiler uzmanı, metin yazarı, video yapımcısı veya sosyal medya yöneticisi bulunur. Günlük iş, bunun nasıl indiğini araştırmak, oluşturmak, yayınlamak ve ölçmektir.",
+      "tips": [
+        "Küçük bir kanal, blog veya podcast başlatın ve üç kez yayınlayın",
+        "İlginç bulduğunuz alanda üç kişiyle röportaj yapın",
+        "Bir okul kulübü veya amacı için küçük bir kampanya yürütün",
+        "Hangi kursların gerçek portföy veya staj içerdiğini kontrol edin"
+      ]
+    }
+  }
+}

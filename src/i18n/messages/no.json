@@ -56,7 +56,7 @@
     "heroTagline": "Egenvurderinger",
     "heroTitleA": "Kjenn deg selv litt bedre.",
     "heroTitleB": "Se resultatet ditt gratis.",
-    "heroSubtitle": "Ni raske selvevalueringer – fra karrieretilpasning og personlighetstype til tilknytningsstil, kommunikasjon, pengevaner og utbrenthet. Svar ærlig, se resultatet ditt gratis, og lås opp hele rapporten bare hvis du vil ha detaljene.",
+    "heroSubtitle": "Raske selvevalueringer – fra karrieretilpasning og personlighetstype til tilknytningsstil, vennskap, studier, pengevaner og utbrenthet. Svar ærlig, se resultatet ditt gratis, og lås opp hele rapporten bare hvis du vil ha detaljene.",
     "browseAll": "Bla gjennom alle testene",
     "careerFit": "Karriere fit test",
     "noteTitle": "Ærlig av design:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Velg en test",
-        "description": "Ni tester som dekker arbeid, personlighet, relasjoner, læring, penger og stress."
+        "description": "Tester som dekker arbeid, personlighet, relasjoner, vennskap, studier, læring, penger og stress."
       },
       {
         "title": "2. Svar ærlig",

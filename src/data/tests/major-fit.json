@@ -1,0 +1,452 @@
+{
+ "slug": "major-fit",
+ "order": 10,
+ "engine": "top",
+ "title": "College Major Quiz",
+ "navTitle": "College Major",
+ "tagline": "Find the field of study that fits how you actually think",
+ "metaDescription": "Free 32-question college major quiz for students. Find the study field that fits you — tech, health, business, arts, education, science, law or media — and unlock your full major guide for $9.90.",
+ "priceUsd": 9.9,
+ "minutes": 5,
+ "resultLabel": "Your best-fit field",
+ "resultMeta": "One of eight study fields",
+ "barsTitle": "Your field interests",
+ "showBars": true,
+ "count": 1,
+ "locked": [
+  "Your best-fit field and what it says about how you like to work",
+  "Which majors and courses fit your field best",
+  "Useful career directions for your field (and what the daily work is really like)",
+  "How to test this field before you commit to a degree",
+  "A clean PDF you can keep and discuss with a parent or counsellor"
+ ],
+ "disclaimer": "This report is a self-reflection guide to study interests. It is not an academic assessment or admissions advice. Use it as a starting point, and talk to a teacher, counsellor or people working in the field before deciding on a major.",
+ "intro": [
+  "Choosing what to study can feel like a test you are not allowed to fail. This 32-question college major quiz looks at eight broad study fields — technology and engineering, health and medicine, business and finance, arts and design, education and social work, science and environment, law and public policy, and media and communication.",
+  "See your best-fit field free. Unlock the full major guide for $9.90 to see the majors and courses that fit, the career directions on the other side and how to test the field before you commit."
+ ],
+ "highlights": [
+  "Technology & Engineering — building, fixing, coding and systems",
+  "Health & Medicine — helping people get and stay well",
+  "Business & Finance — money, markets, teams and ideas",
+  "Arts & Design — making things people can see, hear and feel",
+  "Education & Social Work — teaching, coaching and supporting people",
+  "Science & Environment — research, experiments and the natural world",
+  "Law, Politics & Public Policy — rules, fairness and public decisions",
+  "Media & Communication — stories, messages and audiences"
+ ],
+ "faq": [
+  {
+   "q": "Is this the same as a career test?",
+   "a": "It is related, but this quiz is aimed at students choosing a field of study. It narrows down the study fields that fit your interests, then connects them to majors and possible careers."
+  },
+  {
+   "q": "How accurate is a free major quiz?",
+   "a": "It is a reflection tool, not a guarantee. It shows your strongest interests and patterns. Use the result as a starting point, then verify by trying a small project or speaking to people who study that field."
+  },
+  {
+   "q": "What is free and what is paid?",
+   "a": "Free: your best-fit field and the eight score bars. Paid ($9.90, one time): the full major guide with matching majors, career directions and ways to test the field before you apply."
+  },
+  {
+   "q": "Do I need an account or email?",
+   "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+  },
+  {
+   "q": "Do the results work outside the US?",
+   "a": "Yes. The fields and majors are broad, and you can map the suggestions to the degrees and entrance routes available where you live."
+  }
+ ],
+ "dimensions": [
+  {
+   "key": "tech",
+   "name": "Technology & Engineering"
+  },
+  {
+   "key": "health",
+   "name": "Health & Medicine"
+  },
+  {
+   "key": "business",
+   "name": "Business & Finance"
+  },
+  {
+   "key": "arts",
+   "name": "Arts & Design"
+  },
+  {
+   "key": "social",
+   "name": "Education & Social Work"
+  },
+  {
+   "key": "science",
+   "name": "Science & Environment"
+  },
+  {
+   "key": "law",
+   "name": "Law & Public Policy"
+  },
+  {
+   "key": "media",
+   "name": "Media & Communication"
+  }
+ ],
+ "perDim": {
+  "tech": 4,
+  "health": 4,
+  "business": 4,
+  "arts": 4,
+  "social": 4,
+  "science": 4,
+  "law": 4,
+  "media": 4
+ },
+ "questions": [
+  {
+   "id": "tc1",
+   "dim": "tech",
+   "text": "I enjoy figuring out how software, apps or machines work."
+  },
+  {
+   "id": "tc2",
+   "dim": "tech",
+   "text": "I like solving problems step by step until something finally runs."
+  },
+  {
+   "id": "tc3",
+   "dim": "tech",
+   "text": "I would enjoy building a simple app, website or robot."
+  },
+  {
+   "id": "tc4",
+   "dim": "tech",
+   "text": "I am comfortable spending time with numbers, logic and technical systems."
+  },
+  {
+   "id": "he1",
+   "dim": "health",
+   "text": "I care deeply about helping people feel better in body or mind."
+  },
+  {
+   "id": "he2",
+   "dim": "health",
+   "text": "I am interested in how the human body and illness work."
+  },
+  {
+   "id": "he3",
+   "dim": "health",
+   "text": "I would stay calm helping someone who is sick or hurt."
+  },
+  {
+   "id": "he4",
+   "dim": "health",
+   "text": "A job in a clinic, hospital or health lab sounds meaningful to me."
+  },
+  {
+   "id": "bu1",
+   "dim": "business",
+   "text": "I like spotting ways to save money, make money or run something better."
+  },
+  {
+   "id": "bu2",
+   "dim": "business",
+   "text": "I enjoy leading a team or pitching an idea."
+  },
+  {
+   "id": "bu3",
+   "dim": "business",
+   "text": "I am curious about how companies, markets and money work."
+  },
+  {
+   "id": "bu4",
+   "dim": "business",
+   "text": "I would enjoy running my own small business or a project with a budget."
+  },
+  {
+   "id": "ar1",
+   "dim": "arts",
+   "text": "I like making things that look, sound or feel beautiful."
+  },
+  {
+   "id": "ar2",
+   "dim": "arts",
+   "text": "I notice design, colour and style in everyday things."
+  },
+  {
+   "id": "ar3",
+   "dim": "arts",
+   "text": "I enjoy drawing, editing, designing or creating as a way to express an idea."
+  },
+  {
+   "id": "ar4",
+   "dim": "arts",
+   "text": "I would like building a portfolio of creative work."
+  },
+  {
+   "id": "so1",
+   "dim": "social",
+   "text": "I enjoy explaining things until someone finally understands them."
+  },
+  {
+   "id": "so2",
+   "dim": "social",
+   "text": "I like helping people sort out their problems and plans."
+  },
+  {
+   "id": "so3",
+   "dim": "social",
+   "text": "I could see myself teaching, coaching or supporting children or adults."
+  },
+  {
+   "id": "so4",
+   "dim": "social",
+   "text": "Listening to people and making them feel included gives me energy."
+  },
+  {
+   "id": "sc1",
+   "dim": "science",
+   "text": "I want to understand how nature, matter or the universe actually works."
+  },
+  {
+   "id": "sc2",
+   "dim": "science",
+   "text": "I enjoy doing experiments or research to test an idea."
+  },
+  {
+   "id": "sc3",
+   "dim": "science",
+   "text": "I like subjects where you ask why and look for evidence."
+  },
+  {
+   "id": "sc4",
+   "dim": "science",
+   "text": "A job working in a lab, in the field or on research sounds exciting."
+  },
+  {
+   "id": "la1",
+   "dim": "law",
+   "text": "I like arguing a point carefully and looking at both sides."
+  },
+  {
+   "id": "la2",
+   "dim": "law",
+   "text": "I notice when something is unfair and want to fix the rule behind it."
+  },
+  {
+   "id": "la3",
+   "dim": "law",
+   "text": "I enjoy reading about laws, politics or how public decisions are made."
+  },
+  {
+   "id": "la4",
+   "dim": "law",
+   "text": "I could imagine speaking up for others in a debate or official setting."
+  },
+  {
+   "id": "me1",
+   "dim": "media",
+   "text": "I enjoy telling stories that people want to watch or read."
+  },
+  {
+   "id": "me2",
+   "dim": "media",
+   "text": "I like creating posts, videos, podcasts or articles for an audience."
+  },
+  {
+   "id": "me3",
+   "dim": "media",
+   "text": "I notice what makes people click and care about a message."
+  },
+  {
+   "id": "me4",
+   "dim": "media",
+   "text": "I would enjoy writing, filming or running a campaign for a brand or cause."
+  }
+ ],
+ "profiles": {
+  "tech": {
+   "name": "Technology & Engineering",
+   "tagline": "You like building things that work.",
+   "summary": "You are drawn to systems, logic and making things run. You like problems with a clear answer and you enjoy experimenting until something finally works.",
+   "strengths": [
+    "Logical problem solving and persistence when something fails",
+    "Comfortable learning technical tools and systems",
+    "Good at turning an idea into something that works",
+    "Curious about how things are built underneath"
+   ],
+   "growth": [
+    "You may rush into building before checking what people actually need",
+    "You can get impatient with open-ended, emotional problems",
+    "Communication and teamwork matter as much as code or machines"
+   ],
+   "work": "Majors to look at: computer science, software engineering, data science, information systems, electrical or mechanical engineering. Typical directions include software developer, data analyst, engineer, product builder and technical support. The daily work is a lot of focused problem solving, testing and improving.",
+   "tips": [
+    "Build one tiny project this month — a simple site, script or repair",
+    "Try an intro programming, engineering or data course before committing",
+    "Talk to one student or worker in the field about a normal week",
+    "Check the maths requirements for the degrees you are considering"
+   ]
+  },
+  "health": {
+   "name": "Health & Medicine",
+   "tagline": "You want your work to help someone feel better.",
+   "summary": "You are caring, practical under pressure and interested in how people work. You like the idea of work that makes a visible difference to someone's health or wellbeing.",
+   "strengths": [
+    "Steady and caring with people who are struggling",
+    "Good at following through on detailed processes",
+    "Willing to learn hard content that pays off later",
+    "Strong sense of responsibility for others"
+   ],
+   "growth": [
+    "You may put other people's needs ahead of your own energy",
+    "Some health routes are long and competitive — plan for the long game",
+    "You need to be okay with blood, pressure and difficult conversations"
+   ],
+   "work": "Majors to look at: nursing, medicine, public health, pharmacy, physiotherapy, biomedical science. Typical directions include nurse, clinician, pharmacist, health researcher or healthcare administrator. The daily work mixes people-facing care, science and strict procedures.",
+   "tips": [
+    "Volunteer or work part-time in a care-related setting",
+    "Take biology or chemistry seriously — they keep health degrees open",
+    "Talk to a nurse, pharmacist or doctor about the boring parts of the job",
+    "Look up the length and cost of the degrees in your country"
+   ]
+  },
+  "business": {
+   "name": "Business & Finance",
+   "tagline": "You like making things run well — and making them grow.",
+   "summary": "You are curious about money, markets and how organisations work. You like making decisions, rallying people and seeing a plan turn into real results.",
+   "strengths": [
+    "Good at spotting opportunities and weighing trade-offs",
+    "Comfortable taking the lead when a group needs direction",
+    "Practical with numbers, money and plans",
+    "Good at explaining an idea to other people"
+   ],
+   "growth": [
+    "You can chase the next opportunity and lose patience with detail",
+    "Not every problem is a competition — watch morale",
+    "Ethics and long-term trust matter more than a fast win"
+   ],
+   "work": "Majors to look at: business administration, finance, accounting, economics, marketing, international business. Typical directions include analyst, accountant, operations manager, sales, consultant or founder. The daily work is meetings, numbers, decisions and talking to people.",
+   "tips": [
+    "Run a small money project: a budget, a resale side thing or a club budget",
+    "Try a spreadsheet and accounting basics course",
+    "Join a business or finance club at school or university",
+    "Interview someone who runs a local business about their week"
+   ]
+  },
+  "arts": {
+   "name": "Arts & Design",
+   "tagline": "You see the world in pictures, shapes and sound.",
+   "summary": "You are visual, original and happiest making things. You notice beauty and design in everyday life, and you like work where your own taste matters.",
+   "strengths": [
+    "Strong visual or creative eye",
+    "Original ideas and a willingness to experiment",
+    "Good at expressing feelings and messages through work",
+    "Disciplined when you care about a project"
+   ],
+   "growth": [
+    "You may wait for inspiration instead of practising consistently",
+    "Creative rejection can sting — build a routine to keep going",
+    "Learn enough about budgets and clients to protect your work"
+   ],
+   "work": "Majors to look at: graphic design, architecture, illustration, fashion, industrial design, film or animation. Typical directions include designer, illustrator, architect, animator or creative director. The daily work is making, editing, critique and presenting ideas.",
+   "tips": [
+    "Start a small portfolio with three finished pieces",
+    "Try a free design or drawing course for a week",
+    "Ask a working designer how they got their first paid job",
+    "Check what portfolio or entrance tests your chosen course needs"
+   ]
+  },
+  "social": {
+   "name": "Education & Social Work",
+   "tagline": "You like helping people grow into themselves.",
+   "summary": "You are patient, encouraging and good at reading people. You get energy from explaining, listening and helping someone get through a hard moment.",
+   "strengths": [
+    "Good at explaining things in plain, patient language",
+    "Warm and calm with people from different backgrounds",
+    "Notices when someone is left out or struggling",
+    "Good at building trust over time"
+   ],
+   "growth": [
+    "You can take other people's problems home with you",
+    "You need to protect your own time and set limits",
+    "Not everyone wants to change — learn to step back"
+   ],
+   "work": "Majors to look at: education, social work, early childhood education, counselling, sociology or psychology. Typical directions include teacher, social worker, counsellor, youth worker or people-focused roles in HR. The daily work is people, planning and difficult conversations.",
+   "tips": [
+    "Tutor a younger student or volunteer with children for a few weeks",
+    "Visit or shadow a classroom or community centre",
+    "Check the certification and licensing requirements for teachers in your area",
+    "Read one short intro to psychology or child development"
+   ]
+  },
+  "science": {
+   "name": "Science & Environment",
+   "tagline": "You want to understand how things really work.",
+   "summary": "You ask why, you like evidence and you are happy going deep into a subject. You want to understand the natural world or test ideas properly.",
+   "strengths": [
+    "Strong curiosity and patience for detail",
+    "Good at designing tests and reading evidence carefully",
+    "Happy to spend time learning a deep body of knowledge",
+    "Honest about what the data does and does not show"
+   ],
+   "growth": [
+    "You may prefer research over messy real-world decisions",
+    "Long projects need routines so you do not stall",
+    "Explaining your work to non-scientists is a skill worth building"
+   ],
+   "work": "Majors to look at: biology, chemistry, physics, mathematics, environmental science, earth sciences or agriculture. Typical directions include researcher, lab technician, environmental specialist, data scientist or science teacher. The daily work is experiments, analysis, field work or modelling.",
+   "tips": [
+    "Do a small experiment or citizen-science project at home",
+    "Take maths seriously — it opens most science degrees",
+    "Talk to a researcher or lab worker about their day",
+    "Try a free online science or statistics course"
+   ]
+  },
+  "law": {
+   "name": "Law & Public Policy",
+   "tagline": "You care about what is fair and how decisions are made.",
+   "summary": "You like clear rules, strong arguments and thinking about how people should treat each other. You notice when something is unfair and you want to help fix the system.",
+   "strengths": [
+    "Good at weighing both sides of an argument",
+    "Careful with wording and detail",
+    "Willing to speak up when something is unfair",
+    "Curious about power, rules and public life"
+   ],
+   "growth": [
+    "You can get pulled into debates that do not matter",
+    "Not every disagreement needs to be won",
+    "Slow institutions will test your patience"
+   ],
+   "work": "Majors to look at: law, political science, public policy, international relations or criminology. Typical directions include lawyer, policy analyst, civil servant, compliance officer or advocate for an NGO. The daily work is reading, writing, arguing and negotiating.",
+   "tips": [
+    "Follow one local court case or policy debate and write a short summary",
+    "Join a debate club or mock trial if your school has one",
+    "Talk to one lawyer or public-sector worker about the boring parts",
+    "Check the exam or entry requirements for law degrees where you live"
+   ]
+  },
+  "media": {
+   "name": "Media & Communication",
+   "tagline": "You have a story to tell — and you know how to reach people.",
+   "summary": "You are curious about people and messages. You enjoy writing, filming, posting or speaking, and you notice what makes an audience pay attention.",
+   "strengths": [
+    "Good at capturing an idea in a way others want to watch or read",
+    "Comfortable putting your work in front of an audience",
+    "Quick to learn new platforms and formats",
+    "Good at adapting one story for different people"
+   ],
+   "growth": [
+    "There is a lot of noise — consistency matters more than virality",
+    "You can confuse attention with quality",
+    "Learn the business side so your work can support you"
+   ],
+   "work": "Majors to look at: journalism, communication, advertising or public relations, film and media, or digital marketing. Typical directions include journalist, content strategist, PR specialist, copywriter, video producer or social media manager. The daily work is researching, creating, publishing and measuring how it lands.",
+   "tips": [
+    "Start a tiny channel, blog or podcast and post three times",
+    "Interview three people in the field you find interesting",
+    "Run a small campaign for a school club or cause",
+    "Check which courses include real portfolios or internships"
+   ]
+  }
+ }
+}

@@ -56,7 +56,7 @@
     "heroTagline": "Autoevaluaciones",
     "heroTitleA": "Conócete un poco mejor.",
     "heroTitleB": "Vea su resultado gratis.",
-    "heroSubtitle": "Nueve autoevaluaciones rápidas: desde la idoneidad profesional y el tipo de personalidad hasta el estilo de apego, la comunicación, los hábitos económicos y el agotamiento. Responda honestamente, vea su resultado gratis y desbloquee el informe completo solo si desea obtener detalles.",
+    "heroSubtitle": "Autoevaluaciones rápidas: desde la idoneidad profesional y el tipo de personalidad hasta el estilo de apego, la amistad, el estudio, los hábitos económicos y el agotamiento. Responda honestamente, vea su resultado gratis y desbloquee el informe completo solo si desea obtener detalles.",
     "browseAll": "Explorar todas las pruebas",
     "careerFit": "Prueba de adecuación profesional",
     "noteTitle": "Honesto por diseño:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Elige una prueba",
-        "description": "Nueve pruebas que cubren trabajo, personalidad, relaciones, aprendizaje, dinero y estrés."
+        "description": "Pruebas que cubren trabajo, personalidad, relaciones, amistad, estudio, aprendizaje, dinero y estrés."
       },
       {
         "title": "2. Responde honestamente",

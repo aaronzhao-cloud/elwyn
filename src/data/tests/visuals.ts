@@ -71,6 +71,18 @@ export const TEST_VISUALS: Record<string, TestVisual> = {
     iconColor: 'text-amber-600 dark:text-amber-300',
     glow: 'from-amber-400/30 to-orange-400/10',
   },
+  'major-fit': {
+    icon: 'tabler:school',
+    tile: 'from-blue-100 to-indigo-100 dark:from-blue-500/30 dark:to-indigo-500/20',
+    iconColor: 'text-blue-600 dark:text-blue-300',
+    glow: 'from-blue-400/30 to-indigo-400/10',
+  },
+  'friendship-style': {
+    icon: 'tabler:users-group',
+    tile: 'from-rose-100 to-pink-100 dark:from-rose-500/30 dark:to-pink-500/20',
+    iconColor: 'text-rose-600 dark:text-rose-300',
+    glow: 'from-rose-400/30 to-pink-400/10',
+  },
   'money-personality': {
     icon: 'tabler:coin',
     tile: 'from-yellow-100 to-amber-100 dark:from-yellow-500/25 dark:to-amber-500/20',

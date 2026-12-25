@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kuis Jurusan Perguruan Tinggi",
+  "navTitle": "Jurusan Perguruan Tinggi",
+  "tagline": "Temukan bidang studi yang sesuai dengan cara berpikir Anda sebenarnya",
+  "metaDescription": "Kuis jurusan perguruan tinggi gratis dengan 32 pertanyaan untuk siswa. Temukan bidang studi yang cocok untuk Anda — teknologi, kesehatan, bisnis, seni, pendidikan, sains, hukum, atau media — dan buka panduan utama lengkap Anda seharga $9,90.",
+  "resultLabel": "Bidang yang paling cocok untuk Anda",
+  "resultMeta": "Salah satu dari delapan bidang studi",
+  "barsTitle": "Minat bidang Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri untuk minat belajar. Ini bukan penilaian akademis atau saran penerimaan. Gunakan ini sebagai titik awal, dan bicaralah dengan guru, konselor, atau orang yang bekerja di bidang tersebut sebelum memutuskan jurusan.",
+  "locked": [
+    "Bidang yang paling cocok untuk Anda dan apa yang diungkapkannya tentang cara Anda ingin bekerja",
+    "Jurusan dan kursus mana yang paling sesuai dengan bidang Anda",
+    "Petunjuk karier yang berguna untuk bidang Anda (dan seperti apa pekerjaan sehari-hari sebenarnya)",
+    "Bagaimana menguji bidang ini sebelum Anda berkomitmen pada suatu gelar",
+    "PDF bersih yang dapat Anda simpan dan diskusikan dengan orang tua atau konselor"
+  ],
+  "intro": [
+    "Memilih apa yang akan dipelajari bisa terasa seperti ujian yang tidak boleh Anda gagalkan. Kuis utama perguruan tinggi dengan 32 pertanyaan ini membahas delapan bidang studi yang luas — teknologi dan teknik, kesehatan dan kedokteran, bisnis dan keuangan, seni dan desain, pendidikan dan pekerjaan sosial, sains dan lingkungan, hukum dan kebijakan publik, serta media dan komunikasi.",
+    "Lihat bidang yang paling cocok untuk Anda secara gratis. Buka panduan utama lengkap seharga $9,90 untuk melihat jurusan dan kursus yang sesuai, arah karier di sisi lain, dan cara menguji bidang tersebut sebelum Anda berkomitmen."
+  ],
+  "highlights": [
+    "Teknologi & Rekayasa - membangun, memperbaiki, pengkodean dan sistem",
+    "Kesehatan & Pengobatan — membantu orang mendapatkan dan tetap sehat",
+    "Bisnis & Keuangan — uang, pasar, tim, dan ide",
+    "Seni & Desain — membuat sesuatu yang dapat dilihat, didengar, dan dirasakan orang",
+    "Pendidikan & Pekerjaan Sosial - mengajar, melatih dan mendukung orang",
+    "Sains & Lingkungan - penelitian, eksperimen, dan alam",
+    "Hukum, Politik & Kebijakan Publik — aturan, keadilan, dan keputusan publik",
+    "Media & Komunikasi — cerita, pesan, dan audiens"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini sama dengan tes karier?",
+      "a": "Memang ada kaitannya, namun kuis ini ditujukan kepada siswa dalam memilih bidang studi. Ini mempersempit bidang studi yang sesuai dengan minat Anda, kemudian menghubungkannya dengan jurusan dan kemungkinan karier."
+    },
+    {
+      "q": "Seberapa akurat kuis besar gratis?",
+      "a": "Ini adalah alat refleksi, bukan jaminan. Ini menunjukkan minat dan pola terkuat Anda. Gunakan hasilnya sebagai titik awal, lalu verifikasi dengan mencoba proyek kecil atau berbicara dengan orang yang mempelajari bidang tersebut."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: bidang yang paling sesuai dan delapan bilah skor. Dibayar ($9,90, satu kali): panduan utama lengkap dengan jurusan yang cocok, arahan karier, dan cara menguji lapangan sebelum Anda melamar."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    },
+    {
+      "q": "Apakah hasilnya berlaku di luar AS?",
+      "a": "Ya. Bidang dan jurusannya luas, dan Anda dapat memetakan saran ke derajat dan rute masuk yang tersedia di tempat Anda tinggal."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Teknologi & Rekayasa"
+    },
+    {
+      "key": "health",
+      "name": "Kesehatan & Pengobatan"
+    },
+    {
+      "key": "business",
+      "name": "Bisnis & Keuangan"
+    },
+    {
+      "key": "arts",
+      "name": "Seni & Desain"
+    },
+    {
+      "key": "social",
+      "name": "Pendidikan & Pekerjaan Sosial"
+    },
+    {
+      "key": "science",
+      "name": "Sains & Lingkungan"
+    },
+    {
+      "key": "law",
+      "name": "Hukum & Kebijakan Publik"
+    },
+    {
+      "key": "media",
+      "name": "Media & Komunikasi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Saya senang mencari tahu cara kerja perangkat lunak, aplikasi, atau mesin."
+    },
+    {
+      "id": "tc2",
+      "text": "Saya suka memecahkan masalah langkah demi langkah hingga akhirnya sesuatu berjalan."
+    },
+    {
+      "id": "tc3",
+      "text": "Saya akan menikmati membangun aplikasi, situs web, atau robot sederhana."
+    },
+    {
+      "id": "tc4",
+      "text": "Saya nyaman menghabiskan waktu dengan angka, logika, dan sistem teknis."
+    },
+    {
+      "id": "he1",
+      "text": "Saya sangat peduli untuk membantu orang merasa lebih baik baik secara fisik maupun pikiran."
+    },
+    {
+      "id": "he2",
+      "text": "Saya tertarik dengan cara kerja tubuh dan penyakit manusia."
+    },
+    {
+      "id": "he3",
+      "text": "Saya akan tetap tenang membantu seseorang yang sakit atau terluka."
+    },
+    {
+      "id": "he4",
+      "text": "Pekerjaan di klinik, rumah sakit, atau laboratorium kesehatan terdengar berarti bagi saya."
+    },
+    {
+      "id": "bu1",
+      "text": "Saya suka menemukan cara untuk menghemat uang, menghasilkan uang, atau menjalankan sesuatu yang lebih baik."
+    },
+    {
+      "id": "bu2",
+      "text": "Saya senang memimpin tim atau menyampaikan ide."
+    },
+    {
+      "id": "bu3",
+      "text": "Saya ingin tahu tentang cara kerja perusahaan, pasar, dan uang."
+    },
+    {
+      "id": "bu4",
+      "text": "Saya akan menikmati menjalankan bisnis kecil saya sendiri atau proyek dengan anggaran terbatas."
+    },
+    {
+      "id": "ar1",
+      "text": "Saya suka membuat sesuatu yang terlihat, terdengar atau terasa indah."
+    },
+    {
+      "id": "ar2",
+      "text": "Saya memperhatikan desain, warna dan gaya dalam hal sehari-hari."
+    },
+    {
+      "id": "ar3",
+      "text": "Saya menikmati menggambar, mengedit, mendesain, atau berkreasi sebagai cara untuk mengekspresikan ide."
+    },
+    {
+      "id": "ar4",
+      "text": "Saya ingin membangun portofolio karya kreatif."
+    },
+    {
+      "id": "so1",
+      "text": "Saya menikmati menjelaskan berbagai hal sampai seseorang akhirnya memahaminya."
+    },
+    {
+      "id": "so2",
+      "text": "Saya suka membantu orang menyelesaikan masalah dan rencana mereka."
+    },
+    {
+      "id": "so3",
+      "text": "Saya dapat melihat diri saya mengajar, membimbing, atau mendukung anak-anak atau orang dewasa."
+    },
+    {
+      "id": "so4",
+      "text": "Mendengarkan orang lain dan membuat mereka merasa dilibatkan memberi saya energi."
+    },
+    {
+      "id": "sc1",
+      "text": "Saya ingin memahami bagaimana sebenarnya alam, materi, atau alam semesta bekerja."
+    },
+    {
+      "id": "sc2",
+      "text": "Saya senang melakukan eksperimen atau penelitian untuk menguji suatu ide."
+    },
+    {
+      "id": "sc3",
+      "text": "Saya suka subjek di mana Anda bertanya mengapa dan mencari bukti."
+    },
+    {
+      "id": "sc4",
+      "text": "Pekerjaan di laboratorium, di lapangan, atau di penelitian terdengar menarik."
+    },
+    {
+      "id": "la1",
+      "text": "Saya suka memperdebatkan suatu hal dengan hati-hati dan melihat kedua sisi."
+    },
+    {
+      "id": "la2",
+      "text": "Saya memperhatikan ketika ada sesuatu yang tidak adil dan ingin memperbaiki aturan di baliknya."
+    },
+    {
+      "id": "la3",
+      "text": "Saya menikmati membaca tentang hukum, politik, atau bagaimana keputusan publik dibuat."
+    },
+    {
+      "id": "la4",
+      "text": "Saya bisa membayangkan berbicara mewakili orang lain dalam debat atau suasana resmi."
+    },
+    {
+      "id": "me1",
+      "text": "Saya menikmati menceritakan kisah-kisah yang orang ingin tonton atau baca."
+    },
+    {
+      "id": "me2",
+      "text": "Saya suka membuat postingan, video, podcast, atau artikel untuk audiens."
+    },
+    {
+      "id": "me3",
+      "text": "Saya memperhatikan apa yang membuat orang mengklik dan peduli dengan sebuah pesan."
+    },
+    {
+      "id": "me4",
+      "text": "Saya menikmati menulis, memfilmkan, atau menjalankan kampanye untuk suatu merek atau tujuan."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Teknologi & Rekayasa",
+      "tagline": "Anda suka membangun sesuatu yang berhasil.",
+      "summary": "Anda tertarik pada sistem, logika, dan membuat segala sesuatunya berjalan. Anda menyukai masalah dengan jawaban yang jelas dan Anda senang bereksperimen hingga akhirnya berhasil.",
+      "strengths": [
+        "Pemecahan masalah yang logis dan ketekunan ketika sesuatu gagal",
+        "Alat dan sistem teknis pembelajaran yang nyaman",
+        "Pandai mengubah ide menjadi sesuatu yang berhasil",
+        "Penasaran tentang bagaimana segala sesuatunya dibangun di bawahnya"
+      ],
+      "growth": [
+        "Anda mungkin terburu-buru membangun sebelum memeriksa apa yang sebenarnya dibutuhkan orang",
+        "Anda bisa menjadi tidak sabar dengan masalah emosional yang terbuka",
+        "Komunikasi dan kerja tim sama pentingnya dengan kode atau mesin"
+      ],
+      "work": "Jurusan yang harus diperhatikan: ilmu komputer, rekayasa perangkat lunak, ilmu data, sistem informasi, teknik elektro atau mesin. Arahan umumnya mencakup pengembang perangkat lunak, analis data, insinyur, pembuat produk, dan dukungan teknis. Pekerjaan sehari-hari banyak berfokus pada pemecahan masalah, pengujian, dan peningkatan.",
+      "tips": [
+        "Bangun satu proyek kecil bulan ini — situs, skrip, atau perbaikan sederhana",
+        "Cobalah kursus intro pemrograman, teknik, atau data sebelum melakukan",
+        "Bicaralah dengan salah satu siswa atau pekerja di lapangan tentang minggu normal",
+        "Periksa persyaratan matematika untuk gelar yang Anda pertimbangkan"
+      ]
+    },
+    "health": {
+      "name": "Kesehatan & Pengobatan",
+      "tagline": "Anda ingin pekerjaan Anda membantu seseorang merasa lebih baik.",
+      "summary": "Anda penuh perhatian, praktis di bawah tekanan, dan tertarik dengan cara kerja orang lain. Anda menyukai gagasan tentang pekerjaan yang memberikan perbedaan nyata pada kesehatan atau kesejahteraan seseorang.",
+      "strengths": [
+        "Mantap dan peduli dengan orang yang sedang berjuang",
+        "Pandai menindaklanjuti proses terperinci",
+        "Bersedia mempelajari konten keras yang membuahkan hasil nanti",
+        "Rasa tanggung jawab yang kuat terhadap orang lain"
+      ],
+      "growth": [
+        "Anda mungkin mendahulukan kebutuhan orang lain dibandingkan energi Anda sendiri",
+        "Beberapa jalur kesehatan bersifat panjang dan kompetitif – rencanakan untuk jangka panjang",
+        "Anda harus baik-baik saja dengan darah, tekanan, dan percakapan yang sulit"
+      ],
+      "work": "Jurusan yang harus diperhatikan: keperawatan, kedokteran, kesehatan masyarakat, farmasi, fisioterapi, ilmu biomedis. Arahan umum termasuk perawat, dokter, apoteker, peneliti kesehatan atau administrator layanan kesehatan. Pekerjaan sehari-hari memadukan perawatan yang berhubungan dengan manusia, ilmu pengetahuan, dan prosedur yang ketat.",
+      "tips": [
+        "Menjadi sukarelawan atau bekerja paruh waktu di lingkungan yang berhubungan dengan perawatan",
+        "Tanggapi biologi atau kimia dengan serius - keduanya menjaga derajat kesehatan tetap terbuka",
+        "Bicaralah dengan perawat, apoteker, atau dokter tentang bagian pekerjaan yang membosankan",
+        "Cari tahu durasi dan biaya gelar di negara Anda"
+      ]
+    },
+    "business": {
+      "name": "Bisnis & Keuangan",
+      "tagline": "Anda suka membuat segala sesuatunya berjalan dengan baik — dan membuatnya berkembang.",
+      "summary": "Anda ingin tahu tentang uang, pasar, dan cara kerja organisasi. Anda suka membuat keputusan, mengumpulkan orang, dan melihat rencana membuahkan hasil nyata.",
+      "strengths": [
+        "Pandai dalam melihat peluang dan mempertimbangkan trade-off",
+        "Nyaman memimpin ketika kelompok membutuhkan arahan",
+        "Praktis dengan angka, uang, dan rencana",
+        "Pandai menjelaskan suatu ide kepada orang lain"
+      ],
+      "growth": [
+        "Anda bisa mengejar peluang berikutnya dan kehilangan kesabaran dengan detail",
+        "Tidak setiap masalah adalah kompetisi - perhatikan semangat kerja",
+        "Etika dan kepercayaan jangka panjang lebih penting daripada kemenangan cepat"
+      ],
+      "work": "Jurusan yang harus diperhatikan: administrasi bisnis, keuangan, akuntansi, ekonomi, pemasaran, bisnis internasional. Arahan umum termasuk analis, akuntan, manajer operasi, penjualan, konsultan atau pendiri. Pekerjaan sehari-hari adalah rapat, angka, pengambilan keputusan, dan berbicara dengan orang.",
+      "tips": [
+        "Jalankan proyek uang kecil: anggaran, barang sampingan yang dijual kembali, atau anggaran klub",
+        "Cobalah kursus spreadsheet dan dasar-dasar akuntansi",
+        "Bergabunglah dengan klub bisnis atau keuangan di sekolah atau universitas",
+        "Wawancarai seseorang yang menjalankan bisnis lokal tentang minggu mereka"
+      ]
+    },
+    "arts": {
+      "name": "Seni & Desain",
+      "tagline": "Anda melihat dunia dalam gambar, bentuk, dan suara.",
+      "summary": "Anda visual, orisinal, dan paling bahagia dalam membuat sesuatu. Anda memperhatikan keindahan dan desain dalam kehidupan sehari-hari, dan Anda menyukai pekerjaan yang mengutamakan selera Anda.",
+      "strengths": [
+        "Mata visual atau kreatif yang kuat",
+        "Ide orisinal dan kemauan untuk bereksperimen",
+        "Pandai mengungkapkan perasaan dan pesan melalui pekerjaan",
+        "Disiplin ketika Anda peduli dengan suatu proyek"
+      ],
+      "growth": [
+        "Anda mungkin menunggu inspirasi daripada berlatih secara konsisten",
+        "Penolakan yang kreatif bisa menyakitkan - bangunlah rutinitas untuk terus melakukannya",
+        "Pelajari cukup banyak tentang anggaran dan klien untuk melindungi pekerjaan Anda"
+      ],
+      "work": "Jurusan yang harus diperhatikan: desain grafis, arsitektur, ilustrasi, fashion, desain industri, film atau animasi. Arahan umum termasuk desainer, ilustrator, arsitek, animator, atau direktur kreatif. Pekerjaan sehari-hari adalah membuat, mengedit, mengkritik dan menyajikan ide.",
+      "tips": [
+        "Mulailah portofolio kecil dengan tiga bagian yang sudah jadi",
+        "Cobalah kursus desain atau menggambar gratis selama seminggu",
+        "Tanyakan kepada seorang desainer yang bekerja bagaimana mereka mendapatkan pekerjaan berbayar pertama mereka",
+        "Periksa portofolio atau tes masuk apa yang dibutuhkan kursus pilihan Anda"
+      ]
+    },
+    "social": {
+      "name": "Pendidikan & Pekerjaan Sosial",
+      "tagline": "Anda suka membantu orang tumbuh menjadi diri mereka sendiri.",
+      "summary": "Anda sabar, memberi semangat, dan pandai membaca orang. Anda mendapatkan energi dengan menjelaskan, mendengarkan, dan membantu seseorang melewati masa-masa sulit.",
+      "strengths": [
+        "Pandai menjelaskan sesuatu dengan bahasa yang sederhana dan sabar",
+        "Hangat dan tenang dengan orang-orang dari latar belakang berbeda",
+        "Pemberitahuan ketika seseorang ditinggalkan atau mengalami kesulitan",
+        "Pandai membangun kepercayaan dari waktu ke waktu"
+      ],
+      "growth": [
+        "Anda bisa membawa pulang masalah orang lain",
+        "Anda perlu melindungi waktu Anda sendiri dan menetapkan batasan",
+        "Tidak semua orang ingin berubah – belajarlah untuk mundur"
+      ],
+      "work": "Jurusan yang harus diperhatikan: pendidikan, pekerjaan sosial, pendidikan anak usia dini, konseling, sosiologi atau psikologi. Arahan yang umum mencakup peran guru, pekerja sosial, konselor, pekerja muda, atau peran yang berfokus pada manusia di bidang SDM. Pekerjaan sehari-hari adalah orang-orang, perencanaan dan percakapan yang sulit.",
+      "tips": [
+        "Mengajar siswa yang lebih muda atau menjadi sukarelawan dengan anak-anak selama beberapa minggu",
+        "Kunjungi atau bayangkan ruang kelas atau pusat komunitas",
+        "Periksa persyaratan sertifikasi dan lisensi untuk guru di wilayah Anda",
+        "Bacalah satu pengantar singkat tentang psikologi atau perkembangan anak"
+      ]
+    },
+    "science": {
+      "name": "Sains & Lingkungan",
+      "tagline": "Anda ingin memahami cara kerja sebenarnya.",
+      "summary": "Anda bertanya mengapa, Anda menyukai bukti dan Anda senang mendalami suatu subjek. Anda ingin memahami alam atau menguji ide dengan benar.",
+      "strengths": [
+        "Rasa ingin tahu yang kuat dan kesabaran terhadap detail",
+        "Pandai merancang tes dan membaca bukti dengan cermat",
+        "Senang menghabiskan waktu mempelajari pengetahuan yang mendalam",
+        "Jujur tentang apa yang ditunjukkan dan tidak ditunjukkan oleh data"
+      ],
+      "growth": [
+        "Anda mungkin lebih memilih penelitian daripada keputusan dunia nyata yang berantakan",
+        "Proyek yang panjang membutuhkan rutinitas agar Anda tidak terhenti",
+        "Menjelaskan pekerjaan Anda kepada non-ilmuwan adalah keterampilan yang patut dikembangkan"
+      ],
+      "work": "Jurusan yang harus diperhatikan: biologi, kimia, fisika, matematika, ilmu lingkungan, ilmu bumi atau pertanian. Arahan umumnya mencakup peneliti, teknisi laboratorium, spesialis lingkungan, ilmuwan data, atau guru sains. Pekerjaan sehari-hari adalah eksperimen, analisis, kerja lapangan atau pemodelan.",
+      "tips": [
+        "Lakukan eksperimen kecil atau proyek sains warga di rumah",
+        "Tanggapi matematika dengan serius — ini membuka sebagian besar gelar sains",
+        "Bicaralah dengan peneliti atau pekerja laboratorium tentang kesehariannya",
+        "Cobalah kursus sains atau statistik online gratis"
+      ]
+    },
+    "law": {
+      "name": "Hukum & Kebijakan Publik",
+      "tagline": "Anda peduli tentang apa yang adil dan bagaimana keputusan dibuat.",
+      "summary": "Anda menyukai aturan yang jelas, argumen yang kuat, dan pemikiran tentang bagaimana orang harus memperlakukan satu sama lain. Anda memperhatikan ketika ada sesuatu yang tidak adil dan Anda ingin membantu memperbaiki sistem.",
+      "strengths": [
+        "Pandai mempertimbangkan kedua sisi argumen",
+        "Hati-hati dengan kata-kata dan detail",
+        "Bersedia bersuara ketika ada sesuatu yang tidak adil",
+        "Penasaran dengan kekuasaan, aturan, dan kehidupan publik"
+      ],
+      "growth": [
+        "Anda bisa terlibat dalam perdebatan yang tidak penting",
+        "Tidak setiap perselisihan perlu dimenangkan",
+        "Institusi yang lambat akan menguji kesabaran Anda"
+      ],
+      "work": "Jurusan yang harus diperhatikan: hukum, ilmu politik, kebijakan publik, hubungan internasional atau kriminologi. Arahan yang umum mencakup pengacara, analis kebijakan, pegawai negeri, petugas kepatuhan atau advokat untuk sebuah LSM. Pekerjaan sehari-hari adalah membaca, menulis, berdebat dan bernegosiasi.",
+      "tips": [
+        "Ikuti satu kasus pengadilan setempat atau debat kebijakan dan tulis ringkasan singkatnya",
+        "Bergabunglah dengan klub debat atau uji coba tiruan jika sekolah Anda memilikinya",
+        "Bicaralah dengan seorang pengacara atau pekerja sektor publik tentang bagian-bagian yang membosankan",
+        "Periksa ujian atau persyaratan masuk untuk gelar hukum di tempat Anda tinggal"
+      ]
+    },
+    "media": {
+      "name": "Media & Komunikasi",
+      "tagline": "Anda punya cerita untuk diceritakan — dan Anda tahu cara menjangkau orang-orang.",
+      "summary": "Anda ingin tahu tentang orang dan pesan. Anda senang menulis, membuat film, memposting, atau berbicara, dan Anda memperhatikan apa yang membuat audiens memperhatikan.",
+      "strengths": [
+        "Pandai menangkap ide dengan cara yang ingin dilihat atau dibaca orang lain",
+        "Nyaman menampilkan karya Anda di depan audiens",
+        "Cepat mempelajari platform dan format baru",
+        "Pandai mengadaptasi satu cerita untuk orang yang berbeda"
+      ],
+      "growth": [
+        "Ada banyak keributan – konsistensi lebih penting daripada viralitas",
+        "Anda dapat mengacaukan perhatian dengan kualitas",
+        "Pelajari sisi bisnisnya agar pekerjaan Anda dapat menunjang Anda"
+      ],
+      "work": "Jurusan yang harus diperhatikan: jurnalisme, komunikasi, periklanan atau hubungan masyarakat, film dan media, atau pemasaran digital. Arahan umumnya mencakup jurnalis, ahli strategi konten, spesialis PR, copywriter, produser video, atau manajer media sosial. Pekerjaan sehari-harinya adalah meneliti, membuat, menerbitkan, dan mengukur cara kerjanya.",
+      "tips": [
+        "Mulai saluran kecil, blog, atau podcast dan posting tiga kali",
+        "Wawancarai tiga orang di bidang yang menurut Anda menarik",
+        "Jalankan kampanye kecil untuk klub atau tujuan sekolah",
+        "Periksa kursus mana yang mencakup portofolio nyata atau magang"
+      ]
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Teste de estilo de amizade",
+  "navTitle": "Estilo de Amizade",
+  "tagline": "Veja que tipo de amigo você é – e o amigo que você precisa",
+  "metaDescription": "Teste de amizade gratuito com 24 perguntas. Descubra se você é o Anchor, o Spark, o Listener ou o Straight Shooter e desbloqueie seu guia de amizade completo por US$ 5,90.",
+  "resultLabel": "Seu estilo de amizade",
+  "resultMeta": "Um dos quatro estilos de amigos",
+  "barsTitle": "Seus quatro estilos de amizade",
+  "disclaimer": "Este relatório é um guia de autorreflexão sobre hábitos de amizade e comunicação. Não é terapia ou diagnóstico. Se uma amizade parecer insegura ou emocionalmente prejudicial, converse com alguém em quem você confia ou com um profissional qualificado.",
+  "locked": [
+    "Seu principal estilo de amizade e o que o motiva",
+    "O que os amigos mais apreciam em você – e o que eles podem sentir falta",
+    "Como você aparece em amizades íntimas e bate-papos em grupo",
+    "Como ser um amigo melhor sem se perder",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "Alguns amigos são aqueles que lembram do seu aniversário e aparecem no dia da mudança. Alguns transformam uma terça-feira chata em uma história. Alguns ouvem sem julgar. Alguns dizem a verdade quando você precisa ouvi-la. Este teste de 24 perguntas analisa quatro estilos de amizade: o Âncora, o Spark, o Ouvinte e o Atirador Direto.",
+    "Veja seu principal estilo de amizade gratuitamente. Desbloqueie o guia completo por US$ 5,90 para entender como seu estilo aparece em amizades íntimas, onde ele pode incomodar as pessoas e como se tornar um amigo mais estável."
+  ],
+  "highlights": [
+    "The Anchor - confiável, leal e sempre presente quando é importante",
+    "The Spark – divertido, enérgico e ótimo para unir as pessoas",
+    "O Ouvinte - calmo, empático e fácil de se abrir",
+    "The Straight Shooter - honesto, direto e bom em dar conselhos reais"
+  ],
+  "faq": [
+    {
+      "q": "Este é um teste para uma pessoa ou para amigos fazerem juntos?",
+      "a": "Esta versão é para uma pessoa – descreve o tipo de amigo que você é. Faça você mesmo e compare seu resultado com o de um amigo ou de seu melhor amigo."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Grátis: seu principal estilo de amizade e as quatro barras de pontuação. Pago ($ 5,90, uma vez): o guia completo com o que os amigos apreciam em você, pontos cegos e dicas práticas para amizades mais próximas."
+    },
+    {
+      "q": "Isso é o mesmo que um teste de melhor amigo?",
+      "a": "Não. Um teste de melhor amigo geralmente verifica quem sabe de quem são as respostas. Este teste analisa como você se apresenta naturalmente como amigo, então o resultado é útil para todos os amigos que você tem."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    },
+    {
+      "q": "Os homens também podem fazer este teste?",
+      "a": "Sim. Foi escrito para qualquer pessoa, embora seja especialmente popular entre mulheres e grupos de amigos próximos."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "A âncora"
+    },
+    {
+      "key": "spark",
+      "name": "A faísca"
+    },
+    {
+      "key": "listener",
+      "name": "O ouvinte"
+    },
+    {
+      "key": "straight",
+      "name": "O atirador direto"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Lembro-me dos pequenos detalhes que meus amigos me contam sobre suas vidas."
+    },
+    {
+      "id": "a2",
+      "text": "Os amigos sabem que podem contar comigo para aparecer quando eu disser que irei."
+    },
+    {
+      "id": "a3",
+      "text": "Eu verifico os amigos quando eles têm algo estressante chegando."
+    },
+    {
+      "id": "a4",
+      "text": "Mantenho as amizades mesmo quando não nos falamos todos os dias."
+    },
+    {
+      "id": "a5",
+      "text": "Quando um amigo está com problemas, sou uma das primeiras pessoas para quem ele liga."
+    },
+    {
+      "id": "a6",
+      "text": "Eu reservo tempo para meus amigos mesmo quando minha agenda está ocupada."
+    },
+    {
+      "id": "s1",
+      "text": "Geralmente sou eu quem sugere um plano para o fim de semana."
+    },
+    {
+      "id": "s2",
+      "text": "Posso conversar facilmente com novas pessoas e trazê-las para o grupo."
+    },
+    {
+      "id": "s3",
+      "text": "Gosto de fazer meus amigos rirem quando estão se sentindo mal."
+    },
+    {
+      "id": "s4",
+      "text": "Adoro surpreender os amigos com ideias espontâneas ou pequenas aventuras."
+    },
+    {
+      "id": "s5",
+      "text": "Trago energia para uma sala e ajudo um grupo a se soltar."
+    },
+    {
+      "id": "s6",
+      "text": "Sou rápido em comemorar boas notícias com meus amigos."
+    },
+    {
+      "id": "l1",
+      "text": "Amigos vêm até mim quando precisam conversar sobre algo."
+    },
+    {
+      "id": "l2",
+      "text": "Percebo quando o humor de um amigo muda antes de qualquer outra pessoa."
+    },
+    {
+      "id": "l3",
+      "text": "Deixei os amigos terminarem a história em vez de dar conselhos imediatamente."
+    },
+    {
+      "id": "l4",
+      "text": "Faço perguntas de acompanhamento que ajudam os amigos a se sentirem compreendidos."
+    },
+    {
+      "id": "l5",
+      "text": "Posso passar pelo dia ruim de um amigo sem tentar consertar tudo."
+    },
+    {
+      "id": "l6",
+      "text": "As pessoas me dizem que sou fácil de me abrir."
+    },
+    {
+      "id": "t1",
+      "text": "Digo a verdade aos amigos mesmo quando não é o que eles querem ouvir."
+    },
+    {
+      "id": "t2",
+      "text": "Posso apontar um relacionamento ruim ou uma decisão errada sem causar drama."
+    },
+    {
+      "id": "t3",
+      "text": "Sou direto quando planos ou promessas fracassam."
+    },
+    {
+      "id": "t4",
+      "text": "Prefiro ser honesto agora do que chateado mais tarde."
+    },
+    {
+      "id": "t5",
+      "text": "Dou conselhos práticos e específicos em vez de apenas simpatia."
+    },
+    {
+      "id": "t6",
+      "text": "Estabeleço limites claros quando os amigos exigem muito de mim."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "A âncora",
+      "tagline": "Você é o amigo para quem as pessoas ligam quando realmente importa.",
+      "summary": "Você aparece. Você se lembra do que os amigos lhe dizem, mantém sua palavra e mantém contato durante os períodos de maior movimento. As pessoas relaxam perto de você porque sabem que você não vai a lugar nenhum.",
+      "strengths": [
+        "Confiável – você faz o que disse que faria",
+        "Leal a longo prazo, não apenas quando é conveniente",
+        "Bom em perceber o que um amigo precisa antes de perguntar",
+        "Firme em uma crise quando outras pessoas entram em pânico"
+      ],
+      "growth": [
+        "Você pode carregar coisas demais silenciosamente e nunca pedir ajuda de volta",
+        "Sua firmeza pode parecer controle quando você planeja para todos",
+        "Você pode permanecer em amizades unilaterais por mais tempo do que deveria"
+      ],
+      "relationships": "Amigos confiam em você para problemas reais. Certifique-se de dizer a eles quando é você quem precisa de apoio - eles geralmente querem aparecer para ajudá-lo também.",
+      "tips": [
+        "Conte a um amigo uma coisa que você está enfrentando esta semana",
+        "Peça um favor específico em vez de dar dicas",
+        "Diga sim com menos frequência para que seu sim permaneça significativo",
+        "Planeje um hangout de baixo esforço onde ninguém precise ser organizado"
+      ]
+    },
+    "spark": {
+      "name": "A faísca",
+      "tagline": "Você transforma uma tarde comum em uma boa história.",
+      "summary": "Você traz energia, ideias e risadas. Muitas vezes é você quem faz o plano, apresenta as pessoas e tira todos de casa. Os amigos associam você à diversão e ao ímpeto.",
+      "strengths": [
+        "Fácil de conversar e bom em fazer as pessoas se sentirem incluídas",
+        "Ótimo para melhorar o clima quando um grupo fica estagnado",
+        "Rápido para comemorar as boas notícias de outras pessoas",
+        "Bom em transformar uma ideia em um plano que as pessoas realmente executam"
+      ],
+      "growth": [
+        "Você pode ficar entediado com as partes lentas e chatas da amizade",
+        "Os amigos podem não perceber que você precisa de apoio porque você parece bem",
+        "Reservar em excesso pode fazer com que você cancele as pessoas"
+      ],
+      "relationships": "Você é o amigo que faz as pessoas se sentirem vivas. Aprofunde-se tendo um momento individual mais silencioso e fazendo perguntas em vez de manter o show acontecendo.",
+      "tips": [
+        "Acompanhe uma coisa pessoal que um amigo mencionou na semana passada",
+        "Tome um café lento sem um plano ou grupo",
+        "Conte a um amigo próximo quando você estiver cansado, não apenas engraçado",
+        "Deixe uma noite de fim de semana livre para um amigo que precisa de um ouvinte"
+      ]
+    },
+    "listener": {
+      "name": "O ouvinte",
+      "tagline": "Você é o espaço seguro para o qual os amigos voltam.",
+      "summary": "Você é paciente, observador e fácil de se abrir. Os amigos trazem preocupações incompletas porque você não vai direto ao julgamento ou ao sermão.",
+      "strengths": [
+        "Muito bom em ouvir o que alguém quer dizer, não apenas o que eles dizem",
+        "Calmo e paciente com os sentimentos confusos das outras pessoas",
+        "Lembra detalhes e os traz à tona gentilmente mais tarde",
+        "Faz as pessoas se sentirem aceitas sem tentar consertá-las"
+      ],
+      "growth": [
+        "Você pode absorver o estresse dos amigos e se sentir esgotado depois",
+        "Você pode ficar quieto sobre suas próprias necessidades para manter a paz",
+        "Os amigos podem confiar em você sem perceber que é muito"
+      ],
+      "relationships": "Os amigos se sentem ouvidos com você. Proteja esse presente compartilhando também suas próprias histórias – amizades mais próximas precisam que ambas as pessoas conversem.",
+      "tips": [
+        "Compartilhe algo que o preocupa esta semana",
+        "Peça companhia a um amigo quando você se sentir deprimido",
+        "Estabeleça um limite suave quando uma longa conversa o deixar exausto",
+        "Deixe alguém cuidar de você para variar"
+      ]
+    },
+    "straight": {
+      "name": "O atirador direto",
+      "tagline": "Você diz a verdade – e salva as pessoas de decisões erradas.",
+      "summary": "Você é direto, honesto e prático. Você não finge educação e os amigos sabem que quando você diz algo, eles podem confiar.",
+      "strengths": [
+        "Honesto mesmo quando a conversa é desconfortável",
+        "Bom em detectar sinais de alerta e planos ruins com antecedência",
+        "Dá conselhos claros e úteis que as pessoas podem realmente seguir",
+        "Mantém limites saudáveis com amigos e outras pessoas"
+      ],
+      "growth": [
+        "A mensagem certa pode chegar com muita dificuldade se for apressada",
+        "Você pode parecer rude quando pretende ajudar",
+        "Alguns amigos podem esconder seus problemas se esperarem críticas"
+      ],
+      "relationships": "Você ganha confiança real. Suavize o tempo perguntando primeiro se um amigo deseja um conselho ou um ouvido atento.",
+      "tips": [
+        "Pergunte 'você quer um conselho ou apenas desabafar?' antes de você falar",
+        "Combine cada ponto honesto com algo que você realmente aprecia",
+        "Dê um feedback de cada vez",
+        "Deixe uma pequena coisa acontecer uma vez por semana"
+      ]
+    }
+  }
+}

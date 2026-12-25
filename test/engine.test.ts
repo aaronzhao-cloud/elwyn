@@ -37,8 +37,8 @@ function testOf(slug: string): TestDef {
   return t;
 }
 
-test('registry: nine tests, unique slugs, sorted by order, every JSON file registered', () => {
-  assert.equal(TESTS.length, 9);
+test('registry: eleven tests, unique slugs, sorted by order, every JSON file registered', () => {
+  assert.equal(TESTS.length, 11);
   const slugs = TESTS.map((t) => t.slug);
   assert.equal(new Set(slugs).size, slugs.length);
   const orders = TESTS.map((t) => t.order);
@@ -69,6 +69,8 @@ test('generic tests: question banks are valid and sessions are balanced', () => 
     'overseas-adjustment': 30,
     'burnout-check': 24,
     'money-personality': 20,
+    'major-fit': 32,
+    'friendship-style': 24,
   };
   for (const t of TESTS.filter((x) => x.engine !== 'career')) {
     const dims = (t.dimensions ?? []).map((d) => d.key);

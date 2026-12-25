@@ -56,7 +56,7 @@
     "heroTagline": "Önértékelések",
     "heroTitleA": "Ismerd meg magad egy kicsit jobban.",
     "heroTitleB": "Tekintse meg eredményét ingyenesen.",
-    "heroSubtitle": "Kilenc gyors önértékelés – a szakmai alkalmasságtól és a személyiségtípustól a kötődési stílusig, a kommunikációig, a pénzbeli szokásokig és a kiégésig. Válaszoljon őszintén, tekintse meg az eredményt ingyenesen, és csak akkor nyissa meg a teljes jelentést, ha szeretné a részleteket.",
+    "heroSubtitle": "Gyors önértékelés – a pályaválasztástól és a személyiségtípustól a kötődési stílusig, a barátságig, a tanulásig, a pénzbeli szokásokig és a kiégésig. Válaszoljon őszintén, tekintse meg az eredményt ingyenesen, és csak akkor nyissa meg a teljes jelentést, ha szeretné a részleteket.",
     "browseAll": "Böngésszen az összes teszt között",
     "careerFit": "Karrier alkalmassági teszt",
     "noteTitle": "Tervezés szerint őszinte:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Válasszon egy tesztet",
-        "description": "Kilenc teszt a munkáról, a személyiségről, a kapcsolatokról, a tanulásról, a pénzről és a stresszről."
+        "description": "Tesztek a munkáról, a személyiségről, a kapcsolatokról, a barátságról, a tanulásról, a tanulásról, a pénzről és a stresszről."
       },
       {
         "title": "2. Válaszolj őszintén",

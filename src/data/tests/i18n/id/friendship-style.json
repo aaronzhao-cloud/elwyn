@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tes Gaya Persahabatan",
+  "navTitle": "Gaya Persahabatan",
+  "tagline": "Lihat teman seperti apa Anda — dan teman yang Anda butuhkan",
+  "metaDescription": "Tes persahabatan 24 pertanyaan gratis. Cari tahu apakah Anda adalah Penyiar, Percikan, Pendengar, atau Penembak Lurus, lalu buka panduan persahabatan lengkap Anda seharga $5,90.",
+  "resultLabel": "Gaya persahabatan Anda",
+  "resultMeta": "Salah satu dari empat gaya teman",
+  "barsTitle": "Empat gaya persahabatan Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri tentang kebiasaan persahabatan dan komunikasi. Ini bukan terapi atau diagnosis. Jika pertemanan terasa tidak aman atau berbahaya secara emosional, bicaralah dengan seseorang yang Anda percaya atau profesional yang berkualifikasi.",
+  "locked": [
+    "Gaya persahabatan utama Anda dan apa yang mendorongnya",
+    "Apa yang paling dihargai teman Anda tentang Anda — dan apa yang mungkin mereka rindukan",
+    "Bagaimana Anda muncul dalam pertemanan dekat dan obrolan grup",
+    "Bagaimana menjadi teman yang lebih baik tanpa kehilangan diri sendiri",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Beberapa teman adalah orang-orang yang mengingat hari ulang tahun Anda dan muncul di hari pindahan. Beberapa orang mengubah hari Selasa yang membosankan menjadi sebuah cerita. Ada yang mendengarkan tanpa menghakimi. Beberapa orang mengatakan yang sebenarnya saat Anda perlu mendengarnya. Tes 24 pertanyaan ini mengamati empat gaya persahabatan: Jangkar, Percikan, Pendengar, dan Penembak Lurus.",
+    "Lihat gaya pertemanan utama Anda secara gratis. Buka panduan lengkap seharga $5,90 untuk memahami bagaimana gaya Anda muncul dalam persahabatan dekat, di mana hal itu dapat membuat orang salah paham, dan bagaimana menjadi teman yang lebih setia."
+  ],
+  "highlights": [
+    "Sang Jangkar — dapat diandalkan, setia, dan selalu ada saat dibutuhkan",
+    "The Spark — menyenangkan, energik, dan hebat dalam menyatukan orang",
+    "Pendengar - tenang, empati, dan mudah terbuka",
+    "The Straight Shooter - jujur, lugas, dan pandai memberikan nasihat nyata"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini ujian untuk satu orang atau untuk diikuti teman-teman?",
+      "a": "Versi ini ditujukan untuk satu orang — versi ini menggambarkan teman seperti apa Anda. Ambillah sendiri, lalu bandingkan hasilnya dengan teman atau sahabatmu."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: gaya pertemanan utama Anda dan empat bilah skor. Dibayar ($5,90, satu kali): panduan lengkap tentang apa yang dihargai teman tentang Anda, titik buta, dan tip praktis untuk persahabatan yang lebih dekat."
+    },
+    {
+      "q": "Apakah ini sama dengan kuis sahabat?",
+      "a": "Tidak. Kuis sahabat biasanya memeriksa siapa yang tahu jawaban siapa. Tes ini melihat bagaimana Anda secara alami tampil sebagai teman, sehingga hasilnya berguna untuk setiap teman yang Anda miliki."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    },
+    {
+      "q": "Bisakah pria mengikuti tes ini juga?",
+      "a": "Ya. Ini ditulis untuk siapa saja, meskipun sangat populer di kalangan wanita dan kelompok teman dekat."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Jangkar"
+    },
+    {
+      "key": "spark",
+      "name": "Percikan"
+    },
+    {
+      "key": "listener",
+      "name": "Pendengar"
+    },
+    {
+      "key": "straight",
+      "name": "Penembak Lurus"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Saya ingat detail kecil yang diceritakan teman-teman saya tentang kehidupan mereka."
+    },
+    {
+      "id": "a2",
+      "text": "Teman-teman tahu bahwa mereka dapat mengandalkan saya untuk muncul ketika saya mengatakan saya akan melakukannya."
+    },
+    {
+      "id": "a3",
+      "text": "Saya memeriksa teman-teman ketika mereka mempunyai sesuatu yang membuat stres."
+    },
+    {
+      "id": "a4",
+      "text": "Saya menjaga persahabatan tetap berjalan meskipun kami tidak berbicara setiap hari."
+    },
+    {
+      "id": "a5",
+      "text": "Ketika seorang teman dalam kesulitan, saya adalah salah satu orang pertama yang mereka hubungi."
+    },
+    {
+      "id": "a6",
+      "text": "Saya menyediakan waktu untuk teman-teman saya meskipun jadwal saya sibuk."
+    },
+    {
+      "id": "s1",
+      "text": "Saya biasanya orang yang menyarankan rencana untuk akhir pekan."
+    },
+    {
+      "id": "s2",
+      "text": "Saya dapat berbicara dengan orang baru dengan mudah dan membawa mereka ke dalam grup."
+    },
+    {
+      "id": "s3",
+      "text": "Aku senang membuat teman-temanku tertawa ketika mereka sedang sedih."
+    },
+    {
+      "id": "s4",
+      "text": "Saya suka mengejutkan teman-teman dengan ide-ide spontan atau petualangan kecil."
+    },
+    {
+      "id": "s5",
+      "text": "Saya membawa energi ke sebuah ruangan dan membantu kelompok untuk bersantai."
+    },
+    {
+      "id": "s6",
+      "text": "Saya cepat merayakan kabar baik dengan teman-teman saya."
+    },
+    {
+      "id": "l1",
+      "text": "Teman datang kepada saya ketika mereka perlu membicarakan sesuatu."
+    },
+    {
+      "id": "l2",
+      "text": "Saya memperhatikan ketika suasana hati seorang teman berubah sebelum orang lain berubah."
+    },
+    {
+      "id": "l3",
+      "text": "Saya membiarkan teman-teman menyelesaikan ceritanya daripada langsung memberi nasihat."
+    },
+    {
+      "id": "l4",
+      "text": "Saya mengajukan pertanyaan lanjutan yang membantu teman merasa dipahami."
+    },
+    {
+      "id": "l5",
+      "text": "Saya bisa melewati hari buruk seorang teman tanpa berusaha memperbaiki semuanya."
+    },
+    {
+      "id": "l6",
+      "text": "Kata orang, aku mudah untuk terbuka."
+    },
+    {
+      "id": "t1",
+      "text": "Saya mengatakan kebenaran kepada teman-teman meskipun itu bukan hal yang ingin mereka dengar."
+    },
+    {
+      "id": "t2",
+      "text": "Saya dapat menunjukkan hubungan yang buruk atau keputusan yang buruk tanpa menimbulkan drama."
+    },
+    {
+      "id": "t3",
+      "text": "Saya berterus terang ketika rencana atau janji gagal."
+    },
+    {
+      "id": "t4",
+      "text": "Aku lebih baik jujur ​​sekarang daripada kecewa di kemudian hari."
+    },
+    {
+      "id": "t5",
+      "text": "Saya memberikan nasihat yang spesifik dan praktis, bukan sekedar simpati."
+    },
+    {
+      "id": "t6",
+      "text": "Saya menetapkan batasan yang jelas ketika teman meminta terlalu banyak dari saya."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Jangkar",
+      "tagline": "Anda adalah teman yang dihubungi orang-orang pada saat hal itu benar-benar penting.",
+      "summary": "Anda muncul. Anda ingat apa yang dikatakan teman Anda, menepati janji Anda, dan tetap berhubungan selama musim sibuk. Orang-orang bersantai di sekitar Anda karena mereka tahu Anda tidak akan kemana-mana.",
+      "strengths": [
+        "Dapat diandalkan - Anda melakukan apa yang Anda katakan akan Anda lakukan",
+        "Setia dalam jangka panjang, tidak hanya pada saat nyaman",
+        "Pandai memperhatikan apa yang dibutuhkan teman sebelum mereka memintanya",
+        "Mantap dalam krisis ketika orang lain panik"
+      ],
+      "growth": [
+        "Anda mungkin diam-diam membawa terlalu banyak barang dan tidak pernah meminta bantuan kembali",
+        "Kemantapan Anda bisa terlihat seperti kendali ketika Anda membuat rencana untuk semua orang",
+        "Anda mungkin tetap menjalin persahabatan sepihak lebih lama dari yang seharusnya"
+      ],
+      "relationships": "Teman mempercayai Anda dengan masalah nyata. Pastikan Anda memberi tahu mereka kapan Andalah yang membutuhkan dukungan — mereka biasanya juga ingin hadir untuk Anda.",
+      "tips": [
+        "Ceritakan kepada seorang teman satu hal yang sedang Anda geluti minggu ini",
+        "Mintalah bantuan spesifik alih-alih memberi isyarat",
+        "Katakan ya lebih jarang agar jawaban ya Anda tetap bermakna",
+        "Rencanakan satu tempat nongkrong yang mudah dan tidak perlu ada orang yang terorganisir"
+      ]
+    },
+    "spark": {
+      "name": "Percikan",
+      "tagline": "Anda mengubah sore yang biasa menjadi cerita yang bagus.",
+      "summary": "Anda membawa energi, ide, dan tawa. Seringkali Andalah yang membuat rencana, memperkenalkan orang, dan mengajak semua orang keluar rumah. Teman mengasosiasikan Anda dengan kesenangan dan momentum.",
+      "strengths": [
+        "Mudah diajak bicara dan pandai membuat orang merasa diikutsertakan",
+        "Hebat dalam mengangkat suasana hati ketika suatu kelompok menjadi datar",
+        "Cepat merayakan kabar baik orang lain",
+        "Pandai mengubah ide menjadi rencana yang benar-benar dilakukan orang"
+      ],
+      "growth": [
+        "Anda bisa bosan dengan bagian persahabatan yang lambat dan membosankan",
+        "Teman-teman mungkin tidak menyadari bahwa Anda membutuhkan dukungan karena Anda tampak baik-baik saja",
+        "Pemesanan yang berlebihan dapat membuat Anda membatalkan pemesanan pada orang lain"
+      ],
+      "relationships": "Anda adalah teman yang membuat orang merasa hidup. Perdalam hal tersebut dengan mengadakan waktu berduaan yang lebih tenang dan mengajukan pertanyaan alih-alih membuat pertunjukan tetap berjalan.",
+      "tips": [
+        "Tindak lanjuti satu hal pribadi yang disebutkan teman minggu lalu",
+        "Minumlah satu kopi perlahan tanpa rencana atau kelompok",
+        "Ceritakan pada teman dekat saat kamu sedang lelah, bukan sekadar lucu-lucuan",
+        "Berikan satu malam akhir pekan gratis untuk seorang teman yang membutuhkan pendengar"
+      ]
+    },
+    "listener": {
+      "name": "Pendengar",
+      "tagline": "Anda adalah tempat aman tempat teman Anda kembali.",
+      "summary": "Anda sabar, jeli, dan mudah terbuka. Teman memberi Anda kekhawatiran yang setengah jadi karena Anda tidak langsung menghakimi atau menceramahi.",
+      "strengths": [
+        "Sangat pandai mendengarkan apa yang dimaksud seseorang, bukan hanya apa yang dikatakannya",
+        "Tenang dan sabar menghadapi perasaan orang lain yang berantakan",
+        "Mengingat detailnya dan membahasnya dengan lembut nanti",
+        "Membuat orang merasa diterima tanpa berusaha memperbaikinya"
+      ],
+      "growth": [
+        "Anda mungkin menyerap stres teman dan merasa terkuras setelahnya",
+        "Anda bisa tetap diam tentang kebutuhan Anda sendiri untuk menjaga perdamaian",
+        "Teman mungkin bersandar pada Anda tanpa menyadarinya"
+      ],
+      "relationships": "Teman merasa didengarkan bersamamu. Lindungi hadiah itu dengan berbagi cerita Anda juga — persahabatan yang lebih dekat membutuhkan pembicaraan dari kedua belah pihak.",
+      "tips": [
+        "Bagikan satu hal yang Anda khawatirkan minggu ini",
+        "Mintalah teman untuk ditemani saat Anda merasa sedih",
+        "Tetapkan batas yang lembut ketika obrolan panjang membuat Anda kelelahan",
+        "Biarkan seseorang menjaga Anda untuk perubahan"
+      ]
+    },
+    "straight": {
+      "name": "Penembak Lurus",
+      "tagline": "Anda mengatakan yang sebenarnya – dan menyelamatkan orang dari keputusan yang buruk.",
+      "summary": "Anda lugas, jujur, dan praktis. Anda tidak melakukan kesopanan palsu, dan teman Anda tahu bahwa ketika Anda mengatakan sesuatu, mereka dapat memercayainya.",
+      "strengths": [
+        "Jujur meskipun percakapannya tidak nyaman",
+        "Pandai mengenali tanda bahaya dan rencana buruk sejak dini",
+        "Memberikan saran yang jelas dan berguna yang dapat ditindaklanjuti oleh orang-orang",
+        "Memegang batasan yang sehat dengan teman dan orang lain"
+      ],
+      "growth": [
+        "Pesan yang tepat bisa sangat sulit disampaikan jika terburu-buru",
+        "Anda mungkin terlihat blak-blakan saat ingin membantu",
+        "Beberapa teman mungkin menyembunyikan masalah dari Anda jika mereka mengharapkan kritik"
+      ],
+      "relationships": "Anda mendapatkan kepercayaan nyata. Kurangi waktunya dengan menanyakan terlebih dahulu apakah seorang teman menginginkan nasihat atau telinga yang mendengarkan.",
+      "tips": [
+        "Tanyakan 'apakah kamu ingin saran atau sekedar curhat?' sebelum Anda berbicara",
+        "Pasangkan setiap poin jujur dengan sesuatu yang benar-benar Anda hargai",
+        "Berikan umpan balik satu per satu",
+        "Biarkan hal kecil dilakukan seminggu sekali"
+      ]
+    }
+  }
+}

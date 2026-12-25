@@ -56,7 +56,7 @@
     "heroTagline": "Penilaian diri",
     "heroTitleA": "Kenali diri Anda sedikit lebih baik.",
     "heroTitleB": "Lihat hasil Anda gratis.",
-    "heroSubtitle": "Sembilan penilaian diri secara cepat — mulai dari kesesuaian karier dan tipe kepribadian hingga gaya keterikatan, komunikasi, kebiasaan keuangan, dan kelelahan. Jawab dengan jujur, lihat hasil Anda secara gratis, dan buka laporan lengkap hanya jika Anda menginginkan detailnya.",
+    "heroSubtitle": "Penilaian diri secara cepat — mulai dari kesesuaian karier dan tipe kepribadian hingga gaya keterikatan, persahabatan, studi, kebiasaan keuangan, dan kelelahan. Jawab dengan jujur, lihat hasil Anda secara gratis, dan buka laporan lengkap hanya jika Anda menginginkan detailnya.",
     "browseAll": "Jelajahi semua tes",
     "careerFit": "Tes kecocokan karir",
     "noteTitle": "Jujur menurut desain:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Pilih tes",
-        "description": "Sembilan tes meliputi pekerjaan, kepribadian, hubungan, pembelajaran, uang dan stres."
+        "description": "Tes meliputi pekerjaan, kepribadian, hubungan, persahabatan, studi, pembelajaran, uang dan stres."
       },
       {
         "title": "2. Jawablah dengan jujur",

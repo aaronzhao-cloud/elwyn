@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test de stil de prietenie",
+  "navTitle": "Stilul de prietenie",
+  "tagline": "Vezi ce fel de prieten ești – și prietenul de care ai nevoie",
+  "metaDescription": "Test gratuit de prietenie cu 24 de întrebări. Aflați dacă sunteți Ancora, Sparkul, Ascultătorul sau Straight Shooter, apoi deblocați-vă ghidul complet de prietenie pentru 5,90 USD.",
+  "resultLabel": "Stilul tău de prietenie",
+  "resultMeta": "Unul dintre cele patru stiluri de prieteni",
+  "barsTitle": "Cele patru stiluri de prietenie ale tale",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție despre obiceiurile de prietenie și comunicare. Nu este o terapie sau un diagnostic. Dacă o prietenie se simte nesigură sau dăunătoare emoțional, vorbește cu cineva în care ai încredere sau cu un profesionist calificat.",
+  "locked": [
+    "Stilul tău principal de prietenie și ceea ce îl motivează",
+    "Ceea ce prietenii apreciază cel mai mult la tine – și ce le poate lipsi",
+    "Cum apari în prietenii strânse și în chat-urile de grup",
+    "Cum să fii un prieten mai bun fără să te pierzi",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Unii prieteni sunt cei care își amintesc de ziua ta și apar în ziua mutării. Unii transformă o zi de marți plictisitoare într-o poveste. Unii ascultă fără să judece. Unii îți spun adevărul atunci când trebuie să-l auzi. Acest test de 24 de întrebări analizează patru stiluri de prietenie: Ancora, Sparkul, Ascultătorul și Straight Shooter.",
+    "Vezi gratuit stilul tău principal de prietenie. Deblocați ghidul complet pentru 5,90 USD pentru a înțelege cum se manifestă stilul dvs. în relațiile de prietenie apropiate, unde poate afecta oamenii în mod greșit și cum să deveniți un prieten mai ferm."
+  ],
+  "highlights": [
+    "Ancora — de încredere, loială și mereu acolo când contează",
+    "The Spark — distractiv, energic și grozav în a aduce oamenii împreună",
+    "Ascultătorul – calm, empatic și ușor de deschis",
+    "The Straight Shooter — cinstit, direct și bun în a oferi sfaturi reale"
+  ],
+  "faq": [
+    {
+      "q": "Este acesta un test pentru o persoană sau pentru prieteni pe care să-l facă împreună?",
+      "a": "Această versiune este pentru o singură persoană - descrie tipul de prieten care ești. Ia-l singur, apoi compară rezultatul cu un prieten sau cu cel mai bun prieten al tău."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: stilul tău principal de prietenie și cele patru bare de scor. Plătit (5,90 USD, o singură dată): ghidul complet cu ceea ce prietenii apreciază la tine, punctele moarte și sfaturi practice pentru prietenii mai strânse."
+    },
+    {
+      "q": "Este același lucru cu un test pentru cel mai bun prieten?",
+      "a": "Nu. Un test pentru cei mai buni prieteni verifică de obicei cine știe ale cui răspunsuri. Acest test analizează modul în care apari în mod natural ca prieten, astfel încât rezultatul este util cu fiecare prieten pe care îl ai."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    },
+    {
+      "q": "Pot bărbații să facă și acest test?",
+      "a": "Da. Este scris pentru oricine, chiar dacă este deosebit de popular printre femei și grupurile de prieteni apropiați."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Ancora"
+    },
+    {
+      "key": "spark",
+      "name": "Scânteia"
+    },
+    {
+      "key": "listener",
+      "name": "Ascultătorul"
+    },
+    {
+      "key": "straight",
+      "name": "Tragatorul drept"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Îmi amintesc micile detalii despre viețile lor prietenii mei."
+    },
+    {
+      "id": "a2",
+      "text": "Prietenii știu că se pot baza pe mine să apar când spun că voi face."
+    },
+    {
+      "id": "a3",
+      "text": "Mă uit la prieteni când au ceva stresant."
+    },
+    {
+      "id": "a4",
+      "text": "Îmi mențin prieteniile chiar și atunci când nu vorbim în fiecare zi."
+    },
+    {
+      "id": "a5",
+      "text": "Când un prieten are probleme, sunt unul dintre primii pe care îi sună."
+    },
+    {
+      "id": "a6",
+      "text": "Îmi fac timp pentru prietenii mei chiar și atunci când programul meu este încărcat."
+    },
+    {
+      "id": "s1",
+      "text": "De obicei, eu sunt cel care sugerează un plan pentru weekend."
+    },
+    {
+      "id": "s2",
+      "text": "Pot să vorbesc cu oameni noi cu ușurință și să îi aduc în grup."
+    },
+    {
+      "id": "s3",
+      "text": "Îmi face plăcere să-mi fac prietenii să râdă când se simt dezamăgiți."
+    },
+    {
+      "id": "s4",
+      "text": "Ador să surprind prietenii cu idei spontane sau mici aventuri."
+    },
+    {
+      "id": "s5",
+      "text": "Aduc energie într-o cameră și ajut un grup să se relaxeze."
+    },
+    {
+      "id": "s6",
+      "text": "Sunt rapid să sărbătoresc vești bune cu prietenii mei."
+    },
+    {
+      "id": "l1",
+      "text": "Prietenii vin la mine când au nevoie să discute ceva."
+    },
+    {
+      "id": "l2",
+      "text": "Observ când starea de spirit a unui prieten se schimbă înaintea altcuiva."
+    },
+    {
+      "id": "l3",
+      "text": "Îi las pe prieteni să-și termine povestea în loc să dea sfaturi imediat."
+    },
+    {
+      "id": "l4",
+      "text": "Pun întrebări ulterioare care îi ajută pe prieteni să se simtă înțeleși."
+    },
+    {
+      "id": "l5",
+      "text": "Pot să trec peste ziua proastă a unui prieten fără să încerc să repar totul."
+    },
+    {
+      "id": "l6",
+      "text": "Oamenii îmi spun că sunt ușor să mă deschid."
+    },
+    {
+      "id": "t1",
+      "text": "Le spun prietenilor adevărul chiar și atunci când nu este ceea ce vor ei să audă."
+    },
+    {
+      "id": "t2",
+      "text": "Pot să subliniez o relație proastă sau o decizie proastă fără a provoca dramă."
+    },
+    {
+      "id": "t3",
+      "text": "Sunt direct atunci când planurile sau promisiunile scad."
+    },
+    {
+      "id": "t4",
+      "text": "Prefer să fiu sincer acum decât supărat mai târziu."
+    },
+    {
+      "id": "t5",
+      "text": "Dau sfaturi specifice, practice, în loc de doar simpatie."
+    },
+    {
+      "id": "t6",
+      "text": "Îmi stabilesc limite clare când prietenii îmi cer prea mult."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Ancora",
+      "tagline": "Tu ești prietenul pe care oamenii îl numesc atunci când contează cu adevărat.",
+      "summary": "Apari tu. Îți amintești ce îți spun prietenii, ține-ți cuvântul și rămâi în legătură în sezoanele aglomerate. Oamenii se relaxează în jurul tău pentru că știu că nu mergi nicăieri.",
+      "strengths": [
+        "De încredere - faci ceea ce ai spus că vei face",
+        "Loial pe termen lung, nu doar atunci când este convenabil",
+        "Se pricepe la a observa ce are nevoie un prieten înainte de a cere",
+        "Stabil într-o criză când alți oameni intră în panică"
+      ],
+      "growth": [
+        "S-ar putea să porți în liniște prea multe și să nu ceri niciodată ajutor înapoi",
+        "Stabilitatea ta poate arăta ca un control atunci când plănuiești pentru toată lumea",
+        "S-ar putea să rămâi în prietenii unilaterale mai mult decât ar trebui"
+      ],
+      "relationships": "Prietenii au încredere în tine cu probleme reale. Asigură-te că le spui când tu ești cel care are nevoie de sprijin - de obicei vor să apară și ei pentru tine.",
+      "tips": [
+        "Spune-i unui prieten un lucru cu care te lupți săptămâna aceasta",
+        "Cereți o favoare specifică în loc să faceți aluzii",
+        "Spune da mai rar, astfel încât daul tău să rămână semnificativ",
+        "Planifică un hangout fără efort, în care nimeni nu trebuie să fie organizat"
+      ]
+    },
+    "spark": {
+      "name": "Scânteia",
+      "tagline": "Transformi o după-amiază obișnuită într-o poveste bună.",
+      "summary": "Aduci energie, idei și râsete. Deseori, tu ești cel care face planul, îi prezinți pe oameni și îi scoți pe toți din casă. Prietenii te asociază cu distracția și impulsul.",
+      "strengths": [
+        "Ușor de vorbit și bun în a-i face pe oameni să se simtă incluși",
+        "Excelent pentru a ridica starea de spirit atunci când un grup devine plat",
+        "Rapid să sărbătorești veștile bune ale altora",
+        "Bun la transformarea unei idei într-un plan pe care oamenii îl fac de fapt"
+      ],
+      "growth": [
+        "Te poți plictisi de părțile lente și plictisitoare ale prieteniei",
+        "Prietenii s-ar putea să nu realizeze că ai nevoie de sprijin pentru că pari în regulă",
+        "O rezervare excesivă te poate face să anulezi pentru oameni"
+      ],
+      "relationships": "Tu ești prietenul care îi face pe oameni să se simtă vii. Aprofundați-l prin a avea timp mai liniștit unu-la-unu și punând întrebări în loc să continuați spectacolul.",
+      "tips": [
+        "Urmăriți un lucru personal menționat de un prieten săptămâna trecută",
+        "Bea o cafea lentă fără un plan sau un grup",
+        "Spune-i unui prieten apropiat când ești obosit, nu doar amuzant",
+        "Lăsați o seară de weekend liberă unui prieten care are nevoie de un ascultător"
+      ]
+    },
+    "listener": {
+      "name": "Ascultătorul",
+      "tagline": "Sunteți spațiul sigur în care se întorc prietenii.",
+      "summary": "Ești răbdător, observator și ușor de deschis. Prietenii îți aduc griji pe jumătate formate pentru că nu treci direct la judecată sau la o prelegere.",
+      "strengths": [
+        "Foarte bun să aud ce înseamnă cineva, nu doar ce spune",
+        "Calm și răbdător cu sentimentele dezordonate ale altora",
+        "Își amintește detaliile și le aduce ușor mai târziu",
+        "Îi face pe oameni să se simtă acceptați fără a încerca să le repare"
+      ],
+      "growth": [
+        "Este posibil să absorbi stresul prietenilor și să te simți epuizat după aceea",
+        "Puteți rămâne liniștit în legătură cu propriile nevoi pentru a păstra pacea",
+        "Prietenii se pot sprijini pe tine fără să-și dea seama că este mult"
+      ],
+      "relationships": "Prietenii se simt auziți cu tine. Protejați acest cadou împărtășindu-vă și propriile povești – prieteniile mai strânse au nevoie să vorbească ambii oameni.",
+      "tips": [
+        "Împărtășește un lucru pentru care ești îngrijorat săptămâna aceasta",
+        "Cere companie unui prieten atunci când te simți defavorizat",
+        "Setează o limită blândă atunci când un chat lung te lasă epuizat",
+        "Lasă pe cineva să aibă grijă de tine pentru o schimbare"
+      ]
+    },
+    "straight": {
+      "name": "Tragatorul drept",
+      "tagline": "Spuneți adevărul și salvați oamenii de deciziile proaste.",
+      "summary": "Ești direct, sincer și practic. Nu faci politețe falsă, iar prietenii știu că atunci când spui ceva, pot avea încredere în el.",
+      "strengths": [
+        "Sincer chiar și atunci când conversația este inconfortabilă",
+        "Se pricepe devreme la identificarea semnalelor roșii și a planurilor proaste",
+        "Oferă sfaturi clare și utile pe care oamenii pot acționa efectiv",
+        "Deține limite sănătoase cu prietenii și cu ceilalți"
+      ],
+      "growth": [
+        "Mesajul potrivit poate ateriza prea greu dacă este grăbit",
+        "S-ar putea să pară neclintit când vrei să ajuți",
+        "Unii prieteni îți pot ascunde probleme dacă se așteaptă la critici"
+      ],
+      "relationships": "Câștigi încredere reală. Atenuează timpul, întrebând mai întâi dacă un prieten dorește un sfat sau o ureche care ascultă.",
+      "tips": [
+        "Întrebați „doriți un sfat sau doar să vă eliberați?” înainte de a vorbi",
+        "Asociați fiecare punct sincer cu ceva pe care îl apreciați cu adevărat",
+        "Oferiți câte un feedback la un moment dat",
+        "Lasă un lucru mic să treacă o dată pe săptămână"
+      ]
+    }
+  }
+}

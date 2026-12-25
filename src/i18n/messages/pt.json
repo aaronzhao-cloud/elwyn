@@ -56,7 +56,7 @@
     "heroTagline": "Autoavaliações",
     "heroTitleA": "Conheça-se um pouco melhor.",
     "heroTitleB": "Veja seu resultado gratuitamente.",
-    "heroSubtitle": "Nove autoavaliações rápidas – desde adequação à carreira e tipo de personalidade até estilo de apego, comunicação, hábitos financeiros e esgotamento. Responda honestamente, veja seu resultado gratuitamente e desbloqueie o relatório completo somente se quiser os detalhes.",
+    "heroSubtitle": "Autoavaliações rápidas – desde adequação à carreira e tipo de personalidade até estilo de apego, amizade, estudo, hábitos financeiros e esgotamento. Responda honestamente, veja seu resultado gratuitamente e desbloqueie o relatório completo somente se quiser os detalhes.",
     "browseAll": "Navegue por todos os testes",
     "careerFit": "Teste de adequação à carreira",
     "noteTitle": "Honesto por design:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Escolha um teste",
-        "description": "Nove testes abrangendo trabalho, personalidade, relacionamentos, aprendizagem, dinheiro e estresse."
+        "description": "Testes que abrangem trabalho, personalidade, relacionamentos, amizade, estudo, aprendizado, dinheiro e estresse."
       },
       {
         "title": "2. Responda honestamente",

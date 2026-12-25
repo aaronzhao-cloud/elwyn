@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Quiz voor hoofdvakstudenten",
+  "navTitle": "College-majoor",
+  "tagline": "Zoek het vakgebied dat past bij hoe jij daadwerkelijk denkt",
+  "metaDescription": "Gratis grote universiteitsquiz met 32 vragen voor studenten. Vind het studiegebied dat bij je past – technologie, gezondheid, zaken, kunst, onderwijs, wetenschap, recht of media – en ontgrendel je volledige hoofdgids voor $ 9,90.",
+  "resultLabel": "Jouw best passende vakgebied",
+  "resultMeta": "Eén van de acht studiegebieden",
+  "barsTitle": "Jouw vakgebiedbelangen",
+  "disclaimer": "Dit rapport is een zelfreflectiegids voor studieinteresses. Het is geen academisch assessment of toelatingsadvies. Gebruik het als uitgangspunt en praat met een leraar, begeleider of mensen die in het veld werken voordat je een keuze maakt voor een studie.",
+  "locked": [
+    "Je best passende vakgebied en wat dat zegt over hoe je graag werkt",
+    "Welke majors en cursussen passen het beste bij jouw vakgebied?",
+    "Handige carrièrerichtingen voor jouw vakgebied (en hoe het dagelijkse werk er echt uitziet)",
+    "Hoe u dit vakgebied kunt testen voordat u zich aan een diploma wijdt",
+    "Een overzichtelijke pdf die je kunt bewaren en bespreken met een ouder of begeleider"
+  ],
+  "intro": [
+    "Kiezen wat je gaat studeren kan aanvoelen als een toets waarvoor je niet mag zakken. Deze grote universiteitsquiz met 32 ​​vragen behandelt acht brede studiegebieden: technologie en techniek, gezondheid en geneeskunde, zakenleven en financiën, kunst en design, onderwijs en sociaal werk, wetenschap en milieu, recht en openbaar beleid, en media en communicatie.",
+    "Bekijk gratis uw best passende veld. Ontgrendel de volledige hoofdvakgids voor $ 9,90 om te zien welke hoofdvakken en cursussen daarbij passen, de loopbaanrichtingen aan de andere kant en hoe je het veld kunt testen voordat je je vastlegt."
+  ],
+  "highlights": [
+    "Technologie en engineering - bouwen, bevestigen, coderen en systemen",
+    "Gezondheid en geneeskunde – mensen helpen gezond te worden en te blijven",
+    "Zakelijk en financieel – geld, markten, teams en ideeën",
+    "Arts & Design – dingen maken die mensen kunnen zien, horen en voelen",
+    "Onderwijs en sociaal werk – mensen lesgeven, coachen en ondersteunen",
+    "Wetenschap en milieu - onderzoek, experimenten en de natuurlijke wereld",
+    "Recht, politiek en openbaar beleid - regels, eerlijkheid en publieke beslissingen",
+    "Media & Communicatie - verhalen, berichten en publiek"
+  ],
+  "faq": [
+    {
+      "q": "Is dit hetzelfde als een loopbaantest?",
+      "a": "Het hangt er wel mee samen, maar deze quiz is bedoeld voor studenten die een studierichting kiezen. Het beperkt de studiegebieden die bij jouw interesses passen en verbindt ze vervolgens met majors en mogelijke carrières."
+    },
+    {
+      "q": "Hoe nauwkeurig is een gratis grote quiz?",
+      "a": "Het is een reflectiemiddel, geen garantie. Het laat je sterkste interesses en patronen zien. Gebruik het resultaat als uitgangspunt en verifieer het vervolgens door een klein project uit te proberen of door met mensen te praten die dat vakgebied bestuderen."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: jouw best passende veld en de acht scorebalken. Betaald ($9,90, eenmalig): de volledige hoofdgids met bijpassende hoofdvakken, loopbaanrichtingen en manieren om het vakgebied te testen voordat je solliciteert."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    },
+    {
+      "q": "Werken de resultaten buiten de VS?",
+      "a": "Ja. De velden en hoofdvakken zijn breed en u kunt de suggesties in kaart brengen voor de graden en toegangsroutes die beschikbaar zijn waar u woont."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Technologie en techniek"
+    },
+    {
+      "key": "health",
+      "name": "Gezondheid en geneeskunde"
+    },
+    {
+      "key": "business",
+      "name": "Zakelijk en financieel"
+    },
+    {
+      "key": "arts",
+      "name": "Kunst en ontwerp"
+    },
+    {
+      "key": "social",
+      "name": "Onderwijs en sociaal werk"
+    },
+    {
+      "key": "science",
+      "name": "Wetenschap & Milieu"
+    },
+    {
+      "key": "law",
+      "name": "Recht en openbaar beleid"
+    },
+    {
+      "key": "media",
+      "name": "Media & Communicatie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "Ik vind het leuk om uit te zoeken hoe software, apps of machines werken."
+    },
+    {
+      "id": "tc2",
+      "text": "Ik hou ervan om problemen stap voor stap op te lossen totdat er eindelijk iets loopt."
+    },
+    {
+      "id": "tc3",
+      "text": "Ik zou het leuk vinden om een ​​eenvoudige app, website of robot te bouwen."
+    },
+    {
+      "id": "tc4",
+      "text": "Ik breng graag tijd door met cijfers, logica en technische systemen."
+    },
+    {
+      "id": "he1",
+      "text": "Ik vind het heel belangrijk om mensen te helpen zich beter te voelen in lichaam of geest."
+    },
+    {
+      "id": "he2",
+      "text": "Ik ben geïnteresseerd in hoe het menselijk lichaam en ziekte werken."
+    },
+    {
+      "id": "he3",
+      "text": "Ik zou kalm blijven en iemand helpen die ziek of gewond is."
+    },
+    {
+      "id": "he4",
+      "text": "Een baan in een kliniek, ziekenhuis of gezondheidslaboratorium lijkt mij zinvol."
+    },
+    {
+      "id": "bu1",
+      "text": "Ik vind het leuk om manieren te vinden om geld te besparen, geld te verdienen of iets beters te runnen."
+    },
+    {
+      "id": "bu2",
+      "text": "Ik vind het leuk om een ​​team te leiden of een idee te pitchen."
+    },
+    {
+      "id": "bu3",
+      "text": "Ik ben nieuwsgierig naar hoe bedrijven, markten en geld werken."
+    },
+    {
+      "id": "bu4",
+      "text": "Ik zou het leuk vinden om mijn eigen kleine onderneming of een project met een beperkt budget te runnen."
+    },
+    {
+      "id": "ar1",
+      "text": "Ik maak graag dingen die er mooi uitzien, klinken of aanvoelen."
+    },
+    {
+      "id": "ar2",
+      "text": "Ik merk design, kleur en stijl in alledaagse dingen."
+    },
+    {
+      "id": "ar3",
+      "text": "Ik geniet van tekenen, bewerken, ontwerpen of creëren als een manier om een ​​idee uit te drukken."
+    },
+    {
+      "id": "ar4",
+      "text": "Ik wil graag een portfolio met creatief werk opbouwen."
+    },
+    {
+      "id": "so1",
+      "text": "Ik vind het leuk om dingen uit te leggen totdat iemand ze eindelijk begrijpt."
+    },
+    {
+      "id": "so2",
+      "text": "Ik help graag mensen hun problemen en plannen op een rij te zetten."
+    },
+    {
+      "id": "so3",
+      "text": "Ik zie mezelf wel lesgeven, coachen of ondersteunen van kinderen of volwassenen."
+    },
+    {
+      "id": "so4",
+      "text": "Luisteren naar mensen en hen het gevoel geven dat ze erbij horen, geeft mij energie."
+    },
+    {
+      "id": "sc1",
+      "text": "Ik wil begrijpen hoe de natuur, de materie of het universum eigenlijk werkt."
+    },
+    {
+      "id": "sc2",
+      "text": "Ik doe graag experimenten of onderzoek om een ​​idee te testen."
+    },
+    {
+      "id": "sc3",
+      "text": "Ik hou van onderwerpen waarbij je vraagt ​​waarom en naar bewijs zoekt."
+    },
+    {
+      "id": "sc4",
+      "text": "Een baan in een laboratorium, in het veld of bij onderzoek klinkt spannend."
+    },
+    {
+      "id": "la1",
+      "text": "Ik hou ervan om een ​​punt zorgvuldig te beargumenteren en naar beide kanten te kijken."
+    },
+    {
+      "id": "la2",
+      "text": "Ik merk het als iets oneerlijk is en wil de regel erachter oplossen."
+    },
+    {
+      "id": "la3",
+      "text": "Ik lees graag over wetten, politiek of hoe publieke beslissingen worden genomen."
+    },
+    {
+      "id": "la4",
+      "text": "Ik kan me voorstellen dat ik voor anderen opkom in een debat of in een officiële setting."
+    },
+    {
+      "id": "me1",
+      "text": "Ik vertel graag verhalen die mensen willen zien of lezen."
+    },
+    {
+      "id": "me2",
+      "text": "Ik maak graag posts, video's, podcasts of artikelen voor een publiek."
+    },
+    {
+      "id": "me3",
+      "text": "Ik merk wat ervoor zorgt dat mensen op een bericht klikken en geïnteresseerd zijn."
+    },
+    {
+      "id": "me4",
+      "text": "Ik zou het leuk vinden om te schrijven, filmen of een campagne te voeren voor een merk of goed doel."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Technologie en techniek",
+      "tagline": "Je houdt ervan om dingen te bouwen die werken.",
+      "summary": "Je voelt je aangetrokken tot systemen, logica en dingen laten draaien. Je houdt van problemen met een duidelijk antwoord en je experimenteert graag totdat iets eindelijk werkt.",
+      "strengths": [
+        "Logisch probleemoplossend vermogen en doorzettingsvermogen als iets mislukt",
+        "Comfortabel leren van technische hulpmiddelen en systemen",
+        "Goed in het omzetten van een idee in iets dat werkt",
+        "Benieuwd hoe de dingen eronder gebouwd zijn"
+      ],
+      "growth": [
+        "Het kan zijn dat je haast hebt met bouwen voordat je hebt gecontroleerd wat mensen daadwerkelijk nodig hebben",
+        "U kunt ongeduldig worden bij emotionele problemen met een open einde",
+        "Communicatie en teamwerk zijn net zo belangrijk als code of machines"
+      ],
+      "work": "Majors om naar te kijken: computerwetenschappen, software-engineering, datawetenschap, informatiesystemen, elektrische of werktuigbouwkunde. Typische richtingen zijn onder meer softwareontwikkelaar, data-analist, engineer, productbouwer en technische ondersteuning. Het dagelijkse werk bestaat uit veel gericht probleemoplossen, testen en verbeteren.",
+      "tips": [
+        "Bouw deze maand een klein project: een eenvoudige site, script of reparatie",
+        "Probeer een introductiecursus programmeren, techniek of data voordat u zich engageert",
+        "Praat met een student of werknemer in het veld over een normale week",
+        "Controleer de wiskundevereisten voor de graden die u overweegt"
+      ]
+    },
+    "health": {
+      "name": "Gezondheid en geneeskunde",
+      "tagline": "Je wilt dat je werk ervoor zorgt dat iemand zich beter voelt.",
+      "summary": "Je bent zorgzaam, praktisch onder druk en geïnteresseerd in hoe mensen werken. Je houdt van het idee van werk dat een zichtbaar verschil maakt voor iemands gezondheid of welzijn.",
+      "strengths": [
+        "Stabiel en zorgzaam voor mensen die het moeilijk hebben",
+        "Goed in het opvolgen van gedetailleerde processen",
+        "Bereid om harde inhoud te leren die later de moeite waard is",
+        "Sterk verantwoordelijkheidsgevoel voor anderen"
+      ],
+      "growth": [
+        "U kunt de behoeften van anderen belangrijker vinden dan uw eigen energie",
+        "Sommige gezondheidsroutes zijn lang en competitief – plan voor het lange spel",
+        "Je moet goed omgaan met bloed, druk en moeilijke gesprekken"
+      ],
+      "work": "Majors om naar te kijken: verpleegkunde, geneeskunde, volksgezondheid, farmacie, fysiotherapie, biomedische wetenschappen. Typische richtingen zijn onder meer een verpleegkundige, een arts, een apotheker, een gezondheidsonderzoeker of een gezondheidszorgbeheerder. Het dagelijkse werk combineert mensgerichte zorg, wetenschap en strikte procedures.",
+      "tips": [
+        "Vrijwilliger of parttime werken in een zorggerelateerde omgeving",
+        "Neem biologie of scheikunde serieus: ze houden gezondheidsgraden open",
+        "Praat met een verpleegkundige, apotheker of arts over de saaie delen van het werk",
+        "Zoek de lengte en kosten van de graden in uw land op"
+      ]
+    },
+    "business": {
+      "name": "Zakelijk en financieel",
+      "tagline": "Je houdt ervan om dingen goed te laten lopen – en te laten groeien.",
+      "summary": "Je bent nieuwsgierig naar geld, markten en hoe organisaties werken. Je houdt ervan om beslissingen te nemen, mensen bij elkaar te brengen en een plan te zien omzetten in echte resultaten.",
+      "strengths": [
+        "Goed in het zien van kansen en het afwegen van afwegingen",
+        "Comfortabel het voortouw nemen als een groep leiding nodig heeft",
+        "Praktisch met cijfers, geld en plannen",
+        "Goed in het uitleggen van een idee aan andere mensen"
+      ],
+      "growth": [
+        "Je kunt de volgende kans najagen en je geduld verliezen met details",
+        "Niet elk probleem is een competitie – let op het moreel",
+        "Ethiek en vertrouwen op de lange termijn zijn belangrijker dan een snelle overwinning"
+      ],
+      "work": "Majors om naar te kijken: bedrijfskunde, financiën, boekhouding, economie, marketing, internationaal zakendoen. Typische richtingen zijn analist, accountant, operations manager, sales, consultant of oprichter. Het dagelijkse werk bestaat uit vergaderen, cijfers, beslissingen nemen en met mensen praten.",
+      "tips": [
+        "Voer een klein geldproject uit: een begroting, een wederverkoopbijzaak of een clubbudget",
+        "Probeer een basiscursus spreadsheets en boekhouding",
+        "Sluit je aan bij een zaken- of financiële club op school of universiteit",
+        "Interview iemand die een lokaal bedrijf runt over hun week"
+      ]
+    },
+    "arts": {
+      "name": "Kunst en ontwerp",
+      "tagline": "Je ziet de wereld in beelden, vormen en geluid.",
+      "summary": "Je bent visueel, origineel en het gelukkigst met het maken van dingen. Je merkt schoonheid en design in het dagelijks leven en je houdt van werk waarbij je eigen smaak telt.",
+      "strengths": [
+        "Sterk visueel of creatief oog",
+        "Originele ideeën en de bereidheid om te experimenteren",
+        "Goed in het uiten van gevoelens en boodschappen via het werk",
+        "Gedisciplineerd als je een project belangrijk vindt"
+      ],
+      "growth": [
+        "Het kan zijn dat u op inspiratie wacht in plaats van consequent te oefenen",
+        "Creatieve afwijzing kan prikken – bouw een routine op om door te gaan",
+        "Leer genoeg over budgetten en klanten om uw werk te beschermen"
+      ],
+      "work": "Majors om naar te kijken: grafisch ontwerp, architectuur, illustratie, mode, industrieel ontwerp, film of animatie. Typische richtingen zijn onder meer ontwerper, illustrator, architect, animator of creatief directeur. Het dagelijkse werk bestaat uit het maken, redigeren, bekritiseren en presenteren van ideeën.",
+      "tips": [
+        "Start een kleine portfolio met drie voltooide stukken",
+        "Probeer een week lang een gratis ontwerp- of tekencursus",
+        "Vraag een werkende ontwerper hoe hij aan zijn eerste betaalde baan is gekomen",
+        "Bekijk welke portfolio- of toelatingstoetsen jouw gekozen opleiding nodig heeft"
+      ]
+    },
+    "social": {
+      "name": "Onderwijs en sociaal werk",
+      "tagline": "Je vindt het leuk om mensen te helpen groeien in zichzelf.",
+      "summary": "Je bent geduldig, bemoedigend en goed in het lezen van mensen. Je krijgt energie van uitleggen, luisteren en iemand door een moeilijk moment heen helpen.",
+      "strengths": [
+        "Goed in het uitleggen van zaken in duidelijke, geduldige taal",
+        "Warm en rustig met mensen met verschillende achtergronden",
+        "Merkt op wanneer iemand wordt buitengesloten of worstelt",
+        "Goed in het opbouwen van vertrouwen in de loop van de tijd"
+      ],
+      "growth": [
+        "Je kunt de problemen van anderen mee naar huis nemen",
+        "Je moet je eigen tijd beschermen en grenzen stellen",
+        "Niet iedereen wil veranderen – leer een stap terug te doen"
+      ],
+      "work": "Majors om naar te kijken: onderwijs, maatschappelijk werk, voor- en vroegschoolse educatie, counseling, sociologie of psychologie. Typische richtingen zijn onder meer leraar, maatschappelijk werker, adviseur, jeugdwerker of mensgerichte rollen in HR. Het dagelijkse werk bestaat uit mensen, planning en moeilijke gesprekken.",
+      "tips": [
+        "Geef bijles aan een jongere leerling of doe een paar weken vrijwilligerswerk met kinderen",
+        "Bezoek of schaduw een klaslokaal of gemeenschapscentrum",
+        "Controleer de certificerings- en licentievereisten voor docenten in uw regio",
+        "Lees een korte inleiding tot psychologie of de ontwikkeling van kinderen"
+      ]
+    },
+    "science": {
+      "name": "Wetenschap & Milieu",
+      "tagline": "Je wilt begrijpen hoe dingen echt werken.",
+      "summary": "Je vraagt ​​waarom, je houdt van bewijs en je gaat graag diep op een onderwerp in. Je wilt de natuurlijke wereld begrijpen of ideeën goed testen.",
+      "strengths": [
+        "Sterke nieuwsgierigheid en geduld voor details",
+        "Goed in het ontwerpen van tests en het zorgvuldig lezen van bewijsmateriaal",
+        "Ik besteed graag tijd aan het leren van een diepgaande kennis",
+        "Eerlijk over wat de data wel en niet laten zien"
+      ],
+      "growth": [
+        "Misschien geeft u de voorkeur aan onderzoek boven rommelige beslissingen uit de echte wereld",
+        "Lange projecten hebben routines nodig, zodat u niet blijft hangen",
+        "Je werk uitleggen aan niet-wetenschappers is een vaardigheid die de moeite waard is om te ontwikkelen"
+      ],
+      "work": "Majors om naar te kijken: biologie, scheikunde, natuurkunde, wiskunde, milieuwetenschappen, aardwetenschappen of landbouw. Typische richtingen zijn onder meer onderzoeker, laboratoriumtechnicus, milieuspecialist, datawetenschapper of wetenschapsleraar. Het dagelijkse werk bestaat uit experimenten, analyses, veldwerk of modellering.",
+      "tips": [
+        "Doe thuis een klein experiment of burgerwetenschappelijk project",
+        "Neem wiskunde serieus: het opent de meeste wetenschappelijke graden",
+        "Praat met een onderzoeker of laboratoriummedewerker over hun dag",
+        "Probeer een gratis online cursus wetenschap of statistiek"
+      ]
+    },
+    "law": {
+      "name": "Recht en openbaar beleid",
+      "tagline": "Je vindt het belangrijk wat eerlijk is en hoe beslissingen worden genomen.",
+      "summary": "Je houdt van duidelijke regels, sterke argumenten en nadenken over hoe mensen met elkaar moeten omgaan. Je merkt het wanneer iets oneerlijk is en je wilt helpen het systeem op te knappen.",
+      "strengths": [
+        "Goed in het afwegen van beide kanten van een argument",
+        "Zorgvuldig met formulering en details",
+        "Bereid om iets te zeggen als iets oneerlijk is",
+        "Nieuwsgierig naar macht, regels en het openbare leven"
+      ],
+      "growth": [
+        "Je kunt betrokken raken bij debatten die er niet toe doen",
+        "Niet elk meningsverschil hoeft gewonnen te worden",
+        "Trage instellingen zullen je geduld op de proef stellen"
+      ],
+      "work": "Majors om naar te kijken: recht, politieke wetenschappen, openbaar beleid, internationale betrekkingen of criminologie. Typische richtingen zijn onder meer advocaat, beleidsanalist, ambtenaar, compliance officer of pleitbezorger voor een NGO. Het dagelijkse werk bestaat uit lezen, schrijven, argumenteren en onderhandelen.",
+      "tips": [
+        "Volg een lokale rechtszaak of beleidsdebat en schrijf een korte samenvatting",
+        "Sluit je aan bij een debatclub of een proefproces als je school er een heeft",
+        "Praat met een advocaat of een medewerker in de publieke sector over de saaie delen",
+        "Controleer de examen- of toelatingseisen voor rechtenstudies waar u woont"
+      ]
+    },
+    "media": {
+      "name": "Media & Communicatie",
+      "tagline": "Je hebt een verhaal te vertellen en je weet mensen te bereiken.",
+      "summary": "Je bent nieuwsgierig naar mensen en berichten. Je houdt van schrijven, filmen, posten of spreken en je merkt wat een publiek doet opletten.",
+      "strengths": [
+        "Goed in het vastleggen van een idee op een manier die anderen willen zien of lezen",
+        "Comfortabel uw werk voor een publiek plaatsen",
+        "Leer snel nieuwe platforms en formaten",
+        "Goed in het aanpassen van één verhaal voor verschillende mensen"
+      ],
+      "growth": [
+        "Er is veel ruis: consistentie is belangrijker dan viraliteit",
+        "Je kunt aandacht verwarren met kwaliteit",
+        "Leer de zakelijke kant, zodat uw werk u kan ondersteunen"
+      ],
+      "work": "Majors om naar te kijken: journalistiek, communicatie, reclame of public relations, film en media, of digitale marketing. Typische richtingen zijn journalist, contentstrateeg, PR-specialist, copywriter, videoproducent of social media manager. Het dagelijkse werk is onderzoeken, creëren, publiceren en meten hoe het terechtkomt.",
+      "tips": [
+        "Start een klein kanaal, blog of podcast en post drie keer",
+        "Interview drie mensen uit het vakgebied die jij interessant vindt",
+        "Voer een kleine campagne voor een schoolclub of een goed doel",
+        "Controleer welke cursussen echte portfolio's of stages bevatten"
+      ]
+    }
+  }
+}

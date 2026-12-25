@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Vennskapsstiltest",
+  "navTitle": "Vennskapsstil",
+  "tagline": "Se hva slags venn du er - og vennen du trenger",
+  "metaDescription": "Gratis vennskapstest med 24 spørsmål. Finn ut om du er ankeret, gnisten, lytteren eller rettskyteren, og lås opp din komplette vennskapsguide for $5,90.",
+  "resultLabel": "Din vennskapsstil",
+  "resultMeta": "En av fire vennestiler",
+  "barsTitle": "Dine fire vennskapsstiler",
+  "disclaimer": "Denne rapporten er en selvrefleksjonsguide om vennskapsvaner og kommunikasjon. Det er ikke terapi eller en diagnose. Hvis et vennskap føles utrygt eller følelsesmessig skadelig, snakk med noen du stoler på eller en kvalifisert fagperson.",
+  "locked": [
+    "Din viktigste vennskapsstil og hva som driver den",
+    "Hva venner setter mest pris på ved deg - og hva de kan savne",
+    "Hvordan du dukker opp i nære vennskap og gruppechatter",
+    "Hvordan bli en bedre venn uten å miste deg selv",
+    "En ren PDF du kan beholde"
+  ],
+  "intro": [
+    "Noen venner er de som husker bursdagen din og dukker opp på flyttedagen. Noen gjør en kjedelig tirsdag til en historie. Noen lytter uten å dømme. Noen forteller deg sannheten når du trenger å høre den. Denne testen med 24 spørsmål ser på fire vennskapsstiler: ankeret, gnisten, lytteren og det rette skytespillet.",
+    "Se din viktigste vennskapsstil gratis. Lås opp hele guiden for $5,90 for å forstå hvordan stilen din vises i nære vennskap, hvor den kan gni folk feil vei og hvordan du kan bli en mer stødig venn."
+  ],
+  "highlights": [
+    "Ankeret – pålitelig, lojal og alltid der når det gjelder",
+    "The Spark — morsom, energisk og flink til å bringe folk sammen",
+    "The Listener — rolig, empatisk og lett å åpne seg for",
+    "The Straight Shooter — ærlig, direkte og flink til å gi ekte råd"
+  ],
+  "faq": [
+    {
+      "q": "Er dette en test for én person eller for venner å ta sammen?",
+      "a": "Denne versjonen er for én person – den beskriver hva slags venn du er. Ta det selv, og sammenlign deretter resultatet med en venn eller din beste venn."
+    },
+    {
+      "q": "Hva er gratis og hva betales?",
+      "a": "Gratis: din viktigste vennskapsstil og de fire poengstrekene. Betalt ($5,90, én gang): den fullstendige guiden med hva venner setter pris på ved deg, blinde flekker og praktiske tips for tettere vennskap."
+    },
+    {
+      "q": "Er dette det samme som en bestevenn-quiz?",
+      "a": "Nei. En bestevenn-quiz sjekker vanligvis hvem som vet hvis svar. Denne testen ser på hvordan du naturlig dukker opp som venn, så resultatet er nyttig med hver venn du har."
+    },
+    {
+      "q": "Trenger jeg en konto eller e-post?",
+      "a": "Ingen konto nødvendig. Svarene dine er knyttet til en privat rapportlenke, og betalingen håndteres av Creem."
+    },
+    {
+      "q": "Kan menn ta denne testen også?",
+      "a": "Ja. Den er skrevet for alle, selv om den er spesielt populær blant kvinner og nære vennegrupper."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Ankeret"
+    },
+    {
+      "key": "spark",
+      "name": "Gnisten"
+    },
+    {
+      "key": "listener",
+      "name": "Lytteren"
+    },
+    {
+      "key": "straight",
+      "name": "The Straight Shooter"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Jeg husker de små detaljene vennene mine forteller meg om livet sitt."
+    },
+    {
+      "id": "a2",
+      "text": "Venner vet at de kan stole på at jeg stiller opp når jeg sier at jeg vil."
+    },
+    {
+      "id": "a3",
+      "text": "Jeg sjekker inn på venner når de har noe stressende på gang."
+    },
+    {
+      "id": "a4",
+      "text": "Jeg holder vennskap i gang selv når vi ikke snakker hver dag."
+    },
+    {
+      "id": "a5",
+      "text": "Når en venn er i trøbbel, er jeg en av de første de ringer."
+    },
+    {
+      "id": "a6",
+      "text": "Jeg tar av tid til vennene mine selv når timeplanen min er travel."
+    },
+    {
+      "id": "s1",
+      "text": "Jeg er vanligvis den som foreslår en plan for helgen."
+    },
+    {
+      "id": "s2",
+      "text": "Jeg kan enkelt snakke med nye mennesker og bringe dem inn i gruppen."
+    },
+    {
+      "id": "s3",
+      "text": "Jeg liker å få vennene mine til å le når de føler seg nedstemte."
+    },
+    {
+      "id": "s4",
+      "text": "Jeg elsker å overraske venner med spontane ideer eller små eventyr."
+    },
+    {
+      "id": "s5",
+      "text": "Jeg bringer energi til et rom og hjelper en gruppe med å løsne opp."
+    },
+    {
+      "id": "s6",
+      "text": "Jeg er rask til å feire gode nyheter med vennene mine."
+    },
+    {
+      "id": "l1",
+      "text": "Venner kommer til meg når de trenger å snakke gjennom noe."
+    },
+    {
+      "id": "l2",
+      "text": "Jeg legger merke til når en venns humør endrer seg før noen andre gjør det."
+    },
+    {
+      "id": "l3",
+      "text": "Jeg lar venner avslutte historien sin i stedet for å gi råd med en gang."
+    },
+    {
+      "id": "l4",
+      "text": "Jeg stiller oppfølgingsspørsmål som hjelper venner til å føle seg forstått."
+    },
+    {
+      "id": "l5",
+      "text": "Jeg kan sitte gjennom en venns dårlige dag uten å prøve å fikse alt."
+    },
+    {
+      "id": "l6",
+      "text": "Folk forteller meg at jeg er lett å åpne opp for."
+    },
+    {
+      "id": "t1",
+      "text": "Jeg forteller venner sannheten selv når det ikke er det de vil høre."
+    },
+    {
+      "id": "t2",
+      "text": "Jeg kan påpeke et dårlig forhold eller en dårlig avgjørelse uten å forårsake drama."
+    },
+    {
+      "id": "t3",
+      "text": "Jeg er direkte når planer eller løfter faller igjennom."
+    },
+    {
+      "id": "t4",
+      "text": "Jeg vil heller være ærlig nå enn opprørt senere."
+    },
+    {
+      "id": "t5",
+      "text": "Jeg gir konkrete, praktiske råd i stedet for bare sympati."
+    },
+    {
+      "id": "t6",
+      "text": "Jeg setter klare grenser når venner krever for mye av meg."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Ankeret",
+      "tagline": "Du er vennen folk ringer når det virkelig betyr noe.",
+      "summary": "Du dukker opp. Du husker hva venner forteller deg, holder ord og holder kontakten gjennom travle årstider. Folk slapper av rundt deg fordi de vet at du ikke skal noe sted.",
+      "strengths": [
+        "Pålitelig - du gjør det du sa du ville gjøre",
+        "Lojal på lang sikt, ikke bare når det passer",
+        "God til å legge merke til hva en venn trenger før de spør",
+        "Stødig i en krise når andre mennesker får panikk"
+      ],
+      "growth": [
+        "Du kan i det stille bære for mye og aldri be om hjelp tilbake",
+        "Stabiliteten din kan se ut som kontroll når du planlegger for alle",
+        "Du kan forbli i ensidige vennskap lenger enn du burde"
+      ],
+      "relationships": "Venner stoler på deg med reelle problemer. Sørg for at du forteller dem når du er den som trenger støtte - de vil vanligvis også dukke opp for deg.",
+      "tips": [
+        "Fortell en venn én ting du sliter med denne uken",
+        "Be om en spesifikk tjeneste i stedet for å hinte",
+        "Si ja sjeldnere slik at ditt ja forblir meningsfullt",
+        "Planlegg et lite anstrengende hangout der ingen trenger å være organisert"
+      ]
+    },
+    "spark": {
+      "name": "Gnisten",
+      "tagline": "Du gjør en vanlig ettermiddag til en god historie.",
+      "summary": "Du bringer energi, ideer og latter. Det er ofte du som lager planen, introduserer folk og får alle ut av huset. Venner forbinder deg med moro og fart.",
+      "strengths": [
+        "Enkel å snakke med og flink til å få folk til å føle seg inkludert",
+        "Flott til å løfte stemningen når en gruppe går flatt",
+        "Rask til å feire andres gode nyheter",
+        "God til å gjøre en idé om til en plan folk faktisk gjør"
+      ],
+      "growth": [
+        "Du kan bli lei av de langsomme, kjedelige delene av vennskap",
+        "Venner er kanskje ikke klar over at du trenger støtte fordi du virker bra",
+        "Overbooking selv kan gjøre at du kansellerer på folk"
+      ],
+      "relationships": "Du er vennen som får folk til å føle seg i live. Utdype det ved å ha roligere en-til-en tid og stille spørsmål i stedet for å holde showet i gang.",
+      "tips": [
+        "Følg opp en personlig ting en venn nevnte forrige uke",
+        "Ta en sakte kaffe uten en plan eller en gruppe",
+        "Fortell en nær venn når du er sliten, ikke bare morsom",
+        "La en helgekveld være ledig for en venn som trenger en lytter"
+      ]
+    },
+    "listener": {
+      "name": "Lytteren",
+      "tagline": "Du er det trygge rommet venner kommer tilbake til.",
+      "summary": "You are patient, observant and easy to open up to. Venner gir deg halvformede bekymringer fordi du ikke hopper rett til dom eller et foredrag.",
+      "strengths": [
+        "Very good at hearing what someone means, not just what they say",
+        "Calm and patient with other people's messy feelings",
+        "Husker detaljer og tar dem opp forsiktig senere",
+        "Makes people feel accepted without trying to fix them"
+      ],
+      "growth": [
+        "You may absorb friends' stress and feel drained afterwards",
+        "Du kan være stille om dine egne behov for å bevare freden",
+        "Friends may lean on you without realising it is a lot"
+      ],
+      "relationships": "Venner føler seg hørt med deg. Beskytt den gaven ved å dele dine egne historier også - tettere vennskap krever at begge snakker.",
+      "tips": [
+        "Del en ting du er bekymret for denne uken",
+        "Spør en venn om selskap når du føler deg lav",
+        "Sett en forsiktig grense når en lang prat gjør deg utslitt",
+        "La noen ta vare på deg for en forandring"
+      ]
+    },
+    "straight": {
+      "name": "The Straight Shooter",
+      "tagline": "Du forteller sannheten - og redder folk fra dårlige avgjørelser.",
+      "summary": "Du er direkte, ærlig og praktisk. Du gjør ikke falsk høflighet, og venner vet at når du sier noe, kan de stole på det.",
+      "strengths": [
+        "Honest even when the conversation is uncomfortable",
+        "God til å oppdage røde flagg og dårlige planer tidlig",
+        "Gir klare, nyttige råd folk faktisk kan handle på",
+        "Holder sunne grenser med venner og andre"
+      ],
+      "growth": [
+        "The right message can land too hard if it is rushed",
+        "Du kan virke sløv når du mener å hjelpe",
+        "Noen venner kan skjule problemer for deg hvis de forventer kritikk"
+      ],
+      "relationships": "Du tjener ekte tillit. Demp timingen ved først å spørre om en venn vil ha råd eller et lyttende øre.",
+      "tips": [
+        "Spør 'vil du ha råd eller bare å lufte?' før du snakker",
+        "Par hvert ærlige poeng med noe du virkelig setter pris på",
+        "Gi en tilbakemelding om gangen",
+        "La en liten ting gå en gang i uken"
+      ]
+    }
+  }
+}

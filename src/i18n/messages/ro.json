@@ -56,7 +56,7 @@
     "heroTagline": "Autoevaluări",
     "heroTitleA": "Cunoaște-te puțin mai bine.",
     "heroTitleB": "Vedeți rezultatul dvs. gratuit.",
-    "heroSubtitle": "Nouă autoevaluări rapide — de la potrivirea în carieră și tipul de personalitate la stilul de atașament, comunicare, obiceiuri de bani și epuizare. Răspundeți sincer, vedeți rezultatul gratuit și deblocați raportul complet numai dacă doriți detaliile.",
+    "heroSubtitle": "Autoevaluări rapide — de la potrivirea în carieră și tipul de personalitate la stilul de atașament, prietenie, studiu, obiceiuri de bani și epuizare. Răspundeți sincer, vedeți rezultatul gratuit și deblocați raportul complet numai dacă doriți detaliile.",
     "browseAll": "Răsfoiți toate testele",
     "careerFit": "Test de adaptare la carieră",
     "noteTitle": "Sincer prin design:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Alegeți un test",
-        "description": "Nouă teste care acoperă munca, personalitatea, relațiile, învățarea, banii și stresul."
+        "description": "Teste care acoperă muncă, personalitate, relații, prietenie, studiu, învățare, bani și stres."
       },
       {
         "title": "2. Raspunde sincer",

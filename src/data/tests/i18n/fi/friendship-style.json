@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Ystävyyden tyylitesti",
+  "navTitle": "Ystävyyden tyyli",
+  "tagline": "Katso millainen ystävä olet – ja mitä ystävää tarvitset",
+  "metaDescription": "Ilmainen 24 kysymyksen ystävyystesti. Selvitä, oletko ankkuri, kipinä, kuuntelija vai suora ampuja, ja avaa sitten täydellinen ystävyysoppaasi hintaan 5,90 dollaria.",
+  "resultLabel": "Ystävyystyylisi",
+  "resultMeta": "Yksi neljästä ystävätyylistä",
+  "barsTitle": "Neljä ystävyystyyliäsi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas ystävyystottumuksista ja kommunikaatiosta. Se ei ole terapiaa tai diagnoosia. Jos ystävyys tuntuu turvattomalta tai emotionaalisesti haitalliselta, keskustele jonkun kanssa, johon luotat, tai pätevän ammattilaisen kanssa.",
+  "locked": [
+    "Tärkein ystävyystyylisi ja mikä sitä ohjaa",
+    "Mitä ystävät arvostavat sinussa eniten – ja mitä he saattavat kaipaamaan",
+    "Kuinka näytät läheisissä ystävyyssuhteissa ja ryhmäkeskusteluissa",
+    "Kuinka olla parempi ystävä menettämättä itseäsi",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Jotkut ystävät ovat niitä, jotka muistavat syntymäpäiväsi ja ilmestyvät muuttopäivänä. Jotkut muuttavat tylsän tiistain tarinaksi. Jotkut kuuntelevat tuomitsematta. Jotkut kertovat sinulle totuuden, kun sinun tarvitsee kuulla se. Tässä 24 kysymyksen testissä tarkastellaan neljää ystävyystyyliä: ankkuri, kipinä, kuuntelija ja suora ampuja.",
+    "Katso pääystävyystyylisi ilmaiseksi. Avaa koko opas 5,90 dollarilla ymmärtääksesi, kuinka tyylisi näkyy läheisissä ystävyyssuhteissa, missä se voi hieroa ihmisiä väärään suuntaan ja kuinka sinusta tulee vakaampi ystävä."
+  ],
+  "highlights": [
+    "Ankkuri – luotettava, uskollinen ja aina paikalla, kun se on tärkeää",
+    "The Spark – hauska, energinen ja loistava tuomaan ihmiset yhteen",
+    "Kuuntelija – rauhallinen, empaattinen ja helppo avautua",
+    "Straight Shooter – rehellinen, suora ja hyvä antamaan oikeita neuvoja"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä testi yhdelle henkilölle vai ystäville yhdessä?",
+      "a": "Tämä versio on tarkoitettu yhdelle henkilölle – se kuvaa millaista ystävää olet. Ota se itse ja vertaa sitten tulostasi ystäväsi tai parhaan ystäväsi kanssa."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: tärkein ystävyystyylisi ja neljä pistemäärää. Maksullinen (5,90 dollaria, kerta): täydellinen opas, jossa kerrotaan, mitä ystävät arvostavat sinussa, sokeat pisteet ja käytännön vinkkejä läheisempään ystävyyteen."
+    },
+    {
+      "q": "Onko tämä sama kuin paras ystävä -visa?",
+      "a": "Ei. Paras ystävä -testi tarkistaa yleensä kuka tietää kenen vastaukset. Tässä testissä tarkastellaan, kuinka näytät luonnollisesti ystävänä, joten tulos on hyödyllinen jokaiselle ystävällesi."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    },
+    {
+      "q": "Voivatko miehetkin tehdä tämän testin?",
+      "a": "Kyllä. Se on kirjoitettu kaikille, vaikka se on erityisen suosittu naisten ja läheisten ystäväryhmien keskuudessa."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Ankkuri"
+    },
+    {
+      "key": "spark",
+      "name": "Kipinä"
+    },
+    {
+      "key": "listener",
+      "name": "Kuuntelija"
+    },
+    {
+      "key": "straight",
+      "name": "Suora ampuja"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Muistan pienet yksityiskohdat, joita ystäväni kertovat minulle elämästään."
+    },
+    {
+      "id": "a2",
+      "text": "Ystävät tietävät, että he voivat luottaa siihen, että tulen paikalle, kun sanon."
+    },
+    {
+      "id": "a3",
+      "text": "Otan yhteyttä ystäviin, kun heillä on jotain stressaavaa tulossa."
+    },
+    {
+      "id": "a4",
+      "text": "Pidän ystävyyssuhteita yllä, vaikka emme puhuisikaan joka päivä."
+    },
+    {
+      "id": "a5",
+      "text": "Kun ystävä on pulassa, olen yksi ensimmäisistä ihmisistä, joille he soittavat."
+    },
+    {
+      "id": "a6",
+      "text": "Varaan aikaa ystävilleni, vaikka aikatauluni olisikin kiireinen."
+    },
+    {
+      "id": "s1",
+      "text": "Olen yleensä se, joka ehdottaa suunnitelmaa viikonlopulle."
+    },
+    {
+      "id": "s2",
+      "text": "Pystyn puhumaan uusille ihmisille helposti ja tuomaan heidät ryhmään."
+    },
+    {
+      "id": "s3",
+      "text": "Nautin saada ystäväni nauramaan, kun he tuntevat olonsa masentuneeksi."
+    },
+    {
+      "id": "s4",
+      "text": "Tykkään yllättää ystäviä spontaaneilla ideoilla tai pienillä seikkailuilla."
+    },
+    {
+      "id": "s5",
+      "text": "Tuon energiaa huoneeseen ja autan ryhmää rentoutumaan."
+    },
+    {
+      "id": "s6",
+      "text": "Olen nopea juhlimaan hyviä uutisia ystävieni kanssa."
+    },
+    {
+      "id": "l1",
+      "text": "Ystävät tulevat luokseni, kun heidän täytyy puhua jostain."
+    },
+    {
+      "id": "l2",
+      "text": "Huomaan, kun ystävän mieliala muuttuu ennen kuin kukaan muu."
+    },
+    {
+      "id": "l3",
+      "text": "Annoin ystävien lopettaa tarinansa sen sijaan, että antaisin neuvoja heti."
+    },
+    {
+      "id": "l4",
+      "text": "Esitän jatkokysymyksiä, jotka auttavat ystäviä tuntemaan olonsa ymmärretyiksi."
+    },
+    {
+      "id": "l5",
+      "text": "Pystyn viettämään ystävän huonoa päivää yrittämättä korjata kaikkea."
+    },
+    {
+      "id": "l6",
+      "text": "Ihmiset sanovat minulle, että olen helppo avautua."
+    },
+    {
+      "id": "t1",
+      "text": "Kerron ystäville totuuden, vaikka se ei olisi sitä, mitä he haluaisivat kuulla."
+    },
+    {
+      "id": "t2",
+      "text": "Voin tuoda esiin huonon suhteen tai huonon päätöksen aiheuttamatta draamaa."
+    },
+    {
+      "id": "t3",
+      "text": "Olen suora, kun suunnitelmat tai lupaukset epäonnistuvat."
+    },
+    {
+      "id": "t4",
+      "text": "Olen mieluummin rehellinen nyt kuin järkyttynyt myöhemmin."
+    },
+    {
+      "id": "t5",
+      "text": "Annan konkreettisia, käytännöllisiä neuvoja pelkän myötätunnon sijaan."
+    },
+    {
+      "id": "t6",
+      "text": "Asetan selkeät rajat, kun ystävät vaativat minulta liikaa."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Ankkuri",
+      "tagline": "Olet ystävä, jolle ihmiset kutsuvat, kun sillä on todella merkitystä.",
+      "summary": "Sinä näytät. Muistat, mitä ystävät sanovat, pidä sanasi ja pidät yhteyttä kiireisten sesonkien aikana. Ihmiset rentoutuvat ympärilläsi, koska he tietävät, ettet ole menossa minnekään.",
+      "strengths": [
+        "Luotettava – teet sen, mitä lupasit tekeväsi",
+        "Uskollinen pitkällä aikavälillä, ei vain silloin, kun se on kätevää",
+        "Hyvä huomaamaan, mitä ystävä tarvitsee, ennen kuin hän kysyy",
+        "Vakaa kriisissä, kun muut ihmiset panikoivat"
+      ],
+      "growth": [
+        "Saatat kantaa hiljaa liikaa etkä koskaan pyydä apua takaisin",
+        "Vakaus voi näyttää kontrollilta, kun suunnittelet kaikkia",
+        "Saatat pysyä yksipuolisissa ystävyyssuhteissa pidempään kuin sinun pitäisi"
+      ],
+      "relationships": "Ystävät luottavat sinuun todellisissa ongelmissa. Varmista, että kerrot heille, kun sinä tarvitset tukea – he haluavat yleensä myös tulla sinulle.",
+      "tips": [
+        "Kerro yhdelle ystävällesi yksi asia, jonka kanssa kamppailet tällä viikolla",
+        "Pyydä erityistä palvelusta vihjailun sijaan",
+        "Sano kyllä harvemmin, jotta kyllä-lauseesi pysyy merkityksellisenä",
+        "Suunnittele yksi vaivaton hangout, jossa ketään ei tarvitse järjestää"
+      ]
+    },
+    "spark": {
+      "name": "Kipinä",
+      "tagline": "Muutat tavallisen iltapäivän hyväksi tarinaksi.",
+      "summary": "Tuot energiaa, ideoita ja naurua. Sinä olet usein se, joka tekee suunnitelman, esittelet ihmisiä ja saat kaikki pois kotoa. Ystävät yhdistävät sinut hauskuuteen ja vauhtiin.",
+      "strengths": [
+        "Helppo puhua ja hyvä saada ihmiset tuntemaan olonsa mukaansa",
+        "Loistava kohottamaan mielialaa, kun ryhmä menee tyhjäksi",
+        "Nopea juhlia muiden ihmisten hyviä uutisia",
+        "Hyvä muuttaa idea suunnitelmaksi, jonka ihmiset todella tekevät"
+      ],
+      "growth": [
+        "Voit kyllästyä ystävyyden hitaisiin, tylsiin osiin",
+        "Ystävät eivät ehkä ymmärrä, että tarvitset tukea, koska vaikutat hyvältä",
+        "Ylivaraus voi saada sinut perumaan ihmisiltä"
+      ],
+      "relationships": "Olet ystävä, joka saa ihmiset tuntemaan olonsa eläviksi. Syvennä sitä pitämällä hiljaisempia henkilökohtaisia ​​hetkiä ja esittämällä kysymyksiä esityksen jatkamisen sijaan.",
+      "tips": [
+        "Seuraa yhtä henkilökohtaista asiaa, jonka ystävä mainitsi viime viikolla",
+        "Nauti hidas kahvi ilman suunnitelmaa tai ryhmää",
+        "Kerro läheiselle ystävällesi, kun olet väsynyt, älä vain hauskaa",
+        "Jätä yksi viikonloppuilta vapaaksi kuuntelijaa tarvitsevalle ystävälle"
+      ]
+    },
+    "listener": {
+      "name": "Kuuntelija",
+      "tagline": "Olet se turvallinen tila, johon ystävät palaavat.",
+      "summary": "Olet kärsivällinen, tarkkaavainen ja sinulle on helppo avautua. Ystävät tuovat sinulle puolimuotoisia huolia, koska et hyppää suoraan tuomioon tai luennolle.",
+      "strengths": [
+        "Erittäin hyvä kuulemaan, mitä joku tarkoittaa, ei vain mitä he sanovat",
+        "Rauhallinen ja kärsivällinen muiden ihmisten sotkuisten tunteiden kanssa",
+        "Muistaa yksityiskohdat ja tuo ne varovasti esille myöhemmin",
+        "Saa ihmiset tuntemaan itsensä hyväksytyiksi yrittämättä korjata niitä"
+      ],
+      "growth": [
+        "Saatat imeä ystävien stressiä ja tuntea olosi väsyneeksi sen jälkeen",
+        "Voit olla hiljaa omista tarpeistasi rauhan säilyttämiseksi",
+        "Ystävät voivat nojata sinuun ymmärtämättä, että se on paljon"
+      ],
+      "relationships": "Ystävät tuntevat olevansa kuultuja kanssasi. Suojaa lahja jakamalla myös omia tarinoitasi – läheisemmät ystävyyssuhteet edellyttävät molempien keskustelua.",
+      "tips": [
+        "Kerro yksi asia, josta olet huolissasi tällä viikolla",
+        "Pyydä kaverilta seuraa, kun tunnet olosi huonoksi",
+        "Aseta lempeä raja, kun pitkä keskustelu väsyttää",
+        "Anna jonkun huolehtia sinusta vaihteeksi"
+      ]
+    },
+    "straight": {
+      "name": "Suora ampuja",
+      "tagline": "Kerrot totuuden ja säästät ihmiset huonoilta päätöksiltä.",
+      "summary": "Olet suora, rehellinen ja käytännöllinen. Et tee tekokohteliaisuutta, ja ystävät tietävät, että kun sanot jotain, he voivat luottaa siihen.",
+      "strengths": [
+        "Rehellinen silloinkin, kun keskustelu on epämukavaa",
+        "Hyvä havaitsemaan punaiset liput ja huonot suunnitelmat ajoissa",
+        "Antaa selkeitä, hyödyllisiä neuvoja, joiden mukaan ihmiset voivat toimia",
+        "Pitää terveitä rajoja ystävien ja muiden kanssa"
+      ],
+      "growth": [
+        "Oikea viesti voi osua liian lujasti, jos sillä kiirehditään",
+        "Saatat olla tylsä, kun aiot auttaa",
+        "Jotkut ystävät saattavat piilottaa ongelmat sinulta, jos he odottavat kritiikkiä"
+      ],
+      "relationships": "Ansaitset todellisen luottamuksen. Pehmennä ajoitusta kysymällä ensin, haluaako ystävä neuvoa vai kuuntelevaa korvaa.",
+      "tips": [
+        "Kysy 'Haluatko neuvoja vai vain ilmaaksesi?' ennen kuin puhut",
+        "Yhdistä jokainen rehellinen kohta johonkin, jota aidosti arvostat",
+        "Anna palautetta pala kerrallaan",
+        "Anna pienen asian mennä kerran viikossa"
+      ]
+    }
+  }
+}

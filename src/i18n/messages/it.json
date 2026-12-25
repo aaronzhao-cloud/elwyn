@@ -56,7 +56,7 @@
     "heroTagline": "Autovalutazioni",
     "heroTitleA": "Conosci te stesso un po' meglio.",
     "heroTitleB": "Visualizza il tuo risultato gratuitamente.",
-    "heroSubtitle": "Nove rapide autovalutazioni: dall'idoneità alla carriera e al tipo di personalità, allo stile di attaccamento, alla comunicazione, alle abitudini finanziarie e al burnout. Rispondi onestamente, guarda il tuo risultato gratuitamente e sblocca il rapporto completo solo se desideri i dettagli.",
+    "heroSubtitle": "Autovalutazioni rapide: dall'idoneità alla carriera e al tipo di personalità, allo stile di attaccamento, all'amicizia, allo studio, alle abitudini finanziarie e al burnout. Rispondi onestamente, guarda il tuo risultato gratuitamente e sblocca il rapporto completo solo se desideri i dettagli.",
     "browseAll": "Sfoglia tutti i test",
     "careerFit": "Test di idoneità alla carriera",
     "noteTitle": "Onesto per progettazione:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Scegli un test",
-        "description": "Nove test che riguardano lavoro, personalità, relazioni, apprendimento, denaro e stress."
+        "description": "Test che riguardano lavoro, personalità, relazioni, amicizia, studio, apprendimento, denaro e stress."
       },
       {
         "title": "2. Rispondi onestamente",

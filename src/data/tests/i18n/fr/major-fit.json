@@ -1,0 +1,420 @@
+{
+  "slug": "major-fit",
+  "order": 10,
+  "engine": "top",
+  "priceUsd": 9.9,
+  "minutes": 5,
+  "perDim": {
+    "tech": 4,
+    "health": 4,
+    "business": 4,
+    "arts": 4,
+    "social": 4,
+    "science": 4,
+    "law": 4,
+    "media": 4
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Quiz majeur du Collège",
+  "navTitle": "Majeure universitaire",
+  "tagline": "Trouvez le domaine d'études qui correspond à ce que vous pensez réellement",
+  "metaDescription": "Quiz majeur gratuit de 32 questions pour les étudiants. Trouvez le domaine d'études qui vous convient – ​​technologie, santé, affaires, arts, éducation, sciences, droit ou médias – et débloquez votre guide majeur complet pour 9,90 $.",
+  "resultLabel": "Votre domaine le mieux adapté",
+  "resultMeta": "L'un des huit domaines d'études",
+  "barsTitle": "Vos intérêts de terrain",
+  "disclaimer": "Ce rapport est un guide d’autoréflexion sur les intérêts d’étude. Il ne s’agit pas d’une évaluation académique ou d’un conseil d’admission. Utilisez-le comme point de départ et parlez à un enseignant, un conseiller ou des personnes travaillant dans le domaine avant de décider d'une spécialisation.",
+  "locked": [
+    "Votre domaine le plus adapté et ce qu'il dit sur la façon dont vous aimez travailler",
+    "Quelles spécialisations et quels cours correspondent le mieux à votre domaine",
+    "Orientations de carrière utiles pour votre domaine (et à quoi ressemble réellement le travail quotidien)",
+    "Comment tester ce domaine avant de vous engager dans un diplôme",
+    "Un PDF propre que vous pouvez conserver et discuter avec un parent ou un conseiller"
+  ],
+  "intro": [
+    "Choisir quoi étudier peut ressembler à un test auquel vous n’êtes pas autorisé à échouer. Ce quiz universitaire de 32 questions porte sur huit grands domaines d'études : technologie et ingénierie, santé et médecine, affaires et finance, arts et design, éducation et travail social, science et environnement, droit et politique publique, médias et communication.",
+    "Consultez gratuitement le champ qui vous convient le mieux. Débloquez le guide complet des majeures pour 9,90 $ pour voir les spécialisations et les cours qui vous conviennent, les orientations de carrière de l'autre côté et comment tester le domaine avant de vous engager."
+  ],
+  "highlights": [
+    "Technologie et ingénierie – construction, réparation, codage et systèmes",
+    "Santé et médecine : aider les gens à se sentir bien et à rester en bonne santé",
+    "Affaires et finance — argent, marchés, équipes et idées",
+    "Arts et design : créer des choses que les gens peuvent voir, entendre et ressentir",
+    "Éducation et travail social — enseigner, coacher et soutenir les personnes",
+    "Science et environnement — recherche, expériences et monde naturel",
+    "Droit, politique et politique publique — règles, équité et décisions publiques",
+    "Médias et communication — histoires, messages et publics"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce la même chose qu'un test de carrière ?",
+      "a": "C'est lié, mais ce quiz s'adresse aux étudiants choisissant un domaine d'études. Il restreint les domaines d'études qui correspondent à vos intérêts, puis les relie aux spécialisations et aux carrières possibles."
+    },
+    {
+      "q": "Quelle est la précision d’un quiz majeur gratuit ?",
+      "a": "C'est un outil de réflexion, pas une garantie. Il montre vos intérêts et vos modèles les plus forts. Utilisez le résultat comme point de départ, puis vérifiez en essayant un petit projet ou en discutant avec des personnes qui étudient ce domaine."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre champ le mieux adapté et les huit barres de score. Payant (9,90 $, une fois) : le guide complet des principales spécialités correspondantes, les orientations de carrière et les moyens de tester le domaine avant de postuler."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    },
+    {
+      "q": "Les résultats fonctionnent-ils en dehors des États-Unis ?",
+      "a": "Oui. Les domaines et les spécialisations sont vastes et vous pouvez adapter les suggestions aux diplômes et aux voies d'entrée disponibles là où vous vivez."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "tech",
+      "name": "Technologie et ingénierie"
+    },
+    {
+      "key": "health",
+      "name": "Santé et médecine"
+    },
+    {
+      "key": "business",
+      "name": "Affaires et finances"
+    },
+    {
+      "key": "arts",
+      "name": "Arts et design"
+    },
+    {
+      "key": "social",
+      "name": "Éducation et travail social"
+    },
+    {
+      "key": "science",
+      "name": "Sciences et environnement"
+    },
+    {
+      "key": "law",
+      "name": "Droit et politique publique"
+    },
+    {
+      "key": "media",
+      "name": "Médias et communications"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tc1",
+      "text": "J'aime comprendre comment fonctionnent les logiciels, les applications ou les machines."
+    },
+    {
+      "id": "tc2",
+      "text": "J'aime résoudre les problèmes étape par étape jusqu'à ce que quelque chose fonctionne enfin."
+    },
+    {
+      "id": "tc3",
+      "text": "J'aimerais créer une application, un site Web ou un robot simple."
+    },
+    {
+      "id": "tc4",
+      "text": "Je suis à l'aise avec les chiffres, la logique et les systèmes techniques."
+    },
+    {
+      "id": "he1",
+      "text": "J'ai profondément à cœur d'aider les gens à se sentir mieux physiquement ou mentalement."
+    },
+    {
+      "id": "he2",
+      "text": "Je m'intéresse au fonctionnement du corps humain et de la maladie."
+    },
+    {
+      "id": "he3",
+      "text": "Je resterais calme en aidant quelqu'un qui est malade ou blessé."
+    },
+    {
+      "id": "he4",
+      "text": "Un emploi dans une clinique, un hôpital ou un laboratoire de santé me semble significatif."
+    },
+    {
+      "id": "bu1",
+      "text": "J'aime trouver des moyens d'économiser de l'argent, de gagner de l'argent ou de mieux gérer quelque chose."
+    },
+    {
+      "id": "bu2",
+      "text": "J'aime diriger une équipe ou proposer une idée."
+    },
+    {
+      "id": "bu3",
+      "text": "Je suis curieux de savoir comment fonctionnent les entreprises, les marchés et l’argent."
+    },
+    {
+      "id": "bu4",
+      "text": "J'aimerais diriger ma propre petite entreprise ou un projet avec un budget."
+    },
+    {
+      "id": "ar1",
+      "text": "J'aime créer des choses qui paraissent, sonnent ou se sentent belles."
+    },
+    {
+      "id": "ar2",
+      "text": "Je remarque le design, la couleur et le style dans les choses de tous les jours."
+    },
+    {
+      "id": "ar3",
+      "text": "J'aime dessiner, éditer, concevoir ou créer pour exprimer une idée."
+    },
+    {
+      "id": "ar4",
+      "text": "J'aimerais constituer un portfolio de travaux créatifs."
+    },
+    {
+      "id": "so1",
+      "text": "J'aime expliquer les choses jusqu'à ce que quelqu'un les comprenne enfin."
+    },
+    {
+      "id": "so2",
+      "text": "J'aime aider les gens à régler leurs problèmes et leurs projets."
+    },
+    {
+      "id": "so3",
+      "text": "Je me voyais enseigner, coacher ou accompagner des enfants ou des adultes."
+    },
+    {
+      "id": "so4",
+      "text": "Écouter les gens et les faire se sentir inclus me donne de l'énergie."
+    },
+    {
+      "id": "sc1",
+      "text": "Je veux comprendre comment fonctionne réellement la nature, la matière ou l'univers."
+    },
+    {
+      "id": "sc2",
+      "text": "J'aime faire des expériences ou des recherches pour tester une idée."
+    },
+    {
+      "id": "sc3",
+      "text": "J'aime les sujets où l'on demande pourquoi et où l'on cherche des preuves."
+    },
+    {
+      "id": "sc4",
+      "text": "Un emploi dans un laboratoire, sur le terrain ou en recherche semble passionnant."
+    },
+    {
+      "id": "la1",
+      "text": "J'aime argumenter un point avec soin et regarder les deux côtés."
+    },
+    {
+      "id": "la2",
+      "text": "Je remarque quand quelque chose est injuste et je veux corriger la règle qui se cache derrière cela."
+    },
+    {
+      "id": "la3",
+      "text": "J'aime lire sur les lois, la politique ou la façon dont les décisions publiques sont prises."
+    },
+    {
+      "id": "la4",
+      "text": "Je pourrais imaginer parler au nom des autres dans un débat ou dans un cadre officiel."
+    },
+    {
+      "id": "me1",
+      "text": "J'aime raconter des histoires que les gens veulent regarder ou lire."
+    },
+    {
+      "id": "me2",
+      "text": "J'aime créer des posts, des vidéos, des podcasts ou des articles pour un public."
+    },
+    {
+      "id": "me3",
+      "text": "Je remarque ce qui pousse les gens à cliquer et à se soucier d'un message."
+    },
+    {
+      "id": "me4",
+      "text": "J'aimerais écrire, filmer ou mener une campagne pour une marque ou une cause."
+    }
+  ],
+  "profiles": {
+    "tech": {
+      "name": "Technologie et ingénierie",
+      "tagline": "Vous aimez construire des choses qui fonctionnent.",
+      "summary": "Vous êtes attiré par les systèmes, la logique et le fonctionnement des choses. Vous aimez les problèmes avec une réponse claire et vous aimez expérimenter jusqu'à ce que quelque chose fonctionne enfin.",
+      "strengths": [
+        "Résolution logique de problèmes et persévérance en cas d'échec",
+        "Outils et systèmes techniques d'apprentissage confortables",
+        "Bon pour transformer une idée en quelque chose qui fonctionne",
+        "Curieux de savoir comment les choses sont construites en dessous"
+      ],
+      "growth": [
+        "Vous pouvez vous précipiter dans la construction avant de vérifier ce dont les gens ont réellement besoin",
+        "Vous pouvez vous impatienter face à des problèmes émotionnels ouverts",
+        "La communication et le travail d'équipe comptent autant que le code ou les machines"
+      ],
+      "work": "Majeures à considérer : informatique, génie logiciel, science des données, systèmes d'information, génie électrique ou mécanique. Les directions typiques incluent le développeur de logiciels, l'analyste de données, l'ingénieur, le constructeur de produits et le support technique. Le travail quotidien consiste à résoudre des problèmes, à tester et à améliorer de manière ciblée.",
+      "tips": [
+        "Construisez un petit projet ce mois-ci : un simple site, un script ou une réparation",
+        "Essayez un cours d'introduction à la programmation, à l'ingénierie ou aux données avant de vous engager",
+        "Parlez à un étudiant ou à un travailleur sur le terrain d’une semaine normale",
+        "Vérifiez les exigences en mathématiques pour les diplômes que vous envisagez"
+      ]
+    },
+    "health": {
+      "name": "Santé et médecine",
+      "tagline": "Vous voulez que votre travail aide quelqu’un à se sentir mieux.",
+      "summary": "Vous êtes attentionné, pratique sous pression et intéressé par la façon dont les gens travaillent. Vous aimez l'idée d'un travail qui fait une différence visible sur la santé ou le bien-être d'une personne.",
+      "strengths": [
+        "Stable et attentionné avec les personnes en difficulté",
+        "Bon pour suivre des processus détaillés",
+        "Prêt à apprendre un contenu difficile qui rapporte plus tard",
+        "Fort sens des responsabilités envers les autres"
+      ],
+      "growth": [
+        "Vous pouvez faire passer les besoins des autres avant votre propre énergie",
+        "Certaines voies de santé sont longues et compétitives : prévoyez le long terme",
+        "Vous devez être à l'aise avec le sang, la tension et les conversations difficiles"
+      ],
+      "work": "Majeurs à considérer : soins infirmiers, médecine, santé publique, pharmacie, physiothérapie, sciences biomédicales. Les directions typiques incluent une infirmière, un clinicien, un pharmacien, un chercheur en santé ou un administrateur de soins de santé. Le travail quotidien mêle soins proches des personnes, science et procédures strictes.",
+      "tips": [
+        "Faire du bénévolat ou travailler à temps partiel dans un milieu lié aux soins",
+        "Prenez la biologie ou la chimie au sérieux : elles maintiennent les diplômes en santé ouverts",
+        "Parlez à une infirmière, un pharmacien ou un médecin des parties ennuyeuses du travail",
+        "Recherchez la durée et le coût des diplômes dans votre pays"
+      ]
+    },
+    "business": {
+      "name": "Affaires et finances",
+      "tagline": "Vous aimez faire en sorte que les choses fonctionnent bien et les faire grandir.",
+      "summary": "Vous êtes curieux de connaître l'argent, les marchés et le fonctionnement des organisations. Vous aimez prendre des décisions, rallier les gens et voir un plan se transformer en résultats concrets.",
+      "strengths": [
+        "Bon pour repérer les opportunités et peser les compromis",
+        "À l'aise de prendre les devants lorsqu'un groupe a besoin de direction",
+        "Pratique avec les chiffres, l'argent et les plans",
+        "Bon pour expliquer une idée à d'autres personnes"
+      ],
+      "growth": [
+        "Vous pouvez courir après la prochaine opportunité et perdre patience avec les détails",
+        "Tous les problèmes ne sont pas une compétition – surveillez le moral",
+        "L’éthique et la confiance à long terme comptent plus qu’une victoire rapide"
+      ],
+      "work": "Matières à considérer : administration des affaires, finance, comptabilité, économie, marketing, commerce international. Les directions typiques incluent l'analyste, le comptable, le directeur des opérations, les ventes, le consultant ou le fondateur. Le travail quotidien, ce sont des réunions, des chiffres, des décisions et des discussions avec les gens.",
+      "tips": [
+        "Mener un petit projet financier : un budget, un projet de revente ou un budget de club",
+        "Essayez un cours sur les feuilles de calcul et les bases de la comptabilité",
+        "Rejoignez un club d'affaires ou de finance à l'école ou à l'université",
+        "Interviewez quelqu'un qui dirige une entreprise locale à propos de sa semaine"
+      ]
+    },
+    "arts": {
+      "name": "Arts et design",
+      "tagline": "Vous voyez le monde en images, en formes et en sons.",
+      "summary": "Vous êtes visuel, original et vous êtes le plus heureux en matière de création. Vous remarquez la beauté et le design dans la vie de tous les jours et vous aimez le travail où vos propres goûts comptent.",
+      "strengths": [
+        "Fort œil visuel ou créatif",
+        "Des idées originales et une volonté d'expérimenter",
+        "Bon pour exprimer des sentiments et des messages à travers le travail",
+        "Discipliné lorsque vous vous souciez d'un projet"
+      ],
+      "growth": [
+        "Vous pouvez attendre l'inspiration au lieu de pratiquer régulièrement",
+        "Le rejet créatif peut piquer : créez une routine pour continuer",
+        "Apprenez-en suffisamment sur les budgets et les clients pour protéger votre travail"
+      ],
+      "work": "Matières à privilégier : design graphique, architecture, illustration, mode, design industriel, cinéma ou animation. Les directions typiques incluent le designer, l'illustrateur, l'architecte, l'animateur ou le directeur créatif. Le travail quotidien consiste à créer, éditer, critiquer et présenter des idées.",
+      "tips": [
+        "Commencez un petit portfolio avec trois pièces finies",
+        "Essayez un cours gratuit de design ou de dessin pendant une semaine",
+        "Demandez à un designer en activité comment il a obtenu son premier emploi rémunéré",
+        "Vérifiez de quel portfolio ou tests d'entrée le cours que vous avez choisi a besoin"
+      ]
+    },
+    "social": {
+      "name": "Éducation et travail social",
+      "tagline": "Vous aimez aider les gens à devenir eux-mêmes.",
+      "summary": "Vous êtes patient, encourageant et doué pour lire les gens. Vous obtenez de l’énergie en expliquant, en écoutant et en aidant quelqu’un à traverser un moment difficile.",
+      "strengths": [
+        "Bon pour expliquer les choses dans un langage simple et patient",
+        "Chaleureux et calme avec des personnes d'horizons différents",
+        "Remarque quand quelqu'un est laissé de côté ou en difficulté",
+        "Bon pour établir la confiance au fil du temps"
+      ],
+      "growth": [
+        "Vous pouvez emporter les problèmes des autres chez vous",
+        "Vous devez protéger votre temps et fixer des limites",
+        "Tout le monde ne veut pas changer – apprenez à prendre du recul"
+      ],
+      "work": "Matières à considérer : éducation, travail social, éducation de la petite enfance, conseil, sociologie ou psychologie. Les orientations typiques incluent des rôles d'enseignant, de travailleur social, de conseiller, d'animateur de jeunesse ou de rôles axés sur les personnes dans les RH. Le travail quotidien est constitué de personnes, de planification et de conversations difficiles.",
+      "tips": [
+        "Tuteur d'un étudiant plus jeune ou bénévole auprès d'enfants pendant quelques semaines",
+        "Visiter ou observer une salle de classe ou un centre communautaire",
+        "Vérifiez les exigences de certification et de licence pour les enseignants de votre région",
+        "Lisez une courte introduction à la psychologie ou au développement de l'enfant"
+      ]
+    },
+    "science": {
+      "name": "Sciences et environnement",
+      "tagline": "Vous voulez comprendre comment les choses fonctionnent réellement.",
+      "summary": "Vous demandez pourquoi, vous aimez les preuves et vous êtes heureux d’approfondir un sujet. Vous voulez comprendre le monde naturel ou tester correctement des idées.",
+      "strengths": [
+        "Forte curiosité et patience pour les détails",
+        "Bon pour concevoir des tests et lire attentivement les preuves",
+        "Heureux de passer du temps à apprendre un corpus de connaissances approfondi",
+        "Honnête sur ce que les données montrent et ne montrent pas"
+      ],
+      "growth": [
+        "Vous préférerez peut-être la recherche aux décisions compliquées du monde réel",
+        "Les projets longs nécessitent des routines pour ne pas caler",
+        "Expliquer votre travail à des non-scientifiques est une compétence qui mérite d'être développée"
+      ],
+      "work": "Majeurs à considérer : biologie, chimie, physique, mathématiques, sciences de l'environnement, sciences de la terre ou agriculture. Les orientations typiques incluent un chercheur, un technicien de laboratoire, un spécialiste de l'environnement, un data scientist ou un professeur de sciences. Le travail quotidien est constitué d'expérimentations, d'analyses, de travaux de terrain ou de modélisation.",
+      "tips": [
+        "Faites une petite expérience ou un projet de science citoyenne à la maison",
+        "Prenez les mathématiques au sérieux : elles débouchent sur la plupart des diplômes scientifiques",
+        "Parlez à un chercheur ou à un employé de laboratoire de sa journée",
+        "Essayez un cours gratuit de sciences ou de statistiques en ligne"
+      ]
+    },
+    "law": {
+      "name": "Droit et politique publique",
+      "tagline": "Vous vous souciez de ce qui est juste et de la manière dont les décisions sont prises.",
+      "summary": "Vous aimez les règles claires, les arguments solides et réfléchir à la manière dont les gens doivent se traiter les uns les autres. Vous remarquez quand quelque chose est injuste et vous souhaitez contribuer à réparer le système.",
+      "strengths": [
+        "Bon pour peser les deux côtés d’un argument",
+        "Attention à la formulation et aux détails",
+        "Prêt à parler quand quelque chose est injuste",
+        "Curieux du pouvoir, des règles et de la vie publique"
+      ],
+      "growth": [
+        "Vous pouvez vous laisser entraîner dans des débats qui n'ont pas d'importance",
+        "Tous les désaccords ne doivent pas nécessairement être gagnés",
+        "Les institutions lentes mettront votre patience à l’épreuve"
+      ],
+      "work": "Matières à privilégier : droit, sciences politiques, politiques publiques, relations internationales ou criminologie. Les directions typiques incluent un avocat, un analyste politique, un fonctionnaire, un responsable de la conformité ou un défenseur d'une ONG. Le travail quotidien consiste à lire, écrire, argumenter et négocier.",
+      "tips": [
+        "Suivez une affaire judiciaire locale ou un débat politique et rédigez un bref résumé",
+        "Rejoignez un club de débat ou un procès simulé si votre école en a un",
+        "Parlez à un avocat ou à un employé du secteur public des parties ennuyeuses",
+        "Vérifiez les conditions d'examen ou d'entrée pour les diplômes en droit là où vous vivez"
+      ]
+    },
+    "media": {
+      "name": "Médias et communications",
+      "tagline": "Vous avez une histoire à raconter et vous savez comment toucher les gens.",
+      "summary": "Vous êtes curieux des gens et des messages. Vous aimez écrire, filmer, publier ou parler, et vous remarquez ce qui attire l'attention du public.",
+      "strengths": [
+        "Bon pour capturer une idée d'une manière que d'autres veulent regarder ou lire",
+        "À l’aise de présenter votre travail devant un public",
+        "Apprentissage rapide de nouvelles plateformes et formats",
+        "Bon pour adapter une histoire à différentes personnes"
+      ],
+      "growth": [
+        "Il y a beaucoup de bruit – la cohérence compte plus que la viralité",
+        "Vous pouvez confondre attention et qualité",
+        "Apprenez le côté commercial pour que votre travail puisse vous soutenir"
+      ],
+      "work": "Majeurs à examiner : journalisme, communication, publicité ou relations publiques, cinéma et médias ou marketing numérique. Les directions typiques incluent un journaliste, un stratège de contenu, un spécialiste des relations publiques, un rédacteur, un producteur vidéo ou un gestionnaire de médias sociaux. Le travail quotidien consiste à rechercher, créer, publier et mesurer comment il atterrit.",
+      "tips": [
+        "Créez une petite chaîne, un blog ou un podcast et publiez trois fois",
+        "Interviewez trois personnes dans le domaine que vous trouvez intéressant",
+        "Lancez une petite campagne pour un club scolaire ou une cause",
+        "Vérifiez quels cours incluent de vrais portfolios ou stages"
+      ]
+    }
+  }
+}

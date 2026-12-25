@@ -56,7 +56,7 @@
     "heroTagline": "Sebehodnocení",
     "heroTitleA": "Poznejte se trochu lépe.",
     "heroTitleB": "Podívejte se na svůj výsledek zdarma.",
-    "heroSubtitle": "Devět rychlých sebehodnocení – od kariérního přizpůsobení a typu osobnosti po styl vazby, komunikaci, peněžní návyky a syndrom vyhoření. Odpovězte upřímně, prohlédněte si svůj výsledek zdarma a odemkněte celou zprávu pouze v případě, že chcete podrobnosti.",
+    "heroSubtitle": "Rychlá sebehodnocení – od kariérního přizpůsobení a typu osobnosti až po styl vazby, přátelství, studium, peněžní návyky a syndrom vyhoření. Odpovězte upřímně, prohlédněte si svůj výsledek zdarma a odemkněte celou zprávu pouze v případě, že chcete podrobnosti.",
     "browseAll": "Procházet všechny testy",
     "careerFit": "Test kariéry",
     "noteTitle": "Designově poctivý:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Vyberte test",
-        "description": "Devět testů zahrnujících práci, osobnost, vztahy, učení, peníze a stres."
+        "description": "Testy zahrnující práci, osobnost, vztahy, přátelství, studium, učení, peníze a stres."
       },
       {
         "title": "2. Odpovězte upřímně",

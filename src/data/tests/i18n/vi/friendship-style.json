@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kiểm tra phong cách tình bạn",
+  "navTitle": "Phong cách tình bạn",
+  "tagline": "Xem bạn là người bạn như thế nào - và người bạn mà bạn cần",
+  "metaDescription": "Bài kiểm tra tình bạn 24 câu hỏi miễn phí. Tìm hiểu xem bạn là Mỏ neo, Tia sáng, Người lắng nghe hay Người bắn thẳng, sau đó mở khóa hướng dẫn tình bạn đầy đủ của bạn với giá 5,90 đô la.",
+  "resultLabel": "Phong cách tình bạn của bạn",
+  "resultMeta": "Một trong bốn kiểu bạn bè",
+  "barsTitle": "Bốn phong cách tình bạn của bạn",
+  "disclaimer": "Báo cáo này là bản hướng dẫn tự suy ngẫm về thói quen kết bạn và giao tiếp. Nó không phải là liệu pháp hay chẩn đoán. Nếu một tình bạn cảm thấy không an toàn hoặc có hại về mặt cảm xúc, hãy nói chuyện với người mà bạn tin tưởng hoặc một chuyên gia có trình độ.",
+  "locked": [
+    "Phong cách tình bạn chính của bạn và điều gì thúc đẩy nó",
+    "Điều mà bạn bè đánh giá cao nhất ở bạn - và điều họ có thể bỏ lỡ",
+    "Cách bạn thể hiện trong tình bạn thân thiết và các cuộc trò chuyện nhóm",
+    "Làm thế nào để trở thành một người bạn tốt hơn mà không đánh mất chính mình",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Một số người bạn là người nhớ ngày sinh nhật của bạn và có mặt trong ngày chuyển nhà. Một số biến ngày thứ Ba nhàm chán thành một câu chuyện. Một số lắng nghe mà không phán xét. Một số nói cho bạn sự thật khi bạn cần nghe nó. Bài kiểm tra 24 câu hỏi này xem xét bốn phong cách tình bạn: Mỏ neo, Tia lửa, Người lắng nghe và Người bắn thẳng.",
+    "Xem phong cách tình bạn chính của bạn miễn phí. Mở khóa hướng dẫn đầy đủ với $5,90 để hiểu phong cách của bạn thể hiện như thế nào trong tình bạn thân thiết, nơi nó có thể khiến mọi người hiểu lầm và cách trở thành một người bạn vững vàng hơn."
+  ],
+  "highlights": [
+    "The Anchor - đáng tin cậy, trung thành và luôn ở đó khi cần thiết",
+    "The Spark - vui vẻ, tràn đầy năng lượng và tuyệt vời trong việc gắn kết mọi người lại với nhau",
+    "Người lắng nghe - bình tĩnh, đồng cảm và dễ cởi mở",
+    "Người bắn thẳng - trung thực, thẳng thắn và giỏi đưa ra lời khuyên thực sự"
+  ],
+  "faq": [
+    {
+      "q": "Đây là bài thi dành cho một người hay cho bạn bè cùng làm?",
+      "a": "Phiên bản này dành cho một người - nó mô tả loại bạn bè của bạn. Hãy tự mình thực hiện, sau đó so sánh kết quả của bạn với một người bạn hoặc người bạn thân nhất của bạn."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: phong cách tình bạn chính của bạn và bốn thanh điểm. Trả phí ($5,90, một lần): hướng dẫn đầy đủ về những gì bạn bè đánh giá cao về bạn, những điểm mù và những lời khuyên thiết thực để có tình bạn thân thiết hơn."
+    },
+    {
+      "q": "Đây có giống như một bài kiểm tra về người bạn tốt nhất không?",
+      "a": "Không. Câu đố về bạn thân thường kiểm tra xem ai biết câu trả lời của ai. Bài kiểm tra này xem xét cách bạn thể hiện một cách tự nhiên như một người bạn, do đó kết quả rất hữu ích với mọi người bạn mà bạn có."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    },
+    {
+      "q": "Đàn ông cũng có thể làm bài kiểm tra này?",
+      "a": "Đúng. Nó được viết cho bất cứ ai, mặc dù nó đặc biệt phổ biến với phụ nữ và các nhóm bạn thân."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "mỏ neo"
+    },
+    {
+      "key": "spark",
+      "name": "tia lửa"
+    },
+    {
+      "key": "listener",
+      "name": "Người nghe"
+    },
+    {
+      "key": "straight",
+      "name": "Người bắn thẳng"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Tôi nhớ những chi tiết nhỏ mà bạn bè kể cho tôi nghe về cuộc sống của họ."
+    },
+    {
+      "id": "a2",
+      "text": "Bạn bè biết rằng họ có thể tin tưởng tôi sẽ xuất hiện khi tôi nói rằng tôi sẽ làm."
+    },
+    {
+      "id": "a3",
+      "text": "Tôi kiểm tra bạn bè khi họ có điều gì đó căng thẳng sắp xảy ra."
+    },
+    {
+      "id": "a4",
+      "text": "Tôi duy trì tình bạn ngay cả khi chúng tôi không nói chuyện hàng ngày."
+    },
+    {
+      "id": "a5",
+      "text": "Khi một người bạn gặp khó khăn, tôi là một trong những người đầu tiên họ gọi đến."
+    },
+    {
+      "id": "a6",
+      "text": "Tôi dành thời gian cho bạn bè ngay cả khi lịch trình của tôi bận rộn."
+    },
+    {
+      "id": "s1",
+      "text": "Tôi thường là người đề xuất kế hoạch cho ngày cuối tuần."
+    },
+    {
+      "id": "s2",
+      "text": "Tôi có thể nói chuyện với những người mới một cách dễ dàng và đưa họ vào nhóm."
+    },
+    {
+      "id": "s3",
+      "text": "Tôi thích làm bạn bè cười khi họ cảm thấy chán nản."
+    },
+    {
+      "id": "s4",
+      "text": "Tôi thích làm bạn bè ngạc nhiên bằng những ý tưởng ngẫu hứng hoặc những cuộc phiêu lưu nhỏ."
+    },
+    {
+      "id": "s5",
+      "text": "Tôi mang năng lượng vào căn phòng và giúp cả nhóm thư giãn."
+    },
+    {
+      "id": "s6",
+      "text": "Tôi nhanh chóng ăn mừng tin vui với bạn bè."
+    },
+    {
+      "id": "l1",
+      "text": "Bạn bè tìm đến tôi khi họ cần tâm sự điều gì đó."
+    },
+    {
+      "id": "l2",
+      "text": "Tôi nhận thấy khi tâm trạng của một người bạn thay đổi trước bất kỳ ai khác."
+    },
+    {
+      "id": "l3",
+      "text": "Tôi để bạn bè kể hết câu chuyện thay vì đưa ra lời khuyên ngay lập tức."
+    },
+    {
+      "id": "l4",
+      "text": "Tôi hỏi những câu hỏi tiếp theo để giúp bạn bè cảm thấy được thấu hiểu."
+    },
+    {
+      "id": "l5",
+      "text": "Tôi có thể ngồi nhìn một ngày tồi tệ của một người bạn mà không cố gắng sửa chữa mọi thứ."
+    },
+    {
+      "id": "l6",
+      "text": "Mọi người nói với tôi rằng tôi rất dễ cởi mở."
+    },
+    {
+      "id": "t1",
+      "text": "Tôi nói với bạn bè sự thật ngay cả khi đó không phải là điều họ muốn nghe."
+    },
+    {
+      "id": "t2",
+      "text": "Tôi có thể chỉ ra một mối quan hệ tồi tệ hoặc một quyết định tồi tệ mà không gây ra kịch tính."
+    },
+    {
+      "id": "t3",
+      "text": "Tôi thẳng thắn khi kế hoạch hoặc lời hứa không thành công."
+    },
+    {
+      "id": "t4",
+      "text": "Tôi thà thành thật bây giờ còn hơn là buồn bã sau này."
+    },
+    {
+      "id": "t5",
+      "text": "Tôi đưa ra lời khuyên cụ thể, thiết thực thay vì chỉ cảm thông."
+    },
+    {
+      "id": "t6",
+      "text": "Tôi đặt ra ranh giới rõ ràng khi bạn bè yêu cầu tôi quá nhiều."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "mỏ neo",
+      "tagline": "Bạn là người bạn mà mọi người gọi khi điều đó thực sự quan trọng.",
+      "summary": "Bạn xuất hiện. Bạn nhớ những gì bạn bè nói với mình, giữ lời hứa và giữ liên lạc trong những mùa bận rộn. Mọi người thư giãn xung quanh bạn vì họ biết bạn sẽ không đi đâu cả.",
+      "strengths": [
+        "Đáng tin cậy - bạn làm những gì bạn nói bạn sẽ làm",
+        "Trung thành lâu dài, không chỉ khi thuận tiện",
+        "Giỏi nhận ra điều bạn bè cần trước khi họ hỏi",
+        "Vững vàng trong cơn khủng hoảng khi người khác hoảng sợ"
+      ],
+      "growth": [
+        "Bạn có thể lặng lẽ mang quá nhiều và không bao giờ yêu cầu giúp đỡ",
+        "Sự kiên định của bạn có thể giống như sự kiểm soát khi bạn lập kế hoạch cho mọi người",
+        "Bạn có thể duy trì tình bạn đơn phương lâu hơn mức cần thiết"
+      ],
+      "relationships": "Bạn bè tin tưởng bạn khi giải quyết những vấn đề thực sự. Hãy đảm bảo rằng bạn nói với họ khi bạn là người cần hỗ trợ - họ thường cũng muốn có mặt vì bạn.",
+      "tips": [
+        "Nói với một người bạn một điều bạn đang gặp khó khăn trong tuần này",
+        "Yêu cầu một sự giúp đỡ cụ thể thay vì gợi ý",
+        "Nói đồng ý ít thường xuyên hơn để lời đồng ý của bạn vẫn có ý nghĩa",
+        "Lập kế hoạch cho một hangout tốn ít công sức mà không cần phải tổ chức"
+      ]
+    },
+    "spark": {
+      "name": "tia lửa",
+      "tagline": "Bạn biến một buổi chiều bình thường thành một câu chuyện hay.",
+      "summary": "Bạn mang lại năng lượng, ý tưởng và tiếng cười. Bạn thường là người lên kế hoạch, giới thiệu mọi người và đưa mọi người ra khỏi nhà. Bạn bè liên kết bạn với niềm vui và động lực.",
+      "strengths": [
+        "Dễ nói chuyện và giỏi khiến mọi người cảm thấy được hòa nhập",
+        "Tuyệt vời trong việc nâng cao tâm trạng khi một nhóm đi xuống",
+        "Nhanh chóng ăn mừng tin vui của người khác",
+        "Rất giỏi trong việc biến ý tưởng thành kế hoạch mà mọi người thực sự thực hiện"
+      ],
+      "growth": [
+        "Bạn có thể cảm thấy nhàm chán bởi những phần chậm chạp, nhàm chán của tình bạn",
+        "Bạn bè có thể không nhận ra bạn cần hỗ trợ vì bạn có vẻ ổn",
+        "Việc đặt trước quá nhiều cho bản thân có thể khiến bạn hủy bỏ mọi người"
+      ],
+      "relationships": "Bạn là người bạn khiến mọi người cảm thấy sống động. Làm sâu sắc thêm nó bằng cách im lặng từng người một và đặt câu hỏi thay vì tiếp tục chương trình.",
+      "tips": [
+        "Theo dõi một điều cá nhân mà một người bạn đã đề cập vào tuần trước",
+        "Uống một ly cà phê chậm mà không có kế hoạch hoặc nhóm",
+        "Nói với bạn thân khi bạn mệt mỏi, không chỉ buồn cười",
+        "Để lại một buổi tối cuối tuần rảnh rỗi cho một người bạn đang cần một người lắng nghe"
+      ]
+    },
+    "listener": {
+      "name": "Người nghe",
+      "tagline": "Bạn là không gian an toàn mà bạn bè quay trở lại.",
+      "summary": "Bạn là người kiên nhẫn, tinh ý và dễ cởi mở. Bạn bè mang đến cho bạn những lo lắng nửa vời vì bạn không lao thẳng vào phán xét hay giảng bài.",
+      "strengths": [
+        "Rất giỏi trong việc nghe ý của ai đó chứ không chỉ những gì họ nói",
+        "Bình tĩnh và kiên nhẫn với những cảm xúc hỗn loạn của người khác",
+        "Ghi nhớ các chi tiết và nhắc lại chúng một cách nhẹ nhàng sau này",
+        "Làm cho mọi người cảm thấy được chấp nhận mà không cố gắng sửa chữa chúng"
+      ],
+      "growth": [
+        "Bạn có thể hấp thụ căng thẳng của bạn bè và cảm thấy kiệt sức sau đó",
+        "Bạn có thể im lặng về nhu cầu của bản thân để giữ hòa khí",
+        "Bạn bè có thể dựa vào bạn mà không nhận ra là nhiều lắm"
+      ],
+      "relationships": "Bạn bè cảm thấy được lắng nghe với bạn. Hãy bảo vệ món quà đó bằng cách chia sẻ câu chuyện của chính bạn - tình bạn thân thiết hơn cần cả hai người cùng trò chuyện.",
+      "tips": [
+        "Chia sẻ một điều bạn lo lắng trong tuần này",
+        "Nhờ một người bạn bầu bạn khi bạn cảm thấy chán nản",
+        "Đặt giới hạn nhẹ nhàng khi trò chuyện dài khiến bạn kiệt sức",
+        "Hãy để ai đó chăm sóc bạn để thay đổi"
+      ]
+    },
+    "straight": {
+      "name": "Người bắn thẳng",
+      "tagline": "Bạn nói sự thật - và cứu mọi người khỏi những quyết định tồi tệ.",
+      "summary": "Bạn là người trực tiếp, trung thực và thực tế. Bạn không làm ra vẻ lịch sự giả tạo và bạn bè biết rằng khi bạn nói điều gì đó, họ có thể tin tưởng điều đó.",
+      "strengths": [
+        "Thành thật ngay cả khi cuộc trò chuyện không thoải mái",
+        "Giỏi phát hiện sớm các dấu hiệu nguy hiểm và kế hoạch tồi",
+        "Đưa ra lời khuyên rõ ràng, hữu ích mà mọi người thực sự có thể hành động",
+        "Giữ ranh giới lành mạnh với bạn bè và những người khác"
+      ],
+      "growth": [
+        "Thông điệp phù hợp có thể gặp khó khăn nếu được đưa ra quá vội vàng",
+        "Bạn có thể tỏ ra thẳng thắn khi muốn giúp đỡ",
+        "Một số bạn bè có thể giấu bạn những vấn đề nếu họ mong đợi những lời chỉ trích"
+      ],
+      "relationships": "Bạn có được sự tin tưởng thực sự. Giảm bớt thời gian bằng cách hỏi trước xem một người bạn có muốn lời khuyên hay một người lắng nghe không.",
+      "tips": [
+        "Hỏi 'bạn muốn lời khuyên hay chỉ để trút giận?' trước khi bạn nói",
+        "Ghép nối mọi quan điểm trung thực với điều gì đó bạn thực sự đánh giá cao",
+        "Đưa ra một phần phản hồi tại một thời điểm",
+        "Hãy để một điều nhỏ nhặt mỗi tuần một lần"
+      ]
+    }
+  }
+}

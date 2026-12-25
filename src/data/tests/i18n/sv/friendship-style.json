@@ -1,0 +1,272 @@
+{
+  "slug": "friendship-style",
+  "order": 11,
+  "engine": "top",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "anchor": 6,
+    "spark": 6,
+    "listener": 6,
+    "straight": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Vänskapsstilstest",
+  "navTitle": "Vänskapsstil",
+  "tagline": "Se vilken typ av vän du är – och vilken vän du behöver",
+  "metaDescription": "Gratis vänskapstest med 24 frågor. Ta reda på om du är Anchor, the Spark, the Listener eller the Straight Shooter, och lås sedan upp din fullständiga vänskapsguide för $5,90.",
+  "resultLabel": "Din vänskapsstil",
+  "resultMeta": "En av fyra vänstilar",
+  "barsTitle": "Dina fyra vänskapsstilar",
+  "disclaimer": "Denna rapport är en självreflektionsguide om vänskapsvanor och kommunikation. Det är inte terapi eller diagnos. Om en vänskap känns osäker eller känslomässigt skadlig, prata med någon du litar på eller en kvalificerad professionell.",
+  "locked": [
+    "Din huvudsakliga vänskapsstil och vad som driver den",
+    "Vad vänner uppskattar mest med dig - och vad de kan sakna",
+    "Hur du dyker upp i nära vänskap och gruppchattar",
+    "Hur man blir en bättre vän utan att förlora sig själv",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Vissa vänner är de som minns din födelsedag och dyker upp på flyttdagen. Vissa förvandlar en tråkig tisdag till en historia. Vissa lyssnar utan att döma. Vissa berättar sanningen när du behöver höra den. Detta test med 24 frågor tittar på fyra vänskapsstilar: ankaret, gnistan, lyssnaren och rakskytten.",
+    "Se din huvudsakliga vänskapsstil gratis. Lås upp hela guiden för 5,90 USD för att förstå hur din stil dyker upp i nära vänskap, där den kan gnugga folk på fel sätt och hur man blir en stadigare vän."
+  ],
+  "highlights": [
+    "Ankaret — pålitlig, lojal och alltid där när det gäller",
+    "The Spark — roligt, energiskt och bra på att föra människor samman",
+    "The Listener — lugn, empatisk och lätt att öppna sig för",
+    "The Straight Shooter — ärlig, direkt och bra på att ge riktiga råd"
+  ],
+  "faq": [
+    {
+      "q": "Är detta ett test för en person eller för vänner att göra tillsammans?",
+      "a": "Den här versionen är för en person – den beskriver vilken typ av vän du är. Ta det själv och jämför sedan ditt resultat med en vän eller din bästa vän."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din huvudsakliga vänskapsstil och de fyra poängstaplarna. Betalt ($5,90, en gång): den fullständiga guiden med vad vänner uppskattar hos dig, blinda fläckar och praktiska tips för närmare vänskap."
+    },
+    {
+      "q": "Är detta samma sak som en bästa vän-quiz?",
+      "a": "Nej. Ett bästa vän-quiz brukar kontrollera vem som vet vems svar. Det här testet tittar på hur du naturligt dyker upp som vän, så resultatet är användbart med varje vän du har."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    },
+    {
+      "q": "Kan män också ta detta test?",
+      "a": "Ja. Den är skriven för alla, även om den är särskilt populär bland kvinnor och nära vängrupper."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "anchor",
+      "name": "Ankaret"
+    },
+    {
+      "key": "spark",
+      "name": "Gnistan"
+    },
+    {
+      "key": "listener",
+      "name": "Lyssnaren"
+    },
+    {
+      "key": "straight",
+      "name": "The Straight Shooter"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "Jag minns de små detaljerna som mina vänner berättar om sina liv."
+    },
+    {
+      "id": "a2",
+      "text": "Vänner vet att de kan lita på att jag dyker upp när jag säger att jag kommer."
+    },
+    {
+      "id": "a3",
+      "text": "Jag kollar in vänner när de har något stressande på gång."
+    },
+    {
+      "id": "a4",
+      "text": "Jag håller igång vänskapen även när vi inte pratar varje dag."
+    },
+    {
+      "id": "a5",
+      "text": "När en vän har problem är jag en av de första de ringer."
+    },
+    {
+      "id": "a6",
+      "text": "Jag tar tid för mina vänner även när mitt schema är upptaget."
+    },
+    {
+      "id": "s1",
+      "text": "Jag är oftast den som föreslår en plan för helgen."
+    },
+    {
+      "id": "s2",
+      "text": "Jag kan lätt prata med nya människor och ta med dem i gruppen."
+    },
+    {
+      "id": "s3",
+      "text": "Jag tycker om att få mina vänner att skratta när de känner sig nere."
+    },
+    {
+      "id": "s4",
+      "text": "Jag älskar att överraska vänner med spontana idéer eller små äventyr."
+    },
+    {
+      "id": "s5",
+      "text": "Jag tar energi till ett rum och hjälper en grupp att lossna."
+    },
+    {
+      "id": "s6",
+      "text": "Jag är snabb med att fira goda nyheter med mina vänner."
+    },
+    {
+      "id": "l1",
+      "text": "Vänner kommer till mig när de behöver prata igenom något."
+    },
+    {
+      "id": "l2",
+      "text": "Jag märker när en väns humör ändras innan någon annan gör det."
+    },
+    {
+      "id": "l3",
+      "text": "Jag lät vänner avsluta sin berättelse istället för att ge råd direkt."
+    },
+    {
+      "id": "l4",
+      "text": "Jag ställer följdfrågor som hjälper vänner att känna sig förstådda."
+    },
+    {
+      "id": "l5",
+      "text": "Jag kan sitta igenom en väns dåliga dag utan att försöka fixa allt."
+    },
+    {
+      "id": "l6",
+      "text": "Folk säger till mig att jag är lätt att öppna mig för."
+    },
+    {
+      "id": "t1",
+      "text": "Jag berättar sanningen för vänner även när det inte är vad de vill höra."
+    },
+    {
+      "id": "t2",
+      "text": "Jag kan peka ut ett dåligt förhållande eller ett dåligt beslut utan att orsaka dramatik."
+    },
+    {
+      "id": "t3",
+      "text": "Jag är direkt när planer eller löften faller igenom."
+    },
+    {
+      "id": "t4",
+      "text": "Jag skulle hellre vara ärlig nu än upprörd senare."
+    },
+    {
+      "id": "t5",
+      "text": "Jag ger specifika, praktiska råd istället för bara sympati."
+    },
+    {
+      "id": "t6",
+      "text": "Jag sätter tydliga gränser när vänner kräver för mycket av mig."
+    }
+  ],
+  "profiles": {
+    "anchor": {
+      "name": "Ankaret",
+      "tagline": "Du är den vän folk ringer när det verkligen gäller.",
+      "summary": "Du dyker upp. Du kommer ihåg vad vänner säger till dig, håller ditt ord och håller kontakten under hektiska säsonger. Människor kopplar av runt dig eftersom de vet att du inte går någonstans.",
+      "strengths": [
+        "Pålitlig – du gör som du sa att du skulle göra",
+        "Lojala på lång sikt, inte bara när det passar",
+        "Bra på att lägga märke till vad en kompis behöver innan de frågar",
+        "Stadig i en kris när andra människor får panik"
+      ],
+      "growth": [
+        "Du kan tyst bära för mycket och aldrig be om hjälp tillbaka",
+        "Din stabilitet kan se ut som kontroll när du planerar för alla",
+        "Du kanske stannar i ensidig vänskap längre än du borde"
+      ],
+      "relationships": "Vänner litar på dig med verkliga problem. Se till att du berättar för dem när du är den som behöver stöd - de vill vanligtvis dyka upp för dig också.",
+      "tips": [
+        "Berätta för en vän en sak du kämpar med den här veckan",
+        "Be om en specifik tjänst istället för att antyda",
+        "Säg ja mindre ofta så att ditt ja förblir meningsfullt",
+        "Planera ett ansträngande häng där ingen behöver vara organiserad"
+      ]
+    },
+    "spark": {
+      "name": "Gnistan",
+      "tagline": "Du förvandlar en vanlig eftermiddag till en bra historia.",
+      "summary": "Du tillför energi, idéer och skratt. Det är ofta du som gör planen, introducerar människor och får ut alla ur huset. Vänner förknippar dig med nöje och fart.",
+      "strengths": [
+        "Lätt att prata med och bra på att få människor att känna sig inkluderade",
+        "Bra på att lyfta stämningen när en grupp går platt",
+        "Snabbt att fira andras goda nyheter",
+        "Bra på att omvandla en idé till en plan som folk faktiskt gör"
+      ],
+      "growth": [
+        "Du kan bli uttråkad av de långsamma, tråkiga delarna av vänskap",
+        "Vänner kanske inte inser att du behöver stöd eftersom du verkar bra",
+        "Om du överbokar dig själv kan du avboka på folk"
+      ],
+      "relationships": "Du är vännen som får människor att känna sig levande. Fördjupa det genom att ha tystare en-till-en tid och ställa frågor istället för att hålla igång showen.",
+      "tips": [
+        "Följ upp en personlig sak som en vän nämnde förra veckan",
+        "Ta en långsam kaffe utan en plan eller en grupp",
+        "Berätta för en nära vän när du är trött, inte bara roligt",
+        "Lämna en helgkväll ledig för en vän som behöver en lyssnare"
+      ]
+    },
+    "listener": {
+      "name": "Lyssnaren",
+      "tagline": "Du är det säkra utrymmet som vänner kommer tillbaka till.",
+      "summary": "Du är tålmodig, observant och lätt att öppna upp för. Vänner ger dig halvformade bekymmer eftersom du inte hoppar direkt till dom eller en föreläsning.",
+      "strengths": [
+        "Väldigt bra på att höra vad någon menar, inte bara vad de säger",
+        "Lugn och tålmodig med andras röriga känslor",
+        "Kommer ihåg detaljer och tar upp dem försiktigt senare",
+        "Får människor att känna sig accepterade utan att försöka fixa dem"
+      ],
+      "growth": [
+        "Du kan absorbera vänners stress och känna dig utmattad efteråt",
+        "Du kan vara tyst om dina egna behov för att behålla lugnet",
+        "Vänner kan luta sig mot dig utan att inse att det är mycket"
+      ],
+      "relationships": "Vänner känner sig hörda med dig. Skydda den gåvan genom att dela med dig av dina egna berättelser också - närmare vänskaper kräver att båda människor pratar.",
+      "tips": [
+        "Dela en sak som du oroar dig för den här veckan",
+        "Be en vän om sällskap när du känner dig låg",
+        "Sätt en försiktig gräns när en lång chatt gör dig utmattad",
+        "Låt någon ta hand om dig för en förändring"
+      ]
+    },
+    "straight": {
+      "name": "The Straight Shooter",
+      "tagline": "Du berättar sanningen - och räddar människor från dåliga beslut.",
+      "summary": "Du är direkt, ärlig och praktisk. Du gör inte falsk artighet, och vänner vet att när du säger något kan de lita på det.",
+      "strengths": [
+        "Ärlig även när samtalet är obehagligt",
+        "Bra på att upptäcka röda flaggor och dåliga planer tidigt",
+        "Ger tydliga, användbara råd som folk faktiskt kan agera efter",
+        "Håller sunda gränser med vänner och andra"
+      ],
+      "growth": [
+        "Rätt budskap kan landa för hårt om det skyndas",
+        "Du kan framstå som rakt på sak när du vill hjälpa till",
+        "Vissa vänner kan dölja problem för dig om de förväntar sig kritik"
+      ],
+      "relationships": "Du får verkligt förtroende. Mjuka upp timingen genom att först fråga om en vän vill ha råd eller ett lyssnande öra.",
+      "tips": [
+        "Fråga \"vill du ha råd eller bara att ventilera?\" innan du pratar",
+        "Para ihop varje ärlig poäng med något du verkligen uppskattar",
+        "Ge en feedback i taget",
+        "Släpp en liten sak en gång i veckan"
+      ]
+    }
+  }
+}

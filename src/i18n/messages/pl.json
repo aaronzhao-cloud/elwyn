@@ -56,7 +56,7 @@
     "heroTagline": "Samooceny",
     "heroTitleA": "Poznaj siebie trochę lepiej.",
     "heroTitleB": "Zobacz swój wynik za darmo.",
-    "heroSubtitle": "Dziewięć szybkich samoocen — od dopasowania zawodowego i typu osobowości po styl przywiązania, komunikację, nawyki finansowe i wypalenie zawodowe. Odpowiadaj szczerze, zobacz swój wynik za darmo i odblokuj pełny raport tylko wtedy, gdy chcesz poznać szczegóły.",
+    "heroSubtitle": "Szybka samoocena — od dopasowania zawodowego i typu osobowości po styl przywiązania, przyjaźń, naukę, nawyki finansowe i wypalenie zawodowe. Odpowiadaj szczerze, zobacz swój wynik za darmo i odblokuj pełny raport tylko wtedy, gdy chcesz poznać szczegóły.",
     "browseAll": "Przeglądaj wszystkie testy",
     "careerFit": "Test dopasowania zawodowego",
     "noteTitle": "Uczciwy z założenia:",
@@ -91,7 +91,7 @@
     "steps": [
       {
         "title": "1. Wybierz test",
-        "description": "Dziewięć testów obejmujących pracę, osobowość, relacje, naukę, pieniądze i stres."
+        "description": "Testy obejmujące pracę, osobowość, relacje, przyjaźń, naukę, naukę, pieniądze i stres."
       },
       {
         "title": "2. Odpowiedz szczerze",
