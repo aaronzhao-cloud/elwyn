@@ -165,7 +165,12 @@
     "seeAll": "Vezi toate testele",
     "barsFreeItem": "Barele de scor pentru fiecare zonă",
     "sampleHeading": "Cum arată un rezultat",
-    "sampleNote": "Eșantion dintr-un singur rezultat — propriul tău rezultat și raportul complet sunt scrise din răspunsurile tale."
+    "sampleNote": "Eșantion dintr-un singur rezultat — propriul tău rezultat și raportul complet sunt scrise din răspunsurile tale.",
+    "peekHeading": "O privire la întrebări",
+    "peekNote": "O întrebare adevărată din acest test. Atingeți un răspuns pentru a-l simți — nimic nu este salvat până nu începeți.",
+    "resultsHeading": "Rezultate posibile",
+    "resultsNote": "Fiecare rezultat vine cu propriile sale puncte forte, atenție și pașii următori.",
+    "resultGuideLink": "Citiți ghidul complet →"
   },
   "quiz": {
     "questionOf": "Întrebarea {n} din {total}",

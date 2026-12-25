@@ -165,7 +165,12 @@
     "seeAll": "Voir tous les tests",
     "barsFreeItem": "Vos barres de score pour chaque domaine",
     "sampleHeading": "À quoi ressemble un résultat",
-    "sampleNote": "Échantillon d'un résultat : votre propre résultat et le rapport complet sont rédigés à partir de vos réponses."
+    "sampleNote": "Échantillon d'un résultat : votre propre résultat et le rapport complet sont rédigés à partir de vos réponses.",
+    "peekHeading": "Un aperçu des questions",
+    "peekNote": "Une vraie question de ce test. Appuyez sur une réponse pour la ressentir : rien n'est enregistré jusqu'à ce que vous commenciez.",
+    "resultsHeading": "Résultats possibles",
+    "resultsNote": "Chaque résultat comporte ses propres points forts, ses précautions et ses prochaines étapes.",
+    "resultGuideLink": "Lire le guide complet →"
   },
   "quiz": {
     "questionOf": "Question {n} sur {total}",

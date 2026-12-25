@@ -165,7 +165,12 @@
     "seeAll": "See all tests",
     "barsFreeItem": "Your score bars for each area",
     "sampleHeading": "What a result looks like",
-    "sampleNote": "Sample from one result — your own result and full report are written from your answers."
+    "sampleNote": "Sample from one result — your own result and full report are written from your answers.",
+    "peekHeading": "A peek at the questions",
+    "peekNote": "One real question from this test. Tap an answer to feel it — nothing is saved until you start.",
+    "resultsHeading": "Possible results",
+    "resultsNote": "Every result comes with its own strengths, watch-outs and next steps.",
+    "resultGuideLink": "Read the full guide →"
   },
   "quiz": {
     "questionOf": "Question {n} of {total}",

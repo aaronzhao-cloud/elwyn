@@ -165,7 +165,12 @@
     "seeAll": "Xem tất cả các bài kiểm tra",
     "barsFreeItem": "Thanh điểm của bạn cho từng khu vực",
     "sampleHeading": "Kết quả trông như thế nào",
-    "sampleNote": "Mẫu từ một kết quả - kết quả của chính bạn và báo cáo đầy đủ được viết từ câu trả lời của bạn."
+    "sampleNote": "Mẫu từ một kết quả - kết quả của chính bạn và báo cáo đầy đủ được viết từ câu trả lời của bạn.",
+    "peekHeading": "Xem trước các câu hỏi",
+    "peekNote": "Một câu hỏi thực sự từ bài kiểm tra này. Nhấn vào câu trả lời để cảm nhận - không có gì được lưu cho đến khi bạn bắt đầu.",
+    "resultsHeading": "Kết quả có thể xảy ra",
+    "resultsNote": "Mỗi kết quả đều có điểm mạnh riêng, những điểm cần chú ý và các bước tiếp theo.",
+    "resultGuideLink": "Đọc hướng dẫn đầy đủ →"
   },
   "quiz": {
     "questionOf": "Câu hỏi {n} của {total}",

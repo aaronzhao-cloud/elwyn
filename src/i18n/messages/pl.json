@@ -165,7 +165,12 @@
     "seeAll": "Zobacz wszystkie testy",
     "barsFreeItem": "Twoje słupki wyników dla każdego obszaru",
     "sampleHeading": "Jak wygląda wynik",
-    "sampleNote": "Próbka z jednego wyniku — na podstawie Twoich odpowiedzi zostanie zapisany Twój własny wynik i pełny raport."
+    "sampleNote": "Próbka z jednego wyniku — na podstawie Twoich odpowiedzi zostanie zapisany Twój własny wynik i pełny raport.",
+    "peekHeading": "Rzut oka na pytania",
+    "peekNote": "Jedno prawdziwe pytanie z tego testu. Kliknij odpowiedź, aby ją poczuć — nic nie zostanie zapisane, dopóki nie zaczniesz.",
+    "resultsHeading": "Możliwe wyniki",
+    "resultsNote": "Każdy wynik ma swoje mocne strony, uwagi i kolejne kroki.",
+    "resultGuideLink": "Przeczytaj cały przewodnik →"
   },
   "quiz": {
     "questionOf": "Pytanie {n} z {total}",

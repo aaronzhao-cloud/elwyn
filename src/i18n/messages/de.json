@@ -165,7 +165,12 @@
     "seeAll": "Alle Tests ansehen",
     "barsFreeItem": "Ihre Punktebalken für jeden Bereich",
     "sampleHeading": "Wie ein Ergebnis aussieht",
-    "sampleNote": "Beispiel aus einem Ergebnis – Ihr eigenes Ergebnis und Ihr vollständiger Bericht werden aus Ihren Antworten erstellt."
+    "sampleNote": "Beispiel aus einem Ergebnis – Ihr eigenes Ergebnis und Ihr vollständiger Bericht werden aus Ihren Antworten erstellt.",
+    "peekHeading": "Ein Blick auf die Fragen",
+    "peekNote": "Eine echte Frage aus diesem Test. Tippen Sie auf eine Antwort, um sie zu spüren – nichts wird gespeichert, bis Sie beginnen.",
+    "resultsHeading": "Mögliche Ergebnisse",
+    "resultsNote": "Jedes Ergebnis hat seine eigenen Stärken, Besonderheiten und nächsten Schritte.",
+    "resultGuideLink": "Lesen Sie die vollständige Anleitung →"
   },
   "quiz": {
     "questionOf": "Frage {n} von {total}",

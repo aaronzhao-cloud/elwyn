@@ -165,7 +165,12 @@
     "seeAll": "Se alle tests",
     "barsFreeItem": "Dine score barer for hvert område",
     "sampleHeading": "Sådan ser et resultat ud",
-    "sampleNote": "Prøve fra ét resultat - dit eget resultat og den fulde rapport er skrevet ud fra dine svar."
+    "sampleNote": "Prøve fra ét resultat - dit eget resultat og den fulde rapport er skrevet ud fra dine svar.",
+    "peekHeading": "Et kig på spørgsmålene",
+    "peekNote": "Et rigtigt spørgsmål fra denne test. Tryk på et svar for at mærke det – intet er gemt, før du starter.",
+    "resultsHeading": "Mulige resultater",
+    "resultsNote": "Hvert resultat kommer med sine egne styrker, bemærkninger og næste trin.",
+    "resultGuideLink": "Læs hele guiden →"
   },
   "quiz": {
     "questionOf": "Spørgsmål {n} af {total}",

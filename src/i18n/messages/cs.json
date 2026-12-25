@@ -165,7 +165,12 @@
     "seeAll": "Podívejte se na všechny testy",
     "barsFreeItem": "Vaše skóre pro každou oblast",
     "sampleHeading": "Jak vypadá výsledek",
-    "sampleNote": "Ukázka z jednoho výsledku – z vašich odpovědí je napsán váš vlastní výsledek a úplná zpráva."
+    "sampleNote": "Ukázka z jednoho výsledku – z vašich odpovědí je napsán váš vlastní výsledek a úplná zpráva.",
+    "peekHeading": "Pohled na otázky",
+    "peekNote": "Jedna skutečná otázka z tohoto testu. Klepnutím na odpověď ji ucítíte – dokud nezačnete, nic se neuloží.",
+    "resultsHeading": "Možné výsledky",
+    "resultsNote": "Každý výsledek má své silné stránky, pozorování a další kroky.",
+    "resultGuideLink": "Přečtěte si celý návod →"
   },
   "quiz": {
     "questionOf": "Otázka {n} z {total}",

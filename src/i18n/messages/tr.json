@@ -165,7 +165,12 @@
     "seeAll": "Tüm testleri görün",
     "barsFreeItem": "Her alan için puan çubuklarınız",
     "sampleHeading": "Sonuç nasıl görünüyor?",
-    "sampleNote": "Tek bir sonuçtan örnek — yanıtlarınızdan kendi sonucunuz ve tam raporunuz yazılır."
+    "sampleNote": "Tek bir sonuçtan örnek — yanıtlarınızdan kendi sonucunuz ve tam raporunuz yazılır.",
+    "peekHeading": "Sorulara bir bakış",
+    "peekNote": "Bu testten gerçek bir soru. Hissetmek için bir cevaba dokunun; siz başlayana kadar hiçbir şey kaydedilmez.",
+    "resultsHeading": "Olası sonuçlar",
+    "resultsNote": "Her sonuç kendi güçlü yanlarını, dikkat edilmesi gereken noktaları ve sonraki adımlarını beraberinde getirir.",
+    "resultGuideLink": "Kılavuzun tamamını okuyun →"
   },
   "quiz": {
     "questionOf": "{n} / {total} sorusu",

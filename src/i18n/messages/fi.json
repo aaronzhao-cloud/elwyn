@@ -165,7 +165,12 @@
     "seeAll": "Katso kaikki testit",
     "barsFreeItem": "Pistepalkkisi jokaiselle alueelle",
     "sampleHeading": "Miltä lopputulos näyttää",
-    "sampleNote": "Näyte yhdestä tuloksesta – oma tuloksesi ja täydellinen raportti kirjoitetaan vastauksistasi."
+    "sampleNote": "Näyte yhdestä tuloksesta – oma tuloksesi ja täydellinen raportti kirjoitetaan vastauksistasi.",
+    "peekHeading": "Kurkistus kysymyksiin",
+    "peekNote": "Yksi oikea kysymys tästä testistä. Napauta vastausta tunteaksesi sen – mitään ei tallenneta ennen kuin aloitat.",
+    "resultsHeading": "Mahdolliset tulokset",
+    "resultsNote": "Jokaisella tuloksella on omat vahvuutensa, huomionsa ja seuraavat askeleensa.",
+    "resultGuideLink": "Lue koko opas →"
   },
   "quiz": {
     "questionOf": "Kysymys {n} / {total}",

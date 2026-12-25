@@ -165,7 +165,12 @@
     "seeAll": "Veja todos os testes",
     "barsFreeItem": "Suas barras de pontuação para cada área",
     "sampleHeading": "Qual é a aparência de um resultado",
-    "sampleNote": "Amostra de um resultado — seu próprio resultado e relatório completo são escritos a partir de suas respostas."
+    "sampleNote": "Amostra de um resultado — seu próprio resultado e relatório completo são escritos a partir de suas respostas.",
+    "peekHeading": "Uma olhada nas perguntas",
+    "peekNote": "Uma pergunta real deste teste. Toque em uma resposta para senti-la – nada é salvo até você começar.",
+    "resultsHeading": "Resultados possíveis",
+    "resultsNote": "Cada resultado vem com seus próprios pontos fortes, cuidados e próximos passos.",
+    "resultGuideLink": "Leia o guia completo →"
   },
   "quiz": {
     "questionOf": "Pergunta {n} de {total}",

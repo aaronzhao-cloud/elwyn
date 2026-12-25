@@ -165,7 +165,12 @@
     "seeAll": "모든 테스트 보기",
     "barsFreeItem": "각 영역의 점수 막대",
     "sampleHeading": "결과는 어떨지",
-    "sampleNote": "하나의 결과 샘플 — 귀하의 답변을 바탕으로 귀하의 결과와 전체 보고서가 작성됩니다."
+    "sampleNote": "하나의 결과 샘플 — 귀하의 답변을 바탕으로 귀하의 결과와 전체 보고서가 작성됩니다.",
+    "peekHeading": "질문 엿보기",
+    "peekNote": "이번 테스트의 실제 질문은 하나입니다. 답변을 탭하여 느껴보세요. 시작하기 전까지는 아무것도 저장되지 않습니다.",
+    "resultsHeading": "가능한 결과",
+    "resultsNote": "모든 결과에는 고유한 장점, 주의 사항 및 다음 단계가 있습니다.",
+    "resultGuideLink": "전체 가이드 읽기 →"
   },
   "quiz": {
     "questionOf": "질문 {n}/{total}",

@@ -165,7 +165,12 @@
     "seeAll": "Se alla tester",
     "barsFreeItem": "Dina poängstaplar för varje område",
     "sampleHeading": "Hur ett resultat ser ut",
-    "sampleNote": "Prov från ett resultat - ditt eget resultat och hela rapporten skrivs från dina svar."
+    "sampleNote": "Prov från ett resultat - ditt eget resultat och hela rapporten skrivs från dina svar.",
+    "peekHeading": "En titt på frågorna",
+    "peekNote": "En riktig fråga från detta test. Tryck på ett svar för att känna det – ingenting sparas förrän du börjar.",
+    "resultsHeading": "Möjliga resultat",
+    "resultsNote": "Varje resultat kommer med sina egna styrkor, observationer och nästa steg.",
+    "resultGuideLink": "Läs hela guiden →"
   },
   "quiz": {
     "questionOf": "Fråga {n} av {total}",

@@ -165,7 +165,12 @@
     "seeAll": "Bekijk alle testen",
     "barsFreeItem": "Uw scorebalken voor elk gebied",
     "sampleHeading": "Hoe een resultaat eruit ziet",
-    "sampleNote": "Voorbeeld uit één resultaat: uw eigen resultaat en het volledige rapport zijn geschreven op basis van uw antwoorden."
+    "sampleNote": "Voorbeeld uit één resultaat: uw eigen resultaat en het volledige rapport zijn geschreven op basis van uw antwoorden.",
+    "peekHeading": "Een blik op de vragen",
+    "peekNote": "Eén echte vraag uit deze test. Tik op een antwoord om het te voelen. Er wordt niets opgeslagen totdat u begint.",
+    "resultsHeading": "Mogelijke resultaten",
+    "resultsNote": "Elk resultaat heeft zijn eigen sterke punten, aandachtspunten en volgende stappen.",
+    "resultGuideLink": "Lees de volledige gids →"
   },
   "quiz": {
     "questionOf": "Vraag {n} van {total}",

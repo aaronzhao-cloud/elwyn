@@ -165,7 +165,12 @@
     "seeAll": "Tekintse meg az összes tesztet",
     "barsFreeItem": "A pontszám sávok minden területen",
     "sampleHeading": "Hogy néz ki az eredmény",
-    "sampleNote": "Minta egy eredményből – a saját eredménye és a teljes jelentés a válaszaiból készül."
+    "sampleNote": "Minta egy eredményből – a saját eredménye és a teljes jelentés a válaszaiból készül.",
+    "peekHeading": "Egy pillantás a kérdésekre",
+    "peekNote": "Egy igazi kérdés ebből a tesztből. Koppintson egy válaszra, hogy érezze – semmit sem mentünk el, amíg el nem kezdi.",
+    "resultsHeading": "Lehetséges eredmények",
+    "resultsNote": "Minden eredménynek megvannak a maga erősségei, óvatosságai és a következő lépései.",
+    "resultGuideLink": "Olvassa el a teljes útmutatót →"
   },
   "quiz": {
     "questionOf": "Question {n} of {total}",

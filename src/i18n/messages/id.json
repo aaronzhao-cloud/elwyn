@@ -165,7 +165,12 @@
     "seeAll": "Lihat semua tes",
     "barsFreeItem": "Bilah skor Anda untuk setiap area",
     "sampleHeading": "Seperti apa hasilnya",
-    "sampleNote": "Contoh dari satu hasil — hasil Anda sendiri dan laporan lengkap ditulis dari jawaban Anda."
+    "sampleNote": "Contoh dari satu hasil — hasil Anda sendiri dan laporan lengkap ditulis dari jawaban Anda.",
+    "peekHeading": "Mengintip pertanyaan-pertanyaannya",
+    "peekNote": "Satu pertanyaan nyata dari tes ini. Ketuk jawaban untuk merasakannya — tidak ada yang disimpan sampai Anda memulai.",
+    "resultsHeading": "Hasil yang mungkin",
+    "resultsNote": "Setiap hasil mempunyai kelebihan, perhatian, dan langkah selanjutnya masing-masing.",
+    "resultGuideLink": "Baca panduan lengkap →"
   },
   "quiz": {
     "questionOf": "Pertanyaan {n} dari {total}",

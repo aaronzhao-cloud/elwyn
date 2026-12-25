@@ -165,7 +165,12 @@
     "seeAll": "Vedi tutti i test",
     "barsFreeItem": "Le barre del punteggio per ciascuna area",
     "sampleHeading": "Che aspetto ha il risultato",
-    "sampleNote": "Esempio da un risultato: il tuo risultato e il rapporto completo vengono scritti dalle tue risposte."
+    "sampleNote": "Esempio da un risultato: il tuo risultato e il rapporto completo vengono scritti dalle tue risposte.",
+    "peekHeading": "Uno sguardo alle domande",
+    "peekNote": "Una vera domanda da questo test. Tocca una risposta per sentirla: nulla viene salvato finché non inizi.",
+    "resultsHeading": "Possibili risultati",
+    "resultsNote": "Ogni risultato porta con sé i propri punti di forza, i propri punti di attenzione e i propri passi successivi.",
+    "resultGuideLink": "Leggi la guida completa→"
   },
   "quiz": {
     "questionOf": "Domanda {n} di {total}",

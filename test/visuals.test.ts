@@ -95,6 +95,10 @@ test('visuals: key pages use the shared visual components', () => {
   ]) {
     assert.match(read(f), /TestIcon|TestCard/, `${f} should use TestIcon or TestCard`);
   }
+  const detail = read('src/components/pages/TestDetailView.astro');
+  for (const marker of ['hero-card', 'peek-opt', 'resultsHeading', 'sticky-cta', 'sampleProfile']) {
+    assert.ok(detail.includes(marker), `TestDetailView should include ${marker}`);
+  }
   assert.match(read('src/components/pages/ReportView.astro'), /scoreRingHtml/);
   assert.match(read('src/components/pages/QuizView.astro'), /quiz-calm\.png/);
 });

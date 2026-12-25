@@ -165,7 +165,12 @@
     "seeAll": "Se alle testene",
     "barsFreeItem": "Dine poenglinjer for hvert område",
     "sampleHeading": "Hvordan et resultat ser ut",
-    "sampleNote": "Eksempel fra ett resultat - ditt eget resultat og fullstendig rapport er skrevet fra svarene dine."
+    "sampleNote": "Eksempel fra ett resultat - ditt eget resultat og fullstendig rapport er skrevet fra svarene dine.",
+    "peekHeading": "En titt på spørsmålene",
+    "peekNote": "Et virkelig spørsmål fra denne testen. Trykk på et svar for å føle det – ingenting lagres før du starter.",
+    "resultsHeading": "Mulige resultater",
+    "resultsNote": "Hvert resultat kommer med sine egne styrker, observasjoner og neste trinn.",
+    "resultGuideLink": "Les hele veiledningen →"
   },
   "quiz": {
     "questionOf": "Spørsmål {n} av {total}",
