@@ -489,11 +489,29 @@ export async function generateGenericReport(
     disclaimerRequired: test.disclaimer ?? '',
   };
 
+  const isMajor = test.slug === 'major-fit';
   const languageRule =
     lang === 'en'
       ? 'Write in plain English, second person ("you").'
       : `The input data is already in ${ENGLISH_NAME[lang]}. Write the entire report (every JSON string value) in ${ENGLISH_NAME[lang]}, second person, warm but direct everyday language. Keep JSON keys in English and keep disclaimerRequired as given.`;
-  const system = [
+  const system = isMajor
+    ? [
+        `You write a concise, honest, practical college-major fit report for a student (and the parent reading over their shoulder). ${languageRule}`,
+        'Use ONLY the data supplied. Never invent scores, statistics, admission chances, salaries or test results.',
+        'Do not promise admission, scholarships or a job. Be realistic about workload and drop-out risk.',
+        'Return ONLY valid JSON with this exact shape:',
+        '{"headline":string,"summary":string,"blocks":[{"kind":"text"|"prompts"|"checklist"|"steps"|"table"|"script"|"quote","title":string,"paragraphs":string[],"bullets":string[],"headers":string[],"rows":string[][],"note":string}]}',
+        'Each block is a flexible content card: pick the kind that fits the content best. Fields by kind: text = paragraphs and/or bullets; prompts = bullets, each a ready-to-paste prompt; checklist = bullets, each a short checkable action; steps = bullets, each an ordered action; table = headers (2-4 labels) plus rows (2-8 rows, each with the same number of cells as headers); script = paragraphs of ready-to-say lines; quote = one short memorable paragraph. Optional note = one short caption under the block.',
+        'Write 9 blocks in this order:',
+        '1) what choosing this field means for you in plain words (kind "text"); 2) the strengths you already have that this field rewards (kind "text" or "checklist"); 3) watch-outs: where you may struggle or lose interest, and how to handle it (kind "text" or "table"); 4) what studying it is actually like day to day — classes, projects, math/writing load (kind "steps" or "text");',
+        '5) what to say to parents or a school counselor who questions this choice (kind "script");',
+        '6) an "AI edge" block: how AI tools change entry-level work in this field, what to learn first, what human skill to keep, and 2 pitfalls (kind "text" or "table");',
+        '7) a "personal AI prompt pack" block: kind "prompts" — 4-5 ready-to-paste prompts as bullets, each a complete prompt starting with "Act as ...", tailored to this result (e.g. course planning, project portfolio, explaining the major to parents, internship search);',
+        '8) a "30-day plan to test this major before you commit" block: kind "checklist" — 4 bullets, one per week, each a concrete action and a visible deliverable;',
+        '9) one custom block you choose because it helps this person most: pick kind "table" (compare this field with 2 runner-up fields from the dimensions data on daily work, math/people load and first job) or "steps" (first-year roadmap). Make it feel made for this result, not a template.',
+        'Use at least three different rich kinds across the whole report (not counting "text"). Keep ordinary blocks under 80 words; prompt bullets may be up to 45 words each. Make every block personal, specific and practical — never generic filler or empty hype.',
+      ].join(' ')
+    : [
     `You write a concise, honest, warm but direct self-reflection report. ${languageRule}`,
     'Use ONLY the data supplied. Never invent scores, statistics or test results.',
     'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',

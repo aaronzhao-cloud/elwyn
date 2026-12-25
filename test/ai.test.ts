@@ -211,6 +211,24 @@ test('AI: generic report asks for AI-value blocks and keeps up to 10 normalized 
   assert.match(prompt, /kind/);
 });
 
+test('AI: major-fit gets a major-specific prompt (not the generic self-reflection one)', async () => {
+  const test = getTest('major-fit');
+  assert.ok(test);
+  const scores: GenericScores = { dims: { tech: 80 }, answered: 32 };
+  const blocks = [{ kind: 'text', title: 'What this field means for you', paragraphs: ['x'] }];
+  let prompt = '';
+  const fake = (async (_url: string | URL | Request, init?: RequestInit) => {
+    prompt = JSON.stringify(JSON.parse(String(init?.body)).messages);
+    return chatOk(JSON.stringify({ headline: 'h', summary: 's', blocks }));
+  }) as typeof fetch;
+  const env = { AI_BASE_URL: 'https://x.example.com/v1', AI_API_KEY: 'k', AI_MODEL: 'm' } as Env;
+  await withFetch(fake, () => generateGenericReport(env, test, scores, 'en'));
+  assert.match(prompt, /college-major fit report/);
+  assert.match(prompt, /parents or a school counselor/);
+  assert.match(prompt, /30-day plan to test this major/);
+  assert.match(prompt, /personal AI prompt pack/);
+});
+
 test('report blocks: model can choose rich kinds and malformed ones degrade safely to text', () => {
   const table = normalizeReportBlock({
     kind: 'table',
