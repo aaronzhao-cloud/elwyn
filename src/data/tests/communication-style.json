@@ -5,8 +5,8 @@
   "title": "Communication Style Test",
   "navTitle": "Communication Style",
   "tagline": "See how you come across at work and at home",
-  "metaDescription": "Free 24-question communication style test. Find whether you are direct, energetic, supportive or analytical, then unlock the full guide for $9.90.",
-  "priceUsd": 9.9,
+  "metaDescription": "Free 24-question communication style test. Find whether you are direct, energetic, supportive or analytical, then unlock the full guide for $6.90.",
+  "priceUsd": 6.9,
   "minutes": 4,
   "resultLabel": "Your communication style",
   "resultMeta": "One of four styles",
@@ -23,7 +23,7 @@
   "disclaimer": "This report is a self-reflection guide about communication preferences. People adapt to context, so treat your style as a default, not a label.",
   "intro": [
     "Everyone has a default way of talking, listening and handling disagreement. This 24-question test shows whether you lean direct, energetic, supportive or analytical — and what that means in meetings, at home and in conflict.",
-    "You get your primary style free. Unlock the full guide for $9.90 to see how others experience you, how to talk to different styles, and practical scripts for tough conversations."
+    "You get your primary style free. Unlock the full guide for $6.90 to see how others experience you, how to talk to different styles, and practical scripts for tough conversations."
   ],
   "highlights": [
     "Direct — results first, quick decisions, short sentences",
@@ -42,7 +42,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your primary communication style and your four score bars. Paid ($9.90, one time): the full guide with blind spots, conflict scripts and style-matching tips."
+      "a": "Free: your primary communication style and your four score bars. Paid ($6.90, one time): the full guide with blind spots, conflict scripts and style-matching tips."
     },
     {
       "q": "Do I need an account or email?",

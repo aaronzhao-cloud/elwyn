@@ -1,14 +1,14 @@
 # Elwyn (https://elwyn.app) — full reference
 
-> Free, honest self-assessments with plain-English results. Every test shows your result free; an optional one-time full report adds detailed sections, practical tips and a printable PDF. No subscription, no account required.
+> Free, honest self-assessments with plain-English results. Every test shows your result free; an optional full report adds detailed sections, practical tips and a printable PDF. Pay once, or unlock all 13 tests with All-Access. No account required.
 
 Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
 
 ## Quick answer
-Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz, friendship style, study habits and toxic friendship. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
+Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz, friendship style, study habits and toxic friendship. Every test gives a free result with no account required; an optional full report ($5.90–$7.90 USD one-time) adds detailed sections, practical tips and a printable PDF. You can also get a 3 Report Pack, Couple / Friends Pack, or All-Access.
 
 ## Pricing & free limits
-- Price: $0 for every test result. Optional one-time full reports cost $5.90–$9.90 USD depending on the test (see Tests below) — no subscription, no recurring charges.
+- Price: $0 for every test result. A single full report costs $5.90–$7.90 USD one-time, depending on the test. Other plans: 3 Report Pack $14.90 one-time; Couple / Friends Pack $9.90 one-time; All-Access Monthly $9.90/month; All-Access Yearly $49.90/year.
 - Free limits: every test shows a free result with no daily cap; no account, email or sign-up required to take a test or see your free result.
 - Paid extras: detailed report sections, practical tips, custom rich content cards (tables, checklists, steps, scripts, copyable prompts) and a printable PDF.
 - Payment: handled by Creem.
@@ -19,52 +19,52 @@ Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality
 URL: https://elwyn.app/tests/career-fit/
 56 questions, about 8 minutes. Combines Big Five personality with RIASEC interests.
 - Free result: personality scores, interest scores, Holland code and top career match.
-- Full report ($9.90 one-time): top 3 role matches out of 26 roles, gaps, and a 90-day plan.
+- Full report ($7.90 one-time): top 3 role matches out of 26 roles, gaps, and a 90-day plan.
 
 ### 16 Personality Types Test
 URL: https://elwyn.app/tests/type-16/
 32 questions across four preference pairs (E/I, S/N, T/F, J/P).
 - Free result: your four-letter type.
-- Full report ($9.90 one-time): strengths, growth areas, work style and relationships.
+- Full report ($7.90 one-time): strengths, growth areas, work style and relationships.
 - Type guides: one English page per type at https://elwyn.app/tests/type-16/<code>/ (e.g. intj, infj, enfp).
 
 ### Attachment Style Test
 URL: https://elwyn.app/tests/attachment-style/
 30 questions on anxiety and avoidance.
 - Free result: secure, anxious, avoidant or fearful-leaning style.
-- Full report ($6.99 one-time): what drives it, strengths and relationship tips.
+- Full report ($6.90 one-time): what drives it, strengths and relationship tips.
 - Style guides: https://elwyn.app/tests/attachment-style/<style>/ (secure, anxious, avoidant, fearful).
 
 ### Love Languages Test
 URL: https://elwyn.app/tests/love-languages/
 30 questions across six ways of showing care.
 - Free result: your top way.
-- Full report ($9.90 one-time): what it means and how to use it with a partner.
+- Full report ($6.90 one-time): what it means and how to use it with a partner.
 - Style guides: https://elwyn.app/tests/love-languages/<style>/ (words, time, tokens, help, closeness, growth).
 
 ### Communication Style Test
 URL: https://elwyn.app/tests/communication-style/
 24 questions across four styles.
 - Free result: your main style.
-- Full report ($9.90 one-time): strengths, blind spots and advice for work and relationships.
+- Full report ($6.90 one-time): strengths, blind spots and advice for work and relationships.
 
 ### Learning Style Test
 URL: https://elwyn.app/tests/learning-style/
 20 questions across four learning preferences.
 - Free result: your top preference.
-- Full report ($7.90 one-time): study tips that fit your style.
+- Full report ($5.90 one-time): study tips that fit your style.
 
 ### Burnout & Stress Self-Check
 URL: https://elwyn.app/tests/burnout-check/
 24 questions on exhaustion, detachment and confidence.
 - Free result: your risk level.
-- Full report ($6.90 one-time): which area needs attention and practical recovery steps. Not a diagnosis.
+- Full report ($5.90 one-time): which area needs attention and practical recovery steps. Not a diagnosis.
 
 ### Overseas Adjustment Test
 URL: https://elwyn.app/tests/overseas-adjustment/
 30 questions on belonging, practical adjustment and emotional adjustment.
 - Free result: your overall score and level.
-- Full report ($7.90 one-time): where you are struggling and tips for students, expats and new movers.
+- Full report ($6.90 one-time): where you are struggling and tips for students, expats and new movers.
 
 ### Money Personality Test
 URL: https://elwyn.app/tests/money-personality/
@@ -81,7 +81,7 @@ URL: https://elwyn.app/tests/money-personality/
 - Full reports can be written by an LLM from the structured scores, with a deterministic rule-based fallback. Final numbers are always computed by code, never by the model.
 
 ## Free result vs full report
-Every test gives a free result immediately after you finish, with no account or email. The full report is optional and one-time:
+Every test gives a free result immediately after you finish, with no account or email. A single full report is optional and one-time (All-Access is also available):
 - detailed report sections written from your scores
 - practical tips and next steps
 - a printable PDF
@@ -95,7 +95,7 @@ No account or email is required. Answers are linked to a private report link. Ea
 URL: https://elwyn.app/tests/major-fit/
 32 questions across eight broad study fields: technology & engineering, health & medicine, business & finance, arts & design, education & social work, science & environment, law & public policy, and media & communication.
 - Free result: your best-fit field and field-interest bars.
-- Full report ($9.90 one-time): matching majors, career directions and how to test the field before you commit.
+- Full report ($7.90 one-time): matching majors, career directions and how to test the field before you commit.
 
 ### Friendship Style Test
 URL: https://elwyn.app/tests/friendship-style/
@@ -107,7 +107,7 @@ URL: https://elwyn.app/tests/friendship-style/
 URL: https://elwyn.app/tests/study-habits/
 24 questions across four study habits: the Planner, the Last-Minute Sprinter, the Deep Diver and the Active Recaller. Written for high school and college students.
 - Free result: your main study style and four habit bars.
-- Full report ($6.90 one-time): your strongest habit, the habit costing you most, a realistic fix plan and a one-week study routine.
+- Full report ($5.90 one-time): your strongest habit, the habit costing you most, a realistic fix plan and a one-week study routine.
 
 ### Toxic Friendship Quiz
 URL: https://elwyn.app/tests/toxic-friendship/
@@ -134,16 +134,16 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - Attachment style guides: https://elwyn.app/tests/attachment-style/<style>/
 
 ## FAQ
-- Is Elwyn free? Yes — every test gives a free result; full reports are optional one-time purchases ($5.90–$9.90 USD).
+- Is Elwyn free? Yes — every test gives a free result; a single full report costs $5.90–$7.90 USD one-time; packs and All-Access are also available.
 - Do I need an account or email? No. Your result is linked to a private report link.
 - Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
 - What languages are available? English plus 22 more, all using the same tests and scoring.
-- How is payment handled? One-time payments are handled by Creem.
+- How is payment handled? Payments and subscriptions are handled by Creem.
 
 ## Key facts
 - Site: Elwyn (https://elwyn.app)
 - Tests: 13 self-assessments
-- Prices: free result on every test; full reports from $5.90 to $9.90 one time (USD), no subscription
+- Prices: free result on every test; single full reports $5.90–$7.90 one time; 3 Report Pack $14.90; Couple / Friends Pack $9.90; All-Access Monthly $9.90/month; All-Access Yearly $49.90/year
 - Payment: handled by Creem
 - Privacy: no account or email required; answers are linked to a private report link; each visit draws a fresh set of questions
 - Support: support@elwyn.app

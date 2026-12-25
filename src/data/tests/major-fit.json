@@ -5,8 +5,8 @@
  "title": "College Major Quiz",
  "navTitle": "College Major",
  "tagline": "Find the field of study that fits how you actually think",
- "metaDescription": "Free 32-question college major quiz for students. Find the study field that fits you — tech, health, business, arts, education, science, law or media — and unlock your full major guide for $9.90.",
- "priceUsd": 9.9,
+ "metaDescription": "Free 32-question college major quiz for students. Find the study field that fits you — tech, health, business, arts, education, science, law or media — and unlock your full major guide for $7.90.",
+ "priceUsd": 7.9,
  "minutes": 5,
  "resultLabel": "Your best-fit field",
  "resultMeta": "One of eight study fields",
@@ -23,7 +23,7 @@
  "disclaimer": "This report is a self-reflection guide to study interests. It is not an academic assessment or admissions advice. Use it as a starting point, and talk to a teacher, counsellor or people working in the field before deciding on a major.",
  "intro": [
   "Choosing what to study can feel like a test you are not allowed to fail. This 32-question college major quiz looks at eight broad study fields — technology and engineering, health and medicine, business and finance, arts and design, education and social work, science and environment, law and public policy, and media and communication.",
-  "See your best-fit field free. Unlock the full major guide for $9.90 to see the majors and courses that fit, the career directions on the other side and how to test the field before you commit."
+  "See your best-fit field free. Unlock the full major guide for $7.90 to see the majors and courses that fit, the career directions on the other side and how to test the field before you commit."
  ],
  "highlights": [
   "Technology & Engineering — building, fixing, coding and systems",
@@ -46,7 +46,7 @@
   },
   {
    "q": "What is free and what is paid?",
-   "a": "Free: your best-fit field and the eight score bars. Paid ($9.90, one time): the full major guide with matching majors, career directions and ways to test the field before you apply."
+   "a": "Free: your best-fit field and the eight score bars. Paid ($7.90, one time): the full major guide with matching majors, career directions and ways to test the field before you apply."
   },
   {
    "q": "Do I need an account or email?",

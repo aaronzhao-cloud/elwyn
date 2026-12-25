@@ -2,7 +2,7 @@
   "slug": "overseas-adjustment",
   "order": 7,
   "engine": "bands",
-  "priceUsd": 7.9,
+  "priceUsd": 6.9,
   "minutes": 5,
   "perDim": {
     "belonging": 10,

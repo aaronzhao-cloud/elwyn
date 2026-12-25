@@ -152,6 +152,8 @@ const { bank } = Astro.props;
     scoringDesc: string;
     saveError: string;
     networkError: string;
+    coupleBanner?: string;
+    coupleInvalid?: string;
   };
   type Bank =
     | (CareerBank & { lang: string; reportPath: string; labels: BankLabels })
@@ -165,12 +167,19 @@ const { bank } = Astro.props;
   const bankEl = document.getElementById('quiz-bank');
   if (!bankEl?.textContent) throw new Error('quiz bank missing');
   const bank = JSON.parse(bankEl.textContent) as Bank;
+  const coupleToken = new URLSearchParams(window.location.search).get('couple') || '';
   const STORAGE_KEY = `elwyn_quiz_v3_${bank.lang || 'en'}_${bank.slug}`;
   const labels = bank.labels;
   const format = (tpl: string, vars: Record<string, string | number>) =>
     tpl.replace(/\{(\w+)\}/g, (_, key: string) => (key in vars ? String(vars[key]) : `{${key}}`));
 
   const root = document.getElementById('quiz-root')!;
+  if (coupleToken && root.parentElement) {
+    const banner = document.createElement('div');
+    banner.className = 'mb-5 rounded-2xl border border-primary/25 bg-indigo-50 px-4 py-3 text-sm text-indigo-900 dark:border-primary/30 dark:bg-indigo-500/10 dark:text-indigo-200';
+    banner.textContent = labels?.coupleBanner || 'You are taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.';
+    root.parentElement.insertBefore(banner, root);
+  }
   const done = document.getElementById('quiz-done')!;
   const card = document.getElementById('q-card')!;
   const progressText = document.getElementById('q-progress-text')!;
@@ -439,10 +448,11 @@ const { bank } = Astro.props;
       const res = await fetch('/api/quiz', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ test: bank.slug, answers, lang: bank.lang || 'en' }),
+        body: JSON.stringify({ test: bank.slug, answers, lang: bank.lang || 'en', ...(coupleToken ? { couple: coupleToken } : {}) }),
       });
       const data = (await res.json().catch(() => null)) as { token?: string; error?: string } | null;
       if (!res.ok || !data?.token) {
+        if (data?.error === 'couple_invalid') throw new Error(labels?.coupleInvalid || 'This invite link is invalid or has already been used.');
         throw new Error(data?.error || `http_${res.status}`);
       }
       completed = true;

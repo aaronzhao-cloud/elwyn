@@ -5,8 +5,8 @@
   "title": "Study Habits Quiz",
   "navTitle": "Study Habits",
   "tagline": "See how you actually study — and the one habit to fix first",
-  "metaDescription": "Free 24-question study habits quiz for students. Find your study style — Planner, Sprinter, Deep Diver or Active Recaller — then unlock your fix plan for $6.90.",
-  "priceUsd": 6.9,
+  "metaDescription": "Free 24-question study habits quiz for students. Find your study style — Planner, Sprinter, Deep Diver or Active Recaller — then unlock your fix plan for $5.90.",
+  "priceUsd": 5.9,
   "minutes": 4,
   "resultLabel": "Your study style",
   "resultMeta": "One of four study styles",
@@ -22,7 +22,7 @@
   "disclaimer": "This report is a self-reflection guide about study habits, not an assessment of intelligence or ability. It is not academic or psychological advice — use it as a starting point and adjust it to your course.",
   "intro": [
     "Most students do not have a study problem — they have a habit problem. This 24-question study habits quiz looks at four habits that matter more than talent: planning ahead, working with deadlines, going deep until you understand, and testing yourself instead of rereading.",
-    "It is written for high school and college students (and parents helping a student). See your main study style free; unlock the full guide for $6.90 with the habit to fix first and a simple plan for your next study week."
+    "It is written for high school and college students (and parents helping a student). See your main study style free; unlock the full guide for $5.90 with the habit to fix first and a simple plan for your next study week."
   ],
   "highlights": [
     "The Planner — plans the work, starts early and keeps the week in view",
@@ -45,7 +45,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your main study style and the four habit score bars. Paid ($6.90, one time): the full guide with your strongest habit, the habit costing you most, fixes for your style and a one-week plan."
+      "a": "Free: your main study style and the four habit score bars. Paid ($5.90, one time): the full guide with your strongest habit, the habit costing you most, fixes for your style and a one-week plan."
     },
     {
       "q": "Do I need an account or email?",

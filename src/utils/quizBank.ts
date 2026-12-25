@@ -42,6 +42,8 @@ export function buildQuizBank(test: TestDef, lang: SiteLang = 'en'): Record<stri
       scoringDesc: m.quiz.scoringDesc,
       saveError: m.quiz.saveError,
       networkError: m.report.networkError,
+      coupleBanner: m.quiz.coupleBanner,
+      coupleInvalid: m.quiz.coupleInvalid,
     },
   };
   if (test.engine === 'career') {

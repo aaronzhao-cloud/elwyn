@@ -5,8 +5,8 @@
   "title": "Burnout & Stress Self-Check",
   "navTitle": "Burnout Check",
   "tagline": "See whether work stress is starting to wear you down",
-  "metaDescription": "Free 24-question burnout and stress self-check. See your risk level free, then unlock practical recovery steps and boundaries advice for $6.90.",
-  "priceUsd": 6.9,
+  "metaDescription": "Free 24-question burnout and stress self-check. See your risk level free, then unlock practical recovery steps and boundaries advice for $5.90.",
+  "priceUsd": 5.9,
   "minutes": 4,
   "resultLabel": "Your burnout risk level",
   "resultMeta": "Based on exhaustion, detachment and sense of accomplishment",
@@ -27,7 +27,7 @@
   "disclaimer": "This is a self-check, not a medical or psychological diagnosis. If you feel persistently hopeless, unable to cope, or are having thoughts of self-harm, contact a doctor, a qualified mental health professional or your local emergency service right away.",
   "intro": [
     "Feeling tired is normal. Feeling tired, switched off and like nothing you do matters — for weeks — is a sign your stress is not being relieved. This 24-question self-check looks at three signs: exhaustion, detachment and a lower sense of accomplishment.",
-    "Your risk level is free. Unlock the full guide for $6.90 for a clear picture of which area needs attention first and practical steps to recover."
+    "Your risk level is free. Unlock the full guide for $5.90 for a clear picture of which area needs attention first and practical steps to recover."
   ],
   "highlights": [
     "Exhaustion — feeling drained and running on empty",
@@ -46,7 +46,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your overall risk level and three score bars. Paid ($6.90, one time): the full guide with what your scores mean and practical recovery steps."
+      "a": "Free: your overall risk level and three score bars. Paid ($5.90, one time): the full guide with what your scores mean and practical recovery steps."
     },
     {
       "q": "Is a high score a reason to panic?",

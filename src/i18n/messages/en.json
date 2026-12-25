@@ -63,7 +63,7 @@
     "noteDesc": "No account needed. Each test takes 3–8 minutes. These are self-reflection tools, not medical, psychological or financial advice.",
     "testsEyebrow": "Tests",
     "testsHeading": "Pick a test",
-    "testsIntro": "Every test gives you a free result. The full report is a one-time payment — no subscription.",
+    "testsIntro": "Every test gives you a free result. Unlock one full report from $5.90, or get all 13 tests with All-Access.",
     "whyTagline": "Why Elwyn",
     "whyTitle": "Results you can actually use",
     "whySubtitle": "No four-letter horoscope talk. Plain answers, honest limits, and something to try this week.",
@@ -77,8 +77,8 @@
         "description": "Scores are explained in everyday words, with practical next steps — not walls of psychology terms."
       },
       {
-        "title": "One-time price, no subscription",
-        "description": "Full reports cost $5.90–$9.90 once. No account, no recurring charge, keep it as a PDF."
+        "title": "Pay once, no account needed",
+        "description": "A single report costs $5.90–$7.90 once. Or unlock all 13 tests with All-Access."
       },
       {
         "title": "Honest about limits",
@@ -136,14 +136,14 @@
       }
     ],
     "ctaTitle": "Ready to understand yourself a little better?",
-    "ctaSubtitle": "Free results on every test. Full reports are one-time payments — no subscription.",
+    "ctaSubtitle": "Free results on every test. Pay once from $5.90, or unlock all 13 tests with All-Access.",
     "ctaBrowse": "Browse all tests",
     "ctaHow": "How it works"
   },
   "tests": {
     "eyebrow": "Tests",
     "h1": "Free self-assessments",
-    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account, no subscription, and the full report is a one-time payment only if you want more detail.",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account needed. Unlock one full report from $5.90, or get all 13 with All-Access.",
     "disclaimer": "All tests are for reflection only. They are not medical, psychological, financial or legal advice. A team assessment for small teams is planned for later.",
     "searchPlaceholder": "Search tests…",
     "searchEmpty": "No tests match your search."
@@ -156,7 +156,7 @@
     "freeVsPaid": "Free preview vs full report",
     "free": "Free",
     "fullReport": "Full report — {price} one time",
-    "oneTimeNote": "One-time payment. No subscription. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
+    "oneTimeNote": "Single report is a one-time payment. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
     "pleaseNote": "Please note:",
     "faq": "FAQ",
     "tryFree": "Try it free",
@@ -219,7 +219,9 @@
       "Neutral",
       "Agree",
       "Strongly agree"
-    ]
+    ],
+    "coupleBanner": "You're taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.",
+    "coupleInvalid": "This invite link is invalid or has already been used."
   },
   "report": {
     "loadingTitle": "Loading your report…",
@@ -236,7 +238,7 @@
     "previewIntro": "Your answers are in. Here's your free result — the full report explains what it means and what to do next.",
     "unlockTitle": "Unlock the full report",
     "unlockBtn": "Unlock my full report — {price}",
-    "unlockSub": "One-time payment · No subscription · Unlocks instantly",
+    "unlockSub": "One-time payment for this report · Unlocks instantly · No account needed",
     "lockedFallback": [
       "Full report details",
       "Practical next steps",
@@ -278,7 +280,52 @@
     "sampleMore": "The rest of this section — your strengths, gaps to close and 90-day plan — is in the full report.",
     "sampleReportLink": "See a full sample report →",
     "copyPrompt": "Copy prompt",
-    "copied": "Copied"
+    "copied": "Copied",
+    "maybeLater": "Maybe later",
+    "plansTitle": "More ways to unlock",
+    "planPack3": "3 Report Pack",
+    "planPack3Desc": "Any 3 full reports",
+    "planMonthly": "All-Access Monthly",
+    "planMonthlyDesc": "All 13 tests · cancel anytime",
+    "planYearly": "All-Access Yearly",
+    "planYearlyDesc": "All 13 tests for a year · best value",
+    "planCouple": "Couple / Friends Pack",
+    "planCoupleDesc": "2 reports — take this test together",
+    "planBestValue": "Best value",
+    "planBestValueShort": "Best value",
+    "exitEyebrow": "Before you go",
+    "exitTitle": "Unlock this report for {price}",
+    "exitDesc": "One-time offer for this report only. Expires in {time}.",
+    "exitCta": "Unlock for {price}",
+    "exitNo": "No thanks",
+    "exitExpired": "This offer has expired.",
+    "exitBanner": "Your {price} offer is still active — {time} left.",
+    "exitBannerCta": "Claim {price}",
+    "inviteTitle": "Invite your partner or friend",
+    "inviteDesc": "Enter their email. They will get a private link to take this same test, and both of you unlock your full reports.",
+    "inviteEmailLabel": "Their email",
+    "inviteEmailPlaceholder": "name@example.com",
+    "inviteSubmit": "Send invite",
+    "inviteSending": "Sending…",
+    "inviteSent": "Invite sent to {email}",
+    "inviteLinkLabel": "Or copy this private link:",
+    "inviteCopy": "Copy link",
+    "inviteCopied": "Copied",
+    "invitePending": "Waiting for them to finish the test.",
+    "inviteCompleted": "They finished their test — their full report is ready.",
+    "inviteViewPartner": "Open their report",
+    "inviteError": "Could not send the invite. Check the email and try again.",
+    "inviteInvalidEmail": "Enter a valid email address.",
+    "inviteAlready": "This invite was already sent to another email.",
+    "redeemTitle": "Already bought a pack or All-Access?",
+    "redeemDesc": "Enter the email you used at checkout to unlock this report.",
+    "redeemEmailLabel": "Checkout email",
+    "redeemSubmit": "Unlock with my email",
+    "redeemSending": "Checking…",
+    "redeemNotFound": "We could not find an active pack or All-Access for that email.",
+    "redeemError": "Could not check that email. Please try again.",
+    "creditsLeft": "{n} reports left in your pack.",
+    "allAccessActive": "All-Access is active."
   },
   "server": {
     "blockStrengths": "Your strengths",
@@ -366,7 +413,7 @@
     "notice": "Example profile — your report is built from your own answers.",
     "ctaTitle": "Ready for your own report?",
     "ctaBtn": "Take the Career Fit test — free",
-    "ctaSub": "Free result in about 8 minutes. The full report is a one-time {price}: PDF emailed to you right after checkout, no account, no subscription.",
+    "ctaSub": "Free result in about 8 minutes. One full report is a one-time {price}: PDF emailed to you right after checkout, no account needed. Or get all 13 tests with All-Access.",
     "sampleProfile": "Example profile",
     "guide": {
       "glanceTitle": "At a glance",

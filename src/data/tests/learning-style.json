@@ -5,8 +5,8 @@
   "title": "Learning Style Test",
   "navTitle": "Learning Style",
   "tagline": "See how you take in new information most easily",
-  "metaDescription": "Free 20-question learning style test for students and parents. Find your preferred way of studying, then unlock tips and study strategies for $7.90.",
-  "priceUsd": 7.9,
+  "metaDescription": "Free 20-question learning style test for students and parents. Find your preferred way of studying, then unlock tips and study strategies for $5.90.",
+  "priceUsd": 5.9,
   "minutes": 3,
   "resultLabel": "Your learning preference",
   "resultMeta": "One of four study preferences",
@@ -23,7 +23,7 @@
   "disclaimer": "This report describes study preferences, not abilities. Research does not prove that matching teaching to a style lifts grades — use it as one way to vary how you study, not as a limit.",
   "intro": [
     "Some people remember a diagram, others a podcast, others a page of notes or doing the thing themselves. This 20-question test shows which ways of taking in information feel most natural to you — visual, listening, reading or hands-on.",
-    "It is written for students and parents who want more effective study habits. See your main preference free; unlock the full guide with study techniques for $7.90."
+    "It is written for students and parents who want more effective study habits. See your main preference free; unlock the full guide with study techniques for $5.90."
   ],
   "highlights": [
     "Visual — diagrams, charts, colour and visual detail",
@@ -42,7 +42,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your main learning preference and your four score bars. Paid ($7.90, one time): study techniques for your preference, how to combine styles and what to try when a method stops working."
+      "a": "Free: your main learning preference and your four score bars. Paid ($5.90, one time): study techniques for your preference, how to combine styles and what to try when a method stops working."
     },
     {
       "q": "Do I need an account or email?",

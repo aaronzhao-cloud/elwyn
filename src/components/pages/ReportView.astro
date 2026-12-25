@@ -5,6 +5,7 @@ import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
 import reportIllustration from '~/assets/images/elwyn/report-calm.png';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
+import { PLAN_PRICES_USD } from '~/data/products';
 
 export interface Props {
   lang?: SiteLang;
@@ -29,6 +30,7 @@ const ui = {
   reportPath: localePath(lang, '/report/'),
   quizBase: localePath(lang, '/quiz/'),
   samplePath: localePath(lang, '/sample-report/'),
+  planPrices: PLAN_PRICES_USD,
 };
 ---
 
@@ -117,6 +119,52 @@ const ui = {
       allTests: string;
       copyPrompt: string;
       copied: string;
+      maybeLater: string;
+      plansTitle: string;
+      planPack3: string;
+      planPack3Desc: string;
+      planMonthly: string;
+      planMonthlyDesc: string;
+      planYearly: string;
+      planYearlyDesc: string;
+      planCouple: string;
+      planCoupleDesc: string;
+      planBestValue: string;
+      planBestValueShort: string;
+      exitEyebrow: string;
+      exitTitle: string;
+      exitDesc: string;
+      exitCta: string;
+      exitNo: string;
+      exitExpired: string;
+      exitBanner: string;
+      exitBannerCta: string;
+      inviteTitle: string;
+      inviteDesc: string;
+      inviteEmailLabel: string;
+      inviteEmailPlaceholder: string;
+      inviteSubmit: string;
+      inviteSending: string;
+      inviteSent: string;
+      inviteLinkLabel: string;
+      inviteCopy: string;
+      inviteCopied: string;
+      invitePending: string;
+      inviteCompleted: string;
+      inviteViewPartner: string;
+      inviteError: string;
+      inviteInvalidEmail: string;
+      inviteAlready: string;
+      redeemTitle: string;
+      redeemDesc: string;
+      redeemEmailLabel: string;
+      redeemSubmit: string;
+      redeemSending: string;
+      redeemNotFound: string;
+      redeemError: string;
+      creditsLeft: string;
+      allAccessActive: string;
+      planPrices: { pack3: number; monthly: number; yearly: number; couple: number };
     }
 
     interface EmailDelivery {
@@ -221,6 +269,26 @@ const ui = {
       resultMeta: string;
       tagline: string;
     }
+    interface ReportCommerce {
+      plan: string;
+      email: string | null;
+      creditsLeft?: number;
+      allAccess?: { plan: string | null; status: string; currentPeriodEnd: string | null };
+      couple?: {
+        status: string;
+        partnerEmail: string | null;
+        inviteToken: string | null;
+        partnerToken: string | null;
+        inviteUrl: string | null;
+        partnerReportUrl: string | null;
+      };
+    }
+    interface ExitOfferState {
+      priceUsd: number;
+      expiresAt: string;
+      expiresAtMs: number;
+    }
+    type PlanKey = 'single' | 'pack3' | 'monthly' | 'yearly' | 'couple';
     interface ReportRole {
       title: string;
       fit: number;
@@ -253,6 +321,10 @@ const ui = {
     }
 
     let currentTest: TestInfo | null = null;
+    let currentCommerce: ReportCommerce | null = null;
+    let offerTicker: number | null = null;
+    let couplePoll: number | null = null;
+    let exitKeyHandler: ((e: KeyboardEvent) => void) | null = null;
 
     function priceLabel(usd: number): string {
       return `$${Number(usd || 0).toFixed(2)}`;
@@ -353,9 +425,442 @@ const ui = {
       </ul>`;
     }
 
+    function planOptionHtml(plan: PlanKey, title: string, desc: string, price: string, badge = ''): string {
+      return `<button type="button" data-plan="${plan}" class="plan-option group flex w-full items-start justify-between gap-3 rounded-2xl border border-gray-200 bg-white/80 px-3.5 py-3 text-left transition hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary/40 disabled:cursor-wait disabled:opacity-60 dark:border-slate-700 dark:bg-slate-800/70">
+        <span class="min-w-0 flex-1">
+          <span class="block text-sm font-bold text-gray-900 dark:text-white">${esc(title)}</span>
+          <span class="mt-0.5 block text-[11px] leading-snug text-muted">${esc(desc)}</span>
+        </span>
+        <span class="shrink-0 text-right">
+          <span class="block text-sm font-bold text-primary dark:text-indigo-300">${esc(price)}</span>
+          ${badge ? `<span class="mt-1 inline-block rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-bold text-green-700 dark:bg-green-500/20 dark:text-green-300">${esc(badge)}</span>` : ''}
+        </span>
+      </button>`;
+    }
+
+    function offerStorageKey(): string {
+      return `elwyn_exit_offer_${token}`;
+    }
+
+    function readOffer(): ExitOfferState | null {
+      try {
+        const raw = sessionStorage.getItem(offerStorageKey());
+        if (!raw) return null;
+        const parsed = JSON.parse(raw) as Partial<ExitOfferState>;
+        if (!parsed || typeof parsed.priceUsd !== 'number' || typeof parsed.expiresAtMs !== 'number') return null;
+        if (parsed.expiresAtMs <= Date.now()) return null;
+        return { priceUsd: parsed.priceUsd, expiresAt: String(parsed.expiresAt || ''), expiresAtMs: parsed.expiresAtMs };
+      } catch {
+        return null;
+      }
+    }
+
+    function saveOffer(offer: ExitOfferState): void {
+      try {
+        sessionStorage.setItem(offerStorageKey(), JSON.stringify(offer));
+      } catch {
+        /* private mode */
+      }
+    }
+
+    function formatCountdown(ms: number): string {
+      const total = Math.max(0, Math.ceil(ms / 1000));
+      return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
+    }
+
+    function updateOfferUi(): void {
+      const offer = readOffer();
+      const banner = document.getElementById('offer-banner');
+      if (banner) {
+        if (!offer) {
+          banner.classList.add('hidden');
+          banner.innerHTML = '';
+        } else {
+          const price = priceLabel(offer.priceUsd);
+          const time = formatCountdown(offer.expiresAtMs - Date.now());
+          banner.classList.remove('hidden');
+          if (!banner.dataset.bound || banner.dataset.offer !== String(offer.expiresAtMs)) {
+            banner.dataset.bound = '1';
+            banner.dataset.offer = String(offer.expiresAtMs);
+            banner.innerHTML = `<span>${esc(fill(UI.exitBanner, { price, time }))}</span> <button id="offer-banner-btn" type="button" class="ml-1 cursor-pointer rounded-full bg-green-700 px-2.5 py-1 text-[11px] font-bold text-white hover:bg-green-800">${esc(fill(UI.exitBannerCta, { price }))}</button>`;
+            const b = document.getElementById('offer-banner-btn') as HTMLButtonElement | null;
+            if (b) {
+              b.addEventListener('click', () => {
+                track('exit_offer_click', { test: currentTest?.slug, lang: UI.lang, placement: 'inline_banner' });
+                void startCheckout(b, 'single', 'exit');
+              });
+            }
+          } else {
+            const span = banner.querySelector('span');
+            if (span) span.textContent = fill(UI.exitBanner, { price, time });
+          }
+        }
+      }
+      const modal = document.getElementById('exit-modal');
+      if (modal) {
+        const timer = document.getElementById('exit-timer');
+        const cta = document.getElementById('exit-cta') as HTMLButtonElement | null;
+        const desc = document.getElementById('exit-desc');
+        if (!offer) {
+          if (timer) timer.textContent = '0:00';
+          if (cta) {
+            cta.disabled = true;
+            cta.classList.add('opacity-50');
+          }
+          if (desc) desc.textContent = UI.exitExpired;
+        } else {
+          const time = formatCountdown(offer.expiresAtMs - Date.now());
+          if (timer) timer.textContent = time;
+          if (desc) desc.textContent = fill(UI.exitDesc, { time });
+        }
+      }
+    }
+
+    function startOfferTicker(): void {
+      if (offerTicker) window.clearInterval(offerTicker);
+      updateOfferUi();
+      offerTicker = window.setInterval(updateOfferUi, 1000);
+    }
+
+    function closeExitModal(): void {
+      const modal = document.getElementById('exit-modal');
+      if (modal) modal.remove();
+      document.body.style.overflow = '';
+      if (exitKeyHandler) {
+        document.removeEventListener('keydown', exitKeyHandler);
+        exitKeyHandler = null;
+      }
+    }
+
+    function showExitModal(offer: ExitOfferState): void {
+      if (offer.expiresAtMs <= Date.now()) return;
+      closeExitModal();
+      const price = priceLabel(offer.priceUsd);
+      const time = formatCountdown(offer.expiresAtMs - Date.now());
+      const wrap = document.createElement('div');
+      wrap.id = 'exit-modal';
+      wrap.className = 'fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm no-print';
+      wrap.setAttribute('role', 'dialog');
+      wrap.setAttribute('aria-modal', 'true');
+      wrap.setAttribute('aria-labelledby', 'exit-title');
+      wrap.innerHTML = `<div class="relative w-full max-w-md overflow-hidden rounded-3xl border border-gray-200 bg-white p-6 shadow-2xl dark:border-slate-700 dark:bg-slate-900">
+        <button id="exit-close" type="button" aria-label="Close" class="absolute right-3 top-3 inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-xl text-muted transition hover:bg-gray-100 hover:text-gray-900 dark:hover:bg-slate-800 dark:hover:text-white">×</button>
+        <p class="text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.exitEyebrow)}</p>
+        <h2 id="exit-title" class="mt-2 text-2xl font-bold font-heading">${esc(fill(UI.exitTitle, { price }))}</h2>
+        <p id="exit-desc" class="mt-2 text-sm text-muted">${esc(fill(UI.exitDesc, { time }))}</p>
+        <div class="mt-5 flex items-center justify-center gap-3 rounded-2xl bg-green-50 px-4 py-4 dark:bg-green-500/10">
+          <span class="text-4xl font-extrabold text-green-800 dark:text-green-200">${esc(price)}</span>
+          <span id="exit-timer" class="rounded-full bg-green-700 px-3 py-1 text-sm font-bold text-white">${esc(time)}</span>
+        </div>
+        <button id="exit-cta" type="button" class="mt-5 inline-flex w-full cursor-pointer items-center justify-center rounded-full bg-gradient-to-r from-primary to-violet-500 px-6 py-4 text-base font-bold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5 hover:from-secondary hover:to-violet-600 disabled:cursor-wait disabled:opacity-60">${esc(fill(UI.exitCta, { price }))}</button>
+        <button id="exit-no" type="button" class="mt-2 w-full cursor-pointer rounded-full px-3 py-2 text-center text-xs font-semibold text-muted underline hover:text-primary">${esc(UI.exitNo)}</button>
+        <p id="exit-msg" class="mt-3 hidden text-center text-sm text-red-600 dark:text-red-400"></p>
+      </div>`;
+      document.body.appendChild(wrap);
+      document.body.style.overflow = 'hidden';
+      track('exit_offer_view', { test: currentTest?.slug, lang: UI.lang, value: offer.priceUsd, currency: 'USD' });
+
+      const decline = () => {
+        track('exit_offer_decline', { test: currentTest?.slug, lang: UI.lang });
+        closeExitModal();
+      };
+      wrap.addEventListener('click', (e) => {
+        if (e.target === wrap) decline();
+      });
+      document.getElementById('exit-close')?.addEventListener('click', decline);
+      document.getElementById('exit-no')?.addEventListener('click', decline);
+      const cta = document.getElementById('exit-cta') as HTMLButtonElement | null;
+      cta?.addEventListener('click', () => {
+        if (cta.disabled) return;
+        track('exit_offer_click', { test: currentTest?.slug, lang: UI.lang, value: offer.priceUsd, currency: 'USD', placement: 'modal' });
+        void startCheckout(cta, 'single', 'exit');
+      });
+      exitKeyHandler = (e: KeyboardEvent) => {
+        if (e.key === 'Escape') decline();
+      };
+      document.addEventListener('keydown', exitKeyHandler);
+      updateOfferUi();
+    }
+
+    async function openExitOffer(): Promise<void> {
+      track('paywall_dismiss', { test: currentTest?.slug, lang: UI.lang });
+      const stored = readOffer();
+      if (stored) {
+        showExitModal(stored);
+        return;
+      }
+      try {
+        const res = await fetch('/api/exit-offer', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ token }),
+        });
+        const data = (await res.json().catch(() => null)) as { priceUsd?: number; expiresAt?: string; error?: string } | null;
+        if (!res.ok || !data?.priceUsd || !data.expiresAt) return;
+        const offer: ExitOfferState = {
+          priceUsd: data.priceUsd,
+          expiresAt: data.expiresAt,
+          expiresAtMs: new Date(data.expiresAt).getTime(),
+        };
+        saveOffer(offer);
+        updateOfferUi();
+        showExitModal(offer);
+      } catch {
+        /* the normal paywall stays usable */
+      }
+    }
+
+    async function redeemWithEmail(btn: HTMLButtonElement): Promise<void> {
+      const input = document.getElementById('redeem-email') as HTMLInputElement | null;
+      const msg = document.getElementById('redeem-msg');
+      const email = input?.value.trim() || '';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (msg) {
+          msg.textContent = UI.inviteInvalidEmail;
+          msg.classList.remove('hidden');
+        }
+        return;
+      }
+      const original = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = UI.redeemSending;
+      msg?.classList.add('hidden');
+      try {
+        const res = await fetch('/api/redeem', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ token, email }),
+        });
+        const data = (await res.json().catch(() => null)) as { paid?: boolean; error?: string; creditsLeft?: number } | null;
+        if (data?.paid) {
+          track('redeem_success', { test: currentTest?.slug, lang: UI.lang, plan: data.creditsLeft !== undefined ? 'pack3' : 'all_access' });
+          void load(0);
+          return;
+        }
+        if (msg) {
+          msg.textContent = data?.error === 'no_access' ? UI.redeemNotFound : UI.redeemError;
+          msg.classList.remove('hidden');
+        }
+      } catch {
+        if (msg) {
+          msg.textContent = UI.redeemError;
+          msg.classList.remove('hidden');
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = original;
+      }
+    }
+
+    function bindPreviewActions(): void {
+      const singleBtn = document.getElementById('unlock-btn') as HTMLButtonElement | null;
+      singleBtn?.addEventListener('click', () => void startCheckout(singleBtn, 'single'));
+      document.querySelectorAll<HTMLButtonElement>('[data-plan]').forEach((btn) => {
+        btn.addEventListener('click', () => void startCheckout(btn, (btn.dataset.plan || 'single') as PlanKey));
+      });
+      document.getElementById('maybe-later')?.addEventListener('click', () => void openExitOffer());
+      const toggle = document.getElementById('redeem-toggle');
+      const box = document.getElementById('redeem-box');
+      toggle?.addEventListener('click', () => {
+        if (!box) return;
+        box.classList.toggle('hidden');
+        if (!box.classList.contains('hidden')) (document.getElementById('redeem-email') as HTMLInputElement | null)?.focus();
+      });
+      const redeemBtn = document.getElementById('redeem-btn') as HTMLButtonElement | null;
+      redeemBtn?.addEventListener('click', () => void redeemWithEmail(redeemBtn));
+      document.getElementById('redeem-email')?.addEventListener('keydown', (e) => {
+        if ((e as KeyboardEvent).key === 'Enter') {
+          e.preventDefault();
+          if (redeemBtn) void redeemWithEmail(redeemBtn);
+        }
+      });
+      startOfferTicker();
+    }
+
+    function coupleCardHtml(): string {
+      const c = currentCommerce?.couple;
+      if (!c || c.status === 'canceled') return '';
+      if (c.status === 'completed') {
+        return `<section id="couple-card" class="no-print mt-8 rounded-3xl border border-green-200 bg-green-50 p-6 shadow-sm dark:border-green-500/30 dark:bg-green-500/10">
+          <p class="text-xs font-bold uppercase tracking-wide text-green-700 dark:text-green-300">${esc(UI.planCouple)}</p>
+          <h2 class="mt-1 text-xl font-bold">${esc(UI.inviteTitle)}</h2>
+          <p class="mt-2 text-sm text-green-900 dark:text-green-100">${esc(UI.inviteCompleted)}</p>
+          ${c.partnerReportUrl ? `<a href="${esc(c.partnerReportUrl)}" class="btn btn-primary mt-4" data-track="couple_partner_report_click">${esc(UI.inviteViewPartner)}</a>` : ''}
+        </section>`;
+      }
+      if (c.status === 'invited') {
+        return `<section id="couple-card" class="no-print mt-8 rounded-3xl border border-primary/25 bg-indigo-50/70 p-6 shadow-sm dark:border-primary/30 dark:bg-indigo-500/10">
+          <p class="text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.planCouple)}</p>
+          <h2 class="mt-1 text-xl font-bold">${esc(UI.inviteTitle)}</h2>
+          <p class="mt-2 text-sm text-gray-800 dark:text-slate-200">${esc(fill(UI.inviteSent, { email: c.partnerEmail || '' }))}</p>
+          <p class="mt-1 text-sm text-muted">${esc(UI.invitePending)}</p>
+          <div class="mt-4 rounded-2xl border border-primary/15 bg-white/80 p-3 dark:border-slate-700 dark:bg-slate-900/60">
+            <p class="mb-2 text-xs font-semibold text-muted">${esc(UI.inviteLinkLabel)}</p>
+            <div class="flex flex-col gap-2 sm:flex-row">
+              <input id="couple-invite-link" type="text" readonly value="${esc(c.inviteUrl || '')}" class="min-w-0 flex-1 rounded-full border border-gray-300 bg-white px-3 py-2 text-xs text-gray-800 outline-none dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200" />
+              <button id="couple-copy" type="button" class="btn btn-secondary shrink-0 px-3 py-2 text-xs">${esc(UI.inviteCopy)}</button>
+            </div>
+          </div>
+        </section>`;
+      }
+      return `<section id="couple-card" class="no-print mt-8 rounded-3xl border border-primary/25 bg-indigo-50/70 p-6 shadow-sm dark:border-primary/30 dark:bg-indigo-500/10">
+        <p class="text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.planCouple)}</p>
+        <h2 class="mt-1 text-xl font-bold">${esc(UI.inviteTitle)}</h2>
+        <p class="mt-2 text-sm text-gray-800 dark:text-slate-200">${esc(UI.inviteDesc)}</p>
+        <form id="couple-form" class="mt-4 flex flex-col gap-2 sm:flex-row">
+          <label class="sr-only" for="couple-email">${esc(UI.inviteEmailLabel)}</label>
+          <input id="couple-email" type="email" autocomplete="email" required placeholder="${esc(UI.inviteEmailPlaceholder)}" class="min-w-0 flex-1 rounded-full border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 outline-none focus:border-primary focus:ring-2 focus:ring-primary/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white" />
+          <button id="couple-submit" type="submit" class="btn btn-primary shrink-0 px-5 py-3 text-sm">${esc(UI.inviteSubmit)}</button>
+        </form>
+        <p id="couple-msg" class="mt-2 hidden text-sm text-red-600 dark:text-red-400"></p>
+      </section>`;
+    }
+
+    function startCouplePolling(): void {
+      if (couplePoll) window.clearInterval(couplePoll);
+      couplePoll = null;
+      if (currentCommerce?.couple?.status !== 'invited') return;
+      couplePoll = window.setInterval(async () => {
+        try {
+          const res = await fetch(`/api/couple/status?token=${encodeURIComponent(token)}`, { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = (await res.json()) as { status?: string; partnerEmail?: string | null; partnerToken?: string | null };
+          if (data.status === 'completed' && currentCommerce?.couple) {
+            currentCommerce.couple = {
+              ...currentCommerce.couple,
+              status: 'completed',
+              partnerEmail: data.partnerEmail ?? currentCommerce.couple.partnerEmail,
+              partnerToken: data.partnerToken ?? null,
+              partnerReportUrl: data.partnerToken ? `${UI.reportPath}?token=${encodeURIComponent(data.partnerToken)}` : null,
+            };
+            if (couplePoll) window.clearInterval(couplePoll);
+            couplePoll = null;
+            mountCoupleCard();
+            track('couple_partner_complete', { test: currentTest?.slug, lang: UI.lang });
+          }
+        } catch {
+          /* keep polling */
+        }
+      }, 6000);
+    }
+
+    function bindCoupleCard(): void {
+      const form = document.getElementById('couple-form') as HTMLFormElement | null;
+      form?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const input = document.getElementById('couple-email') as HTMLInputElement | null;
+        const msg = document.getElementById('couple-msg');
+        const btn = document.getElementById('couple-submit') as HTMLButtonElement | null;
+        const partnerEmail = input?.value.trim() || '';
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(partnerEmail)) {
+          if (msg) {
+            msg.textContent = UI.inviteInvalidEmail;
+            msg.classList.remove('hidden');
+          }
+          return;
+        }
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = UI.inviteSending;
+        }
+        msg?.classList.add('hidden');
+        try {
+          const res = await fetch('/api/couple/invite', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ token, partnerEmail }),
+          });
+          const data = (await res.json().catch(() => null)) as {
+            invited?: boolean;
+            partnerEmail?: string;
+            inviteUrl?: string;
+            error?: string;
+          } | null;
+          if (data?.invited && data.inviteUrl && currentCommerce?.couple) {
+            currentCommerce.couple = {
+              ...currentCommerce.couple,
+              status: 'invited',
+              partnerEmail: data.partnerEmail || partnerEmail,
+              inviteUrl: data.inviteUrl,
+            };
+            track('couple_invite_sent', { test: currentTest?.slug, lang: UI.lang });
+            mountCoupleCard();
+            return;
+          }
+          if (msg) {
+            msg.textContent = data?.error === 'already_invited' ? UI.inviteAlready : UI.inviteError;
+            msg.classList.remove('hidden');
+          }
+        } catch {
+          if (msg) {
+            msg.textContent = UI.inviteError;
+            msg.classList.remove('hidden');
+          }
+        } finally {
+          if (btn) {
+            btn.disabled = false;
+            btn.textContent = UI.inviteSubmit;
+          }
+        }
+      });
+      const copy = document.getElementById('couple-copy') as HTMLButtonElement | null;
+      copy?.addEventListener('click', () => {
+        const input = document.getElementById('couple-invite-link') as HTMLInputElement | null;
+        if (!input?.value) return;
+        const done = () => {
+          copy.textContent = UI.inviteCopied;
+          window.setTimeout(() => {
+            copy.textContent = UI.inviteCopy;
+          }, 1600);
+        };
+        if (navigator.clipboard?.writeText) navigator.clipboard.writeText(input.value).then(done).catch(() => {});
+        else {
+          input.select();
+          document.execCommand('copy');
+          done();
+        }
+      });
+    }
+
+    function mountCoupleCard(): void {
+      const html = coupleCardHtml();
+      const existing = document.getElementById('couple-card');
+      if (!html) {
+        existing?.remove();
+        return;
+      }
+      if (existing) existing.outerHTML = html;
+      else bodyEl.insertAdjacentHTML('beforeend', html);
+      bindCoupleCard();
+      startCouplePolling();
+    }
+
+    function mountCommerceCards(): void {
+      if (!currentCommerce) return;
+      mountCoupleCard();
+      if (currentCommerce.creditsLeft !== undefined) {
+        let card = document.getElementById('commerce-pack-card');
+        if (!card) {
+          bodyEl.insertAdjacentHTML(
+            'beforeend',
+            `<div id="commerce-pack-card" class="no-print mt-8 rounded-2xl border border-primary/20 bg-indigo-50/60 p-4 text-sm text-gray-800 dark:border-primary/30 dark:bg-indigo-500/10 dark:text-slate-200">${esc(fill(UI.creditsLeft, { n: currentCommerce.creditsLeft }))} <a href="${esc(UI.testsPath)}" class="font-semibold text-primary underline dark:text-indigo-300">${esc(UI.allTests)} →</a></div>`
+          );
+        }
+      }
+      if (currentCommerce.allAccess?.status === 'active' && !currentCommerce.couple) {
+        let card = document.getElementById('commerce-access-card');
+        if (!card) {
+          bodyEl.insertAdjacentHTML(
+            'beforeend',
+            `<div id="commerce-access-card" class="no-print mt-8 rounded-2xl border border-green-200 bg-green-50 p-4 text-sm font-semibold text-green-800 dark:border-green-500/30 dark:bg-green-500/10 dark:text-green-200">${esc(UI.allAccessActive)}</div>`
+          );
+        }
+      }
+    }
+
     function renderPreview(preview: TestPreview, test: TestInfo | null) {
       const title = test?.title || UI.yourResult;
-      const price = priceLabel(test?.priceUsd ?? 9.9);
+      const price = priceLabel(test?.priceUsd ?? 7.9);
       const barsBlock = preview.showBars ? barsCard(preview.barsTitle || UI.yourScores, preview.bars) : '';
       const extraBlock =
         preview.extraBars && preview.extraBars.length
@@ -398,6 +903,8 @@ const ui = {
             <p class="mt-5 mb-2 text-sm font-bold">${esc(UI.insideTitle)}</p>
             ${lockedList(test)}
             <button id="unlock-btn" type="button" class="group mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary to-violet-500 px-6 py-4 text-base font-bold text-white shadow-lg shadow-primary/30 transition duration-200 hover:-translate-y-0.5 hover:from-secondary hover:to-violet-600 hover:shadow-xl hover:shadow-primary/40 focus:ring-2 focus:ring-primary focus:ring-offset-2 active:translate-y-0 disabled:cursor-wait disabled:opacity-70">${esc(fill(UI.unlockBtn, { price }))}</button>
+            <button id="maybe-later" type="button" class="mt-2 w-full cursor-pointer rounded-full px-3 py-2 text-center text-xs font-semibold text-muted underline decoration-gray-300 underline-offset-2 transition hover:text-primary dark:decoration-slate-600">${esc(UI.maybeLater)}</button>
+            <div id="offer-banner" class="mt-3 hidden rounded-2xl border border-green-300 bg-green-50 p-3 text-center text-xs font-semibold text-green-900 dark:border-green-500/40 dark:bg-green-500/10 dark:text-green-200"></div>
             <ul class="mt-4 space-y-1 text-xs text-muted">
               <li class="flex items-center gap-2"><span class="font-bold text-primary" aria-hidden="true">✓</span>${esc(UI.unlockTrust1)}</li>
               <li class="flex items-center gap-2"><span class="font-bold text-primary" aria-hidden="true">✓</span>${esc(UI.unlockTrust2)}</li>
@@ -406,6 +913,28 @@ const ui = {
             <p class="mt-3 text-center text-xs text-muted">${esc(UI.unlockSub)}</p>
             <p class="mt-2 text-center text-[11px] text-muted">${esc(UI.afterPay)}</p>
             <p class="mt-3 text-center text-xs font-semibold"><a class="text-primary underline hover:no-underline dark:text-indigo-300" href="${esc(UI.samplePath)}" target="_blank" rel="noopener">${esc(UI.sampleReportLink)}</a></p>
+
+            <div class="mt-5 border-t border-gray-200 pt-4 dark:border-slate-700">
+              <p class="text-xs font-bold uppercase tracking-wide text-secondary">${esc(UI.plansTitle)}</p>
+              <div class="mt-3 grid gap-2 sm:grid-cols-2">
+                ${planOptionHtml('pack3', UI.planPack3, UI.planPack3Desc, priceLabel(UI.planPrices.pack3))}
+                ${planOptionHtml('yearly', UI.planYearly, UI.planYearlyDesc, priceLabel(UI.planPrices.yearly), UI.planBestValue)}
+                ${planOptionHtml('monthly', UI.planMonthly, UI.planMonthlyDesc, priceLabel(UI.planPrices.monthly))}
+                ${planOptionHtml('couple', UI.planCouple, UI.planCoupleDesc, priceLabel(UI.planPrices.couple))}
+              </div>
+              <div class="mt-4">
+                <button id="redeem-toggle" type="button" class="cursor-pointer text-xs font-semibold text-primary underline hover:no-underline dark:text-indigo-300">${esc(UI.redeemTitle)}</button>
+                <div id="redeem-box" class="mt-3 hidden rounded-2xl border border-gray-200 bg-gray-50 p-3 dark:border-slate-700 dark:bg-slate-800/70">
+                  <p class="mb-2 text-xs text-muted">${esc(UI.redeemDesc)}</p>
+                  <label class="sr-only" for="redeem-email">${esc(UI.redeemEmailLabel)}</label>
+                  <div class="flex flex-col gap-2 sm:flex-row">
+                    <input id="redeem-email" type="email" autocomplete="email" placeholder="name@example.com" class="min-w-0 flex-1 rounded-full border border-gray-300 bg-white px-3.5 py-2 text-sm text-gray-900 outline-none focus:border-primary focus:ring-2 focus:ring-primary/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white" />
+                    <button id="redeem-btn" type="button" class="btn btn-primary shrink-0 px-4 py-2 text-sm">${esc(UI.redeemSubmit)}</button>
+                  </div>
+                  <p id="redeem-msg" class="mt-2 hidden text-xs text-red-600 dark:text-red-400"></p>
+                </div>
+              </div>
+            </div>
             <p id="checkout-msg" class="mt-3 hidden text-center text-sm text-red-600 dark:text-red-400"></p>
           </div>
         </div>
@@ -422,12 +951,11 @@ const ui = {
           test: test?.slug,
           lang: UI.lang,
           result: preview.resultName,
-          value: test?.priceUsd ?? 9.9,
+          value: test?.priceUsd ?? 7.9,
           currency: 'USD',
         });
       }
-      const btn = document.getElementById('unlock-btn') as HTMLButtonElement | null;
-      if (btn) btn.addEventListener('click', () => void startCheckout(btn));
+      bindPreviewActions();
     }
 
     function blockHtml(b: ReportBlock): string {
@@ -677,37 +1205,42 @@ const ui = {
       } else {
         renderPaidGeneric({ report: data.report as GenericReport, preview: data.preview }, test);
       }
+      mountCommerceCards();
       if (!reportViewTracked) {
         reportViewTracked = true;
         track('report_paid_view', {
           test: test?.slug,
           lang: UI.lang,
           result: data.preview?.resultName,
-          value: test?.priceUsd ?? 9.9,
+          value: test?.priceUsd ?? 7.9,
           currency: 'USD',
         });
       }
     }
 
-    async function startCheckout(btn: HTMLButtonElement) {
+    async function startCheckout(btn: HTMLButtonElement, plan: PlanKey = 'single', offer?: 'exit'): Promise<void> {
       const checkoutParams = {
-        value: currentTest?.priceUsd ?? 9.9,
+        value: offer === 'exit' ? 4.9 : plan === 'single' ? (currentTest?.priceUsd ?? 7.9) : (UI.planPrices[plan as Exclude<PlanKey, 'single'>] ?? 0),
         currency: 'USD',
         test: currentTest?.slug,
         lang: UI.lang,
-        placement: 'report_paywall',
+        plan,
+        ...(offer ? { offer } : {}),
+        placement: offer === 'exit' ? 'exit_offer' : 'report_paywall',
       };
       track('begin_checkout', checkoutParams);
       const msg = document.getElementById('checkout-msg');
+      const modalMsg = document.getElementById('exit-msg');
       btn.disabled = true;
-      const label = btn.textContent;
+      const label = btn.innerHTML;
       btn.textContent = UI.openingCheckout;
       msg?.classList.add('hidden');
+      modalMsg?.classList.add('hidden');
       try {
         const res = await fetch('/api/checkout', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ token }),
+          body: JSON.stringify({ token, plan, ...(offer ? { offer } : {}) }),
         });
         const data = (await res.json().catch(() => null)) as {
           checkout_url?: string;
@@ -728,12 +1261,22 @@ const ui = {
       } catch (err) {
         const code = err instanceof Error ? err.message : 'unknown';
         track('checkout_error', { ...checkoutParams, error: code });
+        const text =
+          code === 'payments_not_configured'
+            ? UI.paymentsNotOpen
+            : code === 'offer_expired'
+              ? UI.exitExpired
+              : UI.checkoutUnavailable;
         if (msg) {
-          msg.textContent = code === 'payments_not_configured' ? UI.paymentsNotOpen : UI.checkoutUnavailable;
+          msg.textContent = text;
           msg.classList.remove('hidden');
         }
+        if (modalMsg) {
+          modalMsg.textContent = text;
+          modalMsg.classList.remove('hidden');
+        }
         btn.disabled = false;
-        btn.textContent = label;
+        btn.innerHTML = label;
       }
     }
 
@@ -756,9 +1299,11 @@ const ui = {
           report?: CareerReport | GenericReport;
           more?: Array<{ title: string; fit: number }>;
           emailDelivery?: EmailDelivery;
+          commerce?: ReportCommerce | null;
         };
         currentTest = data.test ?? null;
         currentEmailDelivery = data.emailDelivery ?? null;
+        currentCommerce = data.commerce ?? null;
 
         if (!data.paid) {
           if (justPaid && poll < 40) {
@@ -775,7 +1320,7 @@ const ui = {
           renderPaid({ report: data.report, preview: data.preview, more: data.more }, currentTest);
           if (justPaid) {
             // One conversion event per paid token, even if the buyer reloads the confirmation URL.
-            const value = currentTest?.priceUsd ?? 9.9;
+            const value = currentTest?.priceUsd ?? 7.9;
             // Short non-reversible id so the private report token itself never reaches analytics.
             let hash = 5381;
             for (let i = 0; i < token.length; i += 1) hash = ((hash * 33) ^ token.charCodeAt(i)) >>> 0;

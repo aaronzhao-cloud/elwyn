@@ -5,8 +5,8 @@
   "title": "Career Fit Test",
   "navTitle": "Career Fit",
   "tagline": "Find the career that actually fits you",
-  "metaDescription": "Free 56-question career fit test using Big Five personality and RIASEC interests. See your top career match free; unlock the full report for $9.90.",
-  "priceUsd": 9.9,
+  "metaDescription": "Free 56-question career fit test using Big Five personality and RIASEC interests. See your top career match free; unlock the full report for $7.90.",
+  "priceUsd": 7.9,
   "minutes": 8,
   "resultLabel": "Your top match",
   "resultMeta": "Holland code (interests)",
@@ -21,7 +21,7 @@
   "disclaimer": "This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.",
   "intro": [
     "Should you switch jobs — or stay? The Career Fit Test combines a Big Five personality profile with a RIASEC interest assessment to show which kinds of work fit the way you actually like to think and work.",
-    "You answer 56 quick questions, see your top career match free, and can unlock the full report with your top 3 roles, gaps to close and a 90-day action plan for $9.90 — one time, no subscription."
+    "You answer 56 quick questions, see your top career match free, and can unlock the full report with your top 3 roles, gaps to close and a 90-day action plan for $7.90 — one time, no account needed."
   ],
   "highlights": [
     "Personality: openness, conscientiousness, extraversion, agreeableness and emotional reactivity, from public-domain IPIP Big Five items",
@@ -44,7 +44,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your score bars, your Holland code and your top career match. Paid ($9.90, one time): top 3 roles in detail, gaps and a 90-day plan."
+      "a": "Free: your score bars, your Holland code and your top career match. Paid ($7.90, one time): top 3 roles in detail, gaps and a 90-day plan."
     },
     {
       "q": "Do I need an account or email?",

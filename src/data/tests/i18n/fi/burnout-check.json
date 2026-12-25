@@ -2,7 +2,7 @@
   "slug": "burnout-check",
   "order": 8,
   "engine": "bands",
-  "priceUsd": 6.9,
+  "priceUsd": 5.9,
   "minutes": 4,
   "perDim": {
     "exhaustion": 8,

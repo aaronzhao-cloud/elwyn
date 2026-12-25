@@ -5,8 +5,8 @@
   "title": "Love Language Test",
   "navTitle": "Love Languages",
   "tagline": "Discover how you most feel loved and cared for",
-  "metaDescription": "Free 30-question love language test for couples and dating. Find your top way of feeling loved, then unlock the full relationship guide for $9.90.",
-  "priceUsd": 9.9,
+  "metaDescription": "Free 30-question love language test for couples and dating. Find your top way of feeling loved, then unlock the full relationship guide for $6.90.",
+  "priceUsd": 6.9,
   "minutes": 5,
   "resultLabel": "Your top way to feel loved",
   "resultMeta": "One of six love preferences",
@@ -23,7 +23,7 @@
   "disclaimer": "This report is a self-reflection guide for understanding your preferences in close relationships. It is not a diagnosis or a relationship verdict.",
   "intro": [
     "People feel loved in different ways: some need words, some need time, some need help with the dishes. This 30-question test measures six preferences — from encouraging words and focused time to thoughtful gifts, practical help, warm closeness and shared growth.",
-    "See your primary love style free. Unlock the full guide for $9.90 to understand your secondary style, what drains you, and how to ask for what you need — whether you are dating or married."
+    "See your primary love style free. Unlock the full guide for $6.90 to understand your secondary style, what drains you, and how to ask for what you need — whether you are dating or married."
   ],
   "highlights": [
     "Encouraging words — compliments, appreciation and honest praise",
@@ -44,7 +44,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your top love style and your six score bars. Paid ($9.90, one time): the full guide with your secondary style, what drains you, how to ask for your needs and compatibility tips."
+      "a": "Free: your top love style and your six score bars. Paid ($6.90, one time): the full guide with your secondary style, what drains you, how to ask for your needs and compatibility tips."
     },
     {
       "q": "Do I need an account or email?",

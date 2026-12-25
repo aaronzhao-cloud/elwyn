@@ -63,7 +63,7 @@
     "noteDesc": "Kein Konto erforderlich. Jeder Test dauert 3–8 Minuten. Dabei handelt es sich um Instrumente zur Selbstreflexion, nicht um medizinische, psychologische oder finanzielle Beratung.",
     "testsEyebrow": "Tests",
     "testsHeading": "Wählen Sie einen Test",
-    "testsIntro": "Bei jedem Test erhalten Sie ein kostenloses Ergebnis. Der vollständige Bericht ist eine einmalige Zahlung – kein Abonnement.",
+    "testsIntro": "Every test gives you a free result. Unlock one full report from $5.90, or get all 13 tests with All-Access.",
     "whyTagline": "Warum Elwyn",
     "whyTitle": "Ergebnisse, die Sie tatsächlich nutzen können",
     "whySubtitle": "Kein Horoskopgespräch mit vier Buchstaben. Einfache Antworten, ehrliche Grenzen und etwas, das Sie diese Woche ausprobieren können.",
@@ -77,8 +77,8 @@
         "description": "Ergebnisse werden in alltäglichen Worten erklärt, mit praktischen nächsten Schritten – nicht mit psychologischen Fachbegriffen."
       },
       {
-        "title": "Einmaliger Preis, kein Abonnement",
-        "description": "Vollständige Berichte kosten einmalig 5,90 bis 9,90 US-Dollar. Kein Konto, keine wiederkehrenden Kosten, behalten Sie es als PDF."
+        "title": "Pay once, no account needed",
+        "description": "A single report costs $5.90–$7.90 once. Or unlock all 13 tests with All-Access."
       },
       {
         "title": "Ehrlich über Grenzen",
@@ -136,14 +136,14 @@
       }
     ],
     "ctaTitle": "Sind Sie bereit, sich selbst ein wenig besser zu verstehen?",
-    "ctaSubtitle": "Kostenlose Ergebnisse zu jedem Test. Vollständige Berichte sind einmalige Zahlungen – kein Abonnement.",
+    "ctaSubtitle": "Free results on every test. Pay once from $5.90, or unlock all 13 tests with All-Access.",
     "ctaBrowse": "Durchsuchen Sie alle Tests",
     "ctaHow": "Wie es funktioniert"
   },
   "tests": {
     "eyebrow": "Tests",
     "h1": "Kostenlose Selbsteinschätzungen",
-    "intro": "Wählen Sie einen Test aus, antworten Sie ehrlich und sehen Sie Ihr Ergebnis kostenlos. Jeder Test ist ein Werkzeug zur Selbstreflexion – kein Konto, kein Abonnement und der vollständige Bericht ist eine einmalige Zahlung, nur wenn Sie mehr Details wünschen.",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account needed. Unlock one full report from $5.90, or get all 13 with All-Access.",
     "disclaimer": "Alle Tests dienen nur der Reflexion. Es handelt sich nicht um medizinische, psychologische, finanzielle oder rechtliche Beratung. Eine Teambewertung für kleine Teams ist für später geplant.",
     "searchPlaceholder": "Suchtests…",
     "searchEmpty": "Zu Ihrer Suche passen keine Tests."
@@ -156,7 +156,7 @@
     "freeVsPaid": "Kostenlose Vorschau vs. vollständiger Bericht",
     "free": "Kostenlos",
     "fullReport": "Vollständiger Bericht – {price} einmalig",
-    "oneTimeNote": "Einmalige Zahlung. Kein Abonnement. Der Checkout wird von Creem sicher abgewickelt. Sie können den Bericht als PDF in Ihrem Browser speichern.",
+    "oneTimeNote": "Single report is a one-time payment. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
     "pleaseNote": "Bitte beachten Sie:",
     "faq": "FAQ",
     "tryFree": "Probieren Sie es kostenlos aus",
@@ -219,7 +219,9 @@
       "Neutral",
       "Stimme zu",
       "Stimme voll und ganz zu"
-    ]
+    ],
+    "coupleBanner": "You're taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.",
+    "coupleInvalid": "This invite link is invalid or has already been used."
   },
   "report": {
     "loadingTitle": "Ihr Bericht wird geladen…",
@@ -236,7 +238,7 @@
     "previewIntro": "Ihre Antworten sind da. Hier ist Ihr kostenloses Ergebnis – der vollständige Bericht erklärt, was es bedeutet und was als nächstes zu tun ist.",
     "unlockTitle": "Schalten Sie den vollständigen Bericht frei",
     "unlockBtn": "Schalten Sie meinen vollständigen Bericht frei – {price}",
-    "unlockSub": "Einmalige Zahlung · Kein Abonnement · Sofortige Freischaltung",
+    "unlockSub": "One-time payment for this report · Unlocks instantly · No account needed",
     "lockedFallback": [
       "Vollständige Berichtsdetails",
       "Praktische nächste Schritte",
@@ -278,7 +280,52 @@
     "sampleMore": "Der Rest dieses Abschnitts – Ihre Stärken, zu schließende Lücken und der 90-Tage-Plan – finden Sie im vollständigen Bericht.",
     "sampleReportLink": "Sehen Sie sich einen vollständigen Beispielbericht an →",
     "copyPrompt": "Eingabeaufforderung kopieren",
-    "copied": "Kopiert"
+    "copied": "Kopiert",
+    "maybeLater": "Maybe later",
+    "plansTitle": "More ways to unlock",
+    "planPack3": "3 Report Pack",
+    "planPack3Desc": "Any 3 full reports",
+    "planMonthly": "All-Access Monthly",
+    "planMonthlyDesc": "All 13 tests · cancel anytime",
+    "planYearly": "All-Access Yearly",
+    "planYearlyDesc": "All 13 tests for a year · best value",
+    "planCouple": "Couple / Friends Pack",
+    "planCoupleDesc": "2 reports — take this test together",
+    "planBestValue": "Best value",
+    "planBestValueShort": "Best value",
+    "exitEyebrow": "Before you go",
+    "exitTitle": "Unlock this report for {price}",
+    "exitDesc": "One-time offer for this report only. Expires in {time}.",
+    "exitCta": "Unlock for {price}",
+    "exitNo": "No thanks",
+    "exitExpired": "This offer has expired.",
+    "exitBanner": "Your {price} offer is still active — {time} left.",
+    "exitBannerCta": "Claim {price}",
+    "inviteTitle": "Invite your partner or friend",
+    "inviteDesc": "Enter their email. They will get a private link to take this same test, and both of you unlock your full reports.",
+    "inviteEmailLabel": "Their email",
+    "inviteEmailPlaceholder": "name@example.com",
+    "inviteSubmit": "Send invite",
+    "inviteSending": "Sending…",
+    "inviteSent": "Invite sent to {email}",
+    "inviteLinkLabel": "Or copy this private link:",
+    "inviteCopy": "Copy link",
+    "inviteCopied": "Copied",
+    "invitePending": "Waiting for them to finish the test.",
+    "inviteCompleted": "They finished their test — their full report is ready.",
+    "inviteViewPartner": "Open their report",
+    "inviteError": "Could not send the invite. Check the email and try again.",
+    "inviteInvalidEmail": "Enter a valid email address.",
+    "inviteAlready": "This invite was already sent to another email.",
+    "redeemTitle": "Already bought a pack or All-Access?",
+    "redeemDesc": "Enter the email you used at checkout to unlock this report.",
+    "redeemEmailLabel": "Checkout email",
+    "redeemSubmit": "Unlock with my email",
+    "redeemSending": "Checking…",
+    "redeemNotFound": "We could not find an active pack or All-Access for that email.",
+    "redeemError": "Could not check that email. Please try again.",
+    "creditsLeft": "{n} reports left in your pack.",
+    "allAccessActive": "All-Access is active."
   },
   "server": {
     "blockStrengths": "Ihre Stärken",
@@ -366,7 +413,7 @@
     "notice": "Beispielprofil – Ihr Bericht basiert auf Ihren eigenen Antworten.",
     "ctaTitle": "Bereit für Ihren eigenen Bericht?",
     "ctaBtn": "Machen Sie den Career Fit-Test – kostenlos",
-    "ctaSub": "Kostenloses Ergebnis in ca. 8 Minuten. Der vollständige Bericht ist ein einmaliges {price}: PDF, das Ihnen direkt nach dem Bezahlen per E-Mail zugesandt wird, kein Konto, kein Abonnement.",
+    "ctaSub": "Free result in about 8 minutes. One full report is a one-time {price}: PDF emailed to you right after checkout, no account needed. Or get all 13 tests with All-Access.",
     "sampleProfile": "Beispielprofil",
     "guide": {
       "glanceTitle": "Auf einen Blick",

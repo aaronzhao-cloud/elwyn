@@ -63,7 +63,7 @@
     "noteDesc": "Inget konto behövs. Varje test tar 3–8 minuter. Dessa är verktyg för självreflektion, inte medicinska, psykologiska eller ekonomiska råd.",
     "testsEyebrow": "Tester",
     "testsHeading": "Välj ett test",
-    "testsIntro": "Varje test ger dig ett gratis resultat. Hela rapporten är en engångsbetalning – ingen prenumeration.",
+    "testsIntro": "Every test gives you a free result. Unlock one full report from $5.90, or get all 13 tests with All-Access.",
     "whyTagline": "Varför Elwyn",
     "whyTitle": "Resultat du faktiskt kan använda",
     "whySubtitle": "Inget horoskopsamtal på fyra bokstäver. Enkla svar, ärliga gränser och något att testa den här veckan.",
@@ -77,8 +77,8 @@
         "description": "Poäng förklaras i vardagliga ord, med praktiska nästa steg - inte väggar av psykologiska termer."
       },
       {
-        "title": "Engångspris, inget abonnemang",
-        "description": "Fullständiga rapporter kostar $5,90–$9,90 en gång. Inget konto, ingen återkommande avgift, behåll det som en PDF."
+        "title": "Pay once, no account needed",
+        "description": "A single report costs $5.90–$7.90 once. Or unlock all 13 tests with All-Access."
       },
       {
         "title": "Ärlig om gränser",
@@ -136,14 +136,14 @@
       }
     ],
     "ctaTitle": "Är du redo att förstå dig själv lite bättre?",
-    "ctaSubtitle": "Gratis resultat på varje test. Fullständiga rapporter är engångsbetalningar – ingen prenumeration.",
+    "ctaSubtitle": "Free results on every test. Pay once from $5.90, or unlock all 13 tests with All-Access.",
     "ctaBrowse": "Bläddra bland alla tester",
     "ctaHow": "Hur det fungerar"
   },
   "tests": {
     "eyebrow": "Tester",
     "h1": "Gratis självutvärdering",
-    "intro": "Välj ett test, svara ärligt och se ditt resultat gratis. Varje test är ett verktyg för självreflektion - inget konto, ingen prenumeration, och hela rapporten är en engångsbetalning endast om du vill ha mer information.",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account needed. Unlock one full report from $5.90, or get all 13 with All-Access.",
     "disclaimer": "Alla tester är endast för reflektion. De är inte medicinska, psykologiska, ekonomiska eller juridiska råd. En lagbedömning för små team planeras till senare.",
     "searchPlaceholder": "Sök tester...",
     "searchEmpty": "Inga tester matchar din sökning."
@@ -156,7 +156,7 @@
     "freeVsPaid": "Gratis förhandsvisning kontra fullständig rapport",
     "free": "Gratis",
     "fullReport": "Hela rapporten – {price} en gång",
-    "oneTimeNote": "Engångsbetalning. Inget abonnemang. Kassan hanteras säkert av Creem. Du kan spara rapporten som en PDF från din webbläsare.",
+    "oneTimeNote": "Single report is a one-time payment. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
     "pleaseNote": "Observera:",
     "faq": "FAQ",
     "tryFree": "Prova gratis",
@@ -219,7 +219,9 @@
       "Neutral",
       "Håller med",
       "Håller starkt med"
-    ]
+    ],
+    "coupleBanner": "You're taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.",
+    "coupleInvalid": "This invite link is invalid or has already been used."
   },
   "report": {
     "loadingTitle": "Laddar din rapport...",
@@ -236,7 +238,7 @@
     "previewIntro": "Dina svar är inne. Här är ditt kostnadsfria resultat – hela rapporten förklarar vad det betyder och vad du ska göra härnäst.",
     "unlockTitle": "Lås upp hela rapporten",
     "unlockBtn": "Lås upp min fullständiga rapport — {price}",
-    "unlockSub": "Engångsbetalning · Ingen prenumeration · Lås upp direkt",
+    "unlockSub": "One-time payment for this report · Unlocks instantly · No account needed",
     "lockedFallback": [
       "Fullständig rapportinformation",
       "Praktiska nästa steg",
@@ -278,7 +280,52 @@
     "sampleMore": "Resten av det här avsnittet – dina styrkor, luckor att stänga och 90-dagars plan – finns i hela rapporten.",
     "sampleReportLink": "Se en fullständig exempelrapport →",
     "copyPrompt": "Kopiera uppmaning",
-    "copied": "Kopierade"
+    "copied": "Kopierade",
+    "maybeLater": "Maybe later",
+    "plansTitle": "More ways to unlock",
+    "planPack3": "3 Report Pack",
+    "planPack3Desc": "Any 3 full reports",
+    "planMonthly": "All-Access Monthly",
+    "planMonthlyDesc": "All 13 tests · cancel anytime",
+    "planYearly": "All-Access Yearly",
+    "planYearlyDesc": "All 13 tests for a year · best value",
+    "planCouple": "Couple / Friends Pack",
+    "planCoupleDesc": "2 reports — take this test together",
+    "planBestValue": "Best value",
+    "planBestValueShort": "Best value",
+    "exitEyebrow": "Before you go",
+    "exitTitle": "Unlock this report for {price}",
+    "exitDesc": "One-time offer for this report only. Expires in {time}.",
+    "exitCta": "Unlock for {price}",
+    "exitNo": "No thanks",
+    "exitExpired": "This offer has expired.",
+    "exitBanner": "Your {price} offer is still active — {time} left.",
+    "exitBannerCta": "Claim {price}",
+    "inviteTitle": "Invite your partner or friend",
+    "inviteDesc": "Enter their email. They will get a private link to take this same test, and both of you unlock your full reports.",
+    "inviteEmailLabel": "Their email",
+    "inviteEmailPlaceholder": "name@example.com",
+    "inviteSubmit": "Send invite",
+    "inviteSending": "Sending…",
+    "inviteSent": "Invite sent to {email}",
+    "inviteLinkLabel": "Or copy this private link:",
+    "inviteCopy": "Copy link",
+    "inviteCopied": "Copied",
+    "invitePending": "Waiting for them to finish the test.",
+    "inviteCompleted": "They finished their test — their full report is ready.",
+    "inviteViewPartner": "Open their report",
+    "inviteError": "Could not send the invite. Check the email and try again.",
+    "inviteInvalidEmail": "Enter a valid email address.",
+    "inviteAlready": "This invite was already sent to another email.",
+    "redeemTitle": "Already bought a pack or All-Access?",
+    "redeemDesc": "Enter the email you used at checkout to unlock this report.",
+    "redeemEmailLabel": "Checkout email",
+    "redeemSubmit": "Unlock with my email",
+    "redeemSending": "Checking…",
+    "redeemNotFound": "We could not find an active pack or All-Access for that email.",
+    "redeemError": "Could not check that email. Please try again.",
+    "creditsLeft": "{n} reports left in your pack.",
+    "allAccessActive": "All-Access is active."
   },
   "server": {
     "blockStrengths": "Dina styrkor",
@@ -366,7 +413,7 @@
     "notice": "Exempelprofil — din rapport är byggd från dina egna svar.",
     "ctaTitle": "Redo för din egen rapport?",
     "ctaBtn": "Gör Career Fit-testet – gratis",
-    "ctaSub": "Fritt resultat på ca 8 minuter. Den fullständiga rapporten är en engångsrapport {price}: PDF skickas till dig direkt efter kassan, inget konto, ingen prenumeration.",
+    "ctaSub": "Free result in about 8 minutes. One full report is a one-time {price}: PDF emailed to you right after checkout, no account needed. Or get all 13 tests with All-Access.",
     "sampleProfile": "Exempelprofil",
     "guide": {
       "glanceTitle": "Med en blick",

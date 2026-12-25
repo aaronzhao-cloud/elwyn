@@ -63,7 +63,7 @@
     "noteDesc": "Hesaba gerek yok. Her test 3-8 dakika sürer. Bunlar kişisel değerlendirme araçlarıdır; tıbbi, psikolojik veya finansal tavsiyeler değildir.",
     "testsEyebrow": "Testler",
     "testsHeading": "Bir test seçin",
-    "testsIntro": "Her test size ücretsiz bir sonuç verir. Raporun tamamı tek seferlik bir ödemedir; abonelik gerektirmez.",
+    "testsIntro": "Every test gives you a free result. Unlock one full report from $5.90, or get all 13 tests with All-Access.",
     "whyTagline": "Neden Elwyn",
     "whyTitle": "Gerçekten kullanabileceğiniz sonuçlar",
     "whySubtitle": "Dört harfli burç konuşması yok. Basit cevaplar, dürüst sınırlar ve bu hafta denenecek bir şey.",
@@ -77,8 +77,8 @@
         "description": "Puanlar, psikoloji terimlerinin duvarları değil, günlük kelimelerle ve sonraki pratik adımlarla açıklanmaktadır."
       },
       {
-        "title": "Tek seferlik fiyat, abonelik yok",
-        "description": "Tam raporların maliyeti bir kez 5,90 ila 9,90 ABD dolarıdır. Hesap yok, yinelenen ücret yok, PDF olarak saklayın."
+        "title": "Pay once, no account needed",
+        "description": "A single report costs $5.90–$7.90 once. Or unlock all 13 tests with All-Access."
       },
       {
         "title": "Sınırlar konusunda dürüst",
@@ -136,14 +136,14 @@
       }
     ],
     "ctaTitle": "Kendinizi biraz daha iyi anlamaya hazır mısınız?",
-    "ctaSubtitle": "Her testte ücretsiz sonuçlar. Tam raporlar tek seferlik ödemelerdir; abonelik gerektirmez.",
+    "ctaSubtitle": "Free results on every test. Pay once from $5.90, or unlock all 13 tests with All-Access.",
     "ctaBrowse": "Tüm testlere göz atın",
     "ctaHow": "Nasıl çalışır?"
   },
   "tests": {
     "eyebrow": "Testler",
     "h1": "Ücretsiz öz değerlendirmeler",
-    "intro": "Bir test seçin, dürüstçe yanıtlayın ve sonucunuzu ücretsiz görün. Her test bir öz değerlendirme aracıdır; hesap yok, abonelik yok ve raporun tamamı yalnızca daha fazla ayrıntı istiyorsanız tek seferlik ödemedir.",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account needed. Unlock one full report from $5.90, or get all 13 with All-Access.",
     "disclaimer": "Tüm testler yalnızca yansıtma amaçlıdır. Bunlar tıbbi, psikolojik, mali veya hukuki tavsiye değildir. Küçük takımlar için bir takım değerlendirmesinin daha sonra yapılması planlanıyor.",
     "searchPlaceholder": "Testleri ara…",
     "searchEmpty": "Aramanızla eşleşen test yok."
@@ -156,7 +156,7 @@
     "freeVsPaid": "Ücretsiz önizleme ve tam rapor karşılaştırması",
     "free": "Ücretsiz",
     "fullReport": "Tam rapor — {price} bir kez",
-    "oneTimeNote": "Bir kerelik ödeme. Abonelik yok. Ödeme işlemi Creem tarafından güvenli bir şekilde gerçekleştirilir. Raporu tarayıcınızdan PDF olarak kaydedebilirsiniz.",
+    "oneTimeNote": "Single report is a one-time payment. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
     "pleaseNote": "Lütfen aklınızda bulundurun:",
     "faq": "SSS",
     "tryFree": "Ücretsiz deneyin",
@@ -219,7 +219,9 @@
       "Nötr",
       "Katılıyorum",
       "Kesinlikle katılıyorum"
-    ]
+    ],
+    "coupleBanner": "You're taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.",
+    "coupleInvalid": "This invite link is invalid or has already been used."
   },
   "report": {
     "loadingTitle": "Raporunuz yükleniyor…",
@@ -236,7 +238,7 @@
     "previewIntro": "Cevaplarınız burada. İşte ücretsiz sonucunuz — raporun tamamı bunun ne anlama geldiğini ve bundan sonra ne yapılması gerektiğini açıklıyor.",
     "unlockTitle": "Raporun tamamının kilidini açın",
     "unlockBtn": "Raporumun tamamının kilidini açın — {price}",
-    "unlockSub": "Tek seferlik ödeme · Abonelik yok · Kilidi anında açılır",
+    "unlockSub": "One-time payment for this report · Unlocks instantly · No account needed",
     "lockedFallback": [
       "Tam rapor ayrıntıları",
       "Pratik sonraki adımlar",
@@ -278,7 +280,52 @@
     "sampleMore": "Bu bölümün geri kalanı (güçlü yönleriniz, kapatılacak açıklarınız ve 90 günlük planınız) tam raporda yer almaktadır.",
     "sampleReportLink": "Tam bir örnek rapora bakın →",
     "copyPrompt": "İstemi kopyala",
-    "copied": "Kopyalandı"
+    "copied": "Kopyalandı",
+    "maybeLater": "Maybe later",
+    "plansTitle": "More ways to unlock",
+    "planPack3": "3 Report Pack",
+    "planPack3Desc": "Any 3 full reports",
+    "planMonthly": "All-Access Monthly",
+    "planMonthlyDesc": "All 13 tests · cancel anytime",
+    "planYearly": "All-Access Yearly",
+    "planYearlyDesc": "All 13 tests for a year · best value",
+    "planCouple": "Couple / Friends Pack",
+    "planCoupleDesc": "2 reports — take this test together",
+    "planBestValue": "Best value",
+    "planBestValueShort": "Best value",
+    "exitEyebrow": "Before you go",
+    "exitTitle": "Unlock this report for {price}",
+    "exitDesc": "One-time offer for this report only. Expires in {time}.",
+    "exitCta": "Unlock for {price}",
+    "exitNo": "No thanks",
+    "exitExpired": "This offer has expired.",
+    "exitBanner": "Your {price} offer is still active — {time} left.",
+    "exitBannerCta": "Claim {price}",
+    "inviteTitle": "Invite your partner or friend",
+    "inviteDesc": "Enter their email. They will get a private link to take this same test, and both of you unlock your full reports.",
+    "inviteEmailLabel": "Their email",
+    "inviteEmailPlaceholder": "name@example.com",
+    "inviteSubmit": "Send invite",
+    "inviteSending": "Sending…",
+    "inviteSent": "Invite sent to {email}",
+    "inviteLinkLabel": "Or copy this private link:",
+    "inviteCopy": "Copy link",
+    "inviteCopied": "Copied",
+    "invitePending": "Waiting for them to finish the test.",
+    "inviteCompleted": "They finished their test — their full report is ready.",
+    "inviteViewPartner": "Open their report",
+    "inviteError": "Could not send the invite. Check the email and try again.",
+    "inviteInvalidEmail": "Enter a valid email address.",
+    "inviteAlready": "This invite was already sent to another email.",
+    "redeemTitle": "Already bought a pack or All-Access?",
+    "redeemDesc": "Enter the email you used at checkout to unlock this report.",
+    "redeemEmailLabel": "Checkout email",
+    "redeemSubmit": "Unlock with my email",
+    "redeemSending": "Checking…",
+    "redeemNotFound": "We could not find an active pack or All-Access for that email.",
+    "redeemError": "Could not check that email. Please try again.",
+    "creditsLeft": "{n} reports left in your pack.",
+    "allAccessActive": "All-Access is active."
   },
   "server": {
     "blockStrengths": "Güçlü yönleriniz",
@@ -366,7 +413,7 @@
     "notice": "Örnek profil — raporunuz kendi cevaplarınızdan oluşturulmuştur.",
     "ctaTitle": "Kendi raporunuza hazır mısınız?",
     "ctaBtn": "Kariyer Uyumluluğu testine katılın - ücretsiz",
-    "ctaSub": "Yaklaşık 8 dakikada ücretsiz sonuç. Raporun tamamı tek seferliktir {price}: PDF, ödeme yapıldıktan hemen sonra size e-postayla gönderilir, hesap yok, abonelik yok.",
+    "ctaSub": "Free result in about 8 minutes. One full report is a one-time {price}: PDF emailed to you right after checkout, no account needed. Or get all 13 tests with All-Access.",
     "sampleProfile": "Örnek profil",
     "guide": {
       "glanceTitle": "Bir bakışta",

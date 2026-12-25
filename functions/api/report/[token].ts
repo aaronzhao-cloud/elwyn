@@ -6,9 +6,78 @@ import { buildCareerPreview, localizeRankedRoles, testInfo } from '../../_lib/pr
 import { getLocalizedTest } from '../../../src/data/tests/localized';
 import { isSiteLang } from '../../../src/i18n/config';
 import { getEmailDelivery, scheduleReportEmail } from '../../_lib/deliver';
+import { ensureCommerceTables, getCouplePack, getPurchase } from '../../_lib/commerce';
 
 /** GET /api/report/:token — free preview when unpaid, full report when paid (generated on first view). */
 type WaitCtx = PageContext & { waitUntil?: (p: Promise<unknown>) => void };
+
+interface ReportCommerce {
+  plan: string;
+  email: string | null;
+  creditsLeft?: number;
+  allAccess?: { plan: string | null; status: string; currentPeriodEnd: string | null };
+  couple?: {
+    status: string;
+    partnerEmail: string | null;
+    inviteToken: string | null;
+    partnerToken: string | null;
+    inviteUrl: string | null;
+    partnerReportUrl: string | null;
+  };
+}
+
+async function buildReportCommerce(env: PageContext['env'], token: string, lang: string): Promise<ReportCommerce | null> {
+  await ensureCommerceTables(env);
+  const purchase = await getPurchase(env, token);
+  if (!purchase) return null;
+  const out: ReportCommerce = { plan: purchase.plan, email: purchase.email };
+  const site = (env.SITE_URL || 'https://elwyn.app').trim().replace(/\/+$/, '');
+  const quizBase = lang === 'en' ? '/quiz/' : `/${encodeURIComponent(lang)}/quiz/`;
+  const reportBase = lang === 'en' ? '/report/' : `/${encodeURIComponent(lang)}/report/`;
+
+  if (purchase.plan === 'pack3' && purchase.email) {
+    const e = await env.DB.prepare("SELECT credits FROM entitlements WHERE email = ? AND kind = 'pack3'")
+      .bind(purchase.email)
+      .first<{ credits: number }>();
+    out.creditsLeft = Math.max(0, Number(e?.credits ?? 0));
+  }
+  if (purchase.plan === 'all_access' && purchase.email) {
+    const e = await env.DB.prepare(
+      "SELECT plan, status, current_period_end FROM entitlements WHERE email = ? AND kind = 'all_access'"
+    )
+      .bind(purchase.email)
+      .first<{ plan: string | null; status: string; current_period_end: string | null }>();
+    if (e) out.allAccess = { plan: e.plan, status: e.status, currentPeriodEnd: e.current_period_end };
+  }
+  if (purchase.plan === 'couple') {
+    const pack = await getCouplePack(env, token);
+    if (pack) {
+      out.couple = {
+        status: pack.status,
+        partnerEmail: pack.partner_email,
+        inviteToken: pack.invite_token,
+        partnerToken: pack.status === 'completed' ? pack.partner_token : null,
+        inviteUrl: pack.invite_token
+          ? `${site}${quizBase}${encodeURIComponent(pack.test)}/?couple=${encodeURIComponent(pack.invite_token)}`
+          : null,
+        partnerReportUrl:
+          pack.status === 'completed' && pack.partner_token
+            ? `${site}${reportBase}?token=${encodeURIComponent(pack.partner_token)}`
+            : null,
+      };
+    }
+  }
+  return out;
+}
+
+
+async function safeReportCommerce(env: PageContext['env'], token: string, lang: string): Promise<ReportCommerce | null> {
+  try {
+    return await buildReportCommerce(env, token, lang);
+  } catch {
+    return null;
+  }
+}
 
 export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
   const { params, env } = ctx;
@@ -61,6 +130,7 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
     if (row.email) scheduleReportEmail(ctx, env, token);
     const emailDelivery = await getEmailDelivery(env, token, row.email);
 
+    const commerce = await safeReportCommerce(env, token, lang);
     return json({
       token,
       paid: true,
@@ -70,6 +140,7 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
       scores,
       report,
       emailDelivery,
+      commerce,
       more: ranked.slice(3, 5).map((r) => ({ title: r.title, fit: r.fit })),
     });
   }
@@ -109,5 +180,6 @@ export async function onRequestGet(ctx: WaitCtx): Promise<Response> {
   if (row.email) scheduleReportEmail(ctx, env, token);
   const emailDelivery = await getEmailDelivery(env, token, row.email);
 
-  return json({ token, paid: true, lang, test: info, preview, scores, report, emailDelivery });
+  const commerce = await safeReportCommerce(env, token, lang);
+  return json({ token, paid: true, lang, test: info, preview, scores, report, emailDelivery, commerce });
 }

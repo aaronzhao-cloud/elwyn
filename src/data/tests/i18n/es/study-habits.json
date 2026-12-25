@@ -2,7 +2,7 @@
   "slug": "study-habits",
   "order": 12,
   "engine": "top",
-  "priceUsd": 6.9,
+  "priceUsd": 5.9,
   "minutes": 4,
   "perDim": {
     "plan": 6,
@@ -15,7 +15,7 @@
   "title": "Prueba de hábitos de estudio",
   "navTitle": "Hábitos de estudio",
   "tagline": "Vea cómo estudia realmente y cuál es el hábito que debe corregir primero",
-  "metaDescription": "Cuestionario gratuito de hábitos de estudio de 24 preguntas para estudiantes. Encuentra tu estilo de estudio (Planner, Sprinter, Deep Diver o Active Recaller) y luego desbloquea tu plan fijo por $6.90.",
+  "metaDescription": "Cuestionario gratuito de hábitos de estudio de 24 preguntas para estudiantes. Encuentra tu estilo de estudio (Planner, Sprinter, Deep Diver o Active Recaller) y luego desbloquea tu plan fijo por $5.90.",
   "resultLabel": "Tu estilo de estudio",
   "resultMeta": "Uno de los cuatro estilos de estudio.",
   "barsTitle": "Tus cuatro hábitos de estudio",
@@ -29,7 +29,7 @@
   ],
   "intro": [
     "La mayoría de los estudiantes no tienen un problema de estudio: tienen un problema de hábito. Este cuestionario de hábitos de estudio de 24 preguntas analiza cuatro hábitos que importan más que el talento: planificar con anticipación, trabajar con plazos, profundizar hasta comprender y probarse a sí mismo en lugar de volver a leer.",
-    "Está escrito para estudiantes de secundaria y universitarios (y para padres que ayudan a un estudiante). Vea su estilo de estudio principal gratis; desbloquea la guía completa por $6.90 con el hábito de arreglar primero y un plan simple para tu próxima semana de estudio."
+    "Está escrito para estudiantes de secundaria y universitarios (y para padres que ayudan a un estudiante). Vea su estilo de estudio principal gratis; desbloquea la guía completa por $5.90 con el hábito de arreglar primero y un plan simple para tu próxima semana de estudio."
   ],
   "highlights": [
     "The Planner: planifica el trabajo, comienza temprano y mantiene la semana a la vista",

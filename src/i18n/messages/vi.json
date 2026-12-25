@@ -63,7 +63,7 @@
     "noteDesc": "Không cần tài khoản. Mỗi bài kiểm tra mất 3–8 phút. Đây là những công cụ tự phản ánh, không phải lời khuyên về y tế, tâm lý hay tài chính.",
     "testsEyebrow": "Kiểm tra",
     "testsHeading": "Chọn một bài kiểm tra",
-    "testsIntro": "Mỗi bài kiểm tra đều cho bạn một kết quả miễn phí. Báo cáo đầy đủ là khoản thanh toán một lần - không cần đăng ký.",
+    "testsIntro": "Every test gives you a free result. Unlock one full report from $5.90, or get all 13 tests with All-Access.",
     "whyTagline": "Tại sao Elwyn",
     "whyTitle": "Kết quả bạn thực sự có thể sử dụng",
     "whySubtitle": "Không có chuyện tử vi bốn chữ. Câu trả lời rõ ràng, giới hạn trung thực và điều gì đó để thử trong tuần này.",
@@ -77,8 +77,8 @@
         "description": "Điểm số được giải thích bằng lời nói hàng ngày, kèm theo các bước thực tế tiếp theo - không phải những bức tường thuật ngữ tâm lý học."
       },
       {
-        "title": "Giá một lần, không đăng ký",
-        "description": "Báo cáo đầy đủ có giá $5,90–$9,90 một lần. Không cần tài khoản, không tính phí định kỳ, hãy giữ nó dưới dạng PDF."
+        "title": "Pay once, no account needed",
+        "description": "A single report costs $5.90–$7.90 once. Or unlock all 13 tests with All-Access."
       },
       {
         "title": "Trung thực về giới hạn",
@@ -136,14 +136,14 @@
       }
     ],
     "ctaTitle": "Sẵn sàng để hiểu bản thân tốt hơn một chút?",
-    "ctaSubtitle": "Kết quả miễn phí trên mỗi bài kiểm tra. Báo cáo đầy đủ là thanh toán một lần - không cần đăng ký.",
+    "ctaSubtitle": "Free results on every test. Pay once from $5.90, or unlock all 13 tests with All-Access.",
     "ctaBrowse": "Duyệt tất cả các bài kiểm tra",
     "ctaHow": "Nó hoạt động như thế nào"
   },
   "tests": {
     "eyebrow": "Kiểm tra",
     "h1": "Tự đánh giá miễn phí",
-    "intro": "Chọn một bài kiểm tra, trả lời trung thực và xem kết quả của bạn miễn phí. Mỗi bài kiểm tra là một công cụ tự phản ánh — không cần tài khoản, không đăng ký và báo cáo đầy đủ chỉ là khoản thanh toán một lần nếu bạn muốn biết thêm chi tiết.",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account needed. Unlock one full report from $5.90, or get all 13 with All-Access.",
     "disclaimer": "Tất cả các bài kiểm tra chỉ mang tính phản ánh. Chúng không phải là lời khuyên về y tế, tâm lý, tài chính hay pháp lý. Việc đánh giá nhóm dành cho các nhóm nhỏ sẽ được thực hiện sau này.",
     "searchPlaceholder": "Tìm kiếm bài kiểm tra…",
     "searchEmpty": "Không có bài kiểm tra nào phù hợp với tìm kiếm của bạn."
@@ -156,7 +156,7 @@
     "freeVsPaid": "Xem trước miễn phí so với báo cáo đầy đủ",
     "free": "miễn phí",
     "fullReport": "Báo cáo đầy đủ — {price} một lần",
-    "oneTimeNote": "Thanh toán một lần. Không có đăng ký. Việc thanh toán được Creem xử lý an toàn. Bạn có thể lưu báo cáo dưới dạng PDF từ trình duyệt của mình.",
+    "oneTimeNote": "Single report is a one-time payment. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
     "pleaseNote": "Xin lưu ý:",
     "faq": "Câu hỏi thường gặp",
     "tryFree": "Dùng thử miễn phí",
@@ -219,7 +219,9 @@
       "trung lập",
       "đồng ý",
       "Rất đồng ý"
-    ]
+    ],
+    "coupleBanner": "You're taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.",
+    "coupleInvalid": "This invite link is invalid or has already been used."
   },
   "report": {
     "loadingTitle": "Đang tải báo cáo của bạn…",
@@ -236,7 +238,7 @@
     "previewIntro": "Đã có câu trả lời của bạn. Đây là kết quả miễn phí của bạn — báo cáo đầy đủ giải thích ý nghĩa của kết quả đó và những việc cần làm tiếp theo.",
     "unlockTitle": "Mở khóa báo cáo đầy đủ",
     "unlockBtn": "Mở khóa báo cáo đầy đủ của tôi — {price}",
-    "unlockSub": "Thanh toán một lần · Không cần đăng ký · Mở khóa ngay lập tức",
+    "unlockSub": "One-time payment for this report · Unlocks instantly · No account needed",
     "lockedFallback": [
       "Chi tiết báo cáo đầy đủ",
       "Các bước thực tế tiếp theo",
@@ -278,7 +280,52 @@
     "sampleMore": "Phần còn lại của phần này - điểm mạnh của bạn, những khoảng trống cần hoàn thành và kế hoạch 90 ngày - nằm trong báo cáo đầy đủ.",
     "sampleReportLink": "Xem báo cáo mẫu đầy đủ →",
     "copyPrompt": "Sao chép lời nhắc",
-    "copied": "Đã sao chép"
+    "copied": "Đã sao chép",
+    "maybeLater": "Maybe later",
+    "plansTitle": "More ways to unlock",
+    "planPack3": "3 Report Pack",
+    "planPack3Desc": "Any 3 full reports",
+    "planMonthly": "All-Access Monthly",
+    "planMonthlyDesc": "All 13 tests · cancel anytime",
+    "planYearly": "All-Access Yearly",
+    "planYearlyDesc": "All 13 tests for a year · best value",
+    "planCouple": "Couple / Friends Pack",
+    "planCoupleDesc": "2 reports — take this test together",
+    "planBestValue": "Best value",
+    "planBestValueShort": "Best value",
+    "exitEyebrow": "Before you go",
+    "exitTitle": "Unlock this report for {price}",
+    "exitDesc": "One-time offer for this report only. Expires in {time}.",
+    "exitCta": "Unlock for {price}",
+    "exitNo": "No thanks",
+    "exitExpired": "This offer has expired.",
+    "exitBanner": "Your {price} offer is still active — {time} left.",
+    "exitBannerCta": "Claim {price}",
+    "inviteTitle": "Invite your partner or friend",
+    "inviteDesc": "Enter their email. They will get a private link to take this same test, and both of you unlock your full reports.",
+    "inviteEmailLabel": "Their email",
+    "inviteEmailPlaceholder": "name@example.com",
+    "inviteSubmit": "Send invite",
+    "inviteSending": "Sending…",
+    "inviteSent": "Invite sent to {email}",
+    "inviteLinkLabel": "Or copy this private link:",
+    "inviteCopy": "Copy link",
+    "inviteCopied": "Copied",
+    "invitePending": "Waiting for them to finish the test.",
+    "inviteCompleted": "They finished their test — their full report is ready.",
+    "inviteViewPartner": "Open their report",
+    "inviteError": "Could not send the invite. Check the email and try again.",
+    "inviteInvalidEmail": "Enter a valid email address.",
+    "inviteAlready": "This invite was already sent to another email.",
+    "redeemTitle": "Already bought a pack or All-Access?",
+    "redeemDesc": "Enter the email you used at checkout to unlock this report.",
+    "redeemEmailLabel": "Checkout email",
+    "redeemSubmit": "Unlock with my email",
+    "redeemSending": "Checking…",
+    "redeemNotFound": "We could not find an active pack or All-Access for that email.",
+    "redeemError": "Could not check that email. Please try again.",
+    "creditsLeft": "{n} reports left in your pack.",
+    "allAccessActive": "All-Access is active."
   },
   "server": {
     "blockStrengths": "Điểm mạnh của bạn",
@@ -366,7 +413,7 @@
     "notice": "Hồ sơ mẫu - báo cáo của bạn được xây dựng từ câu trả lời của riêng bạn.",
     "ctaTitle": "Sẵn sàng cho báo cáo của riêng bạn?",
     "ctaBtn": "Làm bài kiểm tra Career Fit — miễn phí",
-    "ctaSub": "Kết quả miễn phí trong khoảng 8 phút. Báo cáo đầy đủ là bản PDF một lần {price}: được gửi qua email cho bạn ngay sau khi thanh toán, không có tài khoản, không đăng ký.",
+    "ctaSub": "Free result in about 8 minutes. One full report is a one-time {price}: PDF emailed to you right after checkout, no account needed. Or get all 13 tests with All-Access.",
     "sampleProfile": "Hồ sơ mẫu",
     "guide": {
       "glanceTitle": "Trong nháy mắt",

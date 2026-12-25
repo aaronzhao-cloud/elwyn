@@ -1,4 +1,5 @@
 import type { Env } from './http';
+import type { PlanKey } from './commerce';
 
 function parseMap(raw?: string): Record<string, string> {
   if (!raw) return {};
@@ -43,4 +44,37 @@ export function checkoutProductFor(env: Env, slug: string, priceUsd: number): Ch
 /** Product id for a test slug (empty string when nothing is configured). */
 export function productIdFor(env: Env, slug: string, priceUsd = 0): string {
   return checkoutProductFor(env, slug, priceUsd)?.productId ?? '';
+}
+
+/**
+ * Product for one of the five Elwyn plans.
+ * Single Report keeps the shared CREEM_PRODUCT_ID + custom_price mechanism (including the
+ * one-time $4.90 exit offer); the other four plans use dedicated Creem products configured
+ * by the CREEM_PRODUCT_ID_* environment variables.
+ */
+export function checkoutPlanFor(
+  env: Env,
+  plan: PlanKey,
+  slug: string,
+  priceUsd: number,
+  exitOfferCents?: number
+): CheckoutProduct | null {
+  if (plan === 'single') {
+    if (exitOfferCents !== undefined) {
+      const fallback = env.CREEM_PRODUCT_ID?.trim();
+      if (!fallback) return null;
+      return { productId: fallback, customPrice: exitOfferCents };
+    }
+    return checkoutProductFor(env, slug, priceUsd);
+  }
+
+  const ids: Record<Exclude<PlanKey, 'single'>, string | undefined> = {
+    pack3: env.CREEM_PRODUCT_ID_PACK3,
+    monthly: env.CREEM_PRODUCT_ID_MONTHLY,
+    yearly: env.CREEM_PRODUCT_ID_YEARLY,
+    couple: env.CREEM_PRODUCT_ID_COUPLE,
+  };
+  const productId = ids[plan]?.trim();
+  if (!productId) return null;
+  return { productId };
 }

@@ -13,8 +13,9 @@ Elwyn provides a free career-fit test and an optional paid report. The report is
 
 ## Price and payment
 
-- The full report costs **US$9.90**, one time. There is no subscription and no recurring charge.
-- Payment is processed by Creem. Your order is complete when Creem confirms the payment and your report unlocks.
+- A single full report costs **US$5.90–US$7.90**, one time, depending on the test. No account is required.
+- Optional bundles: **3 Report Pack** (US$14.90 one time), **Couple / Friends Pack** (US$9.90 one time), **All-Access Monthly** (US$9.90 per month, renews until canceled), and **All-Access Yearly** (US$49.90 per year, renews until canceled).
+- Payment is processed by Creem. Your order is complete when Creem confirms the payment and your report unlocks. Subscription renewals can be canceled before the next billing date.
 - Prices may change; the price shown at checkout is the price that applies to your order.
 
 ## Refunds

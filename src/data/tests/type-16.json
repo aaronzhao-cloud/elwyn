@@ -5,8 +5,8 @@
   "title": "16 Personality Types Test",
   "navTitle": "16 Types",
   "tagline": "Find your 16-type personality profile",
-  "metaDescription": "Free 16 personality types test: 32 quick statements give you a four-letter type. Unlock strengths, careers and relationship insights for $9.90.",
-  "priceUsd": 9.9,
+  "metaDescription": "Free 16 personality types test: 32 quick statements give you a four-letter type. Unlock strengths, careers and relationship insights for $7.90.",
+  "priceUsd": 7.9,
   "minutes": 6,
   "resultLabel": "Your type",
   "resultMeta": "16-type code",
@@ -22,7 +22,7 @@
   "disclaimer": "This report is a self-reflection tool. Personality types are a snapshot of your preferences, not a diagnosis or a limit on what you can do.",
   "intro": [
     "The 16 Personality Types Test looks at four everyday preference pairs — how you recharge, take in information, make decisions and organise your life. Answer 32 short statements and get a four-letter type you can use to understand your habits and work style.",
-    "Your type is free. Unlock the full report for $9.90 to get your strengths, blind spots, work style, relationships and practical next steps."
+    "Your type is free. Unlock the full report for $7.90 to get your strengths, blind spots, work style, relationships and practical next steps."
   ],
   "highlights": [
     "Extraversion vs Introversion — where you get your energy",
@@ -41,7 +41,7 @@
     },
     {
       "q": "What is free and what is paid?",
-      "a": "Free: your four-letter type and its name. Paid ($9.90, one time): the full profile with strengths, blind spots, work style, relationships and tips."
+      "a": "Free: your four-letter type and its name. Paid ($7.90, one time): the full profile with strengths, blind spots, work style, relationships and tips."
     },
     {
       "q": "Can my type change?",

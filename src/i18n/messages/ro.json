@@ -63,7 +63,7 @@
     "noteDesc": "Nu este nevoie de cont. Fiecare test durează 3-8 minute. Acestea sunt instrumente de auto-reflecție, nu sfaturi medicale, psihologice sau financiare.",
     "testsEyebrow": "Teste",
     "testsHeading": "Alegeți un test",
-    "testsIntro": "Fiecare test vă oferă un rezultat gratuit. Raportul complet este o plată unică - fără abonament.",
+    "testsIntro": "Every test gives you a free result. Unlock one full report from $5.90, or get all 13 tests with All-Access.",
     "whyTagline": "De ce Elwyn",
     "whyTitle": "Rezultate pe care le puteți folosi efectiv",
     "whySubtitle": "Nu vorbesc despre horoscop din patru litere. Răspunsuri simple, limite sincere și ceva de încercat săptămâna aceasta.",
@@ -77,8 +77,8 @@
         "description": "Scorurile sunt explicate în cuvinte de zi cu zi, cu următorii pași practici - nu ziduri de termeni psihologici."
       },
       {
-        "title": "Preț unic, fără abonament",
-        "description": "Rapoartele complete costă 5,90 USD–9,90 USD o dată. Fără cont, fără taxe recurente, păstrați-l ca PDF."
+        "title": "Pay once, no account needed",
+        "description": "A single report costs $5.90–$7.90 once. Or unlock all 13 tests with All-Access."
       },
       {
         "title": "Sincer în privința limitelor",
@@ -136,14 +136,14 @@
       }
     ],
     "ctaTitle": "Sunteți gata să vă înțelegeți puțin mai bine?",
-    "ctaSubtitle": "Rezultate gratuite la fiecare test. Rapoartele complete sunt plăți unice – fără abonament.",
+    "ctaSubtitle": "Free results on every test. Pay once from $5.90, or unlock all 13 tests with All-Access.",
     "ctaBrowse": "Răsfoiți toate testele",
     "ctaHow": "Cum funcționează"
   },
   "tests": {
     "eyebrow": "Teste",
     "h1": "Autoevaluări gratuite",
-    "intro": "Alegeți un test, răspundeți sincer și vedeți rezultatul gratuit. Fiecare test este un instrument de auto-reflecție — fără cont, fără abonament, iar raportul complet este o plată unică doar dacă doriți mai multe detalii.",
+    "intro": "Pick a test, answer honestly, and see your result free. Every test is a self-reflection tool — no account needed. Unlock one full report from $5.90, or get all 13 with All-Access.",
     "disclaimer": "Toate testele sunt doar pentru reflecție. Nu sunt sfaturi medicale, psihologice, financiare sau juridice. O evaluare a echipei pentru echipele mici este planificată pentru mai târziu.",
     "searchPlaceholder": "Teste de căutare...",
     "searchEmpty": "Niciun test nu corespunde căutării dvs."
@@ -156,7 +156,7 @@
     "freeVsPaid": "Previzualizare gratuită vs raport complet",
     "free": "Gratuit",
     "fullReport": "Raport complet — {price} o singură dată",
-    "oneTimeNote": "Plată unică. Fără abonament. Cazarea este gestionată în siguranță de Creem. Puteți salva raportul ca PDF din browser.",
+    "oneTimeNote": "Single report is a one-time payment. Checkout is handled securely by Creem. You can save the report as a PDF from your browser.",
     "pleaseNote": "Vă rugăm să rețineți:",
     "faq": "Întrebări frecvente",
     "tryFree": "Încercați-l gratuit",
@@ -219,7 +219,9 @@
       "Neutru",
       "De acord",
       "Foarte de acord"
-    ]
+    ],
+    "coupleBanner": "You're taking this test as part of a Couple / Friends Pack. Your full report unlocks when you finish.",
+    "coupleInvalid": "This invite link is invalid or has already been used."
   },
   "report": {
     "loadingTitle": "Se încarcă raportul...",
@@ -236,7 +238,7 @@
     "previewIntro": "Răspunsurile tale sunt în. Iată rezultatul tău gratuit — raportul complet explică ce înseamnă și ce trebuie să faci în continuare.",
     "unlockTitle": "Deblocați raportul complet",
     "unlockBtn": "Deblocați raportul meu complet — {price}",
-    "unlockSub": "Plată unică · Fără abonament · Se deblochează instantaneu",
+    "unlockSub": "One-time payment for this report · Unlocks instantly · No account needed",
     "lockedFallback": [
       "Detalii complete ale raportului",
       "Următorii pași practici",
@@ -278,7 +280,52 @@
     "sampleMore": "Restul acestei secțiuni - punctele dvs. tari, lacune de eliminat și planul de 90 de zile - se află în raportul complet.",
     "sampleReportLink": "Vedeți un exemplu de raport complet →",
     "copyPrompt": "Copiați promptul",
-    "copied": "Copiat"
+    "copied": "Copiat",
+    "maybeLater": "Maybe later",
+    "plansTitle": "More ways to unlock",
+    "planPack3": "3 Report Pack",
+    "planPack3Desc": "Any 3 full reports",
+    "planMonthly": "All-Access Monthly",
+    "planMonthlyDesc": "All 13 tests · cancel anytime",
+    "planYearly": "All-Access Yearly",
+    "planYearlyDesc": "All 13 tests for a year · best value",
+    "planCouple": "Couple / Friends Pack",
+    "planCoupleDesc": "2 reports — take this test together",
+    "planBestValue": "Best value",
+    "planBestValueShort": "Best value",
+    "exitEyebrow": "Before you go",
+    "exitTitle": "Unlock this report for {price}",
+    "exitDesc": "One-time offer for this report only. Expires in {time}.",
+    "exitCta": "Unlock for {price}",
+    "exitNo": "No thanks",
+    "exitExpired": "This offer has expired.",
+    "exitBanner": "Your {price} offer is still active — {time} left.",
+    "exitBannerCta": "Claim {price}",
+    "inviteTitle": "Invite your partner or friend",
+    "inviteDesc": "Enter their email. They will get a private link to take this same test, and both of you unlock your full reports.",
+    "inviteEmailLabel": "Their email",
+    "inviteEmailPlaceholder": "name@example.com",
+    "inviteSubmit": "Send invite",
+    "inviteSending": "Sending…",
+    "inviteSent": "Invite sent to {email}",
+    "inviteLinkLabel": "Or copy this private link:",
+    "inviteCopy": "Copy link",
+    "inviteCopied": "Copied",
+    "invitePending": "Waiting for them to finish the test.",
+    "inviteCompleted": "They finished their test — their full report is ready.",
+    "inviteViewPartner": "Open their report",
+    "inviteError": "Could not send the invite. Check the email and try again.",
+    "inviteInvalidEmail": "Enter a valid email address.",
+    "inviteAlready": "This invite was already sent to another email.",
+    "redeemTitle": "Already bought a pack or All-Access?",
+    "redeemDesc": "Enter the email you used at checkout to unlock this report.",
+    "redeemEmailLabel": "Checkout email",
+    "redeemSubmit": "Unlock with my email",
+    "redeemSending": "Checking…",
+    "redeemNotFound": "We could not find an active pack or All-Access for that email.",
+    "redeemError": "Could not check that email. Please try again.",
+    "creditsLeft": "{n} reports left in your pack.",
+    "allAccessActive": "All-Access is active."
   },
   "server": {
     "blockStrengths": "Atuurile tale",
@@ -366,7 +413,7 @@
     "notice": "Exemplu de profil — raportul tău este construit din propriile răspunsuri.",
     "ctaTitle": "Ești gata pentru propriul tău raport?",
     "ctaBtn": "Faceți testul Career Fit - gratuit",
-    "ctaSub": "Rezultat gratuit in aproximativ 8 minute. Raportul complet este un {price} unic: PDF trimis prin e-mail imediat după finalizare, fără cont, fără abonament.",
+    "ctaSub": "Free result in about 8 minutes. One full report is a one-time {price}: PDF emailed to you right after checkout, no account needed. Or get all 13 tests with All-Access.",
     "sampleProfile": "Exemplu de profil",
     "guide": {
       "glanceTitle": "Dintr-o privire",
