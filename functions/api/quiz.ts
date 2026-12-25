@@ -36,10 +36,33 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
 
   const token = randomToken();
   const now = new Date().toISOString();
+  // Visitor metadata: IP + basic client/geo info (used to distinguish real visitors from our own tests).
+  const h = request.headers;
+  const cf = (request as Request & { cf?: Record<string, unknown> }).cf || {};
+  const str = (v: unknown, max = 300) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
+  const asnRaw = Number(cf.asn);
+  const meta = {
+    ip: str(h.get('cf-connecting-ip') || h.get('x-forwarded-for')?.split(',')[0]?.trim(), 64),
+    userAgent: str(h.get('user-agent'), 400),
+    referer: str(h.get('referer'), 400),
+    acceptLanguage: str(h.get('accept-language'), 200),
+    country: str(cf.country, 8),
+    region: str(cf.region, 100),
+    city: str(cf.city, 100),
+    timezone: str(cf.timezone, 60),
+    colo: str(cf.colo, 16),
+    asn: Number.isFinite(asnRaw) && asnRaw > 0 ? asnRaw : null,
+  };
   await env.DB.prepare(
-    'INSERT INTO quiz_sessions (id, created_at, lang, test, answers, scores) VALUES (?, ?, ?, ?, ?, ?)'
+    `INSERT INTO quiz_sessions
+       (id, created_at, lang, test, answers, scores, ip, user_agent, referer, accept_language, country, region, city, timezone, colo, asn)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
   )
-    .bind(token, now, lang, test.slug, JSON.stringify(answers), JSON.stringify(scores))
+    .bind(
+      token, now, lang, test.slug, JSON.stringify(answers), JSON.stringify(scores),
+      meta.ip, meta.userAgent, meta.referer, meta.acceptLanguage,
+      meta.country, meta.region, meta.city, meta.timezone, meta.colo, meta.asn
+    )
     .run();
 
   return json({ token });
