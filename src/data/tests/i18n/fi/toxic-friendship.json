@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Myrkyllisen ystävyyden tietokilpailu",
+  "navTitle": "Myrkyllinen ystävyys",
+  "tagline": "Huomaa punaiset liput – ja katso, mitä tämä ystävyys maksaa sinulle",
+  "metaDescription": "Ilmainen 20 kysymyksen myrkyllinen ystävyysvisa. Tarkista kunnioituksen, anna ja ota, luottamuksen ja energian punaiset liput ja avaa sitten seuraavan vaiheen opas 5,90 dollarilla.",
+  "resultLabel": "Ystävyyteesi punaisen lipun taso",
+  "resultMeta": "Perustuu kunnioitukseen, tasapainoon, luottamukseen ja siihen, miltä sinusta tuntuu jälkeenpäin",
+  "barsTitle": "Neljä punaista lippuasi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas ystävyysmalleista, ei toisen henkilön diagnoosi tai terapia. Jos ystävyys tuntuu turvattomalta tai loukkaavalta tai pelkäät, keskustele jonkun kanssa, johon luotat, tai pätevän ammattilaisen kanssa.",
+  "locked": [
+    "Mitä punaisen lipun tasosi tarkoittaa – ja mitä se ei tarkoita",
+    "Mikä alue maksaa sinulle eniten: kunnioitus, tasapaino, luottamus vai energia",
+    "Kuinka testata, tapahtuuko kuvio todella",
+    "Käsikirjoitukset rajan asettamiseen tai askeleen taaksepäin ottamiseen",
+    "Milloin puhua luotettavalle henkilölle tai ammattilaiselle",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Jokainen kova ystävyys ei ole myrkyllistä - eikä jokainen ystävyys, joka tuntuu hyvältä, ei ole tervettä. Tämä 20 kysymyksestä koostuva tietovisa tarkastelee neljää paikkaa, joissa punaiset liput yleensä näkyvät: kunnioitus, anna ja ota, luottamus ja miltä sinusta tuntuu yhdessä vietetyn ajan jälkeen.",
+    "Ajattele yhtä läheistä ystävyyttä, joka on ollut mielessäsi, vastaa rehellisesti ja näe punaisen lipun tasosi vapaana. Avaa koko opas hintaan 5,90 dollaria, niin näet, mikä kuvio maksaa sinulle eniten ja mitä sanoa tai tehdä seuraavaksi."
+  ],
+  "highlights": [
+    "Kunnioitus – rajat, kiusaaminen ja miten sinua kohdellaan, kun sanot ei",
+    "Anna ja ota – kuka kurottaa kätensä, kuuntelee ja ponnistelee",
+    "Luottamus – rehellisyys, itseluottamuksen säilyttäminen ja näkyminen, kun sillä on merkitystä",
+    "Energia – miltä sinusta tuntuu ennen tämän ystävän kanssa, sen aikana ja sen jälkeen"
+  ],
+  "faq": [
+    {
+      "q": "Tarkoittaako korkea pistemäärä, että ystäväni on myrkyllinen?",
+      "a": "Ei – se tarkoittaa, että vastauksissasi on useita punaisia ​​lippukuvioita. Yksi huono viikko tai epätasainen paikka voi myös näyttää tältä. Käytä tulosta havaitaksesi kuvioita, älä merkitse henkilöä."
+    },
+    {
+      "q": "Onko tämä testi yhdelle ystävälle vai kaveriporukalle?",
+      "a": "Se on kirjoitettu yhdestä läheisestä ystävyydestä kerrallaan. Jos punaiset liput tulevat koko ryhmältä, ota se kerran ryhmästä yleensä ja kerran henkilöstä, joka vie sinut eniten."
+    },
+    {
+      "q": "Entä jos ystävyys on todella loukkaavaa?",
+      "a": "Tämä tietokilpailu ei voi kertoa sinulle sitä. Jos tunnet olevasi peloissasi, hallinnassa tai turvattomassa tai jos joku uhkailee sinua, keskustele jonkun kanssa, johon luotat, tai paikalliseen tukipalveluun. Hätätilanteessa ota yhteyttä paikalliseen hätäkeskukseen."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: punaisen lipun tasosi ja neljä aluepistettä. Maksullinen (5,90 dollaria, kerta): lähempi katsaus sinulle eniten maksavaan alueeseen, todellisuustarkistuslista ja skriptit rajalle tai askeleen taaksepäin."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Kunnioitus & rajat"
+    },
+    {
+      "key": "balance",
+      "name": "Anna ja ota"
+    },
+    {
+      "key": "trust",
+      "name": "Luottamus & rehellisyys"
+    },
+    {
+      "key": "energy",
+      "name": "Miltä sinusta tuntuu sen jälkeen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Minusta tuntuu, että minun on katsottava, mitä sanon tämän ystävän ympärillä."
+    },
+    {
+      "id": "rs2",
+      "text": "Tämä ystävä vitsailee minun kustannuksellani, vaikka pyydän häntä lopettamaan."
+    },
+    {
+      "id": "rs3",
+      "text": "Rajani jätetään huomiotta tai niistä puhutaan."
+    },
+    {
+      "id": "rs4",
+      "text": "Tunnen olevani tuomittu valinnoista, jotka tekevät minut onnelliseksi."
+    },
+    {
+      "id": "rs5",
+      "text": "Tämä ystävä suuttuu, kun sanon ei tai en voi tavata."
+    },
+    {
+      "id": "ba1",
+      "text": "Olen yleensä se, joka tavoittaa ensimmäisenä tai tekee suunnitelmia."
+    },
+    {
+      "id": "ba2",
+      "text": "Kuuntelen suurimman osan, kun puhumme."
+    },
+    {
+      "id": "ba3",
+      "text": "Kun tarvitsen tukea, tätä ystävää on vaikea tavoittaa."
+    },
+    {
+      "id": "ba4",
+      "text": "Ystävyys tuntuu siltä, ​​​​että sen on sovittava heidän aikatauluinsa ja mielialaansa."
+    },
+    {
+      "id": "ba5",
+      "text": "Tein enemmän vaivaa kuin saan takaisin."
+    },
+    {
+      "id": "tr1",
+      "text": "Pidän joitakin uutisia poissa tältä ystävältä, koska en luota siihen, kuinka he reagoivat."
+    },
+    {
+      "id": "tr2",
+      "text": "Asiat, jotka kerron tälle ystävälle yksityisesti, ovat palanneet mieleeni muiden kautta."
+    },
+    {
+      "id": "tr3",
+      "text": "Tämä ystävä peruuttaa suunnitelmat viime hetkellä ilman paljon anteeksipyyntöä."
+    },
+    {
+      "id": "tr4",
+      "text": "Olen saanut tämän ystävän kiinni liioittelemasta tai valehtelevasta minulle."
+    },
+    {
+      "id": "tr5",
+      "text": "Olen epävarma, onko tämä ystävä puolellani, kun en ole paikalla."
+    },
+    {
+      "id": "en1",
+      "text": "Kun olen viettänyt aikaa tämän ystävän kanssa, tunnen oloni väsyneeksi tai levottomaksi."
+    },
+    {
+      "id": "en2",
+      "text": "Toistan usein keskustelujamme ja mietin, sanoinko jotain väärin."
+    },
+    {
+      "id": "en3",
+      "text": "Melkein pelkään tapaamista, vaikka nautin siitä."
+    },
+    {
+      "id": "en4",
+      "text": "Heidän kanssaan ystävyys saa minut ahdistuneeksi tai ahdistuneeksi."
+    },
+    {
+      "id": "en5",
+      "text": "Tunnen itseni enemmän omaksi, kun olen saanut tauon heistä."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Kiinteä maaperä",
+      "tagline": "Vähän punaisia lippuja täällä – tämä ystävyys tuntuu enimmäkseen turvalliselta.",
+      "summary": "Tunnet olosi arvostetuksi, kuulluksi ja olosi kotoisaksi suurimman osan ajasta. Jokaisessa ystävyydessä on vaikeita päiviä, mutta perusasiat - luottamus, antaminen ja saaminen ja oma itsensä tunteminen - ovat paikoillaan.",
+      "strengths": [
+        "Voit olla rehellinen varautumatta huonoon reaktioon",
+        "Pyrkimys ja huolenpito menevät molempiin suuntiin",
+        "Tunnet olosi paremmaksi, ei huonommaksi, kun olet nähnyt heidät"
+      ],
+      "growth": [
+        "Matala pistemäärä nyt ei tarkoita, että ystävyys pyörii automaattiohjauksella",
+        "Pienet ärsytykset on helpompi herättää aikaisin kuin myöhään",
+        "Jos muutama vastaus erottui, pidä kyseistä aluetta silmällä"
+      ],
+      "work": "Jatka sen tekemistä, mikä toimii: sano pieni asia ennen kuin siitä tulee iso asia, jatka sisäänkirjautumista ja anna heille mahdollisuus epäillä, kun viikko menee sivuttain.",
+      "tips": [
+        "Kerro heille yksi asia, jota arvostat ystävyydestä tällä viikolla",
+        "Nosta yksi pieni ärsytys ajoissa sen sijaan, että annat sen kasvaa",
+        "Tarkista alue, jolla pisteytesi oli korkein",
+        "Tee tilaa ystävyydille myös tämän ulkopuolella"
+      ]
+    },
+    "mixed": {
+      "name": "Sekalaiset signaalit",
+      "tagline": "Hyviä osia on - ja muutama katsomisen arvoinen kuvio.",
+      "summary": "Tässä ystävyydessä on todellista lämpöä, mutta jotkut vastaukset viittaavat kuvioihin, jotka voivat väsyttää sinua, jos ne toistuvat jatkuvasti. Kuvion nimeäminen ajoissa on helpompaa kuin murtumiskohdan odottaminen.",
+      "strengths": [
+        "Ystävyydestä voi silti nähdä hyvää",
+        "Olet tarpeeksi rehellinen itsellesi huomataksesi kaavan",
+        "On tilaa nollata ehdot ennen kuin se käy raskaaksi"
+      ],
+      "growth": [
+        "Pienten asioiden liukuminen voi muuttaa ne kaunaksi",
+        "Voit syyttää itseäsi, kun toinen henkilö ylittää rajan",
+        "Yksipuolisista tavoista voi tulla oletusarvo, jos kukaan ei nimeä niitä"
+      ],
+      "work": "Valitse alue, jolla saat korkeimman pistemääräsi ja nimeä yksi pieni asia suoraan: mitä tapahtui, miltä se sai sinut tuntemaan ja mitä haluaisit sen sijaan. Huomaa kuinka he reagoivat.",
+      "tips": [
+        "Kirjoita muistiin kaksi viimeaikaista hetkeä, jotka vaivasivat sinua – vain faktoja",
+        "Pyydä yhtä konkreettista muutosta, älä luetteloa vanhoista epäkohdista",
+        "Katso, muuttuuko kuvio sen sanomisen jälkeen",
+        "Pidä yksi kanava tämän ystävyyden ulkopuolella"
+      ]
+    },
+    "redflags": {
+      "name": "Paljon punaisia lippuja",
+      "tagline": "Useat mallit satuttaa sinua – tämä ystävyys maksaa enemmän kuin antaa.",
+      "summary": "Vastauksissasi näkyy punaisia ​​lippukuvioita useammalla kuin yhdellä alueella. Saatat jo muokata itseäsi, tehdä suurimman osan työstä tai valmistautua reaktioon. Sitä on paljon kannettavana jossain, joka on tarkoitettu turvalliseksi paikaksi.",
+      "strengths": [
+        "Huomaat kuvion sen sijaan, että syytät itseäsi siitä",
+        "Voit silti välittää jostain ja tarvitset enemmän etäisyyttä",
+        "Tiedät miltä kunnioitus näyttää – et vain saa tarpeeksi siitä täällä"
+      ],
+      "growth": [
+        "Rauhan säilyttäminen hiljaa yleensä pahentaa tilannetta",
+        "Saatat keksiä tekosyitä käyttäytymiselle, jota et hyväksyisi ystävällesi",
+        "Kovempi yrittäminen harvoin korjaa kuvion, jota yrität korjata"
+      ],
+      "work": "Valitse yksi raja, jota pidät yllä kuukauden ajan – aihe, josta et keskustele, aika, jolloin et ole tavoitettavissa, tai vitsi, johon et jää. Kerro heille kerran rauhallisesti ja seuraa sitten.",
+      "tips": [
+        "Kirjoita raja yhteen lauseeseen ennen kuin sanot sen",
+        "Sano se kerran ja anna sen jälkeen toimiasi",
+        "Keskustele yhden luotettavan henkilön kanssa ystävyyden ulkopuolella",
+        "Suunnittele aikaa ihmisten kanssa, jotka saavat sinut tuntemaan olosi kevyemmäksi"
+      ]
+    },
+    "draining": {
+      "name": "Tyhjennyskuvio",
+      "tagline": "Tämä ystävyys vaatii vakavan veron – sinun ei tarvitse omaksua sitä jatkuvasti.",
+      "summary": "Vastauksissasi näkyy suuri määrä punaisia ​​lippuja. Saatat olla ahdistunut ennen tapaamista, väsynyt sen jälkeen ja epävarma asemastasi. Ystävyyden ei pitäisi jättää sinua ryhdistäytymään näin.",
+      "strengths": [
+        "Luotat omaan kokemukseesi",
+        "Etsit tietä eteenpäin sen sijaan, että vain kestäisit",
+        "Ansaitset tukea, eikä sinun tarvitse ratkaista tätä yksin"
+      ],
+      "growth": [
+        "Sen huomiotta jättämisestä voi tulla eristäytymistä muista ihmisistä",
+        "Vastakkainasettelu ei ole aina turvallista - etäisyys voi olla turvallisempi",
+        "Saatat tarvita tukea yhden tietokilpailun lisäksi tämän selvittämiseen"
+      ],
+      "work": "Astu kahdeksi viikoksi taaksepäin: lyhennä vastauksia, sano ei valinnaisille suunnitelmille ja huomaa miltä sinusta tuntuu. Kerro yhdelle luotettavalle ystävälle tai kysy neuvonantajalta, mitä huomaat. Jos tunnet olosi turvattomaksi, ota yhteyttä paikalliseen tukeen tai hätäpalveluihin.",
+      "tips": [
+        "Kokeile lyhyt tauko ennen kuin päätät mitään pysyvää",
+        "Pidä keskustelut heidän kanssaan matalalla panoksilla ja lyhyinä",
+        "Kerro jollekulle, johon luotat, mitä tapahtuu",
+        "Kirjoita muistiin, miltä haluat ystävyyden näyttävän ensi kuussa"
+      ]
+    }
+  }
+}

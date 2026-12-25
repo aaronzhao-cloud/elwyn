@@ -163,7 +163,9 @@
     "tryFreeText": "{n}개의 질문, 약 {min}분. 전체 보고서를 결정하기 전에 결과를 확인하십시오.",
     "otherTests": "기타 테스트:",
     "seeAll": "모든 테스트 보기",
-    "barsFreeItem": "각 영역의 점수 막대"
+    "barsFreeItem": "각 영역의 점수 막대",
+    "sampleHeading": "결과는 어떨지",
+    "sampleNote": "하나의 결과 샘플 — 귀하의 답변을 바탕으로 귀하의 결과와 전체 보고서가 작성됩니다."
   },
   "quiz": {
     "questionOf": "질문 {n}/{total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "상위 3개 경기",
     "sampleTitle": "전체 보고서 살펴보기",
     "sampleMore": "이 섹션의 나머지 부분(강점, 해결해야 할 격차, 90일 계획)은 전체 보고서에 있습니다.",
-    "sampleReportLink": "전체 샘플 보고서 보기 →"
+    "sampleReportLink": "전체 샘플 보고서 보기 →",
+    "copyPrompt": "프롬프트 복사",
+    "copied": "복사됨"
   },
   "server": {
     "blockStrengths": "당신의 강점",

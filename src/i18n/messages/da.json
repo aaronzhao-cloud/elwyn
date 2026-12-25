@@ -163,7 +163,9 @@
     "tryFreeText": "{n} spørgsmål, ca. {min} minutter. Se dit resultat, før du beslutter dig for den fulde rapport.",
     "otherTests": "Andre tests:",
     "seeAll": "Se alle tests",
-    "barsFreeItem": "Dine score barer for hvert område"
+    "barsFreeItem": "Dine score barer for hvert område",
+    "sampleHeading": "Sådan ser et resultat ud",
+    "sampleNote": "Prøve fra ét resultat - dit eget resultat og den fulde rapport er skrevet ud fra dine svar."
   },
   "quiz": {
     "questionOf": "Spørgsmål {n} af {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Dine top 3 kampe",
     "sampleTitle": "Et glimt fra din fulde rapport",
     "sampleMore": "Resten af dette afsnit - dine styrker, huller, der skal lukkes og 90-dages plan - er i den fulde rapport.",
-    "sampleReportLink": "Se en komplet eksempelrapport →"
+    "sampleReportLink": "Se en komplet eksempelrapport →",
+    "copyPrompt": "Kopiér prompt",
+    "copied": "Kopieret"
   },
   "server": {
     "blockStrengths": "Dine styrker",

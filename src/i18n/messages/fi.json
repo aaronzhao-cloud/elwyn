@@ -163,7 +163,9 @@
     "tryFreeText": "{n} kysymyksiä, noin {min} minuuttia. Katso tuloksesi ennen kuin päätät koko raportin.",
     "otherTests": "Muut testit:",
     "seeAll": "Katso kaikki testit",
-    "barsFreeItem": "Pistepalkkisi jokaiselle alueelle"
+    "barsFreeItem": "Pistepalkkisi jokaiselle alueelle",
+    "sampleHeading": "Miltä lopputulos näyttää",
+    "sampleNote": "Näyte yhdestä tuloksesta – oma tuloksesi ja täydellinen raportti kirjoitetaan vastauksistasi."
   },
   "quiz": {
     "questionOf": "Kysymys {n} / {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "3 parasta otteluasi",
     "sampleTitle": "Katsaus koko raportistasi",
     "sampleMore": "Loppuosa tästä osiosta – vahvuutesi, puutteet sulkemiseen ja 90 päivän suunnitelma – on kokonaisuudessaan raportissa.",
-    "sampleReportLink": "Katso täydellinen esimerkkiraportti →"
+    "sampleReportLink": "Katso täydellinen esimerkkiraportti →",
+    "copyPrompt": "Kopioi kehote",
+    "copied": "Kopioitu"
   },
   "server": {
     "blockStrengths": "Sinun vahvuutesi",

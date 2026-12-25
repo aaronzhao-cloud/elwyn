@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Giftig venskabsquiz",
+  "navTitle": "Giftigt venskab",
+  "tagline": "Find de røde flag - og se, hvad dette venskab koster dig",
+  "metaDescription": "Gratis 20 spørgsmåls giftige venskabsquiz. Tjek respekt, giv-og-tag, tillid og energi røde flag, og lås derefter din næste-trins-guide op for $5,90.",
+  "resultLabel": "Dit venskab rød-flag niveau",
+  "resultMeta": "Baseret på respekt, balance, tillid og hvordan du har det efter",
+  "barsTitle": "Dine fire røde flag-score",
+  "disclaimer": "Denne rapport er en selvreflekterende guide om venskabsmønstre, ikke en diagnose af en anden person eller terapi. Hvis et venskab føles utrygt eller misbrug, eller du føler dig bange, så tal med en, du stoler på, eller en kvalificeret professionel.",
+  "locked": [
+    "Hvad dit røde flag-niveau betyder - og hvad det ikke betyder",
+    "Hvilket område koster dig mest: respekt, balance, tillid eller energi",
+    "Hvordan man tester, om et mønster virkelig sker",
+    "Scripts til at sætte en grænse eller tage et skridt tilbage",
+    "Hvornår skal du tale med en, du stoler på, eller en professionel",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "Ikke ethvert hårdt venskab er giftigt - og ikke ethvert venskab, der føles godt, er sundt. Denne quiz med 20 spørgsmål ser på fire steder, hvor røde flag normalt vises: respekt, giv-og-tag, tillid og hvordan du har det efter at have tilbragt tid sammen.",
+    "Tænk på et tæt venskab, du har haft i tankerne, svar ærligt, og se dit røde flag-niveau frit. Lås op for den fulde guide for $5,90 for at se, hvilket mønster der koster dig mest, og hvad du skal sige eller gøre næste gang."
+  ],
+  "highlights": [
+    "Respekt — grænser, drillerier og hvordan du bliver behandlet, når du siger nej",
+    "Giv-og-tag - der rækker ud, lytter og gør en indsats",
+    "Tillid - ærlighed, bevare tillid og dukke op, når det betyder noget",
+    "Energi - hvordan du har det før, under og efter tid med denne ven"
+  ],
+  "faq": [
+    {
+      "q": "Betyder en høj score, at min ven er giftig?",
+      "a": "Nej - det betyder, at flere røde flag-mønstre dukkede op i dine svar. En dårlig uge eller en hård plet kan også se sådan ud. Brug resultatet til at bemærke mønstre, ikke til at mærke en person."
+    },
+    {
+      "q": "Er dette en test for én ven eller for en vennegruppe?",
+      "a": "Det er skrevet om ét nært venskab ad gangen. Hvis de røde flag kommer fra en hel gruppe, så tag det en gang om gruppen generelt og en gang om den person, der dræner dig mest."
+    },
+    {
+      "q": "Hvad hvis venskabet faktisk er voldeligt?",
+      "a": "Det kan denne quiz ikke fortælle dig. Hvis du føler dig bange, kontrolleret eller utryg, eller hvis nogen truer dig, så tal med en, du stoler på, eller en lokal supporttjeneste. I nødstilfælde skal du kontakte lokale beredskabstjenester."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: dit røde flag niveau og de fire områdescores. Betalt ($5,90, én gang): et nærmere kig på det område, der koster dig mest, en reality-tjekliste og scripts til en grænse eller et skridt tilbage."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respekt og grænser"
+    },
+    {
+      "key": "balance",
+      "name": "Giv-og-tag"
+    },
+    {
+      "key": "trust",
+      "name": "Tillid og ærlighed"
+    },
+    {
+      "key": "energy",
+      "name": "Hvordan du har det bagefter"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Jeg føler, jeg er nødt til at se, hvad jeg siger omkring denne ven."
+    },
+    {
+      "id": "rs2",
+      "text": "Denne ven laver jokes på min bekostning, selv når jeg beder dem om at stoppe."
+    },
+    {
+      "id": "rs3",
+      "text": "Mine grænser bliver ignoreret eller talt om."
+    },
+    {
+      "id": "rs4",
+      "text": "Jeg føler mig dømt for valg, der gør mig glad."
+    },
+    {
+      "id": "rs5",
+      "text": "Denne ven bliver irriteret, når jeg siger nej eller ikke kan mødes."
+    },
+    {
+      "id": "ba1",
+      "text": "Jeg er normalt den, der rækker ud først eller lægger planer."
+    },
+    {
+      "id": "ba2",
+      "text": "Jeg lytter mest, når vi taler."
+    },
+    {
+      "id": "ba3",
+      "text": "Når jeg har brug for støtte, er denne ven svær at nå."
+    },
+    {
+      "id": "ba4",
+      "text": "Venskabet føles som om det skal passe til deres tidsplan og humør."
+    },
+    {
+      "id": "ba5",
+      "text": "Jeg anstrenger mig mere, end jeg får tilbage."
+    },
+    {
+      "id": "tr1",
+      "text": "Jeg holder nogle nyheder væk fra denne ven, fordi jeg ikke stoler på, hvordan de vil reagere."
+    },
+    {
+      "id": "tr2",
+      "text": "Ting, jeg fortæller denne ven privat, er kommet tilbage til mig gennem andre."
+    },
+    {
+      "id": "tr3",
+      "text": "Denne ven annullerer planer i sidste øjeblik uden megen undskyldning."
+    },
+    {
+      "id": "tr4",
+      "text": "Jeg har fanget denne ven i at overdrive eller lyve for mig."
+    },
+    {
+      "id": "tr5",
+      "text": "Jeg føler mig usikker på, om denne ven er på min side, når jeg ikke er i nærheden."
+    },
+    {
+      "id": "en1",
+      "text": "Efter at have tilbragt tid med denne ven føler jeg mig udmattet eller utryg."
+    },
+    {
+      "id": "en2",
+      "text": "Jeg afspiller ofte vores samtaler og spekulerer på, om jeg sagde noget forkert."
+    },
+    {
+      "id": "en3",
+      "text": "Jeg frygter næsten at mødes, selv når jeg plejede at nyde det."
+    },
+    {
+      "id": "en4",
+      "text": "At være venner med dem gør mig ængstelig eller på kant."
+    },
+    {
+      "id": "en5",
+      "text": "Jeg føler mig mere som mig selv, når jeg har haft en pause fra dem."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Fast Grund",
+      "tagline": "Få røde flag her - dette venskab føles for det meste trygt.",
+      "summary": "Du føler dig respekteret, hørt og tryg det meste af tiden. Ethvert venskab har barske dage, men det grundlæggende - tillid, giv og tag og at føle dig som dig selv - er på plads.",
+      "strengths": [
+        "Du kan være ærlig uden at spænde ben for en dårlig reaktion",
+        "Indsats og omsorg går begge veje",
+        "Du har det bedre, ikke værre, efter at have set dem"
+      ],
+      "growth": [
+        "En lav score betyder nu ikke, at venskabet kører på autopilot",
+        "Små irritationer er lettere at rejse tidligt end sent",
+        "Hvis nogle få svar skilte sig ud, så hold øje med det område"
+      ],
+      "work": "Bliv ved med at gøre det, der virker: Sig den lille ting, før det bliver en stor ting, bliv ved med at tjekke ind, og giv dem fordelen af tvivlen, når en uge går sidelæns.",
+      "tips": [
+        "Fortæl dem én ting, du værdsætter ved venskabet i denne uge",
+        "Ret en lille irritation tidligt i stedet for at lade den bygge",
+        "Tjek det ene område, hvor din score var højest",
+        "Giv også plads til venskaber uden for denne"
+      ]
+    },
+    "mixed": {
+      "name": "Blandede signaler",
+      "tagline": "Der er gode dele - og et par mønstre, der er værd at se.",
+      "summary": "Dette venskab har rigtig varme i sig, men nogle svar peger på mønstre, der kan slide dig ned, hvis de bliver ved med at gentage sig. At navngive mønsteret tidligt er nemmere end at vente på et bristepunkt.",
+      "strengths": [
+        "Du kan stadig se det gode i venskabet",
+        "Du er ærlig nok over for dig selv til at bemærke et mønster",
+        "Der er plads til at nulstille vilkårene, før det bliver tungt"
+      ],
+      "growth": [
+        "At lade små ting glide kan gøre dem til vrede",
+        "Du kan bebrejde dig selv, når den anden person er den, der krydser en grænse",
+        "Ensidige vaner kan blive standard, hvis ingen navngiver dem"
+      ],
+      "work": "Vælg det område med din højeste score, og nævn én lille ting direkte: hvad der skete, hvordan det fik dig til at føle, og hvad du gerne vil have i stedet. Læg mærke til, hvordan de reagerer.",
+      "tips": [
+        "Skriv to seneste øjeblikke ned, der generede dig - kun fakta",
+        "Bed om en konkret ændring, ikke en liste over gamle klager",
+        "Se om mønsteret ændrer sig, efter du har sagt det",
+        "Hold en stikkontakt uden for dette venskab"
+      ]
+    },
+    "redflags": {
+      "name": "Masser af røde flag",
+      "tagline": "Flere mønstre sårer dig - dette venskab koster mere, end det giver.",
+      "summary": "Dine svar viser rødt flag mønstre i mere end ét område. Du er muligvis allerede ved at redigere dig selv, udfører det meste af arbejdet eller forbereder dig på en reaktion. Det er meget at bære i noget, der er beregnet til at være et sikkert sted.",
+      "strengths": [
+        "Du lægger mærke til mønsteret i stedet for at bebrejde dig selv for det",
+        "Du kan stadig bekymre dig om nogen og har brug for mere afstand",
+        "Du ved, hvordan respekt ser ud - du får bare ikke nok af det her"
+      ],
+      "growth": [
+        "At være stille for at bevare roen gør det normalt værre",
+        "Du kommer måske med undskyldninger for adfærd, du ikke ville acceptere for en ven",
+        "At prøve hårdere løser sjældent et mønster, kun du forsøger at rette"
+      ],
+      "work": "Vælg en grænse at holde i en måned - et emne, du ikke vil diskutere, et tidspunkt, du ikke vil være tilgængelig, eller en type vittighed, du ikke vil blive for. Fortæl dem en gang, roligt, og følg så igennem.",
+      "tips": [
+        "Skriv grænsen ned i én sætning, før du siger det",
+        "Sig det én gang, og lad derefter dine handlinger bære det",
+        "Tal med en betroet person uden for venskabet",
+        "Planlæg tid med mennesker, der får dig til at føle dig lettere"
+      ]
+    },
+    "draining": {
+      "name": "Dræningsmønster",
+      "tagline": "Dette venskab tager en alvorlig vejafgift - du behøver ikke at blive ved med at absorbere det.",
+      "summary": "Dine svar viser et højt antal røde flag. Du kan føle dig angst før mødet, drænet efter og usikker på, hvor du står. Et venskab bør ikke efterlade dig på denne måde.",
+      "strengths": [
+        "Du stoler på din egen erfaring",
+        "Du leder efter en vej frem i stedet for bare at holde ud",
+        "Du fortjener støtte, og du behøver ikke at ordne det alene"
+      ],
+      "growth": [
+        "At ignorere det kan blive isolation fra andre mennesker",
+        "Konfrontation er ikke altid sikker - afstand kan være sikrere",
+        "Du har muligvis brug for støtte ud over en quiz for at løse dette"
+      ],
+      "work": "Træd tilbage i to uger: forkort svar, sig nej til valgfrie planer, og læg mærke til, hvordan du har det. Fortæl en betroet ven eller spørg en rådgiver, hvad du lægger mærke til. Hvis du nogensinde føler dig utryg, skal du kontakte den lokale support eller nødtjenester.",
+      "tips": [
+        "Prøv en kort pause, før du beslutter dig for noget permanent",
+        "Hold samtaler med dem lave og korte",
+        "Fortæl en, du stoler på, hvad der sker",
+        "Skriv ned, hvordan du vil have venskabet til at se ud i næste måned"
+      ]
+    }
+  }
+}

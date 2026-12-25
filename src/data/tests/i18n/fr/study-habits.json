@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Quiz sur les habitudes d'étude",
+  "navTitle": "Habitudes d'étude",
+  "tagline": "Découvrez comment vous étudiez réellement – et la seule habitude à corriger en premier",
+  "metaDescription": "Quiz gratuit de 24 questions sur les habitudes d'étude pour les étudiants. Trouvez votre style d'étude - Planificateur, Sprinter, Deep Diver ou Active Recaller - puis débloquez votre plan de réparation pour 6,90 $.",
+  "resultLabel": "Votre style d'étude",
+  "resultMeta": "L'un des quatre styles d'étude",
+  "barsTitle": "Vos quatre habitudes d'étude",
+  "disclaimer": "Ce rapport est un guide d’autoréflexion sur les habitudes d’étude, et non une évaluation de l’intelligence ou des capacités. Il ne s’agit pas de conseils académiques ou psychologiques : utilisez-les comme point de départ et adaptez-les à votre cours.",
+  "locked": [
+    "Votre style d'étude principal et ce qu'il dit sur la façon dont vous apprenez le mieux",
+    "L'habitude qui vous aide le plus - et celle qui vous coûte discrètement des marques",
+    "Un plan de réparation réaliste pour votre prochaine semaine d'étude",
+    "Comment intégrer les habitudes manquantes sans reconstruire toute votre routine",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "La plupart des étudiants n’ont pas de problème d’étude, ils ont un problème d’habitude. Ce quiz sur les habitudes d'étude de 24 questions examine quatre habitudes qui comptent plus que le talent : planifier à l'avance, respecter les délais, approfondir jusqu'à ce que vous compreniez et vous tester au lieu de relire.",
+    "Il est écrit pour les lycéens et collégiens (et les parents aidant un élève). Consultez gratuitement votre style d’étude principal ; débloquez le guide complet pour 6,90 $ avec l'habitude de le réparer en premier et un plan simple pour votre prochaine semaine d'étude."
+  ],
+  "highlights": [
+    "Le planificateur — planifie le travail, commence tôt et garde la semaine en vue",
+    "Le sprinter de dernière minute – concentré sous pression, lent à démarrer sans date limite",
+    "Le Deep Diver – doit comprendre le pourquoi avant de mémoriser",
+    "Le rappel actif - apprend en testant, en pratiquant et en expliquant"
+  ],
+  "faq": [
+    {
+      "q": "Est-ce la même chose qu’un test de style d’apprentissage ?",
+      "a": "Non. Un test de style d’apprentissage vous demande comment vous préférez assimiler les informations (visuel, écoute, lecture, pratique). Ce quiz examine ce que vous faites réellement lorsque vous étudiez – planifier, commencer, comprendre et pratiquer – ce qui est plus facile à changer."
+    },
+    {
+      "q": "Est-ce destiné aux lycéens ou aux étudiants ?",
+      "a": "Les deux. Les questions sont rédigées dans un langage simple et s'adressent aux étudiants du secondaire et du collégial ainsi qu'aux adultes qui reprennent leurs études. Les parents peuvent également le profiter pour comprendre comment fonctionne leur élève."
+    },
+    {
+      "q": "Quelle est la précision d’un quiz gratuit sur les habitudes d’étude ?",
+      "a": "Il s'agit d'un outil de réflexion et non d'une prédiction de notes. Il montre sur quelles habitudes vous comptez le plus. Utilisez le résultat pour choisir un petit changement à essayer cette semaine, puis voyez si cela aide."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre style d'étude principal et les quatre barres de score d'habitude. Payant (6,90 $, une fois) : le guide complet avec votre habitude la plus forte, l'habitude qui vous coûte le plus cher, des correctifs pour votre style et un plan d'une semaine."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Le planificateur"
+    },
+    {
+      "key": "sprint",
+      "name": "Le sprinter de dernière minute"
+    },
+    {
+      "key": "dive",
+      "name": "Le plongeur profond"
+    },
+    {
+      "key": "recall",
+      "name": "Le rappel actif"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "J'écris ce que je dois étudier avant de commencer."
+    },
+    {
+      "id": "p2",
+      "text": "Je divise les sujets plus importants en tâches plus petites avec des dates."
+    },
+    {
+      "id": "p3",
+      "text": "Je sais généralement quoi faire ensuite lors d’une session d’étude."
+    },
+    {
+      "id": "p4",
+      "text": "Je garde un emploi du temps simple ou une liste de choses à faire pour les devoirs."
+    },
+    {
+      "id": "p5",
+      "text": "Je commence les missions suffisamment tôt pour éviter une précipitation de dernière minute."
+    },
+    {
+      "id": "p6",
+      "text": "Je vérifie mon plan et l'ajuste lorsque quelque chose prend plus de temps que prévu."
+    },
+    {
+      "id": "s1",
+      "text": "Je fais de mon mieux lorsqu’une date limite est proche."
+    },
+    {
+      "id": "s2",
+      "text": "Je commence souvent les devoirs un jour ou deux avant la date prévue."
+    },
+    {
+      "id": "s3",
+      "text": "Un peu de pression du temps m'aide à me concentrer."
+    },
+    {
+      "id": "s4",
+      "text": "Je reporte les tâches ennuyeuses jusqu'à ce qu'elles deviennent urgentes."
+    },
+    {
+      "id": "s5",
+      "text": "Je peux écrire ou réviser beaucoup de choses en une seule fois."
+    },
+    {
+      "id": "s6",
+      "text": "Sans date limite, j’ai du mal à me lancer."
+    },
+    {
+      "id": "d1",
+      "text": "Je veux comprendre pourquoi quelque chose fonctionne avant de le mémoriser."
+    },
+    {
+      "id": "d2",
+      "text": "Je lis du matériel supplémentaire lorsqu'un sujet m'intéresse."
+    },
+    {
+      "id": "d3",
+      "text": "Je continue de poser des questions jusqu'à ce que l'idée ait un sens."
+    },
+    {
+      "id": "d4",
+      "text": "Je préfère une longue séance ciblée à plusieurs courtes."
+    },
+    {
+      "id": "d5",
+      "text": "Je connecte de nouveaux sujets à des choses que je connais déjà."
+    },
+    {
+      "id": "d6",
+      "text": "J'obtiens plus de compréhension d'un concept que de mémorisation d'étapes."
+    },
+    {
+      "id": "r1",
+      "text": "Je me teste au lieu de simplement relire mes notes."
+    },
+    {
+      "id": "r2",
+      "text": "J'utilise des questions pratiques ou des flashcards pour vérifier ce que je sais."
+    },
+    {
+      "id": "r3",
+      "text": "J'essaie d'expliquer un sujet à voix haute avec mes propres mots."
+    },
+    {
+      "id": "r4",
+      "text": "Je travaille sur des exemples avant de regarder la réponse."
+    },
+    {
+      "id": "r5",
+      "text": "Je reviens aux questions sur lesquelles je me suis trompé et je les réessaye."
+    },
+    {
+      "id": "r6",
+      "text": "Je mélange différents sujets en une seule séance d'entraînement pour voir ce qui colle."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Le planificateur",
+      "tagline": "Vous vous sentez plus calme lorsque le travail est planifié.",
+      "summary": "Vous aimez savoir ce que vous faites, quand et combien de temps cela devrait prendre. Un plan clair vous aide à démarrer sans tourner autour de la tâche pendant une heure.",
+      "strengths": [
+        "Transforme des délais vagues en prochaines étapes concrètes",
+        "Garde une trace de plusieurs sujets sans laisser tomber les balles",
+        "Commence suffisamment tôt pour éviter la plupart des paniques de dernière minute",
+        "Repères où un plan dérape avant qu’il ne se transforme en crise"
+      ],
+      "growth": [
+        "Une journée compliquée peut se transformer en planification au lieu d'étudier",
+        "Les plans rigides se brisent facilement lorsque quelque chose change",
+        "Vous pouvez passer plus de temps à organiser qu'à apprendre",
+        "Planifier, ce n'est pas s'entraîner : vérifiez ce dont vous vous souvenez réellement"
+      ],
+      "work": "Gardez le plan léger : une courte liste pour aujourd’hui et une pour la semaine. Fermez-le ensuite et démarrez un bloc de 25 minutes. Passez en revue ce dont vous vous souvenez, pas seulement ce que vous avez couvert.",
+      "tips": [
+        "Planifiez demain dans cinq minutes ce soir",
+        "Définir une tâche à terminer par session d'étude",
+        "Utilisez une minuterie pour planifier afin que cela ne devienne pas de la procrastination",
+        "Faites le premier pas suffisamment petit pour commencer en deux minutes"
+      ]
+    },
+    "sprint": {
+      "name": "Le sprinter de dernière minute",
+      "tagline": "Les délais vous réveillent – le reste du temps est la partie la plus difficile.",
+      "summary": "Sous pression, vous pouvez faire plus en une soirée que beaucoup de gens en une semaine. Le hic, c’est que les semaines tranquilles s’écoulent et que la précipitation vous coûte sommeil, calme et endurance.",
+      "strengths": [
+        "Rapide et concentré lorsque le temps presse",
+        "Bon pour réduire une tâche à ce qui compte",
+        "Peut produire beaucoup en une seule rafale",
+        "Reste calme dans une crise - jusqu'à ce que vous ne l'êtes plus"
+      ],
+      "growth": [
+        "Le bachotage s'estompe rapidement et vous laisse fatigué",
+        "Les grands projets sont coincés dans les derniers jours",
+        "Vous pouvez éviter de commencer parce que tout semble trop gros",
+        "Difficile de distinguer votre meilleur travail de votre travail précipité"
+      ],
+      "work": "Utilisez votre cerveau de sprint pour une courte première ébauche, puis revenez plus tard pour l'améliorer. Ajoutez un petit délai artificiel la veille du vrai.",
+      "tips": [
+        "Donnez à un brouillon une date d'échéance deux jours plus tôt",
+        "Réglez une minuterie de démarrage de 15 minutes : l'objectif est de commencer, pas de terminer.",
+        "Divisez la mission en trois petites étapes",
+        "Après un sprint, passez 10 minutes à écrire de mémoire ce que vous avez appris"
+      ]
+    },
+    "dive": {
+      "name": "Le plongeur profond",
+      "tagline": "Vous avez besoin du pourquoi avant que les faits ne s’enracinent.",
+      "summary": "Une fois qu'un sujet vous accroche, vous le lisez, posez des questions et continuez jusqu'à ce qu'il clique. Cette curiosité est un réel avantage, à condition de pouvoir prendre l'air avant l'examen.",
+      "strengths": [
+        "Comprend les idées au lieu de se fier à la mémorisation",
+        "Pose de bonnes questions",
+        "Se souvient des choses qui se connectent à la situation dans son ensemble",
+        "Peut expliquer un sujet avec des mots simples"
+      ],
+      "growth": [
+        "Vous pouvez vous plonger dans un sujet et manquer de temps pour le reste",
+        "Le perfectionnisme peut vous bloquer avant l'examen",
+        "La recherche semble productive même lorsque rien n’est rappelé",
+        "Difficile de s’arrêter quand quelque chose est intéressant – et difficile de commencer quand ce n’est pas le cas"
+      ],
+      "work": "Donnez à chaque plongée approfondie un chronomètre et une ligne d'arrêt : lorsque le chronomètre sonne, rédigez un bref résumé de mémoire, puis passez au sujet suivant.",
+      "tips": [
+        "Fixez une limite de 30 minutes par sujet avant de changer",
+        "Terminez chaque analyse approfondie avec cinq questions de rappel rapides",
+        "Gardez une page de stationnement pour les tangentes",
+        "Parcourez d'abord le guide d'examen, puis plongez dans ce qui n'est pas clair"
+      ]
+    },
+    "recall": {
+      "name": "Le rappel actif",
+      "tagline": "Vous apprenez en vous testant, pas en relisant.",
+      "summary": "Vous préférez les questions pratiques, les exemples et expliquer les choses avec vos propres mots. C’est l’un des moyens les plus efficaces d’étudier, à condition de vérifier d’abord que vous comprenez les bases.",
+      "strengths": [
+        "Vérifie ce que vous savez au lieu de supposer",
+        "Apprend rapidement de ses erreurs",
+        "Bon pour repérer les lacunes avant l'examen",
+        "Actif dans la pratique et les discussions"
+      ],
+      "growth": [
+        "Pratiquer avant de comprendre peut vous apprendre la mauvaise méthode",
+        "Vous pouvez sauter du matériel de base et manquer une lacune",
+        "Cela peut sembler plus lent que la lecture – c’est le but",
+        "Vous avez toujours besoin d'un aperçu rapide avant de commencer les tests"
+      ],
+      "work": "Parcourez le sujet une fois pour avoir une vue d'ensemble, puis passez aux questions. Gardez une courte liste de vos erreurs et réessayez-les le lendemain.",
+      "tips": [
+        "Fermez le livre et écrivez ce dont vous vous souvenez de mémoire",
+        "Faites une question précédente avant de lire le chapitre",
+        "Expliquez un sujet à un ami ou à une chaise vide",
+        "Revisitez les questions manquées après une journée, puis après une semaine"
+      ]
+    }
+  }
+}

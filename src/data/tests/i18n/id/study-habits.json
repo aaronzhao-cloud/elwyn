@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kuis Kebiasaan Belajar",
+  "navTitle": "Kebiasaan Belajar",
+  "tagline": "Lihat bagaimana Anda sebenarnya belajar — dan satu kebiasaan yang harus diperbaiki terlebih dahulu",
+  "metaDescription": "Kuis kebiasaan belajar 24 pertanyaan gratis untuk siswa. Temukan gaya belajar Anda — Planner, Sprinter, Deep Diver, atau Active Recaller — lalu buka paket perbaikan Anda seharga $6,90.",
+  "resultLabel": "Gaya belajar Anda",
+  "resultMeta": "Salah satu dari empat gaya belajar",
+  "barsTitle": "Empat kebiasaan belajar Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri tentang kebiasaan belajar, bukan penilaian terhadap kecerdasan atau kemampuan. Ini bukan nasihat akademis atau psikologis — gunakanlah ini sebagai titik awal dan sesuaikan dengan program studi Anda.",
+  "locked": [
+    "Gaya belajar utama Anda dan apa yang dikatakannya tentang cara terbaik Anda belajar",
+    "Kebiasaan yang paling membantu Anda - dan kebiasaan yang secara diam-diam merugikan Anda",
+    "Rencana perbaikan yang realistis untuk minggu belajar Anda berikutnya",
+    "Bagaimana menggabungkan kebiasaan-kebiasaan yang hilang tanpa membangun kembali seluruh rutinitas Anda",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Kebanyakan siswa tidak mempunyai masalah belajar - mereka mempunyai masalah kebiasaan. Kuis kebiasaan belajar yang berisi 24 pertanyaan ini membahas empat kebiasaan yang lebih penting daripada bakat: perencanaan ke depan, bekerja dengan tenggat waktu, mendalami sampai Anda memahaminya, dan menguji diri sendiri alih-alih membaca ulang.",
+    "Ini ditulis untuk siswa sekolah menengah dan perguruan tinggi (dan orang tua yang membantu siswa). Lihat gaya belajar utama Anda gratis; buka panduan lengkap seharga $6,90 dengan kebiasaan memperbaiki terlebih dahulu dan rencana sederhana untuk minggu belajar Anda berikutnya."
+  ],
+  "highlights": [
+    "Perencana — merencanakan pekerjaan, memulai lebih awal, dan mengawasi minggu ini",
+    "Sprinter Menit Terakhir - fokus di bawah tekanan, lambat untuk memulai tanpa tenggat waktu",
+    "The Deep Diver - perlu memahami alasannya sebelum menghafal",
+    "The Active Recaller - belajar dengan menguji, berlatih, dan menjelaskan"
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini sama dengan tes gaya belajar?",
+      "a": "Tidak. Tes gaya belajar menanyakan bagaimana Anda memilih untuk menerima informasi (visual, mendengarkan, membaca, praktik langsung). Kuis ini melihat apa yang sebenarnya Anda lakukan saat belajar — merencanakan, memulai, memahami, dan mempraktikkan — yang lebih mudah diubah."
+    },
+    {
+      "q": "Apakah untuk pelajar SMA atau mahasiswa?",
+      "a": "Keduanya. Pertanyaan-pertanyaan tersebut ditulis dalam bahasa sederhana untuk siswa sekolah menengah dan perguruan tinggi, dan orang dewasa yang akan kembali belajar. Orang tua juga dapat menggunakannya untuk memahami cara kerja siswanya."
+    },
+    {
+      "q": "Seberapa akurat kuis kebiasaan belajar gratis?",
+      "a": "Ini adalah alat refleksi, bukan prediksi nilai. Ini menunjukkan kebiasaan mana yang paling Anda andalkan. Gunakan hasilnya untuk memilih satu perubahan kecil untuk dicoba minggu ini, lalu perhatikan apakah itu membantu."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: gaya belajar utama Anda dan empat bilah skor kebiasaan. Dibayar ($6,90, satu kali): panduan lengkap dengan kebiasaan terkuat Anda, kebiasaan yang paling merugikan Anda, perbaikan untuk gaya Anda, dan paket satu minggu."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Perencana"
+    },
+    {
+      "key": "sprint",
+      "name": "Sprinter Menit Terakhir"
+    },
+    {
+      "key": "dive",
+      "name": "Penyelam Dalam"
+    },
+    {
+      "key": "recall",
+      "name": "Penari Aktif"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Saya menuliskan apa yang perlu saya pelajari sebelum saya mulai."
+    },
+    {
+      "id": "p2",
+      "text": "Saya memecah topik yang lebih besar menjadi tugas-tugas yang lebih kecil dengan tanggal."
+    },
+    {
+      "id": "p3",
+      "text": "Saya biasanya tahu apa yang harus dilakukan selanjutnya dalam sesi belajar."
+    },
+    {
+      "id": "p4",
+      "text": "Saya membuat jadwal sederhana atau daftar tugas untuk tugas sekolah."
+    },
+    {
+      "id": "p5",
+      "text": "Saya memulai tugas cukup awal untuk menghindari kesibukan di menit-menit terakhir."
+    },
+    {
+      "id": "p6",
+      "text": "Saya memeriksa rencana saya dan menyesuaikannya ketika ada sesuatu yang memakan waktu lebih lama dari yang diharapkan."
+    },
+    {
+      "id": "s1",
+      "text": "Saya melakukan pekerjaan terbaik saya ketika tenggat waktu sudah dekat."
+    },
+    {
+      "id": "s2",
+      "text": "Saya sering memulai tugas satu atau dua hari sebelum waktunya."
+    },
+    {
+      "id": "s3",
+      "text": "Sedikit tekanan waktu membantu saya fokus."
+    },
+    {
+      "id": "s4",
+      "text": "Saya menunda tugas-tugas yang membosankan hingga menjadi mendesak."
+    },
+    {
+      "id": "s5",
+      "text": "Saya bisa menulis atau merevisi banyak hal dalam satu waktu singkat."
+    },
+    {
+      "id": "s6",
+      "text": "Tanpa tenggat waktu, saya merasa sulit untuk memulai."
+    },
+    {
+      "id": "d1",
+      "text": "Saya ingin memahami mengapa sesuatu berhasil sebelum menghafalnya."
+    },
+    {
+      "id": "d2",
+      "text": "Saya membaca materi tambahan ketika suatu topik menarik minat saya."
+    },
+    {
+      "id": "d3",
+      "text": "Saya terus mengajukan pertanyaan sampai seluruh gagasannya masuk akal."
+    },
+    {
+      "id": "d4",
+      "text": "Saya lebih memilih satu sesi yang panjang dan terfokus daripada beberapa sesi yang pendek."
+    },
+    {
+      "id": "d5",
+      "text": "Saya menghubungkan topik-topik baru dengan hal-hal yang sudah saya ketahui."
+    },
+    {
+      "id": "d6",
+      "text": "Saya mendapatkan lebih banyak pemahaman konsep daripada menghafal langkah-langkah."
+    },
+    {
+      "id": "r1",
+      "text": "Saya menguji diri saya sendiri daripada hanya membaca ulang catatan saya."
+    },
+    {
+      "id": "r2",
+      "text": "Saya menggunakan soal latihan atau kartu flash untuk memeriksa apa yang saya ketahui."
+    },
+    {
+      "id": "r3",
+      "text": "Saya mencoba menjelaskan suatu topik dengan kata-kata saya sendiri."
+    },
+    {
+      "id": "r4",
+      "text": "Saya mengerjakan contoh sebelum melihat jawabannya."
+    },
+    {
+      "id": "r5",
+      "text": "Saya kembali ke pertanyaan saya salah dan mencobanya lagi."
+    },
+    {
+      "id": "r6",
+      "text": "Saya menggabungkan berbagai topik dalam satu sesi latihan untuk melihat mana yang berhasil."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Perencana",
+      "tagline": "Anda merasa lebih tenang ketika pekerjaan sudah dipetakan.",
+      "summary": "Anda ingin tahu apa yang Anda lakukan, kapan, dan berapa lama waktu yang dibutuhkan. Rencana yang jelas membantu Anda memulai tanpa melewatkan tugas selama satu jam.",
+      "strengths": [
+        "Mengubah tenggat waktu yang tidak jelas menjadi langkah nyata selanjutnya",
+        "Melacak beberapa subjek tanpa menjatuhkan bola",
+        "Dimulai cukup awal untuk menghindari sebagian besar kepanikan di menit-menit terakhir",
+        "Titik-titik ketika sebuah rencana gagal sebelum menjadi krisis"
+      ],
+      "growth": [
+        "Hari yang berantakan bisa berubah menjadi perencanaan, bukannya belajar",
+        "Rencana yang kaku mudah rusak ketika ada perubahan",
+        "Anda mungkin menghabiskan lebih banyak waktu untuk berorganisasi daripada belajar",
+        "Perencanaan bukanlah praktik: periksa apa yang sebenarnya Anda ingat"
+      ],
+      "work": "Jaga agar rencana tetap ringan: satu daftar pendek untuk hari ini dan satu lagi untuk minggu ini. Kemudian tutup dan mulai blok 25 menit. Tinjau kembali apa yang Anda ingat, bukan hanya apa yang Anda liput.",
+      "tips": [
+        "Rencanakan besok dalam lima menit malam ini",
+        "Tetapkan satu tugas yang harus diselesaikan per sesi belajar",
+        "Gunakan pengatur waktu untuk perencanaan agar tidak menjadi penundaan",
+        "Buatlah langkah pertama cukup kecil untuk dimulai dalam dua menit"
+      ]
+    },
+    "sprint": {
+      "name": "Sprinter Menit Terakhir",
+      "tagline": "Tenggat waktu membangunkan Anda — sisa waktu adalah bagian yang sulit.",
+      "summary": "Di bawah tekanan, Anda bisa menyelesaikan lebih banyak pekerjaan dalam satu malam dibandingkan yang dilakukan banyak orang dalam seminggu. Masalahnya adalah minggu-minggu yang tenang akan berlalu, dan kesibukan membuat Anda kehilangan tidur, ketenangan, dan daya tahan.",
+      "strengths": [
+        "Cepat dan fokus ketika waktunya singkat",
+        "Pandai dalam memotong tugas menjadi hal yang penting",
+        "Dapat menghasilkan banyak dalam satu ledakan",
+        "Tetap tenang dalam keadaan darurat - sampai Anda tidak mengalami krisis"
+      ],
+      "growth": [
+        "Menjejalkan memudar dengan cepat dan membuat Anda lelah",
+        "Proyek-proyek besar terjepit di hari-hari terakhir",
+        "Anda mungkin menghindari memulai karena semuanya terasa terlalu besar",
+        "Sulit untuk membedakan karya terbaik Anda dari pekerjaan terburu-buru Anda"
+      ],
+      "work": "Gunakan otak sprint Anda untuk membuat draf singkat pertama, lalu kembali lagi nanti untuk memperbaikinya. Tambahkan satu tenggat waktu buatan kecil pada malam sebelum tenggat waktu sebenarnya.",
+      "tips": [
+        "Berikan draf tanggal jatuh tempo dua hari lebih awal",
+        "Tetapkan pengatur waktu mulai 15 menit — tujuannya adalah untuk memulai, bukan menyelesaikan",
+        "Bagi tugas menjadi tiga pencapaian kecil",
+        "Setelah sprint, luangkan waktu 10 menit untuk menulis apa yang Anda pelajari dari ingatan"
+      ]
+    },
+    "dive": {
+      "name": "Penyelam Dalam",
+      "tagline": "Anda memerlukan alasannya sebelum faktanya terungkap.",
+      "summary": "Setelah suatu topik menarik perhatian Anda, Anda membacanya, mengajukan pertanyaan, dan terus melanjutkan hingga cocok. Rasa ingin tahu itu adalah keuntungan nyata, selama Anda bisa mengudara sebelum ujian.",
+      "strengths": [
+        "Memahami ide alih-alih mengandalkan hafalan",
+        "Mengajukan pertanyaan yang bagus",
+        "Mengingat hal-hal yang berhubungan dengan gambaran yang lebih besar",
+        "Dapat menjelaskan suatu topik dengan kata-kata yang sederhana"
+      ],
+      "growth": [
+        "Anda mungkin mendalami satu topik dan kehabisan waktu untuk topik lainnya",
+        "Perfeksionisme dapat menghambat Anda sebelum ujian",
+        "Penelitian terasa produktif meski tidak ada yang diingat",
+        "Sulit untuk berhenti ketika ada sesuatu yang menarik - dan sulit untuk memulai jika tidak menarik"
+      ],
+      "work": "Berikan setiap penyelaman mendalam sebuah pengatur waktu dan garis penghentian: ketika pengatur waktu berbunyi, tulis ringkasan singkat dari ingatan, lalu lanjutkan ke topik berikutnya.",
+      "tips": [
+        "Tetapkan batas 30 menit per topik sebelum beralih",
+        "Akhiri setiap penyelaman mendalam dengan lima pertanyaan pengingatan singkat",
+        "Simpan satu halaman tempat parkir untuk garis singgung",
+        "Bacalah panduan ujian terlebih dahulu, lalu selami apa yang masih belum jelas"
+      ]
+    },
+    "recall": {
+      "name": "Penari Aktif",
+      "tagline": "Anda belajar dengan menguji diri sendiri, bukan dengan membaca lagi.",
+      "summary": "Anda lebih suka soal latihan, contoh, dan menjelaskan sesuatu dengan kata-kata Anda sendiri. Itu adalah salah satu cara belajar yang paling efektif, asalkan Anda memahami dasar-dasarnya terlebih dahulu.",
+      "strengths": [
+        "Periksa apa yang Anda ketahui alih-alih berasumsi",
+        "Belajar dari kesalahan dengan cepat",
+        "Pandai menemukan kesenjangan sebelum ujian",
+        "Aktif dalam praktik dan diskusi"
+      ],
+      "growth": [
+        "Berlatih sebelum memahami dapat mengajarkan Anda metode yang salah",
+        "Anda mungkin melewatkan materi dasar dan melewatkan satu celah",
+        "Ini bisa terasa lebih lambat daripada membaca — itulah intinya",
+        "Anda masih memerlukan gambaran singkat sebelum memulai pengujian"
+      ],
+      "work": "Telusuri topiknya satu kali untuk mendapatkan gambaran besarnya, lalu ajukan pertanyaan. Buatlah daftar singkat kesalahan Anda dan coba lagi pada hari berikutnya.",
+      "tips": [
+        "Tutup buku dan tulis apa yang Anda ingat dari ingatan",
+        "Kerjakan satu pertanyaan terakhir sebelum membaca bab ini",
+        "Jelaskan suatu topik kepada teman atau kursi kosong",
+        "Tinjau kembali pertanyaan yang terlewat setelah satu hari, lalu setelah satu minggu"
+      ]
+    }
+  }
+}

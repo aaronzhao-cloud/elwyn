@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Kvíz studijních návyků",
+  "navTitle": "Studijní návyky",
+  "tagline": "Podívejte se, jak se vlastně učíte – a ten jeden zvyk, který je třeba nejprve opravit",
+  "metaDescription": "Zdarma 24-otázkový kvíz studijních návyků pro studenty. Najděte si svůj studijní styl – Planner, Sprinter, Deep Diver nebo Active Recaller – a pak odemkněte svůj plán oprav za 6,90 $.",
+  "resultLabel": "Váš styl studia",
+  "resultMeta": "Jeden ze čtyř studijních stylů",
+  "barsTitle": "Vaše čtyři studijní návyky",
+  "disclaimer": "Tato zpráva je průvodcem pro sebereflexi studijních návyků, nikoli hodnocením inteligence nebo schopností. Nejedná se o akademickou ani psychologickou radu – použijte ji jako výchozí bod a přizpůsobte ji svému kurzu.",
+  "locked": [
+    "Váš hlavní studijní styl a co vypovídá o tom, jak se nejlépe učíte",
+    "Zvyk, který vám nejvíce pomáhá – a ten, který vás tiše stojí známky",
+    "Realistický plán oprav na příští týden studia",
+    "Jak zamíchat chybějící návyky, aniž byste přebudovali celou svou rutinu",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Většina studentů nemá problém se studiem – mají problém se zvyky. Tento kvíz o 24 otázkách studijních návyků se zaměřuje na čtyři návyky, na kterých záleží víc než na talentu: plánování dopředu, práce s termíny, jít do hloubky, dokud nepochopíte, a místo opakovaného čtení se otestovat.",
+    "Je napsán pro studenty středních a vysokých škol (a rodiče pomáhající studentovi). Podívejte se na svůj hlavní studijní styl zdarma; odemkněte kompletního průvodce za 6,90 $ se zvykem nejprve opravit a jednoduchým plánem na další studijní týden."
+  ],
+  "highlights": [
+    "Plánovač — naplánuje práci, začne brzy a bude mít přehled o týdnu",
+    "Last-Minute Sprinter — soustředěný pod tlakem, pomalý start bez termínu",
+    "Deep Diver — musí porozumět proč, než si to zapamatuje",
+    "Active Recaller — učí se testováním, procvičováním a vysvětlováním"
+  ],
+  "faq": [
+    {
+      "q": "Je to stejné jako test učebního stylu?",
+      "a": "Ne. Test učebního stylu se ptá, jak dáváte přednost přijímání informací (vizuálně, nasloucháním, čtením, praktickým způsobem). Tento kvíz se zabývá tím, co vlastně děláte, když studujete – plánování, začátky, porozumění a procvičování – což je snazší změnit."
+    },
+    {
+      "q": "Je to pro středoškoláky nebo vysokoškoláky?",
+      "a": "Obě. Otázky jsou psány srozumitelným jazykem pro studenty středních a vysokých škol a dospělé, kteří se vracejí ke studiu. Rodiče si jej mohou také vzít, aby pochopili, jak jejich žák pracuje."
+    },
+    {
+      "q": "Jak přesný je bezplatný kvíz studijních návyků?",
+      "a": "Je to nástroj reflexe, nikoli predikce známek. Ukazuje, na jaké návyky se nejvíce spoléháte. Použijte výsledek k výběru jedné malé změny, kterou tento týden vyzkoušejte, a pak si všimněte, zda to pomůže."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: váš hlavní styl studia a čtyři ukazatele skóre návyků. Placené (6,90 $, jednorázově): kompletní průvodce s vaším nejsilnějším návykem, který vás stojí nejvíce, opravy pro váš styl a týdenní plán."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Plánovač"
+    },
+    {
+      "key": "sprint",
+      "name": "Sprinter na poslední chvíli"
+    },
+    {
+      "key": "dive",
+      "name": "Deep Diver"
+    },
+    {
+      "key": "recall",
+      "name": "Aktivní vyvolávač"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Napíšu si, co potřebuji nastudovat, než začnu."
+    },
+    {
+      "id": "p2",
+      "text": "Větší témata rozděluji na menší úkoly s termíny."
+    },
+    {
+      "id": "p3",
+      "text": "Obvykle vím, co dělat dál na studijním sezení."
+    },
+    {
+      "id": "p4",
+      "text": "Vedu si jednoduchý rozvrh nebo seznam úkolů do školy."
+    },
+    {
+      "id": "p5",
+      "text": "S úkoly začínám dostatečně brzy, abych se vyhnul spěchu na poslední chvíli."
+    },
+    {
+      "id": "p6",
+      "text": "Kontroluji svůj plán a upravuji ho, když něco trvá déle, než jsem čekal."
+    },
+    {
+      "id": "s1",
+      "text": "Dělám svou nejlepší práci, když se blíží termín."
+    },
+    {
+      "id": "s2",
+      "text": "Často začínám úkoly den nebo dva před termínem."
+    },
+    {
+      "id": "s3",
+      "text": "Trochu časového tlaku mi pomáhá soustředit se."
+    },
+    {
+      "id": "s4",
+      "text": "Nudné úkoly odkládám, dokud se nestanou naléhavými."
+    },
+    {
+      "id": "s5",
+      "text": "Dokážu napsat nebo zrevidovat hodně v jedné krátké dávce."
+    },
+    {
+      "id": "s6",
+      "text": "Bez termínu je pro mě těžké začít."
+    },
+    {
+      "id": "d1",
+      "text": "Chci pochopit, proč něco funguje, než si to zapamatuji."
+    },
+    {
+      "id": "d2",
+      "text": "Když mě nějaké téma zajímá, čtu další materiály."
+    },
+    {
+      "id": "d3",
+      "text": "Stále se ptám, dokud celá myšlenka nedává smysl."
+    },
+    {
+      "id": "d4",
+      "text": "Dávám přednost jednomu dlouhému soustředěnému sezení před několika krátkými."
+    },
+    {
+      "id": "d5",
+      "text": "Připojuji nová témata k věcem, které už znám."
+    },
+    {
+      "id": "d6",
+      "text": "Dostanu více z porozumění konceptu než z zapamatování kroků."
+    },
+    {
+      "id": "r1",
+      "text": "Otestuji se, místo abych si znovu přečetl poznámky."
+    },
+    {
+      "id": "r2",
+      "text": "Používám cvičné otázky nebo kartičky, abych si ověřil, co vím."
+    },
+    {
+      "id": "r3",
+      "text": "Snažím se téma vysvětlit nahlas vlastními slovy."
+    },
+    {
+      "id": "r4",
+      "text": "Než se podívám na odpověď, propracuji se příklady."
+    },
+    {
+      "id": "r5",
+      "text": "Vrátím se k otázkám, na které jsem se mýlil, a zkusím je znovu."
+    },
+    {
+      "id": "r6",
+      "text": "Míchám různá témata v jednom tréninku, abych viděl, co drží."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Plánovač",
+      "tagline": "Cítíte se klidněji, když je práce zmapována.",
+      "summary": "Chcete vědět, co děláte, kdy a jak dlouho by to mělo trvat. Jasný plán vám pomůže začít, aniž byste úkol museli hodinu kroužit.",
+      "strengths": [
+        "Proměňuje nejasné termíny v konkrétní další kroky",
+        "Sleduje několik předmětů, aniž by padaly míčky",
+        "Začíná dostatečně brzy, abyste se vyhnuli panice na poslední chvíli",
+        "Místa, kdy plán utíká, než se stane krizí"
+      ],
+      "growth": [
+        "Chaotický den se místo učení může změnit v plánování",
+        "Pevné plány se snadno zlomí, když se něco změní",
+        "Možná strávíte více času organizováním než učením",
+        "Plánování není cvičení: zkontrolujte, co si skutečně pamatujete"
+      ],
+      "work": "Udržujte plán lehký: jeden krátký seznam na dnešek a jeden na týden. Poté jej zavřete a spusťte 25minutový blok. Zopakujte si, co jste si zapamatovali, nejen to, co jste probrali.",
+      "tips": [
+        "Naplánujte si zítra za pět minut večer",
+        "Nastavte jeden úkol, který musíte dokončit na studijní relaci",
+        "Používejte k plánování časovač, aby se nestal prokrastinací",
+        "Udělejte první krok dostatečně malý, abyste mohli začít za dvě minuty"
+      ]
+    },
+    "sprint": {
+      "name": "Sprinter na poslední chvíli",
+      "tagline": "Probudí vás termíny – zbytek času je nejtěžší.",
+      "summary": "Pod tlakem můžete za jeden večer stihnout více než mnoho lidí za týden. Háček je v tom, že klidné týdny utečou a ten spěch vás stojí spánek, klid a výdrž.",
+      "strengths": [
+        "Rychlý a soustředěný, když je málo času",
+        "Dobře řežte úkol na to, na čem záleží",
+        "Dokáže vyprodukovat hodně v jedné dávce",
+        "Zůstaňte v klidu v tísni – dokud nejste"
+      ],
+      "growth": [
+        "Nacpanost rychle mizí a unavuje vás",
+        "Velké projekty jsou vtěsnány do posledních dnů",
+        "Můžete se vyhnout startování, protože celá věc vám připadá příliš velká",
+        "Těžko rozeznat svou nejlepší práci od vaší uspěchané práce"
+      ],
+      "work": "Použijte svůj sprinterský mozek pro krátký první návrh a poté se vraťte později, abyste jej vylepšili. Přidejte jeden malý umělý termín večer před tím skutečným.",
+      "tips": [
+        "Dejte konceptu datum splatnosti o dva dny dříve",
+        "Nastavte 15minutový startovní časovač – cílem je začít, ne skončit",
+        "Rozdělte úkol do tří malých milníků",
+        "Po sprintu věnujte 10 minut psaní toho, co jste se naučili zpaměti"
+      ]
+    },
+    "dive": {
+      "name": "Deep Diver",
+      "tagline": "Potřebujete důvod, než se budou fakta držet.",
+      "summary": "Jakmile vás téma zaujme, čtete kolem něj, ptáte se a pokračujete, dokud neklikne. Ta zvědavost je skutečná výhoda, pokud se můžete před testem probrat.",
+      "strengths": [
+        "Rozumí myšlenkám místo toho, aby se spoléhal na memorování",
+        "Klade dobré otázky",
+        "Pamatuje si věci, které jsou spojeny s větším obrazem",
+        "Dokáže vysvětlit téma srozumitelnými slovy"
+      ],
+      "growth": [
+        "Může se stát, že se ponoříte do jednoho tématu a na zbytek vám dojde čas",
+        "Perfekcionismus vás může před zkouškou zastavit",
+        "Výzkum je produktivní, i když se nic nevybavuje",
+        "Těžko přestat, když je něco zajímavé – a těžké začít, když to není"
+      ],
+      "work": "Každému hlubokému ponoru dejte časovač a čáru pro zastavení: když časovač zazvoní, napište zpaměti krátké shrnutí a přejděte k dalšímu tématu.",
+      "tips": [
+        "Před přepnutím nastavte 30minutový limit na téma",
+        "Zakončete každý hluboký ponor pěti rychlými otázkami",
+        "Ponechte si jednu stránku parkoviště pro tečny",
+        "Nejprve si prolistujte průvodce zkouškou a poté se ponořte do toho, co není jasné"
+      ]
+    },
+    "recall": {
+      "name": "Aktivní vyvolávač",
+      "tagline": "Učíte se zkoušením sebe sama, ne opakovaným čtením.",
+      "summary": "Preferujete procvičovací otázky, příklady a vysvětlování věcí vlastními slovy. To je jeden z nejúčinnějších způsobů studia, pokud si nejprve ověříte, že rozumíte základům.",
+      "strengths": [
+        "Kontroluje, co víte, místo toho, abyste předpokládali",
+        "Rychle se učí z chyb",
+        "Dobře rozpoznává mezery před zkouškou",
+        "Aktivní v praxi a diskusích"
+      ],
+      "growth": [
+        "Cvičení před pochopením vás může naučit nesprávnou metodu",
+        "Můžete přeskočit základní materiál a vynechat mezeru",
+        "Může se to zdát pomalejší než čtení – o to jde",
+        "Než začnete testovat, stále potřebujete rychlý přehled"
+      ],
+      "work": "Projděte si téma jednou pro celkový obraz a pak se vrhněte na otázky. Udělejte si krátký seznam toho, co jste udělali špatně, a zkuste to znovu druhý den.",
+      "tips": [
+        "Zavřete knihu a napište, co si z paměti pamatujete",
+        "Než si přečtete kapitolu, položte jednu minulou otázku",
+        "Vysvětlete téma kamarádovi nebo prázdné židli",
+        "Zmeškané otázky se vraťte po jednom dni a poté po jednom týdnu"
+      ]
+    }
+  }
+}

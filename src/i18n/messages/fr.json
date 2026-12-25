@@ -163,7 +163,9 @@
     "tryFreeText": "{n} questions, environ {min} minutes. Consultez votre résultat avant de vous décider sur le rapport complet.",
     "otherTests": "Autres épreuves :",
     "seeAll": "Voir tous les tests",
-    "barsFreeItem": "Vos barres de score pour chaque domaine"
+    "barsFreeItem": "Vos barres de score pour chaque domaine",
+    "sampleHeading": "À quoi ressemble un résultat",
+    "sampleNote": "Échantillon d'un résultat : votre propre résultat et le rapport complet sont rédigés à partir de vos réponses."
   },
   "quiz": {
     "questionOf": "Question {n} sur {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Vos 3 meilleurs matchs",
     "sampleTitle": "Un aperçu de votre rapport complet",
     "sampleMore": "Le reste de cette section – vos points forts, les lacunes à combler et votre plan sur 90 jours – se trouve dans le rapport complet.",
-    "sampleReportLink": "Voir un exemple de rapport complet →"
+    "sampleReportLink": "Voir un exemple de rapport complet →",
+    "copyPrompt": "Copier l'invite",
+    "copied": "Copié"
   },
   "server": {
     "blockStrengths": "Vos atouts",

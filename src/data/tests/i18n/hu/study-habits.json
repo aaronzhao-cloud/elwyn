@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Tanulási szokások kvíz",
+  "navTitle": "Tanulási szokások",
+  "tagline": "Tekintse meg, hogyan tanul valójában – és azt a szokást, amelyet először meg kell javítania",
+  "metaDescription": "Ingyenes, 24 kérdésből álló tanulmányi szokások kvíz diákoknak. Találja meg tanulási stílusát – Planner, Sprinter, Deep Diver vagy Active Recaller –, majd oldja fel a javítási tervet 6,90 dollárért.",
+  "resultLabel": "A tanulási stílusod",
+  "resultMeta": "A négy tanulmányi stílus egyike",
+  "barsTitle": "A négy tanulási szokásod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a tanulási szokásokról, nem pedig az intelligencia vagy a képességek értékelése. Ez nem tudományos vagy pszichológiai tanács – használja kiindulópontként, és igazítsa a kurzusához.",
+  "locked": [
+    "Fő tanulási stílusa, és mit mond el arról, hogyan tanul a legjobban",
+    "Az a szokás, amely a legtöbbet segít Önnek – és az, amely csendesen költséget jelent, az megjelöl",
+    "Reális javítási terv a következő tanulmányi hétre",
+    "Hogyan keverd be a hiányzó szokásokat anélkül, hogy újraépítenéd az egész rutinodat",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "A legtöbb diáknak nincs tanulási problémája, hanem megszokási problémájuk. Ez a 24 kérdésből álló szokástanulmányi kvíz négy olyan szokást vizsgál, amelyek fontosabbak a tehetségnél: előre tervezés, határidők betartása, mélyreható munka, amíg meg nem érted, és önmagad tesztelése az újraolvasás helyett.",
+    "Középiskolásoknak és főiskolásoknak (és a tanulót segítő szülőknek) írták. Tekintse meg fő tanulmányi stílusát ingyenesen; Nyissa meg a teljes útmutatót 6,90 USD-ért azzal a szokásával, hogy először javítson, és egy egyszerű tervvel a következő tanulmányi hétre."
+  ],
+  "highlights": [
+    "A Tervező – megtervezi a munkát, korán kezdi, és szem előtt tartja a hetet",
+    "A Last-Minute Sprinter – nyomás alatt álló, lassan indul, határidő nélkül",
+    "A Deep Divernek meg kell értenie a miértet, mielőtt memorizálná",
+    "Az Active Recaller – teszteléssel, gyakorlással és magyarázattal tanul"
+  ],
+  "faq": [
+    {
+      "q": "Ez ugyanaz, mint egy tanulási stílusteszt?",
+      "a": "Nem. A tanulási stílusteszt azt kérdezi, hogyan szívesebben fogadja be az információkat (vizuális, hallás, olvasás, gyakorlati). Ez a kvíz megvizsgálja, hogy mit csinálsz valójában tanulás közben – tervezést, kezdést, megértést és gyakorlást –, amelyen könnyebb változtatni."
+    },
+    {
+      "q": "Középiskolásoknak vagy főiskolásoknak való?",
+      "a": "Mindkét. A kérdéseket közérthető nyelven írják középiskolásoknak és főiskolásoknak, valamint a tanulni visszatérő felnőtteknek. A szülők azt is megérthetik, hogyan dolgozik diákja."
+    },
+    {
+      "q": "Mennyire pontos egy ingyenes tanulási szokásokkal kapcsolatos kvíz?",
+      "a": "Ez egy gondolkodási eszköz, nem pedig az osztályzatok előrejelzése. Megmutatja, mely szokásokra támaszkodik leginkább. Az eredmény alapján válasszon egy kis változtatást, amelyet ezen a héten kipróbálhat, majd figyelje meg, hogy segít-e."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a fő tanulási stílusod és a négy szokáspontsáv. Fizetett (6,90 USD, egyszer): a teljes útmutató a legerősebb szokásaiddal, a legtöbbet kerülő szokásoddal, a stílusod javításával és egy egyhetes tervvel."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "A Tervező"
+    },
+    {
+      "key": "sprint",
+      "name": "A Last Minute Sprinter"
+    },
+    {
+      "key": "dive",
+      "name": "A mélybúvár"
+    },
+    {
+      "key": "recall",
+      "name": "Az aktív visszahívó"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Mielőtt elkezdem, leírom, mit kell tanulnom."
+    },
+    {
+      "id": "p2",
+      "text": "A nagyobb témákat dátumokkal kisebb feladatokra bontom."
+    },
+    {
+      "id": "p3",
+      "text": "Általában tudom, mit kell tennem egy tanulmányi ülésen."
+    },
+    {
+      "id": "p4",
+      "text": "Egyszerű ütemtervet vagy teendőlistát vezetek az iskolai feladatokhoz."
+    },
+    {
+      "id": "p5",
+      "text": "Elég korán kezdem a feladatokat, hogy elkerüljem az utolsó pillanatban való rohanást."
+    },
+    {
+      "id": "p6",
+      "text": "Ellenőrzöm a tervemet, és módosítom, ha valami tovább tart a vártnál."
+    },
+    {
+      "id": "s1",
+      "text": "Ha a határidő közeleg, akkor a legjobb munkámat teszem."
+    },
+    {
+      "id": "s2",
+      "text": "Gyakran egy-két nappal az esedékesség előtt kezdem el a feladatokat."
+    },
+    {
+      "id": "s3",
+      "text": "Egy kis időnyomás segít koncentrálni."
+    },
+    {
+      "id": "s4",
+      "text": "Az unalmas feladatokat addig halogatom, amíg sürgőssé nem válnak."
+    },
+    {
+      "id": "s5",
+      "text": "Sokat tudok írni vagy átdolgozni egy rövid sorozatban."
+    },
+    {
+      "id": "s6",
+      "text": "Határidő nélkül nehezen indulok el."
+    },
+    {
+      "id": "d1",
+      "text": "Meg akarom érteni, hogy valami miért működik, mielőtt memorizálnám."
+    },
+    {
+      "id": "d2",
+      "text": "Kiegészítő anyagokat olvasok, ha érdekel egy téma."
+    },
+    {
+      "id": "d3",
+      "text": "Addig teszek fel kérdéseket, amíg az egész ötlet értelmet nem nyer."
+    },
+    {
+      "id": "d4",
+      "text": "Jobban szeretek egy hosszú fókuszált ülést, mint több rövidet."
+    },
+    {
+      "id": "d5",
+      "text": "Új témákat kapcsolok olyan dolgokhoz, amelyeket már ismerek."
+    },
+    {
+      "id": "d6",
+      "text": "Többet hozok ki egy fogalom megértésével, mint a lépések memorizálásával."
+    },
+    {
+      "id": "r1",
+      "text": "Kipróbálom magam ahelyett, hogy újraolvasnám a jegyzeteimet."
+    },
+    {
+      "id": "r2",
+      "text": "Gyakorló kérdéseket vagy kártyákat használok annak ellenőrzésére, amit tudok."
+    },
+    {
+      "id": "r3",
+      "text": "Megpróbálok a saját szavaimmal hangosan elmagyarázni egy témát."
+    },
+    {
+      "id": "r4",
+      "text": "Példákon dolgozom, mielőtt megnézem a választ."
+    },
+    {
+      "id": "r5",
+      "text": "Visszatérek a rosszul feltett kérdésekhez, és újra megpróbálom őket."
+    },
+    {
+      "id": "r6",
+      "text": "Különböző témákat keverek egy gyakorlaton, hogy lássam, mi ragad meg."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "A Tervező",
+      "tagline": "Nyugodtabbnak érzed magad, ha a munka fel van térképezve.",
+      "summary": "Szereted tudni, hogy mit csinálsz, mikor és mennyi ideig tart. A világos terv segít abban, hogy anélkül kezdje meg a feladatot, hogy egy órán át körözze a feladatot.",
+      "strengths": [
+        "A homályos határidőket konkrét következő lépésekké alakítja",
+        "Nyomon követi több témát anélkül, hogy golyókat ejtene",
+        "Elég korán kezdődik, hogy elkerülje a legtöbb utolsó pillanatban jelentkező pánikot",
+        "Kiszúrja, ha egy terv csúszik, mielőtt válsággá válna"
+      ],
+      "growth": [
+        "Egy zűrzavaros nap tanulás helyett tervezéssé válhat",
+        "A merev tervek könnyen tönkremennek, ha valami megváltozik",
+        "Több időt tölthet a szervezéssel, mint a tanulással",
+        "A tervezés nem gyakorlás: nézd meg, mire emlékszel valójában"
+      ],
+      "work": "Legyen világos a terv: egy rövid lista a mai napra és egy a hétre. Ezután zárja be, és kezdjen el egy 25 perces blokkot. Tekintse át, hogy mire emlékezett, ne csak arra, hogy mit írt le.",
+      "tips": [
+        "Tervezze meg a holnapot öt percben ma este",
+        "Tanulmányozásonként egy kötelező feladatot állítson be",
+        "Használjon időzítőt a tervezéshez, hogy ne legyen halogatás",
+        "Legyen az első lépés elég kicsi ahhoz, hogy két percen belül elinduljon"
+      ]
+    },
+    "sprint": {
+      "name": "A Last Minute Sprinter",
+      "tagline": "A határidők felébresztenek – a hátralévő idő a nehéz rész.",
+      "summary": "Nyomás alatt többet lehet elvégezni egy este alatt, mint sokan egy hét alatt. A bökkenő az, hogy a csendes hetek elszaladnak, a rohanás pedig alvásba, nyugalomba és kitartó erőbe kerül.",
+      "strengths": [
+        "Gyors és koncentrált, ha kevés az idő",
+        "Jól tud egy feladatot a fontosra csökkenteni",
+        "Egy sorozatban sokat tud produkálni",
+        "Nyugodt marad a roppanás közben – amíg nem az"
+      ],
+      "growth": [
+        "A zsúfoltság gyorsan elmúlik, és elfárad",
+        "A nagy projektek az utolsó napokba szorulnak",
+        "Elkerülheti az indulást, mert az egész túl nagynak tűnik",
+        "Nehéz megkülönböztetni a legjobb munkáját a rohanó munkától"
+      ],
+      "work": "Használja a sprint agyát egy rövid első vázlat elkészítéséhez, majd térjen vissza később, hogy javítsa. Adjon hozzá egy kis mesterséges határidőt a valódi előtti éjszakán.",
+      "tips": [
+        "Adjon meg egy vázlat határidőt két nappal korábban",
+        "Állítson be egy 15 perces kezdési időzítőt – a cél a kezdés, nem a befejezés",
+        "Oszd fel a feladatot három apró mérföldkőre",
+        "Sprint után szánj 10 percet arra, hogy fejből írd le, amit tanultál"
+      ]
+    },
+    "dive": {
+      "name": "A mélybúvár",
+      "tagline": "Szüksége van a miértekre, mielőtt a tények ragaszkodnak.",
+      "summary": "Ha egy téma megragad, körbeolvas, kérdéseket tesz fel, és folytatja, amíg kattan. Ez a kíváncsiság igazi előny, ha fel tudsz jönni levegőért a teszt előtt.",
+      "strengths": [
+        "Megérti az ötleteket, ahelyett, hogy a memorizálásra hagyatkozna",
+        "Jó kérdéseket tesz fel",
+        "Emlékszik a nagyobb képhez kapcsolódó dolgokra",
+        "Képes egy témát egyszerű szavakkal elmagyarázni"
+      ],
+      "growth": [
+        "Előfordulhat, hogy belemerülsz egy témába, és kifogy az időd a többire",
+        "A perfekcionizmus megállíthatja Önt a teszt előtt",
+        "A kutatás akkor is eredményesnek tűnik, ha semmire sem emlékszünk",
+        "Nehéz abbahagyni, ha valami érdekes – és nehéz elkezdeni, ha nem az"
+      ],
+      "work": "Adjon minden mély merüléshez egy időzítőt és egy megállóvonalat: amikor az időzítő csörög, írjon egy rövid összefoglalót emlékezetből, majd lépjen tovább a következő témára.",
+      "tips": [
+        "Váltás előtt állítson be 30 perces korlátot témánként",
+        "Fejezze be minden mély merülést öt gyors felidéző kérdéssel",
+        "Tartson egy parkolóoldalt az érintőkhöz",
+        "Először olvassa át a vizsgaútmutatót, majd merüljön el a nem világos dolgokban"
+      ]
+    },
+    "recall": {
+      "name": "Az aktív visszahívó",
+      "tagline": "Úgy tanulsz, ha teszteled magad, nem pedig úgy, hogy újra olvasol.",
+      "summary": "Jobban szereti a gyakorlati kérdéseket, a példákat és a dolgok saját szavaival való magyarázatát. Ez a tanulás egyik leghatékonyabb módja, mindaddig, amíg először ellenőrzi, hogy megértette-e az alapokat.",
+      "strengths": [
+        "Feltételezés helyett ellenőrzi, amit tudsz",
+        "Gyorsan tanul a hibákból",
+        "Jól észreveszi a hiányosságokat a vizsga előtt",
+        "Aktív a gyakorlatban és a vitákban"
+      ],
+      "growth": [
+        "A megértés előtti gyakorlás rossz módszerre taníthat",
+        "Előfordulhat, hogy kihagyja az alapanyagokat, és kihagy egy hiányosságot",
+        "Lassabbnak tűnhet, mint az olvasás – ez a lényeg",
+        "A tesztelés megkezdése előtt még mindig szüksége van egy gyors áttekintésre"
+      ],
+      "work": "Egyszer lapozd át a témát a nagy képért, majd vágj bele a kérdésekbe. Készítsen egy rövid listát arról, hogy mit hibázott, és próbálja meg újra másnap.",
+      "tips": [
+        "Csukd be a könyvet, és írd le, amire emlékszel",
+        "Tegyél fel egy korábbi kérdést, mielőtt elolvasnád a fejezetet",
+        "Magyarázzon el egy témát egy barátjának vagy egy üres széknek",
+        "Egy nap, majd egy hét múlva tekintse meg újra a kihagyott kérdéseket"
+      ]
+    }
+  }
+}

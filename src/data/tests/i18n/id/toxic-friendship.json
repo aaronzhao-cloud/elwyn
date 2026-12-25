@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Kuis Persahabatan Beracun",
+  "navTitle": "Persahabatan Beracun",
+  "tagline": "Temukan tanda bahayanya — dan lihat berapa kerugian yang harus Anda tanggung dari persahabatan ini",
+  "metaDescription": "Kuis persahabatan beracun 20 pertanyaan gratis. Periksa tanda-tanda rasa hormat, memberi dan menerima, kepercayaan, dan energi, lalu buka panduan langkah berikutnya seharga $5,90.",
+  "resultLabel": "Tingkat tanda bahaya persahabatan Anda",
+  "resultMeta": "Berdasarkan rasa hormat, keseimbangan, kepercayaan, dan apa yang Anda rasakan setelahnya",
+  "barsTitle": "Empat skor bendera merah Anda",
+  "disclaimer": "Laporan ini merupakan panduan refleksi diri tentang pola pertemanan, bukan diagnosis atau terapi orang lain. Jika pertemanan terasa tidak aman atau penuh kekerasan, atau Anda merasa takut, bicaralah dengan seseorang yang Anda percayai atau profesional yang berkualifikasi.",
+  "locked": [
+    "Apa arti level bendera merah Anda — dan apa yang tidak dimaksud",
+    "Area mana yang paling merugikan Anda: rasa hormat, keseimbangan, kepercayaan, atau energi",
+    "Bagaimana menguji apakah suatu pola benar-benar terjadi",
+    "Skrip untuk menetapkan batasan atau mengambil langkah mundur",
+    "Kapan harus berbicara dengan seseorang yang Anda percayai atau profesional",
+    "PDF bersih yang dapat Anda simpan"
+  ],
+  "intro": [
+    "Tidak semua persahabatan yang sulit itu beracun - dan tidak semua persahabatan yang terasa baik-baik saja itu sehat. Kuis 20 pertanyaan ini membahas empat hal yang biasanya muncul: rasa hormat, memberi dan menerima, kepercayaan, dan bagaimana perasaan Anda setelah menghabiskan waktu bersama.",
+    "Pikirkan tentang satu persahabatan dekat yang ada di pikiran Anda, jawablah dengan jujur, dan lihatlah tingkat tanda bahaya Anda bebas. Buka panduan lengkap seharga $5,90 untuk melihat pola mana yang paling merugikan Anda dan apa yang harus dikatakan atau dilakukan selanjutnya."
+  ],
+  "highlights": [
+    "Hormat - batasan, ejekan, dan cara Anda diperlakukan saat Anda mengatakan tidak",
+    "Memberi-dan-menerima - siapa yang menjangkau, mendengarkan, dan berupaya",
+    "Kepercayaan — kejujuran, menjaga kerahasiaan, dan selalu hadir ketika diperlukan",
+    "Energi — bagaimana perasaan Anda sebelum, selama, dan setelah menghabiskan waktu bersama teman ini"
+  ],
+  "faq": [
+    {
+      "q": "Apakah skor tinggi berarti teman saya beracun?",
+      "a": "Tidak — ini berarti beberapa pola tanda bahaya muncul di jawaban Anda. Suatu minggu yang buruk atau masa sulit juga bisa terlihat seperti ini. Gunakan hasilnya untuk memperhatikan pola, bukan untuk memberi label pada seseorang."
+    },
+    {
+      "q": "Apakah ini ujian untuk satu teman atau untuk sekelompok teman?",
+      "a": "Ini ditulis tentang satu persahabatan dekat pada suatu waktu. Jika tanda bahaya datang dari seluruh kelompok, ambillah satu kali saja tentang kelompok secara umum dan satu kali lagi tentang orang yang paling menguras tenaga Anda."
+    },
+    {
+      "q": "Bagaimana jika persahabatan itu sebenarnya melecehkan?",
+      "a": "Kuis ini tidak dapat memberi tahu Anda hal itu. Jika Anda merasa takut, terkendali, atau tidak aman, atau jika seseorang mengancam Anda, bicarakan dengan seseorang yang Anda percayai atau layanan dukungan setempat. Dalam keadaan darurat, hubungi layanan darurat setempat."
+    },
+    {
+      "q": "Apa yang gratis dan apa yang berbayar?",
+      "a": "Gratis: level bendera merah Anda dan skor empat area. Dibayar ($5,90, satu kali): melihat lebih dekat pada area yang paling merugikan Anda, daftar pemeriksaan realitas dan skrip untuk batasan atau langkah mundur."
+    },
+    {
+      "q": "Apakah saya memerlukan akun atau email?",
+      "a": "Tidak diperlukan akun. Jawaban Anda ditautkan ke tautan laporan pribadi, dan pembayaran ditangani oleh Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Hormat & batasan"
+    },
+    {
+      "key": "balance",
+      "name": "Memberi dan menerima"
+    },
+    {
+      "key": "trust",
+      "name": "Kepercayaan & kejujuran"
+    },
+    {
+      "key": "energy",
+      "name": "Bagaimana perasaan Anda setelahnya"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Saya merasa saya harus memperhatikan apa yang saya katakan di sekitar teman ini."
+    },
+    {
+      "id": "rs2",
+      "text": "Teman ini melontarkan lelucon yang merugikan saya, bahkan ketika saya memintanya untuk berhenti."
+    },
+    {
+      "id": "rs3",
+      "text": "Batasan saya diabaikan atau dibicarakan."
+    },
+    {
+      "id": "rs4",
+      "text": "Saya merasa dihakimi atas pilihan-pilihan yang membuat saya bahagia."
+    },
+    {
+      "id": "rs5",
+      "text": "Teman ini jadi kesal kalau saya bilang tidak atau tidak bisa bertemu."
+    },
+    {
+      "id": "ba1",
+      "text": "Biasanya sayalah yang pertama kali menghubungi atau membuat rencana."
+    },
+    {
+      "id": "ba2",
+      "text": "Saya paling banyak mendengarkan ketika kita berbicara."
+    },
+    {
+      "id": "ba3",
+      "text": "Saat saya membutuhkan dukungan, teman ini sulit dijangkau."
+    },
+    {
+      "id": "ba4",
+      "text": "Persahabatan itu terasa harus sesuai dengan jadwal dan suasana hati mereka."
+    },
+    {
+      "id": "ba5",
+      "text": "Saya berusaha lebih keras daripada mendapatkan kembali."
+    },
+    {
+      "id": "tr1",
+      "text": "Saya menyembunyikan beberapa berita dari teman ini karena saya tidak percaya bagaimana reaksi mereka."
+    },
+    {
+      "id": "tr2",
+      "text": "Hal-hal yang saya ceritakan kepada teman ini secara pribadi telah disampaikan kepada saya melalui orang lain."
+    },
+    {
+      "id": "tr3",
+      "text": "Teman ini membatalkan rencana di menit-menit terakhir tanpa banyak permintaan maaf."
+    },
+    {
+      "id": "tr4",
+      "text": "Saya pernah memergoki teman ini melebih-lebihkan atau berbohong kepada saya."
+    },
+    {
+      "id": "tr5",
+      "text": "Saya merasa tidak yakin apakah teman ini ada di sisi saya ketika saya tidak ada."
+    },
+    {
+      "id": "en1",
+      "text": "Setelah menghabiskan waktu bersama teman ini saya merasa terkuras atau tidak nyaman."
+    },
+    {
+      "id": "en2",
+      "text": "Saya sering mengulang percakapan kami dan bertanya-tanya apakah saya mengatakan sesuatu yang salah."
+    },
+    {
+      "id": "en3",
+      "text": "Saya hampir takut bertemu, meskipun saya dulu menikmatinya."
+    },
+    {
+      "id": "en4",
+      "text": "Berteman dengan mereka membuatku cemas atau gelisah."
+    },
+    {
+      "id": "en5",
+      "text": "Saya merasa lebih menjadi diri saya sendiri ketika saya istirahat dari mereka."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Tanah Padat",
+      "tagline": "Sedikit tanda bahaya di sini - sebagian besar persahabatan ini terasa aman.",
+      "summary": "Anda merasa dihormati, didengarkan, dan nyaman hampir sepanjang waktu. Setiap persahabatan pasti mengalami hari-hari yang sulit, tetapi dasar-dasarnya – kepercayaan, memberi dan menerima, dan merasa seperti diri sendiri – sudah ada.",
+      "strengths": [
+        "Anda bisa jujur tanpa bersiap menghadapi reaksi buruk",
+        "Upaya dan perhatian berjalan dua arah",
+        "Anda merasa lebih baik, bukan lebih buruk, setelah melihatnya"
+      ],
+      "growth": [
+        "Skor yang rendah kini bukan berarti persahabatan berjalan secara autopilot",
+        "Iritasi kecil lebih mudah muncul lebih awal daripada terlambat",
+        "Jika ada beberapa jawaban yang menonjol, perhatikan area tersebut"
+      ],
+      "work": "Terus lakukan apa yang berhasil: katakan hal kecil sebelum menjadi hal besar, teruslah memeriksa, dan beri mereka manfaat dari keraguan ketika minggu berjalan tidak berjalan lancar.",
+      "tips": [
+        "Beri tahu mereka satu hal yang Anda hargai tentang persahabatan minggu ini",
+        "Ajukan satu gangguan kecil sejak dini alih-alih membiarkannya berkembang",
+        "Periksa satu area di mana skor Anda tertinggi",
+        "Berikan ruang untuk pertemanan di luar hal ini juga"
+      ]
+    },
+    "mixed": {
+      "name": "Sinyal Campuran",
+      "tagline": "Ada bagian yang bagus — dan beberapa pola yang patut diperhatikan.",
+      "summary": "Persahabatan ini memiliki kehangatan yang nyata di dalamnya, namun beberapa jawaban menunjukkan pola yang dapat membuat Anda lelah jika terus mengulanginya. Memberi nama pola lebih awal lebih mudah daripada menunggu titik puncaknya.",
+      "strengths": [
+        "Anda masih bisa melihat kebaikan dalam persahabatan",
+        "Anda cukup jujur ​​pada diri sendiri untuk memperhatikan suatu pola",
+        "Ada ruang untuk mengatur ulang persyaratannya sebelum menjadi berat"
+      ],
+      "growth": [
+        "Membiarkan hal-hal kecil berlalu begitu saja dapat mengubahnya menjadi kebencian",
+        "Anda mungkin menyalahkan diri sendiri ketika orang lain yang melewati batas",
+        "Kebiasaan sepihak bisa menjadi kebiasaan jika tidak ada yang menyebutkannya"
+      ],
+      "work": "Pilih area dengan skor tertinggi Anda dan sebutkan satu hal kecil secara langsung: apa yang terjadi, bagaimana perasaan Anda, dan apa yang Anda inginkan. Perhatikan bagaimana mereka merespons.",
+      "tips": [
+        "Tuliskan dua momen terkini yang mengganggu Anda — fakta saja",
+        "Mintalah satu perubahan nyata, bukan daftar keluhan lama",
+        "Perhatikan apakah polanya berubah setelah Anda mengucapkannya",
+        "Pertahankan satu jalan keluar di luar persahabatan ini"
+      ]
+    },
+    "redflags": {
+      "name": "Banyak Bendera Merah",
+      "tagline": "Ada beberapa pola yang menyakiti Anda - persahabatan ini lebih merugikan daripada dampaknya.",
+      "summary": "Jawaban Anda menunjukkan pola tanda bahaya di lebih dari satu bidang. Anda mungkin sudah mengedit diri sendiri, melakukan sebagian besar pekerjaan, atau bersiap menghadapi reaksi. Banyak sekali barang yang harus dibawa dalam sesuatu yang dimaksudkan sebagai tempat yang aman.",
+      "strengths": [
+        "Anda memperhatikan polanya alih-alih menyalahkan diri sendiri karenanya",
+        "Anda masih bisa peduli pada seseorang dan membutuhkan jarak lebih jauh",
+        "Anda tahu seperti apa rasa hormat itu - Anda tidak merasa cukup di sini"
+      ],
+      "growth": [
+        "Berdiam diri untuk menjaga perdamaian biasanya memperburuk keadaan",
+        "Anda mungkin membuat alasan atas perilaku yang tidak Anda terima dari seorang teman",
+        "Berusaha lebih keras jarang sekali memperbaiki pola yang hanya Anda coba perbaiki"
+      ],
+      "work": "Pilihlah satu batasan yang ingin Anda pertahankan selama sebulan - topik yang tidak akan Anda diskusikan, waktu yang tidak dapat Anda luangkan, atau jenis lelucon yang tidak akan Anda pertahankan. Beri tahu mereka sekali, dengan tenang, lalu tindak lanjuti.",
+      "tips": [
+        "Tuliskan batasannya dalam satu kalimat sebelum Anda mengucapkannya",
+        "Ucapkan sekali, lalu biarkan tindakan Anda mewujudkannya",
+        "Bicaralah dengan orang tepercaya di luar pertemanan",
+        "Rencanakan waktu bersama orang-orang yang membuat Anda merasa lebih ringan"
+      ]
+    },
+    "draining": {
+      "name": "Pola Pengeringan",
+      "tagline": "Persahabatan ini membawa dampak buruk - Anda tidak harus terus-terusan menyerapnya.",
+      "summary": "Jawaban Anda menunjukkan banyaknya tanda bahaya. Anda mungkin merasa cemas sebelum bertemu, merasa lelah setelahnya, dan tidak yakin dengan posisi Anda. Persahabatan seharusnya tidak membuat Anda menguatkan diri seperti ini.",
+      "strengths": [
+        "Anda mempercayai pengalaman Anda sendiri",
+        "Anda mencari jalan ke depan, bukan hanya bertahan",
+        "Anda berhak mendapatkan dukungan, dan Anda tidak harus menyelesaikan masalah ini sendirian"
+      ],
+      "growth": [
+        "Mengabaikannya bisa menjadi isolasi dari orang lain",
+        "Konfrontasi tidak selalu aman — jarak bisa jadi lebih aman",
+        "Anda mungkin memerlukan dukungan lebih dari satu kuis untuk mengatasi hal ini"
+      ],
+      "work": "Mundur selama dua minggu: persingkat balasan, katakan tidak pada rencana opsional, dan perhatikan perasaan Anda. Beri tahu salah satu teman tepercaya atau tanyakan pada konselor apa yang Anda perhatikan. Jika Anda merasa tidak aman, hubungi dukungan lokal atau layanan darurat.",
+      "tips": [
+        "Cobalah istirahat sejenak sebelum memutuskan sesuatu yang permanen",
+        "Pertahankan percakapan dengan mereka dengan nada rendah dan singkat",
+        "Beritahu seseorang yang Anda percayai tentang apa yang terjadi",
+        "Tuliskan seperti apa persahabatan Anda bulan depan"
+      ]
+    }
+  }
+}

@@ -83,6 +83,7 @@ schema.push({
 });
 
 const resultLabel = test.resultLabel.charAt(0).toUpperCase() + test.resultLabel.slice(1);
+const sampleProfile = Object.values(test.profiles ?? {})[0];
 const freeItems = [resultLabel, ...(test.showBars !== false ? [m.testDetail.barsFreeItem] : [])];
 ---
 
@@ -129,6 +130,32 @@ const freeItems = [resultLabel, ...(test.showBars !== false ? [m.testDetail.bars
                 <li>{h}</li>
               ))}
             </ul>
+          </section>
+        ) : null
+      }
+
+      {
+        sampleProfile ? (
+          <section class="mt-10">
+            <h2 class="mb-3 text-2xl font-bold font-heading">{m.testDetail.sampleHeading}</h2>
+            <div class="rounded-3xl border border-primary/20 bg-gradient-to-br from-indigo-50/80 via-white to-violet-50/60 p-6 shadow-sm dark:border-primary/30 dark:from-indigo-500/10 dark:via-slate-900 dark:to-violet-500/10">
+              <div class="mb-3 flex items-center gap-3">
+                <TestIcon slug={test.slug} size="sm" />
+                <div>
+                  <h3 class="text-xl font-bold">{sampleProfile.name}</h3>
+                  {sampleProfile.tagline ? <p class="text-sm text-muted">{sampleProfile.tagline}</p> : null}
+                </div>
+              </div>
+              <p class="mb-3 text-gray-800 dark:text-slate-200">{sampleProfile.summary}</p>
+              {sampleProfile.strengths?.length ? (
+                <ul class="list-disc space-y-1 pl-5 text-gray-800 dark:text-slate-200">
+                  {sampleProfile.strengths.slice(0, 3).map((x) => (
+                    <li>{x}</li>
+                  ))}
+                </ul>
+              ) : null}
+              <p class="mt-4 text-xs text-muted">{m.testDetail.sampleNote}</p>
+            </div>
           </section>
         ) : null
       }

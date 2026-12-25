@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Lerngewohnheiten-Quiz",
+  "navTitle": "Lerngewohnheiten",
+  "tagline": "Sehen Sie, wie Sie tatsächlich lernen – und welche Angewohnheit Sie zuerst beheben sollten",
+  "metaDescription": "Kostenloses 24-Fragen-Quiz zu Lerngewohnheiten für Studenten. Finden Sie Ihren Lernstil – Planner, Sprinter, Deep Diver oder Active Recaller – und schalten Sie dann Ihren Fixplan für 6,90 $ frei.",
+  "resultLabel": "Ihr Lernstil",
+  "resultMeta": "Einer von vier Lernstilen",
+  "barsTitle": "Ihre vier Lerngewohnheiten",
+  "disclaimer": "Bei diesem Bericht handelt es sich um einen Leitfaden zur Selbstreflexion über Lerngewohnheiten, nicht um eine Beurteilung der Intelligenz oder Fähigkeiten. Es handelt sich nicht um einen akademischen oder psychologischen Rat – nutzen Sie ihn als Ausgangspunkt und passen Sie ihn an Ihren Kurs an.",
+  "locked": [
+    "Ihr Hauptlernstil und was er darüber aussagt, wie Sie am besten lernen",
+    "Die Angewohnheit, die Ihnen am meisten hilft – und die Sie in aller Stille Punkte kostet",
+    "Ein realistischer Fixplan für Ihre nächste Lernwoche",
+    "Wie Sie die fehlenden Gewohnheiten integrieren, ohne Ihre gesamte Routine neu aufbauen zu müssen",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Die meisten Studenten haben kein Lernproblem – sie haben ein Gewohnheitsproblem. In diesem Lerngewohnheiten-Quiz mit 24 Fragen geht es um vier Gewohnheiten, die wichtiger sind als Talent: Vorausplanen, mit Fristen arbeiten, tiefgründig vorgehen, bis man es verstanden hat, und sich selbst auf die Probe stellen, anstatt noch einmal zu lesen.",
+    "Es ist für Schüler und Studenten (und Eltern, die einem Schüler helfen) geschrieben. Sehen Sie sich Ihren Hauptstudienstil kostenlos an; Schalten Sie den vollständigen Leitfaden für 6,90 $ frei, mit der Gewohnheit, ihn zuerst zu reparieren, und einem einfachen Plan für Ihre nächste Lernwoche."
+  ],
+  "highlights": [
+    "Der Planer – plant die Arbeit, beginnt früh und behält die Woche im Blick",
+    "Der Last-Minute-Sprinter – konzentriert unter Druck, langsamer Start ohne Deadline",
+    "Der Tieftaucher – muss das Warum verstehen, bevor er es auswendig lernt",
+    "Der aktive Rückrufer – lernt durch Testen, Üben und Erklären"
+  ],
+  "faq": [
+    {
+      "q": "Ist das dasselbe wie ein Lernstiltest?",
+      "a": "Nein. Bei einem Lernstiltest wird gefragt, wie Sie Informationen am liebsten aufnehmen (visuell, hörend, lesend, praktisch). In diesem Quiz geht es darum, was Sie beim Lernen tatsächlich tun – planen, beginnen, verstehen und üben –, was sich leichter ändern lässt."
+    },
+    {
+      "q": "Ist es für High-School- oder College-Studenten?",
+      "a": "Beide. Die Fragen sind in einfacher Sprache verfasst und richten sich an Oberstufen- und College-Studenten sowie an Erwachsene, die ihr Studium wieder aufnehmen. Eltern können es auch nutzen, um zu verstehen, wie ihre Schüler arbeiten."
+    },
+    {
+      "q": "Wie genau ist ein kostenloses Quiz zu Lerngewohnheiten?",
+      "a": "Es handelt sich um ein Reflexionsinstrument, nicht um eine Notenvorhersage. Es zeigt, auf welche Gewohnheiten Sie sich am meisten verlassen. Nutzen Sie das Ergebnis, um eine kleine Änderung auszuwählen, die Sie diese Woche ausprobieren möchten, und prüfen Sie dann, ob sie hilft."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr Hauptlernstil und die vier Gewohnheits-Score-Balken. Kostenpflichtig (6,90 $, einmalig): der vollständige Ratgeber mit Ihrer stärksten Angewohnheit, der Angewohnheit, die Sie am meisten kostet, Korrekturen für Ihren Stil und ein einwöchiger Plan."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Der Planer"
+    },
+    {
+      "key": "sprint",
+      "name": "Der Last-Minute-Sprinter"
+    },
+    {
+      "key": "dive",
+      "name": "Der Tiefentaucher"
+    },
+    {
+      "key": "recall",
+      "name": "Der aktive Rückrufer"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Bevor ich anfange, schreibe ich auf, was ich lernen muss."
+    },
+    {
+      "id": "p2",
+      "text": "Ich teile größere Themen mit Datumsangaben in kleinere Aufgaben auf."
+    },
+    {
+      "id": "p3",
+      "text": "Normalerweise weiß ich, was als nächstes in einer Lernsitzung zu tun ist."
+    },
+    {
+      "id": "p4",
+      "text": "Ich führe einen einfachen Zeitplan oder eine To-do-Liste für die Schulaufgaben."
+    },
+    {
+      "id": "p5",
+      "text": "Ich beginne früh genug mit meinen Aufgaben, um einen Ansturm in letzter Minute zu vermeiden."
+    },
+    {
+      "id": "p6",
+      "text": "Ich überprüfe meinen Plan und passe ihn an, wenn etwas länger dauert als erwartet."
+    },
+    {
+      "id": "s1",
+      "text": "Ich gebe meine beste Arbeit, wenn eine Deadline naht."
+    },
+    {
+      "id": "s2",
+      "text": "Oft beginne ich mit Aufgaben ein oder zwei Tage vor Fälligkeit."
+    },
+    {
+      "id": "s3",
+      "text": "Ein bisschen Zeitdruck hilft mir, mich zu konzentrieren."
+    },
+    {
+      "id": "s4",
+      "text": "Ich schiebe langweilige Aufgaben auf, bis sie dringend werden."
+    },
+    {
+      "id": "s5",
+      "text": "Ich kann in einem kurzen Stoß viel schreiben oder überarbeiten."
+    },
+    {
+      "id": "s6",
+      "text": "Ohne eine Frist fällt es mir schwer, anzufangen."
+    },
+    {
+      "id": "d1",
+      "text": "Ich möchte verstehen, warum etwas funktioniert, bevor ich es auswendig lerne."
+    },
+    {
+      "id": "d2",
+      "text": "Ich lese zusätzliches Material, wenn mich ein Thema interessiert."
+    },
+    {
+      "id": "d3",
+      "text": "Ich stelle so lange Fragen, bis die ganze Idee einen Sinn ergibt."
+    },
+    {
+      "id": "d4",
+      "text": "Ich bevorzuge eine lange, konzentrierte Sitzung gegenüber mehreren kurzen."
+    },
+    {
+      "id": "d5",
+      "text": "Ich verbinde neue Themen mit Dingen, die ich bereits weiß."
+    },
+    {
+      "id": "d6",
+      "text": "Es bringt mir mehr, ein Konzept zu verstehen, als Schritte auswendig zu lernen."
+    },
+    {
+      "id": "r1",
+      "text": "Ich teste mich selbst, anstatt nur meine Notizen noch einmal zu lesen."
+    },
+    {
+      "id": "r2",
+      "text": "Ich nutze Übungsfragen oder Karteikarten, um zu überprüfen, was ich weiß."
+    },
+    {
+      "id": "r3",
+      "text": "Ich versuche, ein Thema mit meinen eigenen Worten laut zu erklären."
+    },
+    {
+      "id": "r4",
+      "text": "Ich arbeite Beispiele durch, bevor ich mir die Antwort ansehe."
+    },
+    {
+      "id": "r5",
+      "text": "Ich gehe auf die Fragen zurück, die ich falsch gestellt habe, und versuche es noch einmal."
+    },
+    {
+      "id": "r6",
+      "text": "Ich mische verschiedene Themen in einer Übungseinheit, um zu sehen, was hängenbleibt."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Der Planer",
+      "tagline": "Sie fühlen sich ruhiger, wenn die Arbeit geplant ist.",
+      "summary": "Sie möchten wissen, was Sie wann tun und wie lange es dauern soll. Ein klarer Plan hilft Ihnen, loszulegen, ohne die Aufgabe eine Stunde lang umkreisen zu müssen.",
+      "strengths": [
+        "Verwandelt vage Fristen in konkrete nächste Schritte",
+        "Behält den Überblick über mehrere Motive, ohne Bälle fallen zu lassen",
+        "Beginnt früh genug, um die meisten Last-Minute-Paniken zu vermeiden",
+        "Erkennt, wenn ein Plan scheitert, bevor er zur Krise wird"
+      ],
+      "growth": [
+        "Ein chaotischer Tag kann zu Planung statt Lernen werden",
+        "Starre Pläne brechen schnell, wenn sich etwas ändert",
+        "Möglicherweise verbringen Sie mehr Zeit mit Organisieren als mit Lernen",
+        "Planen ist nicht Üben: Überprüfen Sie, woran Sie sich tatsächlich erinnern"
+      ],
+      "work": "Halten Sie den Plan übersichtlich: eine kurze Liste für heute und eine für die Woche. Schließen Sie es dann und starten Sie einen 25-minütigen Block. Überprüfen Sie, woran Sie sich erinnert haben, nicht nur, was Sie behandelt haben.",
+      "tips": [
+        "Planen Sie morgen in fünf Minuten heute Abend",
+        "Legen Sie pro Lernsitzung eine Aufgabe fest, die unbedingt erledigt werden muss",
+        "Verwenden Sie für die Planung einen Timer, damit es nicht zum Aufschieben kommt",
+        "Machen Sie den ersten Schritt so klein, dass Sie in zwei Minuten beginnen können"
+      ]
+    },
+    "sprint": {
+      "name": "Der Last-Minute-Sprinter",
+      "tagline": "Fristen machen einen wach – der Rest der Zeit ist der schwierige Teil.",
+      "summary": "Unter Druck kann man an einem Abend mehr schaffen als viele Menschen in einer Woche. Der Haken daran ist, dass ruhige Wochen vergehen und die Hektik Sie Schlaf, Ruhe und Durchhaltevermögen kostet.",
+      "strengths": [
+        "Schnell und konzentriert, wenn die Zeit knapp ist",
+        "Gut darin, eine Aufgabe auf das Wesentliche zu reduzieren",
+        "Kann auf einmal viel produzieren",
+        "Bleibt in Krisenzeiten ruhig – bis Sie es nicht mehr sind"
+      ],
+      "growth": [
+        "Das Pauken lässt schnell nach und macht müde",
+        "Große Projekte werden in die letzten Tage gequetscht",
+        "Möglicherweise vermeiden Sie den Anfang, weil sich das Ganze zu groß anfühlt",
+        "Es ist schwer, Ihre beste Arbeit von Ihrer überstürzten Arbeit zu unterscheiden"
+      ],
+      "work": "Nutzen Sie Ihr Sprint-Gehirn für einen kurzen ersten Entwurf und kommen Sie später noch einmal vorbei, um ihn zu verbessern. Fügen Sie am Abend vor der echten Frist eine kleine künstliche Frist hinzu.",
+      "tips": [
+        "Geben Sie einem Entwurf zwei Tage früher ein Fälligkeitsdatum",
+        "Stellen Sie einen 15-Minuten-Starttimer ein – das Ziel besteht darin, zu beginnen, nicht zu beenden",
+        "Teilen Sie die Aufgabe in drei kleine Meilensteine auf",
+        "Verbringen Sie nach einem Sprint 10 Minuten damit, das Gelernte aus dem Gedächtnis aufzuschreiben"
+      ]
+    },
+    "dive": {
+      "name": "Der Tiefentaucher",
+      "tagline": "Sie brauchen das Warum, bevor die Fakten hängen bleiben.",
+      "summary": "Sobald Sie ein Thema fesselt, lesen Sie weiter, stellen Fragen und machen weiter, bis es Klick macht. Diese Neugier ist ein echter Vorteil, solange man vor der Prüfung Luft schnappen kann.",
+      "strengths": [
+        "Versteht Ideen, anstatt sich auf das Auswendiglernen zu verlassen",
+        "Stellt gute Fragen",
+        "Erinnert sich an Dinge, die mit dem Gesamtbild zusammenhängen",
+        "Kann ein Thema in einfachen Worten erklären"
+      ],
+      "growth": [
+        "Möglicherweise vertiefen Sie sich in ein Thema und haben für den Rest keine Zeit mehr",
+        "Perfektionismus kann Sie vor der Prüfung aufhalten",
+        "Forschung fühlt sich auch dann produktiv an, wenn man sich an nichts erinnert",
+        "Es ist schwer aufzuhören, wenn etwas interessant ist – und schwer anzufangen, wenn es nicht interessant ist"
+      ],
+      "work": "Geben Sie jedem Tieftauchgang einen Timer und eine Stopplinie: Wenn der Timer klingelt, schreiben Sie eine kurze Zusammenfassung aus dem Gedächtnis und fahren Sie dann mit dem nächsten Thema fort.",
+      "tips": [
+        "Legen Sie vor dem Wechsel eine Obergrenze von 30 Minuten pro Thema fest",
+        "Beenden Sie jeden Deep Dive mit fünf kurzen Erinnerungsfragen",
+        "Halten Sie eine Parkplatzseite für Tangenten bereit",
+        "Überfliegen Sie zunächst den Prüfungsleitfaden und gehen Sie dann auf Unklarheiten ein"
+      ]
+    },
+    "recall": {
+      "name": "Der aktive Rückrufer",
+      "tagline": "Sie lernen, indem Sie sich selbst testen, nicht durch erneutes Lesen.",
+      "summary": "Sie bevorzugen Übungsfragen, Beispiele und das Erklären mit eigenen Worten. Dies ist eine der effektivsten Lernmethoden, sofern Sie zunächst prüfen, ob Sie die Grundlagen verstanden haben.",
+      "strengths": [
+        "Überprüft, was Sie wissen, anstatt Annahmen zu treffen",
+        "Lernt schnell aus Fehlern",
+        "Gut darin, Lücken vor der Prüfung zu erkennen",
+        "Aktiv in der Praxis und Diskussionen"
+      ],
+      "growth": [
+        "Üben, bevor man etwas versteht, kann einem die falsche Methode beibringen",
+        "Möglicherweise überspringen Sie grundlegendes Material und übersehen eine Lücke",
+        "Es kann sich langsamer anfühlen als Lesen – das ist der Punkt",
+        "Sie benötigen noch einen kurzen Überblick, bevor Sie mit dem Testen beginnen"
+      ],
+      "work": "Überfliegen Sie das Thema einmal, um sich einen Überblick zu verschaffen, und stürzen Sie sich dann in die Fragen. Führen Sie eine kurze Liste mit den Fehlern, die Sie gemacht haben, und versuchen Sie es am nächsten Tag noch einmal.",
+      "tips": [
+        "Schließen Sie das Buch und schreiben Sie aus dem Gedächtnis auf, woran Sie sich erinnern",
+        "Stellen Sie eine Frage, bevor Sie das Kapitel lesen",
+        "Erklären Sie einem Freund oder einem freien Stuhl ein Thema",
+        "Gehen Sie verpasste Fragen nach einem Tag und dann nach einer Woche noch einmal durch"
+      ]
+    }
+  }
+}

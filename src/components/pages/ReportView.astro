@@ -115,6 +115,8 @@ const ui = {
       emailFailed: string;
       retake: string;
       allTests: string;
+      copyPrompt: string;
+      copied: string;
     }
 
     interface EmailDelivery {
@@ -123,6 +125,21 @@ const ui = {
     }
 
     const UI = JSON.parse(document.getElementById('report-ui')!.textContent || '{}') as ReportUi;
+
+    // Copy buttons inside rich report blocks ("prompts" kind).
+    document.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement | null;
+      const btn = target?.closest?.('[data-copy-value]') as HTMLButtonElement | null;
+      if (!btn) return;
+      const text = btn.getAttribute('data-copy-value') || '';
+      const done = () => {
+        btn.textContent = UI.copied || 'Copied';
+        window.setTimeout(() => {
+          btn.textContent = UI.copyPrompt || 'Copy prompt';
+        }, 1500);
+      };
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done).catch(() => {});
+    });
     const fill = (tpl: string, vars: Record<string, string | number> = {}) =>
       (tpl || '').replace(/\{(\w+)\}/g, (_, key: string) => (key in vars ? String(vars[key]) : `{${key}}`));
 
@@ -221,8 +238,12 @@ const ui = {
     }
     interface ReportBlock {
       title: string;
+      kind?: 'text' | 'prompts' | 'checklist' | 'steps' | 'table' | 'script' | 'quote';
       paragraphs?: string[];
       bullets?: string[];
+      headers?: string[];
+      rows?: string[][];
+      note?: string;
     }
     interface GenericReport {
       headline: string;
@@ -409,22 +430,68 @@ const ui = {
       if (btn) btn.addEventListener('click', () => void startCheckout(btn));
     }
 
-    function blocksHtml(blocks: ReportBlock[] | undefined): string {
-      return (blocks || [])
-        .map(
-          (b) => `
+    function blockHtml(b: ReportBlock): string {
+      const kind = b.kind || 'text';
+      const title = `<h2 class="mb-3 text-xl font-bold font-heading">${esc(b.title)}</h2>`;
+      const paras = (b.paragraphs || []).map((p) => `<p class="mb-3 text-gray-800 dark:text-slate-200">${esc(p)}</p>`).join('');
+      const note = b.note ? `<p class="mt-3 text-sm text-muted">${esc(b.note)}</p>` : '';
+      const plainBullets = b.bullets?.length
+        ? `<ul class="list-disc space-y-1.5 pl-5 text-gray-800 dark:text-slate-200">${b.bullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`
+        : '';
+      let inner = '';
+      if (kind === 'prompts' && b.bullets?.length) {
+        inner = `<div class="space-y-3">${b.bullets
+          .map(
+            (x) => `
+            <div class="rounded-2xl border border-primary/20 bg-indigo-50/60 p-4 dark:border-primary/30 dark:bg-indigo-500/10">
+              <p class="mb-3 whitespace-pre-line text-gray-800 dark:text-slate-200">${esc(x)}</p>
+              <button type="button" data-copy-value="${esc(x)}" class="rounded-full border border-primary/30 bg-white px-3 py-1 text-xs font-semibold text-primary hover:bg-indigo-50 dark:bg-slate-900 dark:text-indigo-300">${esc(UI.copyPrompt)}</button>
+            </div>`
+          )
+          .join('')}</div>`;
+      } else if (kind === 'checklist' && b.bullets?.length) {
+        inner = `<ul class="space-y-2.5 text-gray-800 dark:text-slate-200">${b.bullets
+          .map(
+            (x) =>
+              `<li class="flex gap-3"><span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md border-2 border-primary/40 text-primary" aria-hidden="true">✓</span><span>${esc(x)}</span></li>`
+          )
+          .join('')}</ul>`;
+      } else if (kind === 'steps' && b.bullets?.length) {
+        inner = `<ol class="space-y-3 text-gray-800 dark:text-slate-200">${b.bullets
+          .map(
+            (x, i) =>
+              `<li class="flex gap-3"><span class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">${i + 1}</span><span class="pt-0.5">${esc(x)}</span></li>`
+          )
+          .join('')}</ol>`;
+      } else if (kind === 'table' && b.headers?.length && b.rows?.length) {
+        inner = `<div class="overflow-x-auto"><table class="w-full min-w-[480px] border-collapse text-left text-sm">
+          <thead><tr>${b.headers.map((h) => `<th class="border-b-2 border-primary/30 px-3 py-2 font-bold text-gray-900 dark:text-white">${esc(h)}</th>`).join('')}</tr></thead>
+          <tbody>${b.rows
+            .map(
+              (r) =>
+                `<tr class="align-top">${r.map((c) => `<td class="border-b border-gray-200 px-3 py-2 text-gray-800 dark:border-slate-700 dark:text-slate-200">${esc(c)}</td>`).join('')}</tr>`
+            )
+            .join('')}</tbody></table></div>`;
+      } else if (kind === 'script' && b.paragraphs?.length) {
+        inner = `<div class="rounded-2xl border-l-4 border-primary bg-gray-50 p-4 dark:bg-slate-800/80">${b.paragraphs
+          .map((p) => `<p class="mb-2 whitespace-pre-line text-gray-800 last:mb-0 dark:text-slate-200">${esc(p)}</p>`)
+          .join('')}${plainBullets ? `<div class="mt-3">${plainBullets}</div>` : ''}</div>`;
+      } else if (kind === 'quote' && b.paragraphs?.length) {
+        inner = `<blockquote class="rounded-2xl bg-gradient-to-r from-indigo-50 to-violet-50 p-5 text-lg font-medium italic text-gray-900 dark:from-indigo-500/15 dark:to-violet-500/10 dark:text-slate-100">${b.paragraphs
+          .map((p) => `<p class="mb-2 last:mb-0">${esc(p)}</p>`)
+          .join('')}</blockquote>`;
+      } else {
+        inner = `${paras}${plainBullets}`;
+      }
+      return `
           <section class="relative overflow-hidden rounded-3xl border border-gray-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-900">
             <div class="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-sky-400 via-primary to-violet-500" aria-hidden="true"></div>
-            <h2 class="mb-3 text-xl font-bold font-heading">${esc(b.title)}</h2>
-            ${(b.paragraphs || []).map((p) => `<p class="mb-3 text-gray-800 dark:text-slate-200">${esc(p)}</p>`).join('')}
-            ${
-              b.bullets?.length
-                ? `<ul class="list-disc space-y-1 pl-5 text-gray-800 dark:text-slate-200">${b.bullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`
-                : ''
-            }
-          </section>`
-        )
-        .join('');
+            ${title}${inner}${note}
+          </section>`;
+    }
+
+    function blocksHtml(blocks: ReportBlock[] | undefined): string {
+      return (blocks || []).map(blockHtml).join('');
     }
 
     function renderPaidCareer(

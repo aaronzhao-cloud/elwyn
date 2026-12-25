@@ -1,0 +1,300 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "title": "Study Habits Quiz",
+  "navTitle": "Study Habits",
+  "tagline": "See how you actually study — and the one habit to fix first",
+  "metaDescription": "Free 24-question study habits quiz for students. Find your study style — Planner, Sprinter, Deep Diver or Active Recaller — then unlock your fix plan for $6.90.",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "resultLabel": "Your study style",
+  "resultMeta": "One of four study styles",
+  "barsTitle": "Your four study habits",
+  "showBars": true,
+  "locked": [
+    "Your main study style and what it says about how you learn best",
+    "The habit that helps you most — and the one that quietly costs you marks",
+    "A realistic fix plan for your next study week",
+    "How to mix in the missing habits without rebuilding your whole routine",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide about study habits, not an assessment of intelligence or ability. It is not academic or psychological advice — use it as a starting point and adjust it to your course.",
+  "intro": [
+    "Most students do not have a study problem — they have a habit problem. This 24-question study habits quiz looks at four habits that matter more than talent: planning ahead, working with deadlines, going deep until you understand, and testing yourself instead of rereading.",
+    "It is written for high school and college students (and parents helping a student). See your main study style free; unlock the full guide for $6.90 with the habit to fix first and a simple plan for your next study week."
+  ],
+  "highlights": [
+    "The Planner — plans the work, starts early and keeps the week in view",
+    "The Last-Minute Sprinter — focused under pressure, slow to start without a deadline",
+    "The Deep Diver — needs to understand the why before memorising",
+    "The Active Recaller — learns by testing, practising and explaining"
+  ],
+  "faq": [
+    {
+      "q": "Is this the same as a learning style test?",
+      "a": "No. A learning style test asks how you prefer to take in information (visual, listening, reading, hands-on). This quiz looks at what you actually do when you study — planning, starting, understanding and practising — which is easier to change."
+    },
+    {
+      "q": "Is it for high school or college students?",
+      "a": "Both. The questions are written in plain language for high school and college students, and adults going back to study. Parents can also take it to understand how their student works."
+    },
+    {
+      "q": "How accurate is a free study habits quiz?",
+      "a": "It is a reflection tool, not a prediction of grades. It shows which habits you rely on most. Use the result to pick one small change to try this week, then notice whether it helps."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your main study style and the four habit score bars. Paid ($6.90, one time): the full guide with your strongest habit, the habit costing you most, fixes for your style and a one-week plan."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "The Planner"
+    },
+    {
+      "key": "sprint",
+      "name": "The Last-Minute Sprinter"
+    },
+    {
+      "key": "dive",
+      "name": "The Deep Diver"
+    },
+    {
+      "key": "recall",
+      "name": "The Active Recaller"
+    }
+  ],
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "questions": [
+    {
+      "id": "p1",
+      "dim": "plan",
+      "text": "I write down what I need to study before I start."
+    },
+    {
+      "id": "p2",
+      "dim": "plan",
+      "text": "I break bigger topics into smaller tasks with dates."
+    },
+    {
+      "id": "p3",
+      "dim": "plan",
+      "text": "I usually know what to do next in a study session."
+    },
+    {
+      "id": "p4",
+      "dim": "plan",
+      "text": "I keep a simple schedule or to-do list for schoolwork."
+    },
+    {
+      "id": "p5",
+      "dim": "plan",
+      "text": "I start assignments early enough to avoid a last-minute rush."
+    },
+    {
+      "id": "p6",
+      "dim": "plan",
+      "text": "I check my plan and adjust it when something takes longer than expected."
+    },
+    {
+      "id": "s1",
+      "dim": "sprint",
+      "text": "I do my best work when a deadline is close."
+    },
+    {
+      "id": "s2",
+      "dim": "sprint",
+      "text": "I often start assignments a day or two before they are due."
+    },
+    {
+      "id": "s3",
+      "dim": "sprint",
+      "text": "A bit of time pressure helps me focus."
+    },
+    {
+      "id": "s4",
+      "dim": "sprint",
+      "text": "I put off boring tasks until they become urgent."
+    },
+    {
+      "id": "s5",
+      "dim": "sprint",
+      "text": "I can write or revise a lot in one short burst."
+    },
+    {
+      "id": "s6",
+      "dim": "sprint",
+      "text": "Without a deadline, I find it hard to get started."
+    },
+    {
+      "id": "d1",
+      "dim": "dive",
+      "text": "I want to understand why something works before memorising it."
+    },
+    {
+      "id": "d2",
+      "dim": "dive",
+      "text": "I read extra material when a topic interests me."
+    },
+    {
+      "id": "d3",
+      "dim": "dive",
+      "text": "I keep asking questions until the whole idea makes sense."
+    },
+    {
+      "id": "d4",
+      "dim": "dive",
+      "text": "I prefer one long focused session to several short ones."
+    },
+    {
+      "id": "d5",
+      "dim": "dive",
+      "text": "I connect new topics to things I already know."
+    },
+    {
+      "id": "d6",
+      "dim": "dive",
+      "text": "I get more out of understanding a concept than memorising steps."
+    },
+    {
+      "id": "r1",
+      "dim": "recall",
+      "text": "I test myself instead of just rereading my notes."
+    },
+    {
+      "id": "r2",
+      "dim": "recall",
+      "text": "I use practice questions or flashcards to check what I know."
+    },
+    {
+      "id": "r3",
+      "dim": "recall",
+      "text": "I try to explain a topic out loud in my own words."
+    },
+    {
+      "id": "r4",
+      "dim": "recall",
+      "text": "I work through examples before looking at the answer."
+    },
+    {
+      "id": "r5",
+      "dim": "recall",
+      "text": "I go back to the questions I got wrong and try them again."
+    },
+    {
+      "id": "r6",
+      "dim": "recall",
+      "text": "I mix different topics in one practice session to see what sticks."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "The Planner",
+      "tagline": "You feel calmer when the work is mapped out.",
+      "summary": "You like to know what you are doing, when, and how long it should take. A clear plan helps you start without circling the task for an hour.",
+      "strengths": [
+        "Turns vague deadlines into concrete next steps",
+        "Keeps track of several subjects without dropping balls",
+        "Starts early enough to avoid most last-minute panics",
+        "Spots when a plan is slipping before it becomes a crisis"
+      ],
+      "growth": [
+        "A messy day can turn into planning instead of studying",
+        "Rigid plans break easily when something changes",
+        "You may spend more time organising than learning",
+        "Planning is not practising: check what you actually remember"
+      ],
+      "work": "Keep the plan light: one short list for today and one for the week. Then close it and start a 25-minute block. Review what you remembered, not just what you covered.",
+      "tips": [
+        "Plan tomorrow in five minutes tonight",
+        "Set one must-finish task per study session",
+        "Use a timer for planning so it does not become procrastination",
+        "Make the first step small enough to start in two minutes"
+      ]
+    },
+    "sprint": {
+      "name": "The Last-Minute Sprinter",
+      "tagline": "Deadlines wake you up — the rest of the time is the hard part.",
+      "summary": "Under pressure you can get more done in one evening than many people do in a week. The catch is that quiet weeks slip away, and the rush costs you sleep, calm and staying power.",
+      "strengths": [
+        "Fast and focused when time is short",
+        "Good at cutting a task down to what matters",
+        "Can produce a lot in one burst",
+        "Stays calm in a crunch — until you are not"
+      ],
+      "growth": [
+        "Cramming fades fast and leaves you tired",
+        "Big projects get squeezed into the last days",
+        "You may avoid starting because the whole thing feels too big",
+        "Hard to tell your best work from your rushed work"
+      ],
+      "work": "Use your sprint brain for a short first draft, then come back later to improve it. Add one small artificial deadline the night before the real one.",
+      "tips": [
+        "Give a draft a due date two days early",
+        "Set a 15-minute start timer — the goal is to begin, not finish",
+        "Split the assignment into three tiny milestones",
+        "After a sprint, spend 10 minutes writing what you learned from memory"
+      ]
+    },
+    "dive": {
+      "name": "The Deep Diver",
+      "tagline": "You need the why before the facts stick.",
+      "summary": "Once a topic hooks you, you read around it, ask questions and keep going until it clicks. That curiosity is a real advantage, as long as you can come up for air before the test.",
+      "strengths": [
+        "Understands ideas instead of relying on memorising",
+        "Asks good questions",
+        "Remembers things that connect to the bigger picture",
+        "Can explain a topic in plain words"
+      ],
+      "growth": [
+        "You may dive into one topic and run out of time for the rest",
+        "Perfectionism can stall you before the test",
+        "Research feels productive even when nothing is recalled",
+        "Hard to stop when something is interesting — and hard to start when it is not"
+      ],
+      "work": "Give each deep dive a timer and a stopping line: when the timer rings, write a short summary from memory, then move on to the next topic.",
+      "tips": [
+        "Set a 30-minute cap per topic before switching",
+        "End each deep dive with five quick recall questions",
+        "Keep one parking-lot page for tangents",
+        "Skim the exam guide first, then dive into what is unclear"
+      ]
+    },
+    "recall": {
+      "name": "The Active Recaller",
+      "tagline": "You learn by testing yourself, not by reading again.",
+      "summary": "You prefer practice questions, examples and explaining things in your own words. That is one of the most effective ways to study, as long as you check you understand the basics first.",
+      "strengths": [
+        "Checks what you know instead of assuming",
+        "Learns from mistakes quickly",
+        "Good at spotting gaps before the exam",
+        "Active in practice and discussions"
+      ],
+      "growth": [
+        "Practising before understanding can teach you the wrong method",
+        "You may skip basic material and miss a gap",
+        "It can feel slower than reading — that is the point",
+        "You still need a quick overview before you start testing"
+      ],
+      "work": "Skim the topic once for the big picture, then jump into questions. Keep a short list of what you got wrong and retry those first the next day.",
+      "tips": [
+        "Close the book and write what you remember from memory",
+        "Do one past question before reading the chapter",
+        "Explain a topic to a friend or an empty chair",
+        "Revisit missed questions after one day, then after one week"
+      ]
+    }
+  }
+}

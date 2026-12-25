@@ -163,7 +163,9 @@
     "tryFreeText": "{n} vragen, ongeveer {min} minuten. Bekijk uw resultaat voordat u beslist over het volledige rapport.",
     "otherTests": "Overige testen:",
     "seeAll": "Bekijk alle testen",
-    "barsFreeItem": "Uw scorebalken voor elk gebied"
+    "barsFreeItem": "Uw scorebalken voor elk gebied",
+    "sampleHeading": "Hoe een resultaat eruit ziet",
+    "sampleNote": "Voorbeeld uit één resultaat: uw eigen resultaat en het volledige rapport zijn geschreven op basis van uw antwoorden."
   },
   "quiz": {
     "questionOf": "Vraag {n} van {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Je top 3 wedstrijden",
     "sampleTitle": "Een greep uit uw volledige rapport",
     "sampleMore": "De rest van dit gedeelte – uw sterke punten, hiaten die moeten worden gedicht en een plan voor 90 dagen – staat in het volledige rapport.",
-    "sampleReportLink": "Bekijk een volledig voorbeeldrapport →"
+    "sampleReportLink": "Bekijk een volledig voorbeeldrapport →",
+    "copyPrompt": "Kopieer prompt",
+    "copied": "Gekopieerd"
   },
   "server": {
     "blockStrengths": "Jouw sterke punten",

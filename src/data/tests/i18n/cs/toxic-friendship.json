@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Toxický kvíz přátelství",
+  "navTitle": "Toxické přátelství",
+  "tagline": "Všimněte si červených vlajek – a uvidíte, co vás toto přátelství stojí",
+  "metaDescription": "Zdarma 20-otázkový kvíz toxického přátelství. Zkontrolujte červené vlajky respektu, dávání a přijímání, důvěře a energii a poté odemkněte svého průvodce dalším krokem za 5,90 $.",
+  "resultLabel": "Vaše přátelství s červenou vlajkou",
+  "resultMeta": "Na základě respektu, rovnováhy, důvěry a toho, jak se poté cítíte",
+  "barsTitle": "Vaše čtyři skóre s červenou vlajkou",
+  "disclaimer": "Tato zpráva je průvodcem sebereflexe o vzorcích přátelství, nikoli diagnózou jiné osoby nebo terapie. Pokud vám přátelství připadá nebezpečné nebo urážlivé nebo máte strach, promluvte si s někým, komu důvěřujete, nebo s kvalifikovaným odborníkem.",
+  "locked": [
+    "Co znamená vaše červená vlajka – a co neznamená",
+    "Která oblast vás stojí nejvíce: respekt, rovnováha, důvěra nebo energie",
+    "Jak otestovat, zda se vzor skutečně děje",
+    "Skripty pro nastavení hranice nebo krok zpět",
+    "Kdy mluvit s někým, komu důvěřujete, nebo s profesionálem",
+    "Čisté PDF, které si můžete ponechat"
+  ],
+  "intro": [
+    "Ne každé tvrdé přátelství je toxické – a ne každé přátelství, které se cítí dobře, je zdravé. Tento kvíz s 20 otázkami se zaměřuje na čtyři místa, kde se obvykle objevují červené vlajky: respekt, dávat a brát, důvěřovat a jak se cítíte po společně stráveném čase.",
+    "Přemýšlejte o jednom blízkém přátelství, které jste měli na mysli, odpovězte upřímně a uvidíte, že vaše červená vlajka je volná. Odemkněte si úplného průvodce za 5,90 $, abyste viděli, který vzor vás stojí nejvíce a co říct nebo udělat dál."
+  ],
+  "highlights": [
+    "Respekt – hranice, škádlení a to, jak se k vám chová, když říkáte ne",
+    "Dej-a-vezmi — kdo natáhne ruku, naslouchá a vynaloží úsilí",
+    "Důvěra — upřímnost, zachování důvěry a ukázání se, když na tom záleží",
+    "Energie — jak se cítíte před, během a po čase s tímto přítelem"
+  ],
+  "faq": [
+    {
+      "q": "Znamená vysoké skóre, že můj přítel je toxický?",
+      "a": "Ne – to znamená, že se ve vašich odpovědích objevilo několik vzorů červené vlajky. I takhle může vypadat jeden špatný týden nebo drsná záplata. Použijte výsledek k povšimnutí vzorů, nikoli k označení osoby."
+    },
+    {
+      "q": "Je to test pro jednoho přítele nebo pro skupinu přátel?",
+      "a": "Píše se o jednom blízkém přátelství najednou. Pokud červené vlajky pocházejí od celé skupiny, vezměte to jednou o skupině obecně a jednou o osobě, která vás nejvíce vyčerpává."
+    },
+    {
+      "q": "Co když je přátelství skutečně zneužívající?",
+      "a": "Tento kvíz vám to nemůže říct. Pokud se cítíte strach, ovládáte se nebo nejste v bezpečí, nebo pokud vám někdo vyhrožuje, promluvte si s někým, komu důvěřujete, nebo s místní službou podpory. V případě nouze kontaktujte místní záchrannou službu."
+    },
+    {
+      "q": "Co je zdarma a co je placené?",
+      "a": "Zdarma: vaše úroveň s červenou vlajkou a čtyři skóre oblastí. Placené (5,90 $, jednorázově): bližší pohled na oblast, která vás stojí nejvíce, kontrolní seznam reality a skripty pro hranici nebo krok zpět."
+    },
+    {
+      "q": "Potřebuji účet nebo e-mail?",
+      "a": "Není potřeba žádný účet. Vaše odpovědi jsou propojeny s odkazem na soukromou zprávu a platbu provádí Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respekt a hranice"
+    },
+    {
+      "key": "balance",
+      "name": "Dávat a brát"
+    },
+    {
+      "key": "trust",
+      "name": "Důvěra & upřímnost"
+    },
+    {
+      "key": "energy",
+      "name": "Jak se cítíte po"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Cítím, že si musím dávat pozor na to, co říkám kolem tohoto přítele."
+    },
+    {
+      "id": "rs2",
+      "text": "Tento přítel dělá vtipy na můj účet, i když je požádám, aby přestali."
+    },
+    {
+      "id": "rs3",
+      "text": "Moje hranice jsou ignorovány nebo se o nich mluví."
+    },
+    {
+      "id": "rs4",
+      "text": "Cítím se souzený za volby, které mě dělají šťastným."
+    },
+    {
+      "id": "rs5",
+      "text": "Tento přítel je naštvaný, když říkám ne nebo se nemůžu sejít."
+    },
+    {
+      "id": "ba1",
+      "text": "Obvykle jsem ten, kdo sáhne jako první nebo dělá plány."
+    },
+    {
+      "id": "ba2",
+      "text": "Většinu poslouchám, když spolu mluvíme."
+    },
+    {
+      "id": "ba3",
+      "text": "Když potřebuji podporu, je těžké tohoto přítele dosáhnout."
+    },
+    {
+      "id": "ba4",
+      "text": "Přátelství má pocit, že musí odpovídat jejich rozvrhu a náladě."
+    },
+    {
+      "id": "ba5",
+      "text": "Vynaložil jsem více úsilí, než jsem se vrátil."
+    },
+    {
+      "id": "tr1",
+      "text": "Nechávám si od tohoto přítele nějaké novinky, protože nevěřím, jak budou reagovat."
+    },
+    {
+      "id": "tr2",
+      "text": "Věci, které říkám tomuto příteli v soukromí, se mi vrátily prostřednictvím jiných."
+    },
+    {
+      "id": "tr3",
+      "text": "Tento přítel ruší plány na poslední chvíli bez velké omluvy."
+    },
+    {
+      "id": "tr4",
+      "text": "Přistihl jsem tohoto přítele, jak mi přehání nebo lže."
+    },
+    {
+      "id": "tr5",
+      "text": "Nejsem si jistý, zda je tento přítel na mé straně, když nejsem poblíž."
+    },
+    {
+      "id": "en1",
+      "text": "Po čase stráveném s tímto přítelem se cítím vyčerpaný nebo nesvůj."
+    },
+    {
+      "id": "en2",
+      "text": "Často si naše rozhovory přehrávám a přemýšlím, jestli jsem neřekl něco špatně."
+    },
+    {
+      "id": "en3",
+      "text": "Skoro se bojím setkání, i když mě to dříve bavilo."
+    },
+    {
+      "id": "en4",
+      "text": "Tím, že jsem s nimi kamarád, jsem nervózní nebo nervózní."
+    },
+    {
+      "id": "en5",
+      "text": "Cítím se víc jako já, když jsem si od nich odpočinul."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Pevná půda",
+      "tagline": "Několik červených vlajek – toto přátelství se většinou cítí bezpečně.",
+      "summary": "Většinu času se cítíte respektováni, slyšeni a v pohodě. Každé přátelství má těžké dny, ale základy – důvěra, dávat a brát a cítit se jako vy – jsou na místě.",
+      "strengths": [
+        "Můžete být upřímní, aniž byste se připravovali na špatnou reakci",
+        "Úsilí a péče jdou oběma směry",
+        "Když je uvidíte, cítíte se lépe, ne hůř"
+      ],
+      "growth": [
+        "Nízké skóre nyní neznamená, že přátelství běží na autopilota",
+        "Malá podráždění se snáze vyvolávají brzy než pozdě",
+        "Pokud několik odpovědí vyčnívá, sledujte tuto oblast"
+      ],
+      "work": "Pokračujte v tom, co funguje: řekněte malou věc, než se z ní stane velká věc, nepřestávejte se kontrolovat a dejte jim výhodu pochybností, když týden uteče stranou.",
+      "tips": [
+        "Řekněte jim tento týden jednu věc, které si na přátelství vážíte",
+        "Udělejte jednu malou nepříjemnost brzy místo toho, abyste ji nechali stavět",
+        "Zkontrolujte jednu oblast, kde bylo vaše skóre nejvyšší",
+        "Udělejte prostor pro přátelství i mimo toto"
+      ]
+    },
+    "mixed": {
+      "name": "Smíšené signály",
+      "tagline": "Jsou tam dobré části – a několik vzorů, které stojí za to sledovat.",
+      "summary": "Toto přátelství má v sobě skutečnou vřelost, ale některé odpovědi poukazují na vzorce, které by vás mohly unavit, pokud se budou neustále opakovat. Včasné pojmenování vzoru je jednodušší než čekat na bod zlomu.",
+      "strengths": [
+        "V přátelství můžete stále vidět to dobré",
+        "Jste k sobě dostatečně upřímní, abyste si všimli vzoru",
+        "Existuje prostor pro resetování podmínek, než to ztěžkne"
+      ],
+      "growth": [
+        "Nechat malé věci klouzat je může proměnit v zášť",
+        "Můžete se obviňovat, když ten druhý překračuje čáru",
+        "Jednostranné návyky se mohou stát výchozími, pokud je nikdo nepojmenuje"
+      ],
+      "work": "Vyberte oblast s nejvyšším skóre a pojmenujte přímo jednu maličkost: co se stalo, jaké to ve vás vyvolalo pocity a co byste místo toho chtěli. Všimněte si, jak reagují.",
+      "tips": [
+        "Zapište si dva nedávné momenty, které vás trápily – pouze fakta",
+        "Požádejte o jednu konkrétní změnu, ne o seznam starých křivd",
+        "Sledujte, zda se vzorec po vyslovení změní",
+        "Nechte si jednu zásuvku mimo toto přátelství"
+      ]
+    },
+    "redflags": {
+      "name": "Spousta červených vlajek",
+      "tagline": "Několik vzorců vás bolí – toto přátelství stojí víc, než dává.",
+      "summary": "Vaše odpovědi zobrazují vzory červené vlajky ve více než jedné oblasti. Možná se již upravujete, děláte většinu práce nebo se připravujete na reakci. To je hodně na nošení v něčem, co má být bezpečné místo.",
+      "strengths": [
+        "Všímáte si vzoru, místo abyste se za něj obviňovali",
+        "Pořád vám může na někom záležet a potřebujete větší odstup",
+        "Víte, jak vypadá respekt – tady ho nemáte dost"
+      ],
+      "growth": [
+        "Zůstat potichu, aby byl klid, to obvykle zhoršuje",
+        "Možná se omlouváte za chování, které byste za přítele nepřijali",
+        "Větší pokus málokdy opraví vzor, který se snažíte opravit pouze vy"
+      ],
+      "work": "Vyberte si jednu hranici, která se bude držet měsíc – téma, o kterém nebudete diskutovat, čas, kdy nebudete k dispozici, nebo typ vtipu, u kterého nezůstanete. Řekněte jim to jednou, v klidu, a pak to dodržujte.",
+      "tips": [
+        "Zapište si hranici jednou větou, než ji vyslovíte",
+        "Řekněte to jednou a pak nechejte své činy, aby to nesly",
+        "Promluvte si s jednou důvěryhodnou osobou mimo přátelství",
+        "Naplánujte si čas s lidmi, díky kterým se budete cítit lehčí"
+      ]
+    },
+    "draining": {
+      "name": "Vypouštěcí vzor",
+      "tagline": "Toto přátelství si vybírá vážnou daň – nemusíte ho stále vstřebávat.",
+      "summary": "Vaše odpovědi ukazují vysoký počet červených vlajek. Před setkáním můžete pociťovat úzkost, po setkání vyčerpaní a nejisté, kde stojíte. Přátelství by vás nemělo nechat takhle vzpružit.",
+      "strengths": [
+        "Důvěřujete svým vlastním zkušenostem",
+        "Hledáte cestu vpřed, místo abyste jen vydrželi",
+        "Zasloužíte si podporu a nemusíte to řešit sami"
+      ],
+      "growth": [
+        "Ignorování se může stát izolací od ostatních lidí",
+        "Konfrontace není vždy bezpečná – vzdálenost může být bezpečnější",
+        "Možná budete potřebovat podporu nad rámec jednoho kvízu, abyste to rozmotali"
+      ],
+      "work": "Ustupte o dva týdny zpět: zkraťte odpovědi, řekněte ne volitelným plánům a všímejte si, jak se cítíte. Řekněte jednomu důvěryhodnému příteli nebo se zeptejte poradce, čeho jste si všimli. Pokud se někdy nebudete cítit bezpečně, kontaktujte místní podporu nebo pohotovostní služby.",
+      "tips": [
+        "Než se rozhodnete pro něco trvalého, zkuste si udělat krátkou přestávku",
+        "Udržujte konverzace s nimi nízké a krátké",
+        "Řekněte někomu, komu důvěřujete, co se děje",
+        "Napište si, jak chcete, aby přátelství vypadalo příští měsíc"
+      ]
+    }
+  }
+}

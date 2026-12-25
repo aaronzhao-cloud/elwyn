@@ -159,10 +159,24 @@ export function buildPreview(test: TestDef, scores: GenericScores): TestPreview 
   };
 }
 
+/**
+ * A flexible paid-report block. The model can return plain text or pick a richer layout
+ * ("kind") tailored to the content — the UI renders each kind natively and the PDF flattens it.
+ */
+export type ReportBlockKind = 'text' | 'prompts' | 'checklist' | 'steps' | 'table' | 'script' | 'quote';
+
+export const REPORT_BLOCK_KINDS: ReportBlockKind[] = ['text', 'prompts', 'checklist', 'steps', 'table', 'script', 'quote'];
+
 export interface ReportBlock {
   title: string;
+  kind?: ReportBlockKind;
   paragraphs?: string[];
   bullets?: string[];
+  /** Table layout (kind="table"): 2-5 header labels and rows with the same number of cells. */
+  headers?: string[];
+  rows?: string[][];
+  /** Optional short footnote printed under the block. */
+  note?: string;
 }
 
 export interface GenericReport {
@@ -175,7 +189,7 @@ export interface GenericReport {
 }
 
 /** Version of the paid generic report shape. Bump to regenerate reports stored under an older prompt. */
-export const GENERIC_REPORT_VERSION = 2;
+export const GENERIC_REPORT_VERSION = 3;
 
 /** Deterministic report used when AI is not configured or fails. `test` should already be localised. */
 export function buildGenericReport(test: TestDef, scores: GenericScores, lang: SiteLang = 'en'): GenericReport {

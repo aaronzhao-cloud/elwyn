@@ -6,9 +6,11 @@ import {
   buildGenericReport,
   GENERIC_REPORT_VERSION,
   resolveResult,
+  REPORT_BLOCK_KINDS,
   type GenericReport,
   type GenericScores,
   type ReportBlock,
+  type ReportBlockKind,
 } from './engine.ts';
 import { ENGLISH_NAME, type SiteLang } from '../../src/i18n/config.ts';
 import { getMessages } from '../../src/i18n/messages/index.ts';
@@ -38,7 +40,7 @@ export interface Report {
   disclaimer: string;
 }
 
-export const REPORT_VERSION = 4;
+export const REPORT_VERSION = 5;
 
 const DISCLAIMER =
   'This report is a self-reflection tool built from your own answers. It is not a psychological diagnosis, and a match score is not a promise of job success.';
@@ -169,21 +171,75 @@ function strArray(v: unknown, fallback: string[]): string[] {
   return out.length ? out : fallback;
 }
 
-/** Normalizes AI-written bonus sections (AI edge / prompt pack / action plan). Invalid items are dropped. */
+const BLOCK_KINDS = new Set<string>(REPORT_BLOCK_KINDS);
+
+/**
+ * Normalizes one AI-written bonus block. The model may pick a rich layout via `kind`
+ * (prompts / checklist / steps / table / script / quote); unsupported or malformed rich
+ * blocks degrade to plain text so nothing broken ever reaches the page.
+ */
+export function normalizeReportBlock(raw: unknown): ReportBlock | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const b = raw as Record<string, unknown>;
+  const title = typeof b.title === 'string' && b.title.trim() ? b.title.trim().slice(0, 140) : '';
+  if (!title) return null;
+  const note = typeof b.note === 'string' && b.note.trim() ? b.note.trim().slice(0, 300) : undefined;
+  const paragraphs = textList(b.paragraphs, 4);
+  const bullets = textList(b.bullets, 8);
+  const askedKind = typeof b.kind === 'string' ? b.kind.trim().toLowerCase() : 'text';
+  let kind: ReportBlockKind = BLOCK_KINDS.has(askedKind) ? (askedKind as ReportBlockKind) : 'text';
+
+  if (kind === 'table') {
+    const rawHeaders = textList(b.headers, 5);
+    const rawRows = Array.isArray(b.rows) ? b.rows.slice(0, 8) : [];
+    if (rawHeaders && rawHeaders.length >= 2 && rawRows.length) {
+      const width = rawHeaders.length;
+      const rows = rawRows
+        .map((row) => {
+          if (!Array.isArray(row)) return null;
+          const cells = row.filter((c) => typeof c === 'string' || typeof c === 'number').map((c) => String(c).trim());
+          if (cells.length < 2) return null;
+          const fixed = cells.slice(0, width);
+          while (fixed.length < width) fixed.push('');
+          return fixed.map((c) => c.slice(0, 120));
+        })
+        .filter((r): r is string[] => r !== null);
+      if (rows.length) {
+        return { title, kind, headers: rawHeaders, rows, ...(note ? { note } : {}) };
+      }
+    }
+    kind = 'text';
+  }
+
+  if (kind === 'prompts' || kind === 'checklist' || kind === 'steps') {
+    if (bullets?.length) return { title, kind, bullets, ...(note ? { note } : {}) };
+    kind = 'text';
+  }
+
+  if (kind === 'script' || kind === 'quote') {
+    if (paragraphs?.length) return { title, kind, paragraphs, ...(bullets ? { bullets } : {}), ...(note ? { note } : {}) };
+    kind = 'text';
+  }
+
+  if (!paragraphs && !bullets) return null;
+  return {
+    title,
+    ...(askedKind === 'text' ? {} : { kind: 'text' as const }),
+    ...(paragraphs ? { paragraphs } : {}),
+    ...(bullets ? { bullets } : {}),
+    ...(note ? { note } : {}),
+  };
+}
+
+/** Normalizes AI-written bonus sections (AI edge / prompt pack / action plan / custom blocks). Invalid items are dropped. */
 function normalizeBlocks(raw: unknown, maxBlocks: number): ReportBlock[] {
   if (!Array.isArray(raw)) return [];
-  const blocks: ReportBlock[] = [];
+  const out: ReportBlock[] = [];
   for (const item of raw) {
-    if (!item || typeof item !== 'object') continue;
-    const b = item as Record<string, unknown>;
-    const title = typeof b.title === 'string' && b.title.trim() ? b.title.trim() : '';
-    if (!title) continue;
-    const paragraphs = textList(b.paragraphs, 4);
-    const bullets = textList(b.bullets, 8);
-    if (!paragraphs && !bullets) continue;
-    blocks.push({ title, ...(paragraphs ? { paragraphs } : {}), ...(bullets ? { bullets } : {}) });
+    const block = normalizeReportBlock(item);
+    if (block) out.push(block);
   }
-  return blocks.slice(0, maxBlocks);
+  return out.slice(0, maxBlocks);
 }
 
 function normalizeReport(input: unknown, fallback: Report): Report {
@@ -214,7 +270,7 @@ function normalizeReport(input: unknown, fallback: Report): Report {
     };
   });
 
-  const blocks = normalizeBlocks(obj.blocks, 3);
+  const blocks = normalizeBlocks(obj.blocks, 5);
   return {
     version: REPORT_VERSION,
     headline: typeof obj.headline === 'string' && obj.headline.trim() ? obj.headline.trim() : fallback.headline,
@@ -361,13 +417,15 @@ export async function generateReport(
     'Use ONLY the data supplied. Never invent scores, statistics or test results.',
     'Do not give medical or psychological diagnoses. Be practical and specific.',
     'Return ONLY valid JSON with this exact shape:',
-    '{"headline":string,"summary":string,"roles":[{"title":string,"fit":number,"why":string,"strengths":string[3],"gaps":string[2],"plan":[{"month":1,"focus":string},{"month":2,"focus":string},{"month":3,"focus":string}]}],"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
+    '{"headline":string,"summary":string,"roles":[{"title":string,"fit":number,"why":string,"strengths":string[3],"gaps":string[2],"plan":[{"month":1,"focus":string},{"month":2,"focus":string},{"month":3,"focus":string}]}],"blocks":[{"kind":"text"|"prompts"|"checklist"|"steps"|"table"|"script"|"quote","title":string,"paragraphs":string[],"bullets":string[],"headers":string[],"rows":string[][],"note":string}]}',
     'roles must list the 3 topRoles in the same order and keep each fit value unchanged.',
-    'Also write exactly 3 premium bonus blocks in "blocks", specific to this person (use the bigFive, interests and topRoles data):',
-    '(1) An "AI edge" block: how AI tools change the day-to-day work of these roles, which tasks to hand to AI, which human strengths from this profile to double down on, and 2-3 pitfalls to avoid.',
-    '(2) A "personal AI prompt pack" block: 5 ready-to-paste prompts for an AI assistant, each bullet a complete prompt starting with "Act as ...", tailored to this profile and top role (e.g. interview practice, portfolio feedback, outreach message, weekly plan, skill-gap plan).',
-    '(3) A "30-day kickstart plan" block: 4 bullets, one per week, each with one concrete action and a visible deliverable.',
-    'Each block needs a short title and either paragraphs or bullets. Keep blocks practical and personal, not generic filler. Never promise a job or invent experience.',
+    'Each block is a flexible content card: pick the kind that fits the content best. Fields by kind: text = paragraphs and/or bullets; prompts = bullets, each a ready-to-paste prompt; checklist = bullets, each a short checkable action; steps = bullets, each an ordered action; table = headers (2-4 labels) plus rows (2-8 rows, each with the same number of cells as headers); script = paragraphs of ready-to-say lines; quote = one short memorable paragraph. Optional note = one short caption under the block.',
+    'Also write exactly 4 premium bonus blocks in "blocks", specific to this person (use the bigFive, interests and topRoles data):',
+    '(1) An "AI edge" block: kind "text" or "table" — how AI tools change the day-to-day work of these roles, which tasks to hand to AI, which human strengths from this profile to double down on, and 2-3 pitfalls to avoid.',
+    '(2) A "personal AI prompt pack" block: kind "prompts" — 5 ready-to-paste prompts for an AI assistant, each bullet a complete prompt starting with "Act as ...", tailored to this profile and top role (e.g. interview practice, portfolio feedback, outreach message, weekly plan, skill-gap plan).',
+    '(3) A "30-day kickstart plan" block: kind "checklist" or "steps" — 4 bullets, one per week, each with one concrete action and a visible deliverable.',
+    '(4) One custom block that you choose because it helps this person most: pick kind "table" (e.g. compare the 3 roles on day-to-day work, risk and next step), "steps" (e.g. how to test a role in one week), or "script" (e.g. what to say to a manager or mentor about moving toward this role). Make the custom block feel made for this result, not like a template.',
+    'Keep blocks practical and personal, not generic filler. Never promise a job or invent experience.',
   ].join(' ');
 
   const { value: report, model } = await generateWithAi(
@@ -389,18 +447,7 @@ function textList(v: unknown, max: number): string[] | undefined {
 function normalizeGenericReport(input: unknown, fallback: GenericReport): GenericReport {
   const obj = input && typeof input === 'object' ? (input as Record<string, unknown>) : null;
   if (!obj) return fallback;
-  const rawBlocks = Array.isArray(obj.blocks) ? obj.blocks : [];
-  const blocks: ReportBlock[] = [];
-  for (const raw of rawBlocks) {
-    if (!raw || typeof raw !== 'object') continue;
-    const b = raw as Record<string, unknown>;
-    const title = typeof b.title === 'string' && b.title.trim() ? b.title.trim() : '';
-    if (!title) continue;
-    const paragraphs = textList(b.paragraphs, 4);
-    const bullets = textList(b.bullets, 6);
-    if (!paragraphs && !bullets) continue;
-    blocks.push({ title, ...(paragraphs ? { paragraphs } : {}), ...(bullets ? { bullets } : {}) });
-  }
+  const blocks = normalizeBlocks(obj.blocks, 10);
   return {
     version: GENERIC_REPORT_VERSION,
     headline: typeof obj.headline === 'string' && obj.headline.trim() ? obj.headline.trim() : fallback.headline,
@@ -451,13 +498,15 @@ export async function generateGenericReport(
     'Use ONLY the data supplied. Never invent scores, statistics or test results.',
     'Do not diagnose medical or psychological conditions, and do not give medical, legal, financial or investment advice.',
     'Return ONLY valid JSON with this exact shape:',
-    '{"headline":string,"summary":string,"blocks":[{"title":string,"paragraphs":string[],"bullets":string[]}]}',
-    'Write 8 blocks in this order (you may skip the relationships block if this test is not about people):',
-    '1) what this result means in plain words; 2) strengths; 3) blind spots and where to grow; 4) work/study or daily life; 5) relationships (if relevant);',
-    '6) an "AI edge" block: how AI tools help someone with this result, what to hand to AI, what human strength to keep, and 2 pitfalls to avoid;',
-    '7) a "personal AI prompt pack" block: 4-5 ready-to-paste prompts as bullets, each a complete prompt starting with "Act as ...", tailored to this result (e.g. coach, planner, difficult conversation rehearsal, learning tutor);',
-    '8) a "30-day action plan" block: 4 bullets, one per week, each with one concrete action and a visible deliverable.',
-    'Each block needs a title plus paragraphs, bullets, or both. Keep ordinary blocks under 80 words; prompt bullets may be up to 45 words each. Make the bonus blocks personal, specific and practical — never generic filler or empty hype.',
+    '{"headline":string,"summary":string,"blocks":[{"kind":"text"|"prompts"|"checklist"|"steps"|"table"|"script"|"quote","title":string,"paragraphs":string[],"bullets":string[],"headers":string[],"rows":string[][],"note":string}]}',
+    'Each block is a flexible content card: pick the kind that fits the content best. Fields by kind: text = paragraphs and/or bullets; prompts = bullets, each a ready-to-paste prompt; checklist = bullets, each a short checkable action; steps = bullets, each an ordered action; table = headers (2-4 labels) plus rows (2-8 rows, each with the same number of cells as headers); script = paragraphs of ready-to-say lines; quote = one short memorable paragraph. Optional note = one short caption under the block.',
+    'Write 9 blocks in this order (you may skip the relationships block if this test is not about people):',
+    '1) what this result means in plain words (kind "text"); 2) strengths (kind "text" or "checklist"); 3) blind spots and where to grow (kind "text" or "table"); 4) work/study or daily life (kind "text" or "steps"); 5) relationships (kind "text" or "script", if relevant);',
+    '6) an "AI edge" block: how AI tools help someone with this result, what to hand to AI, what human strength to keep, and 2 pitfalls to avoid (kind "text" or "table");',
+    '7) a "personal AI prompt pack" block: kind "prompts" — 4-5 ready-to-paste prompts as bullets, each a complete prompt starting with "Act as ...", tailored to this result (e.g. coach, planner, difficult conversation rehearsal, learning tutor);',
+    '8) a "30-day action plan" block: kind "checklist" — 4 bullets, one per week, each with one concrete action and a visible deliverable;',
+    '9) one custom block you choose because it helps this person most: pick the best kind for this result (for example "table" to compare options or scores, "steps" for a routine or study plan, "script" for a conversation they need to have, "quote" for one memorable line to keep). Make it feel made for this result, not a template.',
+    'Use at least three different rich kinds across the whole report (not counting "text"). Keep ordinary blocks under 80 words; prompt bullets may be up to 45 words each. Make every block personal, specific and practical — never generic filler or empty hype.',
   ].join(' ');
 
   const { value: report, model } = await generateWithAi(

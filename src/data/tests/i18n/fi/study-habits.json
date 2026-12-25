@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Opintotottumusten tietokilpailu",
+  "navTitle": "Opiskelutottumukset",
+  "tagline": "Katso kuinka opiskelet – ja yksi tapa korjata ensin",
+  "metaDescription": "Ilmainen 24 kysymyksen opiskelutottumusvisa opiskelijoille. Löydä opiskelutyylisi – Planner, Sprinter, Deep Diver tai Active Recaller – ja avaa sitten korjaussuunnitelmasi hintaan 6,90 dollaria.",
+  "resultLabel": "Opiskelutyylisi",
+  "resultMeta": "Yksi neljästä opiskelutyylistä",
+  "barsTitle": "Neljä opiskelutottumustasi",
+  "disclaimer": "Tämä raportti on itsetutkiskeluopas opiskelutottumuksista, ei arvio älykkyydestä tai kyvyistä. Se ei ole akateemista tai psykologista neuvontaa - käytä sitä lähtökohtana ja mukauta se kurssisi mukaan.",
+  "locked": [
+    "Pääasiallinen opiskelutyylisi ja mitä se kertoo kuinka opit parhaiten",
+    "Tapa, joka auttaa sinua eniten – ja se, joka hiljaa maksaa sinulle, antaa merkkejä",
+    "Realistinen korjaussuunnitelma seuraavaa opintoviikkoa varten",
+    "Kuinka yhdistää puuttuvia tapoja rakentamatta uudelleen koko rutiiniasi",
+    "Puhdas PDF, jonka voit säilyttää"
+  ],
+  "intro": [
+    "Useimmilla opiskelijoilla ei ole opiskeluongelmia – heillä on tottumusongelma. Tämä 24 kysymyksestä koostuva tottumuksia koskeva tietovisa tarkastelee neljää tapaa, joilla on enemmän merkitystä kuin lahjakkuudella: tulevaisuuden suunnittelu, määräaikojen noudattaminen, syvällistyminen, kunnes ymmärrät, ja itsensä testaaminen uudelleen lukemisen sijaan.",
+    "Se on kirjoitettu lukiolaisille ja korkeakouluopiskelijoille (ja vanhemmille, jotka auttavat opiskelijaa). Katso pääopintotyylisi ilmaiseksi; Avaa koko opas hintaan 6,90 dollaria, kun sinulla on tapa korjata se ensin ja yksinkertainen suunnitelma seuraavaa opintoviikkoasi varten."
+  ],
+  "highlights": [
+    "Suunnittelija — suunnittelee työn, aloittaa aikaisin ja pitää viikon näkyvissä",
+    "Last-Minute Sprinter – keskittynyt paineen alla, käynnistyy hitaasti ilman määräaikaa",
+    "Deep Diver - hänen on ymmärrettävä syy ennen ulkoa ottamista",
+    "Active Recaller – oppii testaamalla, harjoittelemalla ja selittämällä"
+  ],
+  "faq": [
+    {
+      "q": "Onko tämä sama kuin oppimistyylitesti?",
+      "a": "Ei. Oppimistyylitestissä kysytään, miten mieluiten omaksut tietoa (visuaalinen, kuuntelu, lukeminen, käytännönläheinen). Tässä tietokilpailussa tarkastellaan, mitä todellisuudessa teet opiskelussasi – suunnittelua, aloittamista, ymmärtämistä ja harjoittelua – mikä on helpompi muuttaa."
+    },
+    {
+      "q": "Onko se lukio- tai korkeakouluopiskelijoille?",
+      "a": "Molemmat. Kysymykset on kirjoitettu selkeällä kielellä lukio- ja korkeakouluopiskelijoille sekä opiskelemaan palaaville aikuisille. Vanhemmat voivat myös ymmärtää oppilaansa työskentelyn."
+    },
+    {
+      "q": "Kuinka tarkka ilmainen opiskelutottumustietokilpailu on?",
+      "a": "Se on pohdiskelutyökalu, ei arvosanojen ennustaminen. Se osoittaa, mihin tottumuksiin luotat eniten. Käytä tulosta valitaksesi yksi pieni muutos kokeillaksesi tällä viikolla, ja huomaa sitten, auttaako se."
+    },
+    {
+      "q": "Mikä on ilmaista ja mikä maksullista?",
+      "a": "Ilmainen: pääasiallinen opiskelutyylisi ja neljä tapasi pisteytystä. Maksullinen (6,90 dollaria, kerta): täydellinen opas vahvin tapasi, sinulle eniten maksava tapa, tyylisi korjaukset ja viikon suunnitelma."
+    },
+    {
+      "q": "Tarvitsenko tilin tai sähköpostin?",
+      "a": "Tiliä ei tarvita. Vastauksesi on linkitetty yksityiseen raporttilinkkiin ja maksun hoitaa Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Suunnittelija"
+    },
+    {
+      "key": "sprint",
+      "name": "Viime hetken pikajuoksija"
+    },
+    {
+      "key": "dive",
+      "name": "Deep Diver"
+    },
+    {
+      "key": "recall",
+      "name": "Active Recaller"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Kirjoitan ylös, mitä minun pitää opiskella ennen kuin aloitan."
+    },
+    {
+      "id": "p2",
+      "text": "Jaa isommat aiheet pienempiin tehtäviin päivämäärien avulla."
+    },
+    {
+      "id": "p3",
+      "text": "Tiedän yleensä mitä tehdä seuraavaksi opintojaksolla."
+    },
+    {
+      "id": "p4",
+      "text": "Pidän koulutehtäviä varten yksinkertaista aikataulua tai tehtävälistaa."
+    },
+    {
+      "id": "p5",
+      "text": "Aloitan tehtävät riittävän aikaisin välttääkseni viime hetken kiirettä."
+    },
+    {
+      "id": "p6",
+      "text": "Tarkistan suunnitelmani ja muokkaan sitä, kun jokin kestää odotettua kauemmin."
+    },
+    {
+      "id": "s1",
+      "text": "Teen parhaani, kun määräaika on lähellä."
+    },
+    {
+      "id": "s2",
+      "text": "Aloitan tehtävät usein päivää tai kaksi ennen niiden eräpäivää."
+    },
+    {
+      "id": "s3",
+      "text": "Pieni aikapaine auttaa keskittymään."
+    },
+    {
+      "id": "s4",
+      "text": "Lykkäsin tylsiä tehtäviä, kunnes niistä tulee kiireellisiä."
+    },
+    {
+      "id": "s5",
+      "text": "Pystyn kirjoittamaan tai tarkistamaan paljon yhdellä lyhyellä jaksolla."
+    },
+    {
+      "id": "s6",
+      "text": "Ilman määräaikaa minun on vaikea aloittaa."
+    },
+    {
+      "id": "d1",
+      "text": "Haluan ymmärtää, miksi jokin toimii, ennen kuin opetan sen ulkoa."
+    },
+    {
+      "id": "d2",
+      "text": "Luen lisämateriaalia, kun jokin aihe kiinnostaa."
+    },
+    {
+      "id": "d3",
+      "text": "Jatkan kysymyksiä, kunnes koko idea on järkevä."
+    },
+    {
+      "id": "d4",
+      "text": "Pidän enemmän yhdestä pitkästä keskittyneestä istunnosta useiden lyhyiden istuntojen sijaan."
+    },
+    {
+      "id": "d5",
+      "text": "Yhdistän uusia aiheita asioihin, jotka jo tiedän."
+    },
+    {
+      "id": "d6",
+      "text": "Saan enemmän irti käsitteen ymmärtämisestä kuin vaiheiden muistamisesta."
+    },
+    {
+      "id": "r1",
+      "text": "Testaan ​​itseäni sen sijaan, että luen muistiinpanojani uudelleen."
+    },
+    {
+      "id": "r2",
+      "text": "Käytän harjoituskysymyksiä tai muistikortteja tarkistaakseni, mitä tiedän."
+    },
+    {
+      "id": "r3",
+      "text": "Yritän selittää aiheen ääneen omin sanoin."
+    },
+    {
+      "id": "r4",
+      "text": "Käyn esimerkkejä läpi ennen kuin katson vastausta."
+    },
+    {
+      "id": "r5",
+      "text": "Palaan väärin tekemiini kysymyksiin ja yritän niitä uudelleen."
+    },
+    {
+      "id": "r6",
+      "text": "Yhdistelen eri aiheita yhdessä harjoituksessa nähdäkseni mikä jää kiinni."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Suunnittelija",
+      "tagline": "Tunnet olosi rauhallisemmaksi, kun työ on kartoitettu.",
+      "summary": "Haluat tietää, mitä olet tekemässä, milloin ja kuinka kauan sen pitäisi kestää. Selkeä suunnitelma auttaa sinua aloittamaan ilman, että kiertelet tehtävää tunnin ajan.",
+      "strengths": [
+        "Muuttaa epämääräiset määräajat konkreettisiksi seuraaviksi askeliksi",
+        "Pitää kirjaa useista kohteista putoamatta palloja",
+        "Alkaa riittävän aikaisin välttääkseen useimmat viime hetken paniikkikohtaukset",
+        "Huomaa, kun suunnitelma karkaa, ennen kuin siitä tulee kriisi"
+      ],
+      "growth": [
+        "Sotkuinen päivä voi muuttua suunnitteluksi opiskelun sijaan",
+        "Jäykät suunnitelmat hajoavat helposti, kun jokin muuttuu",
+        "Saatat viettää enemmän aikaa järjestämiseen kuin oppimiseen",
+        "Suunnittelu ei ole harjoittelua: tarkista, mitä todella muistat"
+      ],
+      "work": "Pidä suunnitelma kevyenä: yksi lyhyt lista tälle päivälle ja yksi viikolle. Sulje sitten se ja aloita 25 minuutin lohko. Tarkista mitä muistit, älä vain sitä, mitä käsitit.",
+      "tips": [
+        "Suunnittele huominen viidessä minuutissa tänä iltana",
+        "Aseta yksi suoritettava tehtävä opiskelukertaa kohden",
+        "Käytä ajastinta suunnitteluun, jotta siitä ei tule viivytystä",
+        "Tee ensimmäisestä askeleesta tarpeeksi pieni aloittaaksesi kahdessa minuutissa"
+      ]
+    },
+    "sprint": {
+      "name": "Viime hetken pikajuoksija",
+      "tagline": "Määräajat herättävät sinut - muu aika on vaikea osa.",
+      "summary": "Paineen alaisena saat enemmän aikaan yhdessä illassa kuin monet ihmiset viikossa. Saalista on, että hiljaiset viikot lipsahtavat pois ja kiire maksaa unta, rauhallisuutta ja pysymistä.",
+      "strengths": [
+        "Nopea ja keskittynyt, kun aikaa on vähän",
+        "Hyvä tiivistämään tehtävän olennaiseen",
+        "Voi tuottaa paljon yhdellä purskeella",
+        "Pysyy rauhallisena crunchissa – kunnes et ole"
+      ],
+      "growth": [
+        "Ahdistus häviää nopeasti ja väsyttää",
+        "Suuret projektit puristuvat viimeisiin päiviin",
+        "Voit välttää aloittamista, koska koko asia tuntuu liian suurelta",
+        "Vaikea erottaa parasta työtäsi kiireisestä työstäsi"
+      ],
+      "work": "Käytä sprinttiaivojasi lyhyeen ensimmäiseen luonnokseen ja palaa sitten myöhemmin parantamaan sitä. Lisää yksi pieni keinotekoinen määräaika todellista edeltävänä iltana.",
+      "tips": [
+        "Anna luonnokselle eräpäivä kaksi päivää aikaisemmin",
+        "Aseta 15 minuutin aloitusajastin – tavoitteena on aloittaa, ei lopettaa",
+        "Jaa tehtävä kolmeen pieneen virstanpylvääseen",
+        "Käytä sprintin jälkeen 10 minuuttia muistiin oppimaasi kirjoittamiseen"
+      ]
+    },
+    "dive": {
+      "name": "Deep Diver",
+      "tagline": "Tarvitset syyn ennen kuin tosiasiat pysyvät kiinni.",
+      "summary": "Kun aihe tarttuu sinuun, luet sen ympärille, esität kysymyksiä ja jatkat, kunnes se napsahtaa. Tämä uteliaisuus on todellinen etu, kunhan voit nousta ilmaan ennen testiä.",
+      "strengths": [
+        "Ymmärtää ajatuksia ulkoa opettelemisen sijaan",
+        "Kysyy hyviä kysymyksiä",
+        "Muistaa asiat, jotka liittyvät isompaan kuvaan",
+        "Osaa selittää aiheen selkein sanoin"
+      ],
+      "growth": [
+        "Voit sukeltaa yhteen aiheeseen ja loppua aika loppua varten",
+        "Perfektionismi voi pysäyttää sinut ennen testiä",
+        "Tutkimus tuntuu tuottavalta, vaikka mitään ei muistettaisikaan",
+        "Vaikea lopettaa, kun jokin on kiinnostavaa – ja vaikea aloittaa, kun se ei ole"
+      ],
+      "work": "Anna jokaiselle syvälle sukellukselle ajastin ja pysäytysviiva: kun ajastin soi, kirjoita lyhyt yhteenveto muistista ja siirry sitten seuraavaan aiheeseen.",
+      "tips": [
+        "Aseta 30 minuutin raja aihekohtaisesti ennen vaihtamista",
+        "Päätä jokainen syvä sukellus viidellä nopealla palautuskysymyksellä",
+        "Säilytä yksi parkkipaikan sivu tangenteille",
+        "Tutustu ensin koeoppaaseen ja sukella sitten epäselvään asiaan"
+      ]
+    },
+    "recall": {
+      "name": "Active Recaller",
+      "tagline": "Opit testaamalla itsesi, ei lukemalla uudelleen.",
+      "summary": "Käytät mieluummin harjoituskysymyksiä, esimerkkejä ja asioiden selittämistä omin sanoin. Se on yksi tehokkaimmista tavoista opiskella, kunhan tarkistat, että ymmärrät ensin perusasiat.",
+      "strengths": [
+        "Tarkistaa, mitä tiedät oletuksen sijaan",
+        "Virheistä oppii nopeasti",
+        "Hyvä havaitsemaan aukkoja ennen tenttiä",
+        "Aktiivinen käytännössä ja keskusteluissa"
+      ],
+      "growth": [
+        "Harjoittelu ennen ymmärtämistä voi opettaa sinulle väärän menetelmän",
+        "Voit ohittaa perusmateriaalin ja jättää väliin",
+        "Se voi tuntua hitaammalta kuin lukeminen - se on pointti",
+        "Tarvitset silti nopean yleiskatsauksen ennen testauksen aloittamista"
+      ],
+      "work": "Tutustu aiheeseen kerran saadaksesi kokonaiskuvan ja hyppää sitten kysymyksiin. Pidä lyhyt luettelo siitä, mitä teit väärin, ja yritä ne uudelleen seuraavana päivänä.",
+      "tips": [
+        "Sulje kirja ja kirjoita, mitä muistat muistista",
+        "Tee yksi kysymys ennen luvun lukemista",
+        "Selitä aihe ystävälle tai tyhjälle tuolille",
+        "Tarkista vastaamattomat kysymykset uudelleen yhden päivän kuluttua ja sitten viikon kuluttua"
+      ]
+    }
+  }
+}

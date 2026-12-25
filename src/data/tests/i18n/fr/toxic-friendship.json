@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Quiz sur l'amitié toxique",
+  "navTitle": "Amitié toxique",
+  "tagline": "Repérez les signaux d'alarme et voyez ce que cette amitié vous coûte",
+  "metaDescription": "Quiz gratuit de 20 questions sur l'amitié toxique. Vérifiez les signaux d’alarme en matière de respect, de concessions mutuelles, de confiance et d’énergie, puis débloquez votre guide de la prochaine étape pour 5,90 $.",
+  "resultLabel": "Votre niveau d'alerte d'amitié",
+  "resultMeta": "Basé sur le respect, l'équilibre, la confiance et ce que vous ressentez après",
+  "barsTitle": "Vos quatre scores d’alerte",
+  "disclaimer": "Ce rapport est un guide d'auto-réflexion sur les modèles d'amitié, et non un diagnostic d'une autre personne ou d'une thérapie. Si une amitié vous semble dangereuse ou abusive ou si vous avez peur, parlez-en à une personne de confiance ou à un professionnel qualifié.",
+  "locked": [
+    "Ce que signifie votre niveau de signal d'alarme – et ce qu'il ne signifie pas",
+    "Quel domaine vous coûte le plus : respect, équilibre, confiance ou énergie",
+    "Comment tester si un modèle se produit réellement",
+    "Scripts pour fixer une limite ou prendre du recul",
+    "Quand parler à une personne de confiance ou à un professionnel",
+    "Un PDF propre que vous pouvez conserver"
+  ],
+  "intro": [
+    "Toutes les amitiés difficiles ne sont pas toxiques – et toutes les amitiés qui se sentent bien ne sont pas saines. Ce quiz de 20 questions examine quatre endroits où les signaux d'alarme apparaissent habituellement : le respect, les concessions mutuelles, la confiance et ce que vous ressentez après avoir passé du temps ensemble.",
+    "Pensez à une amitié étroite qui vous préoccupe, répondez honnêtement et voyez votre niveau de drapeau rouge gratuitement. Débloquez le guide complet pour 5,90 $ pour voir quel modèle vous coûte le plus et quoi dire ou faire ensuite."
+  ],
+  "highlights": [
+    "Respect – limites, taquineries et comment vous êtes traité lorsque vous dites non",
+    "Donnant et donnant – qui tend la main, écoute et fait des efforts",
+    "Confiance – honnêteté, garder des confidences et se présenter quand cela compte",
+    "Énergie : comment vous vous sentez avant, pendant et après avoir passé du temps avec cet ami"
+  ],
+  "faq": [
+    {
+      "q": "Un score élevé signifie-t-il que mon ami est toxique ?",
+      "a": "Non, cela signifie que plusieurs signaux d'alarme sont apparus dans vos réponses. Une mauvaise semaine ou une période difficile peuvent aussi ressembler à ceci. Utilisez le résultat pour remarquer des modèles, et non pour étiqueter une personne."
+    },
+    {
+      "q": "Est-ce un test pour un ami ou pour un groupe d'amis ?",
+      "a": "Il est écrit sur une amitié étroite à la fois. Si les signaux d’alarme proviennent de tout un groupe, pensez une fois au groupe en général et une fois à la personne qui vous épuise le plus."
+    },
+    {
+      "q": "Et si l'amitié était réellement abusive ?",
+      "a": "Ce quiz ne peut pas vous le dire. Si vous vous sentez effrayé, contrôlé ou en danger, ou si quelqu'un vous menace, parlez-en à une personne de confiance ou à un service d'assistance local. En cas d'urgence, contactez les services d'urgence locaux."
+    },
+    {
+      "q": "Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?",
+      "a": "Gratuit : votre niveau drapeau rouge et les scores des quatre zones. Payant (5,90 $, une fois) : un examen plus approfondi de la zone qui vous coûte le plus cher, une liste de contrôle de la réalité et des scripts pour une limite ou un pas en arrière."
+    },
+    {
+      "q": "Ai-je besoin d'un compte ou d'une adresse e-mail ?",
+      "a": "Aucun compte requis. Vos réponses sont liées à un lien de rapport privé et le paiement est géré par Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respect et limites"
+    },
+    {
+      "key": "balance",
+      "name": "Donner et prendre"
+    },
+    {
+      "key": "trust",
+      "name": "Confiance et honnêteté"
+    },
+    {
+      "key": "energy",
+      "name": "Comment tu te sens après"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Je sens que je dois faire attention à ce que je dis autour de cet ami."
+    },
+    {
+      "id": "rs2",
+      "text": "Cet ami fait des blagues à mes dépens, même lorsque je lui demande d'arrêter."
+    },
+    {
+      "id": "rs3",
+      "text": "Mes limites sont ignorées ou discutées."
+    },
+    {
+      "id": "rs4",
+      "text": "Je me sens jugé pour les choix qui me rendent heureux."
+    },
+    {
+      "id": "rs5",
+      "text": "Cet ami s'énerve lorsque je dis non ou que je ne peux pas le rencontrer."
+    },
+    {
+      "id": "ba1",
+      "text": "Je suis généralement celui qui tend la main en premier ou qui fait des plans."
+    },
+    {
+      "id": "ba2",
+      "text": "C'est moi qui écoute le plus lorsque nous parlons."
+    },
+    {
+      "id": "ba3",
+      "text": "Lorsque j’ai besoin de soutien, cet ami est difficile à joindre."
+    },
+    {
+      "id": "ba4",
+      "text": "L’amitié semble devoir correspondre à leur emploi du temps et à leur humeur."
+    },
+    {
+      "id": "ba5",
+      "text": "Je fais plus d’efforts que je n’en récupère."
+    },
+    {
+      "id": "tr1",
+      "text": "Je garde quelques nouvelles de cet ami car je ne fais pas confiance à sa réaction."
+    },
+    {
+      "id": "tr2",
+      "text": "Les choses que je raconte à cet ami en privé me sont revenues par l'intermédiaire d'autres."
+    },
+    {
+      "id": "tr3",
+      "text": "Cet ami annule ses projets à la dernière minute sans trop d'excuses."
+    },
+    {
+      "id": "tr4",
+      "text": "J'ai surpris cet ami en train d'exagérer ou de me mentir."
+    },
+    {
+      "id": "tr5",
+      "text": "Je ne suis pas sûr que cet ami soit à mes côtés lorsque je ne suis pas là."
+    },
+    {
+      "id": "en1",
+      "text": "Après avoir passé du temps avec cet ami, je me sens épuisé ou mal à l'aise."
+    },
+    {
+      "id": "en2",
+      "text": "Je revis souvent nos conversations et je me demande si j'ai dit quelque chose de mal."
+    },
+    {
+      "id": "en3",
+      "text": "J'ai presque peur de me retrouver, même si j'aimais ça."
+    },
+    {
+      "id": "en4",
+      "text": "Être ami avec eux me rend anxieux ou nerveux."
+    },
+    {
+      "id": "en5",
+      "text": "Je me sens plus moi-même quand j'ai eu une pause avec eux."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Sol solide",
+      "tagline": "Peu de signaux d’alarme ici – cette amitié semble généralement en sécurité.",
+      "summary": "Vous vous sentez respecté, entendu et à l'aise la plupart du temps. Chaque amitié connaît des jours difficiles, mais les bases – confiance, concessions mutuelles et se sentir soi-même – sont en place.",
+      "strengths": [
+        "Vous pouvez être honnête sans vous préparer à une mauvaise réaction",
+        "L’effort et les soins vont dans les deux sens",
+        "Vous vous sentez mieux, pas pire, après les avoir vus"
+      ],
+      "growth": [
+        "Un score faible ne signifie pas que l'amitié fonctionne en pilote automatique",
+        "Les petites irritations sont plus faciles à signaler tôt que tard",
+        "Si quelques réponses ressortent, gardez un œil sur ce domaine"
+      ],
+      "work": "Continuez à faire ce qui fonctionne : dites la petite chose avant qu’elle ne devienne une grande chose, continuez à vous enregistrer et accordez-leur le bénéfice du doute lorsqu’une semaine tourne mal.",
+      "tips": [
+        "Dites-leur une chose que vous appréciez dans l'amitié cette semaine",
+        "Soulevez un petit désagrément tôt au lieu de le laisser s'accumuler",
+        "Cochez le domaine dans lequel votre score était le plus élevé",
+        "Faites aussi de la place aux amitiés en dehors de celle-ci"
+      ]
+    },
+    "mixed": {
+      "name": "Signaux mixtes",
+      "tagline": "Il y a de bonnes parties – et quelques modèles qui valent la peine d’être surveillés.",
+      "summary": "Cette amitié est vraiment chaleureuse, mais certaines réponses font état de schémas qui pourraient vous épuiser s’ils continuent à se répéter. Nommer le modèle tôt est plus facile que d’attendre un point de rupture.",
+      "strengths": [
+        "Tu peux toujours voir le bien dans l'amitié",
+        "Vous êtes suffisamment honnête avec vous-même pour remarquer une tendance",
+        "Il est possible de réinitialiser les conditions avant que cela ne devienne lourd"
+      ],
+      "growth": [
+        "Laisser passer de petites choses peut les transformer en ressentiment",
+        "Vous pouvez vous blâmer lorsque c’est l’autre personne qui franchit une ligne",
+        "Les habitudes unilatérales peuvent devenir la norme si personne ne les nomme"
+      ],
+      "work": "Choisissez le domaine avec votre score le plus élevé et nommez directement une petite chose : ce qui s'est passé, ce que cela vous a fait ressentir et ce que vous souhaiteriez à la place. Remarquez comment ils réagissent.",
+      "tips": [
+        "Notez deux moments récents qui vous ont dérangé – des faits uniquement",
+        "Demandez un changement concret, pas une liste de vieux griefs",
+        "Regardez si le modèle change après que vous l'avez dit",
+        "Gardez un débouché en dehors de cette amitié"
+      ]
+    },
+    "redflags": {
+      "name": "Beaucoup de drapeaux rouges",
+      "tagline": "Plusieurs schémas vous font du mal : cette amitié coûte plus qu’elle ne rapporte.",
+      "summary": "Vos réponses montrent des signaux d’alarme dans plusieurs domaines. Vous êtes peut-être déjà en train de modifier vous-même, d'effectuer l'essentiel du travail ou de vous préparer à une réaction. C'est beaucoup à transporter dans un endroit censé être sûr.",
+      "strengths": [
+        "Vous remarquez le modèle au lieu de vous en vouloir",
+        "Vous pouvez toujours vous soucier de quelqu'un et avoir besoin de plus de distance",
+        "Vous savez à quoi ressemble le respect – vous n'en avez tout simplement pas assez ici"
+      ],
+      "growth": [
+        "Rester silencieux pour maintenir la paix aggrave généralement les choses",
+        "Vous cherchez peut-être des excuses pour un comportement que vous n'accepteriez pas pour un ami.",
+        "Faire plus d'efforts corrige rarement un modèle que vous seul essayez de corriger"
+      ],
+      "work": "Choisissez une limite à conserver pendant un mois : un sujet dont vous ne discuterez pas, un moment où vous ne serez pas disponible ou un type de blague pour lequel vous ne resterez pas. Dites-leur une fois, calmement, puis continuez.",
+      "tips": [
+        "Écrivez la limite en une phrase avant de la dire",
+        "Dites-le une fois, puis laissez vos actions le porter",
+        "Parlez à une personne de confiance en dehors de l'amitié",
+        "Planifiez du temps avec des personnes qui vous permettent de vous sentir plus léger"
+      ]
+    },
+    "draining": {
+      "name": "Modèle de drainage",
+      "tagline": "Cette amitié a de lourdes conséquences – vous n’êtes pas obligé de continuer à l’absorber.",
+      "summary": "Vos réponses montrent un nombre élevé de signaux d’alarme. Vous pouvez vous sentir anxieux avant la réunion, épuisé après et ne pas savoir où vous en êtes. Une amitié ne devrait pas vous laisser se préparer ainsi.",
+      "strengths": [
+        "Vous faites confiance à votre propre expérience",
+        "Vous cherchez une voie à suivre au lieu de simplement endurer",
+        "Vous méritez du soutien et vous n’êtes pas obligé de régler ce problème seul"
+      ],
+      "growth": [
+        "L’ignorer peut devenir un isolement des autres",
+        "La confrontation n’est pas toujours sûre – la distance peut être plus sûre",
+        "Vous aurez peut-être besoin d'aide au-delà d'un simple quiz pour démêler ce problème."
+      ],
+      "work": "Prenez du recul pendant deux semaines : raccourcissez les réponses, dites non aux forfaits optionnels et remarquez ce que vous ressentez. Parlez-en à un ami de confiance ou demandez à un conseiller ce que vous remarquez. Si jamais vous ne vous sentez pas en sécurité, contactez l’assistance locale ou les services d’urgence.",
+      "tips": [
+        "Essayez une courte pause avant de décider quoi que ce soit de permanent",
+        "Gardez les conversations avec eux à faibles enjeux et brèves",
+        "Dites à quelqu'un en qui vous avez confiance ce qui se passe",
+        "Écrivez à quoi vous voulez que l'amitié ressemble le mois prochain"
+      ]
+    }
+  }
+}

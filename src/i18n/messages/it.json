@@ -163,7 +163,9 @@
     "tryFreeText": "{n} domande, circa {min} minuti. Guarda il tuo risultato prima di decidere sul rapporto completo.",
     "otherTests": "Altri test:",
     "seeAll": "Vedi tutti i test",
-    "barsFreeItem": "Le barre del punteggio per ciascuna area"
+    "barsFreeItem": "Le barre del punteggio per ciascuna area",
+    "sampleHeading": "Che aspetto ha il risultato",
+    "sampleNote": "Esempio da un risultato: il tuo risultato e il rapporto completo vengono scritti dalle tue risposte."
   },
   "quiz": {
     "questionOf": "Domanda {n} di {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Le tue prime 3 partite",
     "sampleTitle": "Uno scorcio del tuo rapporto completo",
     "sampleMore": "Il resto di questa sezione (i tuoi punti di forza, le lacune da colmare e il piano di 90 giorni) si trova nel rapporto completo.",
-    "sampleReportLink": "Visualizza un rapporto di esempio completo →"
+    "sampleReportLink": "Visualizza un rapporto di esempio completo →",
+    "copyPrompt": "Copia richiesta",
+    "copied": "Copiato"
   },
   "server": {
     "blockStrengths": "I tuoi punti di forza",

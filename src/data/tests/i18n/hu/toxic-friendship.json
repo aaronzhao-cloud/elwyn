@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Mérgező barátság kvíz",
+  "navTitle": "Mérgező barátság",
+  "tagline": "Vedd észre a vörös zászlókat – és nézd meg, mibe kerül ez a barátság",
+  "metaDescription": "Ingyenes, 20 kérdésből álló mérgező barátsági kvíz. Ellenőrizze a tisztelet, adok-kapok, bizalom és energia vörös zászlókat, majd 5,90 USD-ért oldja meg a következő lépés útmutatóját.",
+  "resultLabel": "A barátságod piros zászlós szintje",
+  "resultMeta": "A tiszteleten, az egyensúlyon, a bizalomon és az Ön érzésén alapul",
+  "barsTitle": "A négy piros zászlós pontszámod",
+  "disclaimer": "Ez a jelentés önreflexiós útmutató a baráti mintákról, nem pedig egy másik személy vagy terápia diagnózisa. Ha egy barátság nem biztonságos vagy sértő, vagy félsz, beszélj valakivel, akiben megbízol, vagy egy képzett szakemberrel.",
+  "locked": [
+    "Mit jelent a piros zászlós szint – és mit nem",
+    "Melyik terület kerül a legtöbbet: tisztelet, egyensúly, bizalom vagy energia",
+    "Hogyan lehet tesztelni, hogy egy minta valóban megtörténik-e",
+    "Szkriptek határok felállításához vagy visszalépéshez",
+    "Mikor beszéljen valakivel, akiben megbízik, vagy egy szakemberrel",
+    "Tiszta PDF, amelyet megtarthat"
+  ],
+  "intro": [
+    "Nem minden kemény barátság mérgező – és nem minden jó barátság egészséges. Ez a 20 kérdésből álló kvíz négy olyan helyet vizsgál meg, ahol általában megjelennek a vörös zászlók: tisztelet, adok-kapok, bizalom és hogyan érzi magát az együtt töltött idő után.",
+    "Gondolj egy közeli barátságra, amely a fejedben járt, válaszolj őszintén, és szabaddá válik a piros zászlós szintje. Nyissa meg a teljes útmutatót 5,90 dollárért, hogy megtudja, melyik minta kerül a legtöbbet, és mit mondjon vagy tegyen ezután."
+  ],
+  "highlights": [
+    "Tisztelet – határok, kötekedés és hogyan bánnak veled, amikor nemet mondasz",
+    "Adok-kapok – aki kinyújtja a kezét, meghallgatja és erőfeszítéseket tesz",
+    "Bizalom – őszinteség, magabiztosság megőrzése és megjelenés, amikor az számít",
+    "Energia – hogyan érzi magát a barátjával töltött idő előtt, közben és után"
+  ],
+  "faq": [
+    {
+      "q": "A magas pontszám azt jelenti, hogy a barátom mérgező?",
+      "a": "Nem – ez azt jelenti, hogy több piros zászlós minta is megjelent a válaszaiban. Egy rossz hét vagy egy durva folt is így nézhet ki. Használja az eredményt a minták észrevételére, ne pedig egy személy címkézésére."
+    },
+    {
+      "q": "Ez egy teszt egy barátnak vagy egy baráti társaságnak?",
+      "a": "Egyszerre egy-egy szoros barátságról írnak. Ha a piros zászlók egy egész csoporttól származnak, akkor vegyük egyszer a csoportról általában, egyszer pedig arról a személyről, aki a legjobban kimeríti."
+    },
+    {
+      "q": "Mi van akkor, ha a barátság valóban sértő?",
+      "a": "Ez a kvíz ezt nem tudja megmondani. Ha fél, ellenőrzött vagy nem biztonságos, vagy ha valaki megfenyegeti, beszéljen valakivel, akiben megbízik, vagy egy helyi ügyfélszolgálattal. Vészhelyzetben lépjen kapcsolatba a helyi segélyszolgálattal."
+    },
+    {
+      "q": "Mi ingyenes és mi fizetős?",
+      "a": "Ingyenes: a piros zászlós szint és a négy terület pontszáma. Fizetett (5,90 USD, egyszer): a legtöbbet kerülő terület közelebbi pillantása, valóság-ellenőrző lista és szkriptek egy határhoz vagy egy lépéshez."
+    },
+    {
+      "q": "Szükségem van fiókra vagy e-mailre?",
+      "a": "Nincs szükség fiókra. Válaszai egy privát jelentési linkhez kapcsolódnak, a fizetést pedig a Creem kezeli."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Tisztelet és határok"
+    },
+    {
+      "key": "balance",
+      "name": "Adok-kapok"
+    },
+    {
+      "key": "trust",
+      "name": "Bizalom és őszinteség"
+    },
+    {
+      "key": "energy",
+      "name": "Hogy érzed magad után"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Úgy érzem, figyelnem kell, mit mondok a barátom körül."
+    },
+    {
+      "id": "rs2",
+      "text": "Ez a barát az én költségemen viccelődik, még akkor is, ha arra kérem, hogy hagyja abba."
+    },
+    {
+      "id": "rs3",
+      "text": "A határaimat figyelmen kívül hagyják vagy megbeszélik."
+    },
+    {
+      "id": "rs4",
+      "text": "Úgy érzem, megítélnek olyan döntések miatt, amelyek boldoggá tesznek."
+    },
+    {
+      "id": "rs5",
+      "text": "Ez a barát ideges lesz, ha nemet mondok, vagy nem tudok találkozni."
+    },
+    {
+      "id": "ba1",
+      "text": "Általában én vagyok az, aki először eléri a kezét, vagy tervez."
+    },
+    {
+      "id": "ba2",
+      "text": "A legtöbbet én hallgatom, amikor beszélgetünk."
+    },
+    {
+      "id": "ba3",
+      "text": "Amikor támogatásra van szükségem, ezt a barátot nehéz elérni."
+    },
+    {
+      "id": "ba4",
+      "text": "A barátság úgy érzi, hogy illeszkednie kell az időbeosztásukhoz és a hangulatukhoz."
+    },
+    {
+      "id": "ba5",
+      "text": "Több erőfeszítést teszek, mint amennyit visszakapok."
+    },
+    {
+      "id": "tr1",
+      "text": "Néhány hírt távol tartok ettől a barátomtól, mert nem bízom abban, hogyan fognak reagálni."
+    },
+    {
+      "id": "tr2",
+      "text": "A dolgok, amelyeket privátban elmondok ennek a barátomnak, másokon keresztül érkeztek vissza hozzám."
+    },
+    {
+      "id": "tr3",
+      "text": "Ez a barát az utolsó pillanatban mondja le a terveit különösebb bocsánatkérés nélkül."
+    },
+    {
+      "id": "tr4",
+      "text": "Elkaptam ezt a barátot, aki túlzásba viszi vagy hazudik nekem."
+    },
+    {
+      "id": "tr5",
+      "text": "Nem vagyok biztos abban, hogy ez a barát mellettem áll-e, amikor nem vagyok a közelben."
+    },
+    {
+      "id": "en1",
+      "text": "Miután időt töltöttem ezzel a barátommal, kimerültnek vagy nyugtalannak érzem magam."
+    },
+    {
+      "id": "en2",
+      "text": "Gyakran újrajátszom a beszélgetéseinket, és azon tűnődöm, nem mondtam-e valamit rosszul."
+    },
+    {
+      "id": "en3",
+      "text": "Szinte félek a találkozástól, még akkor is, ha régebben élveztem."
+    },
+    {
+      "id": "en4",
+      "text": "A velük való barátság szorongást okoz, vagy idegessé tesz."
+    },
+    {
+      "id": "en5",
+      "text": "Inkább önmagamnak érzem magam, amikor szünetet tartok tőlük."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Szilárd talaj",
+      "tagline": "Néhány piros zászló itt – ez a barátság többnyire biztonságban érzi magát.",
+      "summary": "Az idő nagy részében úgy érzi, hogy megbecsülik, meghallják és nyugodtnak érzi magát. Minden barátságnak vannak nehéz napjai, de az alapok – bizalom, adok-kapok és önmagadnak érezni – a helyükön vannak.",
+      "strengths": [
+        "Lehetsz őszinte anélkül, hogy rossz reakcióra készülne",
+        "Az erőfeszítés és a törődés mindkét irányban működik",
+        "Jobban érzed magad, nem rosszabbul, miután megláttad őket"
+      ],
+      "growth": [
+        "Az alacsony pontszám most nem jelenti azt, hogy a barátság robotpilóta működik",
+        "A kis irritációkat könnyebb korán felhozni, mint későn",
+        "Ha néhány válasz kiemelkedett, tartsa szemmel azt a területet"
+      ],
+      "work": "Csináld azt, ami működik: mondd ki a kis dolgot, mielőtt nagy dologgá válna, folytasd a bejelentkezést, és add meg nekik a kétely előnyét, amikor egy hét félresiklik.",
+      "tips": [
+        "Mondj el nekik egy dolgot, amit értékelsz a barátságban ezen a héten",
+        "Emelje fel korán egy kis bosszúságot ahelyett, hogy hagyná felépíteni",
+        "Jelölje be azt a területet, ahol a legmagasabb pontszámot érte el",
+        "Adj helyet a barátságoknak ezen kívül is"
+      ]
+    },
+    "mixed": {
+      "name": "Vegyes jelek",
+      "tagline": "Vannak jó részek - és néhány minta, amelyet érdemes megnézni.",
+      "summary": "Ez a barátság igazi melegséget rejt magában, de néhány válasz olyan mintákra mutat rá, amelyek megviselhetnek, ha ismétlődnek. A minta korai elnevezése könnyebb, mint várni a töréspontra.",
+      "strengths": [
+        "Még mindig meglátod a jót a barátságban",
+        "Elég őszinte vagy önmagához ahhoz, hogy észrevegye a mintát",
+        "Van hely a feltételek visszaállítására, mielőtt súlyos lesz"
+      ],
+      "growth": [
+        "Ha hagyja csúszni az apró dolgokat, haraggá változtathatja őket",
+        "Önmagadat hibáztathatod, ha a másik személy lép át egy határt",
+        "Az egyoldalú szokások alapértelmezetté válhatnak, ha senki sem nevezi meg őket"
+      ],
+      "work": "Válassza ki a legmagasabb pontszámot elért területet, és nevezzen meg egy apró dolgot közvetlenül: mi történt, milyen érzéseket váltott ki belőled, és mit szeretnél helyette. Figyeld meg, hogyan reagálnak.",
+      "tips": [
+        "Írj le két olyan pillanatot, ami a közelmúltban zavart – csak tények",
+        "Egyetlen konkrét változtatást kérjen, ne a régi sérelmek listáját",
+        "Figyeld meg, hogy megváltozik-e a minta, miután kimondtad",
+        "Tartson egy kijáratot ezen a barátságon kívül"
+      ]
+    },
+    "redflags": {
+      "name": "Sok vörös zászló",
+      "tagline": "Számos minta bánt téged – ez a barátság többe kerül, mint amennyit ad.",
+      "summary": "Válaszai több területen piros zászlós mintákat mutatnak. Lehet, hogy már szerkeszti magát, elvégzi a munka nagy részét, vagy készül a reakcióra. Ez nagyon sokat hordható valamiben, ami biztonságos hely.",
+      "strengths": [
+        "Észreveszed a mintát, ahelyett, hogy magadat hibáztatod érte",
+        "Még mindig törődhet valakivel, és nagyobb távolságra van szüksége",
+        "Tudod, hogy néz ki a tisztelet – egyszerűen nem kapsz eleget itt"
+      ],
+      "growth": [
+        "Ha csendben maradsz, hogy megőrizd a békét, általában még rosszabb a helyzet",
+        "Lehet, hogy kifogásokat keres olyan viselkedésre, amelyet nem fogadna el egy barátjának",
+        "A keményebb próbálkozás ritkán javít egy olyan mintát, amelyet csak te próbálsz megjavítani"
+      ],
+      "work": "Válassz egy határt, amelyet egy hónapig betartasz – egy témát, amelyet nem fogsz megvitatni, egy olyan időpontot, amikor nem leszel elérhető, vagy egy tréfát, amiért nem maradsz. Mondd el nekik egyszer, nyugodtan, majd kövesd.",
+      "tips": [
+        "Írd le egy mondatban a határt, mielőtt kimondod",
+        "Mondd ki egyszer, aztán hagyd, hogy a tetteid hordozzák",
+        "Beszéljen egy megbízható személlyel a barátságon kívül",
+        "Tervezzen időt azokkal az emberekkel, akiktől könnyebbnek érzi magát"
+      ]
+    },
+    "draining": {
+      "name": "Leeresztő minta",
+      "tagline": "Ez a barátság komoly terheket ró – nem kell folyton magába szívnia.",
+      "summary": "Válaszaiban sok piros zászló látható. Előfordulhat, hogy találkozás előtt szorong, utána kimerült, és bizonytalan abban, hogy hol áll. Egy barátság nem hagyhat ilyen feszengést.",
+      "strengths": [
+        "Bízol a saját tapasztalatodban",
+        "A kitartás helyett a továbblépést keresed",
+        "Megérdemled a támogatást, és nem kell egyedül megoldanod"
+      ],
+      "growth": [
+        "Ennek figyelmen kívül hagyása elszigetelődéssé válhat a többi embertől",
+        "A konfrontáció nem mindig biztonságos – a távolság lehet biztonságosabb",
+        "Előfordulhat, hogy egy kvízen túl is segítségre lesz szüksége ennek kibontásához"
+      ],
+      "work": "Lépjen vissza két hétig: rövidítse le a válaszokat, mondjon nemet az opcionális tervekre, és figyelje meg, hogyan érzi magát. Mondja el egy megbízható barátjának, vagy kérdezze meg egy tanácsadót, hogy mit vesz észre. Ha valaha is biztonságban érzi magát, forduljon a helyi ügyfélszolgálathoz vagy a segélyszolgálathoz.",
+      "tips": [
+        "Próbáljon meg egy rövid szünetet, mielőtt végleges döntést hozna",
+        "A velük folytatott beszélgetéseket alacsony téttel és röviden folytatja",
+        "Mondd el valakinek, akiben megbízol, hogy mi történik",
+        "Írd le, milyennek szeretnéd a barátságot a következő hónapban"
+      ]
+    }
+  }
+}

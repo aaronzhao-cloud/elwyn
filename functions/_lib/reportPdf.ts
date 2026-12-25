@@ -9,6 +9,15 @@ function fill(tpl: string, vars: Record<string, string | number>): string {
   return tpl.replace(/\{(\w+)\}/g, (_, key: string) => (key in vars ? String(vars[key]) : `{${key}}`));
 }
 
+/** Flattens a flexible AI block into the PDF section shape (table/prompts become readable lines). */
+function pdfBlock(b: { title: string; kind?: string; paragraphs?: string[]; bullets?: string[]; headers?: string[]; rows?: string[][]; note?: string }) {
+  if (b.kind === 'table' && b.headers?.length && b.rows?.length) {
+    const lines = [b.headers.join(' · '), ...b.rows.map((r) => r.join(' · '))];
+    return { title: b.title, note: b.note, bullets: lines };
+  }
+  return { title: b.title, note: b.note, paragraphs: b.paragraphs, bullets: b.bullets };
+}
+
 function formatDate(date: Date, lang: SiteLang): string {
   try {
     return new Intl.DateTimeFormat(HTML_LANG[lang], { dateStyle: 'long' }).format(date);
@@ -55,7 +64,7 @@ export function buildPdfModel(opts: BuildPdfModelOptions): PdfReportModel {
             },
           ],
         })),
-        ...(r.blocks ?? []).map((b) => ({ title: b.title, paragraphs: b.paragraphs, bullets: b.bullets })),
+        ...(r.blocks ?? []).map(pdfBlock),
       ],
       disclaimer: r.disclaimer,
       footerLines: opts.reportUrl ? [opts.reportUrl] : undefined,
@@ -68,7 +77,7 @@ export function buildPdfModel(opts: BuildPdfModelOptions): PdfReportModel {
     title: g.headline,
     meta,
     summary: g.summary,
-    sections: (g.blocks ?? []).map((b) => ({ title: b.title, paragraphs: b.paragraphs, bullets: b.bullets })),
+    sections: (g.blocks ?? []).map(pdfBlock),
     disclaimer: g.disclaimer,
     footerLines: opts.reportUrl ? [opts.reportUrl] : undefined,
   };

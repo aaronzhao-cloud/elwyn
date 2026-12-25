@@ -1,0 +1,291 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "title": "Toxic Friendship Quiz",
+  "navTitle": "Toxic Friendship",
+  "tagline": "Spot the red flags — and see what this friendship is costing you",
+  "metaDescription": "Free 20-question toxic friendship quiz. Check respect, give-and-take, trust and energy red flags, then unlock your next-step guide for $5.90.",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "resultLabel": "Your friendship red-flag level",
+  "resultMeta": "Based on respect, balance, trust and how you feel after",
+  "barsTitle": "Your four red-flag scores",
+  "showBars": true,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "locked": [
+    "What your red-flag level means — and what it does not mean",
+    "Which area is costing you most: respect, balance, trust or energy",
+    "How to test whether a pattern is really happening",
+    "Scripts for setting a boundary or taking a step back",
+    "When to talk to someone you trust or a professional",
+    "A clean PDF you can keep"
+  ],
+  "disclaimer": "This report is a self-reflection guide about friendship patterns, not a diagnosis of another person or therapy. If a friendship feels unsafe or abusive or you feel afraid, talk to someone you trust or a qualified professional.",
+  "intro": [
+    "Not every hard friendship is toxic — and not every friendship that feels fine is healthy. This 20-question quiz looks at four places red flags usually show up: respect, give-and-take, trust and how you feel after spending time together.",
+    "Think about one close friendship that has been on your mind, answer honestly, and see your red-flag level free. Unlock the full guide for $5.90 to see which pattern costs you most and what to say or do next."
+  ],
+  "highlights": [
+    "Respect — boundaries, teasing and how you are treated when you say no",
+    "Give-and-take — who reaches out, listens and puts in the effort",
+    "Trust — honesty, keeping confidences and showing up when it matters",
+    "Energy — how you feel before, during and after time with this friend"
+  ],
+  "faq": [
+    {
+      "q": "Does a high score mean my friend is toxic?",
+      "a": "No — it means several red-flag patterns showed up in your answers. One bad week or a rough patch can look like this too. Use the result to notice patterns, not to label a person."
+    },
+    {
+      "q": "Is this a test for one friend or for a friend group?",
+      "a": "It is written about one close friendship at a time. If the red flags come from a whole group, take it once about the group in general and once about the person who drains you most."
+    },
+    {
+      "q": "What if the friendship is actually abusive?",
+      "a": "This quiz cannot tell you that. If you feel afraid, controlled, or unsafe, or if someone threatens you, talk to someone you trust or a local support service. In an emergency, contact local emergency services."
+    },
+    {
+      "q": "What is free and what is paid?",
+      "a": "Free: your red-flag level and the four area scores. Paid ($5.90, one time): a closer look at the area costing you most, a reality-check list and scripts for a boundary or a step back."
+    },
+    {
+      "q": "Do I need an account or email?",
+      "a": "No account needed. Your answers are linked to a private report link, and payment is handled by Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respect & boundaries"
+    },
+    {
+      "key": "balance",
+      "name": "Give-and-take"
+    },
+    {
+      "key": "trust",
+      "name": "Trust & honesty"
+    },
+    {
+      "key": "energy",
+      "name": "How you feel after"
+    }
+  ],
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "questions": [
+    {
+      "id": "rs1",
+      "dim": "respect",
+      "text": "I feel I have to watch what I say around this friend."
+    },
+    {
+      "id": "rs2",
+      "dim": "respect",
+      "text": "This friend makes jokes at my expense, even when I ask them to stop."
+    },
+    {
+      "id": "rs3",
+      "dim": "respect",
+      "text": "My boundaries get ignored or talked over."
+    },
+    {
+      "id": "rs4",
+      "dim": "respect",
+      "text": "I feel judged for choices that make me happy."
+    },
+    {
+      "id": "rs5",
+      "dim": "respect",
+      "text": "This friend gets annoyed when I say no or cannot meet up."
+    },
+    {
+      "id": "ba1",
+      "dim": "balance",
+      "text": "I am usually the one who reaches out first or makes plans."
+    },
+    {
+      "id": "ba2",
+      "dim": "balance",
+      "text": "I do most of the listening when we talk."
+    },
+    {
+      "id": "ba3",
+      "dim": "balance",
+      "text": "When I need support, this friend is hard to reach."
+    },
+    {
+      "id": "ba4",
+      "dim": "balance",
+      "text": "The friendship feels like it has to fit their schedule and mood."
+    },
+    {
+      "id": "ba5",
+      "dim": "balance",
+      "text": "I put in more effort than I get back."
+    },
+    {
+      "id": "tr1",
+      "dim": "trust",
+      "text": "I keep some news away from this friend because I do not trust how they will react."
+    },
+    {
+      "id": "tr2",
+      "dim": "trust",
+      "text": "Things I tell this friend in private have come back to me through others."
+    },
+    {
+      "id": "tr3",
+      "dim": "trust",
+      "text": "This friend cancels plans at the last minute without much apology."
+    },
+    {
+      "id": "tr4",
+      "dim": "trust",
+      "text": "I have caught this friend exaggerating or lying to me."
+    },
+    {
+      "id": "tr5",
+      "dim": "trust",
+      "text": "I feel unsure whether this friend is on my side when I am not around."
+    },
+    {
+      "id": "en1",
+      "dim": "energy",
+      "text": "After spending time with this friend I feel drained or uneasy."
+    },
+    {
+      "id": "en2",
+      "dim": "energy",
+      "text": "I often replay our conversations and wonder if I said something wrong."
+    },
+    {
+      "id": "en3",
+      "dim": "energy",
+      "text": "I almost dread meeting up, even when I used to enjoy it."
+    },
+    {
+      "id": "en4",
+      "dim": "energy",
+      "text": "Being friends with them makes me anxious or on edge."
+    },
+    {
+      "id": "en5",
+      "dim": "energy",
+      "text": "I feel more like myself when I have had a break from them."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Solid Ground",
+      "tagline": "Few red flags here — this friendship mostly feels safe.",
+      "summary": "You feel respected, heard and at ease most of the time. Every friendship has rough days, but the basics — trust, give-and-take and feeling like yourself — are in place.",
+      "strengths": [
+        "You can be honest without bracing for a bad reaction",
+        "Effort and care go both ways",
+        "You feel better, not worse, after seeing them"
+      ],
+      "growth": [
+        "A low score now does not mean the friendship runs on autopilot",
+        "Small irritations are easier to raise early than late",
+        "If a few answers stood out, keep an eye on that area"
+      ],
+      "work": "Keep doing what works: say the small thing before it becomes a big thing, keep checking in, and give them the benefit of the doubt when a week goes sideways.",
+      "tips": [
+        "Tell them one thing you value about the friendship this week",
+        "Raise one small annoyance early instead of letting it build",
+        "Check the one area where your score was highest",
+        "Make room for friendships outside this one too"
+      ]
+    },
+    "mixed": {
+      "name": "Mixed Signals",
+      "tagline": "There are good parts — and a few patterns worth watching.",
+      "summary": "This friendship has real warmth in it, but some answers point to patterns that could wear you down if they keep repeating. Naming the pattern early is easier than waiting for a breaking point.",
+      "strengths": [
+        "You can still see the good in the friendship",
+        "You are honest enough with yourself to notice a pattern",
+        "There is room to reset the terms before it gets heavy"
+      ],
+      "growth": [
+        "Letting small things slide can turn them into resentment",
+        "You may blame yourself when the other person is the one crossing a line",
+        "One-sided habits can become the default if nobody names them"
+      ],
+      "work": "Pick the area with your highest score and name one small thing directly: what happened, how it made you feel, and what you would like instead. Notice how they respond.",
+      "tips": [
+        "Write down two recent moments that bothered you — facts only",
+        "Ask for one concrete change, not a list of old grievances",
+        "Watch whether the pattern changes after you say it",
+        "Keep one outlet outside this friendship"
+      ]
+    },
+    "redflags": {
+      "name": "Lots of Red Flags",
+      "tagline": "Several patterns are hurting you — this friendship is costing more than it gives.",
+      "summary": "Your answers show red-flag patterns in more than one area. You may already be editing yourself, doing most of the work or bracing for a reaction. That is a lot to carry in something meant to be a safe place.",
+      "strengths": [
+        "You are noticing the pattern instead of blaming yourself for it",
+        "You can still care about someone and need more distance",
+        "You know what respect looks like — you are just not getting enough of it here"
+      ],
+      "growth": [
+        "Staying quiet to keep the peace usually makes it worse",
+        "You may be making excuses for behaviour you would not accept for a friend",
+        "Trying harder rarely fixes a pattern only you are trying to fix"
+      ],
+      "work": "Choose one boundary to hold for a month — a topic you will not discuss, a time you will not be available, or a type of joke you will not stay for. Tell them once, calmly, and then follow through.",
+      "tips": [
+        "Write down the boundary in one sentence before you say it",
+        "Say it once, then let your actions carry it",
+        "Talk to one trusted person outside the friendship",
+        "Plan time with people who leave you feeling lighter"
+      ]
+    },
+    "draining": {
+      "name": "Draining Pattern",
+      "tagline": "This friendship is taking a serious toll — you do not have to keep absorbing it.",
+      "summary": "Your answers show a high number of red flags. You may feel anxious before meeting, drained after, and unsure of where you stand. A friendship should not leave you bracing like this.",
+      "strengths": [
+        "You are trusting your own experience",
+        "You are looking for a way forward instead of just enduring",
+        "You deserve support, and you do not have to sort this out alone"
+      ],
+      "growth": [
+        "Ignoring it can become isolation from other people",
+        "Confrontation is not always safe — distance can be safer",
+        "You may need support beyond one quiz to untangle this"
+      ],
+      "work": "Step back for two weeks: shorten replies, say no to optional plans, and notice how you feel. Tell one trusted friend or ask a counsellor what you are noticing. If you ever feel unsafe, contact local support or emergency services.",
+      "tips": [
+        "Try a short break before deciding anything permanent",
+        "Keep conversations with them low-stakes and brief",
+        "Tell someone you trust what is happening",
+        "Write down what you want the friendship to look like next month"
+      ]
+    }
+  }
+}

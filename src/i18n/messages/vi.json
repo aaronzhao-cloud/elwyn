@@ -163,7 +163,9 @@
     "tryFreeText": "{n} câu hỏi, khoảng {min} phút. Xem kết quả của bạn trước khi bạn quyết định báo cáo đầy đủ.",
     "otherTests": "Các xét nghiệm khác:",
     "seeAll": "Xem tất cả các bài kiểm tra",
-    "barsFreeItem": "Thanh điểm của bạn cho từng khu vực"
+    "barsFreeItem": "Thanh điểm của bạn cho từng khu vực",
+    "sampleHeading": "Kết quả trông như thế nào",
+    "sampleNote": "Mẫu từ một kết quả - kết quả của chính bạn và báo cáo đầy đủ được viết từ câu trả lời của bạn."
   },
   "quiz": {
     "questionOf": "Câu hỏi {n} của {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "3 trận đấu hàng đầu của bạn",
     "sampleTitle": "Một cái nhìn thoáng qua từ báo cáo đầy đủ của bạn",
     "sampleMore": "Phần còn lại của phần này - điểm mạnh của bạn, những khoảng trống cần hoàn thành và kế hoạch 90 ngày - nằm trong báo cáo đầy đủ.",
-    "sampleReportLink": "Xem báo cáo mẫu đầy đủ →"
+    "sampleReportLink": "Xem báo cáo mẫu đầy đủ →",
+    "copyPrompt": "Sao chép lời nhắc",
+    "copied": "Đã sao chép"
   },
   "server": {
     "blockStrengths": "Điểm mạnh của bạn",

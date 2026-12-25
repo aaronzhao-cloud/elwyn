@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Test de prietenie toxică",
+  "navTitle": "Prietenie toxică",
+  "tagline": "Găsește steagurile roșii și vezi cât te costă această prietenie",
+  "metaDescription": "Test gratuit de prietenie toxică cu 20 de întrebări. Verificați respectul, dați și primiți, încrederea și semnalele roșii ale energiei, apoi deblocați ghidul pentru următorul pas pentru 5,90 USD.",
+  "resultLabel": "Nivelul steagul roșu al prieteniei tale",
+  "resultMeta": "Bazat pe respect, echilibru, încredere și cum te simți după",
+  "barsTitle": "Cele patru scoruri cu steag roșu",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție despre tiparele de prietenie, nu un diagnostic al altei persoane sau terapie. Dacă o prietenie se simte nesigură sau abuzivă sau îți este frică, vorbește cu cineva în care ai încredere sau cu un profesionist calificat.",
+  "locked": [
+    "Ce înseamnă nivelul de semnalizare roșie - și ce nu înseamnă",
+    "Ce domeniu te costă cel mai mult: respect, echilibru, încredere sau energie",
+    "Cum să testați dacă un model se întâmplă cu adevărat",
+    "Scripturi pentru stabilirea unei limite sau pentru a face un pas înapoi",
+    "Când să vorbești cu cineva în care ai încredere sau cu un profesionist",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Nu orice prietenie dură este toxică - și nu orice prietenie care se simte bine este sănătoasă. Acest chestionar de 20 de întrebări analizează patru locuri în care se manifestă de obicei semnalele roșii: respectul, acordul, încrederea și cum te simți după ce ai petrecut timp împreună.",
+    "Gândiți-vă la o prietenie strânsă care v-a fost în minte, răspundeți sincer și vedeți-vă nivelul de steag roșu liber. Deblocați ghidul complet pentru 5,90 USD pentru a vedea ce model vă costă cel mai mult și ce să spuneți sau să faceți în continuare."
+  ],
+  "highlights": [
+    "Respect - limite, tachinări și cum ești tratat când spui nu",
+    "Dăruiește și primește — care întinde mâna, ascultă și depune efort",
+    "Încredere — onestitate, păstrarea confidențelor și apariția când contează",
+    "Energie – cum te simți înainte, în timpul și după timpul cu acest prieten"
+  ],
+  "faq": [
+    {
+      "q": "Un scor mare înseamnă că prietenul meu este toxic?",
+      "a": "Nu - înseamnă că în răspunsurile tale au apărut mai multe modele de semnalizare roșie. O săptămână proastă sau un petec dur poate arăta și așa. Utilizați rezultatul pentru a observa modele, nu pentru a eticheta o persoană."
+    },
+    {
+      "q": "Este acesta un test pentru un prieten sau pentru un grup de prieteni?",
+      "a": "Este scris despre o prietenie apropiată la un moment dat. Dacă steagurile roșii provin de la un întreg grup, luați-o o dată despre grup în general și o dată despre persoana care vă epuizează cel mai mult."
+    },
+    {
+      "q": "Ce se întâmplă dacă prietenia este de fapt abuzivă?",
+      "a": "Acest test nu vă poate spune asta. Dacă vă este frică, controlat sau nesigur, sau dacă cineva vă amenință, discutați cu cineva în care aveți încredere sau cu un serviciu de asistență local. În caz de urgență, contactați serviciile locale de urgență."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: nivelul de steag roșu și cele patru scoruri din zonă. Plătit (5,90 USD, o singură dată): o privire mai atentă asupra zonei care vă costă cel mai mult, o listă de verificare a realității și scripturi pentru o limită sau un pas înapoi."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respect și limite"
+    },
+    {
+      "key": "balance",
+      "name": "Dă și ia"
+    },
+    {
+      "key": "trust",
+      "name": "Încredere și onestitate"
+    },
+    {
+      "key": "energy",
+      "name": "Cum te simți după"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Simt că trebuie să urmăresc ce spun în jurul acestui prieten."
+    },
+    {
+      "id": "rs2",
+      "text": "Acest prieten face glume pe cheltuiala mea, chiar și atunci când le rog să se oprească."
+    },
+    {
+      "id": "rs3",
+      "text": "Granițele mele sunt ignorate sau discutate."
+    },
+    {
+      "id": "rs4",
+      "text": "Mă simt judecat pentru alegerile care mă fac fericit."
+    },
+    {
+      "id": "rs5",
+      "text": "Acest prieten se enervează când spun nu sau nu pot să mă întâlnesc."
+    },
+    {
+      "id": "ba1",
+      "text": "De obicei, eu sunt cel care ajunge primul sau își face planuri."
+    },
+    {
+      "id": "ba2",
+      "text": "Eu ascult cea mai mare parte când vorbim."
+    },
+    {
+      "id": "ba3",
+      "text": "Când am nevoie de sprijin, acest prieten este greu de atins."
+    },
+    {
+      "id": "ba4",
+      "text": "Prietenia pare că trebuie să se potrivească programului și dispoziției lor."
+    },
+    {
+      "id": "ba5",
+      "text": "Depun mai mult efort decât mă întorc."
+    },
+    {
+      "id": "tr1",
+      "text": "Tin cateva stiri departe de acest prieten pentru ca nu am incredere in cum vor reactiona."
+    },
+    {
+      "id": "tr2",
+      "text": "Lucrurile pe care le spun acestui prieten în privat mi-au revenit prin alții."
+    },
+    {
+      "id": "tr3",
+      "text": "Acest prieten anulează planurile în ultimul moment fără prea multe scuze."
+    },
+    {
+      "id": "tr4",
+      "text": "L-am surprins pe acest prieten exagerând sau mințindu-mă."
+    },
+    {
+      "id": "tr5",
+      "text": "Nu sunt sigur dacă acest prieten este de partea mea când nu sunt prin preajmă."
+    },
+    {
+      "id": "en1",
+      "text": "După ce am petrecut timp cu acest prieten, mă simt epuizat sau neliniștit."
+    },
+    {
+      "id": "en2",
+      "text": "Reluc adesea conversațiile noastre și mă întreb dacă am spus ceva greșit."
+    },
+    {
+      "id": "en3",
+      "text": "Aproape că îmi este frică să mă întâlnesc, chiar și atunci când obișnuiam să mă bucur."
+    },
+    {
+      "id": "en4",
+      "text": "Fiind prieten cu ei, mă face să fiu anxioasă sau nervoasă."
+    },
+    {
+      "id": "en5",
+      "text": "Mă simt mai mult ca mine când am avut o pauză de la ei."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Teren solid",
+      "tagline": "Câteva semnale roșii aici - această prietenie se simte în mare parte în siguranță.",
+      "summary": "Te simți respectat, auzit și în largul tău de cele mai multe ori. Fiecare prietenie are zile grele, dar elementele de bază - încrederea, da și primi și sentimentul ca tine - sunt la locul lor.",
+      "strengths": [
+        "Poți fi sincer fără să te pregătești pentru o reacție proastă",
+        "Efortul și grija merg în ambele sensuri",
+        "Te simți mai bine, nu mai rău, după ce i-ai văzut"
+      ],
+      "growth": [
+        "Un scor mic acum nu înseamnă că prietenia rulează pe pilot automat",
+        "Micile iritații sunt mai ușor de crescut mai devreme decât târziu",
+        "Dacă au ieșit în evidență câteva răspunsuri, fiți cu ochii pe acea zonă"
+      ],
+      "work": "Continuați să faceți ceea ce funcționează: spuneți lucrul mic înainte de a deveni un lucru mare, continuați să verificați și oferiți-le beneficiul îndoielii atunci când o săptămână trece în lateral.",
+      "tips": [
+        "Spune-le un lucru pe care îl prețuiești despre prietenia din această săptămână",
+        "Creșteți o mică supărare devreme în loc să o lăsați să crească",
+        "Verificați singura zonă în care scorul dvs. a fost cel mai mare",
+        "Fă loc și pentru prietenii în afara acesteia"
+      ]
+    },
+    "mixed": {
+      "name": "Semnale mixte",
+      "tagline": "Există părți bune - și câteva modele care merită urmărite.",
+      "summary": "Această prietenie are o adevărată căldură în ea, dar unele răspunsuri indică tipare care te-ar putea uza dacă se repetă în continuare. Numirea modelului devreme este mai ușor decât așteptarea unui punct de rupere.",
+      "strengths": [
+        "Încă poți vedea binele din prietenie",
+        "Ești suficient de sincer cu tine însuți pentru a observa un model",
+        "Există loc pentru a reseta termenii înainte de a deveni greu"
+      ],
+      "growth": [
+        "Lăsând lucrurile mici să alunece le poate transforma în resentimente",
+        "S-ar putea să vă învinovățiți când cealaltă persoană este cea care trece linia",
+        "Obiceiurile unilaterale pot deveni implicite dacă nimeni nu le numește"
+      ],
+      "work": "Alege zona cu cel mai mare scor și numește direct un lucru mic: ce s-a întâmplat, cum te-a făcut să simți și ce ți-ai dori în schimb. Observați cum răspund.",
+      "tips": [
+        "Notează două momente recente care te-au deranjat - doar fapte",
+        "Cere o schimbare concretă, nu o listă de nemulțumiri vechi",
+        "Urmăriți dacă modelul se schimbă după ce îl spuneți",
+        "Păstrați o ieșire în afara acestei prietenii"
+      ]
+    },
+    "redflags": {
+      "name": "O mulțime de steaguri roșii",
+      "tagline": "Mai multe modele te rănesc – această prietenie costă mai mult decât dă.",
+      "summary": "Răspunsurile dvs. arată modele de semnalizare roșie în mai multe zone. Este posibil să vă editați deja, să faceți cea mai mare parte a muncii sau să vă pregătiți pentru o reacție. Este mult de purtat în ceva menit a fi un loc sigur.",
+      "strengths": [
+        "Observați modelul în loc să vă învinovățiți pentru el",
+        "Îți mai poate păsa de cineva și ai nevoie de mai multă distanță",
+        "Știi cum arată respectul – pur și simplu nu primești suficient de el aici"
+      ],
+      "growth": [
+        "A rămâne liniștit pentru a păstra pacea, de obicei, înrăutățește situația",
+        "S-ar putea să te scuzi pentru un comportament pe care nu l-ai accepta pentru un prieten",
+        "A încerca mai mult rareori remediază un model pe care doar tu încerci să îl repari"
+      ],
+      "work": "Alegeți o limită pe care să o păstrați timp de o lună — un subiect pe care nu îl veți discuta, un moment în care nu veți fi disponibil sau un tip de glumă pentru care nu veți rămâne. Spune-le o dată, calm, apoi continuă.",
+      "tips": [
+        "Scrieți granița într-o propoziție înainte de a o spune",
+        "Spune-o o dată, apoi lasă-ți acțiunile să o ducă",
+        "Vorbește cu o persoană de încredere în afara prieteniei",
+        "Planifică-ți timp cu oameni care te lasă să te simți mai ușor"
+      ]
+    },
+    "draining": {
+      "name": "Model de scurgere",
+      "tagline": "Această prietenie are un impact serios - nu trebuie să o absorbi în continuare.",
+      "summary": "Răspunsurile tale arată un număr mare de semnale roșii. S-ar putea să vă simțiți anxios înainte de întâlnire, epuizat după și nesigur de unde vă aflați. O prietenie nu ar trebui să te lase să te încurajeze așa.",
+      "strengths": [
+        "Ai încredere în propria ta experiență",
+        "Cauți o cale înainte în loc să îndurați",
+        "Meriți sprijin și nu trebuie să rezolvi asta singur"
+      ],
+      "growth": [
+        "Ignorarea acesteia poate deveni izolare de alți oameni",
+        "Confruntarea nu este întotdeauna sigură – distanța poate fi mai sigură",
+        "Este posibil să aveți nevoie de sprijin dincolo de un singur test pentru a dezlega acest lucru"
+      ],
+      "work": "Faceți un pas înapoi timp de două săptămâni: scurtați răspunsurile, spuneți nu planurilor opționale și observați cum vă simțiți. Spune-i unui prieten de încredere sau întreabă un consilier ce observi. Dacă vă simțiți vreodată în siguranță, contactați asistența locală sau serviciile de urgență.",
+      "tips": [
+        "Încercați o pauză scurtă înainte de a decide ceva permanent",
+        "Păstrați conversațiile cu mize mici și scurte",
+        "Spune cuiva în care ai încredere ce se întâmplă",
+        "Scrie cum vrei să arate prietenia luna viitoare"
+      ]
+    }
+  }
+}

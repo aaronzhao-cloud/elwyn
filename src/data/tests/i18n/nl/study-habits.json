@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Studiegewoonten Quiz",
+  "navTitle": "Studiegewoonten",
+  "tagline": "Kijk hoe je eigenlijk studeert – en welke gewoonte je eerst moet oplossen",
+  "metaDescription": "Gratis quiz over studiegewoonten van 24 vragen voor studenten. Vind uw studiestijl — Planner, Sprinter, Deep Diver of Active Recaller — en ontgrendel vervolgens uw fixplan voor $ 6,90.",
+  "resultLabel": "Jouw studiestijl",
+  "resultMeta": "Eén van de vier studiestijlen",
+  "barsTitle": "Jouw vier studiegewoonten",
+  "disclaimer": "Dit rapport is een zelfreflectiegids over studiegewoonten, geen beoordeling van intelligentie of capaciteiten. Het is geen academisch of psychologisch advies; gebruik het als uitgangspunt en pas het aan uw cursus aan.",
+  "locked": [
+    "Je belangrijkste studiestijl en wat deze zegt over hoe je het beste leert",
+    "De gewoonte die je het meeste helpt – en degene die je stilletjes punten kost",
+    "Een realistisch fixplan voor je volgende studieweek",
+    "Hoe je de ontbrekende gewoonten kunt integreren zonder je hele routine opnieuw op te bouwen",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "De meeste studenten hebben geen studieprobleem; ze hebben een gewoonteprobleem. Deze quiz over studiegewoonten met 24 vragen gaat in op vier gewoonten die belangrijker zijn dan talent: vooruit plannen, werken met deadlines, diep gaan totdat je het begrijpt, en jezelf testen in plaats van herlezen.",
+    "Het is geschreven voor middelbare scholieren en studenten (en ouders die een student helpen). Bekijk gratis jouw hoofdstudiestijl; ontgrendel de volledige gids voor $ 6,90 met de gewoonte om eerst te repareren en een eenvoudig plan voor je volgende studieweek."
+  ],
+  "highlights": [
+    "De Planner — plant het werk, begint vroeg en houdt de week in het oog",
+    "De Last-Minute Sprinter – gefocust onder druk, traag op gang zonder deadline",
+    "De diepduiker moet het waarom begrijpen voordat hij het uit zijn hoofd leert",
+    "De Active Recaller leert door te testen, te oefenen en uit te leggen"
+  ],
+  "faq": [
+    {
+      "q": "Is dit hetzelfde als een leerstijltest?",
+      "a": "Nee. Bij een leerstijltest wordt gevraagd hoe u informatie het liefst tot u neemt (visueel, luisteren, lezen, hands-on). In deze quiz wordt gekeken naar wat je feitelijk doet tijdens het studeren – plannen, starten, begrijpen en oefenen – wat gemakkelijker te veranderen is."
+    },
+    {
+      "q": "Is het voor middelbare scholieren of studenten?",
+      "a": "Beide. De vragen zijn in duidelijke taal geschreven voor middelbare scholieren en studenten, en voor volwassenen die weer gaan studeren. Ouders kunnen er ook gebruik van maken om te begrijpen hoe hun leerling werkt."
+    },
+    {
+      "q": "Hoe nauwkeurig is een gratis studiegewoontenquiz?",
+      "a": "Het is een reflectie-instrument, geen voorspelling van cijfers. Het laat zien op welke gewoonten u het meest vertrouwt. Gebruik het resultaat om een ​​kleine verandering te kiezen die je deze week kunt proberen, en kijk dan of het helpt."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: je belangrijkste studiestijl en de vier gewoontescorebalken. Betaald ($6,90, eenmalig): de volledige gids met je sterkste gewoonte, de gewoonte die je het meeste kost, oplossingen voor je stijl en een plan van één week."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "De Planner"
+    },
+    {
+      "key": "sprint",
+      "name": "De last-minute sprinter"
+    },
+    {
+      "key": "dive",
+      "name": "De diepe duiker"
+    },
+    {
+      "key": "recall",
+      "name": "De actieve herinnering"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Voordat ik begin, schrijf ik op wat ik moet studeren."
+    },
+    {
+      "id": "p2",
+      "text": "Ik verdeel grotere onderwerpen in kleinere taken met datums."
+    },
+    {
+      "id": "p3",
+      "text": "Normaal gesproken weet ik wat ik moet doen tijdens een studiesessie."
+    },
+    {
+      "id": "p4",
+      "text": "Ik houd een eenvoudig schema of takenlijst bij voor schoolwerk."
+    },
+    {
+      "id": "p5",
+      "text": "Ik begin vroeg genoeg met opdrachten om last-minute haast te voorkomen."
+    },
+    {
+      "id": "p6",
+      "text": "Ik controleer mijn plan en pas het aan als iets langer duurt dan verwacht."
+    },
+    {
+      "id": "s1",
+      "text": "Ik doe mijn beste werk als een deadline dichtbij is."
+    },
+    {
+      "id": "s2",
+      "text": "Vaak begin ik met opdrachten een dag of twee voordat ze moeten worden ingeleverd."
+    },
+    {
+      "id": "s3",
+      "text": "Een beetje tijdsdruk helpt mij om te concentreren."
+    },
+    {
+      "id": "s4",
+      "text": "Ik stel saaie taken uit totdat ze urgent worden."
+    },
+    {
+      "id": "s5",
+      "text": "Ik kan in één korte tijd veel schrijven of herzien."
+    },
+    {
+      "id": "s6",
+      "text": "Zonder deadline vind ik het moeilijk om aan de slag te gaan."
+    },
+    {
+      "id": "d1",
+      "text": "Ik wil begrijpen waarom iets werkt voordat ik het uit mijn hoofd leer."
+    },
+    {
+      "id": "d2",
+      "text": "Ik lees extra materiaal als een onderwerp mij interesseert."
+    },
+    {
+      "id": "d3",
+      "text": "Ik blijf vragen stellen totdat het hele idee logisch is."
+    },
+    {
+      "id": "d4",
+      "text": "Ik geef de voorkeur aan één lange, gerichte sessie boven meerdere korte sessies."
+    },
+    {
+      "id": "d5",
+      "text": "Ik koppel nieuwe onderwerpen aan dingen die ik al weet."
+    },
+    {
+      "id": "d6",
+      "text": "Ik haal meer uit het begrijpen van een concept dan uit het onthouden van stappen."
+    },
+    {
+      "id": "r1",
+      "text": "Ik test mezelf in plaats van alleen maar mijn aantekeningen te herlezen."
+    },
+    {
+      "id": "r2",
+      "text": "Ik gebruik oefenvragen of flashcards om te controleren wat ik weet."
+    },
+    {
+      "id": "r3",
+      "text": "Ik probeer een onderwerp hardop in mijn eigen woorden uit te leggen."
+    },
+    {
+      "id": "r4",
+      "text": "Ik doorloop voorbeelden voordat ik naar het antwoord kijk."
+    },
+    {
+      "id": "r5",
+      "text": "Ik ga terug naar de vragen die ik fout had en probeer ze opnieuw."
+    },
+    {
+      "id": "r6",
+      "text": "Ik mix verschillende onderwerpen in één oefensessie om te kijken wat blijft hangen."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "De Planner",
+      "tagline": "Je voelt je rustiger als de werkzaamheden in kaart zijn gebracht.",
+      "summary": "Je wilt graag weten wat je doet, wanneer en hoe lang het duurt. Een duidelijk plan helpt je om te beginnen zonder een uur lang rond de taak te hoeven cirkelen.",
+      "strengths": [
+        "Zet vage deadlines om in concrete volgende stappen",
+        "Houdt meerdere onderwerpen bij zonder ballen te laten vallen",
+        "Begint vroeg genoeg om de meeste paniek op het laatste moment te voorkomen",
+        "Signaleert wanneer een plan mislukt voordat het een crisis wordt"
+      ],
+      "growth": [
+        "Een rommelige dag kan veranderen in plannen in plaats van studeren",
+        "Starre plannen breken gemakkelijk als er iets verandert",
+        "Het kan zijn dat u meer tijd besteedt aan organiseren dan aan leren",
+        "Plannen is niet oefenen: ga na wat je je daadwerkelijk herinnert"
+      ],
+      "work": "Houd het plan licht: één korte lijst voor vandaag en één voor de week. Sluit hem dan en start een blok van 25 minuten. Bekijk wat u zich heeft herinnerd, niet alleen wat u hebt besproken.",
+      "tips": [
+        "Plan morgen in vijf minuten, vanavond",
+        "Stel één taak in die u per studiesessie moet voltooien",
+        "Gebruik een timer bij het plannen, zodat het geen uitstelgedrag wordt",
+        "Maak de eerste stap klein genoeg om binnen twee minuten te beginnen"
+      ]
+    },
+    "sprint": {
+      "name": "De last-minute sprinter",
+      "tagline": "Deadlines maken je wakker; de rest van de tijd is het moeilijkste deel.",
+      "summary": "Onder druk kun je op één avond meer gedaan krijgen dan veel mensen in een week doen. Het probleem is dat rustige weken voorbijgaan en dat de haast je slaap, kalmte en uithoudingsvermogen kost.",
+      "strengths": [
+        "Snel en gefocust als de tijd kort is",
+        "Goed in het terugbrengen van een taak tot wat belangrijk is",
+        "Kan in één keer veel produceren",
+        "Blijft kalm in geval van nood – totdat u dat niet meer bent"
+      ],
+      "growth": [
+        "Het blokken vervaagt snel en maakt je moe",
+        "Grote projecten worden de laatste dagen onder druk gezet",
+        "Misschien vermijd je om te beginnen omdat het geheel te groot aanvoelt",
+        "Moeilijk om je beste werk te onderscheiden van je gehaaste werk"
+      ],
+      "work": "Gebruik je sprintbrein voor een korte eerste versie en kom later terug om deze te verbeteren. Voeg een kleine kunstmatige deadline toe de avond vóór de echte.",
+      "tips": [
+        "Geef een concept een vervaldatum twee dagen eerder",
+        "Stel een starttimer van 15 minuten in; het doel is om te beginnen, niet om te eindigen",
+        "Verdeel de opdracht in drie kleine mijlpalen",
+        "Besteed na een sprint 10 minuten aan het opschrijven van wat je uit je hoofd hebt geleerd"
+      ]
+    },
+    "dive": {
+      "name": "De diepe duiker",
+      "tagline": "Je hebt het waarom nodig voordat de feiten blijven hangen.",
+      "summary": "Zodra een onderwerp je boeit, lees je er omheen, stel je vragen en ga je door totdat het klikt. Die nieuwsgierigheid is een groot voordeel, zolang je maar even op adem kunt komen voor de toets.",
+      "strengths": [
+        "Begrijpt ideeën in plaats van te vertrouwen op het onthouden ervan",
+        "Stelt goede vragen",
+        "Onthoudt dingen die verband houden met het grotere geheel",
+        "Kan een onderwerp in gewone woorden uitleggen"
+      ],
+      "growth": [
+        "Het kan zijn dat u zich in één onderwerp verdiept en voor de rest geen tijd meer heeft",
+        "Perfectionisme kan je tegenhouden vóór de toets",
+        "Onderzoek voelt productief, zelfs als er niets wordt herinnerd",
+        "Moeilijk om te stoppen als iets interessant is – en moeilijk om te beginnen als dat niet zo is"
+      ],
+      "work": "Geef elke diepe duik een timer en een stopstreep: als de timer afgaat, schrijf dan een korte samenvatting uit je hoofd en ga dan verder met het volgende onderwerp.",
+      "tips": [
+        "Stel een limiet van 30 minuten per onderwerp in voordat u overstapt",
+        "Beëindig elke diepe duik met vijf snelle terugroepvragen",
+        "Houd één parkeerplaatspagina aan voor raaklijnen",
+        "Bekijk eerst de examengids en duik dan in wat onduidelijk is"
+      ]
+    },
+    "recall": {
+      "name": "De actieve herinnering",
+      "tagline": "Je leert door jezelf te testen, niet door opnieuw te lezen.",
+      "summary": "Je geeft er de voorkeur aan om vragen te oefenen, voorbeelden te geven en dingen in je eigen woorden uit te leggen. Dat is een van de meest effectieve manieren om te studeren, zolang je maar eerst controleert of je de basis begrijpt.",
+      "strengths": [
+        "Controleert wat je weet in plaats van aan te nemen",
+        "Leert snel van fouten",
+        "Goed in het opsporen van hiaten vóór het examen",
+        "Actief in de praktijk en discussies"
+      ],
+      "growth": [
+        "Oefenen voordat je het begrijpt, kan je de verkeerde methode leren",
+        "Het kan zijn dat je basisstof overslaat en een leemte overslaat",
+        "Het kan langzamer aanvoelen dan lezen – dat is het punt",
+        "Je hebt nog steeds een snel overzicht nodig voordat je begint met testen"
+      ],
+      "work": "Blader het onderwerp een keer door voor het grote geheel en ga vervolgens in op de vragen. Houd een korte lijst bij van wat u fout heeft gedaan en probeer deze de volgende dag opnieuw.",
+      "tips": [
+        "Sluit het boek en schrijf op wat je je herinnert uit je hoofd",
+        "Voer één eerdere vraag uit voordat u het hoofdstuk leest",
+        "Leg een onderwerp uit aan een vriend of een lege stoel",
+        "Herhaal gemiste vragen na één dag en daarna na één week"
+      ]
+    }
+  }
+}

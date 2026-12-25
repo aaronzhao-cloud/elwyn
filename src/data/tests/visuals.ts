@@ -83,6 +83,18 @@ export const TEST_VISUALS: Record<string, TestVisual> = {
     iconColor: 'text-rose-600 dark:text-rose-300',
     glow: 'from-rose-400/30 to-pink-400/10',
   },
+  'study-habits': {
+    icon: 'tabler:notebook',
+    tile: 'from-lime-100 to-emerald-100 dark:from-lime-500/30 dark:to-emerald-500/20',
+    iconColor: 'text-emerald-700 dark:text-emerald-300',
+    glow: 'from-lime-400/30 to-emerald-400/10',
+  },
+  'toxic-friendship': {
+    icon: 'tabler:alert-triangle',
+    tile: 'from-rose-100 to-orange-100 dark:from-rose-500/30 dark:to-orange-500/20',
+    iconColor: 'text-rose-700 dark:text-rose-300',
+    glow: 'from-rose-400/30 to-orange-400/10',
+  },
   'money-personality': {
     icon: 'tabler:coin',
     tile: 'from-yellow-100 to-amber-100 dark:from-yellow-500/25 dark:to-amber-500/20',

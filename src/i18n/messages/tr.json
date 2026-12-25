@@ -163,7 +163,9 @@
     "tryFreeText": "{n} soru, yaklaşık {min} dakika. Raporun tamamına karar vermeden önce sonucunuzu görün.",
     "otherTests": "Diğer testler:",
     "seeAll": "Tüm testleri görün",
-    "barsFreeItem": "Her alan için puan çubuklarınız"
+    "barsFreeItem": "Her alan için puan çubuklarınız",
+    "sampleHeading": "Sonuç nasıl görünüyor?",
+    "sampleNote": "Tek bir sonuçtan örnek — yanıtlarınızdan kendi sonucunuz ve tam raporunuz yazılır."
   },
   "quiz": {
     "questionOf": "{n} / {total} sorusu",
@@ -237,7 +239,9 @@
     "topRolesTitle": "İlk 3 maçınız",
     "sampleTitle": "Raporun tamamından bir kesit",
     "sampleMore": "Bu bölümün geri kalanı (güçlü yönleriniz, kapatılacak açıklarınız ve 90 günlük planınız) tam raporda yer almaktadır.",
-    "sampleReportLink": "Tam bir örnek rapora bakın →"
+    "sampleReportLink": "Tam bir örnek rapora bakın →",
+    "copyPrompt": "İstemi kopyala",
+    "copied": "Kopyalandı"
   },
   "server": {
     "blockStrengths": "Güçlü yönleriniz",

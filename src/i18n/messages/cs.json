@@ -163,7 +163,9 @@
     "tryFreeText": "{n} otázky, asi {min} minut. Než se rozhodnete pro celou zprávu, podívejte se na svůj výsledek.",
     "otherTests": "Další testy:",
     "seeAll": "Podívejte se na všechny testy",
-    "barsFreeItem": "Vaše skóre pro každou oblast"
+    "barsFreeItem": "Vaše skóre pro každou oblast",
+    "sampleHeading": "Jak vypadá výsledek",
+    "sampleNote": "Ukázka z jednoho výsledku – z vašich odpovědí je napsán váš vlastní výsledek a úplná zpráva."
   },
   "quiz": {
     "questionOf": "Otázka {n} z {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Vaše 3 nejlepší zápasy",
     "sampleTitle": "Letmý pohled z vaší úplné zprávy",
     "sampleMore": "Zbytek této části – vaše silné stránky, mezery k odstranění a 90denní plán – je v úplné zprávě.",
-    "sampleReportLink": "Podívejte se na úplnou ukázkovou zprávu →"
+    "sampleReportLink": "Podívejte se na úplnou ukázkovou zprávu →",
+    "copyPrompt": "Kopírovat výzvu",
+    "copied": "Zkopírováno"
   },
   "server": {
     "blockStrengths": "Vaše silné stránky",

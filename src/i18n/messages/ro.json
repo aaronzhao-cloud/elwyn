@@ -163,7 +163,9 @@
     "tryFreeText": "{n} întrebări, aproximativ {min} minute. Vedeți rezultatul înainte de a vă decide asupra raportului complet.",
     "otherTests": "Alte teste:",
     "seeAll": "Vezi toate testele",
-    "barsFreeItem": "Barele de scor pentru fiecare zonă"
+    "barsFreeItem": "Barele de scor pentru fiecare zonă",
+    "sampleHeading": "Cum arată un rezultat",
+    "sampleNote": "Eșantion dintr-un singur rezultat — propriul tău rezultat și raportul complet sunt scrise din răspunsurile tale."
   },
   "quiz": {
     "questionOf": "Întrebarea {n} din {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Top 3 meciuri ale tale",
     "sampleTitle": "O privire din raportul dvs. complet",
     "sampleMore": "Restul acestei secțiuni - punctele dvs. tari, lacune de eliminat și planul de 90 de zile - se află în raportul complet.",
-    "sampleReportLink": "Vedeți un exemplu de raport complet →"
+    "sampleReportLink": "Vedeți un exemplu de raport complet →",
+    "copyPrompt": "Copiați promptul",
+    "copied": "Copiat"
   },
   "server": {
     "blockStrengths": "Atuurile tale",

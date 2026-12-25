@@ -163,7 +163,9 @@
     "tryFreeText": "{n} 個の質問、約 {min} 分。完全なレポートを決定する前に、結果を確認してください。",
     "otherTests": "その他のテスト:",
     "seeAll": "すべてのテストを見る",
-    "barsFreeItem": "各エリアのスコアバー"
+    "barsFreeItem": "各エリアのスコアバー",
+    "sampleHeading": "結果はどのようになるか",
+    "sampleNote": "1 つの結果からのサンプル — あなた自身の結果と完全なレポートがあなたの回答から書かれます。"
   },
   "quiz": {
     "questionOf": "質問 {n}/{total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "上位 3 試合",
     "sampleTitle": "レポート全文からの概要",
     "sampleMore": "このセクションの残りの部分 (あなたの長所、埋めるべきギャップ、90 日間の計画) は完全なレポートに記載されています。",
-    "sampleReportLink": "完全なサンプルレポートを見る→"
+    "sampleReportLink": "完全なサンプルレポートを見る→",
+    "copyPrompt": "プロンプトのコピー",
+    "copied": "コピーされました"
   },
   "server": {
     "blockStrengths": "あなたの強み",

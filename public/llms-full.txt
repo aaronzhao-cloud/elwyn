@@ -5,12 +5,12 @@
 Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
 
 ## Quick answer
-Elwyn (elwyn.app) offers 11 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz and friendship style. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
+Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz, friendship style, study habits and toxic friendship. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
 
 ## Pricing & free limits
 - Price: $0 for every test result. Optional one-time full reports cost $5.90–$9.90 USD depending on the test (see Tests below) — no subscription, no recurring charges.
 - Free limits: every test shows a free result with no daily cap; no account, email or sign-up required to take a test or see your free result.
-- Paid extras: detailed report sections, practical tips and a printable PDF.
+- Paid extras: detailed report sections, practical tips, custom rich content cards (tables, checklists, steps, scripts, copyable prompts) and a printable PDF.
 - Payment: handled by Creem.
 
 ## Tests
@@ -103,6 +103,18 @@ URL: https://elwyn.app/tests/friendship-style/
 - Free result: your main friendship style.
 - Full report ($5.90 one-time): what friends appreciate about you, blind spots and tips for closer friendships.
 
+### Study Habits Quiz
+URL: https://elwyn.app/tests/study-habits/
+24 questions across four study habits: the Planner, the Last-Minute Sprinter, the Deep Diver and the Active Recaller. Written for high school and college students.
+- Free result: your main study style and four habit bars.
+- Full report ($6.90 one-time): your strongest habit, the habit costing you most, a realistic fix plan and a one-week study routine.
+
+### Toxic Friendship Quiz
+URL: https://elwyn.app/tests/toxic-friendship/
+20 questions about one close friendship across four red-flag areas: respect & boundaries, give-and-take, trust & honesty, and how you feel after.
+- Free result: your red-flag level (Solid Ground, Mixed Signals, Lots of Red Flags, Draining Pattern) and four area scores.
+- Full report ($5.90 one-time): the area costing you most, a reality-check list, boundary scripts and when to get support. Self-reflection, not a diagnosis of another person.
+
 ## Languages
 English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /da/, /no/, /fi/, /cs/, /hu/, /ro/, /el/, /tr/, /ja/, /ko/, /id/, /vi/, /th/, /hi/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
 
@@ -130,7 +142,7 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 
 ## Key facts
 - Site: Elwyn (https://elwyn.app)
-- Tests: 11 self-assessments
+- Tests: 13 self-assessments
 - Prices: free result on every test; full reports from $5.90 to $9.90 one time (USD), no subscription
 - Payment: handled by Creem
 - Privacy: no account or email required; answers are linked to a private report link; each visit draws a fresh set of questions

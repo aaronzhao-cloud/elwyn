@@ -10,10 +10,12 @@ import burnout from './burnout-check.json';
 import money from './money-personality.json';
 import major from './major-fit.json';
 import friendship from './friendship-style.json';
+import studyHabits from './study-habits.json';
+import toxicFriendship from './toxic-friendship.json';
 
 /** All tests, in display order. Add a new test by adding its JSON here. */
 export const TESTS: TestDef[] = (
-  [careerFit, type16, attachment, love, communication, learning, overseas, burnout, money, major, friendship] as unknown as TestDef[]
+  [careerFit, type16, attachment, love, communication, learning, overseas, burnout, money, major, friendship, studyHabits, toxicFriendship] as unknown as TestDef[]
 ).sort((a, b) => a.order - b.order);
 
 export function getTest(slug: string): TestDef | undefined {

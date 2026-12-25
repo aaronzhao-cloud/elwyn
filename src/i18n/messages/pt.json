@@ -163,7 +163,9 @@
     "tryFreeText": "{n} perguntas, cerca de {min} minutos. Veja o seu resultado antes de decidir sobre o relatório completo.",
     "otherTests": "Outros testes:",
     "seeAll": "Veja todos os testes",
-    "barsFreeItem": "Suas barras de pontuação para cada área"
+    "barsFreeItem": "Suas barras de pontuação para cada área",
+    "sampleHeading": "Qual é a aparência de um resultado",
+    "sampleNote": "Amostra de um resultado — seu próprio resultado e relatório completo são escritos a partir de suas respostas."
   },
   "quiz": {
     "questionOf": "Pergunta {n} de {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Suas 3 melhores partidas",
     "sampleTitle": "Um vislumbre do seu relatório completo",
     "sampleMore": "O restante desta seção – seus pontos fortes, lacunas a serem resolvidas e plano de 90 dias – está no relatório completo.",
-    "sampleReportLink": "Veja um exemplo de relatório completo →"
+    "sampleReportLink": "Veja um exemplo de relatório completo →",
+    "copyPrompt": "Solicitação de cópia",
+    "copied": "Copiado"
   },
   "server": {
     "blockStrengths": "Seus pontos fortes",

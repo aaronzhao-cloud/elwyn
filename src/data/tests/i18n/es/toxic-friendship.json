@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Prueba de amistad tóxica",
+  "navTitle": "Amistad tóxica",
+  "tagline": "Detecte las señales de alerta y vea lo que le está costando esta amistad",
+  "metaDescription": "Cuestionario gratuito de amistad tóxica de 20 preguntas. Verifique las señales de alerta de respeto, toma y daca, confianza y energía, luego desbloquee su guía del siguiente paso por $5.90.",
+  "resultLabel": "Tu nivel de bandera roja de amistad",
+  "resultMeta": "Basado en el respeto, el equilibrio, la confianza y cómo te sientes después.",
+  "barsTitle": "Tus cuatro puntuaciones de alerta",
+  "disclaimer": "Este informe es una guía de autorreflexión sobre patrones de amistad, no un diagnóstico de otra persona ni una terapia. Si una amistad se siente insegura o abusiva o si sientes miedo, habla con alguien de confianza o con un profesional calificado.",
+  "locked": [
+    "Qué significa su nivel de alerta y qué no significa",
+    "Qué área te está costando más: respeto, equilibrio, confianza o energía",
+    "Cómo probar si un patrón realmente está sucediendo",
+    "Guiones para establecer un límite o dar un paso atrás",
+    "Cuándo hablar con alguien de confianza o con un profesional",
+    "Un PDF limpio que puedes conservar"
+  ],
+  "intro": [
+    "No todas las amistades difíciles son tóxicas y no todas las amistades que se sienten bien son saludables. Este cuestionario de 20 preguntas analiza cuatro lugares en los que suelen aparecer señales de alerta: respeto, toma y daca, confianza y cómo te sientes después de pasar tiempo juntos.",
+    "Piense en una amistad cercana que haya tenido en mente, responda honestamente y vea libre su nivel de bandera roja. Desbloquee la guía completa por $5,90 para ver qué patrón le cuesta más y qué decir o hacer a continuación."
+  ],
+  "highlights": [
+    "Respeto: límites, burlas y cómo te tratan cuando dices que no",
+    "Dar y recibir: quién se acerca, escucha y se esfuerza",
+    "Confianza: honestidad, mantener confidencias y presentarse cuando importa",
+    "Energía: cómo te sientes antes, durante y después del tiempo con este amigo"
+  ],
+  "faq": [
+    {
+      "q": "¿Una puntuación alta significa que mi amigo es tóxico?",
+      "a": "No, significa que aparecieron varios patrones de señales de alerta en sus respuestas. Una mala semana o una mala racha también pueden verse así. Utilice el resultado para notar patrones, no para etiquetar a una persona."
+    },
+    {
+      "q": "¿Es esta una prueba para un amigo o para un grupo de amigos?",
+      "a": "Está escrito sobre una amistad cercana a la vez. Si las señales de alerta provienen de todo un grupo, hágalo una vez sobre el grupo en general y otra vez sobre la persona que más lo agota."
+    },
+    {
+      "q": "¿Qué pasa si la amistad es realmente abusiva?",
+      "a": "Este cuestionario no puede decirte eso. Si se siente asustado, controlado o inseguro, o si alguien lo amenaza, hable con alguien de su confianza o con un servicio de soporte local. En caso de emergencia, comuníquese con los servicios de emergencia locales."
+    },
+    {
+      "q": "¿Qué es gratis y qué es de pago?",
+      "a": "Gratis: tu nivel de bandera roja y las cuatro puntuaciones de área. Pagado ($5,90, una vez): una mirada más cercana al área que le cuesta más, una lista de verificación de la realidad y guiones para un límite o un paso atrás."
+    },
+    {
+      "q": "¿Necesito una cuenta o un correo electrónico?",
+      "a": "No se necesita cuenta. Sus respuestas están vinculadas a un enlace de informe privado y Creem se encarga del pago."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respeto y límites"
+    },
+    {
+      "key": "balance",
+      "name": "Dar y recibir"
+    },
+    {
+      "key": "trust",
+      "name": "Confianza y honestidad"
+    },
+    {
+      "key": "energy",
+      "name": "¿Cómo te sientes después?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Siento que tengo que tener cuidado con lo que digo con este amigo."
+    },
+    {
+      "id": "rs2",
+      "text": "Este amigo hace bromas a mi costa, incluso cuando le pido que deje de hacerlo."
+    },
+    {
+      "id": "rs3",
+      "text": "Mis límites son ignorados o discutidos."
+    },
+    {
+      "id": "rs4",
+      "text": "Me siento juzgado por decisiones que me hacen feliz."
+    },
+    {
+      "id": "rs5",
+      "text": "Este amigo se molesta cuando le digo que no o que no puedo quedar."
+    },
+    {
+      "id": "ba1",
+      "text": "Normalmente soy yo quien se acerca primero o hace planes."
+    },
+    {
+      "id": "ba2",
+      "text": "Yo escucho la mayor parte del tiempo cuando hablamos."
+    },
+    {
+      "id": "ba3",
+      "text": "Cuando necesito apoyo, es difícil contactar con este amigo."
+    },
+    {
+      "id": "ba4",
+      "text": "Parece que la amistad tiene que adaptarse a su horario y estado de ánimo."
+    },
+    {
+      "id": "ba5",
+      "text": "Me esfuerzo más de lo que recibo."
+    },
+    {
+      "id": "tr1",
+      "text": "Mantengo algunas noticias alejadas de este amigo porque no confío en cómo reaccionará."
+    },
+    {
+      "id": "tr2",
+      "text": "Las cosas que le digo a este amigo en privado me han regresado a través de otras personas."
+    },
+    {
+      "id": "tr3",
+      "text": "Este amigo cancela planes en el último momento sin muchas disculpas."
+    },
+    {
+      "id": "tr4",
+      "text": "He pillado a este amigo exagerando o mintiéndome."
+    },
+    {
+      "id": "tr5",
+      "text": "No estoy seguro de si este amigo está de mi lado cuando no estoy cerca."
+    },
+    {
+      "id": "en1",
+      "text": "Después de pasar tiempo con este amigo me siento agotado o incómodo."
+    },
+    {
+      "id": "en2",
+      "text": "A menudo repito nuestras conversaciones y me pregunto si dije algo mal."
+    },
+    {
+      "id": "en3",
+      "text": "Casi temo encontrarme, incluso cuando solía disfrutarlo."
+    },
+    {
+      "id": "en4",
+      "text": "Ser amigo de ellos me pone ansioso o nervioso."
+    },
+    {
+      "id": "en5",
+      "text": "Me siento más yo mismo cuando he tenido un descanso de ellos."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Tierra sólida",
+      "tagline": "Pocas señales de alerta aquí: esta amistad en su mayoría se siente segura.",
+      "summary": "Te sientes respetado, escuchado y a gusto la mayor parte del tiempo. Toda amistad tiene días difíciles, pero los conceptos básicos (confianza, dar y recibir y sentirse uno mismo) están ahí.",
+      "strengths": [
+        "Puedes ser honesto sin prepararte para una mala reacción.",
+        "El esfuerzo y el cuidado van en ambos sentidos",
+        "Te sientes mejor, no peor, después de verlos."
+      ],
+      "growth": [
+        "Una puntuación baja ahora no significa que la amistad funcione en piloto automático.",
+        "Las pequeñas irritaciones son más fáciles de plantear temprano que tarde.",
+        "Si algunas respuestas destacaron, esté atento a esa área."
+      ],
+      "work": "Continúe haciendo lo que funciona: diga algo pequeño antes de que se convierta en algo importante, siga controlando y deles el beneficio de la duda cuando una semana se desvíe.",
+      "tips": [
+        "Cuéntales algo que valoras sobre la amistad esta semana.",
+        "Levanta una pequeña molestia temprano en lugar de dejar que se acumule",
+        "Marque el área donde su puntaje fue más alto",
+        "Haz espacio para amistades fuera de esta también"
+      ]
+    },
+    "mixed": {
+      "name": "Señales mixtas",
+      "tagline": "Hay partes buenas y algunos patrones que vale la pena observar.",
+      "summary": "Esta amistad tiene verdadera calidez, pero algunas respuestas apuntan a patrones que podrían desgastarte si se siguen repitiendo. Nombrar el patrón temprano es más fácil que esperar a que llegue un punto de ruptura.",
+      "strengths": [
+        "Todavía puedes ver lo bueno de la amistad.",
+        "Eres lo suficientemente honesto contigo mismo como para notar un patrón.",
+        "Hay margen para restablecer los términos antes de que se vuelva pesado"
+      ],
+      "growth": [
+        "Dejar pasar las cosas pequeñas puede convertirlas en resentimiento",
+        "Puedes culparte a ti mismo cuando es la otra persona la que cruza la línea.",
+        "Los hábitos unilaterales pueden convertirse en predeterminados si nadie los nombra"
+      ],
+      "work": "Elige el área con tu puntuación más alta y nombra una pequeña cosa directamente: qué pasó, cómo te hizo sentir y qué te gustaría en su lugar. Observe cómo responden.",
+      "tips": [
+        "Escribe dos momentos recientes que te hayan molestado: solo hechos",
+        "Pida un cambio concreto, no una lista de viejos agravios",
+        "Observa si el patrón cambia después de decirlo.",
+        "Mantenga una salida fuera de esta amistad."
+      ]
+    },
+    "redflags": {
+      "name": "Muchas banderas rojas",
+      "tagline": "Varios patrones te están perjudicando: esta amistad cuesta más de lo que da.",
+      "summary": "Sus respuestas muestran patrones de alerta en más de un área. Es posible que ya esté editándose, haciendo la mayor parte del trabajo o preparándose para una reacción. Eso es mucho para llevar en algo destinado a ser un lugar seguro.",
+      "strengths": [
+        "Estás notando el patrón en lugar de culparte por ello.",
+        "Aún puedes preocuparte por alguien y necesitas más distancia",
+        "Ya sabes cómo es el respeto, pero aquí no estás recibiendo lo suficiente."
+      ],
+      "growth": [
+        "Quedarse callado para mantener la paz suele empeorar las cosas.",
+        "Quizás estés poniendo excusas por un comportamiento que no aceptarías como amigo",
+        "Esforzarse más rara vez soluciona un patrón que sólo usted está tratando de solucionar"
+      ],
+      "work": "Elija un límite para mantener durante un mes: un tema que no discutirá, un horario en el que no estará disponible o un tipo de broma al que no se quedará. Dígales una vez, con calma, y ​​luego siga adelante.",
+      "tips": [
+        "Escriba el límite en una oración antes de decirlo.",
+        "Dilo una vez y luego deja que tus acciones lo lleven.",
+        "Habla con una persona de confianza fuera de la amistad.",
+        "Planifica tiempo con personas que te hagan sentir más ligero"
+      ]
+    },
+    "draining": {
+      "name": "Patrón de drenaje",
+      "tagline": "Esta amistad está pasando factura: no es necesario que sigas absorbiéndola.",
+      "summary": "Sus respuestas muestran una gran cantidad de señales de alerta. Es posible que se sienta ansioso antes de la reunión, agotado después e inseguro de su posición. Una amistad no debería dejarte tan tenso.",
+      "strengths": [
+        "Estás confiando en tu propia experiencia.",
+        "Estás buscando un camino a seguir en lugar de simplemente aguantar.",
+        "Mereces apoyo y no tienes que solucionar esto solo"
+      ],
+      "growth": [
+        "Ignorarlo puede convertirse en aislamiento de otras personas.",
+        "La confrontación no siempre es segura; la distancia puede ser más segura",
+        "Es posible que necesite ayuda más allá de una prueba para desenredar esto"
+      ],
+      "work": "Retroceda durante dos semanas: acorte las respuestas, diga no a los planes opcionales y observe cómo se siente. Cuéntale a un amigo de confianza o pregúntale a un consejero qué estás notando. Si alguna vez se siente inseguro, comuníquese con el soporte local o los servicios de emergencia.",
+      "tips": [
+        "Pruebe un breve descanso antes de decidir algo permanente",
+        "Mantenga conversaciones con ellos breves y de bajo riesgo.",
+        "Cuéntale a alguien de confianza lo que está pasando.",
+        "Escribe cómo quieres que sea la amistad el próximo mes."
+      ]
+    }
+  }
+}

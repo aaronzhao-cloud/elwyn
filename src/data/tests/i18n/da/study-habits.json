@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Quiz om studievaner",
+  "navTitle": "Studievaner",
+  "tagline": "Se, hvordan du rent faktisk studerer - og den ene vane at rette først",
+  "metaDescription": "Gratis 24-spørgsmål studievaner quiz for studerende. Find din studiestil - Planner, Sprinter, Deep Diver eller Active Recaller - og lås derefter op for din fixplan for $6,90.",
+  "resultLabel": "Din studiestil",
+  "resultMeta": "En af fire studiestile",
+  "barsTitle": "Dine fire studievaner",
+  "disclaimer": "Denne rapport er en selvreflekterende guide om studievaner, ikke en vurdering af intelligens eller evner. Det er ikke akademisk eller psykologisk rådgivning - brug det som udgangspunkt og tilpas det til dit forløb.",
+  "locked": [
+    "Din primære studiestil og hvad den siger om, hvordan du lærer bedst",
+    "Den vane, der hjælper dig mest — og den, der stille og roligt koster dig karakterer",
+    "En realistisk fixplan for din næste studieuge",
+    "Sådan blander du de manglende vaner uden at genopbygge hele din rutine",
+    "En ren PDF, du kan beholde"
+  ],
+  "intro": [
+    "De fleste studerende har ikke et studieproblem - de har et vaneproblem. Denne quiz med 24 spørgsmål om studievaner ser på fire vaner, der betyder mere end talent: planlægning fremad, arbejde med deadlines, gå dybt, indtil du forstår, og test dig selv i stedet for at genlæse.",
+    "Den er skrevet til gymnasie- og universitetsstuderende (og forældre, der hjælper en elev). Se din primære studiestil gratis; lås op for den fulde guide for 6,90 USD med for vane at rette først og en enkel plan for din næste studieuge."
+  ],
+  "highlights": [
+    "Planlæggeren — planlægger arbejdet, starter tidligt og holder ugen i udsigt",
+    "Last-Minute Sprinter — fokuseret under pres, langsom til at starte uden en deadline",
+    "The Deep Diver - skal forstå hvorfor, før han husker",
+    "Den aktive genkalder — lærer ved at teste, øve og forklare"
+  ],
+  "faq": [
+    {
+      "q": "Er dette det samme som en læringsstilstest?",
+      "a": "Nej. En læringsstilstest spørger, hvordan du foretrækker at modtage information (visuelt, lyttende, læse, praktisk). Denne quiz ser på, hvad du rent faktisk gør, når du studerer - planlægning, start, forståelse og praksis - hvilket er lettere at ændre."
+    },
+    {
+      "q": "Er det til gymnasieelever eller universitetsstuderende?",
+      "a": "Begge. Spørgsmålene er skrevet i almindeligt sprog til gymnasie- og universitetsstuderende og voksne, der går tilbage for at studere. Parents can also take it to understand how their student works."
+    },
+    {
+      "q": "Hvor præcis er en gratis studievaner-quiz?",
+      "a": "It is a reflection tool, not a prediction of grades. Det viser, hvilke vaner du stoler mest på. Brug resultatet til at vælge en lille ændring at prøve i denne uge, og mærk derefter, om det hjælper."
+    },
+    {
+      "q": "Hvad er gratis, og hvad er betalt?",
+      "a": "Gratis: din primære studiestil og de fire vane-scorebjælker. Betalt ($6,90, én gang): den fulde guide med din stærkeste vane, den vane, der koster dig mest, rettelser til din stil og en ugeplan."
+    },
+    {
+      "q": "Har jeg brug for en konto eller e-mail?",
+      "a": "Ingen konto nødvendig. Dine svar er knyttet til et privat rapportlink, og betalingen varetages af Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Planlæggeren"
+    },
+    {
+      "key": "sprint",
+      "name": "Last-Minute Sprinter"
+    },
+    {
+      "key": "dive",
+      "name": "Den dybe dykker"
+    },
+    {
+      "key": "recall",
+      "name": "Den aktive genkalder"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Jeg skriver ned, hvad jeg skal studere, inden jeg starter."
+    },
+    {
+      "id": "p2",
+      "text": "Jeg deler større emner op i mindre opgaver med datoer."
+    },
+    {
+      "id": "p3",
+      "text": "Jeg ved som regel, hvad jeg skal gøre i en studiesession."
+    },
+    {
+      "id": "p4",
+      "text": "Jeg fører en simpel tidsplan eller huskeliste til skolearbejde."
+    },
+    {
+      "id": "p5",
+      "text": "Jeg starter opgaver tidligt nok til at undgå et travlt i sidste øjeblik."
+    },
+    {
+      "id": "p6",
+      "text": "Jeg tjekker min plan og justerer den, når noget tager længere tid end forventet."
+    },
+    {
+      "id": "s1",
+      "text": "Jeg gør mit bedste arbejde, når en deadline er tæt på."
+    },
+    {
+      "id": "s2",
+      "text": "Jeg starter ofte opgaver en dag eller to, før de skal afleveres."
+    },
+    {
+      "id": "s3",
+      "text": "En smule tidspres hjælper mig med at fokusere."
+    },
+    {
+      "id": "s4",
+      "text": "Jeg udsætter kedelige opgaver, indtil de bliver akutte."
+    },
+    {
+      "id": "s5",
+      "text": "Jeg kan skrive eller revidere meget i én kort serie."
+    },
+    {
+      "id": "s6",
+      "text": "Uden en deadline har jeg svært ved at komme i gang."
+    },
+    {
+      "id": "d1",
+      "text": "Jeg vil gerne forstå, hvorfor noget virker, før jeg husker det."
+    },
+    {
+      "id": "d2",
+      "text": "Jeg læser ekstra materiale, når et emne interesserer mig."
+    },
+    {
+      "id": "d3",
+      "text": "Jeg bliver ved med at stille spørgsmål, indtil hele ideen giver mening."
+    },
+    {
+      "id": "d4",
+      "text": "Jeg foretrækker en lang fokuseret session frem for flere korte."
+    },
+    {
+      "id": "d5",
+      "text": "Jeg forbinder nye emner med ting, jeg allerede ved."
+    },
+    {
+      "id": "d6",
+      "text": "Jeg får mere ud af at forstå et koncept end at huske trin."
+    },
+    {
+      "id": "r1",
+      "text": "Jeg tester mig selv i stedet for bare at genlæse mine noter."
+    },
+    {
+      "id": "r2",
+      "text": "Jeg bruger øvelsesspørgsmål eller flashcards til at tjekke, hvad jeg ved."
+    },
+    {
+      "id": "r3",
+      "text": "Jeg forsøger at forklare et emne højt med mine egne ord."
+    },
+    {
+      "id": "r4",
+      "text": "Jeg gennemgår eksempler, inden jeg ser på svaret."
+    },
+    {
+      "id": "r5",
+      "text": "Jeg går tilbage til de spørgsmål, jeg tog fejl, og prøver dem igen."
+    },
+    {
+      "id": "r6",
+      "text": "Jeg blander forskellige emner i en træningssession for at se, hvad der hænger ved."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Planlæggeren",
+      "tagline": "Du føler dig mere rolig, når arbejdet er kortlagt.",
+      "summary": "Du kan godt lide at vide, hvad du laver, hvornår og hvor lang tid det skal tage. En klar plan hjælper dig i gang uden at kredse om opgaven i en time.",
+      "strengths": [
+        "Gør vage deadlines til konkrete næste skridt",
+        "Holder styr på flere motiver uden at tabe bolde",
+        "Starter tidligt nok til at undgå de fleste panik i sidste øjeblik",
+        "Pletter, når en plan skrider, før det bliver en krise"
+      ],
+      "growth": [
+        "En rodet dag kan blive til planlægning i stedet for at studere",
+        "Rigide planer går let i stykker, når noget ændrer sig",
+        "Du bruger måske mere tid på at organisere end at lære",
+        "Planlægning er ikke at øve: Tjek, hvad du faktisk husker"
+      ],
+      "work": "Hold planen let: en kort liste for i dag og en for ugen. Luk den derefter og start en 25-minutters blokering. Gennemgå, hvad du huskede, ikke kun hvad du dækkede.",
+      "tips": [
+        "Planlæg i morgen om fem minutter i aften",
+        "Angiv én opgave, der skal afsluttes pr. studiesession",
+        "Brug en timer til planlægning, så det ikke bliver tøven",
+        "Gør det første trin lille nok til at starte om to minutter"
+      ]
+    },
+    "sprint": {
+      "name": "Last-Minute Sprinter",
+      "tagline": "Deadlines vækker dig - resten af tiden er den svære del.",
+      "summary": "Under pres kan du få lavet mere på en aften, end mange mennesker gør på en uge. Fangsten er, at stille uger smutter, og suset koster dig søvn, ro og udholdenhed.",
+      "strengths": [
+        "Hurtig og fokuseret, når tiden er knap",
+        "God til at skære en opgave ned til det, der betyder noget",
+        "Kan producere en masse i et stød",
+        "Forbliv rolig i et stykke tid - indtil du ikke er det"
+      ],
+      "growth": [
+        "Cramming falmer hurtigt og efterlader dig træt",
+        "Store projekter bliver presset ind i de sidste dage",
+        "Du undgår måske at starte, fordi det hele føles for stort",
+        "Svært at skelne dit bedste arbejde fra dit forhastede arbejde"
+      ],
+      "work": "Brug din sprinthjerne til et kort første udkast, og kom så tilbage senere for at forbedre det. Tilføj en lille kunstig deadline aftenen før den rigtige.",
+      "tips": [
+        "Giv et udkast en forfaldsdato to dage før",
+        "Indstil en 15-minutters starttimer - målet er at begynde, ikke slutte",
+        "Opdel opgaven i tre små milepæle",
+        "Efter en sprint skal du bruge 10 minutter på at skrive, hvad du har lært fra hukommelsen"
+      ]
+    },
+    "dive": {
+      "name": "Den dybe dykker",
+      "tagline": "Du har brug for hvorfor, før fakta hænger fast.",
+      "summary": "Når et emne fanger dig, læser du rundt i det, stiller spørgsmål og fortsætter, indtil det klikker. Den nysgerrighed er en reel fordel, så længe du kan komme op efter luft inden testen.",
+      "strengths": [
+        "Forstår ideer i stedet for at stole på at huske",
+        "Stiller gode spørgsmål",
+        "Husker ting, der forbinder det større billede",
+        "Kan forklare et emne med almindelige ord"
+      ],
+      "growth": [
+        "Du kan dykke ned i ét emne og løbe tør for tid til resten",
+        "Perfektionisme kan stoppe dig før testen",
+        "Forskning føles produktiv, selv når intet huskes",
+        "Svært at stoppe, når noget er interessant - og svært at starte, når det ikke er det"
+      ],
+      "work": "Giv hvert dybt dyk en timer og en stoplinje: Når timeren ringer, skal du skrive et kort resumé fra hukommelsen og derefter gå videre til næste emne.",
+      "tips": [
+        "Indstil en 30-minutters grænse pr. emne, før du skifter",
+        "Afslut hvert dybt dyk med fem hurtige tilbagekaldelsesspørgsmål",
+        "Behold én parkeringspladsside for tangenter",
+        "Skim eksamensvejledningen først, og dyk derefter ned i det, der er uklart"
+      ]
+    },
+    "recall": {
+      "name": "Den aktive genkalder",
+      "tagline": "Du lærer ved at teste dig selv, ikke ved at læse igen.",
+      "summary": "Du foretrækker øvelsesspørgsmål, eksempler og at forklare tingene med dine egne ord. Det er en af ​​de mest effektive måder at studere på, så længe du tjekker, at du forstår det grundlæggende først.",
+      "strengths": [
+        "Tjekker, hvad du ved i stedet for at antage",
+        "Lærer hurtigt af fejl",
+        "God til at se huller inden eksamen",
+        "Aktiv i praksis og diskussioner"
+      ],
+      "growth": [
+        "Øvelse før forståelse kan lære dig den forkerte metode",
+        "Du kan springe grundlæggende materiale over og gå glip af et hul",
+        "Det kan føles langsommere end at læse - det er pointen",
+        "Du skal stadig have et hurtigt overblik, før du begynder at teste"
+      ],
+      "work": "Skim emnet én gang for at se det store billede, og spring derefter ind i spørgsmål. Hold en kort liste over, hvad du har fejlet, og prøv dem først næste dag.",
+      "tips": [
+        "Luk bogen og skriv, hvad du husker fra hukommelsen",
+        "Stil et tidligere spørgsmål, før du læser kapitlet",
+        "Forklar et emne til en ven eller en tom stol",
+        "Gense ubesvarede spørgsmål efter en dag, derefter efter en uge"
+      ]
+    }
+  }
+}

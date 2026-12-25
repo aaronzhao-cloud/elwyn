@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Quiz dotyczący nawyków uczenia się",
+  "navTitle": "Nawyki studiowania",
+  "tagline": "Zobacz, jak właściwie się uczysz i jaki nawyk należy najpierw naprawić",
+  "metaDescription": "Bezpłatny quiz dotyczący nawyków związanych z nauką, składający się z 24 pytań, dla studentów. Znajdź swój styl nauki — Planista, Sprinter, Deep Diver lub Active Recaller — i odblokuj swój plan napraw za 6,90 USD.",
+  "resultLabel": "Twój styl nauki",
+  "resultMeta": "Jeden z czterech stylów uczenia się",
+  "barsTitle": "Twoje cztery nawyki związane z nauką",
+  "disclaimer": "Raport ten jest przewodnikiem do autorefleksji na temat nawyków związanych z nauką, a nie oceną inteligencji czy zdolności. Nie jest to porada akademicka ani psychologiczna – wykorzystaj ją jako punkt wyjścia i dostosuj do swojego kursu.",
+  "locked": [
+    "Twój główny styl nauki i jego wpływ na to, jak najlepiej się uczysz",
+    "Nawyk, który pomaga Ci najbardziej – i ten, który po cichu kosztuje Cię punkty",
+    "Realistyczny plan napraw na następny tydzień nauki",
+    "Jak wmieszać brakujące nawyki bez przebudowywania całej rutyny",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Większość uczniów nie ma problemów z nauką – mają problem z nawykami. Ten składający się z 24 pytań quiz poświęcony nawykom poświęcony jest czterem nawykom, które liczą się bardziej niż talent: planowanie z wyprzedzeniem, dotrzymywanie terminów, zagłębianie się w szczegóły, aż zrozumiesz, oraz sprawdzanie siebie zamiast ponownego czytania.",
+    "Jest napisany z myślą o uczniach szkół średnich i studentów (oraz rodziców pomagających uczniowi). Zobacz bezpłatnie swój główny styl nauki; odblokuj pełny przewodnik za 6,90 USD, mając nawyk naprawiania najpierw i prosty plan na następny tydzień nauki."
+  ],
+  "highlights": [
+    "Planista — planuje pracę, zaczyna wcześnie i pamięta cały tydzień",
+    "Sprinter działający w ostatniej chwili — skupiony pod presją, powolny start bez wyznaczonego terminu",
+    "Deep Diver — musi zrozumieć dlaczego, zanim zacznie uczyć się na pamięć",
+    "Aktywny Przywoływacz — uczy się poprzez testowanie, ćwiczenie i wyjaśnianie"
+  ],
+  "faq": [
+    {
+      "q": "Czy to to samo, co test stylu uczenia się?",
+      "a": "Nie. Test stylu uczenia się pyta, w jaki sposób wolisz przyswajać informacje (wizualnie, słuchanie, czytanie, ćwiczenia praktyczne). Ten quiz sprawdza, co faktycznie robisz podczas nauki – planowanie, rozpoczynanie, rozumienie i praktykowanie – co łatwiej zmienić."
+    },
+    {
+      "q": "Czy jest to propozycja dla uczniów szkół średnich czy studentów?",
+      "a": "Obydwa. Pytania są napisane prostym językiem i przeznaczone są dla uczniów szkół średnich i studentów oraz dorosłych wracających na studia. Rodzice mogą również skorzystać z niego, aby zrozumieć, jak pracuje ich uczeń."
+    },
+    {
+      "q": "Jak dokładny jest bezpłatny quiz dotyczący nawyków uczenia się?",
+      "a": "Jest to narzędzie do refleksji, a nie przewidywania ocen. Pokazuje, na jakich nawykach polegasz najbardziej. Skorzystaj z wyniku, aby wybrać jedną małą zmianę, którą chcesz wypróbować w tym tygodniu, a następnie sprawdź, czy to pomoże."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twój główny styl nauki i cztery paski wyniku nawyku. Płatne (6,90 USD, jednorazowo): pełny przewodnik z Twoim najsilniejszym nawykiem, nawykiem, który kosztuje Cię najwięcej, poprawkami dla Twojego stylu i planem tygodniowym."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Planista"
+    },
+    {
+      "key": "sprint",
+      "name": "Sprinter w ostatniej chwili"
+    },
+    {
+      "key": "dive",
+      "name": "Głęboki nurek"
+    },
+    {
+      "key": "recall",
+      "name": "Aktywny Przywoływacz"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Zanim zacznę, zapisuję, czego muszę się uczyć."
+    },
+    {
+      "id": "p2",
+      "text": "Większe tematy dzielę na mniejsze zadania z datami."
+    },
+    {
+      "id": "p3",
+      "text": "Zwykle wiem, co dalej robić podczas sesji studyjnej."
+    },
+    {
+      "id": "p4",
+      "text": "Prowadzę prosty harmonogram lub listę zadań szkolnych."
+    },
+    {
+      "id": "p5",
+      "text": "Zadania rozpoczynam na tyle wcześnie, aby uniknąć pośpiechu w ostatniej chwili."
+    },
+    {
+      "id": "p6",
+      "text": "Sprawdzam swój plan i dostosowuję go, gdy coś trwa dłużej, niż się spodziewałem."
+    },
+    {
+      "id": "s1",
+      "text": "Robię wszystko, co w mojej mocy, gdy zbliża się ostateczny termin."
+    },
+    {
+      "id": "s2",
+      "text": "Często rozpoczynam zadania dzień lub dwa przed terminem."
+    },
+    {
+      "id": "s3",
+      "text": "Odrobina presji czasu pomaga mi się skupić."
+    },
+    {
+      "id": "s4",
+      "text": "Odkładam nudne zadania do czasu, aż staną się pilne."
+    },
+    {
+      "id": "s5",
+      "text": "Potrafię napisać lub poprawić wiele w jednej krótkiej serii."
+    },
+    {
+      "id": "s6",
+      "text": "Bez terminu trudno mi zacząć."
+    },
+    {
+      "id": "d1",
+      "text": "Chcę zrozumieć, dlaczego coś działa, zanim go zapamiętam."
+    },
+    {
+      "id": "d2",
+      "text": "Czytam dodatkowe materiały, gdy jakiś temat mnie interesuje."
+    },
+    {
+      "id": "d3",
+      "text": "Zadaję pytania, aż cały pomysł nabiera sensu."
+    },
+    {
+      "id": "d4",
+      "text": "Wolę jedną długą i skupioną sesję niż kilka krótkich."
+    },
+    {
+      "id": "d5",
+      "text": "Nowe tematy łączę z rzeczami, które już znam."
+    },
+    {
+      "id": "d6",
+      "text": "Więcej czerpię ze zrozumienia koncepcji niż zapamiętywania kroków."
+    },
+    {
+      "id": "r1",
+      "text": "Sprawdzam się, zamiast po prostu ponownie czytać notatki."
+    },
+    {
+      "id": "r2",
+      "text": "Aby sprawdzić, co wiem, używam pytań praktycznych lub fiszek."
+    },
+    {
+      "id": "r3",
+      "text": "Próbuję wyjaśnić temat na głos, własnymi słowami."
+    },
+    {
+      "id": "r4",
+      "text": "Zanim spojrzę na odpowiedź, przeglądam przykłady."
+    },
+    {
+      "id": "r5",
+      "text": "Wracam do pytań, które pomyliłem i próbuję je jeszcze raz zadać."
+    },
+    {
+      "id": "r6",
+      "text": "Łączę różne tematy podczas jednej sesji treningowej, aby zobaczyć, co się sprawdzi."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Planista",
+      "tagline": "Czujesz się spokojniejszy, gdy praca jest zaplanowana.",
+      "summary": "Lubisz wiedzieć, co robisz, kiedy i jak długo to powinno zająć. Przejrzysty plan pomaga zacząć bez konieczności powtarzania zadania przez godzinę.",
+      "strengths": [
+        "Zamienia niejasne terminy w konkretne kolejne kroki",
+        "Śledzi kilka obiektów bez upuszczania piłek",
+        "Rozpoczyna się wystarczająco wcześnie, aby uniknąć większości paniki w ostatniej chwili",
+        "Miejsca, w których plan się załamuje, zanim stanie się kryzysem"
+      ],
+      "growth": [
+        "Niechlujny dzień może zamienić się w planowanie zamiast w naukę",
+        "Sztywne plany łatwo się łamią, gdy coś się zmienia",
+        "Możesz spędzać więcej czasu na organizowaniu niż na nauce",
+        "Planowanie to nie praktyka: sprawdź, co tak naprawdę pamiętasz"
+      ],
+      "work": "Zachowaj lekki plan: jedna krótka lista na dzisiaj i jedna na tydzień. Następnie zamknij je i rozpocznij 25-minutowy blok. Przejrzyj to, co zapamiętałeś, a nie tylko to, co opisałeś.",
+      "tips": [
+        "Zaplanuj jutro w pięć minut wieczorem",
+        "Ustaw jedno zadanie do wykonania na każdą sesję nauki",
+        "Użyj timera do planowania, aby nie stało się to prokrastynacją",
+        "Zrób pierwszy krok na tyle mały, aby rozpocząć go za dwie minuty"
+      ]
+    },
+    "sprint": {
+      "name": "Sprinter w ostatniej chwili",
+      "tagline": "Terminy Cię budzą – reszta czasu jest najtrudniejsza.",
+      "summary": "Pod presją możesz zrobić więcej w jeden wieczór niż wiele osób w ciągu tygodnia. Problem w tym, że spokojne tygodnie szybko mijają, a pośpiech kosztuje Cię sen, spokój i siłę.",
+      "strengths": [
+        "Szybki i skoncentrowany, gdy czasu jest mało",
+        "Dobrze radzi sobie z ograniczaniem zadań do tego, co istotne",
+        "Potrafi wyprodukować dużo w jednej serii",
+        "Zachowuje spokój w chwili kryzysu — dopóki Ty nie będziesz"
+      ],
+      "growth": [
+        "Wkuwanie szybko mija i powoduje zmęczenie",
+        "Duże projekty zostają wciśnięte w ostatnie dni",
+        "Możesz uniknąć rozpoczynania, ponieważ całość wydaje się zbyt duża",
+        "Trudno odróżnić najlepszą pracę od pracy wykonywanej w pośpiechu"
+      ],
+      "work": "Wykorzystaj swój sprinterski mózg, aby stworzyć krótką pierwszą wersję roboczą, a następnie wróć później, aby ją ulepszyć. Dodaj jeden mały sztuczny termin na noc przed prawdziwym.",
+      "tips": [
+        "Podaj projektowi termin realizacji dwa dni wcześniej",
+        "Ustaw licznik czasu rozpoczęcia na 15 minut — celem jest rozpoczęcie, a nie zakończenie",
+        "Podziel zadanie na trzy małe kamienie milowe",
+        "Po sprincie poświęć 10 minut na zapisanie tego, czego nauczyłeś się z pamięci"
+      ]
+    },
+    "dive": {
+      "name": "Głęboki nurek",
+      "tagline": "Potrzebujesz powodu, zanim fakty się utrwalą.",
+      "summary": "Gdy temat Cię wciągnie, czytasz go, zadajesz pytania i kontynuujesz, aż zaskoczy. Ta ciekawość jest prawdziwą zaletą, pod warunkiem, że przed sprawdzianem uda Ci się zaczerpnąć powietrza.",
+      "strengths": [
+        "Rozumie pomysły, zamiast polegać na zapamiętywaniu",
+        "Zadaje dobre pytania",
+        "Zapamiętuje rzeczy, które łączą się z szerszym obrazem",
+        "Potrafi wyjaśnić temat prostymi słowami"
+      ],
+      "growth": [
+        "Możesz zagłębić się w jeden temat i zabrakło ci czasu na resztę",
+        "Perfekcjonizm może zatrzymać Cię przed sprawdzianem",
+        "Badania wydają się produktywne, nawet jeśli nic nie zostaje przywołane",
+        "Trudno przestać, gdy coś jest interesujące – i trudno zacząć, gdy nie jest"
+      ],
+      "work": "Każdemu głębokiemu nurkowaniu przypisz stoper i linię zatrzymania: gdy zadzwoni stoper, napisz z pamięci krótkie podsumowanie, a następnie przejdź do następnego tematu.",
+      "tips": [
+        "Przed zmianą ustaw 30-minutowy limit na temat",
+        "Zakończ każde głębokie nurkowanie pięcioma pytaniami szybkiego przypomnienia",
+        "Zachowaj jedną stronę parkingową dla stycznych",
+        "Najpierw przejrzyj przewodnik po egzaminie, a potem zagłębij się w to, co niejasne"
+      ]
+    },
+    "recall": {
+      "name": "Aktywny Przywoływacz",
+      "tagline": "Uczysz się, sprawdzając siebie, a nie czytając ponownie.",
+      "summary": "Wolisz ćwiczyć pytania, przykłady i wyjaśniać wszystko własnymi słowami. Jest to jeden z najskuteczniejszych sposobów nauki, pod warunkiem, że najpierw sprawdzisz, czy rozumiesz podstawy.",
+      "strengths": [
+        "Sprawdza, co wiesz, zamiast zakładać",
+        "Szybko uczy się na błędach",
+        "Dobry w dostrzeganiu luk przed egzaminem",
+        "Aktywny w praktyce i dyskusjach"
+      ],
+      "growth": [
+        "Ćwiczenie przed zrozumieniem może nauczyć cię niewłaściwej metody",
+        "Możesz pominąć podstawowy materiał i przegapić lukę",
+        "Może wydawać się wolniejsze niż czytanie – o to właśnie chodzi",
+        "Nadal potrzebujesz szybkiego przeglądu przed rozpoczęciem testowania"
+      ],
+      "work": "Przejrzyj raz temat, aby uzyskać szerszy obraz, a następnie przejdź do pytań. Zrób krótką listę tego, co zrobiłeś źle i spróbuj ponownie następnego dnia.",
+      "tips": [
+        "Zamknij książkę i napisz, co pamiętasz z pamięci",
+        "Zanim przeczytasz rozdział, zadaj jedno pytanie z przeszłości",
+        "Wyjaśnij temat znajomemu lub pustemu krzesłu",
+        "Wróć do pominiętych pytań po jednym dniu, a następnie po tygodniu"
+      ]
+    }
+  }
+}

@@ -163,7 +163,9 @@
     "tryFreeText": "{n} preguntas, alrededor de {min} minutos. Vea su resultado antes de decidirse por el informe completo.",
     "otherTests": "Otras pruebas:",
     "seeAll": "Ver todas las pruebas",
-    "barsFreeItem": "Tus barras de puntuación para cada área"
+    "barsFreeItem": "Tus barras de puntuación para cada área",
+    "sampleHeading": "Cómo se ve el resultado",
+    "sampleNote": "Muestra de un resultado: su propio resultado y su informe completo se escriben a partir de sus respuestas."
   },
   "quiz": {
     "questionOf": "Pregunta {n} de {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Tus 3 mejores partidos",
     "sampleTitle": "Un vistazo a su informe completo",
     "sampleMore": "El resto de esta sección (sus puntos fuertes, las deficiencias que debe cerrar y el plan de 90 días) se encuentra en el informe completo.",
-    "sampleReportLink": "Ver un informe de muestra completo →"
+    "sampleReportLink": "Ver un informe de muestra completo →",
+    "copyPrompt": "Copiar mensaje",
+    "copied": "Copiado"
   },
   "server": {
     "blockStrengths": "Tus puntos fuertes",

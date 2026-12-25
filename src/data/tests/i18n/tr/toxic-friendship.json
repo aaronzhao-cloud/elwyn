@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Zehirli Arkadaşlık Testi",
+  "navTitle": "Zehirli Dostluk",
+  "tagline": "Kırmızı bayrakları tespit edin ve bu arkadaşlığın size neye mal olduğunu görün",
+  "metaDescription": "Ücretsiz 20 soruluk toksik arkadaşlık testi. Saygı, al-ver, güven ve enerji kırmızı bayraklarını kontrol edin ve ardından 5,90 $ karşılığında bir sonraki adım kılavuzunuzun kilidini açın.",
+  "resultLabel": "Arkadaşlığınızın kırmızı bayrak seviyesi",
+  "resultMeta": "Saygıya, dengeye, güvene ve sonrasında nasıl hissettiğinize bağlıdır",
+  "barsTitle": "Dört kırmızı bayrak puanınız",
+  "disclaimer": "Bu rapor, başka bir kişinin teşhisi veya terapisi değil, arkadaşlık kalıpları hakkında bir öz değerlendirme rehberidir. Eğer bir arkadaşlık güvensiz veya taciz edici geliyorsa ya da korkuyorsanız, güvendiğiniz biriyle ya da kalifiye bir profesyonelle konuşun.",
+  "locked": [
+    "Kırmızı bayrak seviyenizin anlamı ve ne anlama gelmediği",
+    "Size en çok hangi alan mal oluyor: saygı, denge, güven veya enerji",
+    "Bir modelin gerçekten olup olmadığı nasıl test edilir",
+    "Sınır koymak veya geri adım atmak için komut dosyaları",
+    "Güvendiğiniz biriyle veya bir profesyonelle ne zaman konuşmalısınız?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Her zorlu arkadaşlık zehirli değildir ve iyi hissettiren her arkadaşlık da sağlıklı değildir. Bu 20 soruluk test, kırmızı bayrakların genellikle ortaya çıktığı dört yeri ele alıyor: saygı, karşılıklı verme, güven ve birlikte vakit geçirdikten sonra nasıl hissettiğiniz.",
+    "Aklınızdan geçen yakın bir arkadaşlığı düşünün, dürüstçe cevap verin ve kırmızı bayrak seviyenizin serbest olduğunu görün. Hangi modelin size en çok maliyet getirdiğini ve bundan sonra ne söyleyeceğinizi veya yapacağınızı görmek için 5,90 $ karşılığında tam kılavuzun kilidini açın."
+  ],
+  "highlights": [
+    "Saygı – sınırlar, alay ve hayır dediğinizde size nasıl davranıldığı",
+    "Ver ve al — ulaşan, dinleyen ve çaba gösteren",
+    "Güven — dürüstlük, sırları korumak ve önemli olduğunda ortaya çıkmak",
+    "Enerji — bu arkadaşınızla geçirdiğiniz zamanın öncesinde, sırasında ve sonrasında nasıl hissettiğiniz"
+  ],
+  "faq": [
+    {
+      "q": "Yüksek puan arkadaşımın zehirli olduğu anlamına mı geliyor?",
+      "a": "Hayır — bu, cevaplarınızda birkaç kırmızı bayrak modelinin ortaya çıktığı anlamına gelir. Kötü bir hafta veya zorlu bir dönem de buna benzeyebilir. Sonucu bir kişiyi etiketlemek için değil, kalıpları fark etmek için kullanın."
+    },
+    {
+      "q": "Bu bir arkadaş için mi yoksa bir arkadaş grubu için mi test?",
+      "a": "Her seferinde bir yakın dostluk hakkında yazılmıştır. Kırmızı bayraklar bütün bir gruptan geliyorsa, bunu bir kez genel olarak grup hakkında, bir kez de sizi en çok tüketen kişi hakkında alın."
+    },
+    {
+      "q": "Peki ya arkadaşlık gerçekten de taciz ediciyse?",
+      "a": "Bu test size bunu söyleyemez. Eğer korkuyorsanız, kontrol ediliyorsanız ya da güvensiz hissediyorsanız ya da biri sizi tehdit ediyorsa güvendiğiniz biriyle ya da yerel bir destek servisiyle konuşun. Acil bir durumda yerel acil durum hizmetlerine başvurun."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: kırmızı bayrak seviyeniz ve dört alan puanınız. Ücretli (bir defalık 5,90 ABD doları): size en çok maliyet getiren alana daha yakından bir bakış, bir gerçeklik kontrol listesi ve bir sınır veya geri adım için komut dosyaları."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Saygı ve sınırlar"
+    },
+    {
+      "key": "balance",
+      "name": "Ver ve al"
+    },
+    {
+      "key": "trust",
+      "name": "Güven ve dürüstlük"
+    },
+    {
+      "key": "energy",
+      "name": "Sonrasında nasıl hissediyorsun?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Bu arkadaşımın yanında söylediklerime dikkat etmem gerektiğini hissediyorum."
+    },
+    {
+      "id": "rs2",
+      "text": "Bu arkadaşım, durmalarını istediğimde bile benim aleyhime şakalar yapıyor."
+    },
+    {
+      "id": "rs3",
+      "text": "Sınırlarım göz ardı ediliyor veya üzerinde konuşuluyor."
+    },
+    {
+      "id": "rs4",
+      "text": "Beni mutlu eden seçimler nedeniyle yargılandığımı hissediyorum."
+    },
+    {
+      "id": "rs5",
+      "text": "Bu arkadaşım hayır dediğimde ya da buluşamadığımda sinirleniyor."
+    },
+    {
+      "id": "ba1",
+      "text": "Genellikle ilk ulaşan veya plan yapan kişi benim."
+    },
+    {
+      "id": "ba2",
+      "text": "Konuştuğumuzda dinlemenin çoğunu ben yapıyorum."
+    },
+    {
+      "id": "ba3",
+      "text": "Desteğe ihtiyacım olduğunda bu arkadaşa ulaşmak zor."
+    },
+    {
+      "id": "ba4",
+      "text": "Arkadaşlık, programlarına ve ruh hallerine uyması gerektiğini hissediyor."
+    },
+    {
+      "id": "ba5",
+      "text": "Geri döndüğümden daha fazla çaba harcadım."
+    },
+    {
+      "id": "tr1",
+      "text": "Bazı haberleri bu arkadaşımdan uzak tutuyorum çünkü nasıl tepki vereceklerine güvenmiyorum."
+    },
+    {
+      "id": "tr2",
+      "text": "Bu arkadaşıma özel olarak anlattığım şeyler başkaları aracılığıyla bana geri döndü."
+    },
+    {
+      "id": "tr3",
+      "text": "Bu arkadaş son dakikada pek fazla özür dilemeden planlarını iptal ediyor."
+    },
+    {
+      "id": "tr4",
+      "text": "Bu arkadaşımı bana abartırken ya da yalan söylerken yakaladım."
+    },
+    {
+      "id": "tr5",
+      "text": "Ben etrafta yokken bu arkadaşımın benim tarafımda olup olmadığından emin değilim."
+    },
+    {
+      "id": "en1",
+      "text": "Bu arkadaşımla vakit geçirdikten sonra kendimi bitkin veya huzursuz hissediyorum."
+    },
+    {
+      "id": "en2",
+      "text": "Konuşmalarımızı sık sık tekrarlıyorum ve yanlış bir şey söyleyip söylemediğimi merak ediyorum."
+    },
+    {
+      "id": "en3",
+      "text": "Eskiden hoşuma gittiği halde buluşmaktan neredeyse korkuyordum."
+    },
+    {
+      "id": "en4",
+      "text": "Onlarla arkadaş olmak beni kaygılandırıyor ya da gerginleştiriyor."
+    },
+    {
+      "id": "en5",
+      "text": "Onlara ara verdiğimde kendimi daha çok kendim gibi hissediyorum."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Sağlam Zemin",
+      "tagline": "Burada birkaç kırmızı bayrak var; bu arkadaşlık çoğunlukla güvende hissettiriyor.",
+      "summary": "Çoğu zaman saygı duyulduğunu, dinlenildiğini ve rahat olduğunu hissedersin. Her arkadaşlığın zor günleri vardır, ancak temel şeyler (güven, verme ve alma ve kendin gibi hissetme) mevcuttur.",
+      "strengths": [
+        "Kötü bir tepkiye hazırlanmadan dürüst olabilirsiniz",
+        "Çaba ve özen her iki yöne de gider",
+        "Onları gördükten sonra kendinizi daha kötü değil daha iyi hissedersiniz"
+      ],
+      "growth": [
+        "Artık düşük puan, arkadaşlığın otomatik pilotta yürüdüğü anlamına gelmiyor",
+        "Küçük tahrişleri erkenden dile getirmek, sonradan dile getirmekten daha kolaydır",
+        "Birkaç yanıt göze çarpıyorsa o alana göz atın"
+      ],
+      "work": "İşe yarayan şeyi yapmaya devam edin: Büyük bir şeye dönüşmeden önce küçük şeyi söyleyin, kontrol etmeye devam edin ve bir hafta ters gittiğinde onlara şüphe avantajını verin.",
+      "tips": [
+        "Bu hafta onlara arkadaşlık hakkında değer verdiğiniz bir şeyi söyleyin",
+        "Küçük bir sıkıntının büyümesine izin vermek yerine erkenden kaldırın",
+        "Puanınızın en yüksek olduğu alanı kontrol edin",
+        "Bunun dışında arkadaşlıklara da yer açın"
+      ]
+    },
+    "mixed": {
+      "name": "Karışık Sinyaller",
+      "tagline": "İyi kısımlar ve izlemeye değer birkaç model var.",
+      "summary": "Bu arkadaşlığın içinde gerçek bir sıcaklık var ama bazı cevaplar, tekrarlanmaya devam etmeleri halinde sizi yıpratabilecek kalıplara işaret ediyor. Desene erken isim vermek, kırılma noktasını beklemekten daha kolaydır.",
+      "strengths": [
+        "Arkadaşlığın iyi taraflarını hâlâ görebilirsin",
+        "Bir modeli fark edecek kadar kendinize karşı dürüstsünüz",
+        "Ağırlaşmadan şartları sıfırlamak için yer var"
+      ],
+      "growth": [
+        "Küçük şeylerin kaymasına izin vermek onları kızgınlığa dönüştürebilir",
+        "Çizgiyi aşan kişi diğer kişi olduğunda kendinizi suçlayabilirsiniz.",
+        "Tek taraflı alışkanlıklar, eğer kimse onlara isim vermezse, varsayılan hale gelebilir"
+      ],
+      "work": "En yüksek puanı aldığınız alanı seçin ve küçük bir şeyi doğrudan adlandırın: ne oldu, bu size nasıl hissettirdi ve onun yerine ne istiyorsunuz? Nasıl tepki verdiklerine dikkat edin.",
+      "tips": [
+        "Yakın zamanda sizi rahatsız eden iki anı yazın; yalnızca gerçekler",
+        "Eski şikayetlerin bir listesini değil, somut bir değişiklik isteyin",
+        "Söyledikten sonra kalıbın değişip değişmediğini izleyin",
+        "Bu dostluğun dışında bir çıkış noktası tutun"
+      ]
+    },
+    "redflags": {
+      "name": "Çok sayıda Kırmızı Bayrak",
+      "tagline": "Çeşitli kalıplar sizi incitiyor; bu arkadaşlık, sağladığından daha pahalıya mal oluyor.",
+      "summary": "Cevaplarınız birden fazla alanda kırmızı bayrak desenleri gösteriyor. Halihazırda kendinizi düzenliyor, işin çoğunu yapıyor veya bir tepkiye hazırlanıyor olabilirsiniz. Güvenli bir yer olması gereken bir şeyi taşımak için bu çok fazla.",
+      "strengths": [
+        "Bunun için kendinizi suçlamak yerine modeli fark ediyorsunuz",
+        "Hala birisini önemsiyorsun ve daha fazla mesafeye ihtiyacın var",
+        "Saygının nasıl bir şey olduğunu biliyorsun; burada onu yeterince alamıyorsun"
+      ],
+      "growth": [
+        "Huzuru korumak için sessiz kalmak genellikle durumu daha da kötüleştirir",
+        "Bir arkadaşınıza kabul etmeyeceğiniz davranışlar için bahaneler üretiyor olabilirsiniz.",
+        "Daha çok çabalamak, yalnızca sizin düzeltmeye çalıştığınız bir modeli nadiren düzeltir"
+      ],
+      "work": "Bir ay boyunca geçerli olacak bir sınır seçin; tartışmayacağınız bir konu, müsait olmayacağınız bir zaman veya kalamayacağınız bir şaka türü. Onlara sakin bir şekilde bir kez söyleyin ve ardından devam edin.",
+      "tips": [
+        "Sınırı söylemeden önce bir cümleyle yazın",
+        "Bir kez söyle, sonra eylemlerinin onu taşımasına izin ver",
+        "Arkadaşlık dışında güvenilir bir kişiyle konuşun",
+        "Sizi daha hafif hissettiren insanlarla zaman planlayın"
+      ]
+    },
+    "draining": {
+      "name": "Drenaj Deseni",
+      "tagline": "Bu arkadaşlığın ciddi bir bedeli var; onu özümsemeye devam etmenize gerek yok.",
+      "summary": "Cevaplarınız çok sayıda tehlike işareti gösteriyor. Toplantıdan önce endişeli, sonrasında bitkin ve nerede durduğunuzdan emin olamayabilirsiniz. Bir arkadaşlık seni bu şekilde hazır bırakmamalı.",
+      "strengths": [
+        "Kendi deneyimine güveniyorsun",
+        "Sadece katlanmak yerine ileriye doğru bir yol arıyorsunuz",
+        "Desteği hak ediyorsunuz ve bunu tek başınıza çözmek zorunda değilsiniz"
+      ],
+      "growth": [
+        "Bunu görmezden gelmek diğer insanlardan izolasyona neden olabilir",
+        "Yüzleşme her zaman güvenli değildir; mesafe daha güvenli olabilir",
+        "Bu karışıklığı çözmek için bir testin ötesinde desteğe ihtiyacınız olabilir"
+      ],
+      "work": "İki haftalığına geri çekilin: Yanıtları kısaltın, isteğe bağlı planlara hayır deyin ve nasıl hissettiğinize dikkat edin. Güvendiğiniz bir arkadaşınıza söyleyin veya bir danışmana ne fark ettiğinizi sorun. Kendinizi güvende hissetmiyorsanız yerel destek veya acil durum hizmetleriyle iletişime geçin.",
+      "tips": [
+        "Kalıcı bir şeye karar vermeden önce kısa bir ara vermeyi deneyin",
+        "Onlarla konuşmalarınızı düşük riskli ve kısa tutun",
+        "Güvendiğiniz birine olup biteni anlatın",
+        "Gelecek ay arkadaşlığınızın nasıl görünmesini istediğinizi yazın"
+      ]
+    }
+  }
+}

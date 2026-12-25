@@ -163,7 +163,9 @@
     "tryFreeText": "{n} kérdés, körülbelül {min} perc. Tekintse meg az eredményt, mielőtt a teljes jelentés mellett dönt.",
     "otherTests": "Egyéb tesztek:",
     "seeAll": "Tekintse meg az összes tesztet",
-    "barsFreeItem": "A pontszám sávok minden területen"
+    "barsFreeItem": "A pontszám sávok minden területen",
+    "sampleHeading": "Hogy néz ki az eredmény",
+    "sampleNote": "Minta egy eredményből – a saját eredménye és a teljes jelentés a válaszaiból készül."
   },
   "quiz": {
     "questionOf": "Question {n} of {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "A legjobb 3 meccsed",
     "sampleTitle": "Egy pillantás a teljes jelentésből",
     "sampleMore": "A szakasz többi része – az Ön erősségei, hiányosságai a bezáráshoz és a 90 napos terv – a teljes jelentésben található.",
-    "sampleReportLink": "Tekintse meg a teljes mintajelentést →"
+    "sampleReportLink": "Tekintse meg a teljes mintajelentést →",
+    "copyPrompt": "Prompt másolása",
+    "copied": "Másolva"
   },
   "server": {
     "blockStrengths": "Az erősségeid",

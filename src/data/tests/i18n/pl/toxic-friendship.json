@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Quiz o toksycznej przyjaźni",
+  "navTitle": "Toksyczna przyjaźń",
+  "tagline": "Znajdź czerwone flagi i zobacz, ile kosztuje cię ta przyjaźń",
+  "metaDescription": "Bezpłatny quiz o toksycznej przyjaźni składający się z 20 pytań. Sprawdź czerwone flagi dotyczące szacunku, dawania i brania, zaufania i energii, a następnie odblokuj przewodnik po następnym kroku za 5,90 USD.",
+  "resultLabel": "Poziom Twojej przyjaźni oznacza czerwoną flagę",
+  "resultMeta": "Oparty na szacunku, równowadze, zaufaniu i tym, jak się czujesz po",
+  "barsTitle": "Twoje cztery wyniki z czerwoną flagą",
+  "disclaimer": "Ten raport jest przewodnikiem do autorefleksji na temat wzorców przyjaźni, a nie diagnozą innej osoby lub terapią. Jeżeli przyjaźń wydaje Ci się niebezpieczna, obraźliwa lub jeśli się boisz, porozmawiaj z kimś, komu ufasz, lub z wykwalifikowanym specjalistą.",
+  "locked": [
+    "Co oznacza poziom czerwonej flagi – i czego nie oznacza",
+    "Który obszar kosztuje Cię najwięcej: szacunek, równowaga, zaufanie czy energia",
+    "Jak sprawdzić, czy dany wzorzec naprawdę ma miejsce",
+    "Skrypty do wyznaczania granicy lub cofania się o krok",
+    "Kiedy rozmawiać z zaufaną osobą lub profesjonalistą",
+    "Czysty plik PDF, który możesz zachować"
+  ],
+  "intro": [
+    "Nie każda trudna przyjaźń jest toksyczna i nie każda przyjaźń, w której czujesz się dobrze, jest zdrowa. Ten quiz składający się z 20 pytań dotyczy czterech miejsc, w których zwykle pojawiają się czerwone flagi: szacunek, dawanie i branie, zaufanie i to, jak się czujesz po spędzeniu razem czasu.",
+    "Pomyśl o jednej bliskiej przyjaźni, która przyszła Ci do głowy, odpowiedz szczerze i zobacz, jak Twój poziom czerwonej flagi jest wolny. Odblokuj pełny przewodnik za 5,90 USD, aby zobaczyć, który wzór kosztuje Cię najwięcej i co powiedzieć lub zrobić dalej."
+  ],
+  "highlights": [
+    "Szacunek — granice, dokuczanie i sposób, w jaki jesteś traktowany, gdy mówisz „nie”.",
+    "Dawanie i branie — kto wyciąga rękę, słucha i wkłada wysiłek",
+    "Zaufanie — uczciwość, dotrzymywanie tajemnic i pojawianie się, gdy jest to ważne",
+    "Energia — jak się czujesz przed, w trakcie i po spotkaniu z tym przyjacielem"
+  ],
+  "faq": [
+    {
+      "q": "Czy wysoki wynik oznacza, że mój przyjaciel jest toksyczny?",
+      "a": "Nie — oznacza to, że w Twoich odpowiedziach pojawiło się kilka sygnałów ostrzegawczych. Jeden zły tydzień lub trudny okres też mogą tak wyglądać. Wykorzystaj wynik, aby zauważyć wzorce, a nie etykietować osobę."
+    },
+    {
+      "q": "Czy to jest test dla jednego znajomego, czy dla grupy znajomych?",
+      "a": "Jest napisana o jednej bliskiej przyjaźni na raz. Jeśli sygnały ostrzegawcze pochodzą od całej grupy, raz opisz ogólnie całą grupę, a raz o osobie, która najbardziej Cię wyczerpuje."
+    },
+    {
+      "q": "A co jeśli przyjaźń rzeczywiście jest nadużyciem?",
+      "a": "Ten quiz nie może Ci tego powiedzieć. Jeśli czujesz, że się boisz, że jesteś pod kontrolą lub że czujesz się niepewnie, lub jeśli ktoś Ci grozi, porozmawiaj z zaufaną osobą lub z lokalnym biurem wsparcia. W sytuacji awaryjnej należy skontaktować się z lokalnymi służbami ratunkowymi."
+    },
+    {
+      "q": "Co jest bezpłatne, a co płatne?",
+      "a": "Bezpłatnie: Twój poziom czerwonej flagi i wyniki czterech obszarów. Płatne (5,90 USD, jednorazowo): bliższe spojrzenie na obszar, który kosztuje najwięcej, lista kontrolna rzeczywistości i scenariusze dotyczące granicy lub kroku wstecz."
+    },
+    {
+      "q": "Czy potrzebuję konta lub adresu e-mail?",
+      "a": "Nie potrzeba konta. Twoje odpowiedzi są powiązane z linkiem do prywatnego raportu, a płatnością zajmuje się Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Szacunek i granice"
+    },
+    {
+      "key": "balance",
+      "name": "Dawaj i bierz"
+    },
+    {
+      "key": "trust",
+      "name": "Zaufanie i uczciwość"
+    },
+    {
+      "key": "energy",
+      "name": "Jak się czujesz po"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Czuję, że muszę uważać, co mówię w obecności tego przyjaciela."
+    },
+    {
+      "id": "rs2",
+      "text": "Ten przyjaciel żartuje moim kosztem, nawet gdy proszę, żeby przestał."
+    },
+    {
+      "id": "rs3",
+      "text": "Moje granice są ignorowane lub omawiane."
+    },
+    {
+      "id": "rs4",
+      "text": "Czuję się oceniana za wybory, które sprawiają mi radość."
+    },
+    {
+      "id": "rs5",
+      "text": "Ten przyjaciel denerwuje się, gdy mówię nie lub nie mogę się spotkać."
+    },
+    {
+      "id": "ba1",
+      "text": "Zwykle to ja pierwsza wyciągam rękę i robię plany."
+    },
+    {
+      "id": "ba2",
+      "text": "Większość słucham, kiedy rozmawiamy."
+    },
+    {
+      "id": "ba3",
+      "text": "Kiedy potrzebuję wsparcia, trudno jest dotrzeć do tego przyjaciela."
+    },
+    {
+      "id": "ba4",
+      "text": "Wydaje się, że przyjaźń musi pasować do ich harmonogramu i nastroju."
+    },
+    {
+      "id": "ba5",
+      "text": "Wkładam więcej wysiłku, niż otrzymuję."
+    },
+    {
+      "id": "tr1",
+      "text": "Trzymam pewne wieści z daleka od tego przyjaciela, bo nie ufam, jak zareaguje."
+    },
+    {
+      "id": "tr2",
+      "text": "Rzeczy, które mówię temu przyjacielowi na osobności, wracają do mnie poprzez innych."
+    },
+    {
+      "id": "tr3",
+      "text": "Ten przyjaciel odwołuje plany w ostatniej chwili bez większych przeprosin."
+    },
+    {
+      "id": "tr4",
+      "text": "Przyłapałem tego przyjaciela na przesadzeniu lub okłamywaniu mnie."
+    },
+    {
+      "id": "tr5",
+      "text": "Nie jestem pewien, czy ten przyjaciel jest po mojej stronie, kiedy nie ma mnie w pobliżu."
+    },
+    {
+      "id": "en1",
+      "text": "Po spędzeniu czasu z tym przyjacielem czuję się wyczerpany i niespokojny."
+    },
+    {
+      "id": "en2",
+      "text": "Często odtwarzam nasze rozmowy i zastanawiam się, czy powiedziałem coś złego."
+    },
+    {
+      "id": "en3",
+      "text": "Prawie boję się spotkań, nawet jeśli sprawiało mi to przyjemność."
+    },
+    {
+      "id": "en4",
+      "text": "Bycie przyjaciółmi z nimi sprawia, że ​​jestem niespokojny lub zdenerwowany."
+    },
+    {
+      "id": "en5",
+      "text": "Kiedy mam od nich przerwę, czuję się bardziej sobą."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Solidny grunt",
+      "tagline": "Niewiele jest tu czerwonych flag – ta przyjaźń jest przeważnie bezpieczna.",
+      "summary": "Przez większość czasu czujesz się szanowany, słyszany i spokojny. Każda przyjaźń ma trudne dni, ale podstawy – zaufanie, dawanie i branie oraz poczucie bycia sobą – są na swoim miejscu.",
+      "strengths": [
+        "Możesz być szczery, nie przygotowując się na złą reakcję",
+        "Wysiłek i troska działają w obie strony",
+        "Po ich zobaczeniu czujesz się lepiej, a nie gorzej"
+      ],
+      "growth": [
+        "Niski wynik nie oznacza, że przyjaźń działa na autopilocie",
+        "Drobne podrażnienia łatwiej jest złagodzić wcześniej niż później",
+        "Jeśli kilka odpowiedzi się wyróżniało, obserwuj ten obszar"
+      ],
+      "work": "Rób dalej to, co się sprawdza: mów małą rzecz, zanim stanie się ona wielką, sprawdzaj ją i daj im szansę na skorzystanie z wątpliwości, gdy tydzień się nie powiedzie.",
+      "tips": [
+        "W tym tygodniu powiedz im jedną rzecz, którą cenisz w przyjaźni",
+        "Zgłoś na początku jedną małą irytację, zamiast pozwalać, aby się narosła",
+        "Sprawdź jeden obszar, w którym Twój wynik był najwyższy",
+        "Zrób miejsce także na przyjaźnie poza tą"
+      ]
+    },
+    "mixed": {
+      "name": "Sygnały mieszane",
+      "tagline": "Są dobre części – i kilka wzorców, które warto obejrzeć.",
+      "summary": "Ta przyjaźń ma w sobie prawdziwe ciepło, ale niektóre odpowiedzi wskazują na wzorce, które mogą Cię zmęczyć, jeśli będą się powtarzać. Wczesne nazwanie wzoru jest łatwiejsze niż czekanie na punkt krytyczny.",
+      "strengths": [
+        "Nadal możesz dostrzec dobro w przyjaźni",
+        "Jesteś na tyle szczery wobec siebie, że zauważysz pewien wzór",
+        "Istnieje możliwość zresetowania warunków, zanim zrobi się ciężko"
+      ],
+      "growth": [
+        "Pozwalanie drobnym rzeczom na przemilczenie może zamienić je w urazę",
+        "Możesz obwiniać siebie, gdy to druga osoba przekracza linię",
+        "Jednostronne nawyki mogą stać się domyślnymi, jeśli nikt ich nie nazwie"
+      ],
+      "work": "Wybierz obszar z najwyższym wynikiem i nazwij bezpośrednio jedną małą rzecz: co się wydarzyło, jak się przez to poczułeś i czego chciałbyś zamiast tego. Zwróć uwagę, jak reagują.",
+      "tips": [
+        "Zapisz dwa ostatnie momenty, które Cię zaniepokoiły – tylko fakty",
+        "Poproś o jedną konkretną zmianę, a nie listę starych skarg",
+        "Obserwuj, czy wzór zmieni się po tym, jak to powiesz",
+        "Zachowaj jedno ujście poza tą przyjaźnią"
+      ]
+    },
+    "redflags": {
+      "name": "Mnóstwo czerwonych flag",
+      "tagline": "Boli cię kilka wzorców – ta przyjaźń kosztuje więcej, niż daje.",
+      "summary": "Twoje odpowiedzi pokazują czerwone flagi w więcej niż jednym obszarze. Być może już edytowałeś siebie, wykonując większość pracy lub przygotowując się na reakcję. To dużo do udźwignięcia w czymś, co ma być bezpiecznym miejscem.",
+      "strengths": [
+        "Zamiast obwiniać się za to, zauważasz wzór",
+        "Nadal możesz się o kogoś troszczyć i potrzebować więcej dystansu",
+        "Wiesz, jak wygląda szacunek – tutaj po prostu nie masz go dość"
+      ],
+      "growth": [
+        "Zachowanie ciszy w celu zachowania spokoju zwykle pogarsza sytuację",
+        "Być może szukasz wymówek dla zachowań, których nie zaakceptowałbyś w przypadku przyjaciela",
+        "Większe wysiłki rzadko naprawiają wzór, który tylko Ty próbujesz naprawić"
+      ],
+      "work": "Wybierz jedną granicę, którą chcesz utrzymać przez miesiąc – temat, którego nie będziesz omawiać, czas, w którym nie będziesz dostępny lub rodzaj żartu, dla którego nie zostaniesz. Powiedz im raz spokojnie, a następnie wykonaj polecenie.",
+      "tips": [
+        "Zanim je powiesz, zapisz granicę w jednym zdaniu",
+        "Powiedz to raz, a potem pozwól, aby twoje działania to niosły",
+        "Porozmawiaj z jedną zaufaną osobą spoza przyjaźni",
+        "Zaplanuj czas z ludźmi, dzięki którym poczujesz się lżejszy"
+      ]
+    },
+    "draining": {
+      "name": "Wzór drenażu",
+      "tagline": "Ta przyjaźń zbiera poważne żniwo – nie musisz jej ciągle wchłaniać.",
+      "summary": "Twoje odpowiedzi wskazują na dużą liczbę sygnałów ostrzegawczych. Możesz odczuwać niepokój przed spotkaniem, po nim wyczerpanie i niepewność, na czym stoisz. Przyjaźń nie powinna pozostawiać cię w takim stanie ducha.",
+      "strengths": [
+        "Ufasz własnemu doświadczeniu",
+        "Szukasz drogi naprzód, zamiast po prostu trwać",
+        "Zasługujesz na wsparcie i nie musisz radzić sobie z tym sam"
+      ],
+      "growth": [
+        "Ignorowanie go może skutkować izolacją od innych ludzi",
+        "Konfrontacja nie zawsze jest bezpieczna – bezpieczniejsza może być odległość",
+        "Aby rozwiązać ten problem, możesz potrzebować wsparcia wykraczającego poza jeden quiz"
+      ],
+      "work": "Odsuń się na dwa tygodnie: skróć odpowiedzi, powiedz „nie” opcjonalnym planom i zauważ, jak się czujesz. Powiedz zaufanemu przyjacielowi lub zapytaj doradcę, co zauważyłeś. Jeśli kiedykolwiek poczujesz się niebezpiecznie, skontaktuj się z lokalnym wsparciem lub służbami ratunkowymi.",
+      "tips": [
+        "Spróbuj krótkiej przerwy, zanim podejmiesz decyzję o czymś trwałym",
+        "Prowadź z nimi rozmowy o niskiej stawce i krótkie",
+        "Powiedz zaufanej osobie, co się dzieje",
+        "Napisz, jak chcesz, żeby wyglądała przyjaźń w przyszłym miesiącu"
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Studievanor Quiz",
+  "navTitle": "Studievanor",
+  "tagline": "Se hur du faktiskt studerar - och den enda vanan att fixa först",
+  "metaDescription": "Gratis 24-frågor studievanor frågesport för studenter. Hitta din studiestil – Planner, Sprinter, Deep Diver eller Active Recaller – lås sedan upp din fixplan för $6,90.",
+  "resultLabel": "Din studiestil",
+  "resultMeta": "En av fyra studiestilar",
+  "barsTitle": "Dina fyra studievanor",
+  "disclaimer": "Denna rapport är en självreflektionsguide om studievanor, inte en bedömning av intelligens eller förmåga. Det är inte akademiskt eller psykologiskt råd – använd det som utgångspunkt och anpassa det till din kurs.",
+  "locked": [
+    "Din huvudsakliga studiestil och vad den säger om hur du lär dig bäst",
+    "Den vana som hjälper dig mest — och den som tyst kostar dig poäng",
+    "En realistisk fixplan för din nästa studievecka",
+    "Hur man blandar in de saknade vanorna utan att bygga om hela din rutin",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "De flesta studenter har inga studieproblem – de har ett vaneproblem. Denna 24-frågor studievanor quiz tittar på fyra vanor som betyder mer än talang: planera framåt, arbeta med deadlines, gå djupt tills du förstår och testa dig själv istället för att läsa om.",
+    "Den är skriven för gymnasieelever och studenter (och föräldrar som hjälper en student). Se din huvudsakliga studiestil gratis; lås upp hela guiden för $6,90 med vanan att fixa först och en enkel plan för din nästa studievecka."
+  ],
+  "highlights": [
+    "Planeraren — planerar arbetet, börjar tidigt och håller veckan i sikte",
+    "Sista-minuten-sprintern — fokuserad under press, långsam start utan deadline",
+    "The Deep Diver — needs to understand the why before memorising",
+    "The Active Recaller — learns by testing, practising and explaining"
+  ],
+  "faq": [
+    {
+      "q": "Är detta samma sak som ett inlärningsstilstest?",
+      "a": "No. A learning style test asks how you prefer to take in information (visual, listening, reading, hands-on). Det här frågesporten tittar på vad du faktiskt gör när du studerar - planerar, börjar, förstår och tränar - vilket är lättare att ändra."
+    },
+    {
+      "q": "Är det för gymnasieelever eller högskolestudenter?",
+      "a": "Både. The questions are written in plain language for high school and college students, and adults going back to study. Parents can also take it to understand how their student works."
+    },
+    {
+      "q": "Hur exakt är ett gratis frågesport om studievanor?",
+      "a": "It is a reflection tool, not a prediction of grades. Det visar vilka vanor du litar mest på. Use the result to pick one small change to try this week, then notice whether it helps."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Free: your main study style and the four habit score bars. Betald ($6,90, en gång): den fullständiga guiden med din starkaste vana, vanan som kostar dig mest, fixar för din stil och en veckasplan."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Planeraren"
+    },
+    {
+      "key": "sprint",
+      "name": "Sista-minuten-sprintern"
+    },
+    {
+      "key": "dive",
+      "name": "Djupdykaren"
+    },
+    {
+      "key": "recall",
+      "name": "Den aktiva återkallaren"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "I write down what I need to study before I start."
+    },
+    {
+      "id": "p2",
+      "text": "I break bigger topics into smaller tasks with dates."
+    },
+    {
+      "id": "p3",
+      "text": "Jag vet oftast vad jag ska göra härnäst under ett studiepass."
+    },
+    {
+      "id": "p4",
+      "text": "I keep a simple schedule or to-do list for schoolwork."
+    },
+    {
+      "id": "p5",
+      "text": "I start assignments early enough to avoid a last-minute rush."
+    },
+    {
+      "id": "p6",
+      "text": "I check my plan and adjust it when something takes longer than expected."
+    },
+    {
+      "id": "s1",
+      "text": "Jag gör mitt bästa när en deadline är nära."
+    },
+    {
+      "id": "s2",
+      "text": "I often start assignments a day or two before they are due."
+    },
+    {
+      "id": "s3",
+      "text": "Lite tidspress hjälper mig att fokusera."
+    },
+    {
+      "id": "s4",
+      "text": "Jag skjuter upp tråkiga uppgifter tills de blir akuta."
+    },
+    {
+      "id": "s5",
+      "text": "Jag kan skriva eller revidera mycket i en kort serie."
+    },
+    {
+      "id": "s6",
+      "text": "Utan en deadline har jag svårt att komma igång."
+    },
+    {
+      "id": "d1",
+      "text": "Jag vill förstå varför något fungerar innan jag memorerar det."
+    },
+    {
+      "id": "d2",
+      "text": "Jag läser extra material när ett ämne intresserar mig."
+    },
+    {
+      "id": "d3",
+      "text": "Jag fortsätter att ställa frågor tills hela idén är vettig."
+    },
+    {
+      "id": "d4",
+      "text": "Jag föredrar en lång fokuserad session framför flera korta."
+    },
+    {
+      "id": "d5",
+      "text": "Jag kopplar nya ämnen till saker jag redan vet."
+    },
+    {
+      "id": "d6",
+      "text": "Jag får mer ut av att förstå ett koncept än att memorera steg."
+    },
+    {
+      "id": "r1",
+      "text": "Jag testar mig själv istället för att bara läsa om mina anteckningar."
+    },
+    {
+      "id": "r2",
+      "text": "Jag använder övningsfrågor eller flashcards för att kontrollera vad jag vet."
+    },
+    {
+      "id": "r3",
+      "text": "Jag försöker förklara ett ämne högt med mina egna ord."
+    },
+    {
+      "id": "r4",
+      "text": "Jag går igenom exempel innan jag tittar på svaret."
+    },
+    {
+      "id": "r5",
+      "text": "Jag går tillbaka till frågorna jag fick fel och försöker igen."
+    },
+    {
+      "id": "r6",
+      "text": "Jag blandar olika ämnen i ett träningspass för att se vad som fastnar."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Planeraren",
+      "tagline": "Du känner dig lugnare när arbetet är kartlagt.",
+      "summary": "Du gillar att veta vad du gör, när och hur lång tid det bör ta. En tydlig plan hjälper dig att börja utan att cirkla runt uppgiften på en timme.",
+      "strengths": [
+        "Förvandlar vaga deadlines till konkreta nästa steg",
+        "Håller reda på flera ämnen utan att tappa bollar",
+        "Börjar tillräckligt tidigt för att undvika de flesta panik i sista minuten",
+        "Fläckar när en plan glider innan det blir en kris"
+      ],
+      "growth": [
+        "En rörig dag kan bli till planering istället för att plugga",
+        "Stela planer går lätt sönder när något förändras",
+        "Du kanske lägger mer tid på att organisera än att lära dig",
+        "Planering är inte att öva: kontrollera vad du faktiskt kommer ihåg"
+      ],
+      "work": "Håll planen lätt: en kort lista för idag och en för veckan. Stäng sedan den och starta ett 25-minutersblock. Gå igenom vad du kom ihåg, inte bara vad du täckte.",
+      "tips": [
+        "Planera imorgon om fem minuter ikväll",
+        "Ställ in en uppgift som måste slutföras per studiepass",
+        "Använd en timer för planering så att det inte blir förhalande",
+        "Gör det första steget tillräckligt litet för att börja om två minuter"
+      ]
+    },
+    "sprint": {
+      "name": "Sista-minuten-sprintern",
+      "tagline": "Deadlines väcker dig - resten av tiden är den svåra delen.",
+      "summary": "Under press kan du få mer gjort på en kväll än vad många gör på en vecka. Haken är att lugna veckor glider iväg, och rusningen kostar dig sömn, lugn och uthållighet.",
+      "strengths": [
+        "Snabb och fokuserad när tiden är knapp",
+        "Bra på att skära ner en uppgift till det som är viktigt",
+        "Kan producera mycket i en skur",
+        "Håll dig lugn i en kris – tills du inte är det"
+      ],
+      "growth": [
+        "Att fylla på försvinner snabbt och gör dig trött",
+        "Stora projekt pressas in i de sista dagarna",
+        "Du kanske undviker att börja eftersom det hela känns för stort",
+        "Svårt att skilja ditt bästa arbete från ditt förhastade arbete"
+      ],
+      "work": "Använd din sprinthjärna för ett kort första utkast och kom sedan tillbaka senare för att förbättra det. Lägg till en liten konstgjord deadline kvällen innan den riktiga.",
+      "tips": [
+        "Ge ett utkast ett förfallodatum två dagar tidigare",
+        "Ställ in en 15-minuters starttimer - målet är att börja, inte slutföra",
+        "Dela upp uppdraget i tre små milstolpar",
+        "Efter en sprint, ägna 10 minuter åt att skriva vad du lärt dig från minnet"
+      ]
+    },
+    "dive": {
+      "name": "Djupdykaren",
+      "tagline": "Du behöver varför innan fakta fastnar.",
+      "summary": "När ett ämne fastnar för dig läser du runt det, ställer frågor och fortsätter tills det klickar. Den nyfikenheten är en riktig fördel, så länge du kan komma upp för luft innan testet.",
+      "strengths": [
+        "Förstår idéer istället för att lita på att memorera",
+        "Ställer bra frågor",
+        "Kommer ihåg saker som ansluter till helheten",
+        "Kan förklara ett ämne med klara ord"
+      ],
+      "growth": [
+        "Du kan dyka in i ett ämne och få ont om tid för resten",
+        "Perfektionism kan stoppa dig innan testet",
+        "Forskning känns produktiv även när ingenting återkallas",
+        "Svårt att sluta när något är intressant - och svårt att börja när det inte är det"
+      ],
+      "work": "Ge varje djupdykning en timer och en stopplinje: när timern ringer, skriv en kort sammanfattning från minnet och gå sedan vidare till nästa ämne.",
+      "tips": [
+        "Ställ in ett tak på 30 minuter per ämne innan du byter",
+        "Avsluta varje djupdykning med fem snabba återkallningsfrågor",
+        "Behåll en parkeringssida för tangenter",
+        "Skumma igenom tentaguiden först och dyk sedan in i det som är oklart"
+      ]
+    },
+    "recall": {
+      "name": "Den aktiva återkallaren",
+      "tagline": "Du lär dig genom att testa dig själv, inte genom att läsa igen.",
+      "summary": "Du föredrar övningsfrågor, exempel och att förklara saker med egna ord. Det är ett av de mest effektiva sätten att studera, så länge du kontrollerar att du först förstår grunderna.",
+      "strengths": [
+        "Kollar det du vet istället för att anta",
+        "Lär sig snabbt av misstag",
+        "Bra på att upptäcka luckor innan provet",
+        "Aktiv i praktiken och diskussioner"
+      ],
+      "growth": [
+        "Att öva innan du förstår kan lära dig fel metod",
+        "Du kan hoppa över grundmaterial och missa en lucka",
+        "Det kan kännas långsammare än att läsa – det är poängen",
+        "Du behöver fortfarande en snabb överblick innan du börjar testa"
+      ],
+      "work": "Skumma igenom ämnet en gång för att se helheten och hoppa sedan in i frågor. Håll en kort lista över vad du har fel och försök igen nästa dag.",
+      "tips": [
+        "Stäng boken och skriv det du minns från minnet",
+        "Gör en tidigare fråga innan du läser kapitlet",
+        "Förklara ett ämne för en vän eller en tom stol",
+        "Gå tillbaka till missade frågor efter en dag, sedan efter en vecka"
+      ]
+    }
+  }
+}

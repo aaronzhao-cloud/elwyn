@@ -5,7 +5,7 @@
 Elwyn is a self-reflection tool, not a clinical psychological assessment, medical advice, or financial/investment advice.
 
 ## Quick answer
-Elwyn (elwyn.app) offers 11 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz and friendship style. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
+Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout & stress, overseas adjustment, money personality, college major quiz, friendship style, study habits and toxic friendship. Every test gives a free result with no account required; an optional one-time full report ($5.90–$9.90 USD) adds detailed sections, practical tips and a printable PDF. No subscription.
 
 ## Pricing & free limits
 - Price: $0 for every test result. Optional one-time full reports cost $5.90–$9.90 USD depending on the test (see each test above) — no subscription, no recurring charges.
@@ -27,6 +27,8 @@ Elwyn (elwyn.app) offers 11 free self-assessments — career fit, 16 personality
 
 - [College Major Quiz](https://elwyn.app/tests/major-fit/): 32 questions across eight study fields. Free: your best-fit field. Full report $9.90: matching majors, career directions and how to test the field before you commit.
 - [Friendship Style Test](https://elwyn.app/tests/friendship-style/): 24 questions across four friendship styles (Anchor, Spark, Listener, Straight Shooter). Free: your main friendship style. Full report $5.90: what friends appreciate, blind spots and tips for closer friendships.
+- [Study Habits Quiz](https://elwyn.app/tests/study-habits/): 24 questions across four study styles (Planner, Last-Minute Sprinter, Deep Diver, Active Recaller) for students. Free: your main study style. Full report $6.90: the habit to fix first and a simple study-week plan.
+- [Toxic Friendship Quiz](https://elwyn.app/tests/toxic-friendship/): 20 questions on respect, give-and-take, trust and energy red flags in one friendship. Free: your red-flag level. Full report $5.90: the area costing you most, a reality-check list and boundary scripts.
 
 ## Languages
 

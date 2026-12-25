@@ -163,7 +163,9 @@
     "tryFreeText": "{n} frågor, ungefär {min} minuter. Se ditt resultat innan du bestämmer dig för hela rapporten.",
     "otherTests": "Andra tester:",
     "seeAll": "Se alla tester",
-    "barsFreeItem": "Dina poängstaplar för varje område"
+    "barsFreeItem": "Dina poängstaplar för varje område",
+    "sampleHeading": "Hur ett resultat ser ut",
+    "sampleNote": "Prov från ett resultat - ditt eget resultat och hela rapporten skrivs från dina svar."
   },
   "quiz": {
     "questionOf": "Fråga {n} av {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Dina topp 3 matcher",
     "sampleTitle": "En glimt från din fullständiga rapport",
     "sampleMore": "Resten av det här avsnittet – dina styrkor, luckor att stänga och 90-dagars plan – finns i hela rapporten.",
-    "sampleReportLink": "Se en fullständig exempelrapport →"
+    "sampleReportLink": "Se en fullständig exempelrapport →",
+    "copyPrompt": "Kopiera uppmaning",
+    "copied": "Kopierade"
   },
   "server": {
     "blockStrengths": "Dina styrkor",

@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Giftiges Freundschaftsquiz",
+  "navTitle": "Giftige Freundschaft",
+  "tagline": "Erkennen Sie die Warnsignale – und sehen Sie, was Sie diese Freundschaft kostet",
+  "metaDescription": "Kostenloses Quiz über giftige Freundschaften mit 20 Fragen. Überprüfen Sie die Warnsignale Respekt, Geben und Nehmen, Vertrauen und Energie und schalten Sie dann Ihren Leitfaden für den nächsten Schritt für 5,90 $ frei.",
+  "resultLabel": "Dein Freundschafts-Red-Flag-Level",
+  "resultMeta": "Basierend auf Respekt, Ausgeglichenheit, Vertrauen und darauf, wie Sie sich danach fühlen",
+  "barsTitle": "Ihre vier Red-Flag-Ergebnisse",
+  "disclaimer": "Bei diesem Bericht handelt es sich um einen Leitfaden zur Selbstreflexion über Freundschaftsmuster, nicht um eine Diagnose einer anderen Person oder eine Therapie. Wenn sich eine Freundschaft unsicher oder missbräuchlich anfühlt oder Sie Angst haben, sprechen Sie mit jemandem, dem Sie vertrauen, oder mit einer qualifizierten Fachkraft.",
+  "locked": [
+    "Was Ihr Red-Flag-Level bedeutet – und was es nicht bedeutet",
+    "Welcher Bereich kostet Sie am meisten: Respekt, Ausgeglichenheit, Vertrauen oder Energie",
+    "So testen Sie, ob ein Muster tatsächlich auftritt",
+    "Skripte zum Setzen einer Grenze oder zum Zurücktreten",
+    "Wann sollten Sie mit jemandem sprechen, dem Sie vertrauen, oder mit einem Fachmann?",
+    "Ein sauberes PDF, das Sie behalten können"
+  ],
+  "intro": [
+    "Nicht jede harte Freundschaft ist giftig – und nicht jede Freundschaft, die sich gut anfühlt, ist gesund. Dieses Quiz mit 20 Fragen befasst sich mit vier Orten, an denen normalerweise Warnsignale auftauchen: Respekt, Geben und Nehmen, Vertrauen und wie Sie sich fühlen, nachdem Sie Zeit miteinander verbracht haben.",
+    "Denken Sie an eine enge Freundschaft, die Ihnen im Kopf herumschwirrt, antworten Sie ehrlich und sorgen Sie dafür, dass Ihre rote Fahne frei wird. Schalten Sie den vollständigen Leitfaden für 5,90 $ frei, um zu sehen, welches Muster Sie am meisten kostet und was Sie als Nächstes sagen oder tun sollten."
+  ],
+  "highlights": [
+    "Respekt – Grenzen, Hänseleien und wie Sie behandelt werden, wenn Sie Nein sagen",
+    "Geben und Nehmen – wer die Hand ausstreckt, zuhört und sich anstrengt",
+    "Vertrauen – Ehrlichkeit, Vertraulichkeit bewahren und auftauchen, wenn es darauf ankommt",
+    "Energie – wie Sie sich vor, während und nach der Zeit mit diesem Freund fühlen"
+  ],
+  "faq": [
+    {
+      "q": "Bedeutet eine hohe Punktzahl, dass mein Freund giftig ist?",
+      "a": "Nein – es bedeutet, dass in Ihren Antworten mehrere Warnmuster aufgetaucht sind. Auch eine schlechte Woche oder eine schwierige Phase kann so aussehen. Nutzen Sie das Ergebnis, um Muster zu erkennen, und nicht, um eine Person zu kennzeichnen."
+    },
+    {
+      "q": "Ist das ein Test für einen Freund oder für eine Freundesgruppe?",
+      "a": "Es wird jeweils über eine enge Freundschaft geschrieben. Wenn die Warnsignale von einer ganzen Gruppe ausgehen, befassen Sie sich einmal mit der Gruppe im Allgemeinen und einmal mit der Person, die Sie am meisten belastet."
+    },
+    {
+      "q": "Was ist, wenn die Freundschaft tatsächlich missbräuchlich ist?",
+      "a": "Das kann Ihnen dieses Quiz nicht sagen. Wenn Sie sich ängstlich, kontrolliert oder unsicher fühlen oder wenn Sie jemand bedroht, sprechen Sie mit jemandem, dem Sie vertrauen, oder mit einem örtlichen Unterstützungsdienst. Im Notfall wenden Sie sich an den örtlichen Rettungsdienst."
+    },
+    {
+      "q": "Was ist kostenlos und was wird bezahlt?",
+      "a": "Kostenlos: Ihr Red-Flag-Level und die vier Gebietswerte. Kostenpflichtig (5,90 $, einmalig): ein genauerer Blick auf den Bereich, der Sie am meisten kostet, eine Realitätscheckliste und Skripte für eine Grenze oder einen Schritt zurück."
+    },
+    {
+      "q": "Benötige ich ein Konto oder eine E-Mail?",
+      "a": "Kein Konto erforderlich. Ihre Antworten sind mit einem privaten Berichtslink verknüpft und die Zahlung wird von Creem abgewickelt."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respekt und Grenzen"
+    },
+    {
+      "key": "balance",
+      "name": "Geben und Nehmen"
+    },
+    {
+      "key": "trust",
+      "name": "Vertrauen und Ehrlichkeit"
+    },
+    {
+      "key": "energy",
+      "name": "Wie Sie sich danach fühlen"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Ich habe das Gefühl, ich muss aufpassen, was ich in Gegenwart dieses Freundes sage."
+    },
+    {
+      "id": "rs2",
+      "text": "Dieser Freund macht auf meine Kosten Witze, auch wenn ich ihn bitte, damit aufzuhören."
+    },
+    {
+      "id": "rs3",
+      "text": "Meine Grenzen werden ignoriert oder besprochen."
+    },
+    {
+      "id": "rs4",
+      "text": "Ich fühle mich für Entscheidungen beurteilt, die mich glücklich machen."
+    },
+    {
+      "id": "rs5",
+      "text": "Dieser Freund ärgert sich, wenn ich nein sage oder mich nicht treffen kann."
+    },
+    {
+      "id": "ba1",
+      "text": "Normalerweise bin ich derjenige, der sich zuerst meldet oder Pläne schmiedet."
+    },
+    {
+      "id": "ba2",
+      "text": "Ich höre die meiste Zeit zu, wenn wir reden."
+    },
+    {
+      "id": "ba3",
+      "text": "Wenn ich Unterstützung brauche, ist dieser Freund schwer zu erreichen."
+    },
+    {
+      "id": "ba4",
+      "text": "Die Freundschaft hat das Gefühl, dass sie zu ihrem Zeitplan und ihrer Stimmung passen muss."
+    },
+    {
+      "id": "ba5",
+      "text": "Ich gebe mir mehr Mühe, als ich zurückbekomme."
+    },
+    {
+      "id": "tr1",
+      "text": "Ich halte einige Neuigkeiten von diesem Freund fern, weil ich nicht darauf vertraue, wie er reagieren wird."
+    },
+    {
+      "id": "tr2",
+      "text": "Dinge, die ich diesem Freund privat erzähle, sind mir durch andere wieder aufgefallen."
+    },
+    {
+      "id": "tr3",
+      "text": "Dieser Freund sagt seine Pläne in letzter Minute ohne große Entschuldigung ab."
+    },
+    {
+      "id": "tr4",
+      "text": "Ich habe diesen Freund dabei erwischt, wie er übertrieben oder mich angelogen hat."
+    },
+    {
+      "id": "tr5",
+      "text": "Ich bin unsicher, ob dieser Freund auf meiner Seite ist, wenn ich nicht in der Nähe bin."
+    },
+    {
+      "id": "en1",
+      "text": "Nachdem ich Zeit mit diesem Freund verbracht habe, fühle ich mich ausgelaugt oder unwohl."
+    },
+    {
+      "id": "en2",
+      "text": "Ich lasse unsere Gespräche oft noch einmal durchgehen und frage mich, ob ich etwas Falsches gesagt habe."
+    },
+    {
+      "id": "en3",
+      "text": "Ich habe fast Angst vor einem Treffen, auch wenn es mir früher Spaß gemacht hat."
+    },
+    {
+      "id": "en4",
+      "text": "Mit ihnen befreundet zu sein macht mich ängstlich oder nervös."
+    },
+    {
+      "id": "en5",
+      "text": "Ich fühle mich mehr wie ich selbst, wenn ich eine Pause von ihnen hatte."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Fester Boden",
+      "tagline": "Hier gibt es nur wenige Warnsignale – diese Freundschaft fühlt sich größtenteils sicher an.",
+      "summary": "Man fühlt sich die meiste Zeit respektiert, gehört und wohl. Jede Freundschaft hat harte Tage, aber die Grundlagen – Vertrauen, Geben und Nehmen und das Gefühl, man selbst zu sein – sind vorhanden.",
+      "strengths": [
+        "Sie können ehrlich sein, ohne sich auf eine schlechte Reaktion einzustellen",
+        "Aufwand und Sorgfalt gehen in beide Richtungen",
+        "Man fühlt sich besser und nicht schlechter, nachdem man sie gesehen hat"
+      ],
+      "growth": [
+        "Eine niedrige Punktzahl bedeutet jetzt nicht, dass die Freundschaft auf Autopilot läuft",
+        "Kleinere Irritationen lassen sich leichter früh als spät ansprechen",
+        "Wenn Ihnen ein paar Antworten aufgefallen sind, behalten Sie diesen Bereich im Auge"
+      ],
+      "work": "Machen Sie weiter, was funktioniert: Sagen Sie die Kleinigkeit, bevor sie zu einer großen Sache wird, melden Sie sich immer wieder und geben Sie ihnen im Zweifelsfall Vertrauen, wenn eine Woche schief läuft.",
+      "tips": [
+        "Sagen Sie ihnen, was Sie diese Woche an der Freundschaft schätzen",
+        "Sprechen Sie ein kleines Ärgernis frühzeitig an, anstatt es anschwellen zu lassen",
+        "Überprüfen Sie den Bereich, in dem Ihre Punktzahl am höchsten war",
+        "Schaffen Sie auch außerhalb dieser Zeit Platz für Freundschaften"
+      ]
+    },
+    "mixed": {
+      "name": "Gemischte Signale",
+      "tagline": "Es gibt gute Teile – und ein paar Muster, die es wert sind, beobachtet zu werden.",
+      "summary": "Diese Freundschaft strahlt echte Wärme aus, aber einige Antworten deuten auf Muster hin, die dich zermürben könnten, wenn sie sich ständig wiederholen. Es ist einfacher, das Muster frühzeitig zu benennen, als auf einen Bruchpunkt zu warten.",
+      "strengths": [
+        "Man kann immer noch das Gute in der Freundschaft sehen",
+        "Sie sind ehrlich genug zu sich selbst, um ein Muster zu erkennen",
+        "Es besteht die Möglichkeit, die Bedingungen neu zu definieren, bevor es schwer wird"
+      ],
+      "growth": [
+        "Kleine Dinge durchgehen zu lassen, kann sie in Groll umwandeln",
+        "Sie können sich selbst die Schuld geben, wenn die andere Person eine Grenze überschreitet",
+        "Einseitige Gewohnheiten können zum Standard werden, wenn niemand sie beim Namen nennt"
+      ],
+      "work": "Wählen Sie den Bereich mit der höchsten Punktzahl aus und benennen Sie direkt eine Kleinigkeit: Was passiert ist, wie Sie sich dabei gefühlt haben und was Sie sich stattdessen wünschen würden. Beachten Sie, wie sie reagieren.",
+      "tips": [
+        "Schreiben Sie zwei aktuelle Momente auf, die Sie gestört haben – nur Fakten",
+        "Bitten Sie um eine konkrete Änderung, nicht um eine Liste alter Missstände",
+        "Beobachten Sie, ob sich das Muster ändert, nachdem Sie es gesagt haben",
+        "Behalten Sie eine Möglichkeit außerhalb dieser Freundschaft"
+      ]
+    },
+    "redflags": {
+      "name": "Viele rote Fahnen",
+      "tagline": "Mehrere Muster schaden dir – diese Freundschaft kostet mehr, als sie gibt.",
+      "summary": "Ihre Antworten zeigen Warnsignale in mehr als einem Bereich. Möglicherweise bearbeiten Sie bereits selbst, erledigen den Großteil der Arbeit oder bereiten sich auf eine Reaktion vor. Das ist eine Menge, die man an etwas transportieren muss, das als sicherer Ort gedacht ist.",
+      "strengths": [
+        "Sie bemerken das Muster, anstatt sich selbst die Schuld dafür zu geben",
+        "Sie können sich immer noch um jemanden kümmern und brauchen mehr Distanz",
+        "Sie wissen, wie Respekt aussieht – davon bekommen Sie hier einfach nicht genug"
+      ],
+      "growth": [
+        "Still zu bleiben, um den Frieden zu wahren, macht es normalerweise noch schlimmer",
+        "Möglicherweise entschuldigen Sie sich für ein Verhalten, das Sie einem Freund gegenüber nicht akzeptieren würden",
+        "Wenn Sie sich mehr anstrengen, wird selten ein Muster behoben, das nur Sie selbst zu beheben versuchen"
+      ],
+      "work": "Wählen Sie eine Grenze, die Sie einen Monat lang beibehalten möchten – ein Thema, über das Sie nicht sprechen, eine Zeit, in der Sie nicht verfügbar sind, oder eine Art Witz, für den Sie nicht bleiben. Sagen Sie es ihnen einmal ruhig und befolgen Sie es dann.",
+      "tips": [
+        "Schreiben Sie die Grenze in einem Satz auf, bevor Sie sie sagen",
+        "Sagen Sie es einmal und lassen Sie es dann durch Ihre Taten tragen",
+        "Sprechen Sie mit einer vertrauenswürdigen Person außerhalb der Freundschaft",
+        "Planen Sie Zeit mit Menschen ein, die Ihnen ein leichteres Gefühl geben"
+      ]
+    },
+    "draining": {
+      "name": "Entwässerungsmuster",
+      "tagline": "Diese Freundschaft fordert einen schweren Tribut – Sie müssen sie nicht ständig in sich aufnehmen.",
+      "summary": "Ihre Antworten zeigen eine hohe Anzahl von Warnsignalen. Möglicherweise fühlen Sie sich vor dem Treffen ängstlich, danach ausgelaugt und unsicher, wo Sie stehen. Eine Freundschaft sollte dich nicht so nervös machen.",
+      "strengths": [
+        "Sie vertrauen Ihrer eigenen Erfahrung",
+        "Sie suchen nach einem Weg nach vorne, anstatt nur durchzuhalten",
+        "Sie verdienen Unterstützung und müssen dies nicht alleine regeln"
+      ],
+      "growth": [
+        "Das Ignorieren kann zur Isolation von anderen Menschen führen",
+        "Konfrontation ist nicht immer sicher – Distanz kann sicherer sein",
+        "Möglicherweise benötigen Sie über ein Quiz hinaus Unterstützung, um das Problem zu lösen"
+      ],
+      "work": "Machen Sie zwei Wochen Pause: Verkürzen Sie die Antworten, sagen Sie „Nein“ zu optionalen Plänen und achten Sie darauf, wie Sie sich fühlen. Erzählen Sie einem vertrauenswürdigen Freund oder fragen Sie einen Berater, was Ihnen auffällt. Wenn Sie sich jemals unsicher fühlen, wenden Sie sich an den örtlichen Support oder den Notdienst.",
+      "tips": [
+        "Machen Sie eine kurze Pause, bevor Sie eine dauerhafte Entscheidung treffen",
+        "Halten Sie die Gespräche mit ihnen auf niedrigem Niveau und kurz",
+        "Sagen Sie jemandem, dem Sie vertrauen, was passiert",
+        "Schreiben Sie auf, wie die Freundschaft im nächsten Monat aussehen soll"
+      ]
+    }
+  }
+}

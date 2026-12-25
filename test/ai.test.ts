@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { generateReport, generateGenericReport, buildFallbackReport } from '../functions/_lib/report';
+import { generateReport, generateGenericReport, buildFallbackReport, normalizeReportBlock } from '../functions/_lib/report';
 import { GENERIC_REPORT_VERSION, buildGenericReport, type GenericScores } from '../functions/_lib/engine';
 import { getTest } from '../src/data/tests';
 import { rankRoles, type Scores } from '../functions/_lib/scoring';
@@ -207,4 +207,55 @@ test('AI: generic report asks for AI-value blocks and keeps up to 10 normalized 
   assert.match(prompt, /AI edge/);
   assert.match(prompt, /personal AI prompt pack/);
   assert.match(prompt, /30-day action plan/);
+  assert.match(prompt, /flexible content card/);
+  assert.match(prompt, /kind/);
+});
+
+test('report blocks: model can choose rich kinds and malformed ones degrade safely to text', () => {
+  const table = normalizeReportBlock({
+    kind: 'table',
+    title: 'Compare the three roles',
+    headers: ['Role', 'Daily work', 'Risk'],
+    rows: [
+      ['Data analyst', 'SQL and dashboards', 'Medium', 'extra cell dropped'],
+      ['Product ops', 'Coordination'],
+    ],
+    note: 'Based on your top three matches.',
+  });
+  assert.equal(table?.kind, 'table');
+  assert.deepEqual(table?.headers, ['Role', 'Daily work', 'Risk']);
+  assert.deepEqual(table?.rows, [
+    ['Data analyst', 'SQL and dashboards', 'Medium'],
+    ['Product ops', 'Coordination', ''],
+  ]);
+  assert.equal(table?.note, 'Based on your top three matches.');
+
+  const prompts = normalizeReportBlock({ kind: 'prompts', title: 'Prompts', bullets: ['Act as my coach'] });
+  assert.equal(prompts?.kind, 'prompts');
+  assert.deepEqual(prompts?.bullets, ['Act as my coach']);
+
+  const checklist = normalizeReportBlock({ kind: 'checklist', title: 'Plan', bullets: ['Week 1: do a thing'] });
+  assert.equal(checklist?.kind, 'checklist');
+
+  const steps = normalizeReportBlock({ kind: 'steps', title: 'Steps', bullets: ['Step one'] });
+  assert.equal(steps?.kind, 'steps');
+
+  const script = normalizeReportBlock({ kind: 'script', title: 'What to say', paragraphs: ['"Can we talk about my path?"'] });
+  assert.equal(script?.kind, 'script');
+
+  const quote = normalizeReportBlock({ kind: 'quote', title: 'Remember', paragraphs: ['Small steps count.'] });
+  assert.equal(quote?.kind, 'quote');
+
+  // Unknown kind degrades to plain text instead of leaking an unsupported layout.
+  const unknown = normalizeReportBlock({ kind: 'carousel', title: 'Odd', paragraphs: ['Still readable'] });
+  assert.equal(unknown?.kind, 'text');
+  assert.deepEqual(unknown?.paragraphs, ['Still readable']);
+
+  // Broken table with no usable rows falls back to text when text exists, otherwise is dropped.
+  const brokenTable = normalizeReportBlock({ kind: 'table', title: 'Broken', headers: ['A'], paragraphs: ['Fallback paragraph'] });
+  assert.equal(brokenTable?.kind, 'text');
+  assert.deepEqual(brokenTable?.paragraphs, ['Fallback paragraph']);
+  assert.equal(normalizeReportBlock({ kind: 'table', title: 'Empty', headers: ['A', 'B'], rows: [] }), null);
+  assert.equal(normalizeReportBlock({ kind: 'prompts', title: 'No bullets', bullets: [] }), null);
+  assert.equal(normalizeReportBlock({ kind: 'text', title: '' }), null);
 });

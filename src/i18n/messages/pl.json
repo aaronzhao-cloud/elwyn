@@ -163,7 +163,9 @@
     "tryFreeText": "{n} pytań, około {min} minut. Zobacz swój wynik, zanim zdecydujesz się na pełny raport.",
     "otherTests": "Inne testy:",
     "seeAll": "Zobacz wszystkie testy",
-    "barsFreeItem": "Twoje słupki wyników dla każdego obszaru"
+    "barsFreeItem": "Twoje słupki wyników dla każdego obszaru",
+    "sampleHeading": "Jak wygląda wynik",
+    "sampleNote": "Próbka z jednego wyniku — na podstawie Twoich odpowiedzi zostanie zapisany Twój własny wynik i pełny raport."
   },
   "quiz": {
     "questionOf": "Pytanie {n} z {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Twoje 3 najlepsze mecze",
     "sampleTitle": "Rzut oka na pełny raport",
     "sampleMore": "Pozostała część tej sekcji – Twoje mocne strony, braki do uzupełnienia i plan na 90 dni – znajduje się w pełnym raporcie.",
-    "sampleReportLink": "Zobacz pełny przykładowy raport →"
+    "sampleReportLink": "Zobacz pełny przykładowy raport →",
+    "copyPrompt": "Skopiuj monit",
+    "copied": "Skopiowano"
   },
   "server": {
     "blockStrengths": "Twoje mocne strony",

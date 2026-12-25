@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Câu đố về thói quen học tập",
+  "navTitle": "Thói quen học tập",
+  "tagline": "Xem cách bạn thực sự học tập - và một thói quen cần sửa trước tiên",
+  "metaDescription": "Bài kiểm tra thói quen học tập gồm 24 câu hỏi miễn phí dành cho sinh viên. Tìm phong cách học tập của bạn — Người lập kế hoạch, Người chạy nước rút, Người lặn sâu hoặc Người gọi lại tích cực — sau đó mở khóa gói sửa lỗi của bạn với giá 6,90 đô la.",
+  "resultLabel": "Phong cách học tập của bạn",
+  "resultMeta": "Một trong bốn phong cách học tập",
+  "barsTitle": "Bốn thói quen học tập của bạn",
+  "disclaimer": "Báo cáo này là hướng dẫn tự đánh giá về thói quen học tập chứ không phải đánh giá về trí thông minh hay khả năng. Đó không phải là lời khuyên mang tính học thuật hay tâm lý - hãy sử dụng nó làm điểm khởi đầu và điều chỉnh nó cho phù hợp với khóa học của bạn.",
+  "locked": [
+    "Phong cách học tập chính của bạn và nó nói lên điều gì về cách bạn học tốt nhất",
+    "Thói quen giúp ích cho bạn nhiều nhất - và cũng là thói quen khiến bạn phải trả giá đắt",
+    "Một kế hoạch khắc phục thực tế cho tuần học tiếp theo của bạn",
+    "Làm thế nào để kết hợp những thói quen còn thiếu mà không phải xây dựng lại toàn bộ thói quen của bạn",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Hầu hết học sinh không gặp vấn đề về học tập - họ gặp vấn đề về thói quen. Bài kiểm tra thói quen học tập gồm 24 câu hỏi này xem xét bốn thói quen quan trọng hơn tài năng: lập kế hoạch trước, làm việc đúng thời hạn, đi sâu cho đến khi bạn hiểu và kiểm tra bản thân thay vì đọc lại.",
+    "Nó được viết cho học sinh trung học và đại học (và phụ huynh đang giúp đỡ học sinh). Xem phong cách học tập chính của bạn miễn phí; mở khóa hướng dẫn đầy đủ với giá $6,90 với thói quen khắc phục trước và một kế hoạch đơn giản cho tuần học tiếp theo của bạn."
+  ],
+  "highlights": [
+    "Người lập kế hoạch - lập kế hoạch công việc, bắt đầu sớm và theo dõi tuần",
+    "Người chạy nước rút vào phút cuối - tập trung dưới áp lực, bắt đầu chậm mà không có thời hạn",
+    "Thợ lặn sâu - cần hiểu lý do tại sao trước khi ghi nhớ",
+    "Người nhớ lại tích cực - học bằng cách kiểm tra, thực hành và giải thích"
+  ],
+  "faq": [
+    {
+      "q": "Đây có phải là bài kiểm tra phong cách học tập không?",
+      "a": "Không. Bài kiểm tra phong cách học tập hỏi bạn thích tiếp nhận thông tin như thế nào (hình ảnh, nghe, đọc, thực hành). Bài kiểm tra này xem xét những gì bạn thực sự làm khi học - lập kế hoạch, bắt đầu, hiểu và thực hành - điều này dễ thay đổi hơn."
+    },
+    {
+      "q": "Nó dành cho học sinh trung học hay đại học?",
+      "a": "Cả hai. Các câu hỏi được viết bằng ngôn ngữ dễ hiểu dành cho học sinh trung học và đại học cũng như người lớn sắp đi học trở lại. Phụ huynh cũng có thể dùng nó để hiểu học sinh của mình hoạt động như thế nào."
+    },
+    {
+      "q": "Bài kiểm tra thói quen học tập miễn phí có độ chính xác như thế nào?",
+      "a": "Nó là một công cụ phản ánh chứ không phải là một công cụ dự đoán điểm số. Nó cho thấy những thói quen nào bạn dựa vào nhiều nhất. Sử dụng kết quả để chọn một thay đổi nhỏ để thử trong tuần này, sau đó để ý xem nó có giúp ích gì không."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: phong cách học tập chính của bạn và bốn thanh điểm theo thói quen. Trả phí ($6,90, một lần): hướng dẫn đầy đủ về thói quen mạnh nhất của bạn, thói quen khiến bạn tốn nhiều tiền nhất, các biện pháp khắc phục phong cách của bạn và kế hoạch một tuần."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Người lập kế hoạch"
+    },
+    {
+      "key": "sprint",
+      "name": "Người chạy nước rút vào phút cuối"
+    },
+    {
+      "key": "dive",
+      "name": "Thợ lặn sâu"
+    },
+    {
+      "key": "recall",
+      "name": "Người thu hồi tích cực"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Tôi viết ra những gì tôi cần học trước khi bắt đầu."
+    },
+    {
+      "id": "p2",
+      "text": "Tôi chia các chủ đề lớn hơn thành các nhiệm vụ nhỏ hơn kèm theo ngày tháng."
+    },
+    {
+      "id": "p3",
+      "text": "Tôi thường biết phải làm gì tiếp theo trong một buổi học."
+    },
+    {
+      "id": "p4",
+      "text": "Tôi giữ một lịch trình đơn giản hoặc danh sách việc cần làm cho việc học ở trường."
+    },
+    {
+      "id": "p5",
+      "text": "Tôi bắt đầu bài tập đủ sớm để tránh vội vàng vào phút cuối."
+    },
+    {
+      "id": "p6",
+      "text": "Tôi kiểm tra kế hoạch của mình và điều chỉnh nó khi có việc gì đó mất nhiều thời gian hơn dự kiến."
+    },
+    {
+      "id": "s1",
+      "text": "Tôi làm việc tốt nhất khi thời hạn đến gần."
+    },
+    {
+      "id": "s2",
+      "text": "Tôi thường bắt đầu bài tập một hoặc hai ngày trước khi đến hạn."
+    },
+    {
+      "id": "s3",
+      "text": "Một chút áp lực về thời gian giúp tôi tập trung."
+    },
+    {
+      "id": "s4",
+      "text": "Tôi trì hoãn những công việc nhàm chán cho đến khi chúng trở nên cấp bách."
+    },
+    {
+      "id": "s5",
+      "text": "Tôi có thể viết hoặc sửa lại rất nhiều trong một thời gian ngắn."
+    },
+    {
+      "id": "s6",
+      "text": "Không có thời hạn, tôi thấy khó bắt đầu."
+    },
+    {
+      "id": "d1",
+      "text": "Tôi muốn hiểu tại sao điều gì đó lại có tác dụng trước khi ghi nhớ nó."
+    },
+    {
+      "id": "d2",
+      "text": "Tôi đọc thêm tài liệu khi có một chủ đề khiến tôi quan tâm."
+    },
+    {
+      "id": "d3",
+      "text": "Tôi tiếp tục đặt câu hỏi cho đến khi toàn bộ ý tưởng có ý nghĩa."
+    },
+    {
+      "id": "d4",
+      "text": "Tôi thích một phiên tập trung dài hơn nhiều phiên ngắn."
+    },
+    {
+      "id": "d5",
+      "text": "Tôi kết nối các chủ đề mới với những điều tôi đã biết."
+    },
+    {
+      "id": "d6",
+      "text": "Tôi thu được nhiều lợi ích từ việc hiểu một khái niệm hơn là ghi nhớ các bước."
+    },
+    {
+      "id": "r1",
+      "text": "Tôi tự kiểm tra thay vì chỉ đọc lại ghi chú của mình."
+    },
+    {
+      "id": "r2",
+      "text": "Tôi sử dụng các câu hỏi thực hành hoặc flashcards để kiểm tra những gì tôi biết."
+    },
+    {
+      "id": "r3",
+      "text": "Tôi cố gắng giải thích rõ ràng một chủ đề bằng lời nói của mình."
+    },
+    {
+      "id": "r4",
+      "text": "Tôi làm việc thông qua các ví dụ trước khi xem câu trả lời."
+    },
+    {
+      "id": "r5",
+      "text": "Tôi quay lại những câu hỏi tôi đã trả lời sai và thử lại."
+    },
+    {
+      "id": "r6",
+      "text": "Tôi kết hợp các chủ đề khác nhau trong một buổi thực hành để xem điều gì phù hợp."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Người lập kế hoạch",
+      "tagline": "Bạn cảm thấy bình tĩnh hơn khi công việc được vạch ra.",
+      "summary": "Bạn muốn biết mình đang làm gì, khi nào và mất bao lâu. Một kế hoạch rõ ràng sẽ giúp bạn bắt đầu mà không phải khoanh tròn nhiệm vụ trong một giờ.",
+      "strengths": [
+        "Biến thời hạn mơ hồ thành các bước tiếp theo cụ thể",
+        "Theo dõi một số đối tượng mà không làm rơi bóng",
+        "Bắt đầu đủ sớm để tránh hầu hết những cơn hoảng loạn vào phút cuối",
+        "Nhận biết kế hoạch đang thất bại trước khi nó trở thành khủng hoảng"
+      ],
+      "growth": [
+        "Một ngày lộn xộn có thể biến thành kế hoạch thay vì học tập",
+        "Kế hoạch cứng nhắc dễ dàng bị phá vỡ khi có điều gì đó thay đổi",
+        "Bạn có thể dành nhiều thời gian tổ chức hơn là học tập",
+        "Lập kế hoạch không phải là luyện tập: hãy kiểm tra xem bạn thực sự nhớ được những gì"
+      ],
+      "work": "Giữ kế hoạch nhẹ nhàng: một danh sách ngắn cho ngày hôm nay và một danh sách cho tuần. Sau đó đóng nó lại và bắt đầu chặn 25 phút. Xem lại những gì bạn đã nhớ chứ không chỉ những gì bạn đã học.",
+      "tips": [
+        "Lên kế hoạch cho ngày mai trong năm phút tối nay",
+        "Đặt một nhiệm vụ phải hoàn thành cho mỗi buổi học",
+        "Sử dụng đồng hồ bấm giờ để lập kế hoạch để không bị trì hoãn",
+        "Thực hiện bước đầu tiên đủ nhỏ để bắt đầu sau hai phút"
+      ]
+    },
+    "sprint": {
+      "name": "Người chạy nước rút vào phút cuối",
+      "tagline": "Thời hạn đánh thức bạn - thời gian còn lại là phần khó khăn.",
+      "summary": "Dưới áp lực, bạn có thể làm được nhiều việc hơn trong một buổi tối so với nhiều người làm trong một tuần. Điều đáng lo ngại là những tuần yên tĩnh sẽ trôi qua và sự vội vã khiến bạn mất ngủ, mất bình tĩnh và duy trì sức lực.",
+      "strengths": [
+        "Nhanh chóng và tập trung khi thời gian ngắn",
+        "Giỏi cắt giảm nhiệm vụ xuống những gì quan trọng",
+        "Có thể sản xuất rất nhiều trong một lần",
+        "Giữ bình tĩnh trong cơn khủng hoảng — cho đến khi bạn không còn bình tĩnh nữa"
+      ],
+      "growth": [
+        "Việc nhồi nhét mất dần nhanh chóng và khiến bạn mệt mỏi",
+        "Những dự án lớn dồn sức vào những ngày cuối cùng",
+        "Bạn có thể tránh bắt đầu vì toàn bộ sự việc có vẻ quá lớn",
+        "Khó có thể phân biệt công việc tốt nhất của bạn với công việc vội vã của bạn"
+      ],
+      "work": "Hãy sử dụng bộ não chạy nước rút của bạn để viết bản nháp đầu tiên ngắn gọn, sau đó quay lại sau để cải thiện nó. Thêm một thời hạn nhỏ nhân tạo vào đêm trước thời hạn thực.",
+      "tips": [
+        "Đưa ra ngày đáo hạn sớm hơn hai ngày cho bản dự thảo",
+        "Đặt hẹn giờ bắt đầu là 15 phút - mục tiêu là bắt đầu chứ không phải kết thúc",
+        "Chia nhiệm vụ thành ba cột mốc nhỏ",
+        "Sau khi chạy nước rút, hãy dành 10 phút để viết những gì bạn đã học được từ trí nhớ"
+      ]
+    },
+    "dive": {
+      "name": "Thợ lặn sâu",
+      "tagline": "Bạn cần lý do tại sao trước khi sự thật được đưa ra.",
+      "summary": "Khi một chủ đề thu hút bạn, bạn sẽ đọc xung quanh nó, đặt câu hỏi và tiếp tục cho đến khi nó gây ấn tượng. Sự tò mò đó thực sự là một lợi thế, miễn là bạn có thể lên tiếng trước khi kiểm tra.",
+      "strengths": [
+        "Hiểu ý tưởng thay vì dựa vào việc ghi nhớ",
+        "Đặt những câu hỏi hay",
+        "Ghi nhớ những thứ kết nối với bức tranh lớn hơn",
+        "Có thể giải thích một chủ đề bằng từ ngữ đơn giản"
+      ],
+      "growth": [
+        "Bạn có thể đi sâu vào một chủ đề và hết thời gian cho phần còn lại",
+        "Chủ nghĩa cầu toàn có thể cản trở bạn trước kỳ thi",
+        "Nghiên cứu vẫn có hiệu quả ngay cả khi không có gì được nhớ lại",
+        "Khó dừng lại khi điều gì đó thú vị - và khó bắt đầu khi điều đó không thú vị"
+      ],
+      "work": "Cung cấp cho mỗi lần lặn sâu một bộ đếm thời gian và một vạch dừng: khi đồng hồ đổ chuông, hãy viết một bản tóm tắt ngắn từ trí nhớ, sau đó chuyển sang chủ đề tiếp theo.",
+      "tips": [
+        "Đặt giới hạn 30 phút cho mỗi chủ đề trước khi chuyển đổi",
+        "Kết thúc mỗi lần tìm hiểu sâu bằng năm câu hỏi gợi nhớ nhanh",
+        "Giữ một trang bãi đậu xe cho tiếp tuyến",
+        "Đọc lướt hướng dẫn làm bài trước, sau đó đi sâu vào phần chưa rõ"
+      ]
+    },
+    "recall": {
+      "name": "Người thu hồi tích cực",
+      "tagline": "Bạn học bằng cách tự kiểm tra chứ không phải bằng cách đọc lại.",
+      "summary": "Bạn thích các câu hỏi thực hành, ví dụ và giải thích mọi thứ bằng lời nói của bạn. Đó là một trong những cách học hiệu quả nhất, miễn là bạn kiểm tra xem bạn đã hiểu những điều cơ bản trước chưa.",
+      "strengths": [
+        "Kiểm tra những gì bạn biết thay vì giả định",
+        "Học hỏi từ những sai lầm một cách nhanh chóng",
+        "Giỏi phát hiện những khoảng trống trước kỳ thi",
+        "Tích cực thực hành và thảo luận"
+      ],
+      "growth": [
+        "Luyện tập trước khi hiểu có thể dạy sai phương pháp",
+        "Bạn có thể bỏ qua nội dung cơ bản và bỏ sót một khoảng trống",
+        "Nó có thể cảm thấy chậm hơn so với việc đọc - đó chính là vấn đề",
+        "Bạn vẫn cần có cái nhìn tổng quan nhanh trước khi bắt đầu thử nghiệm"
+      ],
+      "work": "Đọc lướt chủ đề một lần để có được bức tranh toàn cảnh, sau đó chuyển sang câu hỏi. Giữ một danh sách ngắn những gì bạn đã sai và thử lại những điều đó vào ngày hôm sau.",
+      "tips": [
+        "Đóng sách lại và viết những gì bạn nhớ được từ trí nhớ",
+        "Làm một câu hỏi trước đây trước khi đọc chương",
+        "Giải thích một chủ đề cho một người bạn hoặc một chiếc ghế trống",
+        "Xem lại các câu hỏi đã bỏ lỡ sau một ngày và sau một tuần"
+      ]
+    }
+  }
+}

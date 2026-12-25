@@ -163,7 +163,9 @@
     "tryFreeText": "{n} questions, about {min} minutes. See your result before you decide on the full report.",
     "otherTests": "Other tests:",
     "seeAll": "See all tests",
-    "barsFreeItem": "Your score bars for each area"
+    "barsFreeItem": "Your score bars for each area",
+    "sampleHeading": "What a result looks like",
+    "sampleNote": "Sample from one result — your own result and full report are written from your answers."
   },
   "quiz": {
     "questionOf": "Question {n} of {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Your top 3 matches",
     "sampleTitle": "A glimpse from your full report",
     "sampleMore": "The rest of this section — your strengths, gaps to close and 90-day plan — is in the full report.",
-    "sampleReportLink": "See a full sample report →"
+    "sampleReportLink": "See a full sample report →",
+    "copyPrompt": "Copy prompt",
+    "copied": "Copied"
   },
   "server": {
     "blockStrengths": "Your strengths",

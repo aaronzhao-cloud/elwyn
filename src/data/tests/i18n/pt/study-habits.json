@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Questionário sobre hábitos de estudo",
+  "navTitle": "Hábitos de estudo",
+  "tagline": "Veja como você realmente estuda – e o único hábito a ser corrigido primeiro",
+  "metaDescription": "Questionário gratuito sobre hábitos de estudo com 24 perguntas para estudantes. Encontre seu estilo de estudo – Planner, Sprinter, Deep Diver ou Active Recaller – e desbloqueie seu plano de correção por US$ 6,90.",
+  "resultLabel": "Seu estilo de estudo",
+  "resultMeta": "Um dos quatro estilos de estudo",
+  "barsTitle": "Seus quatro hábitos de estudo",
+  "disclaimer": "Este relatório é um guia de autorreflexão sobre hábitos de estudo, não uma avaliação de inteligência ou capacidade. Não é um conselho acadêmico ou psicológico – use-o como ponto de partida e ajuste-o ao seu curso.",
+  "locked": [
+    "Seu principal estilo de estudo e o que ele diz sobre como você aprende melhor",
+    "O hábito que mais ajuda você – e aquele que silenciosamente lhe custa pontos",
+    "Um plano de correção realista para sua próxima semana de estudo",
+    "Como misturar os hábitos que faltam sem reconstruir toda a sua rotina",
+    "Um PDF limpo que você pode manter"
+  ],
+  "intro": [
+    "A maioria dos estudantes não tem problemas de estudo – eles têm problemas de hábito. Este questionário de hábitos de estudo com 24 perguntas analisa quatro hábitos que são mais importantes do que talento: planejar com antecedência, trabalhar com prazos, aprofundar até entender e testar a si mesmo em vez de reler.",
+    "Ele foi escrito para estudantes do ensino médio e universitários (e pais que ajudam um aluno). Veja gratuitamente seu principal estilo de estudo; desbloqueie o guia completo por US$ 6,90 com o hábito de consertar primeiro e um plano simples para sua próxima semana de estudo."
+  ],
+  "highlights": [
+    "The Planner – planeja o trabalho, começa cedo e mantém a semana em mente",
+    "O velocista de última hora – focado sob pressão, lento para começar sem prazo",
+    "The Deep Diver — precisa entender o porquê antes de memorizar",
+    "The Active Recaller - aprende testando, praticando e explicando"
+  ],
+  "faq": [
+    {
+      "q": "Isso é o mesmo que um teste de estilo de aprendizagem?",
+      "a": "Não. Um teste de estilo de aprendizagem pergunta como você prefere receber as informações (visual, auditiva, leitura, prática). Este questionário analisa o que você realmente faz quando estuda – planejar, começar, compreender e praticar – o que é mais fácil de mudar."
+    },
+    {
+      "q": "É para estudantes do ensino médio ou universitário?",
+      "a": "Ambos. As perguntas são escritas em linguagem simples para estudantes do ensino médio, universitários e adultos que voltam a estudar. Os pais também podem entender como seu aluno funciona."
+    },
+    {
+      "q": "Quão preciso é um questionário gratuito sobre hábitos de estudo?",
+      "a": "É uma ferramenta de reflexão e não de previsão de notas. Mostra em quais hábitos você mais confia. Use o resultado para escolher uma pequena mudança para tentar esta semana e depois observe se isso ajuda."
+    },
+    {
+      "q": "O que é gratuito e o que é pago?",
+      "a": "Gratuito: seu estilo de estudo principal e as quatro barras de pontuação de hábitos. Pago ($ 6,90, uma vez): o guia completo com seu hábito mais forte, o hábito que mais custa, correções para seu estilo e um plano de uma semana."
+    },
+    {
+      "q": "Preciso de uma conta ou e-mail?",
+      "a": "Nenhuma conta é necessária. Suas respostas estão vinculadas a um link de relatório privado e o pagamento é feito pela Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "O planejador"
+    },
+    {
+      "key": "sprint",
+      "name": "O velocista de última hora"
+    },
+    {
+      "key": "dive",
+      "name": "O mergulhador profundo"
+    },
+    {
+      "key": "recall",
+      "name": "O recordador ativo"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Eu escrevo o que preciso estudar antes de começar."
+    },
+    {
+      "id": "p2",
+      "text": "Eu divido tópicos maiores em tarefas menores com datas."
+    },
+    {
+      "id": "p3",
+      "text": "Geralmente sei o que fazer a seguir em uma sessão de estudo."
+    },
+    {
+      "id": "p4",
+      "text": "Eu mantenho uma agenda simples ou uma lista de tarefas escolares."
+    },
+    {
+      "id": "p5",
+      "text": "Começo as tarefas com antecedência suficiente para evitar correrias de última hora."
+    },
+    {
+      "id": "p6",
+      "text": "Verifico meu plano e o ajusto quando algo demora mais do que o esperado."
+    },
+    {
+      "id": "s1",
+      "text": "Eu faço meu melhor trabalho quando o prazo está próximo."
+    },
+    {
+      "id": "s2",
+      "text": "Costumo começar as tarefas um ou dois dias antes do prazo."
+    },
+    {
+      "id": "s3",
+      "text": "Um pouco de pressão de tempo me ajuda a focar."
+    },
+    {
+      "id": "s4",
+      "text": "Adiei tarefas chatas até que se tornassem urgentes."
+    },
+    {
+      "id": "s5",
+      "text": "Posso escrever ou revisar muito de uma só vez."
+    },
+    {
+      "id": "s6",
+      "text": "Sem prazo, acho difícil começar."
+    },
+    {
+      "id": "d1",
+      "text": "Quero entender por que algo funciona antes de memorizá-lo."
+    },
+    {
+      "id": "d2",
+      "text": "Leio material extra quando um tópico me interessa."
+    },
+    {
+      "id": "d3",
+      "text": "Continuo fazendo perguntas até que toda a ideia faça sentido."
+    },
+    {
+      "id": "d4",
+      "text": "Prefiro uma sessão longa e focada a várias sessões curtas."
+    },
+    {
+      "id": "d5",
+      "text": "Eu conecto novos tópicos a coisas que já sei."
+    },
+    {
+      "id": "d6",
+      "text": "Eu aproveito mais a compreensão de um conceito do que a memorização de etapas."
+    },
+    {
+      "id": "r1",
+      "text": "Eu me testo em vez de apenas reler minhas anotações."
+    },
+    {
+      "id": "r2",
+      "text": "Eu uso perguntas práticas ou flashcards para verificar o que sei."
+    },
+    {
+      "id": "r3",
+      "text": "Tento explicar um tópico em voz alta com minhas próprias palavras."
+    },
+    {
+      "id": "r4",
+      "text": "Eu trabalho com exemplos antes de olhar para a resposta."
+    },
+    {
+      "id": "r5",
+      "text": "Volto às perguntas que errei e tento novamente."
+    },
+    {
+      "id": "r6",
+      "text": "Eu misturo tópicos diferentes em uma sessão prática para ver o que funciona."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "O planejador",
+      "tagline": "Você se sente mais calmo quando o trabalho é mapeado.",
+      "summary": "Você gosta de saber o que está fazendo, quando e quanto tempo deve demorar. Um plano claro ajuda você a começar sem ficar circulando a tarefa por uma hora.",
+      "strengths": [
+        "Transforma prazos vagos em próximos passos concretos",
+        "Acompanha vários assuntos sem deixar cair bolas",
+        "Começa cedo o suficiente para evitar a maioria dos pânicos de última hora",
+        "Pontos em que um plano falha antes de se tornar uma crise"
+      ],
+      "growth": [
+        "Um dia bagunçado pode se transformar em planejamento em vez de estudo",
+        "Planos rígidos quebram facilmente quando algo muda",
+        "Você pode passar mais tempo organizando do que aprendendo",
+        "Planejar não é praticar: verifique o que você realmente lembra"
+      ],
+      "work": "Mantenha o plano leve: uma pequena lista para hoje e outra para a semana. Em seguida, feche-o e inicie um bloco de 25 minutos. Revise o que você lembrou, não apenas o que você abordou.",
+      "tips": [
+        "Planeje amanhã em cinco minutos esta noite",
+        "Defina uma tarefa obrigatória por sessão de estudo",
+        "Use um cronômetro para planejar para que não se torne procrastinação",
+        "Faça o primeiro passo pequeno o suficiente para começar em dois minutos"
+      ]
+    },
+    "sprint": {
+      "name": "O velocista de última hora",
+      "tagline": "Os prazos acordam você – o resto do tempo é a parte difícil.",
+      "summary": "Sob pressão, você pode fazer mais em uma noite do que muitas pessoas fazem em uma semana. O problema é que as semanas tranquilas passam e a correria custa-lhe sono, calma e resistência.",
+      "strengths": [
+        "Rápido e focado quando o tempo é curto",
+        "Bom em reduzir uma tarefa ao que importa",
+        "Pode produzir muito de uma só vez",
+        "Permanece calmo em uma crise - até que você não esteja"
+      ],
+      "growth": [
+        "Estudar desaparece rapidamente e deixa você cansado",
+        "Grandes projetos ficam espremidos nos últimos dias",
+        "Você pode evitar começar porque tudo parece muito grande",
+        "É difícil distinguir o seu melhor trabalho do seu trabalho apressado"
+      ],
+      "work": "Use seu cérebro de sprint para um primeiro rascunho curto e volte mais tarde para melhorá-lo. Adicione um pequeno prazo artificial na noite anterior ao prazo real.",
+      "tips": [
+        "Dê ao rascunho uma data de entrega com dois dias de antecedência",
+        "Defina um cronômetro de início de 15 minutos – o objetivo é começar, não terminar",
+        "Divida a tarefa em três pequenos marcos",
+        "Após um sprint, gaste 10 minutos escrevendo o que você aprendeu de memória"
+      ]
+    },
+    "dive": {
+      "name": "O mergulhador profundo",
+      "tagline": "Você precisa saber o porquê antes que os fatos sejam confirmados.",
+      "summary": "Depois que um tópico o prende, você o lê, faz perguntas e continua até encontrar um clique. Essa curiosidade é uma vantagem real, desde que você consiga respirar antes da prova.",
+      "strengths": [
+        "Compreende ideias em vez de confiar na memorização",
+        "Faz boas perguntas",
+        "Lembra-se de coisas que se conectam ao panorama geral",
+        "Consegue explicar um tópico em palavras simples"
+      ],
+      "growth": [
+        "Você pode mergulhar em um tópico e ficar sem tempo para o resto",
+        "O perfeccionismo pode te atrasar antes da prova",
+        "A pesquisa parece produtiva mesmo quando nada é lembrado",
+        "Difícil parar quando algo é interessante – e difícil começar quando não é"
+      ],
+      "work": "Dê a cada mergulho profundo um cronômetro e uma linha de parada: quando o cronômetro tocar, escreva um breve resumo de memória e passe para o próximo tópico.",
+      "tips": [
+        "Defina um limite de 30 minutos por tópico antes de mudar",
+        "Termine cada mergulho profundo com cinco perguntas rápidas de recuperação",
+        "Mantenha uma página de estacionamento para tangentes",
+        "Dê uma olhada no guia do exame primeiro e depois mergulhe no que não está claro"
+      ]
+    },
+    "recall": {
+      "name": "O recordador ativo",
+      "tagline": "Você aprende testando a si mesmo, não lendo novamente.",
+      "summary": "Você prefere praticar perguntas, exemplos e explicar as coisas com suas próprias palavras. Essa é uma das maneiras mais eficazes de estudar, contanto que você primeiro verifique se entende o básico.",
+      "strengths": [
+        "Verifica o que você sabe em vez de assumir",
+        "Aprende com os erros rapidamente",
+        "Bom em detectar lacunas antes do exame",
+        "Ativo na prática e nas discussões"
+      ],
+      "growth": [
+        "Praticar antes de compreender pode lhe ensinar o método errado",
+        "Você pode pular o material básico e perder uma lacuna",
+        "Pode parecer mais lento do que ler - esse é o ponto",
+        "Você ainda precisa de uma visão geral rápida antes de começar a testar"
+      ],
+      "work": "Dê uma olhada no tópico uma vez para ter uma visão geral e depois passe para as perguntas. Mantenha uma pequena lista do que você errou e tente novamente no dia seguinte.",
+      "tips": [
+        "Feche o livro e escreva o que você lembra de memória",
+        "Faça uma pergunta anterior antes de ler o capítulo",
+        "Explique um assunto a um amigo ou a uma cadeira vazia",
+        "Revisite as perguntas perdidas após um dia e depois de uma semana"
+      ]
+    }
+  }
+}

@@ -163,7 +163,9 @@
     "tryFreeText": "{n} spørsmål, ca {min} minutter. Se resultatet før du bestemmer deg for hele rapporten.",
     "otherTests": "Andre tester:",
     "seeAll": "Se alle testene",
-    "barsFreeItem": "Dine poenglinjer for hvert område"
+    "barsFreeItem": "Dine poenglinjer for hvert område",
+    "sampleHeading": "Hvordan et resultat ser ut",
+    "sampleNote": "Eksempel fra ett resultat - ditt eget resultat og fullstendig rapport er skrevet fra svarene dine."
   },
   "quiz": {
     "questionOf": "Spørsmål {n} av {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Dine topp 3 kamper",
     "sampleTitle": "Et glimt fra hele rapporten din",
     "sampleMore": "Resten av denne delen - dine styrker, hull som må lukkes og 90-dagers plan - er i hele rapporten.",
-    "sampleReportLink": "Se en fullstendig eksempelrapport →"
+    "sampleReportLink": "Se en fullstendig eksempelrapport →",
+    "copyPrompt": "Kopiér melding",
+    "copied": "Kopiert"
   },
   "server": {
     "blockStrengths": "Dine styrker",

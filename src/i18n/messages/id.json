@@ -163,7 +163,9 @@
     "tryFreeText": "{n} pertanyaan, sekitar {min} menit. Lihat hasil Anda sebelum Anda memutuskan laporan lengkap.",
     "otherTests": "Tes lainnya:",
     "seeAll": "Lihat semua tes",
-    "barsFreeItem": "Bilah skor Anda untuk setiap area"
+    "barsFreeItem": "Bilah skor Anda untuk setiap area",
+    "sampleHeading": "Seperti apa hasilnya",
+    "sampleNote": "Contoh dari satu hasil — hasil Anda sendiri dan laporan lengkap ditulis dari jawaban Anda."
   },
   "quiz": {
     "questionOf": "Pertanyaan {n} dari {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "3 pertandingan teratas Anda",
     "sampleTitle": "Sekilas dari laporan lengkap Anda",
     "sampleMore": "Bagian selanjutnya — kekuatan Anda, kesenjangan yang harus diselesaikan, dan rencana 90 hari — ada dalam laporan lengkap.",
-    "sampleReportLink": "Lihat contoh laporan lengkap →"
+    "sampleReportLink": "Lihat contoh laporan lengkap →",
+    "copyPrompt": "Salin perintah",
+    "copied": "Disalin"
   },
   "server": {
     "blockStrengths": "Kekuatan Anda",

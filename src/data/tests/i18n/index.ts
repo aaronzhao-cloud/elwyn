@@ -21,6 +21,8 @@ import deLoveLanguages from './de/love-languages.json';
 import deMajorFit from './de/major-fit.json';
 import deMoneyPersonality from './de/money-personality.json';
 import deOverseasAdjustment from './de/overseas-adjustment.json';
+import deStudyHabits from './de/study-habits.json';
+import deToxicFriendship from './de/toxic-friendship.json';
 import deType16 from './de/type-16.json';
 
 import frQuestions from './fr/career-questions.json';
@@ -35,6 +37,8 @@ import frLoveLanguages from './fr/love-languages.json';
 import frMajorFit from './fr/major-fit.json';
 import frMoneyPersonality from './fr/money-personality.json';
 import frOverseasAdjustment from './fr/overseas-adjustment.json';
+import frStudyHabits from './fr/study-habits.json';
+import frToxicFriendship from './fr/toxic-friendship.json';
 import frType16 from './fr/type-16.json';
 
 import esQuestions from './es/career-questions.json';
@@ -49,6 +53,8 @@ import esLoveLanguages from './es/love-languages.json';
 import esMajorFit from './es/major-fit.json';
 import esMoneyPersonality from './es/money-personality.json';
 import esOverseasAdjustment from './es/overseas-adjustment.json';
+import esStudyHabits from './es/study-habits.json';
+import esToxicFriendship from './es/toxic-friendship.json';
 import esType16 from './es/type-16.json';
 
 import itQuestions from './it/career-questions.json';
@@ -63,6 +69,8 @@ import itLoveLanguages from './it/love-languages.json';
 import itMajorFit from './it/major-fit.json';
 import itMoneyPersonality from './it/money-personality.json';
 import itOverseasAdjustment from './it/overseas-adjustment.json';
+import itStudyHabits from './it/study-habits.json';
+import itToxicFriendship from './it/toxic-friendship.json';
 import itType16 from './it/type-16.json';
 
 import ptQuestions from './pt/career-questions.json';
@@ -77,6 +85,8 @@ import ptLoveLanguages from './pt/love-languages.json';
 import ptMajorFit from './pt/major-fit.json';
 import ptMoneyPersonality from './pt/money-personality.json';
 import ptOverseasAdjustment from './pt/overseas-adjustment.json';
+import ptStudyHabits from './pt/study-habits.json';
+import ptToxicFriendship from './pt/toxic-friendship.json';
 import ptType16 from './pt/type-16.json';
 
 import nlQuestions from './nl/career-questions.json';
@@ -91,6 +101,8 @@ import nlLoveLanguages from './nl/love-languages.json';
 import nlMajorFit from './nl/major-fit.json';
 import nlMoneyPersonality from './nl/money-personality.json';
 import nlOverseasAdjustment from './nl/overseas-adjustment.json';
+import nlStudyHabits from './nl/study-habits.json';
+import nlToxicFriendship from './nl/toxic-friendship.json';
 import nlType16 from './nl/type-16.json';
 
 import plQuestions from './pl/career-questions.json';
@@ -105,6 +117,8 @@ import plLoveLanguages from './pl/love-languages.json';
 import plMajorFit from './pl/major-fit.json';
 import plMoneyPersonality from './pl/money-personality.json';
 import plOverseasAdjustment from './pl/overseas-adjustment.json';
+import plStudyHabits from './pl/study-habits.json';
+import plToxicFriendship from './pl/toxic-friendship.json';
 import plType16 from './pl/type-16.json';
 
 import svQuestions from './sv/career-questions.json';
@@ -119,6 +133,8 @@ import svLoveLanguages from './sv/love-languages.json';
 import svMajorFit from './sv/major-fit.json';
 import svMoneyPersonality from './sv/money-personality.json';
 import svOverseasAdjustment from './sv/overseas-adjustment.json';
+import svStudyHabits from './sv/study-habits.json';
+import svToxicFriendship from './sv/toxic-friendship.json';
 import svType16 from './sv/type-16.json';
 
 import daQuestions from './da/career-questions.json';
@@ -133,6 +149,8 @@ import daLoveLanguages from './da/love-languages.json';
 import daMajorFit from './da/major-fit.json';
 import daMoneyPersonality from './da/money-personality.json';
 import daOverseasAdjustment from './da/overseas-adjustment.json';
+import daStudyHabits from './da/study-habits.json';
+import daToxicFriendship from './da/toxic-friendship.json';
 import daType16 from './da/type-16.json';
 
 import noQuestions from './no/career-questions.json';
@@ -147,6 +165,8 @@ import noLoveLanguages from './no/love-languages.json';
 import noMajorFit from './no/major-fit.json';
 import noMoneyPersonality from './no/money-personality.json';
 import noOverseasAdjustment from './no/overseas-adjustment.json';
+import noStudyHabits from './no/study-habits.json';
+import noToxicFriendship from './no/toxic-friendship.json';
 import noType16 from './no/type-16.json';
 
 import fiQuestions from './fi/career-questions.json';
@@ -161,6 +181,8 @@ import fiLoveLanguages from './fi/love-languages.json';
 import fiMajorFit from './fi/major-fit.json';
 import fiMoneyPersonality from './fi/money-personality.json';
 import fiOverseasAdjustment from './fi/overseas-adjustment.json';
+import fiStudyHabits from './fi/study-habits.json';
+import fiToxicFriendship from './fi/toxic-friendship.json';
 import fiType16 from './fi/type-16.json';
 
 import csQuestions from './cs/career-questions.json';
@@ -175,6 +197,8 @@ import csLoveLanguages from './cs/love-languages.json';
 import csMajorFit from './cs/major-fit.json';
 import csMoneyPersonality from './cs/money-personality.json';
 import csOverseasAdjustment from './cs/overseas-adjustment.json';
+import csStudyHabits from './cs/study-habits.json';
+import csToxicFriendship from './cs/toxic-friendship.json';
 import csType16 from './cs/type-16.json';
 
 import huQuestions from './hu/career-questions.json';
@@ -189,6 +213,8 @@ import huLoveLanguages from './hu/love-languages.json';
 import huMajorFit from './hu/major-fit.json';
 import huMoneyPersonality from './hu/money-personality.json';
 import huOverseasAdjustment from './hu/overseas-adjustment.json';
+import huStudyHabits from './hu/study-habits.json';
+import huToxicFriendship from './hu/toxic-friendship.json';
 import huType16 from './hu/type-16.json';
 
 import roQuestions from './ro/career-questions.json';
@@ -203,6 +229,8 @@ import roLoveLanguages from './ro/love-languages.json';
 import roMajorFit from './ro/major-fit.json';
 import roMoneyPersonality from './ro/money-personality.json';
 import roOverseasAdjustment from './ro/overseas-adjustment.json';
+import roStudyHabits from './ro/study-habits.json';
+import roToxicFriendship from './ro/toxic-friendship.json';
 import roType16 from './ro/type-16.json';
 
 import elQuestions from './el/career-questions.json';
@@ -217,6 +245,8 @@ import elLoveLanguages from './el/love-languages.json';
 import elMajorFit from './el/major-fit.json';
 import elMoneyPersonality from './el/money-personality.json';
 import elOverseasAdjustment from './el/overseas-adjustment.json';
+import elStudyHabits from './el/study-habits.json';
+import elToxicFriendship from './el/toxic-friendship.json';
 import elType16 from './el/type-16.json';
 
 import trQuestions from './tr/career-questions.json';
@@ -231,6 +261,8 @@ import trLoveLanguages from './tr/love-languages.json';
 import trMajorFit from './tr/major-fit.json';
 import trMoneyPersonality from './tr/money-personality.json';
 import trOverseasAdjustment from './tr/overseas-adjustment.json';
+import trStudyHabits from './tr/study-habits.json';
+import trToxicFriendship from './tr/toxic-friendship.json';
 import trType16 from './tr/type-16.json';
 
 import jaQuestions from './ja/career-questions.json';
@@ -245,6 +277,8 @@ import jaLoveLanguages from './ja/love-languages.json';
 import jaMajorFit from './ja/major-fit.json';
 import jaMoneyPersonality from './ja/money-personality.json';
 import jaOverseasAdjustment from './ja/overseas-adjustment.json';
+import jaStudyHabits from './ja/study-habits.json';
+import jaToxicFriendship from './ja/toxic-friendship.json';
 import jaType16 from './ja/type-16.json';
 
 import koQuestions from './ko/career-questions.json';
@@ -259,6 +293,8 @@ import koLoveLanguages from './ko/love-languages.json';
 import koMajorFit from './ko/major-fit.json';
 import koMoneyPersonality from './ko/money-personality.json';
 import koOverseasAdjustment from './ko/overseas-adjustment.json';
+import koStudyHabits from './ko/study-habits.json';
+import koToxicFriendship from './ko/toxic-friendship.json';
 import koType16 from './ko/type-16.json';
 
 import idQuestions from './id/career-questions.json';
@@ -273,6 +309,8 @@ import idLoveLanguages from './id/love-languages.json';
 import idMajorFit from './id/major-fit.json';
 import idMoneyPersonality from './id/money-personality.json';
 import idOverseasAdjustment from './id/overseas-adjustment.json';
+import idStudyHabits from './id/study-habits.json';
+import idToxicFriendship from './id/toxic-friendship.json';
 import idType16 from './id/type-16.json';
 
 import viQuestions from './vi/career-questions.json';
@@ -287,6 +325,8 @@ import viLoveLanguages from './vi/love-languages.json';
 import viMajorFit from './vi/major-fit.json';
 import viMoneyPersonality from './vi/money-personality.json';
 import viOverseasAdjustment from './vi/overseas-adjustment.json';
+import viStudyHabits from './vi/study-habits.json';
+import viToxicFriendship from './vi/toxic-friendship.json';
 import viType16 from './vi/type-16.json';
 
 import thQuestions from './th/career-questions.json';
@@ -301,6 +341,8 @@ import thLoveLanguages from './th/love-languages.json';
 import thMajorFit from './th/major-fit.json';
 import thMoneyPersonality from './th/money-personality.json';
 import thOverseasAdjustment from './th/overseas-adjustment.json';
+import thStudyHabits from './th/study-habits.json';
+import thToxicFriendship from './th/toxic-friendship.json';
 import thType16 from './th/type-16.json';
 
 import hiQuestions from './hi/career-questions.json';
@@ -315,6 +357,8 @@ import hiLoveLanguages from './hi/love-languages.json';
 import hiMajorFit from './hi/major-fit.json';
 import hiMoneyPersonality from './hi/money-personality.json';
 import hiOverseasAdjustment from './hi/overseas-adjustment.json';
+import hiStudyHabits from './hi/study-habits.json';
+import hiToxicFriendship from './hi/toxic-friendship.json';
 import hiType16 from './hi/type-16.json';
 
 export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
@@ -332,6 +376,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': deMajorFit as unknown as TestOverride,
       'money-personality': deMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': deOverseasAdjustment as unknown as TestOverride,
+      'study-habits': deStudyHabits as unknown as TestOverride,
+      'toxic-friendship': deToxicFriendship as unknown as TestOverride,
       'type-16': deType16 as unknown as TestOverride,
     },
   },
@@ -349,6 +395,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': frMajorFit as unknown as TestOverride,
       'money-personality': frMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': frOverseasAdjustment as unknown as TestOverride,
+      'study-habits': frStudyHabits as unknown as TestOverride,
+      'toxic-friendship': frToxicFriendship as unknown as TestOverride,
       'type-16': frType16 as unknown as TestOverride,
     },
   },
@@ -366,6 +414,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': esMajorFit as unknown as TestOverride,
       'money-personality': esMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': esOverseasAdjustment as unknown as TestOverride,
+      'study-habits': esStudyHabits as unknown as TestOverride,
+      'toxic-friendship': esToxicFriendship as unknown as TestOverride,
       'type-16': esType16 as unknown as TestOverride,
     },
   },
@@ -383,6 +433,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': itMajorFit as unknown as TestOverride,
       'money-personality': itMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': itOverseasAdjustment as unknown as TestOverride,
+      'study-habits': itStudyHabits as unknown as TestOverride,
+      'toxic-friendship': itToxicFriendship as unknown as TestOverride,
       'type-16': itType16 as unknown as TestOverride,
     },
   },
@@ -400,6 +452,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': ptMajorFit as unknown as TestOverride,
       'money-personality': ptMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': ptOverseasAdjustment as unknown as TestOverride,
+      'study-habits': ptStudyHabits as unknown as TestOverride,
+      'toxic-friendship': ptToxicFriendship as unknown as TestOverride,
       'type-16': ptType16 as unknown as TestOverride,
     },
   },
@@ -417,6 +471,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': nlMajorFit as unknown as TestOverride,
       'money-personality': nlMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': nlOverseasAdjustment as unknown as TestOverride,
+      'study-habits': nlStudyHabits as unknown as TestOverride,
+      'toxic-friendship': nlToxicFriendship as unknown as TestOverride,
       'type-16': nlType16 as unknown as TestOverride,
     },
   },
@@ -434,6 +490,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': plMajorFit as unknown as TestOverride,
       'money-personality': plMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': plOverseasAdjustment as unknown as TestOverride,
+      'study-habits': plStudyHabits as unknown as TestOverride,
+      'toxic-friendship': plToxicFriendship as unknown as TestOverride,
       'type-16': plType16 as unknown as TestOverride,
     },
   },
@@ -451,6 +509,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': svMajorFit as unknown as TestOverride,
       'money-personality': svMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': svOverseasAdjustment as unknown as TestOverride,
+      'study-habits': svStudyHabits as unknown as TestOverride,
+      'toxic-friendship': svToxicFriendship as unknown as TestOverride,
       'type-16': svType16 as unknown as TestOverride,
     },
   },
@@ -468,6 +528,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': daMajorFit as unknown as TestOverride,
       'money-personality': daMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': daOverseasAdjustment as unknown as TestOverride,
+      'study-habits': daStudyHabits as unknown as TestOverride,
+      'toxic-friendship': daToxicFriendship as unknown as TestOverride,
       'type-16': daType16 as unknown as TestOverride,
     },
   },
@@ -485,6 +547,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': noMajorFit as unknown as TestOverride,
       'money-personality': noMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': noOverseasAdjustment as unknown as TestOverride,
+      'study-habits': noStudyHabits as unknown as TestOverride,
+      'toxic-friendship': noToxicFriendship as unknown as TestOverride,
       'type-16': noType16 as unknown as TestOverride,
     },
   },
@@ -502,6 +566,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': fiMajorFit as unknown as TestOverride,
       'money-personality': fiMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': fiOverseasAdjustment as unknown as TestOverride,
+      'study-habits': fiStudyHabits as unknown as TestOverride,
+      'toxic-friendship': fiToxicFriendship as unknown as TestOverride,
       'type-16': fiType16 as unknown as TestOverride,
     },
   },
@@ -519,6 +585,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': csMajorFit as unknown as TestOverride,
       'money-personality': csMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': csOverseasAdjustment as unknown as TestOverride,
+      'study-habits': csStudyHabits as unknown as TestOverride,
+      'toxic-friendship': csToxicFriendship as unknown as TestOverride,
       'type-16': csType16 as unknown as TestOverride,
     },
   },
@@ -536,6 +604,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': huMajorFit as unknown as TestOverride,
       'money-personality': huMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': huOverseasAdjustment as unknown as TestOverride,
+      'study-habits': huStudyHabits as unknown as TestOverride,
+      'toxic-friendship': huToxicFriendship as unknown as TestOverride,
       'type-16': huType16 as unknown as TestOverride,
     },
   },
@@ -553,6 +623,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': roMajorFit as unknown as TestOverride,
       'money-personality': roMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': roOverseasAdjustment as unknown as TestOverride,
+      'study-habits': roStudyHabits as unknown as TestOverride,
+      'toxic-friendship': roToxicFriendship as unknown as TestOverride,
       'type-16': roType16 as unknown as TestOverride,
     },
   },
@@ -570,6 +642,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': elMajorFit as unknown as TestOverride,
       'money-personality': elMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': elOverseasAdjustment as unknown as TestOverride,
+      'study-habits': elStudyHabits as unknown as TestOverride,
+      'toxic-friendship': elToxicFriendship as unknown as TestOverride,
       'type-16': elType16 as unknown as TestOverride,
     },
   },
@@ -587,6 +661,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': trMajorFit as unknown as TestOverride,
       'money-personality': trMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': trOverseasAdjustment as unknown as TestOverride,
+      'study-habits': trStudyHabits as unknown as TestOverride,
+      'toxic-friendship': trToxicFriendship as unknown as TestOverride,
       'type-16': trType16 as unknown as TestOverride,
     },
   },
@@ -604,6 +680,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': jaMajorFit as unknown as TestOverride,
       'money-personality': jaMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': jaOverseasAdjustment as unknown as TestOverride,
+      'study-habits': jaStudyHabits as unknown as TestOverride,
+      'toxic-friendship': jaToxicFriendship as unknown as TestOverride,
       'type-16': jaType16 as unknown as TestOverride,
     },
   },
@@ -621,6 +699,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': koMajorFit as unknown as TestOverride,
       'money-personality': koMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': koOverseasAdjustment as unknown as TestOverride,
+      'study-habits': koStudyHabits as unknown as TestOverride,
+      'toxic-friendship': koToxicFriendship as unknown as TestOverride,
       'type-16': koType16 as unknown as TestOverride,
     },
   },
@@ -638,6 +718,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': idMajorFit as unknown as TestOverride,
       'money-personality': idMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': idOverseasAdjustment as unknown as TestOverride,
+      'study-habits': idStudyHabits as unknown as TestOverride,
+      'toxic-friendship': idToxicFriendship as unknown as TestOverride,
       'type-16': idType16 as unknown as TestOverride,
     },
   },
@@ -655,6 +737,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': viMajorFit as unknown as TestOverride,
       'money-personality': viMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': viOverseasAdjustment as unknown as TestOverride,
+      'study-habits': viStudyHabits as unknown as TestOverride,
+      'toxic-friendship': viToxicFriendship as unknown as TestOverride,
       'type-16': viType16 as unknown as TestOverride,
     },
   },
@@ -672,6 +756,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': thMajorFit as unknown as TestOverride,
       'money-personality': thMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': thOverseasAdjustment as unknown as TestOverride,
+      'study-habits': thStudyHabits as unknown as TestOverride,
+      'toxic-friendship': thToxicFriendship as unknown as TestOverride,
       'type-16': thType16 as unknown as TestOverride,
     },
   },
@@ -689,6 +775,8 @@ export const LOCALE_BUNDLES: Record<string, LocaleBundle> = {
       'major-fit': hiMajorFit as unknown as TestOverride,
       'money-personality': hiMoneyPersonality as unknown as TestOverride,
       'overseas-adjustment': hiOverseasAdjustment as unknown as TestOverride,
+      'study-habits': hiStudyHabits as unknown as TestOverride,
+      'toxic-friendship': hiToxicFriendship as unknown as TestOverride,
       'type-16': hiType16 as unknown as TestOverride,
     },
   },

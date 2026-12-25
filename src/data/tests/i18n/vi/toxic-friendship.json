@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Câu đố về tình bạn độc hại",
+  "navTitle": "Tình bạn độc hại",
+  "tagline": "Phát hiện những dấu hiệu nguy hiểm - và xem tình bạn này đang khiến bạn phải trả giá như thế nào",
+  "metaDescription": "Bài kiểm tra tình bạn độc hại gồm 20 câu hỏi miễn phí. Kiểm tra các cờ đỏ tôn trọng, cho và nhận, tin cậy và năng lượng, sau đó mở khóa hướng dẫn bước tiếp theo của bạn với giá 5,90 đô la.",
+  "resultLabel": "Cấp độ cờ đỏ tình bạn của bạn",
+  "resultMeta": "Dựa trên sự tôn trọng, cân bằng, tin tưởng và cảm giác của bạn sau khi",
+  "barsTitle": "Bốn điểm cờ đỏ của bạn",
+  "disclaimer": "Báo cáo này là hướng dẫn tự suy ngẫm về các hình mẫu tình bạn, không phải là chẩn đoán về người khác hay liệu pháp. Nếu một tình bạn cảm thấy không an toàn, bị lạm dụng hoặc bạn cảm thấy sợ hãi, hãy nói chuyện với người mà bạn tin tưởng hoặc một chuyên gia có trình độ.",
+  "locked": [
+    "Mức cờ đỏ của bạn có ý nghĩa gì - và nó không có nghĩa gì",
+    "Lĩnh vực nào khiến bạn phải trả giá nhiều nhất: sự tôn trọng, sự cân bằng, niềm tin hay năng lượng",
+    "Cách kiểm tra xem một mô hình có thực sự xảy ra hay không",
+    "Tập lệnh để thiết lập ranh giới hoặc lùi lại một bước",
+    "Khi nào nên nói chuyện với người bạn tin tưởng hoặc một chuyên gia",
+    "Một bản PDF sạch mà bạn có thể giữ"
+  ],
+  "intro": [
+    "Không phải mọi tình bạn bền chặt đều độc hại - và không phải mọi tình bạn tốt đẹp đều lành mạnh. Bài kiểm tra gồm 20 câu hỏi này xem xét bốn vị trí mà cờ đỏ thường xuất hiện: sự tôn trọng, cho và nhận, tin tưởng và cảm giác của các bạn sau khi dành thời gian bên nhau.",
+    "Hãy nghĩ về một tình bạn thân thiết mà bạn đã nghĩ đến, trả lời một cách trung thực và xem mức độ báo động của bạn không còn nữa. Mở khóa hướng dẫn đầy đủ với $5,90 để xem mẫu nào khiến bạn tốn nhiều tiền nhất và những gì cần nói hoặc làm tiếp theo."
+  ],
+  "highlights": [
+    "Tôn trọng - ranh giới, trêu chọc và cách bạn được đối xử khi bạn nói không",
+    "Cho và nhận - người vươn tới, lắng nghe và nỗ lực",
+    "Tin tưởng - trung thực, giữ bí mật và xuất hiện khi vấn đề quan trọng",
+    "Năng lượng - bạn cảm thấy thế nào trước, trong và sau thời gian ở bên người bạn này"
+  ],
+  "faq": [
+    {
+      "q": "Điểm cao có nghĩa là bạn tôi độc hại?",
+      "a": "Không - điều đó có nghĩa là một số mẫu cờ đỏ xuất hiện trong câu trả lời của bạn. Một tuần tồi tệ hoặc một giai đoạn khó khăn cũng có thể xảy ra như thế này. Sử dụng kết quả để chú ý đến các khuôn mẫu chứ không phải để dán nhãn cho một người."
+    },
+    {
+      "q": "Đây là bài kiểm tra dành cho một người bạn hay một nhóm bạn?",
+      "a": "Nó được viết về một tình bạn thân thiết tại một thời điểm. Nếu cờ đỏ đến từ cả một nhóm, hãy xem xét một lần về nhóm nói chung và một lần về người khiến bạn kiệt sức nhất."
+    },
+    {
+      "q": "Điều gì sẽ xảy ra nếu tình bạn thực sự bị lạm dụng?",
+      "a": "Bài kiểm tra này không thể cho bạn biết điều đó. Nếu bạn cảm thấy sợ hãi, bị kiểm soát hoặc không an toàn hoặc nếu ai đó đe dọa bạn, hãy nói chuyện với người mà bạn tin tưởng hoặc dịch vụ hỗ trợ tại địa phương. Trong trường hợp khẩn cấp, hãy liên hệ với các dịch vụ khẩn cấp tại địa phương."
+    },
+    {
+      "q": "Cái gì là miễn phí và cái gì phải trả tiền?",
+      "a": "Miễn phí: cấp độ cờ đỏ của bạn và điểm số của bốn khu vực. Được trả ($5,90, một lần): xem xét kỹ hơn khu vực khiến bạn tốn nhiều tiền nhất, danh sách kiểm tra thực tế và các kịch bản cho ranh giới hoặc bước lùi."
+    },
+    {
+      "q": "Tôi có cần tài khoản hoặc email không?",
+      "a": "Không cần tài khoản. Câu trả lời của bạn được liên kết với một liên kết báo cáo riêng tư và việc thanh toán sẽ do Creem xử lý."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Tôn trọng & ranh giới"
+    },
+    {
+      "key": "balance",
+      "name": "Cho và nhận"
+    },
+    {
+      "key": "trust",
+      "name": "Sự tin cậy và trung thực"
+    },
+    {
+      "key": "energy",
+      "name": "Bạn cảm thấy thế nào sau"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Tôi cảm thấy mình phải xem xét những gì tôi nói xung quanh người bạn này."
+    },
+    {
+      "id": "rs2",
+      "text": "Người bạn này trêu chọc tôi ngay cả khi tôi yêu cầu họ dừng lại."
+    },
+    {
+      "id": "rs3",
+      "text": "Ranh giới của tôi bị bỏ qua hoặc bị bàn tán."
+    },
+    {
+      "id": "rs4",
+      "text": "Tôi cảm thấy bị phán xét vì những lựa chọn khiến tôi hạnh phúc."
+    },
+    {
+      "id": "rs5",
+      "text": "Người bạn này tỏ ra khó chịu khi tôi nói không hoặc không thể gặp mặt."
+    },
+    {
+      "id": "ba1",
+      "text": "Tôi thường là người liên hệ trước hoặc lập kế hoạch."
+    },
+    {
+      "id": "ba2",
+      "text": "Tôi thực hiện phần lớn việc lắng nghe khi chúng ta nói chuyện."
+    },
+    {
+      "id": "ba3",
+      "text": "Khi tôi cần hỗ trợ, người bạn này khó tiếp cận."
+    },
+    {
+      "id": "ba4",
+      "text": "Tình bạn có vẻ như phải phù hợp với lịch trình và tâm trạng của họ."
+    },
+    {
+      "id": "ba5",
+      "text": "Tôi đã nỗ lực nhiều hơn những gì tôi nhận lại được."
+    },
+    {
+      "id": "tr1",
+      "text": "Tôi giấu kín một số tin tức với người bạn này vì tôi không tin họ sẽ phản ứng như thế nào."
+    },
+    {
+      "id": "tr2",
+      "text": "Những điều tôi nói riêng với người bạn này đã quay trở lại với tôi thông qua những người khác."
+    },
+    {
+      "id": "tr3",
+      "text": "Người bạn này hủy bỏ kế hoạch vào phút cuối mà không có nhiều lời xin lỗi."
+    },
+    {
+      "id": "tr4",
+      "text": "Tôi đã bắt gặp người bạn này đang phóng đại hoặc nói dối tôi."
+    },
+    {
+      "id": "tr5",
+      "text": "Tôi cảm thấy không chắc chắn liệu người bạn này có đứng về phía mình khi tôi không ở bên hay không."
+    },
+    {
+      "id": "en1",
+      "text": "Sau khi dành thời gian với người bạn này, tôi cảm thấy kiệt sức hoặc khó chịu."
+    },
+    {
+      "id": "en2",
+      "text": "Tôi thường xem lại cuộc trò chuyện của chúng tôi và tự hỏi liệu mình có nói sai điều gì không."
+    },
+    {
+      "id": "en3",
+      "text": "Tôi gần như sợ hãi việc gặp mặt, ngay cả khi tôi đã từng thích nó."
+    },
+    {
+      "id": "en4",
+      "text": "Làm bạn với họ khiến tôi lo lắng hoặc khó chịu."
+    },
+    {
+      "id": "en5",
+      "text": "Tôi cảm thấy mình là chính mình hơn khi tôi đã tạm xa họ."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Đất rắn",
+      "tagline": "Ở đây có rất ít cờ đỏ - tình bạn này hầu như mang lại cảm giác an toàn.",
+      "summary": "Bạn luôn cảm thấy được tôn trọng, được lắng nghe và cảm thấy thoải mái. Tình bạn nào cũng có những ngày khó khăn, nhưng những điều cơ bản - tin tưởng, cho và nhận và cảm giác là chính mình - vẫn tồn tại.",
+      "strengths": [
+        "Bạn có thể thành thật mà không cần chuẩn bị cho phản ứng xấu",
+        "Nỗ lực và quan tâm đi theo cả hai hướng",
+        "Bạn cảm thấy tốt hơn chứ không tệ hơn sau khi nhìn thấy chúng"
+      ],
+      "growth": [
+        "Điểm thấp bây giờ không có nghĩa là tình bạn chạy theo chế độ lái tự động",
+        "Những khó chịu nhỏ dễ nổi lên sớm hơn muộn",
+        "Nếu một vài câu trả lời nổi bật, hãy để ý đến khu vực đó"
+      ],
+      "work": "Hãy tiếp tục làm những gì hiệu quả: nói những điều nhỏ nhặt trước khi nó trở thành một điều lớn lao, tiếp tục kiểm tra và cho họ thấy lợi ích của sự nghi ngờ khi một tuần trôi qua.",
+      "tips": [
+        "Hãy nói với họ một điều mà bạn đánh giá cao về tình bạn trong tuần này",
+        "Hãy sớm gây ra một chút khó chịu nhỏ thay vì để nó tích tụ",
+        "Kiểm tra một lĩnh vực mà điểm số của bạn cao nhất",
+        "Hãy nhường chỗ cho những tình bạn bên ngoài tình bạn này nữa"
+      ]
+    },
+    "mixed": {
+      "name": "Tín hiệu hỗn hợp",
+      "tagline": "Có những phần hay - và một số mẫu đáng xem.",
+      "summary": "Tình bạn này thực sự có sự ấm áp, nhưng một số câu trả lời chỉ ra những khuôn mẫu có thể khiến bạn suy sụp nếu chúng cứ lặp đi lặp lại. Đặt tên sớm cho mẫu sẽ dễ hơn việc chờ đợi điểm đột phá.",
+      "strengths": [
+        "Bạn vẫn có thể nhìn thấy những điều tốt đẹp trong tình bạn",
+        "Bạn đủ thành thật với chính mình để nhận ra một khuôn mẫu",
+        "Có chỗ để thiết lập lại các điều khoản trước khi nó trở nên nặng nề"
+      ],
+      "growth": [
+        "Để những điều nhỏ nhặt trượt qua có thể biến chúng thành sự oán giận",
+        "Bạn có thể tự trách mình khi người kia là người vượt quá giới hạn",
+        "Thói quen một chiều có thể trở thành mặc định nếu không ai nêu tên"
+      ],
+      "work": "Chọn lĩnh vực có điểm cao nhất của bạn và nêu tên trực tiếp một điều nhỏ: điều gì đã xảy ra, điều đó khiến bạn cảm thấy thế nào và thay vào đó bạn muốn điều gì. Hãy chú ý cách họ phản hồi.",
+      "tips": [
+        "Viết ra hai khoảnh khắc gần đây làm bạn khó chịu - chỉ ghi lại sự thật",
+        "Yêu cầu một thay đổi cụ thể, không phải danh sách những lời phàn nàn cũ",
+        "Xem liệu mẫu có thay đổi sau khi bạn nói không",
+        "Giữ một lối thoát bên ngoài tình bạn này"
+      ]
+    },
+    "redflags": {
+      "name": "Rất nhiều cờ đỏ",
+      "tagline": "Một số hình mẫu đang làm tổn thương bạn - tình bạn này đang phải trả giá đắt hơn những gì nó mang lại.",
+      "summary": "Câu trả lời của bạn hiển thị các mẫu cờ đỏ ở nhiều lĩnh vực. Bạn có thể đã tự mình chỉnh sửa, thực hiện hầu hết công việc hoặc chuẩn bị phản ứng. Đó là rất nhiều thứ để mang theo một thứ có nghĩa là một nơi an toàn.",
+      "strengths": [
+        "Bạn đang chú ý đến khuôn mẫu thay vì đổ lỗi cho bản thân về nó",
+        "Bạn vẫn có thể quan tâm đến ai đó và cần thêm khoảng cách",
+        "Bạn biết sự tôn trọng trông như thế nào - ở đây bạn chưa nhận đủ sự tôn trọng"
+      ],
+      "growth": [
+        "Giữ im lặng để giữ hòa bình thường khiến mọi việc trở nên tồi tệ hơn",
+        "Bạn có thể đang bào chữa cho hành vi mà bạn không chấp nhận được đối với một người bạn",
+        "Cố gắng nhiều hơn hiếm khi sửa được một mẫu mà chỉ có bạn đang cố gắng sửa"
+      ],
+      "work": "Chọn một ranh giới để giữ trong một tháng - một chủ đề bạn sẽ không thảo luận, thời gian bạn sẽ không rảnh hoặc một kiểu trò đùa mà bạn sẽ không ở lại. Nói với họ một lần, bình tĩnh và sau đó làm theo.",
+      "tips": [
+        "Viết ra ranh giới trong một câu trước khi nói",
+        "Nói một lần rồi để hành động của bạn mang lại điều đó",
+        "Nói chuyện với một người đáng tin cậy ngoài tình bạn",
+        "Lên kế hoạch thời gian với những người khiến bạn cảm thấy nhẹ nhàng hơn"
+      ]
+    },
+    "draining": {
+      "name": "Mô hình thoát nước",
+      "tagline": "Tình bạn này đang bị tổn hại nghiêm trọng - bạn không cần phải tiếp tục duy trì nó.",
+      "summary": "Câu trả lời của bạn hiển thị rất nhiều cờ đỏ. Bạn có thể cảm thấy lo lắng trước cuộc họp, kiệt sức sau cuộc họp và không biết mình đang đứng ở đâu. Một tình bạn không nên để bạn phải giằng co như thế này.",
+      "strengths": [
+        "Bạn đang tin tưởng vào trải nghiệm của chính mình",
+        "Bạn đang tìm kiếm con đường phía trước thay vì chỉ chịu đựng",
+        "Bạn xứng đáng được hỗ trợ và bạn không phải giải quyết vấn đề này một mình"
+      ],
+      "growth": [
+        "Bỏ qua nó có thể trở thành sự cô lập với người khác",
+        "Đối đầu không phải lúc nào cũng an toàn - khoảng cách có thể an toàn hơn",
+        "Bạn có thể cần hỗ trợ ngoài một bài kiểm tra để giải quyết vấn đề này"
+      ],
+      "work": "Lùi lại trong hai tuần: rút ngắn câu trả lời, nói không với các kế hoạch tùy chọn và để ý xem bạn cảm thấy thế nào. Hãy kể cho một người bạn đáng tin cậy hoặc hỏi chuyên gia tư vấn về điều bạn đang nhận thấy. Nếu bạn cảm thấy không an toàn, hãy liên hệ với bộ phận hỗ trợ hoặc dịch vụ khẩn cấp tại địa phương.",
+      "tips": [
+        "Hãy thử nghỉ ngơi một thời gian ngắn trước khi quyết định bất cứ điều gì lâu dài",
+        "Giữ cuộc trò chuyện với họ ở mức độ thấp và ngắn gọn",
+        "Nói với ai đó bạn tin tưởng chuyện gì đang xảy ra",
+        "Viết ra những gì bạn muốn tình bạn sẽ như thế nào vào tháng tới"
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Test despre obiceiurile de studiu",
+  "navTitle": "Obiceiuri de studiu",
+  "tagline": "Vezi cum studiezi de fapt - și singurul obicei pe care trebuie să-l rezolvi mai întâi",
+  "metaDescription": "Test gratuit cu 24 de întrebări despre obiceiurile de studiu pentru studenți. Găsește-ți stilul de studiu — Planner, Sprinter, Deep Diver sau Active Recaller — apoi deblochează planul de remediere pentru 6,90 USD.",
+  "resultLabel": "Stilul tău de studiu",
+  "resultMeta": "Unul dintre cele patru stiluri de studiu",
+  "barsTitle": "Cele patru obiceiuri de studiu ale tale",
+  "disclaimer": "Acest raport este un ghid de auto-reflecție despre obiceiurile de studiu, nu o evaluare a inteligenței sau abilităților. Nu este un sfat academic sau psihologic - folosește-l ca punct de plecare și adaptează-l la cursul tău.",
+  "locked": [
+    "Stilul tău principal de studiu și ce spune despre modul în care înveți cel mai bine",
+    "Obiceiul care te ajută cel mai mult – și cel care te costă în liniște marchează",
+    "Un plan realist de remediere pentru următoarea săptămână de studiu",
+    "Cum să amesteci obiceiurile lipsă fără a-ți reconstrui întreaga rutină",
+    "Un PDF curat pe care îl puteți păstra"
+  ],
+  "intro": [
+    "Majoritatea studenților nu au o problemă de studiu – au o problemă de obicei. Acest test de 24 de întrebări privind obiceiurile de studiu analizează patru obiceiuri care contează mai mult decât talentul: planificarea din timp, lucrul cu termene limită, aprofundarea până când înțelegeți și testarea dvs. în loc să recitiți.",
+    "Este scris pentru elevii de liceu și colegiu (și părinții care ajută un elev). Vezi gratuit stilul tău de studiu principal; deblocați ghidul complet pentru 6,90 USD cu obiceiul de a repara mai întâi și un plan simplu pentru următoarea săptămână de studiu."
+  ],
+  "highlights": [
+    "Planificatorul — planifică munca, începe devreme și ține săptămâna în vedere",
+    "Sprinterul de ultimă oră — concentrat sub presiune, lent pentru a începe fără un termen limită",
+    "The Deep Diver — trebuie să înțeleagă de ce înainte de a memora",
+    "Active Recaller — învață testând, exersând și explicând"
+  ],
+  "faq": [
+    {
+      "q": "Este același lucru cu un test de stil de învățare?",
+      "a": "Nu. Un test de stil de învățare vă întreabă cum preferați să preluați informațiile (vizual, ascultare, citire, practică). Acest test analizează ceea ce faci de fapt atunci când studiezi – planificare, începere, înțelegere și exersare – ceea ce este mai ușor de schimbat."
+    },
+    {
+      "q": "Este pentru studenți de liceu sau de facultate?",
+      "a": "ambele. Întrebările sunt scrise într-un limbaj simplu pentru studenții de liceu și colegiu, precum și pentru adulții care se întorc la studii. Părinții o pot lua și pentru a înțelege cum funcționează elevul lor."
+    },
+    {
+      "q": "Cât de precis este un test gratuit despre obiceiurile de studiu?",
+      "a": "Este un instrument de reflecție, nu o predicție a notelor. Arată pe ce obiceiuri te bazezi cel mai mult. Utilizați rezultatul pentru a alege o mică modificare pe care să o încercați săptămâna aceasta, apoi observați dacă vă ajută."
+    },
+    {
+      "q": "Ce este gratuit și ce este plătit?",
+      "a": "Gratuit: stilul tău principal de studiu și cele patru bare de scor pentru obiceiuri. Plătit (6,90 USD, o singură dată): ghidul complet cu cel mai puternic obicei al tău, obiceiul care te costă cel mai mult, remedieri pentru stilul tău și un plan de o săptămână."
+    },
+    {
+      "q": "Am nevoie de un cont sau de e-mail?",
+      "a": "Nu este nevoie de cont. Răspunsurile tale sunt legate de un link de raport privat, iar plata este gestionată de Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Planificatorul"
+    },
+    {
+      "key": "sprint",
+      "name": "Sprinterul de ultimă oră"
+    },
+    {
+      "key": "dive",
+      "name": "Scufundatorul adânc"
+    },
+    {
+      "key": "recall",
+      "name": "Rechematorul activ"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Scriu ce trebuie să studiez înainte de a începe."
+    },
+    {
+      "id": "p2",
+      "text": "Împărțim subiecte mai mari în sarcini mai mici cu date."
+    },
+    {
+      "id": "p3",
+      "text": "De obicei știu ce să fac în continuare într-o sesiune de studiu."
+    },
+    {
+      "id": "p4",
+      "text": "Țin un program simplu sau o listă de lucruri de făcut pentru temele școlare."
+    },
+    {
+      "id": "p5",
+      "text": "Încep sarcinile suficient de devreme pentru a evita o graba de ultim moment."
+    },
+    {
+      "id": "p6",
+      "text": "Îmi verific planul și îl ajustez atunci când ceva durează mai mult decât era de așteptat."
+    },
+    {
+      "id": "s1",
+      "text": "Fac tot posibilul când un termen limită se apropie."
+    },
+    {
+      "id": "s2",
+      "text": "Adesea încep misiunile cu o zi sau două înainte de scadență."
+    },
+    {
+      "id": "s3",
+      "text": "Un pic de presiune a timpului mă ajută să mă concentrez."
+    },
+    {
+      "id": "s4",
+      "text": "Amân sarcinile plictisitoare până devin urgente."
+    },
+    {
+      "id": "s5",
+      "text": "Pot scrie sau revizui multe într-o rafală scurtă."
+    },
+    {
+      "id": "s6",
+      "text": "Fără un termen limită, îmi este greu să încep."
+    },
+    {
+      "id": "d1",
+      "text": "Vreau să înțeleg de ce funcționează ceva înainte de a-l memora."
+    },
+    {
+      "id": "d2",
+      "text": "Citesc material suplimentar atunci când un subiect mă interesează."
+    },
+    {
+      "id": "d3",
+      "text": "Continui să pun întrebări până când întreaga idee are sens."
+    },
+    {
+      "id": "d4",
+      "text": "Prefer o sesiune lungă concentrată mai mult decât cele scurte."
+    },
+    {
+      "id": "d5",
+      "text": "Conectez subiecte noi cu lucruri pe care le știu deja."
+    },
+    {
+      "id": "d6",
+      "text": "Obțin mai mult din înțelegerea unui concept decât din memorarea pașilor."
+    },
+    {
+      "id": "r1",
+      "text": "Mă testez în loc să-mi recitesc doar notele."
+    },
+    {
+      "id": "r2",
+      "text": "Folosesc întrebări de practică sau carduri pentru a verifica ceea ce știu."
+    },
+    {
+      "id": "r3",
+      "text": "Încerc să explic cu voce tare un subiect cu propriile mele cuvinte."
+    },
+    {
+      "id": "r4",
+      "text": "Lucrez prin exemple înainte de a vedea răspunsul."
+    },
+    {
+      "id": "r5",
+      "text": "Mă întorc la întrebările greșite și le încerc din nou."
+    },
+    {
+      "id": "r6",
+      "text": "Amestec diferite subiecte într-o singură sesiune de antrenament pentru a vedea ce se lipește."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Planificatorul",
+      "tagline": "Te simți mai calm atunci când lucrarea este planificată.",
+      "summary": "Îți place să știi ce faci, când și cât timp ar trebui să dureze. Un plan clar vă ajută să începeți fără să ocoliți sarcina timp de o oră.",
+      "strengths": [
+        "Transformă termenele limită vagi în următorii pași concreti",
+        "Ține evidența mai multor subiecte fără a scăpa bile",
+        "Începe suficient de devreme pentru a evita majoritatea panicilor de ultim moment",
+        "Localizează momentul în care un plan scapă înainte de a deveni o criză"
+      ],
+      "growth": [
+        "O zi dezordonată se poate transforma în planificare în loc să studieze",
+        "Planurile rigide se rup ușor atunci când ceva se schimbă",
+        "S-ar putea să petreceți mai mult timp organizând decât învățând",
+        "Planificarea nu înseamnă exersare: verificați ceea ce vă amintiți de fapt"
+      ],
+      "work": "Păstrați planul ușor: o listă scurtă pentru astăzi și una pentru săptămână. Apoi închideți-l și începeți un bloc de 25 de minute. Revizuiește ceea ce ți-ai amintit, nu doar ceea ce ai acoperit.",
+      "tips": [
+        "Planifică mâine în cinci minute în seara asta",
+        "Stabiliți o sarcină obligatorie pentru fiecare sesiune de studiu",
+        "Utilizați un cronometru pentru planificare, astfel încât să nu devină amânare",
+        "Fă primul pas suficient de mic pentru a începe în două minute"
+      ]
+    },
+    "sprint": {
+      "name": "Sprinterul de ultimă oră",
+      "tagline": "Termenele limită te trezesc - restul timpului este partea grea.",
+      "summary": "Sub presiune, puteți face mai multe într-o seară decât fac mulți oameni într-o săptămână. Problema este că săptămânile liniștite trec, iar graba te costă să dormi, să te calm și să rămâi.",
+      "strengths": [
+        "Rapid și concentrat atunci când timpul este scurt",
+        "Bun în a reduce o sarcină la ceea ce contează",
+        "Poate produce mult într-o singură explozie",
+        "Rămâi calm într-o criză - până când nu mai ești"
+      ],
+      "growth": [
+        "Înghesuirea se estompează rapid și te lasă obosit",
+        "Proiectele mari se stoarce în ultimele zile",
+        "S-ar putea să evitați să începeți pentru că totul pare prea mare",
+        "Este greu să-ți deosebești cea mai bună lucrare de munca ta grăbită"
+      ],
+      "work": "Folosește-ți creierul de sprint pentru o scurtă primă schiță, apoi revino mai târziu pentru a-l îmbunătăți. Adăugați un mic termen artificial cu o seară înainte de cel real.",
+      "tips": [
+        "Dă-i unui proiect o dată scadentă cu două zile mai devreme",
+        "Setați un cronometru de pornire de 15 minute - scopul este să înceapă, nu să se termine",
+        "Împărțiți sarcina în trei etape mici",
+        "După un sprint, petrece 10 minute scriind ceea ce ai învățat din memorie"
+      ]
+    },
+    "dive": {
+      "name": "Scufundatorul adânc",
+      "tagline": "Ai nevoie de motivul înainte ca faptele să rămână.",
+      "summary": "Odată ce un subiect te captivează, citești în jurul lui, pui întrebări și continuă până când face clic. Acea curiozitate este un real avantaj, atâta timp cât poți să iei aer înainte de test.",
+      "strengths": [
+        "Înțelege ideile în loc să se bazeze pe memorare",
+        "Pune întrebări bune",
+        "Își amintește lucruri care se conectează la imaginea de ansamblu",
+        "Poate explica un subiect în cuvinte simple"
+      ],
+      "growth": [
+        "Este posibil să vă scufundați într-un singur subiect și să rămâneți fără timp pentru restul",
+        "Perfecționismul te poate bloca înainte de test",
+        "Cercetarea pare productivă chiar și atunci când nu se amintește nimic",
+        "Greu de oprit când ceva este interesant - și greu de început când nu este"
+      ],
+      "work": "Dați fiecărei scufundări adânci un cronometru și o linie de oprire: când sună cronometrul, scrieți un scurt rezumat din memorie, apoi treceți la subiectul următor.",
+      "tips": [
+        "Setați o limită de 30 de minute pentru fiecare subiect înainte de a schimba",
+        "Încheiați fiecare scufundare profundă cu cinci întrebări rapide de reamintire",
+        "Păstrați o pagină de parcare pentru tangente",
+        "Citiți mai întâi ghidul de examen, apoi aruncați-vă în ceea ce este neclar"
+      ]
+    },
+    "recall": {
+      "name": "Rechematorul activ",
+      "tagline": "Înveți testându-te pe tine însuți, nu citind din nou.",
+      "summary": "Preferi să exersezi întrebări, exemple și să explici lucrurile cu propriile tale cuvinte. Acesta este unul dintre cele mai eficiente moduri de a studia, atâta timp cât verificați că înțelegeți mai întâi elementele de bază.",
+      "strengths": [
+        "Verifică ceea ce știi în loc să presupunem",
+        "Învață rapid din greșeli",
+        "Este bun la identificarea lacunelor înainte de examen",
+        "Activ în practică și discuții"
+      ],
+      "growth": [
+        "Practicarea înainte de înțelegere vă poate învăța metoda greșită",
+        "Este posibil să săriți peste materialele de bază și să pierdeți un gol",
+        "Se poate simți mai lent decât cititul - acesta este ideea",
+        "Mai aveți nevoie de o privire de ansamblu rapidă înainte de a începe testarea"
+      ],
+      "work": "Scoateți o dată subiectul pentru imaginea de ansamblu, apoi treceți la întrebări. Păstrați o listă scurtă cu ceea ce ați greșit și reîncercați primele a doua zi.",
+      "tips": [
+        "Închideți cartea și scrieți ceea ce vă amintiți din memorie",
+        "Faceți o întrebare din trecut înainte de a citi capitolul",
+        "Explicați un subiect unui prieten sau unui scaun gol",
+        "Revizuiți întrebările ratate după o zi, apoi după o săptămână"
+      ]
+    }
+  }
+}

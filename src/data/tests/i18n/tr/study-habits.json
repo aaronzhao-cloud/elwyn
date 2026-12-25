@@ -1,0 +1,276 @@
+{
+  "slug": "study-habits",
+  "order": 12,
+  "engine": "top",
+  "priceUsd": 6.9,
+  "minutes": 4,
+  "perDim": {
+    "plan": 6,
+    "sprint": 6,
+    "dive": 6,
+    "recall": 6
+  },
+  "count": 1,
+  "showBars": true,
+  "title": "Çalışma Alışkanlıkları Testi",
+  "navTitle": "Çalışma Alışkanlıkları",
+  "tagline": "Gerçekte nasıl çalıştığınızı ve ilk önce düzeltmeniz gereken alışkanlığı görün",
+  "metaDescription": "Öğrenciler için ücretsiz 24 soruluk çalışma alışkanlıkları sınavı. Çalışma tarzınızı bulun (Planner, Sprinter, Deep Diver veya Active Recaller) ve ardından 6,90 $ karşılığında düzeltme planınızın kilidini açın.",
+  "resultLabel": "Çalışma tarzınız",
+  "resultMeta": "Dört çalışma tarzından biri",
+  "barsTitle": "Dört çalışma alışkanlığınız",
+  "disclaimer": "Bu rapor, zeka veya yeteneğin değerlendirilmesi değil, çalışma alışkanlıkları hakkında bir öz değerlendirme kılavuzudur. Akademik veya psikolojik bir tavsiye değildir; bunu bir başlangıç ​​noktası olarak kullanın ve kursunuza göre ayarlayın.",
+  "locked": [
+    "Ana çalışma stiliniz ve en iyi nasıl öğreneceğiniz hakkında söyledikleri",
+    "Size en çok yardımcı olan ve sessizce size mal olan alışkanlık",
+    "Bir sonraki çalışma haftanız için gerçekçi bir düzeltme planı",
+    "Tüm rutininizi yeniden oluşturmadan eksik alışkanlıkları nasıl birleştirebilirsiniz?",
+    "Saklayabileceğiniz temiz bir PDF"
+  ],
+  "intro": [
+    "Çoğu öğrencinin ders çalışma sorunu yoktur; onların alışkanlık sorunu vardır. Bu 24 soruluk çalışma alışkanlıkları testi, yetenekten daha önemli olan dört alışkanlığı ele alıyor: ileriyi planlamak, son teslim tarihlerine göre çalışmak, anlayana kadar derinlere inmek ve yeniden okumak yerine kendinizi test etmek.",
+    "Lise ve üniversite öğrencileri (ve bir öğrenciye yardım eden ebeveynler) için yazılmıştır. Ana çalışma tarzınızı ücretsiz görün; İlk önce düzeltme alışkanlığı ve bir sonraki çalışma haftanız için basit bir planla birlikte kılavuzun tamamını 6,90 $ karşılığında açın."
+  ],
+  "highlights": [
+    "Planlayıcı — işi planlar, erken başlar ve haftayı göz önünde bulundurur",
+    "Son Dakika Sprinter'ı — baskı altında odaklanır, son tarih olmadan yavaş başlar",
+    "Deep Diver'ın ezberlemeden önce nedenini anlaması gerekiyor",
+    "Aktif Hatırlayıcı — test ederek, uygulayarak ve açıklayarak öğrenir"
+  ],
+  "faq": [
+    {
+      "q": "Bu öğrenme stili testiyle aynı mı?",
+      "a": "Hayır. Öğrenme stili testi, bilgiyi nasıl almayı tercih ettiğinizi sorar (görsel, dinleme, okuma, uygulamalı). Bu test, çalışırken aslında ne yaptığınızı (planlama, başlama, anlama ve pratik yapma) ele alır; bunları değiştirmek daha kolaydır."
+    },
+    {
+      "q": "Lise ve üniversite öğrencilerine yönelik mi?",
+      "a": "İkisi birden. Sorular lise ve üniversite öğrencileri ile okula geri dönen yetişkinler için sade bir dille yazılmıştır. Ebeveynler ayrıca öğrencilerinin nasıl çalıştığını anlamak için de alabilirler."
+    },
+    {
+      "q": "Ücretsiz çalışma alışkanlıkları testi ne kadar doğrudur?",
+      "a": "Bu bir yansıtma aracıdır, notların tahmini değil. En çok hangi alışkanlıklara güvendiğinizi gösterir. Bu hafta denemek üzere küçük bir değişiklik seçmek için sonucu kullanın ve ardından bunun yardımcı olup olmadığına bakın."
+    },
+    {
+      "q": "Ücretsiz olan ve ücretli olan nedir?",
+      "a": "Ücretsiz: ana çalışma stiliniz ve dört alışkanlık puanı çubuğu. Ücretli (bir defalık 6,90 ABD doları): En güçlü alışkanlığınızı, size en çok maliyeti olan alışkanlığınızı, tarzınıza yönelik düzeltmeleri ve bir haftalık planı içeren tam kılavuz."
+    },
+    {
+      "q": "Bir hesaba veya e-postaya ihtiyacım var mı?",
+      "a": "Hesaba gerek yok. Cevaplarınız özel bir rapor bağlantısına bağlanır ve ödeme Creem tarafından gerçekleştirilir."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "plan",
+      "name": "Planlayıcı"
+    },
+    {
+      "key": "sprint",
+      "name": "Son Dakika Sprinter'ı"
+    },
+    {
+      "key": "dive",
+      "name": "Derin Dalgıç"
+    },
+    {
+      "key": "recall",
+      "name": "Aktif Hatırlatıcı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "text": "Başlamadan önce çalışmam gerekenleri yazıyorum."
+    },
+    {
+      "id": "p2",
+      "text": "Daha büyük konuları tarihlerle birlikte daha küçük görevlere bölüyorum."
+    },
+    {
+      "id": "p3",
+      "text": "Genellikle bir çalışma toplantısında bundan sonra ne yapacağımı bilirim."
+    },
+    {
+      "id": "p4",
+      "text": "Okul ödevleri için basit bir program veya yapılacaklar listesi tutuyorum."
+    },
+    {
+      "id": "p5",
+      "text": "Son dakika telaşından kaçınmak için ödevlere yeterince erken başlıyorum."
+    },
+    {
+      "id": "p6",
+      "text": "Planımı kontrol ediyorum ve bir şey beklenenden uzun sürdüğünde onu ayarlıyorum."
+    },
+    {
+      "id": "s1",
+      "text": "Teslim tarihi yaklaştığında elimden gelenin en iyisini yaparım."
+    },
+    {
+      "id": "s2",
+      "text": "Çoğu zaman ödevlere teslim tarihinden bir veya iki gün önce başlarım."
+    },
+    {
+      "id": "s3",
+      "text": "Biraz zaman baskısı odaklanmama yardımcı oluyor."
+    },
+    {
+      "id": "s4",
+      "text": "Sıkıcı işleri acil hale gelinceye kadar ertelerim."
+    },
+    {
+      "id": "s5",
+      "text": "Kısa bir sürede pek çok şey yazabilir veya düzeltebilirim."
+    },
+    {
+      "id": "s6",
+      "text": "Son teslim tarihi olmadan başlamayı zor buluyorum."
+    },
+    {
+      "id": "d1",
+      "text": "Bir şeyi ezberlemeden önce neden işe yaradığını anlamak istiyorum."
+    },
+    {
+      "id": "d2",
+      "text": "Bir konu ilgimi çektiğinde ekstra materyal okurum."
+    },
+    {
+      "id": "d3",
+      "text": "Tüm fikir mantıklı olana kadar sorular sormaya devam ediyorum."
+    },
+    {
+      "id": "d4",
+      "text": "Uzun odaklanmış bir seansı birkaç kısa seansa tercih ederim."
+    },
+    {
+      "id": "d5",
+      "text": "Yeni konuları zaten bildiğim şeylerle ilişkilendiririm."
+    },
+    {
+      "id": "d6",
+      "text": "Bir kavramı anlamak, adımları ezberlemekten daha fazla keyif alıyorum."
+    },
+    {
+      "id": "r1",
+      "text": "Notlarımı tekrar okumak yerine kendimi test ediyorum."
+    },
+    {
+      "id": "r2",
+      "text": "Bildiklerimi kontrol etmek için pratik sorular veya bilgi kartları kullanırım."
+    },
+    {
+      "id": "r3",
+      "text": "Bir konuyu kendi cümlelerimle yüksek sesle anlatmaya çalışırım."
+    },
+    {
+      "id": "r4",
+      "text": "Cevaba bakmadan önce örnekler üzerinde çalışıyorum."
+    },
+    {
+      "id": "r5",
+      "text": "Yanlış yaptığım sorulara dönüp tekrar deneyeceğim."
+    },
+    {
+      "id": "r6",
+      "text": "Hangisinin kalıcı olduğunu görmek için farklı konuları tek bir pratik oturumunda karıştırıyorum."
+    }
+  ],
+  "profiles": {
+    "plan": {
+      "name": "Planlayıcı",
+      "tagline": "İşin haritası çıkarıldığında kendinizi daha sakin hissedersiniz.",
+      "summary": "Ne yaptığınızı, ne zaman ve ne kadar sürmesi gerektiğini bilmek istersiniz. Net bir plan, görevi bir saat boyunca daire içine almadan başlamanıza yardımcı olur.",
+      "strengths": [
+        "Belirsiz son teslim tarihlerini somut sonraki adımlara dönüştürür",
+        "Topları düşürmeden birçok konuyu takip eder",
+        "Çoğu son dakika paniğini önlemek için yeterince erken başlar",
+        "Bir planın krize dönüşmeden önce bozulduğu noktalar"
+      ],
+      "growth": [
+        "Dağınık bir gün ders çalışmak yerine planlamaya dönüşebilir",
+        "Bir şeyler değiştiğinde katı planlar kolayca bozulur",
+        "Öğrenmekten çok organize etmeye zaman harcayabilirsiniz",
+        "Planlama pratik yapmak değildir: gerçekte neyi hatırladığınızı kontrol edin"
+      ],
+      "work": "Planı hafif tutun: bugün için bir kısa liste ve hafta için bir kısa liste. Daha sonra kapatın ve 25 dakikalık bir blok başlatın. Yalnızca ele aldıklarınızı değil, hatırladıklarınızı da gözden geçirin.",
+      "tips": [
+        "Yarını bu gece beş dakika içinde planlayın",
+        "Her çalışma oturumu için tamamlanması gereken bir görev belirleyin",
+        "Planlama için bir zamanlayıcı kullanın, böylece ertelemeye dönüşmez",
+        "İlk adımı iki dakika içinde başlayabilecek kadar küçük yapın"
+      ]
+    },
+    "sprint": {
+      "name": "Son Dakika Sprinter'ı",
+      "tagline": "Teslim tarihleri sizi uyandırır; zamanın geri kalanı işin zor kısmıdır.",
+      "summary": "Baskı altında birçok insanın bir haftada yaptığından daha fazlasını bir akşamda yapabilirsiniz. İşin püf noktası, sessiz haftaların uçup gitmesi ve bu telaşın uykuya, sakinliğe ve enerjinizi sürdürmenize mal olması.",
+      "strengths": [
+        "Zaman kısa olduğunda hızlı ve odaklanmış",
+        "Bir görevi önemli olana indirgemekte iyi",
+        "Tek seferde çok şey üretebilir",
+        "Bir kriz anında sakin kalır; ta ki siz sakinleşinceye kadar"
+      ],
+      "growth": [
+        "Sıkışma hızla kaybolur ve sizi yorgun bırakır",
+        "Büyük projeler son günlere sıkıştı",
+        "Başlamaktan kaçınabilirsiniz çünkü her şey çok büyük geliyor",
+        "En iyi çalışmanızı aceleyle yaptığınız çalışmadan ayırmak zor"
+      ],
+      "work": "Kısa bir ilk taslak için sprint beyninizi kullanın, ardından geliştirmek için daha sonra tekrar gelin. Gerçek olandan önceki gece küçük bir yapay son tarih ekleyin.",
+      "tips": [
+        "Taslağa son tarihi iki gün erken verin",
+        "15 dakikalık bir başlangıç zamanlayıcısı ayarlayın; amaç başlamaktır, bitirmek değil",
+        "Ödevi üç küçük aşamaya bölün",
+        "Bir sprintten sonra 10 dakikanızı hafızanızdan öğrendiklerinizi yazmaya ayırın"
+      ]
+    },
+    "dive": {
+      "name": "Derin Dalgıç",
+      "tagline": "Gerçekler ortaya çıkmadan önce nedenine ihtiyacınız var.",
+      "summary": "Bir konu ilginizi çektiğinde, konuyu okur, sorular sorar ve tıklanana kadar devam edersiniz. Sınavdan önce hava almak için çıkabildiğiniz sürece bu merak gerçek bir avantajdır.",
+      "strengths": [
+        "Ezberlemeye güvenmek yerine fikirleri anlar",
+        "İyi sorular sorar",
+        "Büyük resme bağlanan şeyleri hatırlar",
+        "Bir konuyu sade kelimelerle açıklayabilir"
+      ],
+      "growth": [
+        "Bir konuya dalıp geri kalanı için zamanınız kalmayabilir",
+        "Mükemmeliyetçilik sınavdan önce sizi oyalayabilir",
+        "Hiçbir şey hatırlanmadığında bile araştırma verimli hissettiriyor",
+        "Bir şey ilginç olduğunda durmak zordur, ilginç olmadığında ise başlamak zordur"
+      ],
+      "work": "Her derin dalışa bir zamanlayıcı ve bir durma çizgisi verin: Zamanlayıcı çaldığında hafızanızdan kısa bir özet yazın ve bir sonraki konuya geçin.",
+      "tips": [
+        "Geçiş yapmadan önce konu başına 30 dakikalık bir sınır belirleyin",
+        "Her derin dalışı beş hızlı hatırlama sorusuyla sonlandırın",
+        "Teğetler için bir park yeri sayfası tutun",
+        "Önce sınav kılavuzuna göz atın, ardından belirsiz olanlara dalın"
+      ]
+    },
+    "recall": {
+      "name": "Aktif Hatırlatıcı",
+      "tagline": "Tekrar okuyarak değil, kendinizi sınayarak öğrenirsiniz.",
+      "summary": "Pratik soruları, örnekleri ve kendi kelimelerinizle açıklamayı tercih ediyorsunuz. Öncelikle temelleri anlayıp anlamadığınızı kontrol ettiğiniz sürece bu, çalışmanın en etkili yollarından biridir.",
+      "strengths": [
+        "Varsaymak yerine bildiklerinizi kontrol eder",
+        "Hatalardan hızla ders alır",
+        "Sınavdan önce boşlukları tespit etme konusunda iyi",
+        "Uygulamada ve tartışmalarda aktif"
+      ],
+      "growth": [
+        "Anlamadan önce pratik yapmak size yanlış yöntemi öğretebilir",
+        "Temel materyali atlayabilir ve bir boşluğu kaçırabilirsiniz",
+        "Okumaktan daha yavaş gelebilir; asıl mesele bu",
+        "Teste başlamadan önce hâlâ hızlı bir genel bakışa ihtiyacınız var"
+      ],
+      "work": "Büyük resmi görmek için konuyu bir kez gözden geçirin, ardından sorulara geçin. Neleri yanlış yaptığınızın kısa bir listesini tutun ve ertesi gün ilk olarak bunları yeniden deneyin.",
+      "tips": [
+        "Kitabı kapatın ve hafızanızdan hatırladıklarınızı yazın",
+        "Bölümü okumadan önce geçmiş bir soruyu yapın",
+        "Bir konuyu bir arkadaşınıza veya boş bir sandalyeye açıklayın",
+        "Cevapsız soruları bir gün sonra ve bir hafta sonra tekrar ziyaret edin"
+      ]
+    }
+  }
+}

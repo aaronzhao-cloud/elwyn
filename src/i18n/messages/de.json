@@ -163,7 +163,9 @@
     "tryFreeText": "{n} Fragen, etwa {min} Minuten. Sehen Sie sich Ihr Ergebnis an, bevor Sie sich für den vollständigen Bericht entscheiden.",
     "otherTests": "Weitere Tests:",
     "seeAll": "Alle Tests ansehen",
-    "barsFreeItem": "Ihre Punktebalken für jeden Bereich"
+    "barsFreeItem": "Ihre Punktebalken für jeden Bereich",
+    "sampleHeading": "Wie ein Ergebnis aussieht",
+    "sampleNote": "Beispiel aus einem Ergebnis – Ihr eigenes Ergebnis und Ihr vollständiger Bericht werden aus Ihren Antworten erstellt."
   },
   "quiz": {
     "questionOf": "Frage {n} von {total}",
@@ -237,7 +239,9 @@
     "topRolesTitle": "Deine Top 3 Spiele",
     "sampleTitle": "Ein Einblick in Ihren vollständigen Bericht",
     "sampleMore": "Der Rest dieses Abschnitts – Ihre Stärken, zu schließende Lücken und der 90-Tage-Plan – finden Sie im vollständigen Bericht.",
-    "sampleReportLink": "Sehen Sie sich einen vollständigen Beispielbericht an →"
+    "sampleReportLink": "Sehen Sie sich einen vollständigen Beispielbericht an →",
+    "copyPrompt": "Eingabeaufforderung kopieren",
+    "copied": "Kopiert"
   },
   "server": {
     "blockStrengths": "Ihre Stärken",

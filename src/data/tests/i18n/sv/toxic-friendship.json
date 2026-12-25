@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Toxic Friendship Quiz",
+  "navTitle": "Giftig vänskap",
+  "tagline": "Se de röda flaggorna – och se vad denna vänskap kostar dig",
+  "metaDescription": "Gratis 20-frågor giftig vänskapsquiz. Kontrollera röda flaggor för respekt, ge-och-ta, tillit och energi och lås sedan upp din nästa steg-guide för 5,90 USD.",
+  "resultLabel": "Din vänskap röd-flagga nivå",
+  "resultMeta": "Baserat på respekt, balans, tillit och hur du känner dig efteråt",
+  "barsTitle": "Dina fyra rödflaggade poäng",
+  "disclaimer": "Denna rapport är en självreflektionsguide om vänskapsmönster, inte en diagnos av en annan person eller terapi. Om en vänskap känns osäker eller kränkande eller om du känner dig rädd, prata med någon du litar på eller en kvalificerad professionell.",
+  "locked": [
+    "Vad din röda flagga-nivå betyder - och vad den inte betyder",
+    "Vilket område kostar dig mest: respekt, balans, tillit eller energi",
+    "Hur man testar om ett mönster verkligen händer",
+    "Skript för att sätta en gräns eller ta ett steg tillbaka",
+    "När du ska prata med någon du litar på eller en professionell",
+    "En ren PDF som du kan behålla"
+  ],
+  "intro": [
+    "Inte varje hård vänskap är giftig - och inte varje vänskap som känns bra är hälsosam. Det här frågesporten med 20 frågor tittar på fyra platser där röda flaggor vanligtvis dyker upp: respekt, ge-och-ta, tillit och hur du känner dig efter att ha tillbringat tid tillsammans.",
+    "Tänk på en nära vänskap som du har tänkt på, svara ärligt och se din röda flagga-nivå fri. Lås upp hela guiden för $5,90 för att se vilket mönster som kostar dig mest och vad du ska säga eller göra härnäst."
+  ],
+  "highlights": [
+    "Respekt — gränser, retas och hur du blir bemött när du säger nej",
+    "Ge-och-ta — som sträcker ut handen, lyssnar och anstränger sig",
+    "Förtroende — ärlighet, behålla förtroende och visa upp när det gäller",
+    "Energi — hur du känner dig före, under och efter tiden med denna vän"
+  ],
+  "faq": [
+    {
+      "q": "Betyder ett högt betyg att min vän är giftig?",
+      "a": "Nej – det betyder att flera rödflaggade mönster dök upp i dina svar. En dålig vecka eller en svår lapp kan se ut så här också. Använd resultatet för att lägga märke till mönster, inte för att märka en person."
+    },
+    {
+      "q": "Är detta ett test för en vän eller för en vängrupp?",
+      "a": "Det skrivs om en nära vänskap i taget. Om de röda flaggorna kommer från en hel grupp, ta det en gång om gruppen i allmänhet och en gång om den person som dränerar dig mest."
+    },
+    {
+      "q": "Vad händer om vänskapen faktiskt är kränkande?",
+      "a": "Det här frågesporten kan inte säga dig det. Om du känner dig rädd, kontrollerad eller osäker, eller om någon hotar dig, prata med någon du litar på eller en lokal supporttjänst. I en nödsituation, kontakta lokala räddningstjänster."
+    },
+    {
+      "q": "Vad är gratis och vad betalas?",
+      "a": "Gratis: din rödflaggade nivå och de fyra områdespoängen. Betalt ($5,90, en gång): en närmare titt på området som kostar dig mest, en verklighetschecklista och skript för en gräns eller ett steg tillbaka."
+    },
+    {
+      "q": "Behöver jag ett konto eller e-post?",
+      "a": "Inget konto behövs. Dina svar är kopplade till en privat rapportlänk och betalningen hanteras av Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respekt & gränser"
+    },
+    {
+      "key": "balance",
+      "name": "Ge-och-ta"
+    },
+    {
+      "key": "trust",
+      "name": "Förtroende & ärlighet"
+    },
+    {
+      "key": "energy",
+      "name": "Hur du känner dig efteråt"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Jag känner att jag måste se vad jag säger runt den här vännen."
+    },
+    {
+      "id": "rs2",
+      "text": "Den här vännen skämtar på min bekostnad, även när jag ber dem sluta."
+    },
+    {
+      "id": "rs3",
+      "text": "Mina gränser ignoreras eller pratas om."
+    },
+    {
+      "id": "rs4",
+      "text": "Jag känner mig bedömd för val som gör mig lycklig."
+    },
+    {
+      "id": "rs5",
+      "text": "Den här vännen blir irriterad när jag säger nej eller inte kan träffas."
+    },
+    {
+      "id": "ba1",
+      "text": "Jag är oftast den som når ut först eller gör planer."
+    },
+    {
+      "id": "ba2",
+      "text": "Jag lyssnar mest när vi pratar."
+    },
+    {
+      "id": "ba3",
+      "text": "När jag behöver stöd är den här vännen svår att nå."
+    },
+    {
+      "id": "ba4",
+      "text": "Vänskapen känns som att den måste passa deras schema och humör."
+    },
+    {
+      "id": "ba5",
+      "text": "Jag anstränger mig mer än jag får tillbaka."
+    },
+    {
+      "id": "tr1",
+      "text": "Jag håller några nyheter borta från den här vännen eftersom jag inte litar på hur de kommer att reagera."
+    },
+    {
+      "id": "tr2",
+      "text": "Saker jag berättar för den här vännen privat har kommit tillbaka till mig genom andra."
+    },
+    {
+      "id": "tr3",
+      "text": "Den här vännen avbryter planer i sista minuten utan mycket ursäkt."
+    },
+    {
+      "id": "tr4",
+      "text": "Jag har fångat den här vännen när han överdriver eller ljuger för mig."
+    },
+    {
+      "id": "tr5",
+      "text": "Jag känner mig osäker på om den här vännen är på min sida när jag inte är i närheten."
+    },
+    {
+      "id": "en1",
+      "text": "Efter att ha tillbringat tid med den här vännen känner jag mig trött eller orolig."
+    },
+    {
+      "id": "en2",
+      "text": "Jag spelar ofta upp våra konversationer och undrar om jag sa något fel."
+    },
+    {
+      "id": "en3",
+      "text": "Jag är nästan rädd för att träffas, även när jag brukade njuta av det."
+    },
+    {
+      "id": "en4",
+      "text": "Att vara vän med dem gör mig orolig eller på kant."
+    },
+    {
+      "id": "en5",
+      "text": "Jag känner mig mer som mig själv när jag har haft en paus från dem."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Fast mark",
+      "tagline": "Få röda flaggor här - den här vänskapen känns mest säker.",
+      "summary": "Du känner dig respekterad, hörd och tillfreds för det mesta. Varje vänskap har tuffa dagar, men grunderna – tillit, ge-och-ta och känna sig som dig själv – är på plats.",
+      "strengths": [
+        "Du kan vara ärlig utan att sörja för en dålig reaktion",
+        "Ansträngning och omsorg går åt båda hållen",
+        "Du mår bättre, inte sämre, efter att ha sett dem"
+      ],
+      "growth": [
+        "En låg poäng nu betyder inte att vänskapen går på autopilot",
+        "Små irritationer är lättare att ta upp tidigt än sent",
+        "Om några svar stack ut, håll ett öga på det området"
+      ],
+      "work": "Fortsätt göra det som fungerar: säg det lilla innan det blir en stor sak, fortsätt att checka in och ge dem fördelen av tvivel när en vecka går åt sidan.",
+      "tips": [
+        "Berätta för dem en sak du värdesätter om vänskapen den här veckan",
+        "Lyft upp ett litet irritationsmoment tidigt istället för att låta det byggas upp",
+        "Kontrollera det område där din poäng var högst",
+        "Gör plats för vänskap utanför denna också"
+      ]
+    },
+    "mixed": {
+      "name": "Blandade signaler",
+      "tagline": "Det finns bra delar - och några mönster värda att titta på.",
+      "summary": "Denna vänskap har verklig värme i sig, men vissa svar pekar på mönster som kan slita ner dig om de fortsätter att upprepas. Att namnge mönstret tidigt är lättare än att vänta på en brytpunkt.",
+      "strengths": [
+        "Du kan fortfarande se det goda i vänskapen",
+        "Du är ärlig nog mot dig själv för att lägga märke till ett mönster",
+        "Det finns utrymme att nollställa villkoren innan det blir tungt"
+      ],
+      "growth": [
+        "Att låta små saker glida kan förvandla dem till förbittring",
+        "Du kan skylla dig själv när den andra personen är den som passerar en gräns",
+        "Ensidiga vanor kan bli standard om ingen nämner dem"
+      ],
+      "work": "Välj området med din högsta poäng och nämn en liten sak direkt: vad som hände, hur det fick dig att känna och vad du skulle vilja istället. Lägg märke till hur de svarar.",
+      "tips": [
+        "Skriv ner två senaste ögonblick som störde dig - bara fakta",
+        "Be om en konkret förändring, inte en lista över gamla klagomål",
+        "Se om mönstret ändras efter att du har sagt det",
+        "Håll ett uttag utanför denna vänskap"
+      ]
+    },
+    "redflags": {
+      "name": "Många röda flaggor",
+      "tagline": "Flera mönster skadar dig - denna vänskap kostar mer än den ger.",
+      "summary": "Dina svar visar rödflaggade mönster i mer än ett område. Du kanske redan håller på att redigera själv, gör det mesta av arbetet eller rustar för en reaktion. Det är mycket att bära på något som är tänkt att vara en säker plats.",
+      "strengths": [
+        "Du märker mönstret istället för att skylla dig själv för det",
+        "Du kan fortfarande bry dig om någon och behöver mer distans",
+        "Du vet hur respekt ser ut - du får helt enkelt inte nog av det här"
+      ],
+      "growth": [
+        "Att vara tyst för att hålla lugnet brukar göra det värre",
+        "Du kanske kommer med ursäkter för beteende som du inte skulle acceptera för en vän",
+        "Att försöka hårdare fixar sällan ett mönster som bara du försöker fixa"
+      ],
+      "work": "Välj en gräns att hålla i en månad — ett ämne du inte kommer att diskutera, en tid du inte kommer att vara tillgänglig eller en typ av skämt du inte kommer att stanna för. Berätta för dem en gång, lugnt, och följ sedan igenom.",
+      "tips": [
+        "Skriv ner gränsen i en mening innan du säger det",
+        "Säg det en gång, låt sedan dina handlingar bära det",
+        "Prata med en betrodd person utanför vänskapen",
+        "Planera tid med människor som gör att du känner dig lättare"
+      ]
+    },
+    "draining": {
+      "name": "Dränerande mönster",
+      "tagline": "Den här vänskapen tar en allvarlig vägtull - du behöver inte fortsätta absorbera den.",
+      "summary": "Dina svar visar ett stort antal röda flaggor. Du kan känna dig orolig innan mötet, utmattad efter och osäker på var du står. En vänskap bör inte lämna dig så här.",
+      "strengths": [
+        "Du litar på din egen erfarenhet",
+        "Du letar efter en väg framåt istället för att bara uthärda",
+        "Du förtjänar stöd, och du behöver inte reda ut det här ensam"
+      ],
+      "growth": [
+        "Att ignorera det kan bli isolering från andra människor",
+        "Konfrontation är inte alltid säker – avstånd kan vara säkrare",
+        "Du kan behöva stöd utöver ett frågesport för att reda ut detta"
+      ],
+      "work": "Ta ett steg tillbaka i två veckor: förkorta svaren, säg nej till valfria planer och lägg märke till hur du känner dig. Berätta för en pålitlig vän eller fråga en rådgivare vad du märker. Om du någon gång känner dig otrygg, kontakta lokal support eller räddningstjänst.",
+      "tips": [
+        "Prova en kort paus innan du bestämmer dig för något permanent",
+        "Håll konversationerna med dem låga och korta",
+        "Berätta för någon du litar på vad som händer",
+        "Skriv ner hur du vill att vänskapen ska se ut nästa månad"
+      ]
+    }
+  }
+}

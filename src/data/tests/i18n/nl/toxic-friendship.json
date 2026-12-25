@@ -1,0 +1,271 @@
+{
+  "slug": "toxic-friendship",
+  "order": 13,
+  "engine": "bands",
+  "priceUsd": 5.9,
+  "minutes": 4,
+  "perDim": {
+    "respect": 5,
+    "balance": 5,
+    "trust": 5,
+    "energy": 5
+  },
+  "count": 1,
+  "bands": [
+    {
+      "max": 25,
+      "key": "solid"
+    },
+    {
+      "max": 45,
+      "key": "mixed"
+    },
+    {
+      "max": 65,
+      "key": "redflags"
+    },
+    {
+      "max": 100,
+      "key": "draining"
+    }
+  ],
+  "showBars": true,
+  "title": "Giftige vriendschapsquiz",
+  "navTitle": "Giftige vriendschap",
+  "tagline": "Ontdek de waarschuwingssignalen en kijk wat deze vriendschap je kost",
+  "metaDescription": "Gratis giftige vriendschapsquiz met 20 vragen. Controleer de waarschuwingssignalen voor respect, geven en nemen, vertrouwen en energie en ontgrendel vervolgens uw gids voor de volgende stap voor $ 5,90.",
+  "resultLabel": "Je vriendschaps-rode vlag-niveau",
+  "resultMeta": "Gebaseerd op respect, balans, vertrouwen en hoe jij je daarna voelt",
+  "barsTitle": "Uw vier rode vlagscores",
+  "disclaimer": "Dit rapport is een zelfreflectiegids over vriendschapspatronen, geen diagnose van een andere persoon of therapie. Als een vriendschap onveilig of beledigend aanvoelt of als u bang bent, praat dan met iemand die u vertrouwt of met een gekwalificeerde professional.",
+  "locked": [
+    "Wat uw rode vlag-niveau betekent – en wat het niet betekent",
+    "Welk gebied kost je het meeste: respect, evenwicht, vertrouwen of energie",
+    "Hoe je kunt testen of een patroon echt voorkomt",
+    "Scripts om een grens te stellen of een stapje terug te doen",
+    "Wanneer moet u met iemand praten die u vertrouwt of met een professional?",
+    "Een schone PDF die u kunt behouden"
+  ],
+  "intro": [
+    "Niet elke harde vriendschap is giftig – en niet elke vriendschap die goed aanvoelt, is gezond. Deze quiz van 20 vragen kijkt naar vier plaatsen waar rode vlaggen gewoonlijk verschijnen: respect, geven en nemen, vertrouwen en hoe je je voelt nadat je samen tijd hebt doorgebracht.",
+    "Denk aan een hechte vriendschap waar je aan hebt gedacht, antwoord eerlijk en zie dat je rode vlag-niveau vrij is. Ontgrendel de volledige gids voor $ 5,90 om te zien welk patroon u het meeste kost en wat u vervolgens moet zeggen of doen."
+  ],
+  "highlights": [
+    "Respect – grenzen, plagen en hoe je wordt behandeld als je nee zegt",
+    "Geven en nemen – die contact opneemt, luistert en moeite doet",
+    "Vertrouwen – eerlijkheid, vertrouwelijkheid bewaren en opdagen als het er toe doet",
+    "Energie – hoe je je voelt voor, tijdens en na de tijd met deze vriend"
+  ],
+  "faq": [
+    {
+      "q": "Betekent een hoge score dat mijn vriend giftig is?",
+      "a": "Nee – het betekent dat er verschillende rode vlagpatronen in uw antwoorden naar voren kwamen. Een slechte week of een moeilijke periode kan er ook zo uitzien. Gebruik het resultaat om patronen op te merken, niet om een ​​persoon te labelen."
+    },
+    {
+      "q": "Is dit een test voor één vriend of voor een vriendengroep?",
+      "a": "Het is geschreven over één hechte vriendschap tegelijk. Als de alarmsignalen afkomstig zijn van een hele groep, ga dan een keer over de groep in het algemeen en een keer over de persoon die je het meest uitput."
+    },
+    {
+      "q": "Wat als de vriendschap daadwerkelijk beledigend is?",
+      "a": "Deze quiz kan je dat niet vertellen. Als u zich bang, gecontroleerd of onveilig voelt, of als iemand u bedreigt, praat dan met iemand die u vertrouwt of met een plaatselijke hulpdienst. Neem in geval van nood contact op met de plaatselijke hulpdiensten."
+    },
+    {
+      "q": "Wat is gratis en wat is betaald?",
+      "a": "Gratis: uw rode vlag-niveau en de vier gebiedsscores. Betaald ($5,90, eenmalig): een nadere blik op het gebied dat je het meeste kost, een reality-checklist en scripts voor een grens of een stapje terug."
+    },
+    {
+      "q": "Heb ik een account of e-mailadres nodig?",
+      "a": "Geen account nodig. Uw antwoorden zijn gekoppeld aan een privérapportlink en de betaling wordt afgehandeld door Creem."
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "respect",
+      "name": "Respect en grenzen"
+    },
+    {
+      "key": "balance",
+      "name": "Geven en nemen"
+    },
+    {
+      "key": "trust",
+      "name": "Vertrouwen en eerlijkheid"
+    },
+    {
+      "key": "energy",
+      "name": "Hoe je je daarna voelt"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs1",
+      "text": "Ik heb het gevoel dat ik moet letten op wat ik zeg in de buurt van deze vriend."
+    },
+    {
+      "id": "rs2",
+      "text": "Deze vriend maakt grapjes ten koste van mij, zelfs als ik hem vraag ermee op te houden."
+    },
+    {
+      "id": "rs3",
+      "text": "Mijn grenzen worden genegeerd of besproken."
+    },
+    {
+      "id": "rs4",
+      "text": "Ik voel mij beoordeeld op keuzes die mij gelukkig maken."
+    },
+    {
+      "id": "rs5",
+      "text": "Deze vriend raakt geïrriteerd als ik nee zeg of niet kan afspreken."
+    },
+    {
+      "id": "ba1",
+      "text": "Meestal ben ik degene die als eerste contact opneemt of plannen maakt."
+    },
+    {
+      "id": "ba2",
+      "text": "Als we praten, luister ik vooral."
+    },
+    {
+      "id": "ba3",
+      "text": "Als ik steun nodig heb, is deze vriend moeilijk te bereiken."
+    },
+    {
+      "id": "ba4",
+      "text": "Het voelt alsof de vriendschap bij hun schema en stemming moet passen."
+    },
+    {
+      "id": "ba5",
+      "text": "Ik heb meer moeite gedaan dan ik terugkrijg."
+    },
+    {
+      "id": "tr1",
+      "text": "Ik houd wat nieuws weg van deze vriend, omdat ik niet vertrouw op hoe ze zullen reageren."
+    },
+    {
+      "id": "tr2",
+      "text": "Dingen die ik deze vriend privé vertel, zijn via anderen bij mij teruggekomen."
+    },
+    {
+      "id": "tr3",
+      "text": "Deze vriend annuleert plannen op het laatste moment zonder veel verontschuldiging."
+    },
+    {
+      "id": "tr4",
+      "text": "Ik heb deze vriend betrapt op overdrijven of liegen tegen mij."
+    },
+    {
+      "id": "tr5",
+      "text": "Ik voel me onzeker of deze vriend aan mijn kant staat als ik er niet ben."
+    },
+    {
+      "id": "en1",
+      "text": "Nadat ik tijd met deze vriend heb doorgebracht, voel ik me uitgeput of ongemakkelijk."
+    },
+    {
+      "id": "en2",
+      "text": "Ik herhaal vaak onze gesprekken en vraag me af of ik iets verkeerds heb gezegd."
+    },
+    {
+      "id": "en3",
+      "text": "Ik heb er bijna angst voor om elkaar te ontmoeten, ook al genoot ik er vroeger van."
+    },
+    {
+      "id": "en4",
+      "text": "Als ik met hen bevriend ben, word ik angstig of gespannen."
+    },
+    {
+      "id": "en5",
+      "text": "Ik voel me meer mezelf als ik een pauze van hen heb gehad."
+    }
+  ],
+  "profiles": {
+    "solid": {
+      "name": "Stevige grond",
+      "tagline": "Er zijn hier maar weinig waarschuwingssignalen: deze vriendschap voelt meestal veilig.",
+      "summary": "Je voelt je meestal gerespecteerd, gehoord en op je gemak. Elke vriendschap heeft moeilijke dagen, maar de basisprincipes – vertrouwen, geven en nemen en jezelf voelen – zijn aanwezig.",
+      "strengths": [
+        "Je kunt eerlijk zijn zonder je schrap te zetten voor een slechte reactie",
+        "Inspanning en zorg gaan beide kanten op",
+        "Je voelt je beter, niet slechter, nadat je ze hebt gezien"
+      ],
+      "growth": [
+        "Een lage score betekent nu niet dat de vriendschap op de automatische piloot verloopt",
+        "Kleine irritaties zijn gemakkelijker vroeg dan laat te melden",
+        "Als een paar antwoorden opvielen, houd dat gebied dan in de gaten"
+      ],
+      "work": "Blijf doen wat werkt: zeg het kleine ding voordat het iets groots wordt, blijf inchecken en geef ze het voordeel van de twijfel als een week misgaat.",
+      "tips": [
+        "Vertel ze deze week één ding dat je waardeert aan de vriendschap",
+        "Breng een kleine ergernis vroeg naar voren in plaats van deze te laten opbouwen",
+        "Vink het gebied aan waar uw score het hoogst was",
+        "Maak ook buiten deze ruimte ruimte voor vriendschappen"
+      ]
+    },
+    "mixed": {
+      "name": "Gemengde signalen",
+      "tagline": "Er zijn goede onderdelen - en een paar patronen die het bekijken waard zijn.",
+      "summary": "Deze vriendschap straalt echte warmte uit, maar sommige antwoorden wijzen op patronen die je kunnen uitputten als ze zich blijven herhalen. Het patroon vroeg benoemen is gemakkelijker dan wachten op een breekpunt.",
+      "strengths": [
+        "Je ziet nog steeds het goede in de vriendschap",
+        "Je bent eerlijk genoeg tegen jezelf om een patroon op te merken",
+        "Er is ruimte om de voorwaarden opnieuw in te stellen voordat het zwaar wordt"
+      ],
+      "growth": [
+        "Door kleine dingen te laten glijden, kunnen ze in wrok veranderen",
+        "Je kunt jezelf de schuld geven als de ander degene is die een grens overschrijdt",
+        "Eenzijdige gewoonten kunnen de standaard worden als niemand ze een naam geeft"
+      ],
+      "work": "Kies het gebied met je hoogste score en noem één klein dingetje direct: wat er is gebeurd, hoe je je daardoor voelde en wat je in plaats daarvan zou willen. Let op hoe ze reageren.",
+      "tips": [
+        "Schrijf twee recente momenten op die je dwarszaten – alleen feiten",
+        "Vraag om één concrete verandering, niet om een lijst met oude grieven",
+        "Kijk of het patroon verandert nadat je het hebt gezegd",
+        "Houd één uitlaatklep buiten deze vriendschap"
+      ]
+    },
+    "redflags": {
+      "name": "Veel rode vlaggen",
+      "tagline": "Verschillende patronen doen je pijn; deze vriendschap kost meer dan het oplevert.",
+      "summary": "Uw antwoorden laten rode vlagpatronen zien op meer dan één gebied. Mogelijk bent u al zelf aan het bewerken, doet u het meeste werk of zet u zich schrap voor een reactie. Dat is veel om mee te nemen op iets dat bedoeld is als een veilige plek.",
+      "strengths": [
+        "Je merkt het patroon op in plaats van jezelf er de schuld van te geven",
+        "Je kunt nog steeds om iemand geven en meer afstand nodig hebben",
+        "Je weet hoe respect eruit ziet; je krijgt er hier gewoon niet genoeg van"
+      ],
+      "growth": [
+        "Stil blijven om de vrede te bewaren maakt het meestal erger",
+        "Misschien verzin je excuses voor gedrag dat je voor een vriend niet zou accepteren",
+        "Door harder te proberen, wordt zelden een patroon opgelost dat alleen jij probeert op te lossen"
+      ],
+      "work": "Kies een grens die je een maand lang vasthoudt: een onderwerp dat je niet bespreekt, een tijdstip waarop je niet beschikbaar bent, of een soort grap waar je niet voor blijft. Vertel het ze één keer, rustig, en ga dan verder.",
+      "tips": [
+        "Schrijf de grens in één zin op voordat je deze zegt",
+        "Zeg het één keer en laat je daden het dan dragen",
+        "Praat met een vertrouwde persoon buiten de vriendschap",
+        "Plan tijd met mensen die je een lichter gevoel geven"
+      ]
+    },
+    "draining": {
+      "name": "Afvoerpatroon",
+      "tagline": "Deze vriendschap eist een zware tol; je hoeft deze niet steeds in je op te nemen.",
+      "summary": "Uit uw antwoorden blijkt dat er sprake is van een groot aantal alarmsignalen. U kunt zich angstig voelen voordat u elkaar ontmoet, daarna uitgeput raken en niet zeker weten waar u aan toe bent. Een vriendschap mag je niet zo in de steek laten.",
+      "strengths": [
+        "Je vertrouwt op je eigen ervaring",
+        "Je zoekt naar een weg vooruit in plaats van alleen maar te volharden",
+        "Jij verdient ondersteuning en je hoeft dit niet alleen te regelen"
+      ],
+      "growth": [
+        "Het negeren ervan kan leiden tot isolatie van andere mensen",
+        "Confrontatie is niet altijd veilig; afstand kan veiliger zijn",
+        "Mogelijk heb je ondersteuning nodig die verder gaat dan één quiz om dit te ontwarren"
+      ],
+      "work": "Doe twee weken een stapje terug: verkort de antwoorden, zeg nee tegen optionele plannen en merk op hoe u zich voelt. Vertel een vertrouwde vriend of vraag een hulpverlener wat u opmerkt. Als u zich ooit onveilig voelt, neem dan contact op met de plaatselijke hulp- of hulpdiensten.",
+      "tips": [
+        "Probeer een korte pauze voordat u iets definitiefs besluit",
+        "Houd gesprekken met hen laagdrempelig en kort",
+        "Vertel iemand die u vertrouwt wat er gebeurt",
+        "Schrijf op hoe je wilt dat de vriendschap er volgende maand uitziet"
+      ]
+    }
+  }
+}

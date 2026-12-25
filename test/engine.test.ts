@@ -37,8 +37,8 @@ function testOf(slug: string): TestDef {
   return t;
 }
 
-test('registry: eleven tests, unique slugs, sorted by order, every JSON file registered', () => {
-  assert.equal(TESTS.length, 11);
+test('registry: thirteen tests, unique slugs, sorted by order, every JSON file registered', () => {
+  assert.equal(TESTS.length, 13);
   const slugs = TESTS.map((t) => t.slug);
   assert.equal(new Set(slugs).size, slugs.length);
   const orders = TESTS.map((t) => t.order);
@@ -71,6 +71,8 @@ test('generic tests: question banks are valid and sessions are balanced', () => 
     'money-personality': 20,
     'major-fit': 32,
     'friendship-style': 24,
+    'study-habits': 24,
+    'toxic-friendship': 20,
   };
   for (const t of TESTS.filter((x) => x.engine !== 'career')) {
     const dims = (t.dimensions ?? []).map((d) => d.key);
@@ -114,7 +116,9 @@ test('every profile of every generic test is reachable by some score combination
       } else if (t.engine === 'bands') {
         const idx = (t.bands ?? []).findIndex((b) => b.key === key);
         assert.ok(idx >= 0, `${t.slug}: no band for ${key}`);
-        const value = idx === 0 ? 10 : idx === (t.bands ?? []).length - 1 ? 90 : 50;
+        const bands = t.bands ?? [];
+        const lo = idx === 0 ? 0 : bands[idx - 1]!.max;
+        const value = Math.round((lo + bands[idx]!.max) / 2);
         for (const d of Object.keys(dims)) dims[d] = value;
       }
       const scores: GenericScores = { dims, answered: sessionSize(t) };
