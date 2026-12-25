@@ -325,7 +325,10 @@
     "redeemNotFound": "We could not find an active pack or All-Access for that email.",
     "redeemError": "Could not check that email. Please try again.",
     "creditsLeft": "{n} reports left in your pack.",
-    "allAccessActive": "All-Access is active."
+    "allAccessActive": "All-Access is active.",
+    "manageSub": "Manage or cancel subscription",
+    "manageSubLoading": "Opening…",
+    "manageSubError": "Could not open the billing portal. Please try again."
   },
   "server": {
     "blockStrengths": "Τα δυνατά σου σημεία",

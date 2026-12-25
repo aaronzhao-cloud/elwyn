@@ -28,6 +28,7 @@ const SCHEMA = [
     status TEXT NOT NULL DEFAULT 'active',
     current_period_end TEXT,
     creem_subscription_id TEXT,
+    creem_customer_id TEXT,
     created_at TEXT NOT NULL,
     updated_at TEXT NOT NULL,
     PRIMARY KEY (email, kind)
@@ -142,22 +143,24 @@ export async function grantAllAccess(
   email: string,
   plan: 'monthly' | 'yearly',
   subscriptionId: string | null,
-  currentPeriodEnd: string
+  currentPeriodEnd: string,
+  customerId?: string | null
 ): Promise<void> {
   await ensureCommerceTables(env);
   const now = new Date().toISOString();
   await env.DB.prepare(
     `INSERT INTO entitlements
-       (email, kind, credits, plan, status, current_period_end, creem_subscription_id, created_at, updated_at)
-     VALUES (?, 'all_access', 0, ?, 'active', ?, ?, ?, ?)
+       (email, kind, credits, plan, status, current_period_end, creem_subscription_id, creem_customer_id, created_at, updated_at)
+     VALUES (?, 'all_access', 0, ?, 'active', ?, ?, ?, ?, ?)
      ON CONFLICT(email, kind) DO UPDATE SET
        plan = excluded.plan,
        status = 'active',
        current_period_end = excluded.current_period_end,
        creem_subscription_id = COALESCE(excluded.creem_subscription_id, entitlements.creem_subscription_id),
+       creem_customer_id = COALESCE(excluded.creem_customer_id, entitlements.creem_customer_id),
        updated_at = excluded.updated_at`
   )
-    .bind(email, plan, currentPeriodEnd, subscriptionId, now, now)
+    .bind(email, plan, currentPeriodEnd, subscriptionId, customerId || null, now, now)
     .run();
 }
 

@@ -153,7 +153,7 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
         .bind(periodEnd, now, subId)
         .run();
       if (!Number(upd.meta?.changes ?? 0) && email && (plan === 'monthly' || plan === 'yearly')) {
-        await grantAllAccess(env, email, plan, subId, periodEnd);
+        await grantAllAccess(env, email, plan, subId, periodEnd, obj.customer?.id ?? null);
       }
       return json({ received: true, subscription: 'active', current_period_end: periodEnd });
     }
@@ -223,7 +223,7 @@ export async function onRequestPost({ request, env }: PageContext): Promise<Resp
             (typeof subField === 'object' ? subField?.current_period_end : undefined) ||
             addDaysIso(plan === 'yearly' ? 365 : 30);
           if (email) {
-            await grantAllAccess(env, email, plan, subscriptionId, periodEnd);
+            await grantAllAccess(env, email, plan, subscriptionId, periodEnd, obj.customer?.id ?? null);
           }
         }
       } else if (meta.offer === 'exit') {

@@ -164,6 +164,9 @@ const ui = {
       redeemError: string;
       creditsLeft: string;
       allAccessActive: string;
+      manageSub: string;
+      manageSubLoading: string;
+      manageSubError: string;
       planPrices: { pack3: number; monthly: number; yearly: number; couple: number };
     }
 
@@ -847,15 +850,47 @@ const ui = {
           );
         }
       }
-      if (currentCommerce.allAccess?.status === 'active' && !currentCommerce.couple) {
+      if (currentCommerce.allAccess?.status === 'active') {
         let card = document.getElementById('commerce-access-card');
         if (!card) {
           bodyEl.insertAdjacentHTML(
             'beforeend',
-            `<div id="commerce-access-card" class="no-print mt-8 rounded-2xl border border-green-200 bg-green-50 p-4 text-sm font-semibold text-green-800 dark:border-green-500/30 dark:bg-green-500/10 dark:text-green-200">${esc(UI.allAccessActive)}</div>`
+            `<div id="commerce-access-card" class="no-print mt-8 rounded-2xl border border-green-200 bg-green-50 p-4 text-sm text-green-800 dark:border-green-500/30 dark:bg-green-500/10 dark:text-green-200"><p class="font-semibold">${esc(UI.allAccessActive)}</p><button id="manage-sub-btn" type="button" class="mt-2 cursor-pointer text-xs font-bold text-green-800 underline hover:no-underline disabled:cursor-wait disabled:opacity-60 dark:text-green-200">${esc(UI.manageSub)}</button><p id="manage-sub-msg" class="mt-2 hidden text-xs text-red-600 dark:text-red-400"></p></div>`
           );
         }
       }
+      bindManageSub();
+    }
+
+    function bindManageSub(): void {
+      const btn = document.getElementById('manage-sub-btn') as HTMLButtonElement | null;
+      btn?.addEventListener('click', async () => {
+        const msg = document.getElementById('manage-sub-msg');
+        const label = btn.textContent || '';
+        btn.disabled = true;
+        btn.textContent = UI.manageSubLoading;
+        msg?.classList.add('hidden');
+        try {
+          const res = await fetch('/api/billing-portal', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ token }),
+          });
+          const data = (await res.json().catch(() => null)) as { url?: string } | null;
+          if (data?.url) {
+            window.location.href = data.url;
+            return;
+          }
+          throw new Error('portal');
+        } catch {
+          if (msg) {
+            msg.textContent = UI.manageSubError;
+            msg.classList.remove('hidden');
+          }
+          btn.disabled = false;
+          btn.textContent = label;
+        }
+      });
     }
 
     function renderPreview(preview: TestPreview, test: TestInfo | null) {

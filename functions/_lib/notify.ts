@@ -12,7 +12,7 @@ export interface CreemCheckoutObject {
     created_at?: string;
   };
   product?: { id?: string; name?: string; currency?: string };
-  customer?: { email?: string; name?: string };
+  customer?: { id?: string; email?: string; name?: string };
   customer_email?: string;
   email?: string;
   metadata?: { token?: string };
