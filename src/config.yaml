@@ -2,7 +2,9 @@ site:
   name: Elwyn
   site: 'https://elwyn.app'
   base: '/'
-  trailingSlash: false
+  # 站点实际由 Cloudflare Pages 按目录（/xx/yy/ 带尾斜杠）提供服务，非斜杠 URL 308 跳到斜杠；
+  # 之前写 false 导致 canonical / og:url / 站内 getPermalink 全部指向会 308 的无斜杠 URL。
+  trailingSlash: true
 
   googleSiteVerificationId: ''
 
