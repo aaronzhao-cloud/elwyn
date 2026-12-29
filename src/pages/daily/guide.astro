@@ -1,0 +1,482 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import { DAILY_ARCHETYPES, DAILY_AXES, DAILY_QUESTIONS } from '~/utils/daily';
+import {
+  DAILY_GUIDE_CHECKED_AT,
+  DAILY_GUIDE_DESCRIPTION,
+  DAILY_GUIDE_FAQ,
+  DAILY_GUIDE_HEADLINE,
+  DAILY_GUIDE_SOURCES,
+  DAILY_GUIDE_TITLE,
+  DAILY_GUIDE_URL,
+  buildDailyGuideSchema,
+} from '~/utils/dailyGuide';
+
+const metadata = {
+  title: DAILY_GUIDE_TITLE,
+  ignoreTitleTemplate: true,
+  description: DAILY_GUIDE_DESCRIPTION,
+  canonical: DAILY_GUIDE_URL,
+  robots: { index: true, follow: true },
+};
+const schema = buildDailyGuideSchema();
+const axisName = (key: string) => DAILY_AXES.find((axis) => axis.key === key)?.name ?? key;
+const archetypes = Object.entries(DAILY_ARCHETYPES).map(([pair, archetype]) => ({
+  pair: pair
+    .split('+')
+    .map(axisName)
+    .join(' + '),
+  ...archetype,
+}));
+const axisCount = DAILY_AXES.length;
+const archetypeCount = archetypes.length;
+const questionCount = DAILY_QUESTIONS.length;
+---
+
+<PageLayout
+  metadata={metadata}
+  language="en"
+  path="/daily/guide/"
+  languageSwitchPath="/daily/"
+  alternates={false}
+  showLanguageSwitcher={false}
+>
+  <StructuredData slot="head" schema={schema} />
+
+  <article class="daily-guide-stage relative isolate overflow-hidden">
+    <div class="relative mx-auto w-full max-w-4xl px-4 py-10 md:px-6 md:py-14">
+      <nav aria-label="Breadcrumb" class="text-xs font-semibold text-muted">
+        <a class="hover:text-primary" href="/">Elwyn</a>
+        <span class="mx-1.5 text-line">/</span>
+        <a class="hover:text-primary" href="/daily/">Daily Personality Quiz</a>
+        <span class="mx-1.5 text-line">/</span>
+        <span class="text-heading">Guide</span>
+      </nav>
+
+      <header class="mt-6 max-w-3xl">
+        <p class="daily-guide-eyebrow">Daily Personality Quiz · Guide</p>
+        <h1 class="mt-3 font-heading text-[2.2rem] font-bold leading-[1.06] tracking-[-0.035em] text-heading md:text-[3rem]">
+          {DAILY_GUIDE_HEADLINE}
+        </h1>
+        <p class="mt-4 text-lg leading-relaxed text-muted">
+          The short answer: Elwyn's Daily Personality Quiz gives you one quick scenario each day, a shareable persona
+          card and a growing 5-axis profile — free, in your browser, with no signup. This page explains exactly how the
+          scoring works and how it compares with other daily personality tests.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a
+            class="btn btn-primary"
+            href="/daily/"
+            data-track="daily_guide_cta"
+            data-track-placement="hero"
+          >
+            Take today's question
+          </a>
+          <span class="text-sm text-muted">About 60 seconds · no account needed</span>
+        </div>
+      </header>
+
+      <section class="mt-10 rounded-[26px] border border-line bg-page p-5 shadow-sm md:p-7" aria-labelledby="guide-steps">
+        <p class="daily-guide-kicker">How to play</p>
+        <h2 id="guide-steps" class="mt-1.5 font-heading text-2xl font-bold tracking-[-0.02em] text-heading">
+          Four steps from question to profile
+        </h2>
+        <ol class="mt-4 grid gap-3 text-base leading-relaxed text-muted md:grid-cols-2">
+          <li class="daily-guide-step">
+            <span class="daily-guide-num">1</span>
+            <strong class="block text-heading">Open today's question</strong>
+            <p class="m-0">
+              Go to <a class="daily-guide-link" href="/daily/">elwyn.app/daily/</a>. One scenario from a bank of{' '}
+              {questionCount} rotates in each local calendar day.
+            </p>
+          </li>
+          <li class="daily-guide-step">
+            <span class="daily-guide-num">2</span>
+            <strong class="block text-heading">Pick the answer that feels most like you</strong>
+            <p class="m-0">
+              Each question has three options. There are no right or wrong answers, and no signup is needed to see your
+              result.
+            </p>
+          </li>
+          <li class="daily-guide-step">
+            <span class="daily-guide-num">3</span>
+            <strong class="block text-heading">Read your persona and 5-axis profile</strong>
+            <p class="m-0">
+              Your result appears beside the question with a persona name, a short summary and a score on each of the{' '}
+              {axisCount} axes. Before you answer, the card is clearly labelled as an example.
+            </p>
+          </li>
+          <li class="daily-guide-step">
+            <span class="daily-guide-num">4</span>
+            <strong class="block text-heading">Save it or come back tomorrow</strong>
+            <p class="m-0">
+              Copy the result, save a 1080×1350 share card, or share the page link. Your progress stays in this browser
+              so tomorrow's answer builds on today's.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-scoring">
+        <p class="daily-guide-kicker">Scoring &amp; method</p>
+        <h2 id="guide-scoring" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          How the 5-axis score is calculated
+        </h2>
+        <p class="mt-3 text-lg leading-relaxed text-muted">
+          Every answer is converted into a small weight on each axis. The math is deterministic and done in the browser —
+          no model writes your score.
+        </p>
+        <div class="mt-5 grid gap-4 md:grid-cols-2">
+          <div class="daily-guide-card">
+            <h3 class="font-heading text-lg font-bold text-heading">1. Weights</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Each option gives every axis an integer weight from <strong>-3</strong> to <strong>+3</strong>. A weight
+              of 0 means that option says nothing about that axis.
+            </p>
+          </div>
+          <div class="daily-guide-card">
+            <h3 class="font-heading text-lg font-bold text-heading">2. Daily average</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Elwyn averages the weights across every day you have answered in this browser. A day you skipped is not
+              counted, so it does not drag your profile down.
+            </p>
+          </div>
+          <div class="daily-guide-card">
+            <h3 class="font-heading text-lg font-bold text-heading">3. Axis score</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Each axis becomes <strong>50 + (average weight × 14)</strong>, rounded to a whole number and limited to a
+              range of <strong>12–96</strong>. A neutral average of 0 becomes 50.
+            </p>
+          </div>
+          <div class="daily-guide-card">
+            <h3 class="font-heading text-lg font-bold text-heading">4. Label and archetype</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              A score of 68 or higher gets the high label; 32 or lower gets the low label; anything between uses the
+              middle label. Your two highest axes map to one of the {archetypeCount} two-axis archetypes below.
+            </p>
+          </div>
+        </div>
+        <p class="mt-4 rounded-2xl border border-line bg-page p-4 text-sm leading-relaxed text-muted">
+          <strong class="text-heading">Tie-break rule:</strong> when two axes have the same score, the fixed order is
+          Curiosity, Drive, Warmth, Structure, Play. Your daily history is stored in this browser under{' '}
+          <code class="rounded bg-surface px-1.5 py-0.5 text-xs text-heading">elwyn_daily_profile_v1</code>. Clearing
+          site data removes it.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-axes">
+        <p class="daily-guide-kicker">The model</p>
+        <h2 id="guide-axes" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          The 5 axes
+        </h2>
+        <div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-page">
+          <table class="w-full min-w-[560px] text-left text-sm">
+            <thead class="border-b border-line text-xs uppercase tracking-wide text-muted">
+              <tr>
+                <th class="px-4 py-3">Axis</th>
+                <th class="px-4 py-3">High (68+)</th>
+                <th class="px-4 py-3">Middle (33–67)</th>
+                <th class="px-4 py-3">Low (≤32)</th>
+              </tr>
+            </thead>
+            <tbody class="text-muted">
+              {
+                DAILY_AXES.map((axis) => (
+                  <tr class="border-b border-line last:border-b-0">
+                    <td class="px-4 py-3 font-bold text-heading">
+                      <span class="daily-axis-dot" style={`--dot:${axis.color}`} aria-hidden="true" />
+                      {axis.name}
+                    </td>
+                    <td class="px-4 py-3">{axis.high}</td>
+                    <td class="px-4 py-3">{axis.mid}</td>
+                    <td class="px-4 py-3">{axis.low}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          These are Elwyn's own lightweight self-reflection dimensions for the daily format — not a clinical Big Five,
+          MBTI or diagnostic scale. For a fuller type result, Elwyn has a separate{' '}
+          <a class="daily-guide-link" href="/tests/type-16/">16 Personality Types Test</a>.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-archetypes">
+        <p class="daily-guide-kicker">The archetypes</p>
+        <h2 id="guide-archetypes" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          The {archetypeCount} two-axis personas
+        </h2>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          {
+            archetypes.map((archetype) => (
+              <div class="rounded-2xl border border-line bg-page p-4">
+                <p class="text-[11px] font-extrabold uppercase tracking-[0.13em] text-primary">{archetype.pair}</p>
+                <h3 class="mt-1 font-heading text-lg font-bold text-heading">{archetype.name}</h3>
+                <p class="mt-1 text-sm font-medium text-secondary">{archetype.tagline}</p>
+                <p class="mt-1.5 text-sm leading-relaxed text-muted">{archetype.summary}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-free-paid">
+        <p class="daily-guide-kicker">Free vs paid</p>
+        <h2 id="guide-free-paid" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          What is free on the daily quiz
+        </h2>
+        <div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-page">
+          <table class="w-full min-w-[560px] text-left text-sm">
+            <thead class="border-b border-line text-xs uppercase tracking-wide text-muted">
+              <tr>
+                <th class="px-4 py-3">Feature</th>
+                <th class="px-4 py-3">Daily quiz</th>
+                <th class="px-4 py-3">16-type test (optional)</th>
+              </tr>
+            </thead>
+            <tbody class="text-muted">
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Price</td>
+                <td class="px-4 py-3">Free</td>
+                <td class="px-4 py-3">Free result; optional full report $7.90 USD one-time</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">What you get</td>
+                <td class="px-4 py-3">Today's question, persona, 5-axis profile, share card</td>
+                <td class="px-4 py-3">32 questions, about 6 minutes; your four-letter type free</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Paid part</td>
+                <td class="px-4 py-3">None</td>
+                <td class="px-4 py-3">Detailed report: strengths, growth areas, work and relationships</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-heading">Account needed</td>
+                <td class="px-4 py-3">No</td>
+                <td class="px-4 py-3">No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          Want to see the paid side first? <a class="daily-guide-link" href="/sample-report/">View a sample report</a> or{' '}
+          <a class="daily-guide-link" href="/tests/">browse all Elwyn tests</a>.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-compare">
+        <p class="daily-guide-kicker">Comparison</p>
+        <h2 id="guide-compare" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          How Elwyn compares with other daily personality tests
+        </h2>
+        <p class="mt-3 text-lg leading-relaxed text-muted">
+          We checked these products on {DAILY_GUIDE_CHECKED_AT}. Details can change, so use the source links below as
+          the final word.
+        </p>
+        <div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-page">
+          <table class="w-full min-w-[720px] text-left text-sm">
+            <thead class="border-b border-line text-xs uppercase tracking-wide text-muted">
+              <tr>
+                <th class="px-4 py-3">Product</th>
+                <th class="px-4 py-3">Format</th>
+                <th class="px-4 py-3">Daily habit</th>
+                <th class="px-4 py-3">Access / price</th>
+              </tr>
+            </thead>
+            <tbody class="text-muted">
+              <tr class="border-b border-line bg-surface/40">
+                <td class="px-4 py-3 font-bold text-heading">Elwyn Daily Quiz</td>
+                <td class="px-4 py-3">1 scenario, 3 options, 5 axes, 10 two-axis personas</td>
+                <td class="px-4 py-3">One new question each local day; profile stored in browser</td>
+                <td class="px-4 py-3">Web, free, no app or signup</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">AmIThis</td>
+                <td class="px-4 py-3">Daily real-life dilemma, 3 options, 5 axes, 16 archetypes; 200+ scenarios</td>
+                <td class="px-4 py-3">Daily dilemma, streak, friend challenge</td>
+                <td class="px-4 py-3">iOS app; 3-day free trial, then weekly subscription</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">TrueYou (Truity)</td>
+                <td class="px-4 py-3">Daily quiz plus mood check-in, journal prompts and AI coach Sage; Big Five, Enneagram and MBTI content</td>
+                <td class="px-4 py-3">Daily check-in built around a broader self-growth app</td>
+                <td class="px-4 py-3">iOS app; in-app subscription (HK$58/month; HK$288–388/year at check)</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Soulwisp</td>
+                <td class="px-4 py-3">5 personality quizzes with friend challenges</td>
+                <td class="px-4 py-3">Quiz collection with challenges, not a daily 1-question habit</td>
+                <td class="px-4 py-3">Web, free, no account</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-heading">FermatMind</td>
+                <td class="px-4 py-3">Large directory of 297 tests, including MBTI, Big Five, IQ and EQ</td>
+                <td class="px-4 py-3">Longer tests chosen from a directory; no daily 1-question entry found</td>
+                <td class="px-4 py-3">Web, free, no registration</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          Elwyn's angle is narrow on purpose: one question you can finish in about a minute, no app install, and a
+          profile that builds only from the days you answer.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-faq">
+        <p class="daily-guide-kicker">FAQ</p>
+        <h2 id="guide-faq" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          Daily Personality Quiz FAQ
+        </h2>
+        <div class="mt-4 space-y-4">
+          {
+            DAILY_GUIDE_FAQ.map((item) => (
+              <div class="rounded-2xl border border-line bg-page p-4 md:p-5">
+                <h3 class="font-heading text-lg font-bold text-heading">{item.q}</h3>
+                <p class="mt-2 text-base leading-relaxed text-muted">{item.a}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="mt-10 rounded-[26px] border border-line bg-page p-5 md:p-7" aria-labelledby="guide-sources">
+        <p class="daily-guide-kicker">Sources &amp; verification</p>
+        <h2 id="guide-sources" class="mt-1.5 font-heading text-2xl font-bold tracking-[-0.02em] text-heading">
+          Where these details come from
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          Elwyn product details match the live page and scoring code on {DAILY_GUIDE_CHECKED_AT}. Competitor details
+          come from their public product pages checked on the same date.
+        </p>
+        <ul class="mt-4 space-y-3 text-sm leading-relaxed text-muted">
+          {
+            DAILY_GUIDE_SOURCES.map((source) => (
+              <li>
+                <a class="daily-guide-link font-semibold" href={source.href} rel="noopener">
+                  {source.label}
+                </a>
+                <span class="ml-1">— {source.note}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="mt-4 text-xs text-muted">Checked: {DAILY_GUIDE_CHECKED_AT}</p>
+      </section>
+
+      <section class="mt-10 rounded-[26px] bg-[#171A35] p-6 text-white md:p-8">
+        <p class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#C9C6FF]">Try it free</p>
+        <h2 class="mt-2 font-heading text-2xl font-bold tracking-[-0.02em] md:text-3xl">
+          One question. About 60 seconds.
+        </h2>
+        <p class="mt-2 max-w-xl text-sm leading-relaxed text-white/70">
+          Answer today's scenario and see your persona, your 5-axis profile and a share card you can keep.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="/daily/" data-track="daily_guide_cta" data-track-placement="footer">
+            Take today's question
+          </a>
+          <a class="daily-guide-dark-link" href="/tests/type-16/">Explore the 16-type test</a>
+          <a class="daily-guide-dark-link" href="/guides/">All guides</a>
+        </div>
+      </section>
+    </div>
+  </article>
+</PageLayout>
+
+<style is:global>
+  .daily-guide-stage {
+    background:
+      radial-gradient(46rem 28rem at 8% -8%, var(--aw-color-tint-purple) 0%, transparent 70%),
+      radial-gradient(42rem 24rem at 96% 4%, var(--aw-color-tint-blue) 0%, transparent 72%),
+      var(--aw-color-bg-page);
+  }
+  .dark .daily-guide-stage {
+    background:
+      radial-gradient(46rem 28rem at 8% -8%, rgba(70, 62, 180, 0.28) 0%, transparent 70%),
+      radial-gradient(42rem 24rem at 96% 4%, rgba(30, 72, 140, 0.3) 0%, transparent 72%),
+      var(--aw-color-bg-page);
+  }
+  .daily-guide-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid color-mix(in srgb, var(--aw-color-primary) 16%, transparent);
+    border-radius: 9999px;
+    background: color-mix(in srgb, var(--aw-color-bg-page) 72%, transparent);
+    color: var(--aw-color-text-muted);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .daily-guide-kicker {
+    margin: 0;
+    color: var(--aw-color-primary);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .daily-guide-card {
+    border: 1px solid var(--aw-color-line);
+    border-radius: 1.1rem;
+    background: var(--aw-color-bg-page);
+    padding: 1.1rem 1.25rem;
+  }
+  .daily-guide-step {
+    display: grid;
+    grid-template-columns: 1.7rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    row-gap: 0.25rem;
+    align-items: start;
+  }
+  .daily-guide-step > :not(.daily-guide-num) {
+    grid-column: 2;
+  }
+  .daily-guide-num {
+    grid-row: 1 / span 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 0.55rem;
+    background: var(--aw-color-tint-purple);
+    color: var(--aw-color-secondary);
+    font-size: 0.78rem;
+    font-weight: 800;
+  }
+  .daily-guide-link {
+    color: var(--aw-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .daily-guide-dark-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 9999px;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .daily-guide-dark-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+  .daily-axis-dot {
+    display: inline-block;
+    width: 0.55rem;
+    height: 0.55rem;
+    margin-right: 0.45rem;
+    border-radius: 9999px;
+    background: var(--dot, var(--aw-color-primary));
+    vertical-align: 0.05em;
+  }
+</style>

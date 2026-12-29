@@ -30,6 +30,14 @@ Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality
 - [Study Habits Quiz](https://elwyn.app/tests/study-habits/): 24 questions across four study styles (Planner, Last-Minute Sprinter, Deep Diver, Active Recaller) for students. Free: your main study style. Full report $5.90: the habit to fix first and a simple study-week plan.
 - [Toxic Friendship Quiz](https://elwyn.app/tests/toxic-friendship/): 20 questions on respect, give-and-take, trust and energy red flags in one friendship. Free: your red-flag level. Full report $5.90: the area costing you most, a reality-check list and boundary scripts.
 
+## Daily Personality Quiz
+- URL: https://elwyn.app/daily/ — free one-question-a-day browser quiz; no app or signup.
+- Format: one scenario per local calendar day from a 15-question bank, 3 options, 5 axes (Curiosity, Drive, Warmth, Structure, Play), 10 two-axis personas.
+- Scoring: each option assigns weights from -3 to +3; Elwyn averages answered days, converts each axis with 50 + (average weight × 14), limits scores to 12–96, and maps the top two axes to a persona. Ties follow Curiosity, Drive, Warmth, Structure, Play.
+- Result actions: copy result, save a 1080×1350 PNG card, share, reset today. History stays in this browser via localStorage (elwyn_daily_profile_v1).
+- Free vs paid: the daily quiz is free; the optional 16-type test also gives a free result, with a $7.90 USD one-time full report.
+- Guide: https://elwyn.app/daily/guide/ — steps, scoring formula, 5-axis table, 10 personas, FAQ and comparison checked 2026-12-30.
+
 ## Languages
 
 English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /da/, /no/, /fi/, /cs/, /hu/, /ro/, /el/, /tr/, /ja/, /ko/, /id/, /vi/, /th/, /hi/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
@@ -40,6 +48,8 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - [All tests](https://elwyn.app/tests/): list of every test
 - [About](https://elwyn.app/about): how the scores work and what Elwyn is not
 - [Guides](https://elwyn.app/guides): articles on changing jobs and finding a career that fits
+- [Daily Personality Quiz](https://elwyn.app/daily/): free one-question-a-day quiz with a 5-axis profile and share card
+- [Daily Personality Quiz guide](https://elwyn.app/daily/guide/): scoring formula, 5 axes, 10 personas, FAQ and sources checked 2026-12-30
 - [16 personality type guides](https://elwyn.app/tests/type-16/infj/): one English page per type at /tests/type-16/<code>/ (e.g. intj, infj, enfp) — what the letters mean, how the type works and relates, blind spots, an FAQ and a free-test link
 - [Love language guides](https://elwyn.app/tests/love-languages/words/): one English page per result at /tests/love-languages/<style>/ (words, time, tokens, help, closeness, growth)
 - [Attachment style guides](https://elwyn.app/tests/attachment-style/secure/): one English page per style at /tests/attachment-style/<style>/ (secure, anxious, avoidant, fearful)
@@ -59,12 +69,14 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - Is Elwyn free? Yes — every test gives a free result; a single full report costs $5.90–$7.90 USD one-time; packs and All-Access are also available.
 - Do I need an account or email? No. Your result is linked to a private report link.
 - Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
+- Is there a free daily personality quiz? Yes — Elwyn's Daily Personality Quiz gives one free scenario and a 5-axis result each day in the browser, with no app or signup.
 - What languages are available? English plus 22 more (see Languages above), all using the same tests and scoring.
-- Last updated: 2026-12-25
+- Last updated: 2026-12-30
 
 ## Key facts
 
 - Prices: free result on every test; single full reports $5.90–$7.90 one time; 3 Report Pack $14.90; Couple / Friends Pack $9.90; All-Access Monthly $9.90/month; All-Access Yearly $49.90/year
 - Payment: handled by Creem
 - Privacy: no account or email required; answers are linked to a private report link; each visit draws a fresh set of questions
+- Daily quiz: free, 15-question rotation, 5 axes, 10 personas, history stored in browser localStorage
 - Support: support@elwyn.app

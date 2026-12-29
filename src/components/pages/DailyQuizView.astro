@@ -1,0 +1,1297 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import {
+  DAILY_QUESTIONS,
+  buildResult,
+  getDailyQuestion,
+  resultFromOption,
+  toDateKey,
+} from '~/utils/daily';
+
+const buildDate = new Date();
+const buildDateKey = toDateKey(buildDate);
+const today = getDailyQuestion(buildDateKey);
+const sampleQuestion = DAILY_QUESTIONS[11];
+const sampleOption = sampleQuestion.options[0];
+const sampleResult = resultFromOption(sampleOption);
+const formattedBuildDate = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+}).format(buildDate);
+
+const metadata = {
+  title: 'Daily Personality Quiz — One Fun Question a Day | Elwyn',
+  ignoreTitleTemplate: true,
+  description:
+    "Take Elwyn's free daily personality quiz: one quick scenario, a shareable personality card, and a growing 5-axis profile. No app or signup needed.",
+  robots: { index: true, follow: true },
+};
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Daily Personality Quiz',
+    url: 'https://elwyn.app/daily/',
+    applicationCategory: 'LifestyleApplication',
+    operatingSystem: 'Any',
+    description: metadata.description,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Elwyn', item: 'https://elwyn.app/' },
+      { '@type': 'ListItem', position: 2, name: 'Daily Personality Quiz', item: 'https://elwyn.app/daily/' },
+    ],
+  },
+];
+---
+
+<PageLayout
+  metadata={metadata}
+  language="en"
+  path="/daily/"
+  languageSwitchPath="/"
+  alternates={false}
+  showLanguageSwitcher={false}
+>
+  <StructuredData slot="head" schema={schema} />
+
+  <section
+    class="daily-stage relative isolate w-full overflow-hidden"
+    data-daily-root
+    data-date={buildDateKey}
+    data-question-id={today.question.id}
+  >
+    <div class="daily-orb daily-orb-a" aria-hidden="true"></div>
+    <div class="daily-orb daily-orb-b" aria-hidden="true"></div>
+
+    <div class="relative mx-auto w-full max-w-6xl px-4 pb-14 pt-6 md:px-6 md:pb-16 md:pt-7">
+      <div class="mb-5 flex flex-col gap-4 md:mb-6 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-2xl">
+          <p class="daily-eyebrow">
+            <span class="daily-dot" aria-hidden="true"></span>
+            Daily edition · <span id="daily-date">{formattedBuildDate}</span>
+          </p>
+          <h1
+            class="mt-3 font-heading text-[2.35rem] font-bold leading-[1.04] tracking-[-0.04em] text-heading sm:text-5xl md:text-[3.15rem]"
+          >
+            Daily Personality Quiz
+          </h1>
+          <p class="mt-2.5 max-w-xl text-base leading-relaxed text-muted md:text-lg">
+            One quick scenario. Pick what feels most like you, and watch your 5-axis profile take shape.
+          </p>
+        </div>
+
+        <div class="hidden shrink-0 items-center gap-3 md:flex">
+          <div class="daily-stat">
+            <span class="daily-stat-number">5</span>
+            <span class="daily-stat-label">personality<br />axes</span>
+          </div>
+          <div class="daily-stat">
+            <span class="daily-stat-number">60s</span>
+            <span class="daily-stat-label">to answer<br />today</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid min-w-0 gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:gap-6">
+        <article class="daily-question-card relative min-w-0 overflow-hidden rounded-[30px] border border-line bg-page p-5 md:p-6">
+          <div class="flex items-center justify-between gap-3">
+            <span class="daily-pill">Today's question</span>
+            <span class="text-xs font-semibold tabular-nums text-muted">
+              Question #<span id="daily-q-number">{today.number}</span>
+            </span>
+          </div>
+
+          <div class="mt-4">
+            <h2
+              id="daily-scene"
+              class="font-heading text-[1.35rem] font-bold leading-snug tracking-[-0.015em] text-heading md:text-[1.6rem]"
+            >
+              {today.question.scene}
+            </h2>
+            <p id="daily-prompt" class="mt-2 text-base text-muted md:text-lg">{today.question.prompt}</p>
+          </div>
+
+          <div id="daily-options" class="mt-4 grid gap-2" role="group" aria-label="Answer options">
+            {
+              today.question.options.map((option, i) => (
+                <button
+                  type="button"
+                  class="daily-option group flex w-full items-center gap-3 rounded-2xl border border-line bg-page px-3.5 py-3 text-left transition md:px-4"
+                  data-option-index={i}
+                  aria-pressed="false"
+                >
+                  <span class="daily-option-letter flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold">
+                    {String.fromCharCode(65 + i)}
+                  </span>
+                  <span class="min-w-0 flex-1 break-words text-[0.97rem] font-semibold leading-snug text-heading md:text-base">
+                    {option.text}
+                  </span>
+                  <span class="daily-option-check flex h-6 w-6 shrink-0 items-center justify-center rounded-full" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" class="h-3.5 w-3.5" aria-hidden="true">
+                      <path d="M4.5 10.4l3.4 3.4 7.6-7.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </button>
+              ))
+            }
+          </div>
+
+          <div class="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 text-xs text-muted">
+            <span class="inline-flex items-center gap-1.5">
+              <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 text-emerald-500" aria-hidden="true">
+                <path d="M10 2.5l5.5 2.2v4.6c0 3.4-2.2 6.4-5.5 7.9-3.3-1.5-5.5-4.5-5.5-7.9V4.7L10 2.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+                <path d="M7.4 10l1.8 1.8 3.4-3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              No signup · saved on this device
+            </span>
+            <span id="daily-answer-status" class="font-bold text-primary">Pick one</span>
+          </div>
+          <p id="daily-result-insight" class="mt-2 text-sm leading-relaxed text-muted" hidden></p>
+        </article>
+
+        <aside
+          id="daily-result-card"
+          class="daily-result-card relative min-w-0 overflow-hidden rounded-[30px] p-5 text-white md:p-6"
+          data-mode="sample"
+        >
+          <div class="daily-result-grid" aria-hidden="true"></div>
+          <div class="daily-result-glow" aria-hidden="true"></div>
+
+          <div class="relative flex items-center justify-between gap-2">
+            <span id="daily-result-kicker" class="daily-result-mode">Example result</span>
+            <div class="flex shrink-0 items-center gap-1.5">
+              <span
+                id="daily-result-day"
+                class="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-white/75"
+              >
+                Sample
+              </span>
+              <button
+                id="daily-share"
+                type="button"
+                class="daily-icon-btn"
+                aria-label="Share this quiz"
+                title="Share this quiz"
+              >
+                <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4" aria-hidden="true">
+                  <path d="M10 13V3m0 0L6.5 6.5M10 3l3.5 3.5M4 11v4a2 2 0 002 2h8a2 2 0 002-2v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button
+                id="daily-reset"
+                type="button"
+                class="daily-icon-btn"
+                aria-label="Reset today's answer"
+                title="Reset today's answer"
+                hidden
+              >
+                <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4" aria-hidden="true">
+                  <path d="M4.2 7.2A6.4 6.4 0 1110 16.4M4.2 7.2V3.4m0 3.8h3.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="relative mt-3">
+            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-white/45">Today's persona</p>
+            <h2
+              id="daily-result-name"
+              class="mt-1.5 font-heading text-[2rem] font-bold leading-[1.04] tracking-[-0.035em] md:text-[2.2rem]"
+            >
+              {sampleResult.archetype.name}
+            </h2>
+            <p id="daily-result-tagline" class="mt-2 text-base font-medium text-[#C9C6FF]">
+              {sampleResult.archetype.tagline}
+            </p>
+            <p id="daily-result-summary" class="mt-2 text-sm leading-relaxed text-white/70">
+              {sampleResult.archetype.summary}
+            </p>
+          </div>
+
+          <div class="relative mt-3 rounded-2xl border border-white/10 bg-white/[0.065] p-3 backdrop-blur-sm">
+            <div class="mb-2.5 flex items-center justify-between gap-3">
+              <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-white/50">5-axis profile</span>
+              <span id="daily-result-count" class="text-[11px] font-semibold text-white/55">Example</span>
+            </div>
+            <ul id="daily-result-bars" class="space-y-2">
+              {
+                sampleResult.axes.map((axis) => (
+                  <li data-axis-bar={axis.key}>
+                    <div class="flex items-center justify-between gap-3 text-sm">
+                      <span class="font-semibold text-white/90">
+                        {axis.name}
+                        <span class="ml-1.5 font-normal text-white/45" data-axis-label>
+                          {axis.label}
+                        </span>
+                      </span>
+                      <span class="font-bold tabular-nums text-white/90" data-axis-value>
+                        {axis.value}
+                      </span>
+                    </div>
+                    <div class="mt-1.5 h-2 overflow-hidden rounded-full bg-white/10">
+                      <div
+                        class="daily-bar-fill h-full rounded-full"
+                        data-axis-fill
+                        style={`width:${axis.value}%;--bar:${axis.color}`}
+                      />
+                    </div>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+
+          <p id="daily-result-note" class="relative mt-2 text-xs leading-relaxed text-white/55">
+            Answer today's question to see your own profile.
+          </p>
+          <div class="relative mt-3 grid grid-cols-2 gap-2">
+            <button id="daily-copy" type="button" class="daily-action-btn">
+              <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0" aria-hidden="true">
+                <rect x="7" y="7" width="9" height="9" rx="2" stroke="currentColor" stroke-width="1.7" />
+                <path d="M13 7V5a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+              <span>Copy result</span>
+            </button>
+            <button id="daily-download" type="button" class="daily-action-btn">
+              <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0" aria-hidden="true">
+                <path d="M10 3v9m0 0l3.5-3.5M10 12L6.5 8.5M4 15.5h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Save card</span>
+            </button>
+          </div>
+          <p id="daily-live-status" class="sr-only" role="status"></p>
+        </aside>
+      </div>
+
+      <section class="mt-5 grid min-w-0 gap-3 md:grid-cols-[1.15fr_0.85fr]" aria-label="Next steps">
+        <a
+          href="/tests/type-16/"
+          class="daily-next-card group flex min-w-0 flex-col justify-between rounded-[24px] border border-line bg-page p-5 transition hover:-translate-y-0.5 md:p-6"
+          data-daily-cta="type-16"
+        >
+          <div>
+            <p class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-primary">Go deeper</p>
+            <h2 class="mt-1.5 font-heading text-xl font-bold tracking-[-0.02em] text-heading md:text-2xl">
+              Want the full picture?
+            </h2>
+            <p class="mt-1.5 max-w-md text-sm leading-relaxed text-muted">
+              One daily question shows your 5 axes. The 16-type test maps them to a full personality type and a free result,
+              with an optional full report.
+            </p>
+          </div>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-primary">
+            Take the free 16-type test
+            <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true">
+              <path d="M4 10h11m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+        <div class="grid min-w-0 gap-3">
+          <a
+            href="/sample-report/"
+            class="daily-next-link group flex min-w-0 items-center justify-between gap-3 rounded-2xl border border-line bg-page px-4 py-3 transition hover:-translate-y-0.5"
+            data-daily-cta="sample-report"
+          >
+            <span class="min-w-0">
+              <span class="block text-sm font-bold text-heading">See a sample full report</span>
+              <span class="mt-0.5 block text-xs text-muted">What a deeper Elwyn report looks like</span>
+            </span>
+            <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden="true">
+              <path d="M4 10h11m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a
+            href="/tests/"
+            class="daily-next-link group flex min-w-0 items-center justify-between gap-3 rounded-2xl border border-line bg-page px-4 py-3 transition hover:-translate-y-0.5"
+            data-daily-cta="tests"
+          >
+            <span class="min-w-0">
+              <span class="block text-sm font-bold text-heading">Browse all personality tests</span>
+              <span class="mt-0.5 block text-xs text-muted">Career, attachment, friendship, study and more</span>
+            </span>
+            <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden="true">
+              <path d="M4 10h11m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <div class="mt-3 flex justify-end">
+        <a href="/daily/guide/" class="daily-guide-inline-link" data-daily-guide>Scoring &amp; guide →</a>
+      </div>
+    </div>
+
+    <div id="daily-toast" class="daily-toast" role="status" aria-live="polite" data-show="false"></div>
+  </section>
+</PageLayout>
+
+<style is:global>
+  .daily-stage {
+    background:
+      radial-gradient(46rem 28rem at 8% -8%, var(--aw-color-tint-purple) 0%, transparent 70%),
+      radial-gradient(42rem 24rem at 96% 4%, var(--aw-color-tint-blue) 0%, transparent 72%),
+      var(--aw-color-bg-page);
+  }
+  .dark .daily-stage {
+    background:
+      radial-gradient(46rem 28rem at 8% -8%, rgba(70, 62, 180, 0.28) 0%, transparent 70%),
+      radial-gradient(42rem 24rem at 96% 4%, rgba(30, 72, 140, 0.3) 0%, transparent 72%),
+      var(--aw-color-bg-page);
+  }
+  .daily-orb {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(42px);
+    opacity: 0.55;
+    pointer-events: none;
+  }
+  .daily-orb-a {
+    width: 18rem;
+    height: 18rem;
+    top: 12rem;
+    left: -8rem;
+    background: rgb(237 237 255);
+  }
+  .daily-orb-b {
+    width: 14rem;
+    height: 14rem;
+    right: -5rem;
+    bottom: 2rem;
+    background: rgb(229 241 255);
+  }
+  .dark .daily-orb {
+    opacity: 0.12;
+  }
+
+  .daily-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid color-mix(in srgb, var(--aw-color-primary) 16%, transparent);
+    border-radius: 9999px;
+    background: color-mix(in srgb, var(--aw-color-bg-page) 72%, transparent);
+    color: var(--aw-color-text-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    backdrop-filter: blur(8px);
+  }
+  .daily-dot {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 9999px;
+    background: var(--aw-color-primary);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--aw-color-primary) 14%, transparent);
+  }
+
+  .daily-stat {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid var(--aw-color-line);
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--aw-color-bg-page) 78%, transparent);
+    backdrop-filter: blur(8px);
+  }
+  .daily-stat-number {
+    font-family: var(--aw-font-heading);
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--aw-color-primary);
+    letter-spacing: -0.03em;
+  }
+  .daily-stat-label {
+    font-size: 0.68rem;
+    line-height: 1.25;
+    color: var(--aw-color-text-muted);
+  }
+
+  .daily-question-card {
+    box-shadow: 0 26px 60px -42px rgba(31, 30, 86, 0.4);
+  }
+  .daily-pill {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 0.35rem 0.7rem;
+    background: var(--aw-color-tint-purple);
+    color: var(--aw-color-secondary);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .daily-option {
+    appearance: none;
+    -webkit-appearance: none;
+    outline: none;
+  }
+  .daily-option:hover {
+    transform: translateY(-1px);
+    border-color: color-mix(in srgb, var(--aw-color-primary) 35%, var(--aw-color-line));
+    background: color-mix(in srgb, var(--aw-color-tint-purple) 38%, var(--aw-color-bg-page));
+  }
+  .daily-option:focus-visible {
+    outline: 2px solid var(--aw-color-primary);
+    outline-offset: 2px;
+  }
+  .daily-option-letter {
+    background: var(--aw-color-surface);
+    color: var(--aw-color-text-muted);
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .daily-option-check {
+    border: 1px solid var(--aw-color-line);
+    color: transparent;
+    opacity: 0.55;
+    transition: opacity 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+  .daily-option[aria-pressed='true'] {
+    border-color: var(--aw-color-primary);
+    background: color-mix(in srgb, var(--aw-color-tint-purple) 62%, var(--aw-color-bg-page));
+    box-shadow: 0 16px 32px -26px color-mix(in srgb, var(--aw-color-primary) 60%, transparent);
+  }
+  .daily-option[aria-pressed='true'] .daily-option-letter {
+    background: var(--aw-color-primary);
+    color: #fff;
+  }
+  .daily-option[aria-pressed='true'] .daily-option-check {
+    border-color: var(--aw-color-primary);
+    background: var(--aw-color-primary);
+    color: #fff;
+    opacity: 1;
+  }
+
+  .daily-result-card {
+    background:
+      radial-gradient(circle at 86% -4%, rgba(139, 139, 255, 0.72) 0%, transparent 42%),
+      radial-gradient(circle at 0% 100%, rgba(255, 0, 217, 0.2) 0%, transparent 48%),
+      linear-gradient(152deg, #171a35 0%, #24205e 55%, #4a37d1 100%);
+    box-shadow: 0 34px 70px -36px rgba(28, 24, 92, 0.75);
+    min-height: 100%;
+  }
+  .daily-result-grid {
+    position: absolute;
+    inset: 0;
+    opacity: 0.12;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+    background-size: 32px 32px;
+    mask-image: linear-gradient(to bottom, black, transparent 72%);
+  }
+  .daily-result-glow {
+    position: absolute;
+    top: -5rem;
+    right: -4rem;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.14);
+    filter: blur(36px);
+    pointer-events: none;
+  }
+  .daily-result-mode {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.35rem 0.7rem;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .daily-result-mode::before {
+    content: '';
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 9999px;
+    background: #f8d45a;
+    box-shadow: 0 0 0 4px rgba(248, 212, 90, 0.16);
+  }
+  .daily-result-card[data-mode='user'] .daily-result-mode {
+    border-color: rgba(110, 231, 183, 0.32);
+    background: rgba(16, 185, 129, 0.16);
+    color: #a7f3d0;
+  }
+  .daily-result-card[data-mode='user'] .daily-result-mode::before {
+    background: #6ee7b7;
+    box-shadow: 0 0 0 4px rgba(110, 231, 183, 0.16);
+  }
+  .daily-result-card[data-mode='returning'] .daily-result-mode {
+    border-color: rgba(253, 224, 71, 0.32);
+    background: rgba(234, 179, 8, 0.14);
+    color: #fde68a;
+  }
+  .daily-result-card[data-mode='returning'] .daily-result-mode::before {
+    background: #fde68a;
+    box-shadow: 0 0 0 4px rgba(253, 230, 138, 0.16);
+  }
+  .daily-icon-btn {
+    display: inline-flex;
+    height: 1.9rem;
+    width: 1.9rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.86);
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  }
+  .daily-icon-btn:hover {
+    border-color: rgba(255, 255, 255, 0.38);
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-1px);
+  }
+  .daily-icon-btn:focus-visible,
+  .daily-action-btn:focus-visible,
+  .daily-next-card:focus-visible,
+  .daily-next-link:focus-visible {
+    outline: 2px solid var(--aw-color-primary);
+    outline-offset: 2px;
+  }
+  .daily-icon-btn[hidden] {
+    display: none;
+  }
+  .daily-action-btn {
+    display: inline-flex;
+    height: 2.35rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 0.9rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  }
+  .daily-action-btn:hover {
+    border-color: rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateY(-1px);
+  }
+  .daily-action-btn:active {
+    transform: translateY(0);
+  }
+  .daily-next-card {
+    box-shadow: 0 22px 44px -34px rgba(31, 30, 86, 0.35);
+  }
+  .daily-guide-inline-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    border-radius: 9999px;
+    padding: 0.3rem 0.65rem;
+    color: var(--aw-color-text-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease, background 0.2s ease;
+  }
+  .daily-guide-inline-link:hover {
+    background: var(--aw-color-tint-purple);
+    color: var(--aw-color-primary);
+  }
+  .daily-guide-inline-link:focus-visible {
+    outline: 2px solid var(--aw-color-primary);
+    outline-offset: 2px;
+  }
+  .daily-next-card:hover,
+  .daily-next-link:hover {
+    border-color: color-mix(in srgb, var(--aw-color-primary) 38%, var(--aw-color-line));
+    box-shadow: 0 20px 38px -30px color-mix(in srgb, var(--aw-color-primary) 45%, transparent);
+  }
+  .daily-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 1.25rem;
+    z-index: 60;
+    max-width: calc(100vw - 2rem);
+    transform: translate(-50%, 0.6rem);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 9999px;
+    background: #171a35;
+    padding: 0.6rem 1rem;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 18px 40px -18px rgba(23, 26, 53, 0.7);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .daily-toast[data-show='true'] {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+  .daily-bar-fill {
+    background: var(--bar, #8b8bff);
+    box-shadow: 0 0 16px color-mix(in srgb, var(--bar, #8b8bff) 50%, transparent);
+    transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .daily-result-card[data-mode='user'] #daily-result-name,
+    .daily-result-card[data-mode='returning'] #daily-result-name {
+      animation: dailyPop 0.35s ease-out both;
+    }
+  }
+  @keyframes dailyPop {
+    from {
+      opacity: 0.3;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+<script>
+  import {
+    DAILY_QUESTIONS,
+    buildResult,
+    getDailyQuestion,
+    normalizeWeights,
+    resultFromOption,
+    toDateKey,
+    type AxisWeights,
+    type DailyOption,
+    type DailyResult,
+  } from '~/utils/daily';
+  import {
+    DAILY_PAGE_URL,
+    buildShareFilename,
+    buildShareText,
+    dailyShareKicker,
+    type DailyShareMode,
+    type DailyShareState,
+  } from '~/utils/dailyShare';
+  import { track } from '~/utils/track';
+
+  type StoredDay = { qid: string; option: number; weights: AxisWeights; answeredAt: string };
+  type StoredProfile = { version: 1; days: Record<string, StoredDay> };
+
+  const STORAGE_KEY = 'elwyn_daily_profile_v1';
+  const SAMPLE_RESULT = resultFromOption(DAILY_QUESTIONS[11].options[0]);
+  let currentShareState: DailyShareState = {
+    result: SAMPLE_RESULT,
+    mode: 'sample',
+    dayLabel: 'Sample',
+    dayCount: 0,
+    dateKey: toDateKey(new Date()),
+  };
+  let toastTimer: number | undefined;
+
+  function emptyStore(): StoredProfile {
+    return { version: 1, days: {} };
+  }
+
+  function readStore(): StoredProfile {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return emptyStore();
+      const parsed = JSON.parse(raw) as Partial<StoredProfile> | null;
+      if (!parsed || parsed.version !== 1 || !parsed.days || typeof parsed.days !== 'object') return emptyStore();
+      const days: Record<string, StoredDay> = {};
+      for (const [key, value] of Object.entries(parsed.days)) {
+        const day = value as Partial<StoredDay> | null;
+        if (!day || typeof day.qid !== 'string' || typeof day.option !== 'number') continue;
+        days[key] = {
+          qid: day.qid,
+          option: day.option,
+          weights: normalizeWeights(day.weights),
+          answeredAt: typeof day.answeredAt === 'string' ? day.answeredAt : '',
+        };
+      }
+      return { version: 1, days };
+    } catch {
+      return emptyStore();
+    }
+  }
+
+  function writeStore(store: StoredProfile): void {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+    } catch {
+      /* private mode or storage full — the page still works for this visit */
+    }
+  }
+
+  function formatDateKey(dateKey: string): string {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateKey);
+    if (!match) return dateKey;
+    const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+    return new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(date);
+  }
+
+  function setText(id: string, value: string): void {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value;
+  }
+
+  function showToast(message: string): void {
+    const toast = document.getElementById('daily-toast');
+    if (!toast) return;
+    toast.textContent = message;
+    toast.dataset.show = 'true';
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => {
+      toast.dataset.show = 'false';
+    }, 2400);
+  }
+
+  async function copyText(text: string): Promise<boolean> {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch {
+      /* fall through to the legacy path */
+    }
+    try {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.left = '-9999px';
+      area.style.top = '0';
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand('copy');
+      area.remove();
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+
+  function createOptionButton(option: DailyOption, index: number): HTMLButtonElement {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className =
+      'daily-option group flex w-full items-center gap-3 rounded-2xl border border-line bg-page px-3.5 py-3 text-left transition md:px-4';
+    btn.dataset.optionIndex = String(index);
+    btn.setAttribute('aria-pressed', 'false');
+
+    const letter = document.createElement('span');
+    letter.className =
+      'daily-option-letter flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold';
+    letter.textContent = String.fromCharCode(65 + index);
+
+    const label = document.createElement('span');
+    label.className = 'min-w-0 flex-1 break-words text-[0.97rem] font-semibold leading-snug text-heading md:text-base';
+    label.textContent = option.text;
+
+    const check = document.createElement('span');
+    check.className =
+      'daily-option-check flex h-6 w-6 shrink-0 items-center justify-center rounded-full';
+    check.setAttribute('aria-hidden', 'true');
+    check.innerHTML =
+      '<svg viewBox="0 0 20 20" fill="none" class="h-3.5 w-3.5" aria-hidden="true"><path d="M4.5 10.4l3.4 3.4 7.6-7.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
+
+    btn.append(letter, label, check);
+    return btn;
+  }
+
+  function updateResult(
+    result: DailyResult,
+    mode: DailyShareMode,
+    opts: { kicker: string; day: string; dayCount: number; count: string; note: string; insight?: string }
+  ): void {
+    const card = document.getElementById('daily-result-card');
+    if (!card) return;
+    card.dataset.mode = mode;
+    currentShareState = {
+      result,
+      mode,
+      dayLabel: opts.day,
+      dayCount: opts.dayCount,
+      dateKey: toDateKey(new Date()),
+      insight: opts.insight,
+    };
+
+    setText('daily-result-kicker', opts.kicker);
+    setText('daily-result-day', opts.day);
+    setText('daily-result-count', opts.count);
+    setText('daily-result-name', result.archetype.name);
+    setText('daily-result-tagline', result.archetype.tagline);
+    setText('daily-result-summary', result.archetype.summary);
+    setText('daily-result-note', opts.note);
+
+    const insightEl = document.getElementById('daily-result-insight');
+    if (insightEl) {
+      insightEl.textContent = opts.insight ?? '';
+      insightEl.hidden = !opts.insight;
+    }
+
+    const resetBtn = document.getElementById('daily-reset') as HTMLButtonElement | null;
+    if (resetBtn) resetBtn.hidden = mode !== 'user';
+    const shareBtn = document.getElementById('daily-share');
+    if (shareBtn) {
+      const label =
+        mode === 'sample' ? 'Share this quiz' : mode === 'returning' ? 'Share your profile so far' : 'Share your result';
+      shareBtn.setAttribute('aria-label', label);
+      shareBtn.setAttribute('title', label);
+    }
+
+    for (const axis of result.axes) {
+      const item = card.querySelector<HTMLElement>(`[data-axis-bar="${axis.key}"]`);
+      if (!item) continue;
+      const label = item.querySelector<HTMLElement>('[data-axis-label]');
+      const value = item.querySelector<HTMLElement>('[data-axis-value]');
+      const fill = item.querySelector<HTMLElement>('[data-axis-fill]');
+      if (label) label.textContent = axis.label;
+      if (value) value.textContent = String(axis.value);
+      if (fill) {
+        fill.style.width = `${axis.value}%`;
+        fill.style.setProperty('--bar', axis.color);
+      }
+    }
+    setText('daily-live-status', `${opts.kicker}: ${result.archetype.name}. ${result.archetype.tagline}`);
+  }
+
+  function validDays(store: StoredProfile): Array<[string, StoredDay]> {
+    return Object.entries(store.days).filter(([, day]) => day && typeof day.qid === 'string');
+  }
+
+  function markSelected(index: number): void {
+    document.querySelectorAll<HTMLButtonElement>('#daily-options .daily-option').forEach((btn) => {
+      btn.setAttribute('aria-pressed', btn.dataset.optionIndex === String(index) ? 'true' : 'false');
+    });
+  }
+
+  function roundRectPath(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number): void {
+    const radius = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.arcTo(x + w, y, x + w, y + h, radius);
+    ctx.arcTo(x + w, y + h, x, y + h, radius);
+    ctx.arcTo(x, y + h, x, y, radius);
+    ctx.arcTo(x, y, x + w, y, radius);
+    ctx.closePath();
+  }
+
+  function wrapCanvasLines(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
+    const words = text.split(/\s+/).filter(Boolean);
+    const lines: string[] = [];
+    let line = '';
+    for (const word of words) {
+      const candidate = line ? `${line} ${word}` : word;
+      if (ctx.measureText(candidate).width <= maxWidth || !line) {
+        line = candidate;
+      } else {
+        lines.push(line);
+        line = word;
+      }
+    }
+    if (line) lines.push(line);
+    return lines;
+  }
+
+  async function drawResultCard(state: DailyShareState): Promise<Blob> {
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) throw new Error('Canvas is not available');
+
+    const font = 'Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif';
+    const bg = ctx.createLinearGradient(0, 0, 1080, 1350);
+    bg.addColorStop(0, '#171A35');
+    bg.addColorStop(0.55, '#24205E');
+    bg.addColorStop(1, '#4A37D1');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, 1080, 1350);
+
+    const glowA = ctx.createRadialGradient(930, -20, 0, 930, -20, 620);
+    glowA.addColorStop(0, 'rgba(139,139,255,0.62)');
+    glowA.addColorStop(1, 'rgba(139,139,255,0)');
+    ctx.fillStyle = glowA;
+    ctx.fillRect(0, 0, 1080, 720);
+
+    const glowB = ctx.createRadialGradient(40, 1340, 0, 40, 1340, 560);
+    glowB.addColorStop(0, 'rgba(255,0,217,0.20)');
+    glowB.addColorStop(1, 'rgba(255,0,217,0)');
+    ctx.fillStyle = glowB;
+    ctx.fillRect(0, 620, 1080, 730);
+
+    ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+    ctx.lineWidth = 1;
+    for (let x = 0; x <= 1080; x += 64) {
+      ctx.beginPath();
+      ctx.moveTo(x, 0);
+      ctx.lineTo(x, 740);
+      ctx.stroke();
+    }
+    for (let y = 0; y <= 740; y += 64) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(1080, y);
+      ctx.stroke();
+    }
+
+    ctx.textBaseline = 'alphabetic';
+    ctx.textAlign = 'left';
+    ctx.fillStyle = 'rgba(255,255,255,0.74)';
+    ctx.font = `700 24px ${font}`;
+    ctx.fillText('ELWYN  ·  DAILY PERSONALITY QUIZ', 72, 88);
+
+    const kicker = dailyShareKicker(state.mode);
+    ctx.font = `800 23px ${font}`;
+    const kickerWidth = ctx.measureText(kicker).width;
+    roundRectPath(ctx, 72, 124, kickerWidth + 46, 52, 26);
+    ctx.fillStyle = 'rgba(255,255,255,0.10)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,0.90)';
+    ctx.fillText(kicker, 95, 158);
+
+    ctx.textAlign = 'right';
+    ctx.fillStyle = 'rgba(255,255,255,0.74)';
+    ctx.font = `700 24px ${font}`;
+    ctx.fillText(state.dayLabel, 1008, 158);
+    ctx.textAlign = 'left';
+
+    let y = 232;
+    ctx.fillStyle = 'rgba(255,255,255,0.50)';
+    ctx.font = `700 21px ${font}`;
+    ctx.fillText("TODAY'S PERSONA", 72, y);
+
+    y = 326;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `800 86px ${font}`;
+    const nameLines = wrapCanvasLines(ctx, state.result.archetype.name, 936).slice(0, 2);
+    for (const line of nameLines) {
+      ctx.fillText(line, 72, y);
+      y += 92;
+    }
+    y -= 92;
+
+    y += 66;
+    ctx.fillStyle = '#C9C6FF';
+    ctx.font = `600 36px ${font}`;
+    const taglineLines = wrapCanvasLines(ctx, state.result.archetype.tagline, 936).slice(0, 2);
+    for (const line of taglineLines) {
+      ctx.fillText(line, 72, y);
+      y += 46;
+    }
+    y -= 46;
+
+    y += 56;
+    ctx.fillStyle = 'rgba(255,255,255,0.72)';
+    ctx.font = `400 28px ${font}`;
+    const summaryLines = wrapCanvasLines(ctx, state.result.archetype.summary, 936).slice(0, 3);
+    for (const line of summaryLines) {
+      ctx.fillText(line, 72, y);
+      y += 40;
+    }
+
+    const boxTop = Math.max(y - 40 + 44, 640);
+    const boxHeight = 396;
+    roundRectPath(ctx, 72, boxTop, 936, boxHeight, 28);
+    ctx.fillStyle = 'rgba(255,255,255,0.075)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    ctx.fillStyle = 'rgba(255,255,255,0.55)';
+    ctx.font = `700 20px ${font}`;
+    ctx.fillText('5-AXIS PROFILE', 104, boxTop + 44);
+    ctx.textAlign = 'right';
+    ctx.fillStyle = 'rgba(255,255,255,0.58)';
+    ctx.font = `600 20px ${font}`;
+    const countLabel =
+      state.mode === 'sample'
+        ? 'Example'
+        : `${state.dayCount} day${state.dayCount === 1 ? '' : 's'} answered`;
+    ctx.fillText(countLabel, 976, boxTop + 44);
+    ctx.textAlign = 'left';
+
+    state.result.axes.forEach((axis, i) => {
+      const rowY = boxTop + 96 + i * 60;
+      ctx.fillStyle = 'rgba(255,255,255,0.90)';
+      ctx.font = `600 24px ${font}`;
+      ctx.fillText(axis.name, 104, rowY);
+      ctx.textAlign = 'right';
+      ctx.font = `700 24px ${font}`;
+      ctx.fillText(String(axis.value), 976, rowY);
+      ctx.textAlign = 'left';
+
+      roundRectPath(ctx, 104, rowY + 15, 872, 14, 7);
+      ctx.fillStyle = 'rgba(255,255,255,0.12)';
+      ctx.fill();
+      roundRectPath(ctx, 104, rowY + 15, Math.max(28, (872 * axis.value) / 100), 14, 7);
+      ctx.fillStyle = axis.color;
+      ctx.fill();
+    });
+
+    ctx.fillStyle = 'rgba(255,255,255,0.55)';
+    ctx.font = `500 22px ${font}`;
+    ctx.fillText('Take today’s question', 72, 1254);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `700 28px ${font}`;
+    ctx.fillText('elwyn.app/daily', 72, 1298);
+    ctx.textAlign = 'right';
+    ctx.fillStyle = 'rgba(255,255,255,0.55)';
+    ctx.font = `600 22px ${font}`;
+    ctx.fillText('Daily Personality Quiz', 1008, 1298);
+    ctx.textAlign = 'left';
+
+    return new Promise<Blob>((resolve, reject) => {
+      canvas.toBlob((blob) => {
+        if (blob) resolve(blob);
+        else reject(new Error('Could not build the image'));
+      }, 'image/png');
+    });
+  }
+
+  async function handleCopy(): Promise<void> {
+    const state = currentShareState;
+    const ok = await copyText(buildShareText(state));
+    showToast(ok ? 'Result copied' : 'Could not copy — try Save card instead.');
+    track('daily_copy', {
+      date: state.dateKey,
+      archetype: state.result.archetype.name,
+      mode: state.mode,
+      status: ok ? 'ok' : 'error',
+    });
+  }
+
+  async function handleDownload(): Promise<void> {
+    const state = currentShareState;
+    try {
+      const blob = await drawResultCard(state);
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = buildShareFilename(state);
+      link.rel = 'noopener';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1500);
+      showToast('Result card saved');
+      track('daily_download', {
+        date: state.dateKey,
+        archetype: state.result.archetype.name,
+        mode: state.mode,
+        day_count: state.dayCount,
+        status: 'ok',
+      });
+    } catch {
+      showToast('Could not save the card — try Copy result instead.');
+      track('daily_download', {
+        date: state.dateKey,
+        archetype: state.result.archetype.name,
+        mode: state.mode,
+        status: 'error',
+      });
+    }
+  }
+
+  async function handleShare(): Promise<void> {
+    const state = currentShareState;
+    const text = buildShareText(state, { includeUrl: false });
+    if (typeof navigator.share === 'function') {
+      track('daily_share', {
+        date: state.dateKey,
+        archetype: state.result.archetype.name,
+        mode: state.mode,
+        method: 'native',
+      });
+      try {
+        await navigator.share({ title: 'Daily Personality Quiz | Elwyn', text, url: DAILY_PAGE_URL });
+        showToast('Shared');
+        return;
+      } catch (err) {
+        if (err instanceof Error && err.name === 'AbortError') return;
+      }
+    }
+    const ok = await copyText(`${text}\n${DAILY_PAGE_URL}`);
+    showToast(ok ? 'Copied — paste it into a chat' : 'Could not copy — use the page link instead.');
+    track('daily_share', {
+      date: state.dateKey,
+      archetype: state.result.archetype.name,
+      mode: state.mode,
+      method: ok ? 'copy_fallback' : 'failed',
+    });
+  }
+
+  function initDaily(): void {
+    const root = document.querySelector<HTMLElement>('[data-daily-root]');
+    if (!root || root.dataset.ready === '1') return;
+    root.dataset.ready = '1';
+
+    const todayKey = toDateKey(new Date());
+    const today = getDailyQuestion(todayKey);
+    const { question } = today;
+    root.dataset.date = todayKey;
+    root.dataset.questionId = question.id;
+
+    setText('daily-date', formatDateKey(todayKey));
+    setText('daily-q-number', String(today.number));
+    setText('daily-scene', question.scene);
+    setText('daily-prompt', question.prompt);
+
+    const optionsEl = document.getElementById('daily-options');
+    if (!optionsEl) return;
+    optionsEl.replaceChildren();
+    question.options.forEach((option, index) => {
+      const button = createOptionButton(option, index);
+      button.addEventListener('click', () => selectOption(index));
+      optionsEl.appendChild(button);
+    });
+
+    function renderFromStore(store: StoredProfile, justAnswered = false): void {
+      const savedToday = store.days[todayKey];
+      const todayAnswer = savedToday && savedToday.qid === question.id ? savedToday : null;
+      const allDays = validDays(store);
+      const priorDays = allDays.filter(([key]) => key !== todayKey);
+
+      if (todayAnswer) {
+        const weights = allDays.map(([, day]) => day.weights);
+        const result = buildResult(weights);
+        const count = allDays.length;
+        markSelected(todayAnswer.option);
+        setText('daily-answer-status', justAnswered ? 'Answer saved' : 'Answered today');
+        updateResult(result, 'user', {
+          kicker: 'Your result',
+          day: `Day ${count}`,
+          dayCount: count,
+          count: `${count} day${count === 1 ? '' : 's'} answered`,
+          note: 'Saved on this device. Come back tomorrow for a new question.',
+          insight: question.options[todayAnswer.option]?.insight ?? '',
+        });
+      } else if (priorDays.length > 0) {
+        const count = priorDays.length;
+        const result = buildResult(priorDays.map(([, day]) => day.weights));
+        markSelected(-1);
+        setText('daily-answer-status', 'Pick one');
+        updateResult(result, 'returning', {
+          kicker: 'Your profile so far',
+          day: `Day ${count}`,
+          dayCount: count,
+          count: `${count} day${count === 1 ? '' : 's'} answered`,
+          note: "Answer today's question to add today to your profile.",
+        });
+      } else {
+        markSelected(-1);
+        setText('daily-answer-status', 'Pick one');
+        updateResult(SAMPLE_RESULT, 'sample', {
+          kicker: 'Example result',
+          day: 'Sample',
+          dayCount: 0,
+          count: 'Example',
+          note: "Answer today's question to see your own profile.",
+        });
+      }
+    }
+
+    function selectOption(index: number): void {
+      const option = question.options[index];
+      if (!option) return;
+      const latest = readStore();
+      latest.days[todayKey] = {
+        qid: question.id,
+        option: index,
+        weights: normalizeWeights(option.weights),
+        answeredAt: new Date().toISOString(),
+      };
+      writeStore(latest);
+      renderFromStore(latest, true);
+      const count = validDays(latest).length;
+      track('daily_answer', {
+        date: todayKey,
+        question: question.id,
+        option_index: index,
+        archetype: currentShareState.result.archetype.name,
+        day_count: count,
+      });
+      track('daily_result_view', {
+        date: todayKey,
+        archetype: currentShareState.result.archetype.name,
+        top_axes: currentShareState.result.top.join('+'),
+        day_count: count,
+      });
+    }
+
+    function resetToday(): void {
+      const latest = readStore();
+      delete latest.days[todayKey];
+      writeStore(latest);
+      renderFromStore(latest);
+      track('daily_reset', { date: todayKey, question: question.id });
+      showToast('Today reset — pick another answer');
+    }
+
+    renderFromStore(readStore());
+
+    track('daily_view', {
+      date: todayKey,
+      question: question.id,
+      answered_today: Boolean(readStore().days[todayKey]),
+      answered_days: validDays(readStore()).length,
+    });
+
+    document.getElementById('daily-copy')?.addEventListener('click', () => {
+      void handleCopy();
+    });
+    document.getElementById('daily-download')?.addEventListener('click', () => {
+      void handleDownload();
+    });
+    document.getElementById('daily-share')?.addEventListener('click', () => {
+      void handleShare();
+    });
+    document.getElementById('daily-reset')?.addEventListener('click', resetToday);
+    document.querySelectorAll<HTMLAnchorElement>('[data-daily-cta]').forEach((link) => {
+      link.addEventListener('click', () => {
+        track('daily_cta_click', {
+          date: todayKey,
+          placement: link.dataset.dailyCta,
+          archetype: currentShareState.result.archetype.name,
+          mode: currentShareState.mode,
+        });
+      });
+    });
+    document.querySelectorAll<HTMLAnchorElement>('[data-daily-guide]').forEach((link) => {
+      link.addEventListener('click', () => {
+        track('daily_guide_click', {
+          date: todayKey,
+          archetype: currentShareState.result.archetype.name,
+          mode: currentShareState.mode,
+        });
+      });
+    });
+  }
+
+  initDaily();
+  document.addEventListener('astro:page-load', initDaily);
+</script>
