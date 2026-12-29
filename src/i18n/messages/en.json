@@ -4,8 +4,8 @@
     "siteDescription": "Free self-assessments: career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout check, overseas adjustment and money personality. See your result free; full reports are one-time payments.",
     "testsIndexTitle": "All Tests — Free Self-Assessments",
     "testsIndexDescription": "Free self-assessments with honest results: career fit, 16 personality types, attachment style, love languages, communication style, learning style, burnout check, overseas adjustment and money personality.",
-    "testTitle": "{title} — Free, Honest, No Sign-up",
-    "quizTitle": "{title} — Free Test",
+    "testTitle": "{title}",
+    "quizTitle": "{title}",
     "reportTitle": "Your Report",
     "reportDescription": "Your personalised Elwyn report."
   },

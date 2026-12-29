@@ -4,8 +4,8 @@
     "siteDescription": "무료 자가진단 : 진로적합성, 16가지 성격유형, 애착스타일, 사랑의 언어, 소통스타일, 학습스타일, 피로점검, 해외적응, 돈 성격 등을 진단해 드립니다. 결과를 무료로 확인하세요. 전체 보고서는 일회성 결제입니다.",
     "testsIndexTitle": "모든 테스트 - 무료 자체 평가",
     "testsIndexDescription": "진로적합성, 16가지 성격유형, 애착스타일, 사랑의 언어, 소통스타일, 학습스타일, 번아웃 체크, 해외적응, 금전적 성격 등 솔직한 결과가 담긴 무료 자가진단이 가능합니다.",
-    "testTitle": "{title} — 무료, 정직, 가입 불필요",
-    "quizTitle": "{title} — 무료 테스트",
+    "testTitle": "{title}",
+    "quizTitle": "{title}",
     "reportTitle": "귀하의 신고",
     "reportDescription": "귀하의 맞춤형 Elwyn 보고서."
   },

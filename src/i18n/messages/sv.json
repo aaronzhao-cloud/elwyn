@@ -4,8 +4,8 @@
     "siteDescription": "Gratis självbedömning: karriärpassform, 16 personlighetstyper, anknytningsstil, kärleksspråk, kommunikationsstil, inlärningsstil, utmattningskontroll, utlandsanpassning och pengapersonlighet. Se ditt resultat gratis; fullständiga rapporter är engångsbetalningar.",
     "testsIndexTitle": "Alla tester – gratis självbedömningar",
     "testsIndexDescription": "Gratis självbedömningar med ärliga resultat: karriärpassform, 16 personlighetstyper, anknytningsstil, kärleksspråk, kommunikationsstil, inlärningsstil, utmattningskontroll, utlandsanpassning och pengapersonlighet.",
-    "testTitle": "{title} — Gratis, ärlig, ingen registrering",
-    "quizTitle": "{title} – Gratis test",
+    "testTitle": "{title}",
+    "quizTitle": "{title}",
     "reportTitle": "Din rapport",
     "reportDescription": "Din personliga Elwyn-rapport."
   },

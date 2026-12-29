@@ -4,8 +4,8 @@
     "siteDescription": "Ücretsiz kişisel değerlendirmeler: kariyer uyumu, 16 kişilik tipi, bağlanma stili, sevgi dilleri, iletişim stili, öğrenme stili, tükenmişlik kontrolü, yurtdışına uyum ve para kişiliği. Sonucunuzu ücretsiz görün; Tam raporlar tek seferlik ödemelerdir.",
     "testsIndexTitle": "Tüm Testler — Ücretsiz Öz Değerlendirmeler",
     "testsIndexDescription": "Dürüst sonuçlar veren ücretsiz öz değerlendirmeler: kariyer uyumu, 16 kişilik tipi, bağlanma stili, sevgi dilleri, iletişim stili, öğrenme stili, tükenmişlik kontrolü, yurtdışına uyum ve para kişiliği.",
-    "testTitle": "{title} — Ücretsiz, Dürüst, Kayıt Olmaya Gerek Yok",
-    "quizTitle": "{title} — Ücretsiz Test",
+    "testTitle": "{title}",
+    "quizTitle": "{title}",
     "reportTitle": "Raporunuz",
     "reportDescription": "Kişiselleştirilmiş Elwyn raporunuz."
   },

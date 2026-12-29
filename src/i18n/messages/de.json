@@ -4,8 +4,8 @@
     "siteDescription": "Kostenlose Selbsteinschätzungen: Karrieretauglichkeit, 16 Persönlichkeitstypen, Bindungsstil, Liebessprachen, Kommunikationsstil, Lernstil, Burnout-Check, Auslandsanpassung und Geldpersönlichkeit. Sehen Sie sich Ihr Ergebnis kostenlos an; Vollständige Berichte sind einmalige Zahlungen.",
     "testsIndexTitle": "Alle Tests – kostenlose Selbstbewertungen",
     "testsIndexDescription": "Kostenlose Selbsteinschätzungen mit ehrlichen Ergebnissen: Karrieretauglichkeit, 16 Persönlichkeitstypen, Bindungsstil, Liebessprachen, Kommunikationsstil, Lernstil, Burnout-Check, Auslandsanpassung und Geldpersönlichkeit.",
-    "testTitle": "{title} – Kostenlos, ehrlich, keine Anmeldung",
-    "quizTitle": "{title} – Kostenloser Test",
+    "testTitle": "{title}",
+    "quizTitle": "{title}",
     "reportTitle": "Ihr Bericht",
     "reportDescription": "Ihr persönlicher Elwyn-Bericht."
   },

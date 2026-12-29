@@ -4,8 +4,8 @@
     "siteDescription": "Ilmaiset itsearvioinnit: urasovitus, 16 persoonallisuustyyppiä, kiintymystyyli, rakkauskielet, kommunikointityyli, oppimistyyli, burnout check, ulkomaille sopeutuminen ja rahapersoonallisuus. Katso tuloksesi ilmaiseksi; täydelliset raportit ovat kertamaksuja.",
     "testsIndexTitle": "Kaikki testit – ilmaiset itsearvioinnit",
     "testsIndexDescription": "Ilmaiset itsearvioinnit rehellisillä tuloksilla: urasovitus, 16 persoonallisuustyyppiä, kiintymystyypit, rakkauskielet, kommunikointityyli, oppimistyyli, burnout check, ulkomailla sopeutuminen ja rahapersoonallisuus.",
-    "testTitle": "{title} — Ilmainen, rehellinen, ei kirjautumista",
-    "quizTitle": "{title} — Ilmainen testi",
+    "testTitle": "{title}",
+    "quizTitle": "{title}",
     "reportTitle": "Sinun raporttisi",
     "reportDescription": "Henkilökohtainen Elwyn-raporttisi."
   },
