@@ -43,6 +43,16 @@ const schema: Array<Record<string, unknown>> = [
   },
   {
     '@context': 'https://schema.org',
+    '@type': 'Quiz',
+    name: `Elwyn ${test.title}`,
+    description: test.metaDescription,
+    inLanguage: lang,
+    url: `https://elwyn.app${p(`/quiz/${test.slug}/`)}`,
+    isAccessibleForFree: true,
+    about: test.title,
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: `Elwyn ${test.title}`,
     applicationCategory: 'LifestyleApplication',
@@ -59,6 +69,10 @@ const schema: Array<Record<string, unknown>> = [
     ],
   },
 ];
+const related = lang === 'da'
+  ? ['communication-style', 'learning-style', 'career-fit'].map((slug) => getLocalizedTest(slug, lang) as TestDef)
+  : [];
+
 ---
 
 <PageLayout metadata={metadata} language={lang} path={`/quiz/${slug}/`} alternates>
@@ -91,7 +105,34 @@ const schema: Array<Record<string, unknown>> = [
           class="hidden h-24 w-24 shrink-0 object-contain md:block"
         />
       </div>
+      {lang === 'da' && (
+        <section class="mb-6 rounded-2xl border border-gray-200 bg-white/85 p-5 shadow-sm dark:border-slate-700 dark:bg-slate-900/80" aria-label="Hvad du får gratis">
+          <h2 class="mb-3 text-base font-bold font-heading">Hvad du får gratis</h2>
+          <ul class="space-y-2 text-sm text-muted">
+            <li><strong class="text-secondary dark:text-white">Dit resultat med det samme</strong> — svar på 32 hurtige udsagn og se din personlighedstype på fire bogstaver uden at oprette en konto.</li>
+            <li><strong class="text-secondary dark:text-white">Ingen tilmelding eller betaling</strong> — testen er gratis, og du kan gennemføre den på et par minutter.</li>
+            <li><strong class="text-secondary dark:text-white">En tydelig rapport bagefter</strong> — styrker, karrierer og relationsindsigt; den fulde rapport er en engangsbetaling, hvis du vil have mere.</li>
+          </ul>
+          <p class="mt-4 text-sm">
+            <a class="font-semibold text-primary underline" href={p('/sample-report/')}>Se et eksempel på resultatet og delingskortet →</a>
+          </p>
+        </section>
+      )}
       <QuizRunner bank={bank} />
+      {related.length > 0 && (
+        <section class="mt-10" aria-label="Andre tests på dansk">
+          <h2 class="mb-3 text-lg font-bold font-heading">Prøv også de andre tests</h2>
+          <div class="grid gap-3 sm:grid-cols-3">
+            {related.map((r) => (
+              <a class="rounded-xl border border-gray-200 bg-white p-4 transition hover:border-primary dark:border-slate-700 dark:bg-slate-900" href={p(`/tests/${r.slug}/`)}>
+                <strong class="block text-sm text-secondary dark:text-white">{r.title}</strong>
+                <span class="mt-1 block text-xs text-muted">{r.tagline}</span>
+              </a>
+            ))}
+          </div>
+          <p class="mt-4 text-sm"><a class="font-semibold text-primary underline" href={p('/tests/')}>Se alle tests på dansk →</a></p>
+        </section>
+      )}
     </section>
   </div>
 </PageLayout>
