@@ -2,11 +2,16 @@
 import Layout from '~/layouts/PageLayout.astro';
 
 const metadata = {
-  title: 'Career Guides — Changing Jobs and Finding Your Fit',
+  title: 'Student Quiz & Career Guides: Tests, Scoring & FAQ',
   description:
-    'Plain-English guides on deciding whether to change jobs, finding a career that fits your strengths, and understanding how a career fit test works.',
+    'Plain-English guides to Elwyn self-assessments: how the student personality quiz scores, what a career fit test measures, and how to choose work that fits.',
 };
 const guides = [
+  {
+    href: '/guides/student-personality-quiz/',
+    title: 'Student personality quiz: 4 types, scoring and FAQ',
+    summary: 'How the free 12-question student quiz scores, what each type means, and how it compares with other classroom tests.',
+  },
   {
     href: '/guides/should-i-change-jobs',
     title: 'Should I change jobs? 7 questions to ask before you quit',
@@ -33,10 +38,9 @@ const guides = [
 <Layout metadata={metadata}>
   <section class="mx-auto max-w-3xl px-4 py-14 md:py-20">
     <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">Guides</p>
-    <h1 class="mb-6 text-3xl font-bold font-heading md:text-4xl">Career guides</h1>
+    <h1 class="mb-6 text-3xl font-bold font-heading md:text-4xl">Guides &amp; explainers</h1>
     <p class="mb-8 text-lg text-muted">
-      Short, practical articles on changing jobs and finding work that fits — written to be useful even if you never
-      take the test.
+      Short, practical guides to Elwyn self-assessments — written to be useful even if you never take a test.
     </p>
 
     <ul class="space-y-6">
@@ -55,9 +59,14 @@ const guides = [
     </ul>
 
     <div class="mt-10 rounded-lg border border-gray-200 p-6 dark:border-gray-700">
-      <p class="mb-3 text-lg font-bold">Want a starting list?</p>
-      <p class="mb-4 text-muted">Take the free 56-question career fit test. About 8 minutes.</p>
-      <a class="btn btn-primary" href="/quiz">Start the free test</a>
+      <p class="mb-3 text-lg font-bold">Not sure where to start?</p>
+      <p class="mb-4 text-muted">
+        Take the free 12-question student personality quiz, or the 56-question career fit test.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a class="btn btn-primary" href="/tests/">Start the student quiz</a>
+        <a class="btn btn-secondary" href="/quiz">Start the career fit test</a>
+      </div>
     </div>
   </section>
 </Layout>

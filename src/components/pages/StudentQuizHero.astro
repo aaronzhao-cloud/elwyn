@@ -1,0 +1,1322 @@
+---
+const types = [
+  {
+    key: 'focuser',
+    name: 'The Deep Focuser',
+    emoji: '🌙',
+    color: '#6161FF',
+    soft: '#EDEDFF',
+    tagline: 'You focus best when you can go all in.',
+    summary:
+      'You like to understand things properly, not just get them done. A quiet space and a clear target help you do your best work.',
+    study: 'One quiet session with a single goal beats a crowded group chat.',
+    group: 'You check the facts and finish the hard part the group is avoiding.',
+    watchOut: "Tell your group what you're working on early — don't wait until it's finished.",
+  },
+  {
+    key: 'connector',
+    name: 'The Project Connector',
+    emoji: '🤝',
+    color: '#DB2777',
+    soft: '#FCE7F3',
+    tagline: 'You make the group work — and make it feel easy.',
+    summary:
+      'You notice how everyone is doing, not just what the task says. You learn by talking things through and keeping people connected.',
+    study: "Explain a topic out loud to a friend and you'll remember it faster.",
+    group: 'You keep the group talking and make sure nobody gets left out.',
+    watchOut: 'Not everyone needs a check-in — give quiet classmates a little space.',
+  },
+  {
+    key: 'maker',
+    name: 'The Curious Maker',
+    emoji: '✨',
+    color: '#D97706',
+    soft: '#FEF3C7',
+    tagline: 'You learn by trying, testing and asking why.',
+    summary:
+      "You get curious fast and like to try things your own way. Projects feel best when there's room to experiment and make something new.",
+    study: "Try practice questions first; your mistakes show you what's worth learning.",
+    group: "You're the one who throws in a fresh idea when the group is stuck.",
+    watchOut: 'Pick one idea and finish it before chasing the next one.',
+  },
+  {
+    key: 'planner',
+    name: 'The Steady Planner',
+    emoji: '🗂️',
+    color: '#0D9488',
+    soft: '#CCFBF1',
+    tagline: 'You feel calm when you know the next step.',
+    summary:
+      "You like clear deadlines, a sensible plan and a bit of headroom. Friends and group mates trust you because you don't forget the details.",
+    study: 'Break revision into short daily lists and tick them off as you go.',
+    group: 'You turn a vague project into a simple plan with real deadlines.',
+    watchOut: 'A plan is a guide, not a rule — leave room for surprises.',
+  },
+];
+
+const questions = [
+  {
+    id: 1,
+    prompt: 'The teacher says, “Work in groups for this project.” Your first move?',
+    options: [
+      { key: 'planner', text: 'Make a quick plan and ask who is doing what.' },
+      { key: 'connector', text: 'Start the group chat and get everyone talking.' },
+      { key: 'focuser', text: 'Ask to split the work so you can start your part alone.' },
+      { key: 'maker', text: 'Throw out two wild ideas and see what sticks.' },
+    ],
+  },
+  {
+    id: 2,
+    prompt: 'You have a big exam in ten days. How do you usually revise?',
+    options: [
+      { key: 'focuser', text: 'Block out quiet sessions and go deep on one topic at a time.' },
+      { key: 'planner', text: 'Make a day-by-day checklist and stick to it.' },
+      { key: 'connector', text: 'Study with a friend and explain things out loud.' },
+      { key: 'maker', text: 'Try practice questions first and learn from mistakes.' },
+    ],
+  },
+  {
+    id: 3,
+    prompt: 'A group project is going nowhere. What do you do?',
+    options: [
+      { key: 'planner', text: 'Remind everyone of the deadline and the next step.' },
+      { key: 'connector', text: 'Check in with each person and keep the mood positive.' },
+      { key: 'maker', text: 'Suggest a totally new angle to get people unstuck.' },
+      { key: 'focuser', text: 'Quietly finish the part that matters most.' },
+    ],
+  },
+  {
+    id: 4,
+    prompt: 'Your notes for a test look best when they are…',
+    options: [
+      { key: 'planner', text: 'Clear lists, dates and colour-coded priorities.' },
+      { key: 'focuser', text: 'One page of the key ideas, with no distractions.' },
+      { key: 'maker', text: 'Mind maps, doodles and arrows between ideas.' },
+      { key: 'connector', text: 'Examples from class discussions and stories.' },
+    ],
+  },
+  {
+    id: 5,
+    prompt: 'It is a new school year and a new class. What do you do first?',
+    options: [
+      { key: 'connector', text: 'Talk to new people and help everyone settle in.' },
+      { key: 'focuser', text: 'Find a quiet seat and one good person to talk to.' },
+      { key: 'planner', text: 'Check the timetable, deadlines and what to prepare.' },
+      { key: 'maker', text: 'Look for clubs, projects or topics that seem interesting.' },
+    ],
+  },
+  {
+    id: 6,
+    prompt: 'A friend is stressed before a test. What comes naturally to you?',
+    options: [
+      { key: 'connector', text: 'Stay with them and talk it through.' },
+      { key: 'planner', text: 'Help them make a small, realistic plan.' },
+      { key: 'focuser', text: 'Give them space, then check in later.' },
+      { key: 'maker', text: 'Find a quick game or funny distraction to reset their mood.' },
+    ],
+  },
+  {
+    id: 7,
+    prompt: 'You get a lower grade than you wanted. What do you do next?',
+    options: [
+      { key: 'focuser', text: 'Go back over the mistakes alone until you understand them.' },
+      { key: 'planner', text: 'Make a plan to fix the weak spots before the next test.' },
+      { key: 'maker', text: 'Ask why the answer was wrong and try a different method.' },
+      { key: 'connector', text: 'Ask a teacher or friend to explain it with you.' },
+    ],
+  },
+  {
+    id: 8,
+    prompt: 'Free afternoon, no homework. What sounds best?',
+    options: [
+      { key: 'maker', text: 'Start a new project or learn something just for fun.' },
+      { key: 'connector', text: 'Message friends and do something together.' },
+      { key: 'focuser', text: 'Read, listen to music or work on your own thing.' },
+      { key: 'planner', text: 'Tidy your notes and get ahead on the week.' },
+    ],
+  },
+  {
+    id: 9,
+    prompt: 'In a group presentation, you are most likely the one who…',
+    options: [
+      { key: 'planner', text: 'Makes the slides look organised and keeps everyone on time.' },
+      { key: 'connector', text: 'Keeps the group calm and makes sure everyone is heard.' },
+      { key: 'focuser', text: 'Writes the deep content and checks each fact.' },
+      { key: 'maker', text: 'Comes up with the creative hook everyone remembers.' },
+    ],
+  },
+  {
+    id: 10,
+    prompt: 'A teacher gives a vague assignment. What is your reaction?',
+    options: [
+      { key: 'maker', text: 'Get excited and ask whether you can take it in your own direction.' },
+      { key: 'focuser', text: 'Ask for clear rules and quietly think about it first.' },
+      { key: 'planner', text: 'Want a rubric and a deadline list before you start.' },
+      { key: 'connector', text: 'Ask classmates what they think and compare ideas.' },
+    ],
+  },
+  {
+    id: 11,
+    prompt: 'What makes a study session feel good?',
+    options: [
+      { key: 'focuser', text: 'A quiet room and a long stretch of concentration.' },
+      { key: 'connector', text: 'A study buddy and a good conversation about the topic.' },
+      { key: 'planner', text: 'A ticked-off checklist and a clear stopping time.' },
+      { key: 'maker', text: 'A new challenge or something you can try straight away.' },
+    ],
+  },
+  {
+    id: 12,
+    prompt: 'After a school event or group project, you are happiest when…',
+    options: [
+      { key: 'connector', text: 'Everyone felt included and the group got along.' },
+      { key: 'planner', text: 'It finished on time and nothing was forgotten.' },
+      { key: 'focuser', text: 'You did your part well and had room to think.' },
+      { key: 'maker', text: 'You tried something new and the result was interesting.' },
+    ],
+  },
+];
+
+const sampleAnswers = [
+  'planner',
+  'focuser',
+  'planner',
+  'planner',
+  'planner',
+  'focuser',
+  'focuser',
+  'planner',
+  'focuser',
+  'connector',
+  'connector',
+  'maker',
+];
+
+function scoreAnswers(answers: string[]) {
+  const counts = Object.fromEntries(types.map((t) => [t.key, 0])) as Record<string, number>;
+  for (const key of answers) {
+    if (key in counts) counts[key] += 1;
+  }
+  const ranked = types
+    .map((t) => ({ key: t.key, count: counts[t.key] ?? 0, pct: Math.round(((counts[t.key] ?? 0) / questions.length) * 100) }))
+    .sort((a, b) => b.count - a.count || types.findIndex((t) => t.key === a.key) - types.findIndex((t) => t.key === b.key));
+  return { counts, ranked, topKey: ranked[0].key, total: answers.length };
+}
+
+const sample = scoreAnswers(sampleAnswers);
+const sampleTop = types.find((t) => t.key === sample.topKey) ?? types[3];
+const payload = {
+  types: types.map(({ key, name, emoji, color, soft, tagline, summary, study, group, watchOut }) => ({
+    key,
+    name,
+    emoji,
+    color,
+    soft,
+    tagline,
+    summary,
+    study,
+    group,
+    watchOut,
+  })),
+  questions,
+};
+---
+
+<section class="sq-hero relative isolate overflow-hidden" data-student-quiz>
+  <div class="sq-glow sq-glow-a" aria-hidden="true"></div>
+  <div class="sq-glow sq-glow-b" aria-hidden="true"></div>
+  <div class="relative mx-auto grid max-w-6xl gap-8 px-4 pb-12 pt-7 md:px-6 md:pb-16 md:pt-10 lg:grid-cols-[1.06fr_0.94fr] lg:items-start lg:gap-10">
+    <div class="min-w-0">
+      <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-violet-100 ring-1 ring-white/15">
+        <span class="h-1.5 w-1.5 rounded-full bg-[#f0abfc]"></span>
+        Free student quiz · 12 questions · 3 minutes
+      </p>
+      <h1 class="mb-4 max-w-2xl font-heading text-[30px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-4xl lg:text-[44px]">
+        Student Personality Quiz: <span class="sq-gradient-text">What Kind of Student Are You?</span>
+      </h1>
+      <p class="mb-5 max-w-xl text-[15px] leading-relaxed text-violet-100/80 md:text-base">
+        Pick the answer that sounds most like you. Get your student type, how you study best and how you work in a
+        group — free, with no sign-up.
+      </p>
+      <ul class="mb-6 flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-violet-100/70" aria-label="Quiz facts">
+        <li class="inline-flex items-center gap-1.5"><span class="sq-dot"></span>12 quick questions</li>
+        <li class="inline-flex items-center gap-1.5"><span class="sq-dot"></span>Instant result</li>
+        <li class="inline-flex items-center gap-1.5"><span class="sq-dot"></span>No sign-up or email</li>
+      </ul>
+
+      <div class="sq-card" id="student-quiz">
+        <div class="sq-card-head">
+          <div class="min-w-0 flex-1">
+            <div class="mb-2 flex items-center justify-between gap-3">
+              <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#6161FF]" id="sq-progress-label">Question 1 of 12</span>
+              <span class="rounded-full bg-[#EDEDFF] px-2.5 py-1 text-[11px] font-semibold text-[#452AEA]">About 3 min</span>
+            </div>
+            <div class="h-1.5 w-full overflow-hidden rounded-full bg-[#E6E9EF]" aria-hidden="true">
+              <span class="sq-progress-bar" id="sq-progress-bar" style="width:8.333%"></span>
+            </div>
+          </div>
+        </div>
+
+        <div id="sq-question-view">
+          <p class="sq-scenario" id="sq-scenario">{questions[0].prompt}</p>
+          <div class="sq-options" id="sq-options" role="group" aria-label="Answer options">
+            {questions[0].options.map((opt) => (
+              <button type="button" class="sq-option" data-sq-option={opt.key}>
+                <span class="sq-option-letter">{String.fromCharCode(65 + questions[0].options.indexOf(opt))}</span>
+                <span class="sq-option-text">{opt.text}</span>
+              </button>
+            ))}
+          </div>
+          <div class="mt-4 flex min-h-8 items-center justify-between gap-3">
+            <button type="button" class="sq-back" id="sq-back" hidden>← Back</button>
+            <span class="text-xs leading-relaxed text-[#676879]" id="sq-hint">Tap the answer that fits you best.</span>
+          </div>
+        </div>
+
+        <div id="sq-result-view" hidden aria-live="polite">
+          <div class="flex items-start gap-3">
+            <span class="sq-result-emoji" id="sq-result-emoji">🗂️</span>
+            <div class="min-w-0">
+              <p class="text-[11px] font-bold uppercase tracking-[0.15em] text-[#6161FF]">Your student type</p>
+              <h2 class="mt-0.5 font-heading text-2xl font-bold leading-tight text-[#181B34]" id="sq-result-name">The Steady Planner</h2>
+              <p class="mt-1 text-sm text-[#676879]" id="sq-result-tagline"></p>
+            </div>
+          </div>
+          <div class="mt-4 rounded-2xl bg-[#F5F6F8] px-4 py-3 text-sm leading-relaxed text-[#333333]" id="sq-result-summary"></div>
+          <div class="sq-actions mt-4" id="sq-result-actions" aria-label="Share your result">
+            <button type="button" class="sq-action-btn" id="sq-copy">
+              <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="2" stroke="currentColor" stroke-width="1.7"></rect><path d="M13 7V5a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg>
+              <span>Copy summary</span>
+            </button>
+            <button type="button" class="sq-action-btn" id="sq-download">
+              <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0" aria-hidden="true"><path d="M10 3v9m0 0l3.5-3.5M10 12L6.5 8.5M4 15.5h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span>Download card</span>
+            </button>
+            <button type="button" class="sq-action-btn" id="sq-share">
+              <svg viewBox="0 0 20 20" fill="none" class="h-4 w-4 shrink-0" aria-hidden="true"><circle cx="15" cy="4.5" r="2" stroke="currentColor" stroke-width="1.6"></circle><circle cx="5" cy="10" r="2" stroke="currentColor" stroke-width="1.6"></circle><circle cx="15" cy="15.5" r="2" stroke="currentColor" stroke-width="1.6"></circle><path d="M6.8 9l6.4-3.5M6.8 11l6.4 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+              <span>Share result</span>
+            </button>
+          </div>
+          <div class="sq-result-bars mt-4" id="sq-result-bars"></div>
+          <div class="mt-4 grid gap-2 sm:grid-cols-3" id="sq-result-notes"></div>
+          <div class="sq-next mt-4">
+            <p class="sq-next-kicker">Keep going</p>
+            <div class="grid gap-2">
+              <a class="sq-next-card sq-next-primary" href="/tests/type-16/" data-sq-cta="type-16">
+                <span class="min-w-0">
+                  <strong>Take the full 16-type personality test</strong>
+                  <span>40 questions · about 6 minutes · free result</span>
+                </span>
+                <span class="sq-next-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="sq-next-card" href="/tests/study-habits/" data-sq-cta="study-habits">
+                <span class="min-w-0">
+                  <strong>Check your study habits</strong>
+                  <span>24 questions · about 4 minutes · free</span>
+                </span>
+                <span class="sq-next-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="sq-next-card" href="/sample-report/" data-sq-cta="sample-report">
+                <span class="min-w-0">
+                  <strong>See a sample detailed report</strong>
+                  <span>Preview the paid Elwyn report before you decide</span>
+                </span>
+                <span class="sq-next-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+          <div class="mt-4 flex items-center justify-between gap-3">
+            <button type="button" class="sq-retake" id="sq-retake">Retake quiz</button>
+            <a href="#all-tests" class="sq-link">See all free tests →</a>
+          </div>
+        </div>
+      </div>
+      <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] leading-relaxed text-violet-100/55">
+        <span>For self-reflection and fun. Not a diagnosis or a fixed label — your study habits can change.</span>
+        <a class="sq-guide-link" href="/guides/student-personality-quiz/" data-sq-guide data-track="student_quiz_guide_click">
+          Scoring &amp; guide →
+        </a>
+      </p>
+    </div>
+
+    <aside class="sq-sample" aria-label="Sample result preview">
+      <div class="mb-4 flex items-center justify-between gap-2">
+        <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-violet-100/70">Sample result</p>
+        <span class="rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-violet-100/80">12 demo answers</span>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="sq-sample-emoji" style={`background:${sampleTop.soft}`}>{sampleTop.emoji}</span>
+        <div class="min-w-0">
+          <p class="text-[11px] font-semibold uppercase tracking-wide text-violet-100/55">Top match · {sample.ranked[0].count} of 12</p>
+          <p class="mt-0.5 font-heading text-[26px] font-bold leading-tight text-white">{sampleTop.name}</p>
+          <p class="mt-1 text-sm text-violet-100/75">{sampleTop.tagline}</p>
+        </div>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-violet-100/80">{sampleTop.summary}</p>
+
+      <div class="sq-bars mt-4">
+        {sample.ranked.map((row) => {
+          const t = types.find((x) => x.key === row.key) ?? types[0];
+          return (
+            <div class="sq-bar-row" data-sample-key={row.key}>
+              <div class="mb-1 flex items-center justify-between gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 font-semibold text-white/85"><span>{t.emoji}</span>{t.name}</span>
+                <span class="text-violet-100/65">{row.count}/12</span>
+              </div>
+              <div class="h-2 w-full overflow-hidden rounded-full bg-white/10">
+                <span class="block h-full rounded-full" style={`width:${Math.max(8, row.pct)}%;background:${t.color}`}></span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <div class="mt-4 grid gap-2.5">
+        <div class="sq-sample-note">
+          <span class="sq-note-label">Study best</span>
+          <p>{sampleTop.study}</p>
+        </div>
+        <div class="sq-sample-note">
+          <span class="sq-note-label">In group projects</span>
+          <p>{sampleTop.group}</p>
+        </div>
+      </div>
+      <p class="mt-4 text-[11px] leading-relaxed text-violet-100/50">
+        Built from 12 demo answers. Your own result will use your real choices.
+      </p>
+    </aside>
+  </div>
+  <div id="sq-toast" class="sq-toast" role="status" aria-live="polite" data-show="false"></div>
+  <script is:inline type="application/json" id="sq-data" set:html={JSON.stringify(payload)}></script>
+</section>
+
+<style is:global>
+  .sq-hero {
+    background:
+      radial-gradient(110% 95% at 8% 0%, #2e1e86 0%, transparent 55%),
+      radial-gradient(85% 80% at 96% 6%, #621d75 0%, transparent 56%),
+      linear-gradient(165deg, #0d0b24 0%, #151039 55%, #1b1247 100%);
+  }
+  .sq-glow {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(72px);
+    pointer-events: none;
+  }
+  .sq-glow-a {
+    width: 24rem;
+    height: 24rem;
+    right: -8rem;
+    top: -12rem;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.46), transparent 65%);
+  }
+  .sq-glow-b {
+    width: 20rem;
+    height: 20rem;
+    left: -9rem;
+    bottom: -13rem;
+    background: radial-gradient(circle, rgba(217, 70, 239, 0.32), transparent 65%);
+  }
+  .sq-gradient-text {
+    background: linear-gradient(100deg, #ffffff 0%, #c4b5fd 40%, #f0abfc 72%, #fde68a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sq-dot {
+    width: 0.3rem;
+    height: 0.3rem;
+    border-radius: 9999px;
+    background: #c4b5fd;
+  }
+  .sq-card {
+    border-radius: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.97);
+    padding: 1.15rem;
+    box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.55);
+    color: #181b34;
+  }
+  @media (min-width: 640px) {
+    .sq-card {
+      padding: 1.4rem;
+    }
+  }
+  .sq-scenario {
+    margin: 0 0 0.9rem;
+    font-family: var(--aw-font-heading);
+    font-size: 1.08rem;
+    font-weight: 700;
+    line-height: 1.32;
+    color: #181b34;
+  }
+  @media (min-width: 640px) {
+    .sq-scenario {
+      font-size: 1.18rem;
+    }
+  }
+  .sq-options {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .sq-option {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 0.7rem;
+    border: 1px solid #e6e9ef;
+    border-radius: 1rem;
+    background: #fbfbff;
+    padding: 0.68rem 0.75rem;
+    text-align: left;
+    font-size: 0.88rem;
+    line-height: 1.35;
+    color: #25284a;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .sq-option:hover {
+    border-color: #a5a5ff;
+    background: #f4f4ff;
+    box-shadow: 0 8px 18px -14px rgba(97, 97, 255, 0.55);
+  }
+  .sq-option:focus-visible {
+    outline: 2px solid #6161ff;
+    outline-offset: 2px;
+  }
+  .sq-option.is-selected {
+    border-color: #6161ff;
+    background: #ededff;
+  }
+  .sq-option-letter {
+    display: inline-flex;
+    width: 1.65rem;
+    height: 1.65rem;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background: #ededff;
+    color: #452aea;
+    font-size: 0.72rem;
+    font-weight: 800;
+  }
+  .sq-option-text {
+    min-width: 0;
+  }
+  .sq-progress-bar {
+    display: block;
+    height: 100%;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, #6161ff, #c084fc);
+    transition: width 0.2s ease;
+  }
+  .sq-back,
+  .sq-retake,
+  .sq-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    font-weight: 700;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .sq-back {
+    border: 1px solid #e6e9ef;
+    background: #fff;
+    padding: 0.42rem 0.8rem;
+    font-size: 0.78rem;
+    color: #4b4d68;
+  }
+  .sq-back:hover {
+    border-color: #a5a5ff;
+    color: #452aea;
+  }
+  .sq-retake {
+    border: 0;
+    background: #6161ff;
+    padding: 0.62rem 1.1rem;
+    font-size: 0.84rem;
+    color: #fff;
+    cursor: pointer;
+  }
+  .sq-retake:hover {
+    background: #452aea;
+  }
+  .sq-link {
+    font-size: 0.8rem;
+    color: #452aea;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .sq-guide-link {
+    display: inline-flex;
+    align-items: center;
+    color: #ddd6fe;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .sq-guide-link:hover {
+    color: #fff;
+  }
+  .sq-result-emoji {
+    display: inline-flex;
+    width: 3rem;
+    height: 3rem;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    background: #ededff;
+    font-size: 1.5rem;
+  }
+  .sq-result-bars {
+    display: grid;
+    gap: 0.55rem;
+  }
+  .sq-bar-row > div:first-child {
+    margin-bottom: 0.28rem;
+  }
+  .sq-bar-row[data-key='focuser'] .sq-result-fill {
+    background: #6161ff;
+  }
+  .sq-note-card {
+    border: 1px solid #e6e9ef;
+    border-radius: 1rem;
+    background: #fff;
+    padding: 0.7rem;
+  }
+  .sq-note-label {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.64rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6161ff;
+  }
+  .sq-note-card p {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.42;
+    color: #3e415d;
+  }
+  .sq-sample {
+    min-width: 0;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+    padding: 1.2rem;
+    box-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+  }
+  @media (min-width: 640px) {
+    .sq-sample {
+      padding: 1.4rem;
+    }
+  }
+  .sq-sample-emoji {
+    display: inline-flex;
+    width: 2.9rem;
+    height: 2.9rem;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    font-size: 1.45rem;
+  }
+  .sq-bars {
+    display: grid;
+    gap: 0.65rem;
+  }
+  .sq-sample-note {
+    border-radius: 0.9rem;
+    background: rgba(255, 255, 255, 0.07);
+    padding: 0.65rem 0.75rem;
+  }
+  .sq-sample-note p {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: rgba(237, 233, 254, 0.88);
+  }
+  .sq-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  .sq-action-btn {
+    display: inline-flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    border: 1px solid #dcdff0;
+    border-radius: 0.85rem;
+    background: #fff;
+    padding: 0.58rem 0.4rem;
+    color: #33365a;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+  .sq-action-btn:hover {
+    border-color: #a5a5ff;
+    background: #f4f4ff;
+    color: #452aea;
+    transform: translateY(-1px);
+  }
+  .sq-action-btn:focus-visible {
+    outline: 2px solid #6161ff;
+    outline-offset: 2px;
+  }
+  .sq-action-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    transform: none;
+  }
+  .sq-next-kicker {
+    margin: 0 0 0.45rem;
+    font-size: 0.64rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #676879;
+  }
+  .sq-next-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    border: 1px solid #e6e9ef;
+    border-radius: 0.95rem;
+    background: #fbfbff;
+    padding: 0.62rem 0.75rem;
+    color: #25284a;
+    text-decoration: none;
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+  }
+  .sq-next-card:hover {
+    border-color: #a5a5ff;
+    background: #f4f4ff;
+    transform: translateY(-1px);
+  }
+  .sq-next-card:focus-visible {
+    outline: 2px solid #6161ff;
+    outline-offset: 2px;
+  }
+  .sq-next-primary {
+    border-color: #c7c7ff;
+    background: #f4f4ff;
+  }
+  .sq-next-card strong {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #181b34;
+  }
+  .sq-next-card span span {
+    display: block;
+    margin-top: 0.12rem;
+    font-size: 0.7rem;
+    line-height: 1.35;
+    color: #676879;
+  }
+  .sq-next-arrow {
+    flex: 0 0 auto;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #452aea;
+  }
+  .sq-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 1.25rem;
+    z-index: 70;
+    max-width: calc(100vw - 2rem);
+    transform: translate(-50%, 0.6rem);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 9999px;
+    background: #171a35;
+    padding: 0.6rem 1rem;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 18px 40px -18px rgba(23, 26, 53, 0.7);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .sq-toast[data-show='true'] {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+  @media (max-width: 420px) {
+    .sq-option {
+      padding: 0.6rem 0.65rem;
+      font-size: 0.84rem;
+      gap: 0.55rem;
+    }
+    .sq-card {
+      padding: 0.95rem;
+    }
+    .sq-sample {
+      padding: 1rem;
+    }
+    .sq-action-btn {
+      gap: 0.25rem;
+      padding: 0.55rem 0.25rem;
+      font-size: 0.66rem;
+    }
+    .sq-action-btn svg {
+      width: 0.85rem;
+      height: 0.85rem;
+    }
+  }
+</style>
+
+<script>
+  import { track } from '~/utils/track';
+  import {
+    buildStudentResultFilename,
+    buildStudentShareUrl,
+    decodeStudentAnswers,
+  } from '~/utils/studentQuiz';
+
+  type StudentType = {
+    key: string;
+    name: string;
+    emoji: string;
+    color: string;
+    soft: string;
+    tagline: string;
+    summary: string;
+    study: string;
+    group: string;
+    watchOut: string;
+  };
+  type StudentQuestion = { id: number; prompt: string; options: { key: string; text: string }[] };
+  type StudentQuizPayload = { types: StudentType[]; questions: StudentQuestion[] };
+
+  function initStudentQuiz() {
+    const root = document.querySelector<HTMLElement>('[data-student-quiz]');
+    if (!root || root.dataset.ready === '1') return;
+    const dataEl = document.getElementById('sq-data');
+    if (!dataEl?.textContent) return;
+    const payload = JSON.parse(dataEl.textContent) as StudentQuizPayload;
+    const { types, questions } = payload;
+    const typeByKey = new Map(types.map((t) => [t.key, t]));
+    const card = root.querySelector<HTMLElement>('#student-quiz');
+    if (!card) return;
+
+    root.dataset.ready = '1';
+    const questionView = card.querySelector<HTMLElement>('#sq-question-view');
+    const resultView = card.querySelector<HTMLElement>('#sq-result-view');
+    const progressLabel = card.querySelector<HTMLElement>('#sq-progress-label');
+    const progressBar = card.querySelector<HTMLElement>('#sq-progress-bar');
+    const scenario = card.querySelector<HTMLElement>('#sq-scenario');
+    const optionsWrap = card.querySelector<HTMLElement>('#sq-options');
+    const backBtn = card.querySelector<HTMLButtonElement>('#sq-back');
+    const hint = card.querySelector<HTMLElement>('#sq-hint');
+    const resultEmoji = card.querySelector<HTMLElement>('#sq-result-emoji');
+    const resultName = card.querySelector<HTMLElement>('#sq-result-name');
+    const resultTagline = card.querySelector<HTMLElement>('#sq-result-tagline');
+    const resultSummary = card.querySelector<HTMLElement>('#sq-result-summary');
+    const resultBars = card.querySelector<HTMLElement>('#sq-result-bars');
+    const resultNotes = card.querySelector<HTMLElement>('#sq-result-notes');
+    const retake = card.querySelector<HTMLButtonElement>('#sq-retake');
+    const copyBtn = card.querySelector<HTMLButtonElement>('#sq-copy');
+    const downloadBtn = card.querySelector<HTMLButtonElement>('#sq-download');
+    const shareBtn = card.querySelector<HTMLButtonElement>('#sq-share');
+    const toast = document.getElementById('sq-toast');
+    if (!questionView || !resultView || !optionsWrap || !progressLabel || !progressBar || !scenario) return;
+
+    let step = 0;
+    let answers: string[] = [];
+    let lastRanked: { key: string; count: number; pct: number }[] = [];
+    let started = false;
+    let toastTimer = 0;
+
+    function escapeHtml(value: string) {
+      return value.replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch] ?? ch);
+    }
+
+    function showToast(message: string) {
+      if (!toast) return;
+      toast.textContent = message;
+      toast.dataset.show = 'true';
+      if (toastTimer) window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => {
+        toast.dataset.show = 'false';
+      }, 2400);
+    }
+
+    async function copyText(text: string): Promise<boolean> {
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch {
+        /* fall through to the legacy path */
+      }
+      try {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.left = '-9999px';
+        area.style.top = '0';
+        document.body.appendChild(area);
+        area.select();
+        const ok = document.execCommand('copy');
+        area.remove();
+        return ok;
+      } catch {
+        return false;
+      }
+    }
+
+    function countAnswers() {
+      const counts = Object.fromEntries(types.map((t) => [t.key, 0])) as Record<string, number>;
+      for (const key of answers) if (key in counts) counts[key] += 1;
+      return types
+        .map((t) => ({ key: t.key, count: counts[t.key] ?? 0, pct: Math.round(((counts[t.key] ?? 0) / questions.length) * 100) }))
+        .sort((a, b) => b.count - a.count || types.findIndex((t) => t.key === a.key) - types.findIndex((t) => t.key === b.key));
+    }
+
+    function shareUrl(): string {
+      return buildStudentShareUrl(answers);
+    }
+
+    function writeShareParam() {
+      try {
+        const url = new URL(location.href);
+        url.searchParams.set('a', buildStudentShareUrl(answers).split('?a=')[1] || '');
+        history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+      } catch {
+        /* history is best-effort */
+      }
+    }
+
+    function clearShareParam() {
+      try {
+        const url = new URL(location.href);
+        if (!url.searchParams.has('a')) return;
+        url.searchParams.delete('a');
+        history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+      } catch {
+        /* history is best-effort */
+      }
+    }
+
+    function decodeShareParam(): string[] | null {
+      try {
+        return decodeStudentAnswers(new URLSearchParams(location.search).get('a'), questions.length);
+      } catch {
+        return null;
+      }
+    }
+
+    function buildSummary(): string {
+      const ranked = lastRanked.length ? lastRanked : countAnswers();
+      const top = typeByKey.get(ranked[0].key) ?? types[0];
+      const rows = ranked.map((row) => `${row.count}/${questions.length} ${typeByKey.get(row.key)?.name ?? row.key}`).join(' · ');
+      return [
+        `My Elwyn Student Personality Quiz result: ${top.name} — ${top.tagline}`,
+        `Scores: ${rows}`,
+        `How I study best: ${top.study}`,
+        `In group projects: ${top.group}`,
+        `One thing to try: ${top.watchOut}`,
+        `Take the free 12-question quiz: ${shareUrl()}`,
+      ].join('\n');
+    }
+
+    function roundRectPath(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number): void {
+      const radius = Math.min(r, w / 2, h / 2);
+      ctx.beginPath();
+      ctx.moveTo(x + radius, y);
+      ctx.arcTo(x + w, y, x + w, y + h, radius);
+      ctx.arcTo(x + w, y + h, x, y + h, radius);
+      ctx.arcTo(x, y + h, x, y, radius);
+      ctx.arcTo(x, y, x + w, y, radius);
+      ctx.closePath();
+    }
+
+    function wrapCanvasLines(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
+      const words = text.split(/\s+/).filter(Boolean);
+      const lines: string[] = [];
+      let line = '';
+      for (const word of words) {
+        const candidate = line ? `${line} ${word}` : word;
+        if (ctx.measureText(candidate).width <= maxWidth || !line) {
+          line = candidate;
+        } else {
+          lines.push(line);
+          line = word;
+        }
+      }
+      if (line) lines.push(line);
+      return lines;
+    }
+
+    async function drawResultCard(): Promise<Blob> {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 1350;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) throw new Error('Canvas is not available');
+      const ranked = lastRanked.length ? lastRanked : countAnswers();
+      const top = typeByKey.get(ranked[0].key) ?? types[0];
+      const font = 'Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif';
+
+      const bg = ctx.createLinearGradient(0, 0, 1080, 1350);
+      bg.addColorStop(0, '#100E2B');
+      bg.addColorStop(0.55, '#24205E');
+      bg.addColorStop(1, '#4A37D1');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 1080, 1350);
+
+      const glowA = ctx.createRadialGradient(930, -20, 0, 930, -20, 620);
+      glowA.addColorStop(0, 'rgba(139,139,255,0.58)');
+      glowA.addColorStop(1, 'rgba(139,139,255,0)');
+      ctx.fillStyle = glowA;
+      ctx.fillRect(0, 0, 1080, 720);
+
+      const glowB = ctx.createRadialGradient(40, 1340, 0, 40, 1340, 560);
+      glowB.addColorStop(0, 'rgba(255,0,217,0.20)');
+      glowB.addColorStop(1, 'rgba(255,0,217,0)');
+      ctx.fillStyle = glowB;
+      ctx.fillRect(0, 620, 1080, 730);
+
+      ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+      ctx.lineWidth = 1;
+      for (let x = 0; x <= 1080; x += 64) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, 740);
+        ctx.stroke();
+      }
+      for (let y = 0; y <= 740; y += 64) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(1080, y);
+        ctx.stroke();
+      }
+
+      ctx.textBaseline = 'alphabetic';
+      ctx.textAlign = 'left';
+      ctx.fillStyle = 'rgba(255,255,255,0.74)';
+      ctx.font = `700 24px ${font}`;
+      ctx.fillText('ELWYN  ·  STUDENT PERSONALITY QUIZ', 72, 88);
+
+      const kicker = 'Your student type';
+      ctx.font = `800 23px ${font}`;
+      const kickerWidth = ctx.measureText(kicker).width;
+      roundRectPath(ctx, 72, 124, kickerWidth + 46, 52, 26);
+      ctx.fillStyle = 'rgba(255,255,255,0.10)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.fillStyle = 'rgba(255,255,255,0.90)';
+      ctx.fillText(kicker, 95, 158);
+
+      ctx.textAlign = 'right';
+      ctx.fillStyle = 'rgba(255,255,255,0.72)';
+      ctx.font = `700 24px ${font}`;
+      ctx.fillText('12 of 12 answered', 1008, 158);
+      ctx.textAlign = 'left';
+
+      let y = 314;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `800 82px ${font}`;
+      const nameLines = wrapCanvasLines(ctx, top.name, 936).slice(0, 2);
+      for (const line of nameLines) {
+        ctx.fillText(line, 72, y);
+        y += 86;
+      }
+      y -= 86;
+
+      y += 62;
+      ctx.fillStyle = '#C9C6FF';
+      ctx.font = `600 34px ${font}`;
+      const taglineLines = wrapCanvasLines(ctx, top.tagline, 936).slice(0, 2);
+      for (const line of taglineLines) {
+        ctx.fillText(line, 72, y);
+        y += 44;
+      }
+      y -= 44;
+
+      y += 50;
+      ctx.fillStyle = 'rgba(255,255,255,0.74)';
+      ctx.font = `400 27px ${font}`;
+      const summaryLines = wrapCanvasLines(ctx, top.summary, 936).slice(0, 3);
+      for (const line of summaryLines) {
+        ctx.fillText(line, 72, y);
+        y += 37;
+      }
+
+      const boxTop = Math.max(y + 10, 610);
+      const boxHeight = 356;
+      roundRectPath(ctx, 72, boxTop, 936, boxHeight, 28);
+      ctx.fillStyle = 'rgba(255,255,255,0.075)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      ctx.font = `700 20px ${font}`;
+      ctx.fillText('YOUR SCORE', 104, boxTop + 44);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = 'rgba(255,255,255,0.58)';
+      ctx.font = `600 20px ${font}`;
+      ctx.fillText('12 questions', 976, boxTop + 44);
+      ctx.textAlign = 'left';
+
+      ranked.forEach((row, i) => {
+        const t = typeByKey.get(row.key) ?? types[0];
+        const rowY = boxTop + 92 + i * 64;
+        ctx.fillStyle = 'rgba(255,255,255,0.90)';
+        ctx.font = `600 23px ${font}`;
+        ctx.fillText(`${t.name}`, 104, rowY);
+        ctx.textAlign = 'right';
+        ctx.font = `700 23px ${font}`;
+        ctx.fillText(`${row.count}/12 · ${row.pct}%`, 976, rowY);
+        ctx.textAlign = 'left';
+
+        roundRectPath(ctx, 104, rowY + 14, 872, 13, 6.5);
+        ctx.fillStyle = 'rgba(255,255,255,0.12)';
+        ctx.fill();
+        roundRectPath(ctx, 104, rowY + 14, Math.max(28, (872 * row.count) / 12), 13, 6.5);
+        ctx.fillStyle = t.color;
+        ctx.fill();
+      });
+
+      let tipY = boxTop + boxHeight + 48;
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      ctx.font = `700 19px ${font}`;
+      ctx.fillText('HOW YOU STUDY BEST', 72, tipY);
+      ctx.fillStyle = 'rgba(255,255,255,0.90)';
+      ctx.font = `500 25px ${font}`;
+      let tipLines = wrapCanvasLines(ctx, top.study, 936).slice(0, 2);
+      for (const line of tipLines) {
+        tipY += 34;
+        ctx.fillText(line, 72, tipY);
+      }
+
+      tipY += 38;
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      ctx.font = `700 19px ${font}`;
+      ctx.fillText('IN GROUP PROJECTS', 72, tipY);
+      ctx.fillStyle = 'rgba(255,255,255,0.90)';
+      ctx.font = `500 25px ${font}`;
+      tipLines = wrapCanvasLines(ctx, top.group, 936).slice(0, 2);
+      for (const line of tipLines) {
+        tipY += 34;
+        ctx.fillText(line, 72, tipY);
+      }
+
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      ctx.font = `500 22px ${font}`;
+      ctx.fillText('What kind of student are you?', 72, 1254);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `700 28px ${font}`;
+      ctx.fillText('elwyn.app/tests', 72, 1298);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      ctx.font = `600 22px ${font}`;
+      ctx.fillText('Student Personality Quiz', 1008, 1298);
+      ctx.textAlign = 'left';
+
+      return new Promise<Blob>((resolve, reject) => {
+        canvas.toBlob((blob) => {
+          if (blob) resolve(blob);
+          else reject(new Error('Could not build the image'));
+        }, 'image/png');
+      });
+    }
+
+    function renderQuestion() {
+      questionView!.hidden = false;
+      resultView!.hidden = true;
+      const q = questions[step];
+      if (!q) return;
+      progressLabel!.textContent = `Question ${step + 1} of ${questions.length}`;
+      progressBar!.style.width = `${((step + 1) / questions.length) * 100}%`;
+      scenario!.textContent = q.prompt;
+      optionsWrap!.innerHTML = q.options
+        .map((opt, i) => {
+          const selected = answers[step] === opt.key ? ' is-selected' : '';
+          return `<button type="button" class="sq-option${selected}" data-sq-option="${escapeHtml(opt.key)}"><span class="sq-option-letter">${String.fromCharCode(65 + i)}</span><span class="sq-option-text">${escapeHtml(opt.text)}</span></button>`;
+        })
+        .join('');
+      if (backBtn) backBtn.hidden = step === 0;
+      if (hint) hint.textContent = step === 0 ? 'Tap the answer that fits you best.' : 'No wrong answers — go with your first instinct.';
+    }
+
+    function renderResult(source: 'quiz' | 'share_link' = 'quiz') {
+      questionView!.hidden = true;
+      resultView!.hidden = false;
+      const ranked = countAnswers();
+      lastRanked = ranked;
+      const top = typeByKey.get(ranked[0].key) ?? types[0];
+      if (resultEmoji) {
+        resultEmoji.textContent = top.emoji;
+        resultEmoji.style.background = top.soft;
+      }
+      if (resultName) resultName.textContent = top.name;
+      if (resultTagline) resultTagline.textContent = top.tagline;
+      if (resultSummary) resultSummary.textContent = top.summary;
+      if (resultBars) {
+        resultBars.innerHTML = ranked
+          .map((row) => {
+            const t = typeByKey.get(row.key) ?? types[0];
+            return `<div class="sq-bar-row" data-key="${escapeHtml(row.key)}"><div class="mb-1 flex items-center justify-between gap-2 text-xs"><span class="inline-flex items-center gap-1.5 font-semibold text-[#25284a]"><span>${t.emoji}</span>${escapeHtml(t.name)}</span><span class="text-[#676879]">${row.count}/${questions.length}</span></div><div class="h-2 w-full overflow-hidden rounded-full bg-[#E6E9EF]"><span class="block h-full rounded-full" style="width:${Math.max(8, row.pct)}%;background:${t.color}"></span></div></div>`;
+          })
+          .join('');
+      }
+      if (resultNotes) {
+        resultNotes.innerHTML = [
+          ['How you study best', top.study],
+          ['In group projects', top.group],
+          ['One thing to try', top.watchOut],
+        ]
+          .map(
+            ([label, text]) =>
+              `<div class="sq-note-card"><span class="sq-note-label">${escapeHtml(label)}</span><p>${escapeHtml(text)}</p></div>`,
+          )
+          .join('');
+      }
+      if (progressLabel) progressLabel.textContent = 'Your result';
+      if (progressBar) progressBar.style.width = '100%';
+      writeShareParam();
+      track('student_quiz_complete', {
+        top_type: top.key,
+        top_count: ranked[0].count,
+        total: questions.length,
+        source,
+      });
+    }
+
+    function choose(key: string) {
+      if (!started) {
+        started = true;
+        track('student_quiz_start', { question: 1 });
+      }
+      answers = answers.slice(0, step + 1);
+      answers[step] = key;
+      track('student_quiz_answer', { question: step + 1, type: key });
+      if (step < questions.length - 1) {
+        step += 1;
+        renderQuestion();
+      } else {
+        renderResult('quiz');
+      }
+    }
+
+    async function handleCopy() {
+      const ok = await copyText(buildSummary());
+      showToast(ok ? 'Summary copied — paste it anywhere' : 'Could not copy — try Download card instead.');
+      track('student_quiz_copy', { status: ok ? 'ok' : 'error' });
+    }
+
+    async function handleDownload() {
+      if (!downloadBtn) return;
+      downloadBtn.disabled = true;
+      try {
+        const blob = await drawResultCard();
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = buildStudentResultFilename(lastRanked[0]?.key ?? '');
+        link.rel = 'noopener';
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.setTimeout(() => URL.revokeObjectURL(url), 1500);
+        showToast('Result card saved');
+        track('student_quiz_download', { status: 'ok' });
+      } catch {
+        showToast('Could not save the card — try Copy summary instead.');
+        track('student_quiz_download', { status: 'error' });
+      } finally {
+        downloadBtn.disabled = false;
+      }
+    }
+
+    async function handleShare() {
+      const ranked = lastRanked.length ? lastRanked : countAnswers();
+      const top = typeByKey.get(ranked[0].key) ?? types[0];
+      const url = shareUrl();
+      const text = `My Elwyn Student Personality Quiz result: ${top.name} — ${top.tagline}`;
+      if (typeof navigator.share === 'function') {
+        try {
+          await navigator.share({ title: 'Student Personality Quiz | Elwyn', text, url });
+          showToast('Shared');
+          track('student_quiz_share', { method: 'native' });
+          return;
+        } catch (err) {
+          if (err instanceof Error && err.name === 'AbortError') return;
+        }
+      }
+      const ok = await copyText(`${text}\n${url}`);
+      showToast(ok ? 'Result link copied — paste it into a chat' : 'Could not copy — use the page link instead.');
+      track('student_quiz_share', { method: ok ? 'copy_fallback' : 'failed' });
+    }
+
+    optionsWrap.addEventListener('click', (ev) => {
+      const btn = (ev.target as Element | null)?.closest?.('[data-sq-option]') as HTMLElement | null;
+      if (!btn) return;
+      choose(btn.dataset.sqOption || '');
+    });
+    backBtn?.addEventListener('click', () => {
+      if (step > 0) {
+        step -= 1;
+        renderQuestion();
+      }
+    });
+    retake?.addEventListener('click', () => {
+      step = 0;
+      answers = [];
+      lastRanked = [];
+      started = false;
+      clearShareParam();
+      renderQuestion();
+      track('student_quiz_retake');
+    });
+    copyBtn?.addEventListener('click', () => { void handleCopy(); });
+    downloadBtn?.addEventListener('click', () => { void handleDownload(); });
+    shareBtn?.addEventListener('click', () => { void handleShare(); });
+    card.addEventListener('click', (ev) => {
+      const link = (ev.target as Element | null)?.closest?.('[data-sq-cta]') as HTMLElement | null;
+      if (!link) return;
+      track('student_quiz_cta_click', { target: link.dataset.sqCta || '' });
+    });
+
+    const restored = decodeShareParam();
+    track('student_quiz_view');
+    if (restored) {
+      answers = restored.slice();
+      step = questions.length - 1;
+      started = true;
+      renderResult('share_link');
+      track('student_quiz_share_open', { top_type: lastRanked[0]?.key || '' });
+    } else {
+      if (new URLSearchParams(location.search).has('a')) {
+        clearShareParam();
+        track('student_quiz_restore_invalid');
+      }
+      renderQuestion();
+    }
+  }
+
+  initStudentQuiz();
+  document.addEventListener('astro:page-load', initStudentQuiz);
+</script>

@@ -3,6 +3,7 @@ import PageLayout from '~/layouts/PageLayout.astro';
 import StructuredData from '~/components/common/StructuredData.astro';
 import AmbientBlobs from '~/components/common/AmbientBlobs.astro';
 import TestCard from '~/components/common/TestCard.astro';
+import StudentQuizHero from '~/components/pages/StudentQuizHero.astro';
 import { TESTS } from '~/data/tests/index';
 import { getLocalizedTest } from '~/data/tests/localized';
 import type { TestDef } from '~/data/tests/types';
@@ -16,28 +17,57 @@ export interface Props {
 const { lang = 'en' } = Astro.props;
 const m = getMessages(lang);
 const p = (path: string) => localePath(lang, path);
+const isStudentLanding = lang === 'en';
 const tests = TESTS.map((t) => getLocalizedTest(t.slug, lang) ?? t);
 const searchText = (t: TestDef) => [t.title, t.navTitle, t.tagline, ...(t.highlights ?? [])].join(' ').toLowerCase();
 
-const metadata = {
-  title: m.meta.testsIndexTitle,
-  description: m.meta.testsIndexDescription,
-  robots: { index: true, follow: true },
-};
+const studentTitle = 'Student Personality Quiz — Free 3-Minute Test, No Sign-Up';
+const studentDescription =
+  'Take a free 12-question student personality quiz. See your study style, group-project role and how you handle stress in 3 minutes — no sign-up, instant result.';
 
-const schema = [
+const metadata = isStudentLanding
+  ? {
+      title: studentTitle,
+      description: studentDescription,
+      robots: { index: true, follow: true },
+      ignoreTitleTemplate: true,
+    }
+  : {
+      title: m.meta.testsIndexTitle,
+      description: m.meta.testsIndexDescription,
+      robots: { index: true, follow: true },
+    };
+
+const schema: Array<Record<string, unknown>> = [];
+if (isStudentLanding) {
+  schema.push({
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Elwyn Student Personality Quiz',
+    applicationCategory: 'EducationalApplication',
+    operatingSystem: 'Web',
+    inLanguage: lang,
+    url: `https://elwyn.app${p('/tests/')}`,
+    description: studentDescription,
+    brand: { '@type': 'Brand', name: 'Elwyn' },
+    publisher: { '@type': 'Organization', name: 'Elwyn', url: 'https://elwyn.app/' },
+    isPartOf: { '@type': 'WebSite', name: 'Elwyn', url: `https://elwyn.app${p('/')}` },
+    offers: [{ '@type': 'Offer', name: 'Free quiz result', price: '0', priceCurrency: 'USD' }],
+  });
+}
+schema.push(
   {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: m.nav.home, item: `https://elwyn.app${p('/')}` },
-      { '@type': 'ListItem', position: 2, name: m.tests.h1, item: `https://elwyn.app${p('/tests/')}` },
+      { '@type': 'ListItem', position: 2, name: isStudentLanding ? 'Tests' : m.tests.h1, item: `https://elwyn.app${p('/tests/')}` },
     ],
   },
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: m.tests.h1,
+    name: isStudentLanding ? 'All free self-assessments' : m.tests.h1,
     inLanguage: lang,
     itemListElement: tests.map((t, i) => ({
       '@type': 'ListItem',
@@ -46,19 +76,30 @@ const schema = [
       url: `https://elwyn.app${p(`/tests/${t.slug}/`)}`,
     })),
   },
-];
+);
 ---
 
 <PageLayout metadata={metadata} language={lang} path="/tests/" alternates>
   <StructuredData slot="head" schema={schema} />
+  {isStudentLanding && <StudentQuizHero />}
   <div class="relative isolate overflow-hidden">
     <AmbientBlobs />
-    <section class="mx-auto max-w-6xl px-4 py-14 md:py-20">
-      <div class="mb-10 max-w-2xl">
-        <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">{m.tests.eyebrow}</p>
-        <h1 class="mb-4 text-3xl font-bold font-heading md:text-4xl">{m.tests.h1}</h1>
-        <p class="text-lg text-muted">{m.tests.intro}</p>
-      </div>
+    <section id="all-tests" class:list={['mx-auto max-w-6xl scroll-mt-20 px-4', isStudentLanding ? 'pb-16 pt-9 md:pb-20 md:pt-12' : 'py-14 md:py-20']}>
+      {isStudentLanding ? (
+        <div class="mb-8 max-w-2xl">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">More free tests</p>
+          <h2 class="mb-3 text-3xl font-bold font-heading md:text-4xl">All free self-assessments</h2>
+          <p class="text-lg text-muted">
+            Explore 13 honest self-assessments — from learning style and study habits to friendship style and career fit.
+          </p>
+        </div>
+      ) : (
+        <div class="mb-10 max-w-2xl">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wide text-secondary">{m.tests.eyebrow}</p>
+          <h1 class="mb-4 text-3xl font-bold font-heading md:text-4xl">{m.tests.h1}</h1>
+          <p class="text-lg text-muted">{m.tests.intro}</p>
+        </div>
+      )}
 
       <div class="mb-8 max-w-md">
         <label class="sr-only" for="tests-search">{m.tests.searchPlaceholder}</label>

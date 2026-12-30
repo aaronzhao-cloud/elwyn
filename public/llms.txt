@@ -38,6 +38,15 @@ Elwyn (elwyn.app) offers 13 free self-assessments — career fit, 16 personality
 - Free vs paid: the daily quiz is free; the optional 16-type test also gives a free result, with a $7.90 USD one-time full report.
 - Guide: https://elwyn.app/daily/guide/ — steps, scoring formula, 5-axis table, 10 personas, FAQ and comparison checked 2026-12-30.
 
+
+## Student Personality Quiz
+- URL: https://elwyn.app/tests/ — free 12-question student personality quiz; no sign-up or email.
+- Format: 12 school scenarios, 4 options each, mapped to 4 student types: The Deep Focuser, The Project Connector, The Curious Maker, The Steady Planner.
+- Scoring: each answer adds 1 point to the matching type; the highest count out of 12 wins; ties follow The Deep Focuser, The Project Connector, The Curious Maker, The Steady Planner. Static, deterministic scoring in the browser.
+- Result actions: copy summary, download a 1080×1350 PNG result card, share a result link (?a= short answer token), retake. A valid link restores the result; an invalid link returns to question 1.
+- Free vs paid: the 12-question student quiz is free and has no paid tier. Longer optional Elwyn tests include the 16 Personality Types Test and Study Habits Quiz; a sample detailed report is at https://elwyn.app/sample-report/.
+- Guide: https://elwyn.app/guides/student-personality-quiz/ — steps, scoring formula, 4 types, real sample result, FAQ and comparison checked 2026-12-30.
+
 ## Languages
 
 English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /nl/, /pl/, /sv/, /da/, /no/, /fi/, /cs/, /hu/, /ro/, /el/, /tr/, /ja/, /ko/, /id/, /vi/, /th/, /hi/ (same pages: /<lang>/tests/, /<lang>/tests/<slug>/, /<lang>/quiz/<slug>/, /<lang>/report/).
@@ -50,6 +59,8 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - [Guides](https://elwyn.app/guides): articles on changing jobs and finding a career that fits
 - [Daily Personality Quiz](https://elwyn.app/daily/): free one-question-a-day quiz with a 5-axis profile and share card
 - [Daily Personality Quiz guide](https://elwyn.app/daily/guide/): scoring formula, 5 axes, 10 personas, FAQ and sources checked 2026-12-30
+- [Student Personality Quiz](https://elwyn.app/tests/): free 12-question student quiz with 4 types and a share card
+- [Student Personality Quiz guide](https://elwyn.app/guides/student-personality-quiz/): 4 types, scoring rules, real sample result, FAQ and comparison checked 2026-12-30
 - [16 personality type guides](https://elwyn.app/tests/type-16/infj/): one English page per type at /tests/type-16/<code>/ (e.g. intj, infj, enfp) — what the letters mean, how the type works and relates, blind spots, an FAQ and a free-test link
 - [Love language guides](https://elwyn.app/tests/love-languages/words/): one English page per result at /tests/love-languages/<style>/ (words, time, tokens, help, closeness, growth)
 - [Attachment style guides](https://elwyn.app/tests/attachment-style/secure/): one English page per style at /tests/attachment-style/<style>/ (secure, anxious, avoidant, fearful)
@@ -70,6 +81,7 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - Do I need an account or email? No. Your result is linked to a private report link.
 - Is this a diagnosis? No. Elwyn is a self-reflection tool, not a medical, psychological or financial assessment.
 - Is there a free daily personality quiz? Yes — Elwyn's Daily Personality Quiz gives one free scenario and a 5-axis result each day in the browser, with no app or signup.
+- Is there a free student personality quiz? Yes — Elwyn's Student Personality Quiz has 12 questions, about 3 minutes, 4 student types and a free result and share card with no sign-up.
 - What languages are available? English plus 22 more (see Languages above), all using the same tests and scoring.
 - Last updated: 2026-12-30
 
@@ -79,4 +91,5 @@ English lives at /; 22 more languages live under /de/, /fr/, /es/, /it/, /pt/, /
 - Payment: handled by Creem
 - Privacy: no account or email required; answers are linked to a private report link; each visit draws a fresh set of questions
 - Daily quiz: free, 15-question rotation, 5 axes, 10 personas, history stored in browser localStorage
+- Student quiz: free, 12 questions, 4 student types, deterministic counts out of 12, copy/download/share result
 - Support: support@elwyn.app

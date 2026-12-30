@@ -1,0 +1,613 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import { buildGuideSchema } from '~/utils/guide-schema';
+import {
+  STUDENT_QUIZ_GUIDE_CHECKED_AT,
+  STUDENT_QUIZ_GUIDE_DESCRIPTION,
+  STUDENT_QUIZ_GUIDE_FAQ,
+  STUDENT_QUIZ_GUIDE_HEADLINE,
+  STUDENT_QUIZ_GUIDE_PATH,
+  STUDENT_QUIZ_GUIDE_SAMPLE,
+  STUDENT_QUIZ_GUIDE_SOURCES,
+  STUDENT_QUIZ_GUIDE_TITLE,
+  STUDENT_QUIZ_GUIDE_TYPES,
+  STUDENT_QUIZ_GUIDE_URL,
+} from '~/utils/studentQuizGuide';
+
+const metadata = {
+  title: STUDENT_QUIZ_GUIDE_TITLE,
+  ignoreTitleTemplate: true,
+  description: STUDENT_QUIZ_GUIDE_DESCRIPTION,
+  canonical: STUDENT_QUIZ_GUIDE_URL,
+  robots: { index: true, follow: true },
+};
+const schema = buildGuideSchema({
+  title: STUDENT_QUIZ_GUIDE_TITLE,
+  description: STUDENT_QUIZ_GUIDE_DESCRIPTION,
+  path: STUDENT_QUIZ_GUIDE_PATH,
+  faq: STUDENT_QUIZ_GUIDE_FAQ,
+  datePublished: STUDENT_QUIZ_GUIDE_CHECKED_AT,
+});
+const sampleTop = STUDENT_QUIZ_GUIDE_TYPES.find((t) => t.key === 'planner') ?? STUDENT_QUIZ_GUIDE_TYPES[0];
+const sampleRows = STUDENT_QUIZ_GUIDE_SAMPLE.map((row) => ({
+  ...row,
+  type: STUDENT_QUIZ_GUIDE_TYPES.find((t) => t.key === row.key) ?? STUDENT_QUIZ_GUIDE_TYPES[0],
+}));
+---
+
+<PageLayout
+  metadata={metadata}
+  language="en"
+  path="/guides/student-personality-quiz/"
+  alternates={false}
+  showLanguageSwitcher={false}
+>
+  <StructuredData slot="head" schema={schema} />
+
+  <article class="sqg-stage relative isolate overflow-hidden">
+    <div class="relative mx-auto w-full max-w-5xl min-w-0 px-4 py-10 md:px-6 md:py-14">
+      <nav aria-label="Breadcrumb" class="text-xs font-semibold text-muted">
+        <a class="hover:text-primary" href="/">Elwyn</a>
+        <span class="mx-1.5 text-line">/</span>
+        <a class="hover:text-primary" href="/guides/">Guides</a>
+        <span class="mx-1.5 text-line">/</span>
+        <span class="text-heading">Student personality quiz</span>
+      </nav>
+
+      <header class="mt-6 grid min-w-0 gap-8 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] lg:items-start">
+        <div class="min-w-0">
+          <p class="sqg-eyebrow">Student Personality Quiz · Guide</p>
+          <h1 class="mt-3 max-w-3xl font-heading text-[2.15rem] font-bold leading-[1.06] tracking-[-0.035em] text-heading md:text-[3rem]">
+            {STUDENT_QUIZ_GUIDE_HEADLINE}
+          </h1>
+          <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+            The short answer: Elwyn's Student Personality Quiz gives you 12 quick school scenarios, then shows one of
+            four student types, a score out of 12 for each type and three practical study tips — free, in your browser,
+            with no account or email. This page explains the exact scoring rules, shows a real sample result, and
+            compares it with other student personality tests.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a class="btn btn-primary" href="/tests/" data-track="student_quiz_guide_cta" data-track-placement="hero">
+              Start the free quiz
+            </a>
+            <span class="text-sm text-muted">12 questions · about 3 minutes · no sign-up</span>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold text-muted">
+            <span class="sqg-pill">4 student types</span>
+            <span class="sqg-pill">Deterministic scoring</span>
+            <span class="sqg-pill">Copy · download · share link</span>
+          </div>
+        </div>
+
+        <aside class="sqg-sample min-w-0" aria-label="Real sample result">
+          <div class="flex items-center justify-between gap-2">
+            <p class="text-[11px] font-bold uppercase tracking-[0.15em] text-violet-100/70">Sample result</p>
+            <span class="rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-violet-100/80">12 demo answers</span>
+          </div>
+          <div class="mt-4 flex items-start gap-3">
+            <span class="sqg-sample-emoji" style={`background:${sampleTop.soft}`}>{sampleTop.emoji}</span>
+            <div class="min-w-0">
+              <p class="text-[11px] font-semibold uppercase tracking-wide text-violet-100/55">Top match · 5 of 12</p>
+              <p class="mt-0.5 font-heading text-[1.55rem] font-bold leading-tight text-white">{sampleTop.name}</p>
+              <p class="mt-1 text-sm text-violet-100/75">{sampleTop.tagline}</p>
+            </div>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-violet-100/80">{sampleTop.summary}</p>
+
+          <div class="mt-5 grid gap-2.5">
+            {
+              sampleRows.map((row) => (
+                <div>
+                  <div class="mb-1 flex items-center justify-between gap-2 text-xs">
+                    <span class="inline-flex items-center gap-1.5 font-semibold text-white/85">
+                      <span>{row.type.emoji}</span>
+                      {row.type.name}
+                    </span>
+                    <span class="text-violet-100/65">{row.count}/12 · {row.pct}%</span>
+                  </div>
+                  <div class="h-2 w-full overflow-hidden rounded-full bg-white/10">
+                    <span class="block h-full rounded-full" style={`width:${Math.max(8, row.pct)}%;background:${row.type.color}`} />
+                  </div>
+                </div>
+              ))
+            }
+          </div>
+          <p class="mt-4 text-[11px] leading-relaxed text-violet-100/50">
+            Calculated from the 12 demo answers on /tests/ with the same counting rules as the live quiz.
+          </p>
+        </aside>
+      </header>
+
+      <section class="sqg-quick mt-10" aria-label="Quick facts">
+        <div>
+          <span class="sqg-quick-num">12</span>
+          <span class="sqg-quick-label">scenario questions</span>
+        </div>
+        <div>
+          <span class="sqg-quick-num">~3 min</span>
+          <span class="sqg-quick-label">to finish</span>
+        </div>
+        <div>
+          <span class="sqg-quick-num">4</span>
+          <span class="sqg-quick-label">student types</span>
+        </div>
+        <div>
+          <span class="sqg-quick-num">$0</span>
+          <span class="sqg-quick-label">free result</span>
+        </div>
+      </section>
+
+      <section class="mt-10 rounded-[26px] border border-line bg-page p-5 shadow-sm md:p-7" aria-labelledby="guide-steps">
+        <p class="sqg-kicker">How to take it</p>
+        <h2 id="guide-steps" class="mt-1.5 font-heading text-2xl font-bold tracking-[-0.02em] text-heading">
+          Four steps from question to result
+        </h2>
+        <ol class="mt-4 grid gap-3 text-base leading-relaxed text-muted md:grid-cols-2">
+          <li class="sqg-step">
+            <span class="sqg-num">1</span>
+            <strong class="block text-heading">Open the free quiz</strong>
+            <p class="m-0">
+              Go to <a class="sqg-link" href="/tests/">elwyn.app/tests/</a>. Question 1 is already on screen — no
+              sign-up, email or app download.
+            </p>
+          </li>
+          <li class="sqg-step">
+            <span class="sqg-num">2</span>
+            <strong class="block text-heading">Pick the answer that sounds most like you</strong>
+            <p class="m-0">
+              Each of the 12 school scenarios has four options. There are no right or wrong answers; go with your first
+              instinct. You can use Back to change an earlier answer.
+            </p>
+          </li>
+          <li class="sqg-step">
+            <span class="sqg-num">3</span>
+            <strong class="block text-heading">Read your student type and four scores</strong>
+            <p class="m-0">
+              After question 12, Elwyn shows your top type, a short summary, your four counts out of 12 and three tips:
+              how you study best, what you bring to group projects and one thing to try.
+            </p>
+          </li>
+          <li class="sqg-step">
+            <span class="sqg-num">4</span>
+            <strong class="block text-heading">Keep it or share it</strong>
+            <p class="m-0">
+              Copy a text summary, download a 1080×1350 PNG card, or share a link that restores your result. Retake
+              quiz starts again from question 1.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-scoring">
+        <p class="sqg-kicker">Scoring &amp; method</p>
+        <h2 id="guide-scoring" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          How your student type is calculated
+        </h2>
+        <p class="mt-3 text-lg leading-relaxed text-muted">
+          Every option points to one of the four types. Elwyn counts your answers and shows the full breakdown — the math
+          is deterministic and happens in your browser; no model writes your score.
+        </p>
+        <div class="mt-5 grid gap-4 md:grid-cols-2">
+          <div class="sqg-card">
+            <h3 class="font-heading text-lg font-bold text-heading">1. One point per answer</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Each of the 12 questions has four options, and each option maps to exactly one type: Deep Focuser,
+              Project Connector, Curious Maker or Steady Planner.
+            </p>
+          </div>
+          <div class="sqg-card">
+            <h3 class="font-heading text-lg font-bold text-heading">2. Count the matches</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Elwyn adds one point to the matching type for each answer you pick. The four counts always add up to 12.
+            </p>
+          </div>
+          <div class="sqg-card">
+            <h3 class="font-heading text-lg font-bold text-heading">3. Highest count wins</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              The type with the most answers is your top result. Each bar shows the raw count out of 12 and the rounded
+              percentage of your answers.
+            </p>
+          </div>
+          <div class="sqg-card">
+            <h3 class="font-heading text-lg font-bold text-heading">4. Fixed tie-break order</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              If two types have the same top count, the order is: Deep Focuser, Project Connector, Curious Maker, Steady
+              Planner. The type listed first wins the tie.
+            </p>
+          </div>
+        </div>
+        <p class="mt-4 rounded-2xl border border-line bg-page p-4 text-sm leading-relaxed text-muted">
+          <strong class="text-heading">Worked sample (real):</strong> the 12 demo answers on the quiz page produce
+          Steady Planner 5/12, Deep Focuser 4/12, Project Connector 2/12 and Curious Maker 1/12 — so the sample result
+          is <strong class="text-heading">The Steady Planner</strong>. Your own result uses your real choices.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-types">
+        <p class="sqg-kicker">The four types</p>
+        <h2 id="guide-types" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          What each student type means
+        </h2>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          {
+            STUDENT_QUIZ_GUIDE_TYPES.map((type) => (
+              <div class="sqg-type-card" style={`--type-color:${type.color};--type-soft:${type.soft}`}>
+                <div class="flex items-start gap-3">
+                  <span class="sqg-type-emoji">{type.emoji}</span>
+                  <div class="min-w-0">
+                    <h3 class="font-heading text-lg font-bold text-heading">{type.name}</h3>
+                    <p class="mt-0.5 text-sm font-semibold text-secondary">{type.tagline}</p>
+                  </div>
+                </div>
+                <p class="mt-2 text-sm leading-relaxed text-muted">{type.summary}</p>
+                <dl class="mt-3 space-y-2 text-sm leading-relaxed">
+                  <div>
+                    <dt class="font-bold text-heading">Study best</dt>
+                    <dd class="m-0 text-muted">{type.study}</dd>
+                  </div>
+                  <div>
+                    <dt class="font-bold text-heading">In group projects</dt>
+                    <dd class="m-0 text-muted">{type.group}</dd>
+                  </div>
+                  <div>
+                    <dt class="font-bold text-heading">One thing to try</dt>
+                    <dd class="m-0 text-muted">{type.watchOut}</dd>
+                  </div>
+                </dl>
+              </div>
+            ))
+          }
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          These are Elwyn's own lightweight student descriptions for self-reflection — not a clinical Big Five, MBTI or
+          diagnostic scale. For a longer personality breakdown, try the{' '}
+          <a class="sqg-link" href="/tests/type-16/">16 Personality Types Test</a> or the{' '}
+          <a class="sqg-link" href="/tests/study-habits/">Study Habits Quiz</a>.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-free-paid">
+        <p class="sqg-kicker">Free vs paid</p>
+        <h2 id="guide-free-paid" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          What you get for free
+        </h2>
+        <div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-page">
+          <table class="w-full min-w-[600px] text-left text-sm">
+            <thead class="border-b border-line text-xs uppercase tracking-wide text-muted">
+              <tr>
+                <th class="px-4 py-3">Feature</th>
+                <th class="px-4 py-3">Student Personality Quiz</th>
+                <th class="px-4 py-3">Other Elwyn tests (optional)</th>
+              </tr>
+            </thead>
+            <tbody class="text-muted">
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Price</td>
+                <td class="px-4 py-3">Free; no paid tier for this quiz</td>
+                <td class="px-4 py-3">Free result; optional full report is a separate one-time purchase</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">What you get</td>
+                <td class="px-4 py-3">12 questions, top type, 4 scores out of 12, 3 tips, copy/download/share</td>
+                <td class="px-4 py-3">Longer tests with a free result and optional deeper report</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Account needed</td>
+                <td class="px-4 py-3">No</td>
+                <td class="px-4 py-3">No</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-heading">Time</td>
+                <td class="px-4 py-3">About 3 minutes</td>
+                <td class="px-4 py-3">About 4–8 minutes depending on the test</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          Curious what the paid side of Elwyn looks like? <a class="sqg-link" href="/sample-report/">View a sample report</a>{' '}
+          or <a class="sqg-link" href="/tests/">browse all free tests</a>.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-compare">
+        <p class="sqg-kicker">Comparison</p>
+        <h2 id="guide-compare" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          How Elwyn compares with other student personality tests
+        </h2>
+        <p class="mt-3 text-lg leading-relaxed text-muted">
+          We checked these public pages on {STUDENT_QUIZ_GUIDE_CHECKED_AT}. Details can change, so use the source links
+          below as the final word.
+        </p>
+        <div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-page">
+          <table class="w-full min-w-[760px] text-left text-sm">
+            <thead class="border-b border-line text-xs uppercase tracking-wide text-muted">
+              <tr>
+                <th class="px-4 py-3">Product</th>
+                <th class="px-4 py-3">Format</th>
+                <th class="px-4 py-3">Time</th>
+                <th class="px-4 py-3">Access</th>
+              </tr>
+            </thead>
+            <tbody class="text-muted">
+              <tr class="border-b border-line bg-surface/40">
+                <td class="px-4 py-3 font-bold text-heading">Elwyn Student Personality Quiz</td>
+                <td class="px-4 py-3">12 school scenarios, 4 student types, counts out of 12, study/group tips, share card</td>
+                <td class="px-4 py-3">About 3 minutes</td>
+                <td class="px-4 py-3">Web, free, no sign-up or email</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">MyPeeps for Teachers</td>
+                <td class="px-4 py-3">12 questions, 16 team roles; classroom activity included</td>
+                <td class="px-4 py-3">About 3 minutes</td>
+                <td class="px-4 py-3">Web, free for teachers, no sign-up or email reported</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Big Five for Teachers</td>
+                <td class="px-4 py-3">IPIP-50, 50 questions; anonymous classroom summary</td>
+                <td class="px-4 py-3">About 7 minutes</td>
+                <td class="px-4 py-3">Web, free for classroom use</td>
+              </tr>
+              <tr class="border-b border-line">
+                <td class="px-4 py-3 font-bold text-heading">Big Five Test for Educators</td>
+                <td class="px-4 py-3">120 questions; up to 100 participants; 40+ languages; adult-oriented</td>
+                <td class="px-4 py-3">About 10 minutes</td>
+                <td class="px-4 py-3">Web, free, no registration reported</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-heading">How Well Do You Really Know</td>
+                <td class="px-4 py-3">12 questions, 4 types; positioned as a student ice-breaker</td>
+                <td class="px-4 py-3">About 2 minutes</td>
+                <td class="px-4 py-3">Web, free, no account reported</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          Elwyn's angle is narrow on purpose: a 3-minute student quiz you can finish on a phone, with the full count
+          breakdown and a card you can keep — plus a longer 16-type test and study-habits quiz if you want to go deeper.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="guide-faq" id="faq">
+        <p class="sqg-kicker">FAQ</p>
+        <h2 id="guide-faq" class="mt-1.5 font-heading text-3xl font-bold tracking-[-0.025em] text-heading">
+          Student Personality Quiz FAQ
+        </h2>
+        <div class="mt-4 grid gap-3 md:grid-cols-2">
+          {
+            STUDENT_QUIZ_GUIDE_FAQ.map((item) => (
+              <div class="rounded-2xl border border-line bg-page p-4 md:p-5">
+                <h3 class="font-heading text-base font-bold leading-snug text-heading md:text-lg">{item.q}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted md:text-[15px]">{item.a}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="mt-10 rounded-[26px] border border-line bg-page p-5 md:p-7" aria-labelledby="guide-sources">
+        <p class="sqg-kicker">Sources &amp; verification</p>
+        <h2 id="guide-sources" class="mt-1.5 font-heading text-2xl font-bold tracking-[-0.02em] text-heading">
+          Where these details come from
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          Elwyn product details match the live page and scoring code on {STUDENT_QUIZ_GUIDE_CHECKED_AT}. Competitor
+          details come from their public pages checked on the same date.
+        </p>
+        <ul class="mt-4 space-y-3 text-sm leading-relaxed text-muted">
+          {
+            STUDENT_QUIZ_GUIDE_SOURCES.map((source) => (
+              <li>
+                <a class="sqg-link font-semibold" href={source.href} rel="noopener noreferrer">
+                  {source.label}
+                </a>
+                <span class="ml-1">— {source.note}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="mt-4 text-xs text-muted">Checked: {STUDENT_QUIZ_GUIDE_CHECKED_AT}</p>
+      </section>
+
+      <section class="mt-10 rounded-[26px] bg-[#171A35] p-6 text-white md:p-8">
+        <p class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#C9C6FF]">Try it free</p>
+        <h2 class="mt-2 font-heading text-2xl font-bold tracking-[-0.02em] md:text-3xl">
+          12 questions. About 3 minutes.
+        </h2>
+        <p class="mt-2 max-w-xl text-sm leading-relaxed text-white/70">
+          Answer the student scenarios and see your type, your four scores and a share card you can keep.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="/tests/" data-track="student_quiz_guide_cta" data-track-placement="footer">
+            Start the free quiz
+          </a>
+          <a class="sqg-dark-link" href="/tests/type-16/">Explore the 16-type test</a>
+          <a class="sqg-dark-link" href="/guides/">All guides</a>
+        </div>
+      </section>
+    </div>
+  </article>
+</PageLayout>
+
+<style is:global>
+  .sqg-stage {
+    background:
+      radial-gradient(46rem 28rem at 8% -8%, var(--aw-color-tint-purple) 0%, transparent 70%),
+      radial-gradient(42rem 24rem at 96% 4%, var(--aw-color-tint-blue) 0%, transparent 72%),
+      var(--aw-color-bg-page);
+  }
+  .dark .sqg-stage {
+    background:
+      radial-gradient(46rem 28rem at 8% -8%, rgba(70, 62, 180, 0.28) 0%, transparent 70%),
+      radial-gradient(42rem 24rem at 96% 4%, rgba(30, 72, 140, 0.3) 0%, transparent 72%),
+      var(--aw-color-bg-page);
+  }
+  .sqg-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid color-mix(in srgb, var(--aw-color-primary) 16%, transparent);
+    border-radius: 9999px;
+    background: color-mix(in srgb, var(--aw-color-bg-page) 72%, transparent);
+    color: var(--aw-color-text-muted);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .sqg-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.32rem 0.7rem;
+    border: 1px solid var(--aw-color-line);
+    border-radius: 9999px;
+    background: var(--aw-color-bg-page);
+  }
+  .sqg-kicker {
+    margin: 0;
+    color: var(--aw-color-primary);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .sqg-sample {
+    border-radius: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background:
+      radial-gradient(120% 100% at 10% 0%, #2e1e86 0%, transparent 58%),
+      linear-gradient(160deg, #151039 0%, #1b1247 100%);
+    padding: 1.25rem;
+    box-shadow: 0 30px 60px -28px rgba(20, 16, 60, 0.55);
+  }
+  @media (min-width: 768px) {
+    .sqg-sample {
+      padding: 1.5rem;
+    }
+  }
+  .sqg-sample-emoji {
+    display: inline-flex;
+    width: 2.9rem;
+    height: 2.9rem;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    font-size: 1.45rem;
+  }
+  .sqg-quick {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.6rem;
+    border: 1px solid var(--aw-color-line);
+    border-radius: 1.4rem;
+    background: var(--aw-color-bg-page);
+    padding: 0.85rem;
+  }
+  .sqg-quick > div {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--aw-color-primary) 6%, transparent);
+    padding: 0.65rem 0.35rem;
+    text-align: center;
+  }
+  .sqg-quick-num {
+    font-family: var(--aw-font-heading);
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--aw-color-primary);
+  }
+  .sqg-quick-label {
+    margin-top: 0.18rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--aw-color-text-muted);
+  }
+  .sqg-card {
+    border: 1px solid var(--aw-color-line);
+    border-radius: 1.1rem;
+    background: var(--aw-color-bg-page);
+    padding: 1.1rem 1.25rem;
+  }
+  .sqg-step {
+    display: grid;
+    grid-template-columns: 1.7rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    row-gap: 0.25rem;
+    align-items: start;
+  }
+  .sqg-step > :not(.sqg-num) {
+    grid-column: 2;
+  }
+  .sqg-num {
+    grid-row: 1 / span 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 0.55rem;
+    background: var(--aw-color-tint-purple);
+    color: var(--aw-color-secondary);
+    font-size: 0.78rem;
+    font-weight: 800;
+  }
+  .sqg-type-card {
+    border: 1px solid var(--aw-color-line);
+    border-top: 3px solid var(--type-color, var(--aw-color-primary));
+    border-radius: 1.2rem;
+    background: var(--aw-color-bg-page);
+    padding: 1.1rem 1.2rem;
+  }
+  .sqg-type-emoji {
+    display: inline-flex;
+    width: 2.4rem;
+    height: 2.4rem;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.85rem;
+    background: var(--type-soft, var(--aw-color-tint-purple));
+    font-size: 1.25rem;
+  }
+  .sqg-link {
+    color: var(--aw-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .sqg-dark-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 9999px;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .sqg-dark-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+  @media (max-width: 420px) {
+    .sqg-quick {
+      gap: 0.4rem;
+      padding: 0.6rem;
+    }
+    .sqg-quick-num {
+      font-size: 1rem;
+    }
+    .sqg-quick-label {
+      font-size: 0.62rem;
+    }
+  }
+</style>
