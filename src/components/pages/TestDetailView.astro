@@ -6,6 +6,7 @@ import type { TestDef } from '~/data/tests/types';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
 import { fmt } from '~/utils/quizBank';
+import { fitMetaTitle } from '~/utils/meta';
 import CareerFitDetail from './testDetails/CareerFitDetail.astro';
 import Type16Detail from './testDetails/Type16Detail.astro';
 import AttachmentStyleDetail from './testDetails/AttachmentStyleDetail.astro';
@@ -31,8 +32,11 @@ const p = (path: string) => localePath(lang, path);
 const test = getLocalizedTest(slug, lang) as TestDef;
 const faq = test.faq ?? [];
 
+const shortTitlePad: Partial<Record<SiteLang, string>> = { ja: '（無料診断）', ko: ' 무료 테스트', el: ' (Δωρεάν)' };
+const metaTitle = fitMetaTitle(fmt(m.meta.testTitle, { title: test.title }), { pad: shortTitlePad[lang] });
+
 const metadata = {
-  title: fmt(m.meta.testTitle, { title: test.title }),
+  title: metaTitle,
   description: test.metaDescription,
   robots: { index: true, follow: true },
 };

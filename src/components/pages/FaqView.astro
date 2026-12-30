@@ -14,6 +14,7 @@ import { getLocalizedTest } from '~/data/tests/localized';
 import type { TestDef } from '~/data/tests/types';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
+import { fitMetaTitle, fitMetaDescription } from '~/utils/meta';
 
 export interface Props {
   lang?: SiteLang;
@@ -33,8 +34,10 @@ const stripHtml = (html = '') =>
     .trim();
 
 const metadata = {
-  title: m.home.faqTitle,
-  description: stripHtml(generalFaq[0]?.a ?? m.home.whySubtitle).slice(0, 155),
+  title: fitMetaTitle(m.home.faqTitle, { pad: ` — ${m.home.whyTitle}` }),
+  description: fitMetaDescription(stripHtml(generalFaq[0]?.a ?? m.home.whySubtitle).slice(0, 155), {
+    fill: m.home.whySubtitle,
+  }),
   robots: { index: true, follow: true },
 };
 

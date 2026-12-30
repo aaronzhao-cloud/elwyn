@@ -12,6 +12,7 @@ import { TESTS } from '~/data/tests/index';
 import { getLocalizedTest, getLocalizedJobs } from '~/data/tests/localized';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
+import { fitMetaTitle, fitMetaDescription } from '~/utils/meta';
 
 export interface Props {
   lang?: SiteLang;
@@ -43,8 +44,10 @@ const stepAccents = ['#A78BFA', '#F472B6', '#FBBF24', '#34D399'];
 const stepTitle = (t: string) => t.replace(/^\d+\.\s*/, '');
 
 const metadata = {
-  title: m.nav.howItWorks,
-  description: `${m.home.stepsTitle} ${m.home.stepsSubtitle}`,
+  title: fitMetaTitle(m.nav.howItWorks, { pad: ` — ${m.home.whyTitle}` }),
+  description: fitMetaDescription(`${m.home.stepsTitle} ${m.home.stepsSubtitle}`, {
+    fill: m.home.whySubtitle,
+  }),
   robots: { index: true, follow: true },
 };
 

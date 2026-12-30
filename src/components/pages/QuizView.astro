@@ -11,6 +11,7 @@ import type { TestDef } from '~/data/tests/types';
 import { localePath, type SiteLang } from '~/i18n/config';
 import { getMessages } from '~/i18n/messages/index';
 import { buildQuizBank, questionsPerSession, fmt } from '~/utils/quizBank';
+import { fitMetaTitle } from '~/utils/meta';
 
 export interface Props {
   slug: string;
@@ -24,8 +25,11 @@ const test = getLocalizedTest(slug, lang) as TestDef;
 const bank = buildQuizBank(test, lang);
 const perSession = questionsPerSession(test);
 
+const shortTitlePad: Partial<Record<SiteLang, string>> = { ja: '（無料診断）', ko: ' 무료 테스트', el: ' (Δωρεάν)' };
+const metaTitle = fitMetaTitle(fmt(m.meta.quizTitle, { title: test.title }), { pad: shortTitlePad[lang] });
+
 const metadata = {
-  title: fmt(m.meta.quizTitle, { title: test.title }),
+  title: metaTitle,
   description: test.metaDescription,
   robots: { index: true, follow: true },
 };
