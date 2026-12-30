@@ -80,7 +80,7 @@ schema.push({
     { '@type': 'Offer', name: m.testDetail.free, price: '0', priceCurrency: 'USD' },
     {
       '@type': 'Offer',
-      name: m.testDetail.fullReport,
+      name: fmt(m.testDetail.fullReport, { price: `$${test.priceUsd.toFixed(2)}` }),
       price: test.priceUsd.toFixed(2),
       priceCurrency: 'USD',
     },

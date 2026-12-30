@@ -65,7 +65,7 @@ const schema: Array<Record<string, unknown>> = [
     isPartOf: { '@type': 'WebSite', name: 'Elwyn', url: `https://elwyn.app${p('/')}` },
     offers: [
       { '@type': 'Offer', name: m.testDetail.free, price: '0', priceCurrency: 'USD' },
-      { '@type': 'Offer', name: m.testDetail.fullReport, price: test.priceUsd.toFixed(2), priceCurrency: 'USD' },
+      { '@type': 'Offer', name: fmt(m.testDetail.fullReport, { price: `$${test.priceUsd.toFixed(2)}` }), price: test.priceUsd.toFixed(2), priceCurrency: 'USD' },
     ],
   },
 ];
